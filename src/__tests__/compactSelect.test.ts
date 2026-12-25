@@ -1,0 +1,59 @@
+import { describe, expect, it } from 'vitest';
+
+import { buildCompactPromptFromSource, compactPromptEnabled, resolveCompactMode } from '../content/compactPrompt/compactSelect';
+
+const source = { rawText: '허경환이 방송에서 결혼 이야기를 했습니다. '.repeat(12), title: '허경환 결혼' };
+const on = { COMPACT_PROMPT: '1' } as NodeJS.ProcessEnv;
+const off = { COMPACT_PROMPT: '0' } as NodeJS.ProcessEnv;
+const pick = (over: object) => resolveCompactMode({ harmony: {}, provider: 'agent-claude', mode: 'homefeed', source, env: on, ...over });
+
+describe('compactPromptEnabled', () => {
+  it('lets the environment win over the setting and the setting over the default', () => {
+    expect(compactPromptEnabled('homefeed', 'agent-claude', { compactPromptMode: true }, off)).toBe(false);
+    expect(compactPromptEnabled('homefeed', 'agent-claude', { compactPromptMode: false }, on)).toBe(true);
+    expect(compactPromptEnabled('affiliate', 'agent-claude', { compactPromptMode: true }, {})).toBe(true);
+    expect(compactPromptEnabled('affiliate', 'agent-claude', { compactPromptMode: false }, {})).toBe(false);
+  });
+});
+
+describe('resolveCompactMode', () => {
+  it('is used for homefeed and shopping reviews of a harmony session', () => {
+    expect(pick({})).toBe('homefeed');
+    expect(pick({ mode: 'affiliate' })).toBe('affiliate');
+    expect(pick({ mode: 'affiliate', source: { ...source, articleType: 'shopping_expert_review' } })).toBeNull();
+    expect(pick({ mode: 'seo' })).toBeNull();
+  });
+
+  // [2026-12-25] The owner was promised that nothing switches before it was compared side by side. Codex could not be run.
+  it('switches over only the engines it was measured on, unless the person or the environment turns it on', () => {
+    expect(pick({ env: {} })).toBe('homefeed');
+    expect(pick({ env: {}, provider: 'claude' })).toBe('homefeed');
+    expect(pick({ env: {}, provider: 'agent-codex' })).toBeNull();
+    expect(pick({ env: {}, provider: 'agent-codex', config: { compactPromptMode: true } })).toBe('homefeed');
+    expect(pick({ provider: 'agent-codex' })).toBe('homefeed');
+    expect(pick({ env: {}, config: { compactPromptMode: false } })).toBeNull();
+  });
+
+  it('keeps the long instruction without a harmony session, material, or for a top-post upgrade', () => {
+    expect(pick({ harmony: null })).toBeNull();
+    expect(pick({ source: { ...source, rawText: '짧다' } })).toBeNull();
+    expect(pick({ source: { ...source, paraphraseUpgradeBrief: {} } })).toBeNull();
+    expect(pick({ env: off })).toBeNull();
+  });
+});
+
+describe('buildCompactPromptFromSource', () => {
+  it('hands the product, its price and reviews to the shopping instruction', () => {
+    const prompt = buildCompactPromptFromSource(
+      { ...source, title: '도씨 커플 잠옷', productSpec: '실크핏 원단', productReviews: ['바지가 길었어요'] },
+      'affiliate', { keyword: '커플 겨울 잠옷', price: '23,900원' },
+    );
+    for (const part of ['도씨 커플 잠옷', '23,900원', '실크핏 원단', '바지가 길었어요', '커플 겨울 잠옷']) expect(prompt).toContain(part);
+  });
+
+  it('does not repeat a title that is only the keyword, and passes on what went wrong last time', () => {
+    const prompt = buildCompactPromptFromSource(source, 'homefeed', { keyword: '허경환 결혼', retryInstruction: '소제목이 비었다' });
+    expect(prompt).toContain('소제목이 비었다');
+    expect(prompt).not.toContain('원래 제목');
+  });
+});

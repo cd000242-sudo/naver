@@ -8,6 +8,8 @@ const generateWithAgentMock = vi.hoisted(() => vi.fn());
 const releaseLimiterMock = vi.hoisted(() => vi.fn());
 const acquireLimiterMock = vi.hoisted(() => vi.fn());
 
+// These tests pin the long instruction and its envelope; the one-page one has compactPromptWiring.test.ts.
+process.env.COMPACT_PROMPT = '0';
 vi.mock('../configManager.js', async (importOriginal) => ({ ...(await importOriginal<typeof import('../configManager.js')>()), loadConfig: loadConfigMock }));
 vi.mock('../runtime/adaptiveLimiter', () => ({ globalLimiter: { acquire: acquireLimiterMock } }));
 vi.mock('../agentCli/index.js', () => ({ generateWithAgent: generateWithAgentMock }));

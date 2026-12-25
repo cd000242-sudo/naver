@@ -8,7 +8,7 @@
  */
 export interface AffiliateConversionStructureSource {
   personalExperience?: unknown;
-  /** [2026-09-03 사장님] AI 경험 옵트인 — 메모가 없어도 확인된 사실을 작성자 1인칭 장면으로 쓴다. */
+  /** [2026-09-03 사장님] AI 경험 옵트인 — [2026-12-25] 메모가 없으면 대신 골라 주는 사람의 1인칭 판단으로 쓴다(affiliatePickerVoice.ts). */
   aiExperienceGeneration?: unknown;
 }
 
@@ -21,7 +21,7 @@ export function buildAffiliateConversionStructureContract(
   const storyRule = hasFirstPartyMemo(source)
     ? '5. 스토리텔링 — "작성자 직접 사용 메모"에 적힌 사실만 1인칭 장면으로 쓴다. 메모에 없는 감각·기간·가족 반응은 보태지 않는다. (Experience)'
     : source?.aiExperienceGeneration === true
-      ? '5. 스토리텔링 — 확인된 스펙·후기의 사실을 작성자가 직접 겪은 1인칭 장면으로 쓴다("써보니", "제 경우엔"). "후기에서는" 같은 중계 문장은 쓰지 않는다. 숫자 기간·구매 시점·가족 반응은 자료에 있을 때만 쓴다.'
+      ? '5. 스토리텔링 — 확인된 스펙·후기의 사실로 독자의 하루가 달라지는 장면을 2인칭으로 보여주고, 판단은 골라 주는 사람의 1인칭으로 말한다("저라면 이걸 골라요"). 내가 샀거나 써 봤다고 쓰지 않는다. "후기에서는" 같은 중계 문장도 쓰지 않는다.'
       : '5. 스토리텔링 — 독자의 하루를 2인칭으로 시뮬레이션한 장면("퇴근하고 돌아왔을 때 ○○ 때문에 …라면") 또는 구매자 후기의 장면으로 만든다. 작성자 1인칭 체험으로 위장하지 않는다. (Experience)';
 
   return `[CONVERSION STRUCTURE — 구매 전환 10단 골격 + EEAT]
@@ -31,7 +31,7 @@ export function buildAffiliateConversionStructureContract(
 1. 후킹 — 독자의 1순위 고민을 정면으로 건드리는 장면·질문으로 연다. 제품명 소개로 열지 않는다.
 2. 문제 제기 — 그 고민이 어떤 조건에서 반복되고, 방치하면 무엇이 계속 남는지 구체화한다.
 3. 해결책 제시 — 이 제품의 확인된 속성이 그 문제를 어떻게 줄이는지 스펙을 생활의 이득으로 번역해 설명한다. (Expertise)
-${source?.aiExperienceGeneration === true && !hasFirstPartyMemo(source) ? '4. 반복 장면 — 내가 쓰면서 여러 번 겪은 결과를 보여준다. 평점·리뷰 수 같은 숫자는 입력 자료에 실제로 있을 때만 쓰고, 없으면 쓰지 않는다.' : `4. 사회적 증거 — 구매자 후기에서 반복 확인된 결과를 보여준다. 평점·리뷰 수 같은 숫자는 입력 자료에 실제로 있을 때만 쓰고, 없으면 숫자 없이 후기 내용으로만. (Authoritativeness: 출처는 구매자 후기로 귀속)`}
+${source?.aiExperienceGeneration === true && !hasFirstPartyMemo(source) ? '4. 공통으로 짚은 점 — 산 사람 여럿에게서 반복 확인된 성질을 제품의 사실로 말한다. 평점·리뷰 수 같은 숫자는 입력 자료에 실제로 있을 때만 쓰고, 없으면 쓰지 않는다.' : `4. 사회적 증거 — 구매자 후기에서 반복 확인된 결과를 보여준다. 평점·리뷰 수 같은 숫자는 입력 자료에 실제로 있을 때만 쓰고, 없으면 숫자 없이 후기 내용으로만. (Authoritativeness: 출처는 구매자 후기로 귀속)`}
 ${storyRule}
 6. 시각적 분할 — 소제목·표·짧은 문단으로 스캔 가능하게 나눈다. 비교·조건은 표로 정리한다.
 7. 긴급성 — 입력 자료에 실제 기간·가격·프로모션 조건이 있을 때만 그 사실을 쓴다. 없으면 "결정을 미루는 동안 계속 남는 불편·비용"으로만 만든다. 재고 수량·마감 시한을 만들어내지 않는다.

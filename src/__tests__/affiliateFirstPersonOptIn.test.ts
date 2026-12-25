@@ -19,6 +19,9 @@ import { buildContentQualityV3Prompt, createContentQualityV3InitialPromptOptions
  *   누가봐도 경험없이 다른경험을 설명해주는느낌이자나"
  * AI 경험 옵트인이 켜지면: 후기의 사실을 재료로 작성자 1인칭 체험으로 쓴다. 중계 문장은 실패다.
  * 지어내면 안 되는 것은 그대로다: 숫자 기간·구매 시점·내돈내산·가족 반응.
+ *
+ * [2026-12-25 사장님 승인] 클릭은 하는데 사지 않는다 → 화자를 "제가 샀어요"에서 "제가 골라 드릴게요"로 바꿨다.
+ *   1인칭 · 중계 금지는 그대로고, 메모 없이 샀다 · 입어 봤다 · 써 봤다고 쓰는 것만 새로 막는다.
  */
 const reviews = [
   '뚜껑이 뻑뻑해서 처음 열 때 손이 아팠어요. 그래도 밀폐는 확실합니다.',
@@ -28,29 +31,32 @@ const reviews = [
 const optIn = { productReviews: reviews, aiExperienceGeneration: true, personalExperience: '' };
 const optOut = { productReviews: reviews, aiExperienceGeneration: false, personalExperience: '' };
 
-describe('AI 경험 옵트인 — 작성자 1인칭 체험 (쇼핑)', () => {
+describe('AI 경험 옵트인 — 골라 주는 사람 1인칭 (쇼핑)', () => {
   it('계약: 옵트인이면 1인칭 화자 블록이 붙고 중계 문장이 금지된다', () => {
     const contract = buildAffiliateAuthenticityContract(optIn);
-    expect(contract).toContain('작성자 1인칭 체험');
+    expect(contract).toContain('골라 주는 사람 1인칭');
+    expect(contract).toContain('샀다, 입어 봤다, 써 봤다, 받아 봤다고 쓰지 않는다');
+    expect(contract).not.toContain('직접 겪은 일이다');
     expect(contract).toMatch(/"후기에서는", "구매자들은"/u);
     expect(contract).toMatch(/숫자 기간/u);
-    expect(buildAffiliateAuthenticityContract(optOut)).not.toContain('작성자 1인칭 체험');
+    expect(buildAffiliateAuthenticityContract(optOut)).not.toContain('골라 주는 사람 1인칭');
   });
 
-  it('후기 의도 계약: 옵트인이면 화자 규칙이 1인칭으로 바뀌고 "직접 경험으로 바꾸지 않는다"가 사라진다', () => {
+  it('후기 의도 계약: 옵트인이면 화자 규칙이 골라 주는 사람의 1인칭으로 바뀐다', () => {
     const on = buildAffiliateReviewIntentContract(optIn);
     const off = buildAffiliateReviewIntentContract(optOut);
-    expect(on).toContain('작성자가 직접 겪은 1인칭 체험으로 쓴다');
+    expect(on).toContain('골라 주는 사람의 1인칭 판단으로 쓴다');
+    expect(on).toContain('내가 샀거나 써 봤다고 쓰지 않는다');
     expect(on).not.toContain('작성자의 직접 경험으로 바꾸지 않는다');
-    expect(on).toContain('내가 겪던 구체 상황');
+    expect(on).not.toContain('내가 겪던 구체 상황');
     expect(off).toContain('작성자의 직접 경험으로 바꾸지 않는다');
-    expect(off).not.toContain('작성자가 직접 겪은 1인칭 체험으로 쓴다');
+    expect(off).not.toContain('골라 주는 사람의 1인칭 판단으로 쓴다');
   });
 
-  it('제목: 옵트인이면 체험 훅 허용, 출처 표기 제목·숫자 기간·내돈내산 금지', () => {
+  it('제목: 옵트인이면 판단이 보이는 제목, 체험 훅·출처 표기 제목·숫자 기간·내돈내산 금지', () => {
     const directive = buildAffiliateTitleEvidenceDirective(optIn);
-    expect(directive).toContain('1인칭 체험 제목');
-    expect(directive).toMatch(/"직접 써보니"/u);
+    expect(directive).toContain('골라 주는 사람 제목');
+    expect(directive).toMatch(/"직접 써보니"[^\n]*쓰지 않는다/u);
     expect(directive).toMatch(/내돈내산/u);
     expect(buildAffiliateTitleEvidenceDirective(optOut)).toContain('REVIEW_SYNTHESIS — 작성자 실사용 근거 없음');
   });
@@ -84,13 +90,14 @@ describe('AI 경험 옵트인 — 작성자 1인칭 체험 (쇼핑)', () => {
     expect(off.issues.map(i => i.code)).toContain('MISSING_REVIEW_ATTRIBUTION');
   });
 
-  it('리뷰 부재 가드·전환 골격: 옵트인이면 1인칭 체험을 허용한다', () => {
+  it('리뷰 부재 가드·전환 골격: 옵트인이면 골라 주는 사람의 1인칭 판단을 허용한다', () => {
     const guard = buildReviewGuardBlock({ reviewCount: 0, hasSpec: true, hasPrice: false, aiExperienceOptIn: true });
-    expect(guard).toContain('작성자 1인칭 체험으로 쓴다');
+    expect(guard).toContain('골라 주는 사람의 1인칭 판단으로 쓴다');
+    expect(guard).toContain('내가 샀거나 써 봤다고 쓰지 않는다');
     expect(guard).not.toContain('과거 체험 주장 금지는 그대로다');
     const structure = buildAffiliateConversionStructureContract({ personalExperience: '', aiExperienceGeneration: true });
-    expect(structure).toContain('작성자가 직접 겪은 1인칭 장면');
-    expect(structure).not.toContain('2인칭으로 시뮬레이션');
+    expect(structure).toContain('저라면 이걸 골라요');
+    expect(structure).not.toContain('직접 겪은 1인칭 장면');
   });
 
   it('체크박스 기본값은 켬 — 사장님은 켜는 걸 모른 채 "왜 3인칭이냐"고 물었다', () => {
@@ -140,11 +147,11 @@ describe('AI 경험 옵트인 — 작성자 1인칭 체험 (쇼핑)', () => {
     const report = auditAffiliateAuthenticity({ body, evidenceMode: 'review_synthesis', aiExperienceOptIn: true });
     expect(report.issues.map(i => i.code)).toContain('REVIEW_RELAY_VOICE');
     const contract = buildAffiliateAuthenticityContract(optIn);
-    expect(contract).toContain('[FIRST_PERSON_EXPERIENCE');
+    expect(contract).toContain('[PICKER — 대신 골라 주는 사람');
     expect(contract).not.toContain('[REVIEW_SYNTHESIS — 구매자 후기 종합');
     expect(contract).toContain('주어는 나다');
     const intent = buildAffiliateReviewIntentContract(optIn);
-    expect(intent).toContain('[EXPERIENCE FACTS');
+    expect(intent).toContain('[PRODUCT FACTS');
     expect(intent).toMatch(/FACT_1:/u);
     expect(intent).not.toMatch(/REVIEW_1:/u);
   });
@@ -158,7 +165,7 @@ describe('AI 경험 옵트인 — 작성자 1인칭 체험 (쇼핑)', () => {
     const plainCodes = auditAffiliateAuthenticity({ body: plain, evidenceMode: 'review_synthesis', aiExperienceOptIn: true }).issues.map(i => i.code);
     expect(plainCodes).not.toContain('REVIEW_RELAY_VOICE');
     expect(plainCodes).not.toContain('BORROWED_BIOGRAPHY');
-    expect(buildAffiliateAuthenticityContract(optIn)).toContain('내 배경은 비워 둔다');
+    expect(buildAffiliateAuthenticityContract(optIn)).toContain('후기 속 그 사람의 신상');
   });
 
   // [2026-09-03 5차 실측] 후기 원문 인용 "…라는 말처럼" 도 중계다

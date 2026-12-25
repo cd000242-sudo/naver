@@ -17,7 +17,7 @@ export interface AffiliateReviewDepthInput {
   readonly title?: unknown;
   readonly body?: unknown;
   readonly productReviews?: unknown;
-  /** [2026-09-03 사장님] AI 경험 옵트인 — 1인칭 체험 글이라 후기 출처 표기를 요구하지 않는다. */
+  /** [2026-09-03 사장님] AI 경험 옵트인 — 골라 주는 사람의 1인칭 글이라 후기 출처 표기를 요구하지 않는다. */
   readonly aiExperienceOptIn?: boolean;
 }
 
@@ -75,7 +75,7 @@ function makeRetryDirective(issues: readonly AffiliateReviewDepthIssue[], firstP
   if (issues.length === 0) return '';
   return `[후기 근거 중심 재작성 보강]
 ${issues.map(issue => `- ${issue.message}`).join('\n')}
-${firstPerson ? '- 후기의 구체 상황을 작성자가 직접 겪은 1인칭 장면으로 쓴다. "후기에서는" 같은 출처 중계 문장은 쓰지 않는다.' : '- 구매자 후기의 구체 상황을 작성자 경험으로 바꾸지 말고 출처를 분명히 한다.'}
+${firstPerson ? '- 후기의 구체 상황을 독자의 장면으로 보여주고, 골라 주는 사람의 1인칭 판단("저라면")으로 잇는다. 내가 샀거나 써 봤다고 쓰지 않고, "후기에서는" 같은 출처 중계 문장도 쓰지 않는다.' : '- 구매자 후기의 구체 상황을 작성자 경험으로 바꾸지 말고 출처를 분명히 한다.'}
 - 상품명과 기능을 다시 설명하지 말고, 후기에서 확인된 문제 → 사용 결과·해결 또는 남은 한계 → 맞는 사람과 맞지 않는 사람으로 다시 구성한다.`;
 }
 

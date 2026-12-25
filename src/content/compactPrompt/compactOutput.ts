@@ -1,0 +1,48 @@
+/**
+ * Output contract of the one-page instruction (2026-12-25): the JSON fields the app really reads, and nothing else.
+ *
+ * Kept: selectedTitle, titleCandidates, finalVerdict (throughline check), introduction, headings (title, content, keywords,
+ * imagePrompt, evidence), conclusion, hashtags, category, and harmonyPacket — the packet is what lets the app check the
+ * title against the material and keeps the outer rewriting passes warn-only (agentHarmony/harmonyRuntime).
+ * Dropped: preWritingAnalysis, per-heading summary and summaryTable. The candidate keys are the packet extractor's own list.
+ */
+import { titleCandidateKeys } from '../../main/services/dailyPublishingTitleReviewContract.js';
+
+export type CompactMode = 'homefeed' | 'affiliate';
+
+const CANDIDATE_HINTS: Readonly<Record<string, string>> = Object.freeze({
+  id: '"A"',
+  title: '"후보 제목"',
+  readerQuestion: '"이 제목을 본 사람이 떠올릴 질문"',
+  expectedBelief: '"사람들이 보통 짐작하는 것"',
+  surprisingFact: '"그 짐작과 다른 실제 사실"',
+  clickReason: '"누르고 싶은 이유"',
+  sourceAnchors: '["제목의 사실이 적힌 자료 문장을 그대로 복사"]',
+  bodyAnchors: '["그 제목에 답하는, 내가 쓴 본문 문장을 그대로 복사"]',
+});
+
+function candidateExample(): string {
+  return `{${titleCandidateKeys.map((key) => `"${key}": ${CANDIDATE_HINTS[key] ?? '""'}`).join(', ')}}`;
+}
+
+export function buildCompactOutputContract(mode: CompactMode): string {
+  const central = mode === 'affiliate' ? '이 상품을 고른 이유 한 줄' : '글의 중심이 된 사실 한 줄';
+  const reader = mode === 'affiliate' ? '이 물건이 필요해지는 순간 하나' : '이 글을 누를 사람 하나';
+  return `[내는 모양]
+JSON 객체 하나만 낸다. 앞뒤에 설명, 인사, 코드 표시를 붙이지 않는다. 글 안의 줄바꿈은 \\n, 덩어리 사이는 \\n\\n 으로 적는다.
+{
+  "selectedTitle": "고른 제목",
+  "titleCandidates": [{"text": "후보 제목", "whyClick": "누르고 싶은 이유"}],
+  "finalVerdict": "이 글을 다 쓴 사람의 생각 한 문장",
+  "introduction": "도입",
+  "headings": [{"title": "소제목", "content": "본문", "keywords": ["사진을 찾을 말"], "imagePrompt": "이 대목에 어울리는 장면 한 줄", "evidence": ["이 대목의 숫자·날짜·이름이 적힌 자료 문장 그대로"]}],
+  "conclusion": "끝",
+  "hashtags": ["해시태그 다섯 개에서 여덟 개, # 없이"],
+  "category": "카테고리",
+  "harmonyPacket": {"version": 1, "material": {"centralEvent": "${central}", "readerSituation": "${reader}", "notInSource": ["궁금하지만 자료에 없는 것"]}, "strategy": {"readerQuestion": "독자의 질문 하나", "angle": "이 글의 각도", "exposureNote": "관측 자료 없음"}, "titles": {"chosenId": "A", "candidates": [${candidateExample()}], "comparison": "고른 까닭과 다음 후보의 약점"}, "payoff": {"promise": "제목이 한 약속", "answerSentence": "그 약속에 답하는, 본문에 실제로 있는 문장 그대로"}}
+}
+- 제목 후보는 서로 다른 이야기로 세 개. harmonyPacket 의 candidates 와 titleCandidates 는 같은 제목들이고, selectedTitle 은 chosenId 후보의 title 과 글자까지 같다.
+- sourceAnchors 는 자료에서, bodyAnchors 와 answerSentence 는 내가 쓴 글에서 한 글자도 바꾸지 않고 복사한다. 못 찾으면 그 후보를 버린다. 점수는 매기지 않는다.
+- 숫자를 안 쓴 대목의 evidence 는 빈 배열이다. 이미지 설명은 imagePrompt 에만 쓴다.
+- 도입에 쓴 말을 첫 소제목에서 되풀이하지 않는다.`;
+}

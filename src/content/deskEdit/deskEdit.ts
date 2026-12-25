@@ -1,0 +1,115 @@
+/**
+ * Runs the desk edit on a finished homefeed / shopping article (see deskPrompt.ts for why).
+ *
+ * One extra call on the engine the person picked, never another one. Every failure - no route, timeout, unreadable answer, a
+ * change that does not hold against the material - keeps the draft, so this step can only leave an article as good or better.
+ */
+import type { StructuredContent } from '../../contentGenerator';
+import { applySectionEdits, buildArticleModel, renderVisibleArticle } from '../../quality/critique/sectionModel.js';
+import { buildDeskPrompt, type DeskMode } from './deskPrompt.js';
+import { applyDeskEdits, createGuardContext, parseDeskReply, squash, type DeskOutcome } from './deskPatch.js';
+
+/** "0" skips the step. */
+export const DESK_EDIT_ENV = 'BLN_DESK_EDIT';
+export const DESK_EDIT_TIMEOUT_MS = 4 * 60 * 1000;
+const TAG = '[편집장]';
+const MIN_ARTICLE_CHARS = 150;
+const MIN_RATIO = 0.75;
+const MAX_RATIO = 1.3;
+
+export interface DeskEditInput {
+  readonly content: StructuredContent;
+  readonly mode: DeskMode;
+  /** deskContextFromSource() */
+  readonly material: string;
+  readonly memo?: string;
+  readonly request?: string;
+  /** "2026년 12월 25일" */
+  readonly today: string;
+  /** The title is the person's own choice and stays. */
+  readonly titleLocked: boolean;
+  readonly resolveCall: () => Promise<((prompt: string) => Promise<string>) | null>;
+  readonly env?: Record<string, string | undefined>;
+  readonly timeoutMs?: number;
+  readonly onLog?: (line: string) => void;
+}
+
+export interface DeskEditResult {
+  readonly status: 'done' | 'skipped' | 'failed';
+  readonly content: StructuredContent;
+  readonly changed: number;
+}
+
+const oneLine = (value: unknown, max = 60): string => String(value instanceof Error ? value.message : value ?? '').replace(/\s+/g, ' ').trim().slice(0, max);
+
+function withTimeout<T>(work: Promise<T>, ms: number): Promise<T> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const limit = new Promise<never>((_resolve, reject) => { timer = setTimeout(() => reject(new Error(`시간 초과(${Math.round(ms / 1000)}초)`)), ms); });
+  return Promise.race([work, limit]).finally(() => { if (timer) clearTimeout(timer); });
+}
+
+/** New title and headings, in every place the publisher and the candidate list read them from. */
+function applyTitles(content: StructuredContent, outcome: DeskOutcome, titlesById: ReadonlyMap<string, { readonly index: number; readonly raw: string }>): StructuredContent {
+  const renamed = new Map(Object.entries(outcome.headings).flatMap(([id, next]) => {
+    const old = titlesById.get(id);
+    return old ? [[old.index, { from: old.raw, to: next }] as const] : [];
+  }));
+  const bodyPlain = [...renamed.values()].reduce((body, { from, to }) => {
+    const at = from ? body.indexOf(from) : -1;
+    return at < 0 ? body : body.slice(0, at) + to + body.slice(at + from.length);
+  }, String(content.bodyPlain ?? ''));
+  const headings = (content.headings ?? []).map((h, i) => (renamed.has(i) ? { ...h, title: renamed.get(i)?.to ?? h.title } : h));
+  const oldTitle = String(content.selectedTitle ?? '');
+  const titleChanged = Boolean(outcome.title) && outcome.title !== oldTitle.trim();
+  return {
+    ...content,
+    bodyPlain,
+    headings,
+    ...(titleChanged ? {
+      selectedTitle: outcome.title,
+      titleCandidates: content.titleCandidates?.map((c) => (c?.text === oldTitle ? { ...c, text: outcome.title } : c)),
+    } : {}),
+  };
+}
+
+export async function runDeskEdit(input: DeskEditInput): Promise<DeskEditResult> {
+  const draft = input.content;
+  const log = (line: string): void => { try { (input.onLog ?? console.log)(`${TAG} ${line}`); } catch { /* logging must not break the step */ } };
+  const keep = (status: 'skipped' | 'failed', why: string): DeskEditResult => {
+    log(status === 'skipped' ? `건너뜀(${why})` : `실패(${oneLine(why, 90)}) — 고치기 전 글로 계속 진행`);
+    return { status, content: draft, changed: 0 };
+  };
+  try {
+    if ((input.env ?? process.env)[DESK_EDIT_ENV] === '0') return keep('skipped', `${DESK_EDIT_ENV}=0`);
+    const { material, memo = '', request = '' } = input;
+    const model = buildArticleModel(draft);
+    const sections = model.sections.map((s) => ({ id: s.id, title: s.kind === 'section' ? s.title : '', text: s.text, editable: s.kind !== 'cta' }));
+    const before = sections.map((s) => s.text).join('\n');
+    if (squash(before).length < MIN_ARTICLE_CHARS || squash(material).length < MIN_ARTICLE_CHARS) return keep('skipped', '글이나 자료가 짧음');
+    const call = await input.resolveCall();
+    if (!call) return keep('skipped', '고른 엔진으로 부를 수 없음');
+
+    const article = renderVisibleArticle({ ...model, sections: model.sections.filter((s) => s.kind !== 'cta'), hashtags: [] });
+    const prompt = buildDeskPrompt({ mode: input.mode, article, material, today: input.today, titleLocked: input.titleLocked, memo, request });
+    log('다 쓴 글을 자료와 맞춰 보는 중');
+    const startedAt = Date.now();
+    const reply = await withTimeout(Promise.resolve().then(() => call(prompt)), input.timeoutMs ?? DESK_EDIT_TIMEOUT_MS);
+    const edits = parseDeskReply(reply);
+    if (!edits) return keep('failed', '답을 읽을 수 없음');
+
+    const outcome = applyDeskEdits({ title: model.title, sections, titleLocked: input.titleLocked }, edits, createGuardContext(input.mode, material, article, memo));
+    const after = sections.map((s) => outcome.sections[s.id] ?? s.text).join('\n');
+    const ratio = squash(after).length / squash(before).length;
+    if (ratio < MIN_RATIO || ratio > MAX_RATIO) return keep('failed', `글 길이가 ${Math.round(ratio * 100)}%로 바뀜`);
+
+    const titlesById = new Map(model.sections.flatMap((s) => (typeof s.headingIndex === 'number'
+      ? [[s.id, { index: s.headingIndex, raw: String(draft.headings?.[s.headingIndex]?.title ?? '').trim() }] as const] : [])));
+    const content = outcome.used.length === 0 ? draft : applyTitles(applySectionEdits(draft, model, outcome.sections), outcome, titlesById);
+    log(`완료 — ${outcome.used.length}곳 고침 · ${Math.round((Date.now() - startedAt) / 1000)}초`);
+    for (const edit of outcome.used) log(`${edit.why}: "${oneLine(edit.find)}" → "${oneLine(edit.replace) || '(뺌)'}"`);
+    if (outcome.skipped.length > 0) log(`쓰지 않은 고침 ${outcome.skipped.length}개: ${outcome.skipped.join(', ')}`);
+    return { status: 'done', content, changed: outcome.used.length };
+  } catch (error: unknown) {
+    return keep('failed', oneLine(error, 90));
+  }
+}

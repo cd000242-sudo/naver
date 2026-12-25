@@ -237,6 +237,8 @@ export interface AppConfig {
    * measured (log + run artifact + ledger), the article and every gate stay as they are. Env AGENT_HARMONY=1/0 wins.
    */
   agentHarmonyMode?: boolean;
+  /** One-page writing instruction for homefeed / shopping: true / false overrides the per-mode default (content/compactPrompt/compactSelect). */
+  compactPromptMode?: boolean;
   /** Extra metered SEO review, only for explicit Claude API opt-in. */
   claudeApiReviewConsent?: boolean;
 
@@ -538,7 +540,7 @@ export async function loadConfig(): Promise<AppConfig> {
           'userDisplayName', 'userEmail',
           'geminiModel', 'primaryGeminiTextModel', 'defaultAiProvider',
           'agentCodexModel', 'agentClaudeModel', 'agentGeminiModel', 'engineDefaultsClaudeCodexV1',
-          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode', 'bodyStyle', 'bodyEmphasis',
+          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode', 'compactPromptMode', 'bodyStyle', 'bodyEmphasis',
           'perplexityModel', 'geminiPlanType', 'geminiUseFreeQuotaBeforePaid',
           'customImageSavePath',
           'openaiImageModel', 'openaiImageQuality', 'usdToKrwRate',
@@ -1134,7 +1136,7 @@ async function _saveConfigImpl(update: AppConfig): Promise<AppConfig> {
           'naverAdApiKey', 'naverAdSecretKey', 'naverAdCustomerId',
           'geminiModel', 'primaryGeminiTextModel', 'defaultAiProvider',
           'agentCodexModel', 'agentClaudeModel', 'agentGeminiModel', 'engineDefaultsClaudeCodexV1',
-          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode', 'bodyStyle', 'bodyEmphasis',
+          'expandedRetrieval', 'humanizerIntensity', 'naverQualityLoop', 'agentHarmonyMode', 'compactPromptMode', 'bodyStyle', 'bodyEmphasis',
           'perplexityModel', 'geminiPlanType', 'geminiUseFreeQuotaBeforePaid',
         ];
         let changed = false;

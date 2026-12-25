@@ -234,8 +234,10 @@ describe('화면 · 경로 · 재료 배선', () => {
 
   it('재료: 업체 모드는 상위 블로그 본문을 수집하지 않는다 (4홉 전달)', async () => {
     const assembler = read('src', 'sourceAssembler.ts');
-    expect((assembler.match(/const .*\? EMPTY_FULL_TEXTS : await collectTopArticleFullTexts\(/g) || []).length).toBe(3);
-    expect(assembler).toContain("(input as any).contentMode === 'business'");
+    expect((assembler.match(/const .*\? EMPTY_FULL_TEXTS : await collectTopArticleFullTexts\(/g) || []).length).toBe(2);
+    // The link supplement (third collection site) is skipped as a whole for business posts.
+    expect(assembler).toContain("contentModeForSupplement !== 'business'");
+    expect(assembler).toContain("contentMode === 'business' ? EMPTY_FULL_TEXTS");
     expect(assembler).toContain('options.skipBlogBodies === true');
     expect(read('src', 'renderer', 'modules', 'contentGeneration.ts')).toContain("crawlOptions.skipBlogBodies = true");
     expect(read('src', 'main', 'ipc', 'miscHandlers.ts')).toContain('skipBlogBodies: options?.skipBlogBodies === true');

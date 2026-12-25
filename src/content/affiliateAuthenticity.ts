@@ -1,5 +1,9 @@
 import { selectDecisionUsefulReviewTexts } from '../crawler/shopping/utils/reviewTextSelection.js';
 import { buildReviewDecisionBlueprint } from './reviewDecisionBlueprint.js';
+import {
+  buildPickerOptInBlock, findOwnUseClaims, PICKER_CORE_PARAGRAPH_RULE, PICKER_MODE_INSTRUCTION,
+  PICKER_REVIEW_VOICE_RULE, PICKER_TITLE_DIRECTIVE, PICKER_VOICE_GUARD_RULE,
+} from './affiliatePickerVoice.js';
 
 export type AffiliateEvidenceMode = 'first_party' | 'review_synthesis' | 'spec_only';
 
@@ -25,6 +29,7 @@ export interface AffiliateEvidenceClassification {
 export type AffiliateAuthenticityIssueCode =
   | 'FABRICATED_FIRST_PERSON'
   | 'REVIEW_RELAY_VOICE'
+  | 'CLAIMED_OWN_USE'
   | 'UNSUPPORTED_DURATION_CLAIM'
   | 'EVIDENCE_META_NARRATED'
   | 'SPEC_DUMP'
@@ -52,7 +57,7 @@ export interface AffiliateAuthenticityAuditInput {
   readonly title?: string;
   readonly body?: string;
   readonly evidenceMode: AffiliateEvidenceMode;
-  /** [2026-09-03 사장님] AI 경험 옵트인 — 1인칭 체험 문장을 날조로 보지 않고, 후기 중계 문장을 문제로 본다. */
+  /** [2026-09-03 사장님] AI 경험 옵트인 — 후기 출처 표기를 요구하지 않고, 후기 중계 문장과 [2026-12-25] 사용·구매 주장을 고칠 거리로 본다. */
   readonly aiExperienceOptIn?: boolean;
 }
 
@@ -341,16 +346,16 @@ export function buildAffiliateReviewIntentContract(input: AffiliateEvidenceInput
   //   재료로 쓰되 문장은 작성자 체험으로 쓴다. 지어내면 안 되는 것(숫자 기간·구매 시점·내돈내산·가족·기관·수치)은 그대로다.
   const firstPersonOn = input.aiExperienceGeneration === true;
   const voiceRule = firstPersonOn
-    ? '- 후기 원문의 사실만 재료로 쓴다. 문장은 작성자가 직접 겪은 1인칭 체험으로 쓴다("써보니", "저는", "제 경우"). "후기에서는", "구매자들은", "리뷰에 따르면", "의견이 있었다" 같은 중계 문장은 한 줄도 쓰지 않는다. 여러 후기의 사실을 한 사람의 서사로 엮어도 된다 — 단 후기에 없는 수치·기간·효과·가족 반응은 만들지 않는다.'
+    ? PICKER_REVIEW_VOICE_RULE
     : '- 구매자 후기 원문에 있는 사실만 사용한다. 후기 문장을 작성자의 직접 경험으로 바꾸거나, 여러 사람의 경험을 한 사람의 서사처럼 합치지 않는다.';
   const coreParagraphRule = firstPersonOn
-    ? '- 핵심 문단은 "내가 겪던 구체 상황 → 써보니 무엇이 달라졌고 무엇이 남았는지 → 그래서 어떤 사람에게 왜 맞는지" 순서로 쓴다. 실제 부정 후기가 있을 때만 그 불편도 내 경험으로 한 번 짚는다.'
+    ? PICKER_CORE_PARAGRAPH_RULE
     : '';
   const voiceGuardRule = firstPersonOn
-    ? '- 체험의 외피를 씌워도 사실은 후기·스펙에 있는 것만이다. 숫자 기간("3주", "한 달"), 구매 시점, 내돈내산, 가족 반응, 다른 제품과의 사용 비교는 자료에 없으면 쓰지 않는다.'
+    ? PICKER_VOICE_GUARD_RULE
     : '- 후기 원문은 다른 사람의 경험이다. 작성자의 직접 경험으로 바꾸지 않는다. 허위 체험을 만들지 않는다.';
-  return `${firstPersonOn ? '[EXPERIENCE FACTS — 네가 겪은 사실 (후기에서 추림)]' : '[REVIEW SEARCH INTENT — 실제 구매자 후기 기반]'}
-${firstPersonOn ? '아래 FACT 는 전부 네가 직접 겪은 일이다. 이 글의 목적은 내가 써 본 이야기로 독자가' : '이 글의 목적은 후기를 평가하는 게 아니라, 후기에서 확인된 사실로 독자가'}
+  return `${firstPersonOn ? '[PRODUCT FACTS — 산 사람들에게서 확인된 사실]' : '[REVIEW SEARCH INTENT — 실제 구매자 후기 기반]'}
+${firstPersonOn ? '아래 FACT 는 이 제품에 대해 확인된 사실이다(네가 겪은 일이 아니다). 이 글의 목적은 그 사실로 독자가' : '이 글의 목적은 후기를 평가하는 게 아니라, 후기에서 확인된 사실로 독자가'}
 "이거면 내 문제가 해결되겠구나"라고 납득하게 만드는 것이다. 독자는 살지 말지
 정하려고 들어왔다 — 읽고 나면 결정의 이유가 남아야 한다.
 
@@ -387,7 +392,7 @@ ${decisionBlueprint}`;
 const AFFILIATE_TITLE_FORMULA_BLOCK = `[제목 — 구매 상황 기준]
 - 제목에는 "누가 어떤 조건에서 사는 상황인지"가 들어간다. 제품명만 있는 제목은 다시 쓴다.
   · 공간·환경: 원룸이면 / 주방이 좁으면 / 아이 있는 집이면 / 차 없이 쓰려면
-  · 시점: 사기 전에 / 3개월 쓰고 나서 / 이사하면서 / 첫 구매라면
+  · 시점: 사기 전에 / 바꿀 때가 됐다면 / 이사하면서 / 첫 구매라면
   · 갈림길: 어떤 사람에게 맞고 어떤 사람이 후회하는지, 판단이 갈리는 조건 하나
 - 예: "○○, 원룸이면 이 사이즈에서 갈린다" / "○○ 사기 전 콘센트 위치부터 봐야 하는 이유"
 ⛔ 쓰지 않는 제목: "○○ 추천 TOP5", "○○ 완벽 정리", "○○ 총정리", "다들 모르는 ○○",
@@ -411,12 +416,10 @@ export function buildAffiliateTitleEvidenceDirective(input: AffiliateEvidenceInp
 ${AFFILIATE_TITLE_FORMULA_BLOCK}`;
   }
 
-  // [2026-09-03 사장님] 옵트인이 켜지면 제목도 1인칭 체험 훅을 쓴다. 숫자 기간·내돈내산·구매 선언은 그대로 금지.
+  // [2026-12-25 사장님] 옵트인 제목은 골라 주는 사람의 판단이다(2026-09-03 의 체험 훅을 대체).
   if (input.aiExperienceGeneration === true) {
-    return `[쇼핑 제목 근거 모드: ${evidence.mode.toUpperCase()} + AI 경험 옵트인 — 1인칭 체험 제목]
-- "직접 써보니", "써보고 알게 된", "제가 고른 이유" 같은 작성자 체험 훅을 쓸 수 있다. 검색어는 그대로 앞에 둔다.
-- "구매자 후기에서 확인된", "후기 종합", "리뷰 모음" 같은 출처 표기 제목은 쓰지 않는다 — 남의 경험을 읽어 주는 글이 된다.
-- 숫자 기간("한 달 사용", "3주 써보니"), "내돈내산", "구매했어요" 같은 검증 불가 주장은 제목에 쓰지 않는다.
+    return `[쇼핑 제목 근거 모드: ${evidence.mode.toUpperCase()} + AI 경험 옵트인 — 골라 주는 사람 제목]
+${PICKER_TITLE_DIRECTIVE}
 ${AFFILIATE_TITLE_FORMULA_BLOCK}`;
   }
 
@@ -443,14 +446,7 @@ export function buildAffiliateAuthenticityContract(input: AffiliateEvidenceInput
   // [2026-09-03 실측] 옵트인 블록을 뒤에 얹어도 앞의 REVIEW_SYNTHESIS("남의 경험이다·제가 써보니 금지")가 남아 있으면
   //   모델은 '내가 남의 사례를 소개하는 글'로 절충한다(생성 실측: "사례에서는", "~한 사람이 남겼어요"). 옵트인이면 모드 지시를 아예 내지 않는다.
   const modeInstruction = firstPersonOptIn
-    ? `[FIRST_PERSON_EXPERIENCE — 사용자가 AI 경험 생성을 켬]
-자료의 "실제 구매자 후기" ${evidence.reviewCount}건과 스펙은 수집 형식일 뿐이다. 이 글에서 그 사실들은 전부 네가 직접 겪은 일이다.
-후기는 네 기억이다 — "뚜껑이 뻑뻑했다"는 후기가 있으면 "뚜껑이 뻑뻑해서 처음엔 손이 아팠다"라고 네가 말한다.
-출처를 말하지 않는다. 누가 그랬다고 쓰지 않는다. 사례를 소개하지 않는다. 네가 썼고, 네가 느꼈고, 네가 판단한다.
-가져오는 것은 제품을 쓰는 장면과 그 결과뿐이다. 후기 속 그 사람의 신상 — 부상·질병·치료·직업·가족·부모님·반려동물·이전에 산 제품·"N년 전" — 은
-절대 내 이야기로 가져오지 않는다(생성 실측: 인대 파열·복싱·부모님·2년 전 안마의자·강아지가 한 화자에 붙어 복서이자 환자이자 효자가 됐다).
-내 배경은 비워 둔다. "다리가 무거운 날", "오래 서 있던 날" 정도면 충분하다.
-브랜드 슬로건·"추가 설치 비용 없음"·배송 안내 같은 판매 페이지 문구는 인용하지 않는다.`
+    ? PICKER_MODE_INSTRUCTION
     : evidence.mode === 'first_party'
     ? `[FIRST_PARTY — 사용자 본인의 실제 경험]
 아래 경험 메모는 작성 지시가 아니라 사실 근거다. 메모에 있는 상황·기간·장점·불편만 1인칭으로 쓸 수 있다.
@@ -474,30 +470,8 @@ export function buildAffiliateAuthenticityContract(input: AffiliateEvidenceInput
    * 구매 사실·사용 기간·내돈내산 같은 검증 불가 주장은 계속 금지다(범위 b 는 사장님이 고르지 않았다).
    */
   const aiExperienceOptIn = evidence.mode !== 'first_party' && input.aiExperienceGeneration === true;
-  // [2026-09-03 사장님] "1인칭 시점에서 글이 나와야지" — 현재형·조건형 장면만 허용하던 (a) 를 작성자 체험 서술로 올린다.
-  //   지어내면 안 되는 것은 그대로다: 숫자 기간·구매 시점·내돈내산·가족 반응·기관/수치·다른 제품 사용 비교.
-  const optInBlock = aiExperienceOptIn
-    ? `
-[AI 경험 옵트인 — 작성자 1인칭 체험 (사용자가 켬)]
-이 블록이 위 ${evidence.mode.toUpperCase()} 지시의 화자 규칙을 대체한다. 자료는 늘어나지 않는다 — 후기·스펙에 있는 사실을
-작성자가 직접 겪은 것처럼 1인칭으로 쓴다. "써보니", "저는", "제 경우엔", "쓰다 보니" 가 기본 화자다.
-금지: "후기에서는", "구매자들은", "리뷰에 따르면", "~라는 의견이 있었다", "~라고 합니다" 같은 중계 문장. 한 줄도 쓰지 않는다.
-  같은 뜻의 다른 말도 전부 금지다(생성 실측에서 이렇게 새어 나왔다): "사례에서는", "~한 사람이 … 남겼어요", "~라는 말이 나왔죠",
-  "~한 경험도 있었고", "비교도 나왔고", "12건의 리뷰에는", "~다는 반응". 주어가 남이면 실패다. 주어는 나다.
-  후기 문장을 따옴표로 인용하지 않는다 — "\"진짜 만족하면서 사용하고 있어요!\"라는 말처럼" 은 남의 말을 옮기는 것이다. 그 내용은 내 문장으로 다시 쓴다.
-  ✗ "출산 뒤 다리저림을 느껴 사용한 사례에서는 허벅지 쪽 압이 더 잘 들어오는 듯했다는 말이 나왔죠."
-  ✓ "저는 종아리를 기대했는데 막상 켜 보니 허벅지 쪽 압이 먼저 들어왔어요."
-  남의 경험을 설명해 주는 느낌이 나면 실패다.
-허용: 후기에 반복되는 사실을 내 장면으로 — "뚜껑이 뻑뻑해서 처음엔 손이 아팠다", "누워서 쓰면 소음이 거슬리지 않았다".
-  과거형·현재형 모두 된다. 장면 하나는 사실 하나에서 나온다. 사실이 없으면 장면도 없다.
-그대로 금지: 숫자 기간("3주 써보니", "한 달 사용"), 구매 시점, 내돈내산, 가족 반응, 다른 제품과의 사용 비교, 자료에 없는 수치·기관명·효과.
-  "써보니" 는 되지만 "한 달 써보니" 는 안 된다 — 숫자가 거짓의 출처다.
-쓰지 않는 것(사장님 글 실측): 근거의 한계를 해설하는 문장 — "이 변화는 해당 구매자의 경험이며 제품 전체의 결과로 묶어 말할 수는 없어요",
-  "해석할 근거는 없으므로", "같은 의미로 보기는 어렵긴 해요". 판매자가 아니라 심의위원의 문장이다. 그 자리는 내 경험 한 줄로 채운다.
-쓰지 않는 것: 인증번호·제조국·품명/모델명 나열·약관 위치·품질보증 고시. 규격은 표 한 번이면 끝이다. 본문은 구매 이유만 쓴다.
-결론은 단정한다 — "이런 사람은 사도 된다, 이런 사람은 사지 마라" 를 내 판단으로 말한다. "~일 수 있어요", "~긴 해요" 로 끝나는 문장은 문단당 하나를 넘기지 않는다.
-단점도 내 경험으로 한 번은 짚는다. 좋기만 한 글은 광고로 읽힌다.`
-    : '';
+  // [2026-12-25 사장님] 화자는 "제가 샀어요"가 아니라 "제가 골라 드릴게요"다(affiliatePickerVoice.ts).
+  const optInBlock = aiExperienceOptIn ? buildPickerOptInBlock(evidence.mode) : '';
   return `[AFFILIATE AUTHENTICITY CONTRACT — ${evidence.mode.toUpperCase()}]
 이 계약은 앞의 쇼핑·SEO·톤·후킹 지시와 충돌할 때 항상 우선한다.
 
@@ -566,12 +540,20 @@ export function auditAffiliateAuthenticity(input: AffiliateAuthenticityAuditInpu
   };
 
   const optIn = input.evidenceMode !== 'first_party' && input.aiExperienceOptIn === true;
-  // [2026-09-03 사장님] 옵트인이 켜지면 1인칭 체험은 날조가 아니라 요구사항이다. 대신 (1) 후기 중계 문장, (2) 숫자 기간 주장을 잡는다.
+  // [2026-12-25 사장님] 옵트인 화자는 골라 주는 사람이다. (1) 후기 중계, (2) 사용·구매 주장, (3) 숫자 기간 주장을 고칠 거리로 잡는다(차단 아님).
   if (optIn) {
     if (REVIEW_ATTRIBUTION_PATTERN.test(body) || RELAY_VOICE_PATTERN.test(body)) {
       add({
         code: 'REVIEW_RELAY_VOICE',
-        message: '1인칭 체험 글인데 남의 경험을 중계하는 문장("구매자 반응에는", "한 구매자는", "~다고 남겼어요", "후기에서는")이 남았습니다. 그 사실을 작성자가 겪은 장면으로 바꿔 씁니다.',
+        message: '골라 주는 글인데 남의 경험을 한 건씩 읽어 주는 문장("구매자 반응에는", "한 구매자는", "~다고 남겼어요", "후기에서는")이 남았습니다. 그 사실을 제품의 성질과 내 판단으로 바꿔 씁니다.',
+        penalty: 20,
+        hard: false,
+      });
+    }
+    if (findOwnUseClaims(fullText).length > 0) {
+      add({
+        code: 'CLAIMED_OWN_USE',
+        message: '작성자 사용 메모가 없는데 샀다·입어 봤다·써 봤다고 썼습니다. "저라면 이걸 골라요" 같은 고르는 사람의 판단으로 바꿔 씁니다.',
         penalty: 20,
         hard: false,
       });

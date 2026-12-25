@@ -1,0 +1,97 @@
+/**
+ * When the one-page instruction is used, and how the generator's source becomes its input (2026-12-25).
+ *
+ * Used for homefeed and shopping reviews written by Claude Code, Codex or the Claude API — the engines that already run as a
+ * harmony session, because the packet they return is what keeps the outer rewriting passes from undoing the voice.
+ * Everything else (OpenAI / Gemini API, other modes, expert shopping analysis, top-post upgrade) keeps the long instruction.
+ * A mode and an engine are switched over only after a side-by-side run showed the new way is not behind the long instruction
+ * (COMPACT_DEFAULTS, MEASURED_PROVIDERS). Codex is still on the long one: its limit was used up when the runs were made.
+ * config.compactPromptMode true / false overrides both; env COMPACT_PROMPT=1 / 0 wins over everything.
+ */
+import { homefeedSearchBrief } from '../homefeedSearchBrief.js';
+import { shouldRequireFactTable } from '../publicInfoFactTable.js';
+import { userAuthoredPrompt } from '../../contentRequestSections.js';
+import { buildCompactPrompt, compactMaterial } from './buildCompactPrompt.js';
+import type { CompactMode } from './compactOutput.js';
+
+/** The part of ContentSource this module reads. Loose on purpose: contentGenerator.ts owns the real type. */
+export interface CompactSource {
+  readonly rawText?: string;
+  readonly title?: string;
+  readonly toneStyle?: string;
+  readonly customPrompt?: string;
+  readonly personalExperience?: string;
+  readonly articleType?: string;
+  readonly homefeedSeo?: boolean;
+  readonly paraphraseUpgradeBrief?: unknown;
+  readonly productInfo?: { readonly name?: string; readonly price?: unknown } | null;
+  readonly productSpec?: string;
+  readonly productReviews?: readonly string[];
+  readonly contentPolicyPrompt?: string;
+}
+
+const MIN_MATERIAL_CHARS = 200;
+
+export const COMPACT_DEFAULTS: Readonly<Record<CompactMode, boolean>> = { homefeed: true, affiliate: true };
+
+/** Engines whose articles were judged side by side with names hidden (2026-12-25, 13 topics). Add Codex after its own run. */
+const MEASURED_PROVIDERS: ReadonlySet<string> = new Set(['agent-claude', 'claude']);
+
+export function compactPromptEnabled(mode: CompactMode, provider: string, config: { readonly compactPromptMode?: unknown } | null | undefined, env: NodeJS.ProcessEnv = process.env): boolean {
+  const value = String(env.COMPACT_PROMPT ?? '').trim().toLowerCase();
+  if (value === '0' || value === 'false' || value === 'off') return false;
+  if (value === '1' || value === 'true' || value === 'on') return true;
+  return typeof config?.compactPromptMode === 'boolean' ? config.compactPromptMode : COMPACT_DEFAULTS[mode] && MEASURED_PROVIDERS.has(provider);
+}
+
+export function resolveCompactMode(args: {
+  readonly harmony: unknown;
+  readonly provider: string;
+  readonly mode: string;
+  readonly source: CompactSource;
+  readonly config?: { readonly compactPromptMode?: unknown } | null;
+  readonly env?: NodeJS.ProcessEnv;
+}): CompactMode | null {
+  const { mode, source } = args;
+  const target: CompactMode | null = mode === 'homefeed' ? 'homefeed'
+    : mode === 'affiliate' && (source.articleType || 'shopping_review') === 'shopping_review' ? 'affiliate' : null;
+  if (!target || !args.harmony || !compactPromptEnabled(target, args.provider, args.config, args.env)) return null;
+  // Without material there is nothing to choose facts from; the long instruction has its own guard for that case.
+  if (String(source.rawText || '').trim().length < MIN_MATERIAL_CHARS || source.paraphraseUpgradeBrief) return null;
+  return target;
+}
+
+const productOf = (source: CompactSource, mode: CompactMode, price?: string) => (mode === 'affiliate'
+  ? { name: source.productInfo?.name || source.title, price, spec: source.productSpec, reviews: source.productReviews } : undefined);
+
+/** What the desk edit checks the finished article against: the same material, the writer's memo and the person's own request. */
+export function deskContextFromSource(source: CompactSource, mode: CompactMode, price?: string): { readonly material: string; readonly memo: string; readonly request: string } {
+  return {
+    material: compactMaterial({ rawText: String(source.rawText || ''), product: productOf(source, mode, price) }),
+    memo: String(source.personalExperience ?? '').trim().slice(0, 4000),
+    request: userAuthoredPrompt(String(source.customPrompt ?? '').trim()).slice(0, 2000),
+  };
+}
+
+export function buildCompactPromptFromSource(source: CompactSource, mode: CompactMode, extra: {
+  readonly keyword?: string;
+  readonly confirmedTitle?: string;
+  readonly price?: string;
+  readonly retryInstruction?: string;
+}): string {
+  return buildCompactPrompt({
+    mode,
+    rawText: String(source.rawText || ''),
+    keyword: extra.keyword,
+    originalTitle: source.title === extra.keyword ? '' : source.title,
+    confirmedTitle: extra.confirmedTitle,
+    customPrompt: source.customPrompt,
+    memo: source.personalExperience,
+    toneStyle: source.toneStyle,
+    product: productOf(source, mode, extra.price),
+    policyPrompt: source.contentPolicyPrompt,
+    searchBrief: homefeedSearchBrief(mode, source.homefeedSeo),
+    publicInfo: shouldRequireFactTable({ ...source } as never),
+    extraInstruction: extra.retryInstruction,
+  });
+}

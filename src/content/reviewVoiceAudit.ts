@@ -186,7 +186,7 @@ export function buildReviewVoiceDirective(audit: ReviewVoiceAudit): string {
     audit.verbatimRuns.slice(0, 6).forEach((r) => lines.push(quote(r.text)));
   }
   if (audit.claimSentences.length > 0) {
-    lines.push('- 아래 문장의 사용 횟수·기간 수치, 구매 사실, 가족 사용·반응은 후기 작성자의 것이지 필자의 것이 아니다. 수치·횟수·구매·가족을 빼고 필자의 관찰(정도·느낌·조건)로 바꿀 것:');
+    lines.push('- 아래 문장의 사용 횟수·기간 수치, 구매 사실, 가족 사용·반응은 후기 작성자의 것이지 필자의 것이 아니다. 수치·횟수·구매·가족을 빼고 제품의 성질이나 고르는 기준으로 바꿀 것(필자가 써 봤다는 말로 바꾸지 말 것):');
     audit.claimSentences.slice(0, 6).forEach((s) => lines.push(quote(s)));
   }
   return lines.join('\n');

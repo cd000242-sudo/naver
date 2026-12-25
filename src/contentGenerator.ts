@@ -73,6 +73,8 @@ import { computeHomefeedTitleGateIssues, judgeTitleReplacement } from './content
 import { HARMONY_NO_PACKET_LOG, createHarmonyRepairGate, harmonyPreservesTitlePromise, llmTitlePatchSkipLog, shouldRunLlmTitlePatch } from './content/agentRepairPolicy.js';
 import { shouldRestoreKeptDraft } from './content/regenerationRestorePolicy.js';
 import type { AgentHarmonyContext } from './agentCli/agentHarmonyEnvelope.js';
+import { buildCompactPromptFromSource, deskContextFromSource, resolveCompactMode } from './content/compactPrompt/compactSelect.js';
+import { finishDraftOnce } from './content/compactPrompt/compactUnfinished.js';
 import { createHarmonySwapGuard, handleAgentHarmonyResponse, readAgentHarmony, recallAgentHarmony, resolveAgentHarmonyRequest, restoreAgentHarmony } from './content/agentHarmony/harmonyRuntime.js';
 import { isReviewAvailable, isReviewGuardEnabled, buildReviewGuardBlock } from './content/reviewGuard.js';
 import { isGeneralContentGuardEnabled, hasGroundingSource, buildGeneralContentGuardBlock } from './content/generalContentGuard.js';
@@ -6781,7 +6783,17 @@ async function generateStructuredContentInternal(
   //   본문을 써서 제목 따로 본문 따로가 됐다("한 번 입은 옷" 실사고).
   const confirmedTitleForBody = resolveKeywordAsTitleValue(source)
     || normalizeManualTitleOverride((source as any).manualTitleOverride);
+  // [2026-12-25 owner] One-page instruction for homefeed / shopping articles (compactPrompt/compactSelect). It picks its own
+  //   facts from the material, so the separate blueprint call is skipped as well.
+  const compactMode = resolveCompactMode({
+    harmony: resolveAgentHarmonyRequest({ flag: source.agentHarmony, provider: String(provider), isV3Prompt, mode: blueprintMode }),
+    provider: String(provider),
+    mode: blueprintMode,
+    source,
+    config,
+  });
   const blueprintEligible = !isV3Prompt
+    && !compactMode
     && process.env.CONTENT_BLUEPRINT !== '0'
     && ['seo', 'homefeed', 'custom', 'mate', 'business'].includes(blueprintMode)
     && String((source as any).rawText || '').length >= 200;
@@ -7032,9 +7044,21 @@ async function generateStructuredContentInternal(
             source,
             minChars,
           }))
-        : buildModeBasedPrompt(source, mode, metrics, adjustedMinChars);
+        : compactMode
+          ? buildCompactPromptFromSource(source, compactMode, {
+              keyword: getPrimaryKeywordFromSource(source) || '',
+              confirmedTitle: confirmedTitleForBody || '',
+              price: formatPrice(source.productPrice) ?? formatPrice(source.productInfo?.price) ?? undefined,
+              // The first attempt's extra instruction is category wording for the long prompt; a retry's says what went wrong.
+              retryInstruction: attempt > 0 ? extraInstruction : '',
+            })
+          : buildModeBasedPrompt(source, mode, metrics, adjustedMinChars);
+      if (compactMode) {
+        console.log(`[PromptBuilder] 📄 한 장짜리 지시문 사용 — ${compactMode}, 전체 ${systemPrompt.length}자(자료 ${String(source.rawText || '').length}자)`);
+        withActiveRun((run) => run.updateMeta({ extra: { ...(run.meta.extra || {}), compactPrompt: compactMode } }));
+      }
 
-      if (!isV3Prompt) {
+      if (!isV3Prompt && !compactMode) {
         systemPrompt += `\n\n${costPolicy.qualityDirective}`;
 
         if (extraInstruction.trim()) {
@@ -7109,7 +7133,7 @@ async function generateStructuredContentInternal(
         }
       }
 
-      if (!isV3Prompt) {
+      if (!isV3Prompt && !compactMode) {
         const voiceCheck = homefeedVoiceCheck(source, mode);
         if (voiceCheck) systemPrompt += `\n\n${voiceCheck}`;
       }
@@ -7149,7 +7173,7 @@ async function generateStructuredContentInternal(
 
       // ✅ 3. AI 엔진 호출 (프롬프트/온도 반영)
       // Keep the unwrapped source for evidence verification. The API gets the same instructions as the CLI.
-      const bodyPrompt = provider === 'claude' && !isV3Prompt
+      const bodyPrompt = provider === 'claude' && !isV3Prompt && !compactMode
         ? (await import('./agentCli/agentHarmonyEnvelope.js')).selectAgentTaskPrompt(systemPrompt, { mode, harmony: agentHarmonyRequest })
         : systemPrompt;
       let rawResponse = '';
@@ -7196,7 +7220,8 @@ async function generateStructuredContentInternal(
           rawResponse = await withAbortRace(callAgent(provider, systemPrompt, {
             signal,
             mode,
-            agenticEnvelope: !isV3Prompt,
+            // The one-page instruction already carries the packet contract: no envelope around it.
+            agenticEnvelope: !isV3Prompt && !compactMode,
             schema: isV3Prompt ? CONTENT_QUALITY_V3_OUTPUT_SCHEMA : undefined,
             agentProductPolicyContext: options.agentProductPolicyContext,
             // [2026-11-04 Release C1] Flag OFF: no `harmony` key at all — the options object is exactly what it was.
@@ -7321,7 +7346,14 @@ async function generateStructuredContentInternal(
       // ⚠️ JSON 파싱 시도 (safeParseJson이 이미 JSON5와 여러 재시도 로직 포함)
       let parsed: StructuredContent;
       try {
-        parsed = safeParseJson<StructuredContent>(raw);
+        // [2026-12-25] A draft that stops after one section parses fine — ask the same engine once more before anything else runs.
+        parsed = compactMode
+          ? await finishDraftOnce(
+            () => safeParseJson<StructuredContent>(raw),
+            async () => safeParseJson<StructuredContent>(await callSelectedProviderForQualityRepair(bodyPrompt, adjustedMinChars)),
+            signal,
+          )
+          : safeParseJson<StructuredContent>(raw);
         console.log(`[ContentGenerator] 시도 ${attempt + 1}/${MAX_ATTEMPTS + 1}: JSON 파싱 성공`);
         // [2026-11-04 Release C1] Harmony session: strip harmonyPacket/complementReport from the article FIRST (they must never
         //   reach bodyPlain or the publish payload), then verify against the real material, attach `_agentHarmony`, log, write
@@ -9699,9 +9731,29 @@ async function generateStructuredContentWithRun(
     });
     // [2026-11-16 사장님 요청] Claude Code와 별도 검수에 동의한 Claude API 글을 점검한다.
     //   실패·시간 초과·안전 검사 탈락이면 점검 전 글 그대로 발행까지 간다. BLN_SEO_SKILL_REVIEW=0 이면 건너뛴다.
+    // [2026-12-25 owner] Articles from the one-page instruction go past the desk once: same engine, material next to the draft.
+    //   The Claude API route bills per call, so there it follows the same consent as the review below.
+    const deskMode = (run.meta.extra as { compactPrompt?: 'homefeed' | 'affiliate' } | undefined)?.compactPrompt;
+    let reviewed = looped.content;
+    if (deskMode && (selectedProvider !== 'claude' || loopConfig?.claudeApiReviewConsent === true)) {
+      const { runDeskEdit, DESK_EDIT_TIMEOUT_MS } = await import('./content/deskEdit/deskEdit.js');
+      const now = new Date();
+      const desk = await runDeskEdit({
+        content: reviewed,
+        mode: deskMode,
+        ...deskContextFromSource(source, deskMode, formatPrice(source.productPrice) ?? formatPrice(source.productInfo?.price) ?? undefined),
+        today: `${now.getFullYear()}년 ${now.getMonth() + 1}월 ${now.getDate()}일`,
+        titleLocked: Boolean(resolveKeywordAsTitleValue(source) || normalizeManualTitleOverride((source as any).manualTitleOverride)),
+        resolveCall: async () => {
+          const route = await resolveSideTaskRoute(source, 'desk-edit', 'quality');
+          return route ? (prompt: string) => route.callModel(prompt, { timeoutMs: DESK_EDIT_TIMEOUT_MS }) : null;
+        },
+      });
+      reviewed = desk.content;
+    }
     const { runSeoSkillReview, SEO_REVIEW_TIMEOUT_MS } = await import('./content/seoSkill/seoSkillReview.js');
     const seoReview = await runSeoSkillReview({
-      content: looped.content,
+      content: reviewed,
       mode: String(source.contentMode || 'seo'),
       provider: selectedProvider,
       claudeApiReviewConsent: loopConfig?.claudeApiReviewConsent === true,
