@@ -295,7 +295,8 @@ describe('Content Quality V3 evidence attestation', () => {
         //   homefeed-90-quality · fashion · health · life 프롬프트 + promptLoader · contentJsonPromptFormat 으로 재계산
         // [2026-12-11] Nano Banana 3 모델 등록 (modelRegistry 한 파일 변경 확인).
         // 시청 경험 근거를 명시한 두 프롬프트 변경을 검토한 뒤 측정한 기준값.
-        'b0a3c5f8e7eca8eafbae341fd4ca878d8eada467eb21dacc32d16ac8638a447a',
+        // [2026-12-25] 쇼핑 화자 "제가 골라 드릴게요" 배선(promptLoader)으로 재계산
+        'aefecd77db9d623d72dd369236d0342f13740c3a287cc8e9ef996ef1347627a9',
       candidateRuntimeSha256: CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256,
     });
 

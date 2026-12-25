@@ -85,5 +85,13 @@
 //   그리고 AI 자동 수집 보강(a775e766b)에서 바뀐 수집 모듈
 //   내용: 20자 이하 줄 삭제 중단, 짧은 말투 줄의 줄바꿈 보존, 무작위 유의어 치환 제거,
 //   문장 중간 삭제 규칙 제거. 품질 게이트를 새로 켜는 변경은 아니다.
+// [2026-12-25] 홈판·쇼핑 글을 한 장짜리 지시문으로 쓰게 바꿔 재계산했다(사장님 승인 "승인").
+//   신규 해시 대상: src/content/compactPrompt/*, src/content/deskEdit/*, src/content/affiliatePickerVoice.ts,
+//   src/crawler/textResearch/*
+//   바뀐 해시 대상: src/contentGenerator.ts, src/promptLoader.ts, src/sourceAssembler.ts, src/jsonParser.ts,
+//   src/jsonBracketCloser.ts, src/content/affiliate*.ts, 제목·소제목 정리 모듈, src/runtime/agentModelPolicy.ts,
+//   src/agentCli/agentModelDefaults.ts
+//   내용: 클로드 엔진만 새 지시문을 쓰고 다른 엔진은 종전 그대로다. 사실 확인·법적 안전 규칙은 남아 있다.
+//   품질 게이트를 새로 켜는 변경은 아니다.
 export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256 =
-  '507f90e99297636c0192f7a6e412fea411e8775038552204b356295a0038f56c' as const;
+  'af62fb1db0522b0b5c97cc8a1b156bddf9ed150e2c6315cf4b25e23390d370cb' as const;
