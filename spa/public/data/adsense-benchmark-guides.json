@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T11:40:35.705Z",
+  "generatedAt": "2026-12-25T11:57:34.594Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -2753,73 +2753,6 @@
           "views": 184,
           "answers": 3,
           "askedAt": "2026.01.24"
-        }
-      ]
-    },
-    {
-      "id": "82162933e87a34b7",
-      "urls": [
-        "https://econsis.kr/top-korean-dividend-stocks/"
-      ],
-      "guide": {
-        "direction": "'배당 함정'을 걱정하는 검색자는 순위만으로는 지금 사도 이번 배당을 받는지, 일회성 이익으로 높아진 수익률인지 가릴 수 없습니다. 고수 제목의 'TOP 20·이익성장'에 종목별 배당기준일과 선별 수치를 붙여, 12월 말 매수와 내년 기준일 종목을 갈라 주면 차별화됩니다. 독자는 기준일 확인 → 함정 조건표 → 세후 배당금 계산 순서로 살 종목을 거릅니다.",
-        "searchTargets": [
-          "국내 배당주 순위 20",
-          "국내 배당주 추천",
-          "국내 배당주 세금",
-          "국내 배당주 etf 추천"
-        ],
-        "mustInclude": [
-          "TOP 20 표: 배당수익률·배당성향·이익 증감·배당기준일 (확인 필요: DART·KRX)",
-          "12월 31일 기준일 종목의 마지막 매수일, 12월 28일 여부 (확인 필요: KRX)",
-          "배당 함정 체크표: 일회성 이익, 주가 급락에 따른 수익률 착시, 배당 삭감 이력",
-          "투자금 입력별 세전·세후 배당금 계산 예시와 원천징수세율 (확인 필요: 국세청)",
-          "고배당기업 배당소득 분리과세 요건·세율과 ETF 적용 여부 (확인 필요: 국세청·기재부)"
-        ],
-        "mustAvoid": [
-          "작년 결산 배당수익률을 올해 확정 배당처럼 표시하기",
-          "모든 종목이 12월 말 보유만으로 결산배당을 받는다고 쓰기(기준일을 내년으로 옮긴 회사가 있음)",
-          "배당락에 따른 주가 하락을 빼고 '며칠 보유로 배당 수익'처럼 안내하기"
-        ],
-        "checkBefore": [
-          "종목별 결산·분기 배당기준일과 배당 결정 공시: DART, KRX KIND",
-          "2026년 연말 폐장일·배당락일·결제일: 한국거래소 공지"
-        ],
-        "solves": [
-          "배당만 보고 샀다가 원금이 깎일까 걱정 → 일회성 이익·배당성향·이익 추세 체크표",
-          "배당주 ETF를 어떻게 고를지 모름 → 구성종목·분배주기·총보수·분배 이력 비교표",
-          "국내 배당주 세금이 궁금함 → 원천징수·종합과세·분리과세를 나눈 세후 계산"
-        ],
-        "actionTitles": [
-          "국내 배당주 순위 TOP 20, 사기 전 배당기준일과 함정 확인하는 법",
-          "국내 배당주 추천 전 체크, 일회성 고배당 거르고 이익성장 비교하기",
-          "국내 배당주 세금 계산, 2026년 12월 TOP 20 세후 배당 확인"
-        ]
-      },
-      "at": "2026-12-23T11:20:26.057Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "배당주ETF, 어떻게 고르고 투자해야 할까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40603&docId=484716667&answerNo=17&qb=6rWt64K0IOuwsOuLueyjvCB0b3Ag67Cw64u5IO2VqOyglQ==",
-          "views": 2106,
-          "answers": 33,
-          "askedAt": "2025.10.17"
-        },
-        {
-          "title": "미국지수추종 ETF 질문입니다.",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=411326190&answerNo=3&qb=6rWt64K0IOuwsOuLueyjvCB0b3Ag67Cw64u5IO2VqOyglQ==",
-          "views": 1547,
-          "answers": 5,
-          "askedAt": "2022.02.05"
-        },
-        {
-          "title": "국내와 미국에서 유망한 주도 테마 한번 봐주....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=490142193&answerNo=3&qb=6rWt64K0IOuwsOuLueyjvCB0b3Ag67Cw64u5IO2VqOyglQ==",
-          "views": 621,
-          "answers": 6,
-          "askedAt": "2025.11.13"
         }
       ]
     },
@@ -6050,70 +5983,6 @@
           "views": 351,
           "answers": 4,
           "askedAt": "2026.10.08"
-        }
-      ]
-    },
-    {
-      "id": "558ef7748274b894",
-      "urls": [
-        "https://youngwoo.kr/childcare-allowance-freelancer-2027/",
-        "https://truelight0413.tistory.com/entry/%EA%B0%80%EC%A1%B1%EC%9A%94%EC%96%91-%EC%9B%94-160%EC%8B%9C%EA%B0%84-%EA%B8%B0%EC%A4%80%EF%BD%9C%EC%A7%81%EC%9E%A5%EC%9D%B8%C2%B7%ED%94%84%EB%A6%AC%EB%9E%9C%EC%84%9C%C2%B7%EC%9E%90%EC%98%81%EC%97%85%EC%9E%90-%EA%B0%80%EB%8A%A5-%EC%97%AC%EB%B6%80-%EC%B4%9D%EC%A0%95%EB%A6%AC"
-      ],
-      "guide": {
-        "direction": "검색자는 1인 자영업자·프리랜서가 육아휴직 급여는 못 받는다는데 새 '육아수당'은 대상인지, 기존 출산급여와 같은 것인지에서 막힌다. 고수 제목의 150만 원·240만 원 숫자만으로는 지급 단위와 소득 산정법이 안 풀리므로 이를 공고 기준으로 풀어 준다. 대상 판정표, 소득 계산 예시, 제도 비교표, 시행 전 증빙 체크리스트로 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "150만 원이 월액인지 총액인지, 지급 기간·횟수 (확인 필요: 고용노동부 발표)",
-          "240만 원이 월소득인지, 이하·미만인지, 산정 기간 (확인 필요: 시행령·공고)",
-          "2027년 6월 시행 기준 대상 자녀의 출생일·경과조치 (확인 필요: 법령·부칙)",
-          "출산급여·육아휴직 급여·부모급여·새 육아수당의 대상·중복 비교표",
-          "소득활동 증빙 체크리스트: 3.3% 원천징수 내역, 사업자등록, 소득금액증명"
-        ],
-        "mustAvoid": [
-          "고용보험 미가입자 출산급여와 새 육아수당을 같은 150만 원 제도로 혼동하기",
-          "시행 전인데 지금 신청할 수 있는 것처럼 신청 버튼·접수처를 안내하기",
-          "가족요양 월 160시간 기준을 육아수당 근로시간 조건처럼 섞기"
-        ],
-        "checkBefore": [
-          "제도의 확정 여부(발표·국회 통과·예산)와 2027년 6월 시행일: 고용노동부 보도자료, 국가법령정보센터",
-          "150만 원·240만 원의 정확한 정의와 중복 수급 제한: 정부 발표 원문",
-          "현행 출산급여의 금액·소득활동 요건·신청 기한: 고용24, 고용노동부 안내"
-        ],
-        "solves": [
-          "1인 자영업자도 출산급여를 신청할 수 있나 → 현행 요건과 소득 증빙 서류 체크리스트",
-          "프리랜서는 육아휴직 급여를 받나 → 고용보험 가입 형태별 가능 여부 판정표",
-          "'내년 6월 육아수당'은 무엇인가 → 현행 제도와 나눠 확정·미정 항목 정리"
-        ],
-        "actionTitles": [
-          "육아수당 150만 원 조건 확인, 1인 자영업자·프리랜서 대상 점검",
-          "프리랜서 육아수당 받는 법, 2027년 6월 전 소득 기준 확인",
-          "자영업자 출산급여와 육아수당 150만 원 비교, 내 대상 확인하기"
-        ]
-      },
-      "at": "2026-12-24T11:23:10.273Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "1인 자영업자 출산급여 신청 가능한가요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60805&docId=487176276&answerNo=4&qb=7Jyh7JWE7IiY64u5IOyekOyYgeyXheyekCDtlITrpqzrnpzshJwg7IaM65Od",
-          "views": 800,
-          "answers": 6,
-          "askedAt": "2025.07.19"
-        },
-        {
-          "title": "개인사업자,프리랜서 출산급여 또는 육아휴....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6080401&docId=477304311&answerNo=1&qb=7Jyh7JWE7IiY64u5IOyekOyYgeyXheyekCDtlITrpqzrnpzshJwg7IaM65Od",
-          "views": 493,
-          "answers": 3,
-          "askedAt": "2024.10.31"
-        },
-        {
-          "title": "육아휴직 1년 6개월 급여, 자영업자나 프리랜....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60804&docId=490170295&answerNo=2&qb=7Jyh7JWE7IiY64u5IOyekOyYgeyXheyekCDtlITrpqzrnpzshJwg7IaM65Od",
-          "views": 153,
-          "answers": 3,
-          "askedAt": "2025.11.14"
         }
       ]
     },
@@ -10089,42 +9958,6 @@
       ]
     },
     {
-      "id": "f600944744a87cd6",
-      "urls": [
-        "https://youngwoo.kr/youth-opportunity-fund-eligibility/"
-      ],
-      "guide": {
-        "direction": "검색자는 2027년 신설이라는 청년기회자금에 자신이 해당하는지, 특히 재학 중이거나 햇살론유스를 이미 쓰고 있어도 되는지에서 막힌다. 고수 제목은 두 질문을 던지는 데 그치므로, 확정·미정·공고 대기 항목을 나누고 햇살론유스와 나란히 비교해야 앞선다. 독자가 재학 여부·소득·기존 대출을 따라가며 '가능·불가·확인 대기'를 판정하는 조건표로 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "햇살론유스 이용 중·상환 완료·연체 이력별 중복 이용 여부 (확인 필요: 서민금융진흥원)",
-          "청년기회자금과 햇살론유스의 대상·한도·금리·신청처 비교표 (확인 필요: 서민금융진흥원)",
-          "2027년 출시 시점, 신청 창구, 공고 전 준비서류 (확인 필요: 금융위원회 보도자료)"
-        ],
-        "mustAvoid": [
-          "예산안·계획 단계의 한도와 금리를 확정 조건처럼 단정하는 것",
-          "햇살론유스의 현행 요건을 청년기회자금 요건인 것처럼 옮겨 쓰는 것"
-        ],
-        "checkBefore": [
-          "2027년 확정 예산 반영 여부와 사업 규모: 기획·예산 당국의 확정 예산 자료, 금융위원회 보도자료",
-          "정식 명칭, 대상, 한도, 출시일: 금융위원회 2027년 발표 자료와 서민금융진흥원 공지",
-          "재학생 포함 여부와 햇살론유스 중복 규정: 서민금융진흥원 상품 안내 또는 고객센터(1397, 번호 확인 필요)"
-        ],
-        "solves": [
-          "재학생이라 안 될까 걱정 → 재학·휴학·졸업예정 상태별 판정표와 미정 항목 표시",
-          "햇살론유스를 이미 이용 중 → 중복 가능 여부의 확인 경로와 두 상품 비교표"
-        ],
-        "actionTitles": [
-          "청년기회자금 조건·한도 확인, 재학생도 신청할 수 있는지 따져보기",
-          "햇살론유스 이용자의 청년기회자금 신청, 중복 가능 여부 확인법",
-          "2027년 청년기회자금 자격 확인, 햇살론유스와 조건 비교"
-        ]
-      },
-      "at": "2026-12-24T11:23:10.273Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude"
-    },
-    {
       "id": "0a8dee3ade9a12e9",
       "urls": [
         "https://lifepage1111.com/entry/%EB%8B%B4%EC%84%9D%EC%A6%9D-%EB%B3%B5%ED%86%B5%EA%B3%BC-%EB%B0%9C%EC%97%B4-%ED%95%A8%EA%BB%98-%EB%82%98%ED%83%80%EB%82%A0-%EB%95%8C-%EC%A7%84%EB%A3%8C%EA%B0%80-%ED%95%84%EC%9A%94%ED%95%9C-%EC%9D%B4%EC%9C%A0"
@@ -12427,68 +12260,6 @@
           "views": 352,
           "answers": 9,
           "askedAt": "2026.12.08"
-        }
-      ]
-    },
-    {
-      "id": "f24b49ed61f41d41",
-      "urls": [
-        "https://onblanc.com/bok-rate-hike-seoul-home-price-10-percent-check/"
-      ],
-      "guide": {
-        "direction": "지식인에서는 2억대 아파트를 지금 살지 전세로 기다릴지, 금리가 오르면 집값이 정말 내리는지에서 막혀 있다. 고수 제목의 '10.2% 하락 효과'는 실제로 1년 뒤 그만큼 떨어진다는 전망인지, 다른 조건이 같을 때의 추정치인지를 풀지 않았다. 수치의 전제를 해설하고, 대출액별 이자 증가 계산표와 매수·대기 판단 조건표로 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "올해 0.75%p 인상 일자별 경로와 현재 기준금리(확인 필요: 한국은행 금리 추이)",
-          "0.75%p가 대출금리에 다 반영될 때 연 이자 증가: 1억 75만·3억 225만 원(원금 고정 단순계산)",
-          "실제 서울 집값 흐름과 추정 효과의 차이 비교(확인 필요: 한국부동산원 주간·월간 통계)",
-          "매수·대기 조건표: 변동·고정금리, 월 상환 여력, 실거주 기간, 전세 만기"
-        ],
-        "mustAvoid": [
-          "'서울 집값 1년 뒤 10.2% 폭락 확정'처럼 분석 효과를 가격 전망으로 바꿔 쓰기",
-          "기준금리 인상폭을 내 주담대 금리 인상폭과 같다고 단정하기",
-          "서울 전체 추정치를 2억대 아파트나 특정 구·단지에 그대로 적용하기"
-        ],
-        "checkBefore": [
-          "10.2%의 산출 방식과 전제, 보고서명·발표일 — 한국은행 홈페이지 원문",
-          "현재 기준금리(지식인 답변의 3.25%는 그대로 믿지 말 것)와 올해 인상 내역 — 한국은행",
-          "최근 서울 매매가격지수 흐름 — 한국부동산원 부동산통계정보"
-        ],
-        "solves": [
-          "금리 오르면 집값이 정말 내리나 → 10.2%의 전제와 실제 통계를 나눠 설명",
-          "2억대 아파트를 살까 전세로 기다릴까 → 상환 여력·거주 기간 조건표",
-          "이자 부담이 타격일까 걱정 → 대출액별 0.75%p 추가 이자 계산표"
-        ],
-        "actionTitles": [
-          "금리 0.75%p 인상, 내 대출 이자 계산하고 집값 영향 확인",
-          "서울 집값 10.2% 하락 효과 뜻 확인, 진짜 그만큼 내릴까",
-          "한은 금리·집값 분석 확인, 지금 매수 전 따져볼 조건 비교"
-        ]
-      },
-      "at": "2026-12-24T11:23:10.273Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "서울에서 2억대 아파트 매매 문의요....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40201&docId=119980331&answerNo=1&qb=7ZWc7J2AIOyYrOumrOuptCDshJzsmrgg7KeR6rCSIO2VmOudvQ==",
-          "views": 11047,
-          "answers": 1,
-          "askedAt": "2010.11.13"
-        },
-        {
-          "title": "부동산 집값 왜이리 올랐는지 궁금해요",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40201&docId=405519683&answerNo=5&qb=7ZWc7J2AIOyYrOumrOuptCDshJzsmrgg7KeR6rCSIO2VmOudvQ==",
-          "views": 686,
-          "answers": 5,
-          "askedAt": "2021.11.24"
-        },
-        {
-          "title": "물가가높아지고 한국돈의 가치가 낮아지고 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=408&docId=490368122&answerNo=1&qb=7ZWc7J2AIOyYrOumrOuptCDshJzsmrgg7KeR6rCSIO2VmOudvQ==",
-          "views": 440,
-          "answers": 3,
-          "askedAt": "2025.11.24"
         }
       ]
     },
@@ -39042,72 +38813,6 @@
       ]
     },
     {
-      "id": "213528ff6a3a475f",
-      "urls": [
-        "https://avatar72.tistory.com/entry/SK%EC%97%90%EC%BD%94%ED%94%8C%EB%9E%9C%ED%8A%B8-%EC%83%81%EC%9E%A5-%EC%B2%A0%ED%9A%8C-%EB%82%B4-%EC%A3%BC%EC%8B%9D-1%EC%A3%BC-88000%EC%9B%90-%EC%96%B8%EC%A0%9C-%EB%B0%9B%EC%9D%84%EA%B9%8C",
-        "https://tstrnys.tistory.com/257",
-        "https://avatar72.tistory.com/entry/%EB%A7%88%EB%8D%94%EC%8A%A4%EC%A0%9C%EC%95%BD-%EC%83%81%EC%9E%A5-%EC%B2%A0%ED%9A%8C-%EA%B3%B5%EC%8B%9C-12%EC%9B%94-%EC%B2%AD%EC%95%BD-%EC%B7%A8%EC%86%8C-%EC%82%AC%EC%9C%A0%EC%99%80-%ED%96%A5%ED%9B%84-%EC%9D%BC%EC%A0%95%EC%9D%80"
-      ],
-      "guide": {
-        "direction": "검색자는 상장이 어떻게 되는지, 보유한 비상장 주식을 어디서 팔거나 옮기는지에서 막혀 있다. 고수 제목의 '88,000원 언제'보다 먼저 '누가 받는가'를 가려야 한다. 보통주·다른 종류주, K-OTC·플랫폼 매수자별 대상 여부표와 지급 일정, 대상이 아닐 때의 매도·세금 확인 순서로 끝낸다.",
-        "searchTargets": [
-          "sk에코플랜트 상장일"
-        ],
-        "mustInclude": [
-          "88,000원의 성격과 대상 주식 종류·대상 주주 (확인 필요: DART 공시·회사 공지)",
-          "상장 철회 결정일, 기준일, 신청 기한, 지급일 일정표 (확인 필요: DART)",
-          "내가 대상인지 가르는 표: 주식 종류·취득 경로·보유 시점별 (확인 필요: 공시 원문)",
-          "K-OTC와 비상장 플랫폼의 거래 가능 여부·가격과 88,000원 비교 (확인 필요: K-OTC)",
-          "비상장주식 매도 시 양도세·거래세와 증권사 간 대체 절차 (확인 필요: 국세청·증권사)"
-        ],
-        "mustAvoid": [
-          "모든 SK에코플랜트 주주가 1주 88,000원을 받는 것처럼 쓰기",
-          "지주사 SK 주식 보유자와 SK에코플랜트 비상장주식 보유자를 섞어 설명하기",
-          "재상장 시점이나 비상장 거래가의 향방을 추측해 매수·보유를 권하기"
-        ],
-        "checkBefore": [
-          "상장 철회가 사실인지, 88,000원이 누구에게 어떤 방식으로 지급되는지: DART의 SK에코플랜트 공시",
-          "현재 K-OTC 거래 여부와 가격: 금융투자협회 K-OTC 시장 공식 사이트"
-        ],
-        "solves": [
-          "상장일을 기다리며 검색 → 상장 철회 여부와 현재 확정된 일정·미정 사항을 구분해 표로 제시",
-          "비상장주식을 어디서 거래하는지 모름 → K-OTC·비상장 플랫폼 경로와 확인 순서 정리",
-          "키움 비상장주식을 나무증권으로 옮기고 싶음 → 대체출고 전 확인할 조건과 절차 안내"
-        ],
-        "actionTitles": [
-          "SK에코플랜트 상장 철회, 88,000원 받는 대상인지 확인하기",
-          "SK에코플랜트 상장일 대신 볼 것, 88,000원 지급 일정 조회법",
-          "SK에코플랜트 상장일 기다린 주주, 비상장 매도·세금 확인하는 법"
-        ]
-      },
-      "at": "2026-12-24T19:41:44.163Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "sk 에코플랜트 관련 질문입니다",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=450771039&answerNo=1&qb=c2vsl5DsvZTtlIzrnpztirjsg4HsnqU=",
-          "views": 8666,
-          "answers": 2,
-          "askedAt": "2023.07.23"
-        },
-        {
-          "title": "sk에코플랜트 주식거래",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=396621054&answerNo=4&qb=c2vsl5DsvZTtlIzrnpztirjsg4HsnqU=",
-          "views": 8414,
-          "answers": 4,
-          "askedAt": "2021.08.09"
-        },
-        {
-          "title": "sk에코플랜트 상장 K-OTC",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=454629768&answerNo=1&qb=c2vsl5DsvZTtlIzrnpztirjsg4HsnqU=",
-          "views": 4380,
-          "answers": 3,
-          "askedAt": "2023.09.14"
-        }
-      ]
-    },
-    {
       "id": "ed61ecbfeaa6cf4a",
       "urls": [
         "https://techdoctor.tistory.com/entry/%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0-%EB%B6%84%EC%8B%A4-%EB%8C%80%EB%B9%84-%EB%B0%A9%EB%B2%95-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EC%95%84%EC%9D%B4%ED%8F%B0-%EA%B8%B0%EA%B8%B0-%EC%B0%BE%EA%B8%B0-%EC%84%A4%EC%A0%95-5%EB%8B%A8%EA%B3%84",
@@ -51567,70 +51272,6 @@
           "views": 881,
           "answers": 5,
           "askedAt": "2025.10.22"
-        }
-      ]
-    },
-    {
-      "id": "517baad5b787c7af",
-      "urls": [
-        "https://mypost.tistory.com/entry/%ED%95%9C%EB%B6%80%EB%AA%A8%EA%B0%80%EC%A1%B1-%EC%A7%80%EC%9B%90-%EC%8B%A0%EC%B2%AD",
-        "https://mypost.tistory.com/entry/%ED%95%9C%EB%B6%80%EB%AA%A8%EA%B0%80%EC%A1%B1-%EC%A7%80%EC%9B%90-%EB%8C%80%EC%83%81"
-      ],
-      "guide": {
-        "direction": "지식인에서는 이혼했는데 왜 한부모가족이 아닌지, 대학 원서용 증명서는 어떻게 받는지, 자녀가 만 18세를 넘으면 어떻게 되는지에서 막힌다. 고수의 절차·기준 총정리와 달리 '지원 대상 결정 신청'과 '결정 후 증명서 발급'을 먼저 갈라야 한다. 자격 판정 체크표에서 신청 서류, 발급처 선택까지 이어 자기 단계의 할 일을 끝내게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "가구원 수별 소득인정액 기준표와 적용 연도, 새해 변경분 (확인 필요: 성평등가족부)",
-          "이혼해도 제외될 수 있는 사유: 소득인정액·자녀 나이·실제 양육 여부 판정표",
-          "만 18세 이후 취학 자녀의 연령 기준과 연장 신청 (확인 필요: 주민센터)",
-          "공통 서류와 상황별 추가 서류, 신청→조사→결정 순서와 처리기간 (확인 필요: 복지로)",
-          "증명서 발급처 비교: 주민센터·온라인·무인발급기, 대학 원서 마감 전 신청 시점"
-        ],
-        "mustAvoid": [
-          "이혼·사별이면 자동으로 지원 대상이 된다고 쓰기",
-          "지난 연도 소득 기준표를 현재 기준처럼 싣기",
-          "대학 입시의 한부모 전형 자격을 증명서만 있으면 충족하는 것처럼 쓰기"
-        ],
-        "checkBefore": [
-          "적용 연도의 소득인정액 기준과 자녀 연령 기준: 성평등가족부 한부모가족지원 사업안내",
-          "신청 서류·처리기간·온라인 신청 가능 여부: 복지로와 주소지 행정복지센터",
-          "증명서 무인발급 가능 기기와 온라인 발급 조건: 정부24·관할 지자체 안내"
-        ],
-        "solves": [
-          "이혼했는데 한부모가족이 아니라고 함 → 소득·자녀 나이·양육 조건 판정표로 사유 확인",
-          "대학 원서 전 증명서가 필요함 → 자격 결정 여부에 따라 신청·발급 순서를 나눠 안내",
-          "무인민원발급기에서 되는지 모름 → 기기 운영 확인법과 대체 발급처 안내"
-        ],
-        "actionTitles": [
-          "한부모가족 지원 신청하는 법, 주민센터 가기 전 대상·서류 확인",
-          "한부모가족증명서 발급받는 법, 무인발급기 가능 여부까지 확인",
-          "이혼했는데 한부모가족이 아니라면? 지원 대상 조건 확인하는 법"
-        ]
-      },
-      "at": "2026-12-24T19:41:44.163Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "한부모가족증명서 초본",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6010103&docId=488685776&answerNo=4&qb=7ZWc67aA66qo6rCA7KGxIOyjvOuvvOyEvO2EsA==",
-          "views": 886,
-          "answers": 4,
-          "askedAt": "2025.09.08"
-        },
-        {
-          "title": "한부모가족 증명서",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6010103&docId=494891970&answerNo=5&qb=7ZWc67aA66qo6rCA7KGxIOyjvOuvvOyEvO2EsA==",
-          "views": 678,
-          "answers": 5,
-          "askedAt": "2026.10.02"
-        },
-        {
-          "title": "한부모 가족 증명서",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6010103&docId=496062974&answerNo=3&qb=7ZWc67aA66qo6rCA7KGxIOyjvOuvvOyEvO2EsA==",
-          "views": 227,
-          "answers": 6,
-          "askedAt": "2026.11.23"
         }
       ]
     },
@@ -88055,6 +87696,2773 @@
           "askedAt": "2017.06.30"
         }
       ]
+    },
+    {
+      "id": "993469c5386b2d14",
+      "urls": [
+        "https://gaon1015.com/entry/2027%EB%85%84-1%EC%9B%94-4%EC%9D%BC-%EC%A3%BC%EC%8B%9D-%EA%B0%9C%EC%9E%A5-%EC%8B%9C%EA%B0%84-ETF%EB%8F%84-10%EC%8B%9C%EC%9D%BC%EA%B9%8C",
+        "https://growthcompanyy.tistory.com/399",
+        "https://tstrnys.tistory.com/257"
+      ],
+      "guide": {
+        "direction": "검색자는 1월 4일(월)에 몇 시부터 주문되는지, ETF·NXT·미국주식도 같이 밀리는지에서 막히고, 지식인의 수능일(10:00~16:00) 답과 섞이기 쉽다. 고수 제목이 던진 ETF 질문을 넘어 상품·거래소별 시작·마감을 한 표로 끝낸다. 독자는 자기 상품 줄만 보고 주문 시각을 정한다.",
+        "searchTargets": [
+          "국내주식 개장시간",
+          "주식 개장시간 변경",
+          "미국주식 개장시간",
+          "주식개장시간과종료시간"
+        ],
+        "mustInclude": [
+          "1/4 시간표: 주식·ETF·ETN의 시작·마감, 평소와 비교 (확인 필요: KRX 공지)",
+          "10시 개장일 동시호가·예약주문 접수 시각 (확인 필요: KRX·증권사 공지)",
+          "NXT 프리·메인·애프터마켓의 1/4 운영 여부와 시간 (확인 필요: 넥스트레이드 공지)",
+          "12/30 마지막 거래일, 12/31·1/1 휴장, 1/4 개장 달력 (확인 필요: KRX 휴장일)",
+          "수능일은 마감도 늦춰지지만 새해 첫날은 다른지 비교, 미국장은 겨울 한국시간 23:30"
+        ],
+        "mustAvoid": [
+          "수능일 시간표(마감 연장)를 1월 4일에 그대로 적용하는 것",
+          "서머타임 기준 '미국장 밤 10시 30분'을 1월에 쓰는 것",
+          "KRX가 10시라고 NXT·해외상장 ETF까지 10시라고 단정하는 것"
+        ],
+        "checkBefore": [
+          "1/4 정규장·시간외·ETF 거래시간: 한국거래소(KRX) 공지",
+          "1/4 NXT 시장별 운영시간: 넥스트레이드 공지",
+          "2026년 거래시간 제도 변경 여부와 예약주문 시각: KRX·이용 증권사 공지"
+        ],
+        "solves": [
+          "1월 4일 국내주식 개장시간이 바뀌나? → 평소와 당일 시작·마감 비교표",
+          "ETF도 10시인가? → 국내상장 ETF·해외상장 ETF를 나눠 답하는 표",
+          "미국주식은 몇 시인가? → 서머타임이 아닌 1월 한국시간 기준 안내"
+        ],
+        "actionTitles": [
+          "1월 4일 주식 개장시간 확인, ETF 주문은 몇 시부터 되나",
+          "2027년 첫날 국내주식 개장시간 변경, 시작·마감 확인하기",
+          "새해 첫 거래일 주식 개장시간 비교: ETF·NXT·미국주식"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "미국주식시장 개장시간",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=486445188&answerNo=2&qb=7KO87Iud6rCc7J6l7Iuc6rCE",
+          "views": 9795,
+          "answers": 5,
+          "askedAt": "2025.06.23"
+        },
+        {
+          "title": "미국 주식시장 개장 시간",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=408468642&answerNo=2&qb=7KO87Iud6rCc7J6l7Iuc6rCE",
+          "views": 1184,
+          "answers": 2,
+          "askedAt": "2021.12.30"
+        },
+        {
+          "title": "주식 수능일 개장시간 질문",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=184005067&answerNo=1&qb=7KO87Iud6rCc7J6l7Iuc6rCE",
+          "views": 640,
+          "answers": 2,
+          "askedAt": "2013.11.06"
+        }
+      ]
+    },
+    {
+      "id": "52e6e6b1072a04c9",
+      "urls": [
+        "https://funding.tistory.com/entry/2026%EB%85%84-%ED%95%9C%EC%9D%80-%EC%84%9C%EC%9A%B8-%EC%9D%B4%EC%A0%84-%EC%8B%9C-%EC%A7%91%EA%B0%92-%EC%A0%84%EB%A7%9D-%EB%B6%84%EC%84%9D",
+        "https://wvnco.co.kr/entry/%EC%84%9C%EC%9A%B8-%EC%A7%91%EA%B0%92-%EC%A0%84%EB%A7%9D-%EA%B8%88%EB%A6%AC-075p-%EC%9D%B8%EC%83%81-%EC%8B%9C-113-%EA%B8%88%EC%9C%B5%EC%95%88%EC%A0%95%EB%B3%B4%EA%B3%A0%EC%84%9C-%EC%A0%95%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "자동완성은 '서울 소재지·서울 인원'이라 검색자는 한은이 정말 서울을 떠나는지, 옮길 규모가 얼마인지부터 막힌다(지식인 질문은 옛 전망 위주라 근거로 약함). 고수 제목의 집값 전망에 앞서 이전 확정 여부와 법적 절차를 가른다. 독자는 단계표와 영향 조건표로 매매 판단에 반영할지 정한다.",
+        "searchTargets": [
+          "한은 서울 소재지",
+          "한은 서울인원"
+        ],
+        "mustInclude": [
+          "이전이 확정·검토·주장 중 어느 단계인지 날짜순 정리 (확인 필요: 정부·한은 발표)",
+          "한국은행법의 주된 사무소 소재지 조항과 이전에 필요한 법 개정 (확인 필요: 법제처)",
+          "서울 본부 근무 인원과 전체 인원 중 비중 (확인 필요: 한은 연차보고서·ALIO 등)",
+          "집값 영향 조건표: 이전 인원·가족 동반·후보지·시점별로 나눠 비교",
+          "금리 0.75%p 인상 시 -11.3% 수치는 이전과 별개 시나리오로 분리 (확인 필요: 금융안정보고서)"
+        ],
+        "mustAvoid": [
+          "이전이 결정된 것처럼 쓰고 서울이나 후보지 집값 등락률을 지어내는 것",
+          "금융안정보고서의 금리 시나리오를 한은 이전에 따른 집값 하락으로 섞는 것"
+        ],
+        "checkBefore": [
+          "'한은 서울 이전' 이슈의 정확한 내용(지방 이전인지)과 진행 단계: 원문 기사·정부 발표·한은 보도자료",
+          "주된 사무소 조항: 국가법령정보센터의 한국은행법, 개정안은 국회 의안정보시스템",
+          "-11.3%의 전제·대상 지역·기간: 한국은행 금융안정보고서 원문"
+        ],
+        "solves": [
+          "한은 서울 소재지는 바뀌나? → 현행 법 조항과 이전 논의 단계를 나눠 정리",
+          "한은 서울인원은 얼마나 되나? → 공시 인원으로 이동 가능 규모를 가늠하는 표"
+        ],
+        "actionTitles": [
+          "한은 서울 소재지 이전 확정됐나, 집값 영향 확인하는 법",
+          "한은 서울인원 확인하고 이전 시 집값 영향 따져보기",
+          "한은 이전설과 서울 집값 전망, 확정 여부부터 확인하기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "2010년 세계 부동산시장의 전망과 한국의 부동....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60202&docId=110467401&answerNo=1&qb=7ZWc7J2AIOyEnOyauCDsnbTsoIQg7KeR6rCSIOyghOunnQ==",
+          "views": 20029,
+          "answers": 1,
+          "askedAt": "2010.05.23"
+        },
+        {
+          "title": "한국종합주가지수가 6000포인트까지 오른다는....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=28698222&answerNo=2&qb=7ZWc7J2AIOyEnOyauCDsnbTsoIQg7KeR6rCSIOyghOunnQ==",
+          "views": 9519,
+          "answers": 2,
+          "askedAt": "2003.05.23"
+        },
+        {
+          "title": "백분토론 592회 대본좀..",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1104&docId=175289955&answerNo=1&qb=7ZWc7J2AIOyEnOyauCDsnbTsoIQg7KeR6rCSIOyghOunnQ==",
+          "views": 6191,
+          "answers": 1,
+          "askedAt": "2013.07.01"
+        }
+      ]
+    },
+    {
+      "id": "728e5edae7be2a78",
+      "urls": [
+        "https://4sec.tistory.com/entry/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88-%EA%B5%B0%EB%B3%B5%EB%AC%B4-%ED%81%AC%EB%A0%88%EB%94%A7%EC%9D%B4%EB%9E%80%EF%BD%9C2027%EB%85%84-%EC%A0%84%EC%97%AD%EC%9E%90%EB%B6%80%ED%84%B0-%EB%B3%B5%EB%AC%B4%EA%B8%B0%EA%B0%84-%EC%A0%84%EC%B2%B4-%EC%9D%B8%EC%A0%95-%EC%97%B0%EA%B8%88-%EC%96%BC%EB%A7%88%EB%82%98-%EB%8A%98%EA%B9%8C",
+        "https://ace4.jspeopleone.com/entry/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88-%EC%B6%9C%EC%82%B0%ED%81%AC%EB%A0%88%EB%94%A7-%EC%B2%AB%EC%A7%B8%EB%B6%80%ED%84%B0-%EC%9D%B8%EC%A0%95-%EB%82%B4-%EC%95%84%EC%9D%B4%EB%8F%84-%ED%95%B4%EB%8B%B9%EB%90%A0%EA%B9%8C"
+      ],
+      "guide": {
+        "direction": "검색자는 내 전역일·자녀 출생일이 대상인지, 언제 신청하는지에서 막히고 지식인에는 '둘째부터'와 '첫째부터' 답이 섞여 있다. 고수 제목의 '얼마나 늘까'는 시행 확정 여부와 계산 전제까지 밝혀야 풀린다. 전역일·출생일 조건표와 신청 시점, 예상액 계산 순서로 끝낸다.",
+        "searchTargets": [
+          "국민연금 출산크레딧 대상",
+          "국민연금 출산크레딧 신청 시기",
+          "국민연금 출산크레딧 금액",
+          "국민연금 출산크레딧 첫째"
+        ],
+        "mustInclude": [
+          "전역일별 인정기간표: 2025년 이전·2026년·2027년 이후 (확인 필요: 개정법·부칙)",
+          "'2027년 전역자부터 전체 인정'이 공포된 법인지 법안인지 (확인 필요: 국회·법제처)",
+          "출생·입양일별 출산크레딧: 2025년까지 둘째부터, 2026년부터 첫째 12개월",
+          "신청 시점: 전역·출산 직후인지 노령연금 청구 때인지 (확인 필요: 국민연금공단)",
+          "추가 개월 수별 연금 증가액 계산 예시와 적용 소득 기준 (확인 필요: 공단)"
+        ],
+        "mustAvoid": [
+          "2027년 확대를 이미 전역한 사람에게도 소급되는 것처럼 쓰는 것",
+          "군복무 크레딧을 군 복무기간 추납(보험료 납부)과 혼동하는 것",
+          "2026년 개정 전 '둘째부터' 기준을 현재 출생아에게 적용하는 것"
+        ],
+        "checkBefore": [
+          "군복무 크레딧 전체 인정의 입법 상태·시행일·적용 대상: 국회 의안정보시스템·국가법령정보센터",
+          "출산크레딧 자녀 수별 개월, 상한, 부모 분배 방식, 신청 시기: 국민연금공단 안내",
+          "연금 증가액 계산에 쓸 소득 기준과 해당 연도 A값: 국민연금공단·보건복지부 고시"
+        ],
+        "solves": [
+          "첫 아이도 받나? → 2026.1.1 전후 출생·입양일로 가르는 대상표",
+          "출산크레딧은 언제 어떻게 신청하나? → 신청 시점과 필요 절차를 순서로 안내",
+          "실제 얼마나 도움이 되나? → 인정 개월별 월 연금 증가액 계산 예시"
+        ],
+        "actionTitles": [
+          "국민연금 군복무 크레딧 대상 확인과 연금 증가액 계산법",
+          "군복무·출산크레딧 대상 확인, 국민연금 신청 시기까지",
+          "국민연금 출산크레딧 첫째 대상 확인, 군복무 혜택 비교"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "국민연금 출산 크레딧 신청 자격 및 방법",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100402&docId=453164033&answerNo=15&qb=6rWt66+87Jew6riI7Lac7IKw7YGs66CI65Sn",
+          "views": 4582,
+          "answers": 19,
+          "askedAt": "2026.08.02"
+        },
+        {
+          "title": "국민연금 출산크레딧, 첫 아이도 혜택 받을 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=601&docId=492281065&answerNo=5&qb=6rWt66+87Jew6riI7Lac7IKw7YGs66CI65Sn",
+          "views": 1486,
+          "answers": 12,
+          "askedAt": "2026.08.10"
+        },
+        {
+          "title": "국민연금 출산 크레딧, 얼마나 혜택 받을 수 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=601&docId=493496630&answerNo=2&qb=6rWt66+87Jew6riI7Lac7IKw7YGs66CI65Sn",
+          "views": 950,
+          "answers": 2,
+          "askedAt": "2026.05.27"
+        }
+      ]
+    },
+    {
+      "id": "3980b3c0fc8a4101",
+      "urls": [
+        "https://economyfactory.com/women-from-i-am-solo-love-continues/"
+      ],
+      "guide": {
+        "direction": "검색자는 '여자 몇 호'나 꽃 이름만 기억한 채 누가 어떤 직업·나이인지 연결하지 못해 '여자직업'·'여자3호 회사'를 찾는다. 고수 제목은 다섯 이름의 직업·나이 공개에 그치므로, 원출연 기수·당시 호칭과 방송에서 직접 밝힌 내용까지 이어야 낫다. 용담·백합·동백·장미·국화를 한 표에 놓고 인물별 짧은 설명을 붙여 '이 사람이 누구였지'를 한 번에 끝낸다.",
+        "searchTargets": [
+          "나솔사계 여자출연자",
+          "나솔사계 여자직업",
+          "나솔사계 여자 인스타",
+          "나솔사계 여자 나라"
+        ],
+        "mustInclude": [
+          "5인 표: 꽃 이름·나이·직업·원출연 기수와 당시 이름 (확인 필요: 방송분·공식 영상)",
+          "'18기'가 나솔사계 회차 구분인지 원출연 기수인지 첫머리에 정리 (확인 필요: ENA·SBS Plus)",
+          "인물별로 자기소개에서 직접 말한 직업 표현·거주지·이상형 (확인 필요: 해당 방송분)",
+          "해당 특집의 첫 방송일과 남자 출연자 구성 (확인 필요: 제작진 공식 예고)",
+          "인스타는 본인 계정으로 확인된 경우만 표시, 미확인은 '비공개·미확인' (확인 필요: 본인 계정)"
+        ],
+        "mustAvoid": [
+          "'여자3호 회사' 검색에 맞춰 방송에서 밝히지 않은 회사명·근무지를 추정해 특정하는 것",
+          "17기 옥순·88특집·골싱특집 등 다른 편 출연자의 직업·나이를 이번 5인과 섞는 것",
+          "동명의 꽃 이름을 쓴 이전 기수 출연자의 사진·SNS를 이번 출연자로 붙이는 것"
+        ],
+        "checkBefore": [
+          "5인의 나이·직업: 자기소개가 방송됐는지 본방송·ENA/SBS Plus 공식 영상에서 확인. 미공개 항목은 빈칸으로 둘 것",
+          "'18기'의 의미와 각 출연자의 원출연 기수: 제작진 공식 예고·공식 SNS에서 확인"
+        ],
+        "solves": [
+          "나솔사계 여자직업이 궁금하다 → 방송에서 밝힌 직업을 꽃 이름별 표로 바로 확인",
+          "여자 몇 호·꽃 이름이 헷갈린다 → 원출연 기수·당시 호칭과 현재 이름을 짝지어 제시",
+          "여자 인스타를 찾는다 → 본인 확인 계정과 미확인 계정을 구분해 안내"
+        ],
+        "actionTitles": [
+          "나솔사계 여자출연자 직업·나이 확인, 용담·백합·동백·장미·국화",
+          "나솔사계 여자 인스타 찾기 전 확인, 본인 계정과 직업 정보 정리"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "나솔 17기옥순 나이 또래들과 비교해 어떻게 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=301&docId=485476153&answerNo=3&qb=64KY7IaU7IKs6rOEIOyXrOyekCDstpzsl7DsnpAg7KeB7JeFIOuCmOydtA==",
+          "views": 1622,
+          "answers": 3,
+          "askedAt": "2025.05.29"
+        },
+        {
+          "title": "나솔사계 88특집 남자 출연자들의 직업은?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=301&docId=487543256&answerNo=1&qb=64KY7IaU7IKs6rOEIOyXrOyekCDstpzsl7DsnpAg7KeB7JeFIOuCmOydtA==",
+          "views": 915,
+          "answers": 1,
+          "askedAt": "2025.07.30"
+        },
+        {
+          "title": "나솔사계 골싱특집 네명의 여자 출연자, 직업....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=301&docId=483360595&answerNo=1&qb=64KY7IaU7IKs6rOEIOyXrOyekCDstpzsl7DsnpAg7KeB7JeFIOuCmOydtA==",
+          "views": 512,
+          "answers": 1,
+          "askedAt": "2025.04.23"
+        }
+      ]
+    },
+    {
+      "id": "5144721de139b905",
+      "urls": [
+        "https://deuktem-lab.tistory.com/entry/%EC%9D%BC%EB%93%9C%ED%94%84%EB%9E%91%EC%8A%A4-%EB%AF%B8%EB%8B%88%EC%89%98-%EB%94%B8%EA%B8%B0%ED%96%A5-%ED%81%AC%EB%A6%BC%EC%B9%98%EC%A6%88-360g%EF%BD%9C%EC%BD%94%EC%8A%A4%ED%8A%B8%EC%BD%94-%EC%95%88-%EA%B0%80%EA%B3%A0-%EC%82%AC%EB%8F%84-%EB%90%A0%EA%B9%8C-1%EA%B0%9C%EB%8B%B9-%EC%B9%BC%EB%A1%9C%EB%A6%AC%C2%B7%EC%9E%A5%EB%8B%A8%EC%A0%90-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "검색자는 '코스트코'·'가격'·'칼로리'를 찾으며, 매장에 가지 않고 살 때 손해인지와 작은 1개가 식단에서 얼마인지를 판단하지 못하는 상태다. 고수 제목의 '1개당 칼로리'에 더해 배송비를 포함한 개당·100g당 가격과 먹는 개수별 열량까지 계산해야 낫다. 구매처 비교표와 1·2·3개 섭취표, 남은 양을 기한 안에 먹을 수 있는지 체크리스트로 구매 여부를 정하게 한다.",
+        "searchTargets": [
+          "일드프랑스 미니쉘 칼로리",
+          "일드프랑스 미니쉘 가격",
+          "일드프랑스 미니쉘 코스트코",
+          "일드프랑스 미니쉘 블루베리"
+        ],
+        "mustInclude": [
+          "코스트코와 온라인몰의 360g 총액·배송비·100g당 가격 비교, 조사일 표기 (확인 필요: 판매처)",
+          "딸기향과 블루베리의 열량·당류·원재료 비교 (확인 필요: 각 제품 라벨)"
+        ],
+        "mustAvoid": [
+          "'미니'라는 이름만으로 다이어트 치즈처럼 소개하는 것. 개당 당류·포화지방을 함께 보여야 함",
+          "블루베리 맛이나 다른 중량 묶음의 영양성분·가격을 딸기향 360g 값으로 옮겨 쓰는 것"
+        ],
+        "checkBefore": [
+          "360g 구성의 개입 수·1개 중량·영양성분 기준 단위(1개·100g): 실물 라벨이나 수입사 상세페이지",
+          "코스트코 판매 여부·현재 가격·용량: 코스트코 온라인몰 또는 매장 가격표. 온라인 가격은 작성일 기준으로 확인"
+        ],
+        "solves": [
+          "1개 칼로리를 모르겠다 → 라벨 수치로 개당·섭취 개수별 열량 계산표 제공",
+          "코스트코에 안 가면 비싼지 모른다 → 배송비 포함 100g당 가격 비교",
+          "딸기향과 블루베리 중 고민 → 당류·열량·원재료를 나란히 비교"
+        ],
+        "actionTitles": [
+          "일드프랑스 미니쉘 딸기향 칼로리 계산, 1개 열량 확인하는 법",
+          "일드프랑스 미니쉘 딸기향 가격 비교, 코스트코 안 가고 살까?",
+          "일드프랑스 미니쉘 딸기향 360g, 블루베리와 비교하고 고르기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "528a94afbc6b84ed",
+      "urls": [
+        "https://wealti.tistory.com/entry/%ED%95%84%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%84%B0-%EB%9C%BB%EC%9D%80-%EA%B5%AD%ED%9A%8C-%EB%AC%B4%EC%A0%9C%ED%95%9C%ED%86%A0%EB%A1%A0%EC%9D%98-%EC%8B%9C%EC%9E%91%C2%B7%EC%A2%85%EA%B2%B0-%EB%B0%A9%EC%8B%9D"
+      ],
+      "guide": {
+        "direction": "지식인 질문을 보면 뜻보다 '몇 명이 요구해야 시작하고 어떻게 끝나는지', 이른바 저지선이 무엇인지에서 막힌다. 고수 제목은 시작·종결 방식을 내세우므로, 종결 뒤 법안 처리와 회기 종료, 의석수별 가능 여부까지 풀면 더 낫다. '요구→토론→종결동의→투표→법안 표결' 순서도와 재적·찬성 인원 계산표로 뉴스 속 상황을 독자가 직접 판정하게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "시작 요건: 재적의원 3분의 1 이상 요구서와 제출 시점 (확인 필요: 국회법 제106조의2)",
+          "종결동의 제출·24시간 경과·무기명투표·5분의 3 찬성 순서 (확인 필요: 국회법)",
+          "재적 300명이면 3분의 1은 100명, 5분의 3은 180명이라는 계산과 결원 시 변동",
+          "토론자 종료·종결 가결·회기 종료별로 해당 법안이 언제 표결되는지 비교표 (확인 필요: 국회법)",
+          "2016년 테러방지법 필리버스터의 기간·참여자·법안 처리 결과 (확인 필요: 국회회의록)"
+        ],
+        "mustAvoid": [
+          "'180석이 없으면 법안을 영원히 막는다'는 설명. 회기 종료 뒤 처리까지 구분해야 함",
+          "미국 상원의 필리버스터·클로처 요건을 한국 국회 규정과 섞는 것",
+          "1973년 발언시간 제한 시절의 규정을 현행 무제한토론 규정처럼 쓰는 것"
+        ],
+        "checkBefore": [
+          "시작·종결 요건, 회기 종료 시 처리, 적용 제외 안건: 국가법령정보센터의 현행 국회법 제106조의2와 개정 여부",
+          "글에 넣을 최근 사례의 날짜·법안·표결 결과와 현재 재적의원 수: 국회회의록·의안정보시스템"
+        ],
+        "solves": [
+          "필리버스터를 어떻게 시작하나 → 요구 인원과 제출 절차를 순서도로 설명",
+          "저지선·180석이 무슨 뜻인가 → 재적의원 기준 인원 계산표 제공",
+          "무제한토론은 언제 끝나나 → 종료 경우별 조건과 이후 표결을 비교"
+        ],
+        "actionTitles": [
+          "필리버스터 뜻 확인, 국회 무제한토론 시작부터 종결까지",
+          "필리버스터 종결 조건 계산, 재적의원 5분의 3 확인하는 법",
+          "필리버스터 끝나는 경우 비교, 종결 후 법안 표결까지 확인"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "필리버스터 질문",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60702&docId=452464270&answerNo=3&qb=7ZWE66as67KE7Iqk7YSwIOucu+ydgCDqta3tmowg66y07KCc7ZWc7Yag66GgIOyLnOyekQ==",
+          "views": 4696,
+          "answers": 5,
+          "askedAt": "2023.08.15"
+        },
+        {
+          "title": "필리버스터 테러방지법",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=602&docId=246510951&answerNo=1&qb=7ZWE66as67KE7Iqk7YSwIOucu+ydgCDqta3tmowg66y07KCc7ZWc7Yag66GgIOyLnOyekQ==",
+          "views": 1842,
+          "answers": 1,
+          "askedAt": "2016.02.29"
+        },
+        {
+          "title": "필리버스터 사태로 궁금한점",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6&docId=246536307&answerNo=1&qb=7ZWE66as67KE7Iqk7YSwIOucu+ydgCDqta3tmowg66y07KCc7ZWc7Yag66GgIOyLnOyekQ==",
+          "views": 1576,
+          "answers": 1,
+          "askedAt": "2016.02.29"
+        }
+      ]
+    },
+    {
+      "id": "b9cfd8d4a4fcbd91",
+      "urls": [
+        "https://beyond-the-story.tistory.com/entry/%EB%B3%B8%EC%A3%BD-%ED%8C%A5%EC%A3%BD-%EA%B0%80%EA%B2%A9%EC%9D%80-%EB%8F%99%EC%A7%80%ED%8C%A5%EC%A3%BD%C2%B7%EB%8B%A8%ED%8C%A5%EC%A3%BD-%EB%A9%94%EB%89%B4-%EC%B0%A8%EC%9D%B4-%EC%A0%95%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "검색자는 동지팥죽과 단팥죽 중 무엇을 시킬지, 가격만큼 양·단맛이 괜찮은지에서 막힌다. 고수 제목은 가격·메뉴 차이에 그치므로 밥알 유무·단맛·양·칼로리·할인을 한 표로 묶는다. 식사용·간식용·환자용 선택표로 메뉴를 정하고 주문 전 매장가를 확인하게 끝낸다.",
+        "searchTargets": [
+          "본죽 팥죽 가격",
+          "본죽 팥죽 동지팥죽",
+          "본죽 팥죽 칼로리",
+          "본죽 팥죽 양"
+        ],
+        "mustInclude": [
+          "동지팥죽·단팥죽 비교표: 가격·밥알·새알·단맛·용량 (확인 필요: 본죽 공식 메뉴)",
+          "메뉴별 1회 제공량·칼로리·당류 (확인 필요: 본죽 영양성분표)",
+          "팥·쌀 등 원산지 표 (확인 필요: 본죽 원산지 표시)",
+          "매장·포장·배달앱 가격 차이와 진행 중인 할인 (확인 필요: 본오더 앱·해당 매장)",
+          "식사 대용·달콤한 간식·입맛 없는 환자별 선택 기준과 기본 반찬 (확인 필요: 매장)"
+        ],
+        "mustAvoid": [
+          "2026년 동지는 이미 지났으므로 '동지 전 주문'이나 종료된 동지 행사를 현재 혜택처럼 쓰는 것",
+          "지식인의 '2025년 동지 12월 21일' 같은 날짜나 구매 후기를 확인 없이 옮기는 것",
+          "단팥죽·동지팥죽을 환자 회복식이나 당 관리식으로 효능 있게 소개하는 것"
+        ],
+        "checkBefore": [
+          "두 메뉴의 현재 판매 여부·가격·용량: 본죽 공식 홈페이지와 본오더 앱",
+          "당류·칼로리·원산지: 본죽 공식 영양성분·원산지 표시",
+          "동지 할인 행사의 종료일과 상시 할인 여부: 본죽 공지·앱 이벤트"
+        ],
+        "solves": [
+          "동지팥죽과 단팥죽 차이를 모름 → 밥알·단맛 중심 비교표로 바로 선택",
+          "가격 대비 만족할지 고민 → 가격·용량·반찬 구성을 나란히 제시",
+          "팥죽 할인을 얼마나 받는지 모름 → 현재 앱·매장 할인 확인 순서 안내"
+        ],
+        "actionTitles": [
+          "본죽 팥죽 가격 확인하기, 동지팥죽·단팥죽 차이 비교 후 고르기",
+          "본죽 팥죽 동지팥죽 vs 단팥죽 비교, 밥알·단맛 확인하고 주문하기",
+          "본죽 팥죽 할인 확인하는 법, 주문 전 가격·양·칼로리 비교"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "본죽 동지 팥죽과 단팥죽의 실제 구매 후기는....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=8020101&docId=490963852&answerNo=2&qb=67O47KO9IO2MpeyjvSDrj5nsp4DtjKXso70g64uo7Yyl7KO9IOuplOuJtA==",
+          "views": 273,
+          "answers": 2,
+          "askedAt": "2025.12.25"
+        },
+        {
+          "title": "본죽 동지팥죽, 단팥죽 가격 대비 만족도 어....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=8020101&docId=491229631&answerNo=2&qb=67O47KO9IO2MpeyjvSDrj5nsp4DtjKXso70g64uo7Yyl7KO9IOuplOuJtA==",
+          "views": 214,
+          "answers": 2,
+          "askedAt": "2026.01.13"
+        },
+        {
+          "title": "본죽은 동지 팥죽,단팥죽으로 나뉘는데 둘 차....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=8020101&docId=482072870&answerNo=1&qb=67O47KO9IO2MpeyjvSDrj5nsp4DtjKXso70g64uo7Yyl7KO9IOuplOuJtA==",
+          "views": 180,
+          "answers": 2,
+          "askedAt": "2025.02.19"
+        }
+      ]
+    },
+    {
+      "id": "c80dd20494cb7c71",
+      "urls": [
+        "https://mypost.tistory.com/entry/%ED%95%9C%EB%B6%80%EB%AA%A8%EA%B0%80%EC%A1%B1-%EC%A7%80%EC%9B%90-%EC%A1%B0%ED%9A%8C",
+        "https://mypost.tistory.com/entry/%ED%95%9C%EB%B6%80%EB%AA%A8%EA%B0%80%EC%A1%B1-%EC%A7%80%EC%9B%90-%EB%8C%80%EC%83%81"
+      ],
+      "guide": {
+        "direction": "검색자는 내가 대상인지, 얼마를 언제부터 받는지, 이직으로 소득이 바뀌면 어떻게 되는지에서 막힌다. 고수 글은 대상 기준과 조회법이 나뉘어 있어 신청 후 상태·지급액·변동 신고를 잇는 설명이 더 필요하다. 가구별 조건표와 '자격 확인→신청→결정 통지→입금 조회→소명' 순서로 끝낸다.",
+        "searchTargets": [
+          "한부모가족 지급액"
+        ],
+        "mustInclude": [
+          "가구원 수별 소득인정액 기준표, 적용 연도 2027년 명시 (확인 필요: 성평등가족부 사업안내)",
+          "아동양육비 등 항목별 지급액·대상 자녀 연령·추가 지원 표 (확인 필요: 사업안내)",
+          "증명서 발급 대상과 현금 지원 대상의 기준 차이 (확인 필요: 복지로·사업안내)",
+          "생계급여·주거급여 수급 시 중복 여부와 지급 개시 시점 (확인 필요: 주민센터)",
+          "신청 상태·결정 통지·입금 내역 확인 경로와 이직 후 소명 서류 (확인 필요: 복지로·시군구)"
+        ],
+        "mustAvoid": [
+          "2026년 기준액·지급액을 2027년 적용분처럼 섞어 쓰는 것",
+          "한부모가족 지원금과 이혼 상대방에게 받는 양육비를 같은 돈처럼 설명하는 것",
+          "월급 액수만으로 탈락·자격 유지를 단정하는 것(판정은 소득인정액 기준인지 확인 필요)"
+        ],
+        "checkBefore": [
+          "2027년 소득 기준·항목별 지급액: 성평등가족부 한부모가족지원 사업안내",
+          "온라인 신청·처리 상태·지급 내역 조회 메뉴명: 복지로",
+          "소득 변동 신고 기한, 소명 절차, 지급일: 주소지 주민센터·시군구 담당 부서"
+        ],
+        "solves": [
+          "이직 후 급여가 바뀌어 소명 안내를 받음 → 준비할 소득 자료와 문의 순서 정리",
+          "이혼 확정 후 언제부터 받는지 모름 → 신청부터 첫 지급까지 단계표 제공",
+          "한부모가족 지급액이 궁금함 → 자녀 연령·가구 상황별 지원 항목표로 확인"
+        ],
+        "actionTitles": [
+          "한부모가족 지급액 확인하는 법, 지원 자격부터 지급 내역 조회까지",
+          "한부모가족 지급액 받는 법, 이혼 후 신청 서류와 지급 시점 확인",
+          "한부모가족 지급액 유지될까? 이직 후 소득 기준 확인과 소명 준비"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "한부모가정",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60802&docId=495828815&answerNo=2&qb=7ZWc67aA66qo6rCA7KGxIOyngOq4iSDrgrTsl60=",
+          "views": 164,
+          "answers": 4,
+          "askedAt": "2026.11.04"
+        },
+        {
+          "title": "이혼후 한부모가정 신청",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80102&docId=492845517&answerNo=4&qb=7ZWc67aA66qo6rCA7KGxIOyngOq4iSDrgrTsl60=",
+          "views": 2513,
+          "answers": 7,
+          "askedAt": "2026.04.07"
+        },
+        {
+          "title": "이혼확정되고 한부모수당이랑 기초수급비 언....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100101&docId=492789664&answerNo=3&qb=7ZWc67aA66qo6rCA7KGxIOyngOq4iSDrgrTsl60=",
+          "views": 2496,
+          "answers": 7,
+          "askedAt": "2026.04.03"
+        }
+      ]
+    },
+    {
+      "id": "3e4b49912ab3fdec",
+      "urls": [
+        "https://jjyiu.tistory.com/entry/%EC%95%84%EC%9D%B4%EB%A7%9E%EC%9D%B4%EC%A7%80%EC%9B%90%EA%B8%88-%EC%B2%AB%EC%A7%B8-1000%EB%A7%8C%EC%9B%90-%EB%B0%9B%EB%8A%94-%EC%A1%B0%EA%B1%B4%EA%B3%BC-%EC%A7%80%EA%B8%89-%EB%B0%A9%EC%8B%9D"
+      ],
+      "guide": {
+        "direction": "검색자는 우리 아이가 적용 대상인지, 첫째로 인정되는지, 1,000만 원이 한 번에 들어오는지에서 막힌다. 고수 제목은 첫째 조건·방식만 내세우므로 출생일 경계, 분할 일정, 기존 지원과의 관계까지 푼다. 출생일·출생 순위별 판정표와 신청 순서로 끝내고 미확정 사항은 따로 표시한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "첫째 1,000만·둘째 1,200만·셋째 이상 1,500만 원 비교표 (확인 필요: 정부 발표)",
+          "적용 출생일과 2026년 출생아 소급 여부 (확인 필요: 보건복지부·법령)",
+          "일시·분할 여부, 회차별 금액·시점, 현금 지급 여부 (확인 필요: 보건복지부)",
+          "첫만남이용권·아동수당·지자체 출산지원금과 대체·중복 여부표 (확인 필요: 복지부)",
+          "출생 순위 인정 기준, 거주 요건, 신청처·기한 (확인 필요: 복지로·시행지침)"
+        ],
+        "mustAvoid": [
+          "국회 의결·법 개정 확인 전의 정부안을 확정 지급처럼 쓰는 것",
+          "용인시 첫째 100만 원 같은 지자체 출산지원금과 아이맞이지원금을 혼동하는 것",
+          "지식인의 '기한 제한 없음'·'100% 현금'·'지역별 금액 차이'를 사실로 옮기는 것"
+        ],
+        "checkBefore": [
+          "2027년 예산 의결 결과와 근거 법령 개정 여부: 국회 의안정보시스템·보건복지부 보도자료",
+          "적용 출생일, 지급 회차, 기존 지원 통합 여부: 보건복지부 확정 발표",
+          "신청 시작일과 온라인·방문 접수처: 복지로·정부24·주민센터 안내"
+        ],
+        "solves": [
+          "첫째·둘째 금액이 헷갈림 → 출생 순위별 금액과 인정 기준을 표로 비교",
+          "기존 지원 체계와 차이를 모름 → 제도별 대체·중복 여부와 지급 방식 대조",
+          "2027년 적용이라는데 대상인지 모름 → 출생일 기준 판정표로 확인"
+        ],
+        "actionTitles": [
+          "아이맞이지원금 첫째 1000만원 받는 조건 확인, 지급 방식까지",
+          "아이맞이지원금 첫째·둘째·셋째 비교, 우리 아이 순위 확인하는 법",
+          "아이맞이지원금 신청 전 확인, 적용 출생일과 기존 지원 차이 비교"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "아이맞이지원금, 기존 지원체계와 어떻게 달....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40403&docId=494984314&answerNo=1&qb=7JWE7J2066ee7J207KeA7JuQ6riIIOyyq+ynuCDsp4DquIk=",
+          "views": 588,
+          "answers": 19,
+          "askedAt": "2026.09.01"
+        },
+        {
+          "title": "아이맞이지원금, 첫째와 둘째 지원액 정확히 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=3010101&docId=494984308&answerNo=7&qb=7JWE7J2066ee7J207KeA7JuQ6riIIOyyq+ynuCDsp4DquIk=",
+          "views": 498,
+          "answers": 19,
+          "askedAt": "2026.09.03"
+        },
+        {
+          "title": "아이맞이 지원금이라고 내년부터 적용된다고....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80105&docId=495462045&answerNo=8&qb=7JWE7J2066ee7J207KeA7JuQ6riIIOyyq+ynuCDsp4DquIk=",
+          "views": 227,
+          "answers": 10,
+          "askedAt": "2026.12.11"
+        }
+      ]
+    },
+    {
+      "id": "a2dffc0acd13c756",
+      "urls": [
+        "https://esim.holafly.com/business/hotel-booking-statistics/"
+      ],
+      "guide": {
+        "direction": "지식인 질문은 영어 과제 해석이라 수요 근거로 쓰기 어려우므로, '호텔 예약 통계'를 찾는 사람이 출처와 기준 연도가 분명한 수치를 골라야 하는 문제를 잡는다. 고수 글의 '91개 이상' 나열을 넘어, 예약 경로·예약 시점·취소율을 조사 대상 국가와 기간까지 붙여 추리고 한국 자료는 따로 구분한다. 수치별 출처표와 '내 예약에 적용할 수 있는가' 판단란으로 인용과 예약 결정을 끝내게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "온라인 여행사와 호텔 직접 예약 비중 비교 (확인 필요: 업계 조사 원문)",
+          "투숙 며칠 전에 예약하는지와 가격 변화 자료 (확인 필요: 예약 플랫폼 보고서)",
+          "취소·노쇼 통계와 실제 예약 전 환불 조건 체크리스트 (확인 필요: 각 약관)",
+          "한국 숙박 예약 자료와 해외·세계 자료 분리 (확인 필요: 국내 공공 관광통계)"
+        ],
+        "mustAvoid": [
+          "2024·2025년 조사나 전망치를 2026년 실적처럼 표기하기",
+          "미국 등 특정 국가 수치를 한국 여행객의 예약 행태로 일반화하기",
+          "평균 예약 시점을 '가장 싸게 예약하는 날'로 바꿔 해석하기"
+        ],
+        "checkBefore": [
+          "각 수치의 원출처·표본·조사 기간: 통계 모음 글이 아닌 조사기관 원보고서",
+          "국내 자료의 최신 공개 연도: 관광지식정보시스템 등 공공 관광통계"
+        ],
+        "solves": [
+          "통계의 출처를 알기 어려움 → 원보고서·기준 연도·조사 대상이 붙은 수치표",
+          "언제·어디서 예약할지 판단 어려움 → 시점·경로별 자료와 총액 비교 체크리스트"
+        ],
+        "actionTitles": [
+          "호텔 예약 통계 2026 확인, 예약 시점·경로 비교하는 법",
+          "호텔 예약 사이트와 공식 홈페이지, 총액·취소 조건 비교법",
+          "호텔 예약 취소·노쇼 전 환불 조건 확인, 통계 읽는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "영어문제 풀이 도와주세요",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=11080302&docId=238952788&answerNo=1&qb=aG90ZWwgYm9va2luZyBzdGF0aXN0aWNz",
+          "views": 3711,
+          "answers": 1,
+          "askedAt": "2015.11.20"
+        },
+        {
+          "title": "부탁드립니다. 영어해석좀 해주세요ㅠ.ㅠ[내....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110812&docId=65214019&answerNo=1&qb=aG90ZWwgYm9va2luZyBzdGF0aXN0aWNz",
+          "views": 397,
+          "answers": 1,
+          "askedAt": "2004.12.06"
+        },
+        {
+          "title": "해석해주세요",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=11080304&docId=375744826&answerNo=1&qb=aG90ZWwgYm9va2luZyBzdGF0aXN0aWNz",
+          "views": 152,
+          "answers": 1,
+          "askedAt": "2020.12.13"
+        }
+      ]
+    },
+    {
+      "id": "213528ff6a3a475f",
+      "urls": [
+        "https://avatar72.tistory.com/entry/SK%EC%97%90%EC%BD%94%ED%94%8C%EB%9E%9C%ED%8A%B8-%EC%83%81%EC%9E%A5-%EC%B2%A0%ED%9A%8C-%EB%82%B4-%EC%A3%BC%EC%8B%9D-1%EC%A3%BC-88000%EC%9B%90-%EC%96%B8%EC%A0%9C-%EB%B0%9B%EC%9D%84%EA%B9%8C"
+      ],
+      "guide": {
+        "direction": "① 지식인 질문은 비상장주식 거래처·K-OTC·계좌 이동·양도세에 몰려 있어, 보유자는 '내 주식도 88,000원을 받는지, 언제 어떻게 받는지'에서 막힙니다. ② 고수 제목의 '언제'에 더해 대상 주식·신청 여부·미신청 시 처리를 가릅니다. ③ 보유 유형별 조건표, 일정표, 세후 수령액 계산식으로 끝냅니다.",
+        "searchTargets": [
+          "sk에코플랜트 상장일"
+        ],
+        "mustInclude": [
+          "88,000원의 성격과 대상: 일반 소액주주·우선주 투자자 구분표 (확인 필요: 회사 공시·통지문)",
+          "K-OTC·사설 플랫폼·증권계좌 보유별 신청 경로와 계좌 이동 필요 여부 (확인 필요: 증권사)",
+          "'88,000원×보유 주수−취득가−세금·비용' 세후 계산식, 적용 세율 (확인 필요: 국세청)",
+          "신청하지 않으면 주식이 어떻게 남는지와 이후 상장 재추진 여부 (확인 필요: 회사 공시)"
+        ],
+        "mustAvoid": [
+          "88,000원을 모든 주주에게 자동 지급되는 확정 금액처럼 쓰는 것",
+          "SK(지주사) 주식 보유자와 SK에코플랜트 비상장주식 보유자를 섞어 설명하는 것",
+          "재상장 시점이나 장외가격 전망을 추측해 매도·보유를 권하는 것"
+        ],
+        "checkBefore": [
+          "상장 철회 여부, 88,000원의 근거·대상·지급일: DART의 SK에코플랜트 공시와 회사의 주주 통지",
+          "해당 거래 방식의 양도소득세·증권거래세 적용과 신고 기한: 국세청·홈택스 안내"
+        ],
+        "solves": [
+          "상장일을 기다리는데 철회 소식을 들음 → 공시 기준 현재 상태와 보유자 선택지 정리",
+          "비상장주식을 다른 증권사로 옮길 수 있는지 막힘 → 계좌 이동 순서와 신청 전 확인 항목",
+          "K-OTC 거래 sk에코플랜트의 양도세가 궁금함 → 거래 경로별 과세 확인표와 계산식"
+        ],
+        "actionTitles": [
+          "SK에코플랜트 상장일 대신 철회? 88,000원 대상 확인과 받는 법",
+          "SK에코플랜트 상장 철회, 내 주식도 88,000원 받는지 확인하는 법",
+          "SK에코플랜트 비상장주식 88,000원, 세후 수령액 계산하는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "sk 에코플랜트 관련 질문입니다",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=450771039&answerNo=1&qb=c2vsl5DsvZTtlIzrnpztirjsg4HsnqU=",
+          "views": 8668,
+          "answers": 2,
+          "askedAt": "2023.07.23"
+        },
+        {
+          "title": "sk에코플랜트 주식거래",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=396621054&answerNo=4&qb=c2vsl5DsvZTtlIzrnpztirjsg4HsnqU=",
+          "views": 8415,
+          "answers": 4,
+          "askedAt": "2021.08.09"
+        },
+        {
+          "title": "sk에코플랜트 상장 K-OTC",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=454629768&answerNo=1&qb=c2vsl5DsvZTtlIzrnpztirjsg4HsnqU=",
+          "views": 4381,
+          "answers": 3,
+          "askedAt": "2023.09.14"
+        }
+      ]
+    },
+    {
+      "id": "ba34a0f89a77725d",
+      "urls": [
+        "https://themoneyblog1.tistory.com/entry/washer-capacity-blanket"
+      ],
+      "guide": {
+        "direction": "① 검색자는 '몇 kg 세탁기면 두꺼운 겨울 이불이 되는지', 건조까지 되는지에서 막힙니다. ② 고수 제목의 용량 문제를 세탁 kg, 건조 kg, 통 안 부피, 세탁표시의 네 조건으로 나눠 풉니다. ③ 위에서부터 확인해 '집 세탁·커버만 세탁·빨래방'이 갈리는 판정표로 끝냅니다.",
+        "searchTargets": [
+          "세탁기 용량 이불빨래",
+          "세탁기 용량 보는법",
+          "세탁기 용량 초과",
+          "2인가구 세탁기 용량"
+        ],
+        "mustInclude": [
+          "내 세탁기의 세탁·건조 용량을 라벨·모델명·설명서에서 찾는 순서",
+          "표시 용량이 마른 빨래 기준인지, 이불 코스 한도가 따로 있는지 (확인 필요: 제조사 설명서)",
+          "차렵·솜·구스·극세사 이불별 세탁 가능 여부와 주의점 표 (확인 필요: 케어라벨·제조사)",
+          "이불이 통에서 움직일 여유가 있는지 보는 체크리스트와 용량 초과 시 증상",
+          "집 세탁이 어려울 때 커버 분리 세탁·빨래방 대형 세탁기·건조기 선택 기준"
+        ],
+        "mustAvoid": [
+          "'몇 kg이면 모든 겨울 이불 가능'처럼 이불 크기·소재를 빼고 단정하는 것",
+          "세탁 용량을 건조 용량으로 그대로 적용하는 것",
+          "지식인 답변의 '젖은 무게 기준' 설명을 확인 없이 옮기는 것"
+        ],
+        "checkBefore": [
+          "세탁 용량의 측정 기준과 이불 코스 권장 무게: 삼성·LG 등 제조사 설명서와 고객지원 페이지",
+          "드럼·통돌이별 이불 세탁 제한과 건조 가능 소재: 해당 모델 설명서"
+        ],
+        "solves": [
+          "두꺼운 차렵이불을 몇 kg에서 빨지 모름 → 용량·부피·세탁표시 순서의 판정표",
+          "세탁은 되는데 건조도 되는지 모름 → 세탁 kg과 건조 kg을 따로 확인하는 법",
+          "그냥 넣고 돌려도 되는지 불안함 → 투입 전 체크리스트와 커버 분리 순서"
+        ],
+        "actionTitles": [
+          "세탁기 용량 이불빨래, 내 겨울 이불이 들어가는지 확인하는 법",
+          "세탁기 용량 보는법, 겨울 이불 세탁·건조 가능 여부 확인하기",
+          "세탁기 용량 초과 걱정될 때, 겨울 이불 빨기 전 확인하는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "겨울 이불 빨래는 그냥 세탁기에 넣고 돌리면....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=8080101&docId=495827309&answerNo=4&qb=7IS47YOB6riwIOyaqeufiSDtgazrqbQg6rKo7Jq4IOydtOu2iA==",
+          "views": 801,
+          "answers": 4,
+          "askedAt": "2026.11.08"
+        },
+        {
+          "title": "세탁기 건조 기능, 이불에 효과 있나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=494637136&answerNo=2&qb=7IS47YOB6riwIOyaqeufiSDtgazrqbQg6rKo7Jq4IOydtOu2iA==",
+          "views": 299,
+          "answers": 3,
+          "askedAt": "2026.11.13"
+        },
+        {
+          "title": "두꺼운차렵이불 세탁기 몇키로에서 빨아야돼....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=492085735&answerNo=2&qb=7IS47YOB6riwIOyaqeufiSDtgazrqbQg6rKo7Jq4IOydtOu2iA==",
+          "views": 277,
+          "answers": 3,
+          "askedAt": "2026.02.22"
+        }
+      ]
+    },
+    {
+      "id": "c5162d60ba33a958",
+      "urls": [
+        "https://wormsdlfksp.tistory.com/407"
+      ],
+      "guide": {
+        "direction": "① 검색자는 내 공사가 구청 행위허가·신고 대상인지, 관리사무소 동의서만 필요한지에서 막힙니다. ② 고수 제목의 '동의 비율'을 법령상 행위허가 동의와 단지 관리규약상 공사 동의로 분리해 혼동을 풉니다. ③ 공사 항목별 허가·동의표와 '도면 확인→동의→신청→착공→완료 확인' 순서로 끝냅니다.",
+        "searchTargets": [
+          "아파트 인테리어 공사 동의서",
+          "아파트 인테리어 공사 동의",
+          "아파트 인테리어 공사 시간 규정",
+          "아파트 인테리어 공사 안내문"
+        ],
+        "mustInclude": [
+          "마감재 교체·발코니 확장·비내력벽·내력벽별 허가/신고/불가 표 (확인 필요: 법령·구청)",
+          "비내력벽 철거 동의 비율과 동의 주체(해당 동·입주자) (확인 필요: 공동주택관리법 시행령)",
+          "법정 동의와 관리규약상 소음 공사 동의의 차이 비교 (확인 필요: 단지 관리규약)",
+          "평면도·구조도면으로 내력벽 여부를 확인하는 곳과 철거 전 전문가 확인 절차",
+          "동의서·안내문에 넣을 항목: 공사 기간, 작업 시간, 소음 큰 날, 연락처"
+        ],
+        "mustAvoid": [
+          "벽 두께나 두드리는 소리만으로 비내력벽이라고 판단하게 하는 설명",
+          "특정 단지의 동의 비율·작업 시간을 전국 공통 법정 기준처럼 쓰는 것",
+          "아파트 전체 리모델링 사업과 세대 내부 인테리어를 섞는 것"
+        ],
+        "checkBefore": [
+          "행위허가·신고 기준과 동의 비율: 국가법령정보센터의 공동주택관리법 제35조·시행령 별표, 건축법",
+          "필요 서류·처리 기간·완료 후 절차: 관할 시·군·구청 주택 담당 부서",
+          "공사 가능 시간·주말 작업·동의 범위·예치금: 해당 단지 관리규약과 관리사무소"
+        ],
+        "solves": [
+          "행위허가가 필요한 공사인지 모름 → 공사 항목별 허가·신고·불가 판정표",
+          "업체가 해준다는 행위허가의 범위가 불분명함 → 견적 때 확인할 서류·책임 체크리스트",
+          "매도 상황에서 동의서 위임 범위가 걱정됨 → 서명 전 위임 항목·공사 범위 확인법"
+        ],
+        "actionTitles": [
+          "아파트 인테리어 공사 동의서, 허가 대상 확인하고 받는 법",
+          "아파트 인테리어 공사 동의 비율, 벽 철거 전 확인하는 법",
+          "아파트 인테리어 공사 시간 규정 확인과 안내문 준비하는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "인테리어 행위허가 관련",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80801&docId=494995218&answerNo=2&qb=7JWE7YyM7Yq4IOyduO2FjOumrOyWtCDqs7Xsgqwg7Ja065SUIO2XiOqwgA==",
+          "views": 644,
+          "answers": 5,
+          "askedAt": "2026.09.02"
+        },
+        {
+          "title": "아파트 리모델링 허가 준비???",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80902&docId=494819342&answerNo=1&qb=7JWE7YyM7Yq4IOyduO2FjOumrOyWtCDqs7Xsgqwg7Ja065SUIO2XiOqwgA==",
+          "views": 139,
+          "answers": 2,
+          "askedAt": "2026.08.25"
+        },
+        {
+          "title": "아파트 인테리어 공사",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80902&docId=496416348&answerNo=1&qb=7JWE7YyM7Yq4IOyduO2FjOumrOyWtCDqs7Xsgqwg7Ja065SUIO2XiOqwgA==",
+          "views": 132,
+          "answers": 7,
+          "askedAt": "2026.12.21"
+        }
+      ]
+    },
+    {
+      "id": "6d383c836439f3ed",
+      "urls": [
+        "https://honeymong.tistory.com/223"
+      ],
+      "guide": {
+        "direction": "주택연금 검색자는 '우리 집이 되는지, 중간에 그만두면 얼마를 갚는지, 사망 후 자녀에게 뭐가 남는지'에서 막히며, 함께 잡힌 지식인 질문은 연금저축·연금보험 해지라 과세·해지 구조를 섞기 쉽다. 고수 글의 6문답 나열을 넘어 가입 판정표와 해지·상속 정산 계산틀을 준다. 독자는 자기 나이·공시가격·대출 잔액을 대입해 가입·유지·해지를 고른다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "가입 판정표: 부부 나이·공시가격·주택 유형·실거주·다주택 (확인 필요: 한국주택금융공사)",
+          "중도해지 상환액: 받은 월지급금+이자+보증료, 초기보증료 환급 여부 (확인 필요: 공사)",
+          "해지 후 같은 집으로 재가입할 때의 제한 기간 (확인 필요: 공사 상품 안내)",
+          "배우자 승계 조건: 가입자 사망 후 소유권 이전·채무 인수 절차와 기한 (확인 필요: 공사)"
+        ],
+        "mustAvoid": [
+          "연금저축 해지의 기타소득세 16.5%·해지공제를 주택연금 해지에도 적용되는 것처럼 쓰기",
+          "가입 나이·공시가격 한도·보증료율을 개정 전 수치로 적기"
+        ],
+        "checkBefore": [
+          "현재 가입 요건, 초기·연 보증료율, 환급 조건의 최신 개정 여부: 한국주택금융공사 공식 홈페이지·공지",
+          "저당권 방식과 신탁 방식의 배우자 승계·상속 처리 차이: 공사 상품설명서"
+        ],
+        "solves": [
+          "우리 집이 가입 대상인지 모름 → 나이·공시가격·거주 요건을 순서대로 거르는 판정표",
+          "중간에 해지하면 얼마를 갚는지 모름 → 상환 항목별 계산틀과 재가입 제한 확인"
+        ],
+        "actionTitles": [
+          "주택연금 가입 조건 확인부터 중도해지·상속까지 6가지 답 정리",
+          "주택연금 중도해지 전 확인, 갚을 돈과 재가입 제한 따지는 법",
+          "주택연금 상속, 부부 사망 후 집값 정산과 남는 몫 확인하는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "연금저축 중도해지 질문",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010301&docId=287196453&answerNo=2&qb=7KO87YOd7Jew6riIIOyekOyjvCDrrLvripQg7KeI66y4IOykkeuPhO2VtOyngA==",
+          "views": 4370,
+          "answers": 4,
+          "askedAt": "2017.10.26"
+        },
+        {
+          "title": "삼성화재 연금보험 중도해지 질문",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010301&docId=429263247&answerNo=2&qb=7KO87YOd7Jew6riIIOyekOyjvCDrrLvripQg7KeI66y4IOykkeuPhO2VtOyngA==",
+          "views": 2012,
+          "answers": 5,
+          "askedAt": "2022.09.27"
+        },
+        {
+          "title": "연금저축보험 중도해지시 세금 관한 질문이 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100402&docId=466617612&answerNo=3&qb=7KO87YOd7Jew6riIIOyekOyjvCDrrLvripQg7KeI66y4IOykkeuPhO2VtOyngA==",
+          "views": 765,
+          "answers": 3,
+          "askedAt": "2024.03.22"
+        }
+      ]
+    },
+    {
+      "id": "bc2e8bfbc6b95a83",
+      "urls": [
+        "https://moduuri1004.tistory.com/11843955"
+      ],
+      "guide": {
+        "direction": "대항력 임차인과 매수인·임대인은 만료 전에 집을 비워 주는 대가를 크게 약속해도 유효한지, 먼저 이사하면 보증금과 대항력이 어떻게 되는지에서 막힌다. 판결 제목을 그대로 옮긴 고수 글과 달리 '10배라는 배수만으로는 무효를 단정할 수 없는 이유'를 민법 104조 요건별로 푼다. 독자는 합의서 조항과 지급·인도 순서 체크리스트로 분쟁을 막는다.",
+        "searchTargets": [
+          "대항력 임차인 명도",
+          "대항력 임차인 뜻",
+          "대항력 임차인 경매",
+          "대항력 임차인"
+        ],
+        "mustInclude": [
+          "사건 구조도: 누가 누구에게, 만료까지 남은 기간, 보증금·약정금 액수 (확인 필요: 판결 원문)",
+          "불공정 법률행위 판단표: 급부 불균형·궁박·경솔·무경험·이용 의사와 법원 판단",
+          "약정금과 보증금 반환이 별개인지 합산인지 합의서에 구분해 적는 항목",
+          "이사·전출 시 대항력 상실 위험과 잔금·약정금 수령, 열쇠 인도의 순서",
+          "만료 전 인도 합의와 임차권등기명령(임대차 종료 후 신청)의 차이"
+        ],
+        "mustAvoid": [
+          "'보증금 10배를 받을 수 있다'처럼 이 판결을 임차인의 권리나 시세로 일반화하기",
+          "합의 인도 사건을 경매 낙찰자의 인도명령·명도소송 사건과 같은 것으로 설명하기",
+          "'소극'을 풀이하지 않거나 '불공정하다'는 뜻으로 거꾸로 쓰기"
+        ],
+        "checkBefore": [
+          "법원·선고일·사건번호, 사실관계, 상고·확정 여부: 대법원 종합법률정보·법원도서관 판결 원문",
+          "법원이 불공정하지 않다고 본 구체적 사정(협상 경위, 임대인의 개발·매각 이익 등): 판결 이유"
+        ],
+        "solves": [
+          "만료 전에 비워 주는 고액 약정이 무효가 될지 불안 → 104조 요건별 판단표",
+          "먼저 이사하면 대항력이 사라지는지 막힘 → 지급·전출·인도 순서 체크리스트",
+          "대항력 임차인의 뜻과 명도 요구에 응할 의무를 모름 → 요건과 만료 전 거부권 정리"
+        ],
+        "actionTitles": [
+          "대항력 임차인 명도 합의금, 보증금 10배 약정 효력 확인하는 법",
+          "대항력 임차인 뜻부터 조기 명도 합의서 쓰기 전 확인할 것까지",
+          "대항력 임차인 명도, 이사 전에 약정금 지급 순서 확인하는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "아파트소유권이전 전에 임차인의 임대차해지",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60202&docId=494691884&answerNo=6&qb=64yA7ZWt66ClIOyehOywqOyduCDsnoTrjIDssKjquLDqsIQg66eM66OMIOyghOyXkA==",
+          "views": 506,
+          "answers": 12,
+          "askedAt": "2026.08.12"
+        },
+        {
+          "title": "전세보증보험 임차인 대항력 유지 관련입니....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=4020201&docId=463918129&answerNo=1&qb=64yA7ZWt66ClIOyehOywqOyduCDsnoTrjIDssKjquLDqsIQg66eM66OMIOyghOyXkA==",
+          "views": 277,
+          "answers": 2,
+          "askedAt": "2024.02.08"
+        },
+        {
+          "title": "상가경매 소유권 변경전 계약기간이 끝난 점....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40204&docId=492662486&answerNo=2&qb=64yA7ZWt66ClIOyehOywqOyduCDsnoTrjIDssKjquLDqsIQg66eM66OMIOyghOyXkA==",
+          "views": 79,
+          "answers": 3,
+          "askedAt": "2026.03.26"
+        }
+      ]
+    },
+    {
+      "id": "bbb051ddf2930958",
+      "urls": [
+        "https://good.lifeup329.com/entry/1%C2%B72%EC%84%B8%EB%8C%80-%EA%B5%AC%EC%8B%A4%EC%86%90-%EC%9C%A0%EC%A7%80-vs-5%EC%84%B8%EB%8C%80-%EC%A0%84%ED%99%98-%EA%B0%B1%EC%8B%A0%C2%B7%EC%9E%AC%EA%B0%80%EC%9E%85-%EC%B0%A8%EC%9D%B4%EB%A1%9C-%EA%B2%B0%EC%A0%95%ED%95%98%EC%84%B8%EC%9A%94"
+      ],
+      "guide": {
+        "direction": "구실손 가입자는 전환 권유 문자를 받고 '보험료는 버겁지만 보장을 잃기 싫다, 전환하면 병력 심사를 받는지, 일부만 바꿀 수 있는지'에서 막힌다. 갱신·재가입 차이를 말하는 고수 제목에서 더 나아가, 내 계약의 가입 시기별 재가입 조항을 증권에서 찾는 법을 보여 준다. 독자는 보험료·자기부담·의료 이용 내역을 넣은 비교표로 유지·전환·보류를 정한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "가입 시기별 표: 1세대·2세대의 갱신 주기와 재가입 조항 유무 (확인 필요: 약관·보험사)",
+          "1·2세대 대 5세대 비교: 급여·비급여 보장, 자기부담, 한도 (확인 필요: 금융위 발표)",
+          "손익 계산: 연간 보험료 절감액과 늘어나는 자기부담액을 최근 진료비로 대조",
+          "전환 심사 여부, 철회 가능 기간, 일부 담보만 전환 가능한지 (확인 필요: 보험사)",
+          "해지 후 신규가입과 계약전환의 구분: 병력 심사·거절 위험 차이"
+        ],
+        "mustAvoid": [
+          "4세대 전환을 다룬 예전 지식인 답변의 조건을 5세대에 그대로 적용하기",
+          "모든 2세대를 '평생 갱신만 하면 되는 계약'으로 묶어 재가입 대상 계약을 놓치게 하기",
+          "병원 이용이 적으면 무조건 전환이 유리하다는 식의 일괄 권유"
+        ],
+        "checkBefore": [
+          "5세대 출시일·보장 구조·전환 혜택과 구실손 재매입 시행 여부: 금융위원회·금감원 보도자료",
+          "세대 구분 시점과 재가입 주기: 보험증권·약관, 해당 보험사 콜센터"
+        ],
+        "solves": [
+          "유지할지 전환할지 고민 → 보험료 절감과 자기부담 증가를 대입하는 비교표",
+          "전환이 거절되거나 신규가입이 될까 걱정 → 전환과 신규가입 구분, 확인 질문 목록",
+          "부모님이 받은 신계약 문자에 답을 못 함 → 증권에서 세대·재가입 조항 확인 순서"
+        ],
+        "actionTitles": [
+          "구실손 유지 vs 5세대 전환 비교, 갱신·재가입 조건 확인하는 법",
+          "1·2세대 실손 재가입 조항 확인하고 5세대 전환 결정하는 법",
+          "부모님 구실손 전환 문자, 신청 전에 보장·보험료 비교하는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "실손보험 전환, 재가입, 유지 고민중입니다",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=401030201&docId=363750532&answerNo=6&qb=6rWs7Iuk7IaQIOycoOyngCB2cyDsoITtmZgg7J6s6rCA7J6F",
+          "views": 3211,
+          "answers": 10,
+          "askedAt": "2020.07.28"
+        },
+        {
+          "title": "실손보험 전환 거절 문의",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010302&docId=412093017&answerNo=5&qb=6rWs7Iuk7IaQIOycoOyngCB2cyDsoITtmZgg7J6s6rCA7J6F",
+          "views": 1468,
+          "answers": 6,
+          "askedAt": "2022.02.12"
+        },
+        {
+          "title": "무배당실손의료비보장보험 전환해야 할까요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010302&docId=407906518&answerNo=3&qb=6rWs7Iuk7IaQIOycoOyngCB2cyDsoITtmZgg7J6s6rCA7J6F",
+          "views": 1170,
+          "answers": 8,
+          "askedAt": "2021.12.23"
+        }
+      ]
+    },
+    {
+      "id": "f7662a7ebb35f373",
+      "urls": [
+        "https://sagyejeolhealthcare.com/entry/%EB%B9%84%EB%8C%80%EB%A9%B4%EC%A7%84%EB%A3%8C-%EC%98%A4%EB%8A%98%EB%B6%80%ED%84%B0-%EA%B7%B8%EB%9F%B0%EB%8D%B0-%EC%95%BD%EC%9D%80-%EC%99%9C-%EC%95%BD%EA%B5%AD%EA%B9%8C%EC%A7%80-%EA%B0%80%EC%95%BC-%ED%95%A0%EA%B9%8C"
+      ],
+      "guide": {
+        "direction": "검색자는 비대면진료를 받고도 어느 약국에서 약을 받는지, 처방전이 어떻게 가는지, 재고가 없거나 늦게 가면 어떻게 되는지에서 막힌다. 고수 제목은 '왜 약국까지 가야 하나'라는 이유를 묻는 데 그치므로, 약 배송 가능 대상과 직접 수령 절차를 갈라 보여줘야 한다. '배송 대상 확인 → 약국 재고 전화 → 처방전 전송 → 수령' 순서표로 끝낸다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "시행일과 '오늘부터' 달라진 점의 전후 비교표 (확인 필요: 보건복지부 보도자료, 12월 24일 여부)",
+          "약 배송이 허용되는 대상과 직접 수령해야 하는 경우의 조건표 (확인 필요: 의료법·하위법령)",
+          "처방전 전송부터 수령까지 순서: 약국 선택, 재고 전화 확인, 대리수령 가능 여부",
+          "처방전 사용기간과 다음 날 찾으러 갈 때 확인할 점 (확인 필요: 처방전 기재 사용기간)",
+          "초진·재진, 지역, 처방 제한 약(탈모약 등 해당 여부) 정리 (확인 필요: 복지부 지침)"
+        ],
+        "mustAvoid": [
+          "코로나 유행기나 시범사업 때의 약 배송·초진 기준을 현행 제도처럼 섞어 쓰기",
+          "특정 비대면진료 앱이면 약이 집으로 온다거나 원하는 약을 다 처방받는다고 읽히는 설명",
+          "탈모약 등 전문의약품과 바르는 일반의약품의 구매 절차를 구분 없이 안내하기"
+        ],
+        "checkBefore": [
+          "시행일, 대상 환자, 처방 제한 의약품: 보건복지부 보도자료와 국가법령정보센터의 의료법·시행규칙",
+          "약 배송 허용 범위와 약사법 개정 여부: 복지부 공지, 대한약사회 안내"
+        ],
+        "solves": [
+          "비대면진료 후 약은 어디서 받나 → 처방전 전달 방식과 약국 선택·수령 순서 제시",
+          "타지역 병원 처방약을 거주지에서 받을 수 있나 → 동네 약국 재고 확인 및 조제 요청 절차",
+          "약을 내일 찾으러 가도 되나 → 처방전 사용기간 확인법과 약국에 미리 연락할 항목"
+        ],
+        "actionTitles": [
+          "비대면진료 약 받는 법, 약국 방문 전 재고부터 확인하는 순서",
+          "비대면진료 약 배송 대상 확인, 나는 약국에 직접 가야 할까",
+          "비대면진료 후 약 처방전 보내고 동네 약국에서 받는 방법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "홀드 어플 비대면진료 후 약처방",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70404&docId=460487709&answerNo=1&qb=67mE64yA66m07KeE66OMIOq3uOufsOuNsCDslb3snYAg7JW96rWtIOqwgOyVvA==",
+          "views": 781,
+          "answers": 2,
+          "askedAt": "2023.12.16"
+        },
+        {
+          "title": "타지역에서 처방받은 약을 거주지에서 받는....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70401&docId=490911108&answerNo=1&qb=67mE64yA66m07KeE66OMIOq3uOufsOuNsCDslb3snYAg7JW96rWtIOqwgOyVvA==",
+          "views": 199,
+          "answers": 2,
+          "askedAt": "2025.12.21"
+        },
+        {
+          "title": "코로나 진료",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=710&docId=417105212&answerNo=2&qb=67mE64yA66m07KeE66OMIOq3uOufsOuNsCDslb3snYAg7JW96rWtIOqwgOyVvA==",
+          "views": 144,
+          "answers": 5,
+          "askedAt": "2022.04.13"
+        }
+      ]
+    },
+    {
+      "id": "71626d97fbb00708",
+      "urls": [
+        "https://wvnco.co.kr/entry/%ED%95%9C-%EB%8B%AC-%EB%A7%8C%EC%97%90-38-%EC%98%A4%EB%A5%B8-%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0-EU%EA%B0%80-%EC%B2%B4%EC%BD%94-%EC%9B%90%EC%A0%84%EC%97%90-%EB%8F%84%EC%9E%A5%EC%9D%84-%EC%B0%8D%EC%97%88%EB%8B%A4"
+      ],
+      "guide": {
+        "direction": "검색자는 EU의 체코 원전 승인이 두산에너빌리티의 새 수주나 매출을 뜻하는지, 한 달 38% 오른 뒤 무엇을 확인해야 하는지에서 막힌다. 고수 제목은 주가와 승인을 나란히 놓았을 뿐이어서, 승인의 대상과 두산의 계약·매출 단계를 분리해야 낫다. 'EU 승인 → 발주 계약 → 두산 공급계약 공시 → 매출 인식' 단계표에 현재 위치를 표시해 끝낸다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "EU가 승인한 것이 정확히 무엇인지(국가보조금 등)와 승인일 (확인 필요: EU 집행위 보도자료)",
+          "두산의 체코 관련 공급 품목·계약금액·계약기간 정리표 (확인 필요: DART 공시)",
+          "'한 달 38%'의 기준일과 시작·종료 종가 (확인 필요: 한국거래소 시세)",
+          "남은 변수: 인허가, 공정 지연, 원전 외 사업 실적, 밸류에이션 (확인 필요: 사업보고서)"
+        ],
+        "mustAvoid": [
+          "EU 승인을 두산에너빌리티가 새 계약을 따낸 것처럼 쓰기",
+          "체코 전체 원전 사업비를 두산의 수주액이나 매출로 계산하기",
+          "38% 상승 원인을 EU 승인 하나로 단정하거나 목표가·매수 시점을 제시하기"
+        ],
+        "checkBefore": [
+          "EU 승인의 내용·대상 호기·날짜: EU 집행위원회 경쟁총국 보도자료 원문",
+          "상승률 38%의 산정 구간: 한국거래소 정보데이터시스템 일별 시세"
+        ],
+        "solves": [
+          "EU 승인이 두산 실적에 바로 반영되나 → 승인부터 매출까지의 단계표로 구분"
+        ],
+        "actionTitles": [
+          "두산에너빌리티 체코 원전 수주액, 공시에서 직접 확인하는 법",
+          "두산에너빌리티 38% 상승, EU 승인과 실제 계약 구분해 확인",
+          "EU 체코 원전 승인 후 두산에너빌리티 남은 일정 확인하기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "4a6a399191f5fb01",
+      "urls": [
+        "https://growthcompanyy.tistory.com/401"
+      ],
+      "guide": {
+        "direction": "검색자는 배당받으려면 며칠까지 사야 하는지와, 배당기준일을 결산 뒤로 옮긴 회사는 연말 매수만으로 권리가 생기지 않는다는 점을 헷갈린다. 고수 제목의 공시 확인법에 더해, 내 종목이 연말 기준인지 이후 기준인지 바로 판정하게 해야 낫다. KIND·DART 검색 순서와 '기준일별 마지막 매수일' 계산표로 끝낸다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "2026년 달력 계산: 12/31 휴장 시 연말 기준 마지막 매수일 12/28, 배당락 12/29 (확인 필요: KRX)",
+          "KIND·DART에서 '현금·현물배당 결정', '주주명부 폐쇄(기준일) 결정' 찾는 순서",
+          "연말 기준 종목과 다음 해 기준일 종목의 비교표: 언제 보유해야 권리가 생기는지",
+          "기준일이 아직 공시되지 않은 종목의 확인법: 정관, 지난해 공시, 회사 IR",
+          "분기·중간배당 기준일과 결산배당 기준일, 지급일의 구분"
+        ],
+        "mustAvoid": [
+          "지식인의 '12월 26일까지 결제'처럼 다른 해 달력의 날짜를 올해에 적용하기",
+          "정관만 바꾼 회사를 올해 기준일까지 옮긴 것으로 단정하기",
+          "은행·증권 등 업종만 보고 연말 배당이 없다고 종목을 분류하기"
+        ],
+        "checkBefore": [
+          "2026년 연말 휴장일과 배당락일: 한국거래소 휴장일 안내·시장 공지",
+          "예시로 드는 종목의 올해 배당기준일: KIND·DART의 최신 공시와 정정공시"
+        ],
+        "solves": [
+          "며칠까지 사야 배당받나 → 기준일에서 2영업일을 거꾸로 세는 계산표",
+          "기준일 뒤에 팔아도 배당받나 → 배당락일 이후 매도와 권리 관계를 날짜표로 설명",
+          "내 종목 기준일을 모름 → 공시 검색어와 확인 순서 체크리스트"
+        ],
+        "actionTitles": [
+          "배당기준일 확인하는 법, 12월 28일 매수 전 공시부터 조회",
+          "12월 28일 배당 매수 전 확인, 내 주식 결산배당 기준일 조회",
+          "결산배당 받는 법, 배당기준일로 마지막 매수일 계산하기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "주식에서 배당수익률이 어떤건가요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=284644965&answerNo=3&qb=7IKs64+EIOqysOyCsOuwsOuLuSDso7zsi50g6rO17IucIOuwsOuLueq4sOykgOydvA==",
+          "views": 18506,
+          "answers": 3,
+          "askedAt": "2017.09.15"
+        },
+        {
+          "title": "SK하이닉스 배당금 지급일이 언제인가요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=322676566&answerNo=2&qb=7IKs64+EIOqysOyCsOuwsOuLuSDso7zsi50g6rO17IucIOuwsOuLueq4sOykgOydvA==",
+          "views": 5250,
+          "answers": 2,
+          "askedAt": "2026.11.29"
+        },
+        {
+          "title": "삼성전자주식 3분기 배당기준일 언제죠",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=475576706&answerNo=6&qb=7IKs64+EIOqysOyCsOuwsOuLuSDso7zsi50g6rO17IucIOuwsOuLueq4sOykgOydvA==",
+          "views": 2099,
+          "answers": 6,
+          "askedAt": "2026.11.29"
+        }
+      ]
+    },
+    {
+      "id": "5bf403d5c95da70f",
+      "urls": [
+        "https://4050s.tistory.com/482"
+      ],
+      "guide": {
+        "direction": "지식인 검색자는 침침한 눈에 뭘 먹고 어떤 습관을 바꿀지 묻지만, 노안·백내장·황반 문제를 구분하지 못한 채 캡슐부터 찾는 데서 막힌다. 고수 제목의 '섭취·조명 루틴'에 빠진 '루테인으로 안 되는 증상'과 안과에 가야 할 기준을 앞에 둔다. 증상 구분표 → 제품 라벨 확인 → 하루 조명 체크리스트 순으로 끝내게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "노안·백내장·안구건조·황반변성의 보이는 증상 비교표 (확인 필요: 대한안과학회)",
+          "루테인·지아잔틴 하루 섭취량과 주의사항, 라벨 읽는 법 (확인 필요: 식약처)",
+          "독서·TV·스마트폰·야간 상황별 조명 배치 체크리스트 (확인 필요: 안과 자료)"
+        ],
+        "mustAvoid": [
+          "지식인에 나온 '죽염약수를 희석해 눈에 넣기'를 민간요법으로라도 소개하는 것. 감염·각막 손상 위험이 있다",
+          "루테인이 노안·백내장을 낫게 하거나 침침한 눈을 선명하게 되돌린다는 식의 표현",
+          "'석류의 625배' 같은 출처 불명 배수 비교와 특정 캡슐 후기형 추천"
+        ],
+        "checkBefore": [
+          "루테인·지아잔틴의 인정 기능성 문구와 일일 섭취량: 식품안전나라 건강기능식품 원료 정보",
+          "즉시 안과에 가야 하는 증상(갑작스러운 시력저하·변형시 등): 대한안과학회 건강정보"
+        ],
+        "solves": [
+          "침침한 눈에 뭘 먹어야 할지 모름 → 증상부터 구분하고 루테인이 맡는 범위를 표로 제시",
+          "눈에 좋은 생활습관을 모름 → 상황별 조명·휴식 체크리스트 제공",
+          "50대 노안을 영양제로 해결할지 고민 → 노안과 황반 문제를 나눠 안과 상담 기준 안내"
+        ],
+        "actionTitles": [
+          "중년 눈 침침함, 루테인 먹기 전 증상 확인하고 조명 바꾸는 법",
+          "50대 눈 침침함, 노안과 황반 이상 비교하고 루테인 확인하는 법",
+          "황반 건강 루틴, 루테인 섭취량 확인부터 눈 편한 조명 배치까지"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "60대 남자에게 좋은 음식",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=50801&docId=384705151&answerNo=1&qb=7KSR64WEIOy5qOy5qO2VqCDtmanrsJgg6rG06rCVIOuPleuKlA==",
+          "views": 1238,
+          "answers": 1,
+          "askedAt": "2021.03.16"
+        },
+        {
+          "title": "눈에 좋은 음식혹은 제품알려주세요~",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70601&docId=212979255&answerNo=3&qb=7KSR64WEIOy5qOy5qO2VqCDtmanrsJgg6rG06rCVIOuPleuKlA==",
+          "views": 1026,
+          "answers": 5,
+          "askedAt": "2014.12.14"
+        },
+        {
+          "title": "시력에 좋은 음식있나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70601&docId=214392619&answerNo=4&qb=7KSR64WEIOy5qOy5qO2VqCDtmanrsJgg6rG06rCVIOuPleuKlA==",
+          "views": 713,
+          "answers": 5,
+          "askedAt": "2015.01.03"
+        }
+      ]
+    },
+    {
+      "id": "f61e8d4889a230ce",
+      "urls": [
+        "https://hanoelswould.com/entry/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98-%EC%A7%80%EC%9B%90%EA%B8%88-%EB%8C%80%EC%83%81%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95-%EC%A7%80%EA%B8%89%EC%9D%BC%EA%B9%8C%EC%A7%80-%ED%95%9C%EB%B2%88%EC%97%90-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94"
+      ],
+      "guide": {
+        "direction": "검색자는 고용보험 '가입'과 보험료 '지원 신청'이 별개인지, 이미 가입했으면 어디서 환급받는지에서 막힌다. 고수 제목의 대상·방법·지급일 나열을 넘어 미가입자와 기가입자의 경로를 나누고, 보험료 납부 후 실제 돌려받는 금액까지 보여준다. 대상 조건표 → 등급별 환급 계산 → 신청처·서류·지급 확인 순서로 끝낸다.",
+        "searchTargets": [
+          "소상공인 고용보험료 지원",
+          "소상공인 고용보험 가입 방법",
+          "소상공인 고용보험료 환급",
+          "소상공인 고용보험료 납부"
+        ],
+        "mustInclude": [
+          "미가입자(토탈서비스 가입·지원 동시 신청)와 기가입자(소상공인24) 경로 분기표 (확인 필요: 공고)",
+          "기준보수 등급별 월 보험료·지원율 50~80%·실부담액 계산표 (확인 필요: 중기부 공고)",
+          "지원 기간, 소급 적용 여부, 체납 시 처리, 환급 지급 시기 (확인 필요: 소진공 공고)",
+          "연말 시점의 2026년 접수 마감 여부와 2027년 공고 일정 (확인 필요: 소상공인24)",
+          "충남 등 지자체 추가 지원과 중복 가능 여부 (확인 필요: 각 지자체 공고)"
+        ],
+        "mustAvoid": [
+          "고용보험료 '지원'을 폐업 후 받는 실업급여나 산재보험료 지원과 섞어 설명하는 것",
+          "50~80% 환급을 누구나 80%인 것처럼 쓰거나 지난 연도 지원율·지급일을 올해 것으로 옮기는 것",
+          "중기부 지원과 지자체 지원의 대상·신청처를 하나의 조건으로 합치는 것"
+        ],
+        "checkBefore": [
+          "해당 연도 지원 대상·등급별 지원율·기간·접수 마감: 중소벤처기업부·소상공인시장진흥공단 공고, 소상공인24",
+          "자영업자 고용보험 가입 요건·기준보수·보험료율: 근로복지공단 고용·산재보험 토탈서비스"
+        ],
+        "solves": [
+          "가입과 지원 신청을 어디서 할지 모름 → 가입 여부별 신청 경로와 순서를 분리",
+          "내가 얼마를 돌려받는지 모름 → 등급별 납부액·환급액·실부담액 계산표 제공",
+          "지자체 지원도 함께 받는지 헷갈림 → 중앙·지자체 지원의 중복 확인 항목 정리"
+        ],
+        "actionTitles": [
+          "소상공인 고용보험료 지원 신청 방법, 가입부터 환급까지 순서 확인",
+          "소상공인 고용보험료 환급액 계산하고 지원 대상 확인하는 법",
+          "소상공인 고용보험 가입 방법, 이미 가입한 경우의 지원 신청까지"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "소상공인 지원, 경영안정바우처 말고 또 뭐가....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=601&docId=494114730&answerNo=7&qb=7IaM7IOB6rO17J24IOqzoOyaqeuztO2XmCDsp4Dsm5DquIgg7ZWc67KI",
+          "views": 1077,
+          "answers": 21,
+          "askedAt": "2026.07.12"
+        },
+        {
+          "title": "자영업자 고용보험료 지원해준다는데",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6080402&docId=492725628&answerNo=6&qb=7IaM7IOB6rO17J24IOqzoOyaqeuztO2XmCDsp4Dsm5DquIgg7ZWc67KI",
+          "views": 369,
+          "answers": 8,
+          "askedAt": "2026.08.06"
+        },
+        {
+          "title": "충남 1인 자영업자 고용보험 지원, 신청 절차....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40703&docId=495512981&answerNo=1&qb=7IaM7IOB6rO17J24IOqzoOyaqeuztO2XmCDsp4Dsm5DquIgg7ZWc67KI",
+          "views": 346,
+          "answers": 6,
+          "askedAt": "2026.10.12"
+        }
+      ]
+    },
+    {
+      "id": "91a1dce1ed7ce93f",
+      "urls": [
+        "https://whitepebble.tistory.com/entry/%EB%8C%80%ED%83%88%EC%B6%9C-%EB%8F%84%EC%8B%9C%EA%B4%B4%EB%8B%B4-7%ED%99%94-%EC%A4%84%EA%B1%B0%EB%A6%AC-%EC%9C%A0%EB%A0%B9-%EC%A0%80%ED%83%9D-%EA%B4%B4%EB%8B%B4%EA%B3%BC-%EC%82%AC%EB%9D%BC%EC%A7%84-%EA%B0%80%EC%A1%B1%EC%9D%98-%EB%B9%84%EB%B0%80-%EB%8F%84%EC%9C%A4%EC%9D%B4%EC%9D%98-%EC%B9%9C%EA%B5%AC-%EB%A3%A8%EB%8F%8C%ED%94%84"
+      ],
+      "guide": {
+        "direction": "검색자는 7화의 유령 저택 괴담과 가족 실종의 연결을 따라잡고 싶어 하고, 지식인에서는 얼굴을 가린 루돌프가 누구인지 묻는다. 고수 제목처럼 소재를 나열하는 데 그치지 말고 괴담 → 발견한 단서 → 밝혀진 사실 → 남은 의문으로 인과를 풀어준다. 루돌프는 공식 크레딧·공지로 확인되는 범위만 답하고, 미공개면 그렇게 밝힌다.",
+        "searchTargets": [
+          "대탈출 도시괴담 7화",
+          "대탈출 도시괴담 줄거리",
+          "대탈출 도시괴담 몇부작",
+          "대탈출 도시괴담 7화 고경표"
+        ],
+        "mustInclude": [
+          "유령 저택 괴담·사라진 가족·도윤이·루돌프의 관계도 (확인 필요: 7화 본편)",
+          "방 이동 순서별 단서와 해결 방법 정리표 (확인 필요: 7화 본편)",
+          "루돌프 역 배우의 공개 여부 (확인 필요: 엔딩 크레딧·제작진 공식 계정)",
+          "7화에서 고경표 등 출연진이 맡은 결정적 장면 (확인 필요: 본편)",
+          "총 몇부작·공개일·다시보기 플랫폼 (확인 필요: 공식 프로그램 페이지)"
+        ],
+        "mustAvoid": [
+          "가면 속 루돌프의 정체를 체형·목소리로 추측해 특정인 실명을 거론하는 것",
+          "도입부에서 가족 실종의 결말을 스포일러 경고 없이 공개하는 것",
+          "이전 시즌이나 다른 대탈출 시리즈의 에피소드·출연진을 섞어 쓰는 것"
+        ],
+        "checkBefore": [
+          "7화의 등장인물 이름, 단서 순서, 결말 또는 다음 회 연결 여부: 공식 플랫폼 본편",
+          "루돌프 배우 정보와 총 회차·공개 일정: 엔딩 크레딧, 프로그램 공식 페이지·SNS"
+        ],
+        "solves": [
+          "7화 괴담과 가족의 비밀 연결이 헷갈림 → 단서 순서와 인물 관계도로 정리",
+          "루돌프가 누구인지 궁금함 → 극 중 역할과 배우 공식 공개 여부를 나눠 답변",
+          "전체 분량을 모름 → 몇부작인지와 7화의 위치를 기본정보 표로 확인"
+        ],
+        "actionTitles": [
+          "대탈출 도시괴담 7화 줄거리 확인, 유령 저택 단서와 가족의 비밀",
+          "대탈출 도시괴담 7화 루돌프 정체, 공식 공개 여부 확인하기",
+          "대탈출 도시괴담 몇부작인지 확인하고 7화 유령 저택 따라잡기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "대탈출 도시괴담 유령저택괴담",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30505&docId=496453308&answerNo=0&qb=64yA7YOI7LacIOuPhOyLnOq0tOuLtCDspITqsbDrpqwg7Jyg66C5IOyggO2DnQ==",
+          "views": 26,
+          "answers": 0,
+          "askedAt": "2026.12.23"
+        }
+      ]
+    },
+    {
+      "id": "ee142041cba96707",
+      "urls": [
+        "https://jjanggu1612.tistory.com/entry/%EC%88%98%EB%8F%84-%EB%8F%99%ED%8C%8C-%EB%B0%A9%EC%A7%80-%EB%B0%A9%EB%B2%95-%EC%98%81%ED%95%98-%EB%82%A0%EC%94%A8%EC%97%90-%EA%BC%AD-%ED%95%98%EC%84%B8%EC%9A%94"
+      ],
+      "guide": {
+        "direction": "검색자는 '물을 틀까 말까, 몇 도부터 얼마나'에서 막혀 있고, 적게 틀면 얼더라는 불안도 있다. '영하에 꼭 하라'는 제목을 넘어 기온·노출 위치·외출 여부에 따라 할 일이 달라지게 갈라 준다. 기온별 조건표와 계량기함·노출 배관·보일러 점검표로 오늘 밤 조치를 바로 정하게 한다.",
+        "searchTargets": [
+          "수도 동파방지 물트는법",
+          "수도 동파방지 기온",
+          "수도 동파 방지 열선",
+          "수도 동파 방지 커버"
+        ],
+        "mustInclude": [
+          "기온 구간별 조치표: 보온만·물 틀기·외출 시 대응 (기준 온도 확인 필요: 지자체 상수도본부)",
+          "계량기함·노출 배관·보일러 배관별 보온재·커버·열선 비교표",
+          "밤새 틀 때 물 사용량과 요금 계산식 (요금 단가 확인 필요: 거주지 상수도 요금표)",
+          "이미 얼었을 때 녹이는 순서와 계량기 파손 시 신고처 (확인 필요: 관할 상수도사업소)"
+        ],
+        "mustAvoid": [
+          "'영하 5도부터 틀면 안전'처럼 지식인 답변의 기준을 노출 정도 구분 없이 단정하기",
+          "열선을 겹쳐 감아도 된다는 식의 설명. 화재 위험이 있으니 제품 설명서의 설치 조건을 따르게 할 것",
+          "언 배관에 토치·끓는 물을 쓰라는 안내"
+        ],
+        "checkBefore": [
+          "동파 예보 단계별 기온 기준과 권장 물 흘림 양: 서울아리수본부 또는 거주지 상수도사업본부 공지",
+          "계량기 동파 교체 비용 부담 주체: 지자체 수도급수 조례",
+          "열선 겹침·보온재 덮기 금지 등 안전 수칙: 소방청 안내와 제품 설명서"
+        ],
+        "solves": [
+          "물을 틀어도 양이 적으면 언다 → 기온별 흘림 양을 종이컵 기준으로 표 제시",
+          "내일 영하 6도인데 틀까 말까 → 기온·배관 노출·외출 여부로 판단하는 조건표",
+          "커버·열선·보온재 중 무엇을 살까 → 설치 위치별 적합성과 주의점 비교"
+        ],
+        "actionTitles": [
+          "수도 동파방지 물 트는 법, 기온별 흘림 양 확인하고 밤새 지키기",
+          "수도 동파 방지 커버·열선 비교, 설치 위치에 맞게 고르는 법",
+          "수도 동파 방지 방법, 외출 전 계량기·배관 체크리스트 확인"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "수도관 동파방지로 물을 틀어놓는데요",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80902&docId=292368349&answerNo=4&qb=7IiY64+EIOuPme2MjCDrsKnsp4Ag7JiB7ZWYIOuCoOyUqA==",
+          "views": 13670,
+          "answers": 4,
+          "askedAt": "2018.01.13"
+        },
+        {
+          "title": "영하날씨 물",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=815&docId=480062552&answerNo=2&qb=7IiY64+EIOuPme2MjCDrsKnsp4Ag7JiB7ZWYIOuCoOyUqA==",
+          "views": 508,
+          "answers": 2,
+          "askedAt": "2025.01.07"
+        },
+        {
+          "title": "수도 동파방지 할려면~~",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=612&docId=490988538&answerNo=6&qb=7IiY64+EIOuPme2MjCDrsKnsp4Ag7JiB7ZWYIOuCoOyUqA==",
+          "views": 375,
+          "answers": 6,
+          "askedAt": "2026.11.08"
+        }
+      ]
+    },
+    {
+      "id": "1d3283a7f04eb1b6",
+      "urls": [
+        "https://tali.kr/code-block-language"
+      ],
+      "guide": {
+        "direction": "검색자는 코드블록에 언어명을 왜, 어디에 적는지와 색 강조가 안 나오는 원인에서 막힌다. '이유' 설명에 그치지 말고 지정 전후 화면과 마크다운·티스토리별 입력법을 보여 준다. 언어 식별자 표와 '색이 안 나올 때' 점검 순서로 끝내되, C언어 IDE인 Code::Blocks와는 첫 문단에서 구분한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "같은 코드의 언어 지정 전후 화면 비교",
+          "백틱 3개 뒤에 언어명을 적는 입력 예시와 결과",
+          "C·C++·Java·Python·JS·Bash 등 언어 식별자 정리표",
+          "티스토리 코드블록·문법 강조 설정 순서 (확인 필요: 티스토리 관리 화면·공식 도움말)",
+          "언어 지정은 표시용이며 코드 실행·컴파일 오류를 고치지 않는다는 구분"
+        ],
+        "mustAvoid": [
+          "Code::Blocks의 컴파일러 설치·출력창 문제를 본문에 섞어 주제를 흐리기",
+          "모든 편집기에서 언어만 적으면 색이 입혀진다고 단정하기. 플랫폼·강조 라이브러리마다 다름"
+        ],
+        "checkBefore": [
+          "플랫폼별 지원 언어명과 표기: GitHub Docs, highlight.js·Prism 공식 문서",
+          "현재 티스토리 에디터의 코드블록 언어 선택과 플러그인 동작: 관리 화면에서 확인"
+        ],
+        "solves": [
+          "코드를 블록 처리해도 원하는 색이 안 나옴 → 언어 지정과 플랫폼 지원 여부 점검 순서",
+          "'코드블럭' 검색에 C언어 프로그램 질문이 섞임 → 문서의 코드블록과 Code::Blocks 구분"
+        ],
+        "actionTitles": [
+          "코드블럭 언어 지정하는 법, 색상 강조가 안 될 때 확인할 것",
+          "마크다운 코드블럭 언어 지정 이유, 전후 비교로 바로 확인하기",
+          "티스토리 코드블럭 언어 설정하는 법과 언어별 표기 확인"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "c언어(코드블럭)에 관한 질문 출력창이 안나....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1302&docId=241142656&answerNo=1&qb=7L2U65Oc67iU65+tIOyWuOyWtCDsp4DsoJU=",
+          "views": 1911,
+          "answers": 1,
+          "askedAt": "2015.12.21"
+        },
+        {
+          "title": "C언어 C6385 오류 코드",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1040101&docId=389835191&answerNo=1&qb=7L2U65Oc67iU65+tIOyWuOyWtCDsp4DsoJU=",
+          "views": 460,
+          "answers": 1,
+          "askedAt": "2021.05.16"
+        },
+        {
+          "title": "소스 코드를 code ~~ /code로 블럭 처리하였을때 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1040101&docId=179135621&answerNo=1&qb=7L2U65Oc67iU65+tIOyWuOyWtCDsp4DsoJU=",
+          "views": 274,
+          "answers": 1,
+          "askedAt": "2013.08.22"
+        }
+      ]
+    },
+    {
+      "id": "1b430ba8e8e2e699",
+      "urls": [
+        "https://avatar72.tistory.com/entry/%EB%8D%B0%EC%8A%A4%ED%8B%B4%ED%8C%8C%EC%9B%8C-IR-BOOK-%EB%B6%84%EC%84%9D-1%EC%B2%9C%EC%96%B5-%EC%88%98%EC%A3%BC%EC%97%90%EB%8F%84-%EC%A3%BC%EA%B0%80-%ED%95%98%EB%9D%BD%ED%95%9C-%EC%9D%B4%EC%9C%A0%EB%8A%94"
+      ],
+      "guide": {
+        "direction": "검색자는 '1천억 수주라는데 왜 주가가 빠지나'에서 막힌다. IR BOOK 요약을 넘어 수주액의 계약 기간·매출 인식 시점, 이익률, 자금 조달과 잠재 매도 물량을 공시와 대조해야 한다. 원인 후보별 확인표와 수주→매출 계산으로 독자가 확인된 요인과 추정을 직접 가르게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "1천억 수주의 계약 상대·금액·기간·정정 여부 표 (확인 필요: DART·KIND)",
+          "최근 연 매출 대비 수주액 비율과 연도별 매출 인식 가정 계산 (확인 필요: 사업보고서)",
+          "수주 공시일 전후 주가·거래량과 같은 기간 지수·업종 비교 (확인 필요: KRX)"
+        ],
+        "mustAvoid": [
+          "IR BOOK의 전망치를 확정 실적처럼 옮기기"
+        ],
+        "checkBefore": [
+          "1천억 수주가 단일 계약인지 누적인지, 확정 계약인지: DART 공시와 회사 IR 원문",
+          "IR BOOK의 작성일과 이후 정정 공시: 회사 홈페이지·DART"
+        ],
+        "solves": [
+          "수주 1천억인데 주가 하락 → 매출 시점·수익성·물량 부담을 나눠 확인하는 표",
+          "IR BOOK의 수주가 실적에 언제 잡히는지 불명확 → 계약 기간 기준 계산 예시"
+        ],
+        "actionTitles": [
+          "데스틴파워 1천억 수주에도 주가 하락, 공시로 원인 확인하는 법",
+          "데스틴파워 IR BOOK 분석, 수주가 매출이 되는 시점 확인하기",
+          "데스틴파워 주가 판단 전 수주 계약·잠재 물량 확인하는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "533ab7c0be05e8d7",
+      "urls": [
+        "https://withstar.tistory.com/entry/%EC%97%90%EB%A5%B4%EB%85%B8-%ED%81%B4%EB%9E%98%EC%8B%9D-%EC%B2%AD%EC%A3%BC-%EC%8B%A0%ED%98%BC%ED%8A%B9%EA%B3%B5-12%EC%9B%94-28%EC%9D%BC-%EB%86%93%EC%B9%98%EA%B8%B0-%EC%89%AC%EC%9A%B4-3%EA%B0%80%EC%A7%80"
+      ],
+      "guide": {
+        "direction": "검색자는 12월 28일 신혼특공을 앞두고 분양가·평수·입주일을 한 번에 보고, 자신이 넣을 수 있는지 판단하려 합니다. 고수 글 제목은 '놓치기 쉬운 3가지'에 머무니, 자격 판정과 자금 계산까지 이어 주면 더 낫습니다. 자격 조건표 → 타입별 분양가·납부일정 계산표 → 접수 전 체크리스트 순으로 끝냅니다.",
+        "searchTargets": [
+          "에르노 클래식 청주 분양가",
+          "에르노 클래식 청주 평수",
+          "에르노 클래식 청주 입주일",
+          "오창 에르노 클래식"
+        ],
+        "mustInclude": [
+          "특공 접수일 12월 28일과 당첨자 발표·계약일 일정표 (확인 필요: 청약홈 모집공고)",
+          "신혼특공 판정표: 혼인기간·무주택·소득·자산·통장 요건 (확인 필요: 모집공고)",
+          "타입별 전용면적·신혼특공 배정 세대수·분양가 비교표 (확인 필요: 모집공고)",
+          "정확한 위치(오창 여부)와 입주 예정월 (확인 필요: 모집공고·사업주체)"
+        ],
+        "mustAvoid": [
+          "자동완성의 '에르노 클래식 경량패딩'은 의류 검색어이므로 아파트 글에 섞지 않기",
+          "신혼특공 일반 기준을 이 단지 조건처럼 옮겨 적거나 일반공급 1순위 일정과 혼동하기"
+        ],
+        "checkBefore": [
+          "12월 28일이 신혼특공 접수일이 맞는지, 접수 시간과 방법: 청약홈의 해당 단지 입주자모집공고",
+          "공식 단지명·위치·타입·분양가·입주 예정월: 모집공고와 사업주체 분양 홈페이지"
+        ],
+        "solves": [
+          "에르노 클래식 청주 분양가가 궁금함 → 타입별 분양가와 납부 시점별 필요 현금 계산표",
+          "에르노 클래식 청주 평수를 고르기 어려움 → 전용면적·특공 배정 세대수 비교표",
+          "에르노 클래식 청주 입주일을 알고 싶음 → 입주 예정월과 잔금 준비 시점 정리"
+        ],
+        "actionTitles": [
+          "에르노 클래식 청주 신혼특공 자격 확인, 12월 28일 접수 전 체크",
+          "에르노 클래식 청주 분양가 확인하고 신혼특공 자금 계산하는 법",
+          "에르노 클래식 청주 평수·입주일 비교하고 신혼특공 타입 고르기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "bfda5fb11360c77a",
+      "urls": [
+        "https://simplelifeguide.com/entry/%EA%B7%BC%EB%A1%9C%EC%9E%A5%EB%A0%A4%EA%B8%88-%ED%99%95%EC%A0%95%EC%9D%BC-%ED%99%95%EC%A0%95%EA%B8%88%EC%95%A1-%ED%99%95%EC%9D%B8%EB%B6%80%ED%84%B0-%EC%8B%9C%EA%B0%84%EA%B9%8C%EC%A7%80-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "검색자는 '심사단계' 화면의 금액이 확정인지, 언제 어디서 결정금액을 보는지에서 막혀 있습니다. 고수 글의 '확정일·시간 총정리'에서 나아가, 12월 말 시점에 맞춰 정기·반기·기한 후 신청을 먼저 갈라 줘야 합니다. 신청유형별 일정표와 홈택스 조회 순서, 신청금액과 결정금액이 다를 때의 점검표로 끝냅니다.",
+        "searchTargets": [
+          "근로장려금 확정일"
+        ],
+        "mustInclude": [
+          "정기·반기·기한 후 신청별 심사·확정·지급 시기 비교표 (확인 필요: 국세청 안내)",
+          "12월 지급 대상인 상반기 반기분·기한 후 신청분 일정 (확인 필요: 국세청 보도자료)",
+          "심사진행상황과 '결정금액'을 보는 홈택스·손택스 메뉴 순서 (확인 필요: 홈택스)",
+          "신청금액 151만 1000원 질문 사례로 신청금액과 결정금액 차이 설명",
+          "감액·지급 제외 점검표: 소득·재산·가구원·체납 (확인 필요: 국세청 요건)"
+        ],
+        "mustAvoid": [
+          "'심사단계면 거의 확정'이라고 답하거나 화면의 신청금액을 받을 돈처럼 쓰기",
+          "'당일 새벽 01시~09시 입금'이라는 지식인 답변을 공식 입금 시간처럼 옮기기",
+          "지난 8월 27일 정기분 일정을 앞으로 받을 지급일처럼 안내하기"
+        ],
+        "checkBefore": [
+          "2026년 상반기 반기분의 실제 지급일과 지급 완료 여부: 국세청 보도자료",
+          "기한 후 신청분의 지급 기한과 감액 비율: 국세청 장려금 안내·홈택스",
+          "8월 27일 정기분 지급일과 결정금액 조회 메뉴 명칭: 국세청 공지·홈택스 화면"
+        ],
+        "solves": [
+          "'심사단계'인데 확정인지 모름 → 심사중·결정·지급 단계별 의미와 금액 변동 가능성 표",
+          "확정 금액을 어디서 보는지 모름 → 홈택스 로그인부터 '결정금액' 확인까지 순서",
+          "정기분 확정이 언제인지 모름 → 신청유형을 먼저 고르고 해당 일정을 찾는 비교표"
+        ],
+        "actionTitles": [
+          "근로장려금 확정일 조회, 심사단계에서 결정금액 확인하는 법",
+          "근로장려금 확정일 언제? 정기·반기·기한 후 일정 확인",
+          "근로장려금 확정일 확인, 신청금액과 결정금액 비교하는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "2026 근로장려금 6월 25일에 지급 예정이라는데",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60804&docId=493798870&answerNo=4&qb=6re866Gc7J6l66Ck6riIIO2ZleygleydvCDtmZXsoJXquIjslaEg7Iuc6rCE",
+          "views": 2673,
+          "answers": 7,
+          "askedAt": "2026.06.11"
+        },
+        {
+          "title": "근로장려금 8월 27일 지급일, 정확히 알고 계....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60804&docId=494828701&answerNo=2&qb=6re866Gc7J6l66Ck6riIIO2ZleygleydvCDtmZXsoJXquIjslaEg7Iuc6rCE",
+          "views": 1981,
+          "answers": 15,
+          "askedAt": "2026.08.21"
+        },
+        {
+          "title": "근로장려금 확정",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40301&docId=494835306&answerNo=2&qb=6re866Gc7J6l66Ck6riIIO2ZleygleydvCDtmZXsoJXquIjslaEg7Iuc6rCE",
+          "views": 1204,
+          "answers": 5,
+          "askedAt": "2026.08.21"
+        }
+      ]
+    },
+    {
+      "id": "8e6f2002c6f25819",
+      "urls": [
+        "https://healphy.co.kr/%eb%8b%b4%eb%8f%84%ec%95%94%ec%9d%b4%eb%9e%80-%ec%83%9d%ec%a1%b4%ec%9c%a8/"
+      ],
+      "guide": {
+        "direction": "검색자는 진단받은 병기와 위치에서 생존율이 어느 정도이고 수술이 가능한지를 알고 싶어 합니다. 고수 글이 '왜 달라지는지'를 설명한다면, 간내·간문부·원위부 위치와 절제 가능 여부, 림프절, 절제면까지 연결해 읽게 해 주는 것이 개선점입니다. 위치별 비교표, 통계 읽는 법, 진료 때 물을 질문 목록으로 마무리합니다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "간내·간문부·원위부 담도암의 증상·수술 방식 비교표 (확인 필요: 국가암정보센터)",
+          "최신 5년 상대생존율과 집계 기간, 담낭암 포함 여부 (확인 필요: 중앙암등록본부)",
+          "절제 가능 여부·림프절 침범·절제면 잔존암이 예후를 가르는 이유",
+          "진료 질문표: 암 위치, 병기, 절제 가능성, 보조항암, 황달 처치, 유전자검사"
+        ],
+        "mustAvoid": [
+          "담낭 및 기타 담도암 통계를 담관암 병기별 생존율처럼 제시하기",
+          "출처 없는 3기 생존율 수치를 쓰거나 개인의 남은 기간처럼 해석하기",
+          "지식인 답변의 중입자치료·통합 암치료 홍보를 효과가 확립된 치료처럼 옮기기"
+        ],
+        "checkBefore": [
+          "생존율 수치·집계 연도·분류 기준: 국가암정보센터와 중앙암등록본부의 최신 국가암등록통계",
+          "위치별 병기 체계와 표준치료: 국가암정보센터, 관련 학회 진료지침",
+          "면역·표적치료의 국내 허가와 건강보험 적용 현황: 식약처, 건강보험심사평가원"
+        ],
+        "solves": [
+          "담도암 생존율이 어느 정도인지 모름 → 출처·연도를 밝힌 통계와 읽는 법",
+          "2기·3기 수치가 자료마다 다름 → 위치·절제 여부·림프절·절제면 조건별 설명",
+          "치료 방법을 알고 싶음 → 절제 가능·불가능으로 나눈 치료 흐름표"
+        ],
+        "actionTitles": [
+          "담도암 생존율 확인하는 법, 병기와 암 위치로 나눠 읽기",
+          "담도암 생존율 병기별 비교 전 수술 가능 여부와 위치 확인",
+          "담도암 생존율 통계 보는 법과 진료 때 물어볼 항목 확인"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "담도암 생존율과 치료 방법이 어떻게 되나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70116&docId=480181983&answerNo=11&qb=64u064+E7JWU7IOd7KG07Jyo",
+          "views": 3147,
+          "answers": 11,
+          "askedAt": "2026.12.22"
+        },
+        {
+          "title": "담도암 생존율 알 수 있나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70301&docId=492041929&answerNo=1&qb=64u064+E7JWU7IOd7KG07Jyo",
+          "views": 1986,
+          "answers": 1,
+          "askedAt": "2026.02.19"
+        },
+        {
+          "title": "담도암 생존율 어느정도인가요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70301&docId=490231647&answerNo=1&qb=64u064+E7JWU7IOd7KG07Jyo",
+          "views": 1451,
+          "answers": 1,
+          "askedAt": "2025.11.17"
+        }
+      ]
+    },
+    {
+      "id": "2a807a852ac95f2e",
+      "urls": [
+        "https://astrowise.tistory.com/entry/%EC%B0%A8%EB%9F%89%EC%9A%A9-%EA%B0%80%EC%8A%B5%EA%B8%B0-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95-%EC%B4%88%EC%9D%8C%ED%8C%8C%C2%B7%EB%AC%B4%EC%84%A0-%EB%B9%84%EA%B5%90%EC%99%80-%EC%9C%A0%EB%A6%AC-%EA%B9%80%EC%84%9C%EB%A6%BC%C2%B7%EC%84%B8%EA%B7%A0-%EC%A3%BC%EC%9D%98"
+      ],
+      "guide": {
+        "direction": "자동완성이 다이소·루메나·벤딕트, 필터, 효과로 갈리는 만큼, 검색자는 '싼 것으로 충분한지, 차 안에서 효과가 있는지'에서 막혀 있다. 고수 제목의 초음파·무선 비교에 더해 가습량·물통·세척 구조·전원 방식을 모델별로 대조하면 앞설 수 있다. 주행 시간과 관리 성향별 선택표, 김서림·세척 체크리스트로 구매 결정을 끝내 준다.",
+        "searchTargets": [
+          "다이소 차량용 가습기",
+          "차량용 가습기 효과",
+          "차량용 가습기 필터",
+          "차량용 가습기 추천"
+        ],
+        "mustInclude": [
+          "다이소·루메나·벤딕트 비교표: 가격·가습량·물통·전원·필터 (확인 필요: 판매 페이지)",
+          "초음파식과 필터(기화)식 차이: 분무량·백분(하얀 가루)·세척·필터 교체비",
+          "무선형의 1회 충전 사용시간과 컵홀더 규격 적합 여부 (확인 필요: 제품 사양)",
+          "김서림 대처 순서: 가습 중지 → 앞유리 성에 제거 모드·에어컨 → 외기 순환"
+        ],
+        "mustAvoid": [
+          "직접 써 본 것처럼 쓰는 '내돈내산' 후기와 측정하지 않은 습도 상승치",
+          "물통에 가습기 살균제·소독제를 넣어 관리하라는 식의 안내",
+          "감기·비염이 낫는다는 건강 효능 단정, 에어백 전개 부위 근처 거치 추천"
+        ],
+        "checkBefore": [
+          "비교할 모델의 현재 판매 여부·가격·사양: 제조사 공식몰, 다이소몰",
+          "국산 표기는 브랜드 국적과 제조국을 구분해 확인: 상품 상세의 제조국 표시"
+        ],
+        "solves": [
+          "다이소 제품으로 충분한가 → 주행 시간·세척 편의·전원 방식별 선택 조건표",
+          "필터가 필요한가 → 필터식·초음파식의 교체비와 세척 주기 비교"
+        ],
+        "actionTitles": [
+          "차량용 가습기 추천 전 확인: 초음파·무선 비교하고 김서림 막는 법",
+          "다이소 차량용 가습기와 루메나·벤딕트, 필터·세척 비교해 고르는 법",
+          "차량용 가습기 효과 확인하고 겨울철 세균·김서림 줄이는 사용법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "3707f06dde852682",
+      "urls": [
+        "https://kinghell.tistory.com/entry/PHEV-%EC%9E%A5%EA%B8%B0%EC%A3%BC%EC%B0%A8-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EA%B4%80%EB%A6%AC-%EB%AA%87-%EC%A3%BC-%EC%84%B8%EC%9B%8C%EB%91%98-%EB%95%8C-%EB%B0%A9%EC%A0%84-%EB%A7%89%EB%8A%94-%EB%B2%95"
+      ],
+      "guide": {
+        "direction": "지식인의 '하이브리드 한 달 미운행'처럼, 검색자는 구동용 고전압 배터리가 남아 있어도 12V 보조배터리가 방전될 수 있다는 지점에서 막힌다. 고수 제목의 '몇 주'를 2주 이내·1개월·그 이상으로 나누고, 충전 케이블 연결 여부와 겨울 실외 주차까지 답하면 앞선다. 출차 전 설정, 주차 중 점검, 방전 시 시동 순서를 체크리스트로 끝내 준다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "12V 보조배터리와 고전압 배터리의 역할 차이, 방전 시 증상 구분표",
+          "12V 리셋 버튼·보호 기능의 적용 차종과 사용 순서 (확인 필요: 현대·기아 설명서)"
+        ],
+        "mustAvoid": [
+          "HEV의 관리법을 외부 충전이 되는 PHEV에 그대로 적용하는 것"
+        ],
+        "checkBefore": [
+          "차종별 장기주차 지침·권장 충전량: 제조사 취급설명서(웹 매뉴얼)의 장기 보관 항목",
+          "12V 배터리 종류·위치와 점프 가능 단자: 해당 차종 설명서, 공식 서비스센터"
+        ],
+        "solves": [
+          "한 달 안 타면 방전되나 → 12V 방전 요인과 기간별 조치표로 판단",
+          "READY가 안 들어온다 → 12V 리셋·점프·긴급출동 순서로 대응"
+        ],
+        "actionTitles": [
+          "PHEV 장기주차 전 확인할 것, 몇 주 세워도 배터리 방전 막는 법",
+          "하이브리드 한 달 미운행, 12V 방전 확인하고 다시 시동 거는 법",
+          "PHEV 장기주차 배터리 충전량 확인과 블랙박스 설정 체크리스트"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "하이브리드 차량 한달간 미운행",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=8110102&docId=494364533&answerNo=5&qb=cGhldiDsnqXquLDso7zssKgg67Cw7YSw66asIOyEuOybjOuRmCDrsKnsoIQ=",
+          "views": 385,
+          "answers": 5,
+          "askedAt": "2026.08.14"
+        }
+      ]
+    },
+    {
+      "id": "0c361b5627c70673",
+      "urls": [
+        "https://niscity.com/minus-account-extension-denial-strategy/"
+      ],
+      "guide": {
+        "direction": "지식인 질문은 무직·신용점수 하락·첫 연장 상황에서 '내 마통이 연장될까, 안 되면 당장 다 갚아야 하나'에 몰려 있다. 고수 제목의 거절 사유 나열을 넘어 전액 연장·감액·일부 상환·금리 인상·거절의 갈림길을 상황별로 보여 주면 앞선다. 만기 전 점검 순서, 감액 시 상환액 계산, 거절 시 대안으로 대응을 끝내 준다.",
+        "searchTargets": [
+          "하나은행 마이너스통장 연장",
+          "우리은행 마이너스통장 연장",
+          "카카오뱅크 마이너스통장 연장",
+          "국민은행 마이너스통장 연장"
+        ],
+        "mustInclude": [
+          "상황별 판단표: 무직·이직·소득 감소·연체·신용점수 하락·타대출 증가",
+          "은행별 신청 가능 시점·앱 경로·주말 처리 비교표 (확인 필요: 각 은행 안내)",
+          "감액 계산 예: 사용잔액 − 새 한도 = 만기까지 갚을 금액 (가정 수치로 명시)",
+          "거절 시 순서: 감액 연장 협의 → 분할상환 전환·대환 → 연체 전 채무조정 상담",
+          "영상통화 등 본인확인과 만기일 당일 신청 가능 여부 (확인 필요: 해당 은행)"
+        ],
+        "mustAvoid": [
+          "지식인 답변의 CCC 등 은행 내부등급 기준을 모든 은행의 공통 기준처럼 쓰는 것",
+          "'무직이면 무조건 거절' 또는 '은행은 손해라 연장해 준다' 식의 단정",
+          "재직·소득 서류를 꾸미는 방법 암시, 대부업·작업대출로 메우라는 안내"
+        ],
+        "checkBefore": [
+          "은행별 연장 심사·신청 기간·비대면 가능 조건: 각 은행 앱 공지와 상품설명서, 고객센터",
+          "만기 미상환 시 연체이자 부과와 연체정보 등록 기준: 대출 약정서, 한국신용정보원"
+        ],
+        "solves": [
+          "무직·소득 감소인데 연장되나 → 심사 변수별 점검표와 감액 대비 상환 계획",
+          "주말·만기 직전에도 되나 → 은행별 접수·심사 시간 비교와 미리 신청할 시점",
+          "연장이 거절되면 → 상환액 계산 후 분할상환·대환·채무조정 순서 안내"
+        ],
+        "actionTitles": [
+          "마이너스통장 연장 거절 사유 확인하고 만기 전에 대응하는 법",
+          "무직·신용점수 하락 때 마이너스통장 연장, 신청 전 확인할 것",
+          "은행별 마이너스통장 연장 신청 비교, 주말·영상통화까지 확인"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "하나은행 마이너스통장 연장",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40105&docId=494518717&answerNo=2&qb=66eI7J2064SI7Iqk7Ya17J6l7Jew7J6l",
+          "views": 992,
+          "answers": 8,
+          "askedAt": "2026.07.30"
+        },
+        {
+          "title": "마이너스 통장 연장 주말에도 되나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010506&docId=492106367&answerNo=3&qb=66eI7J2064SI7Iqk7Ya17J6l7Jew7J6l",
+          "views": 547,
+          "answers": 5,
+          "askedAt": "2026.02.22"
+        },
+        {
+          "title": "하나은행 첫 마통 첫 연장인데 가능할까요??",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010506&docId=494463279&answerNo=3&qb=66eI7J2064SI7Iqk7Ya17J6l7Jew7J6l",
+          "views": 243,
+          "answers": 7,
+          "askedAt": "2026.07.26"
+        }
+      ]
+    },
+    {
+      "id": "b5d192cc98fd4ee9",
+      "urls": [
+        "https://moduuri1004.tistory.com/11843954"
+      ],
+      "guide": {
+        "direction": "검색자는 '돈은 내가 냈는데 남의 이름으로 낙찰받은 집을 되찾을 수 있나, 돈이라도 받나'에서 막힌다. 고수 글 제목은 판결 요지를 그대로 옮긴 수준이라 반환 범위·청구 시점·처벌 위험이 풀리지 않는다. '소유권 / 돌려받는 돈 / 반환 약정 / 처벌' 4칸 조건표와 자금 증빙 체크리스트로 자기 상황을 판정하게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "자금 부담자·입찰명의인·기존 소유자 3자 관계도와 '소유권은 명의인' 결론",
+          "부동산 자체와 경매대금 중 무엇을 돌려받는지, 이자·취득비용 포함 여부(확인 필요: 판례)",
+          "기존 소유자가 명의신탁을 알았을 때도 명의인이 취득하는지(확인 필요: 대법원 판례)",
+          "부동산실명법상 신탁자·수탁자의 과징금·형사처벌(확인 필요: 국가법령정보센터)",
+          "반환청구 소멸시효와 송금내역·차용증 등 자금 증빙 목록(확인 필요: 판례·변호사)"
+        ],
+        "mustAvoid": [
+          "매매계약의 3자간(중간생략) 명의신탁 법리를 경매에 섞어 쓰기",
+          "명의를 빌려 낙찰받는 방법이나 적발을 피하는 요령으로 읽히는 구성"
+        ],
+        "checkBefore": [
+          "해당 판결의 사건번호·선고일·판시 내용: 대법원 종합법률정보 원문",
+          "부동산실명법의 현행 처벌·과징금 조항과 배우자·종중 등 예외: 국가법령정보센터"
+        ],
+        "solves": [
+          "한정승인 집 경매에 가족이 입찰하고 되팔기를 약속해도 되나 → 자금 출처·약정별 위험 판정표",
+          "낙찰받아도 소유권을 잃을 수 있나, 누가 주인인가 → 명의인 취득 원칙과 대금 반환 관계 정리",
+          "경매와 공매가 다른데 같은 결론인가 → 이 법리의 적용 대상을 구분해 안내(확인 필요: 판례)"
+        ],
+        "actionTitles": [
+          "타인 명의 경매 낙찰, 소유권과 돌려받을 돈 확인하는 법",
+          "경매 계약명의신탁 부당이득 반환, 청구 범위 판례로 확인",
+          "가족 명의로 경매 입찰하기 전, 명의신탁 위험 확인하는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "대법원 경매와 온비드 공매의 차이점??",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40204&docId=36481599&answerNo=1&qb=6rK966ek64yA6riIIOu2gOuLtO2VmOupsCDtg4Dsnbgg66qF7J2YIOyeheywsO2VmOyXrA==",
+          "views": 156567,
+          "answers": 2,
+          "askedAt": "2009.09.02"
+        },
+        {
+          "title": "전세를 들어갈려는데요,,,등기부등본 권리분....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=402&docId=33492174&answerNo=1&qb=6rK966ek64yA6riIIOu2gOuLtO2VmOupsCDtg4Dsnbgg66qF7J2YIOyeheywsO2VmOyXrA==",
+          "views": 7262,
+          "answers": 3,
+          "askedAt": "2007.08.30"
+        },
+        {
+          "title": "부동산 경매 담보가등기",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40204&docId=272554466&answerNo=3&qb=6rK966ek64yA6riIIOu2gOuLtO2VmOupsCDtg4Dsnbgg66qF7J2YIOyeheywsO2VmOyXrA==",
+          "views": 5505,
+          "answers": 3,
+          "askedAt": "2017.03.13"
+        }
+      ]
+    },
+    {
+      "id": "6d2257d95fa1cadf",
+      "urls": [
+        "https://sooahealth.com/entry/2027%EB%85%84-%EB%8F%BC%EC%A7%80%EB%9D%A0%EC%9A%B4%EC%84%B8-%EB%82%98%EC%9D%B4%EB%B3%84-%EC%9E%AC%EB%AC%BC%EC%9A%B4%EA%B3%BC-%EC%9D%BC%EB%B3%B5%EC%9D%80-%EC%96%B4%EB%96%A8%EA%B9%8C"
+      ],
+      "guide": {
+        "direction": "검색자는 자기 출생연도의 2027년 재물운과 일복을 바로 찾고 싶지만, 1~2월 초 출생자는 돼지띠인지부터 헷갈린다. 고수 글 제목은 '나이별'만 내걸어 띠 기준과 연생별 비교가 빈틈이 될 수 있다. 띠 판정 기준을 먼저 보여준 뒤 연생별 재물·일·주의 시기 비교표에서 자기 줄을 찾아 끝내게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "1959·1971·1983·1995·2007년생과 2027년 세는나이 69·57·45·33·21세 표",
+          "설 기준과 입춘 기준에 따른 띠 구분, 2027년 해당 날짜(확인 필요: 한국천문연구원)",
+          "연생별 재물운·일복·지출 주의를 같은 항목으로 나란히 비교한 표"
+        ],
+        "mustAvoid": [
+          "투자·대출·퇴사를 재물운 근거로 권하는 말"
+        ],
+        "checkBefore": [
+          "2027년 간지와 입춘·설 날짜: 한국천문연구원 월력요항"
+        ],
+        "solves": [
+          "나이별 재물운이 궁금함 → 출생연도 5개 구간 비교표로 자기 해 바로 찾기",
+          "일복이 좋은 뜻인지 모호함 → 일이 늘어나는 운과 수입이 느는 운을 나눠 설명"
+        ],
+        "actionTitles": [
+          "2027년 돼지띠운세, 내 출생연도 재물운과 일복 확인하기",
+          "돼지띠 2027년 재물운 확인 전, 설·입춘 띠 기준부터 보기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "d7da20175408ee2c",
+      "urls": [
+        "https://angju.tistory.com/1162",
+        "https://angju.tistory.com/1153"
+      ],
+      "guide": {
+        "direction": "검색자는 장을 볼 때 어떤 아귀가 싱싱한지, 산 것을 찜과 탕 중 무엇에 써야 하는지에서 막힌다. 고수 글 제목은 고르기와 두 요리 차이를 묻지만 생물·냉동·손질육·건아귀별 선택까지는 드러나지 않는다. 구매 형태별 확인 체크리스트와 찜·탕의 부위·손질·양념·조리 순서 비교표로 구매를 결정하게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "생물 아귀의 살 탄력·냄새·간 색 등 신선도 확인점(확인 필요: 수산물 정보 자료)",
+          "생물·냉동·손질육·건아귀의 장단점과 찜·탕 적합도 비교표",
+          "아귀찜과 아귀탕의 부위·데침·양념·조리 시간 차이",
+          "마산식 아귀찜의 건아귀 사용 여부(확인 필요: 창원시 자료)"
+        ],
+        "mustAvoid": [
+          "과메기 고르기까지 한 글에 섞어 아귀 검색 의도를 흐리기",
+          "'겨울아이' 노래·여행·아이젠 등 무관한 자동완성어를 소제목에 끼워 넣기",
+          "아귀 간·콜라겐의 질병 치료나 피부 효능 단정"
+        ],
+        "checkBefore": [
+          "아귀 제철·금어기와 유통 정보: 해양수산부·국립수산과학원",
+          "자동완성이 아귀와 무관하므로 '아귀 고르는 법·아귀찜·아귀탕' 실제 검색어를 다시 조회"
+        ],
+        "solves": [
+          "어떤 아귀를 사야 할지 모름 → 구매 형태별 신선도 체크리스트"
+        ],
+        "actionTitles": [
+          "겨울 아귀 고르는 법, 신선도 확인하고 찜·탕 정하기",
+          "아귀찜과 아귀탕 차이 비교, 장보기 전 아귀 고르는 법",
+          "손질 아귀 고르는 법, 찜용·탕용 부위 비교하고 사기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "db2b2e26232b30dd",
+      "urls": [
+        "https://muramara.com/entry/%ED%95%91%EA%B3%84%EA%B3%A0-%EC%8B%9C%EC%83%81%EC%8B%9D-2151%EB%A7%8C-%EC%82%AC%ED%9D%98-%EB%A7%8C%EC%97%90-%EA%B5%AC%EB%8F%85%EC%9E%90-6%EB%B0%B0-%EB%84%98%EC%97%88%EC%96%B4%EC%9A%94"
+      ],
+      "guide": {
+        "direction": "검색자는 긴 영상을 다 보지 않고 참석자·수상자·대상과 엔딩 단체사진 때 깔린 노래 제목을 찾으려다 막혀 있다. 고수 제목은 '2151만·구독자 6배'라는 화제성만 말해 누가 무슨 상을 받았고 지난 회차와 뭐가 다른지는 비어 있다. 수상 결과표, 참석자 명단, 노래가 나오는 구간, 회차별 비교표를 한 화면씩 배치해 영상 검색 없이 끝내게 한다.",
+        "searchTargets": [
+          "핑계고 시상식 수상자",
+          "핑계고 시상식 참석자",
+          "핑계고 시상식 노래",
+          "핑계고 시상식 대상"
+        ],
+        "mustInclude": [
+          "이번 회차 부문별 수상자 표: 부문·수상자·소감 한 줄 (확인 필요: 뜬뜬 영상)",
+          "참석자 명단과 신규·재참석 구분 (확인 필요: 뜬뜬 영상·더보기란)",
+          "엔딩 단체사진 배경곡의 제목·가수·재생 시점 (확인 필요: 영상 자막·고정 댓글)",
+          "회차별 공개일·대상 수상자·조회수 비교표 (확인 필요: 뜬뜬 회차별 영상)",
+          "'2151만'의 기준 시점과 '6배'의 비교 대상인 구독자 수 (확인 필요: 원문 기사·채널)"
+        ],
+        "mustAvoid": [
+          "지난 회차의 수상자·화제 장면(참석 배우의 소감, 의상 등)을 이번 회차 것으로 섞어 쓰는 것",
+          "하루 조회수, 사흘 조회수, 현재 조회수를 기준 시점 없이 한 수치처럼 비교하는 것"
+        ],
+        "checkBefore": [
+          "이번이 몇 회이고 공개일이 언제인지 유튜브 '뜬뜬 DdeunDdeun' 채널에서 확인(지식인의 '4회·12월 20일'은 검증 전)",
+          "수상 부문·수상자·배경곡은 본편 영상의 자막과 더보기란에서 직접 대조"
+        ],
+        "solves": [
+          "엔딩 노래 제목을 못 찾음 → 곡명·가수와 영상에서 흘러나오는 시점을 표시",
+          "다른 회차와 어떻게 다른지 궁금함 → 회차별 공개일·대상·조회수 비교표 제공",
+          "참석자·수상자를 한 번에 보고 싶음 → 부문별 수상 결과표와 참석자 명단 정리"
+        ],
+        "actionTitles": [
+          "핑계고 시상식 수상자·대상 한눈에 확인하고 엔딩 노래 찾는 법",
+          "핑계고 시상식 참석자 명단 확인, 누가 무슨 상 받았는지 정리",
+          "핑계고 시상식 날짜·대상 회차별 비교, 올해 달라진 점 확인"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "핑계고 시상식, 다른 연예인들은 어떻게 반응....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=61303&docId=496432617&answerNo=2&qb=7ZWR6rOE6rOg7Iuc7IOB7Iud",
+          "views": 117,
+          "answers": 2,
+          "askedAt": "2026.12.23"
+        },
+        {
+          "title": "핑계고 시상식 4회 노래",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=10610&docId=496467460&answerNo=1&qb=7ZWR6rOE6rOg7Iuc7IOB7Iud",
+          "views": 115,
+          "answers": 2,
+          "askedAt": "2026.12.25"
+        },
+        {
+          "title": "핑계고 시상식에서 윤경호 배우의 감동적인 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=10610&docId=496431146&answerNo=3&qb=7ZWR6rOE6rOg7Iuc7IOB7Iud",
+          "views": 94,
+          "answers": 6,
+          "askedAt": "2026.12.22"
+        }
+      ]
+    },
+    {
+      "id": "eeba795d71868c82",
+      "urls": [
+        "https://sweetonion1005.tistory.com/entry/%EC%B9%B4%EB%93%9C-%ED%95%A0%EB%B6%80-%EB%B9%84%EB%8C%80%EB%A9%B4-%EC%8B%A0%EC%B2%AD-%ED%8E%B8%EB%A6%AC%ED%95%9C-%EC%A0%88%EC%B0%A8%EC%99%80-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C"
+      ],
+      "guide": {
+        "direction": "'비대면 할부'를 찾는 사람은 카드 결제 후 할부 전환, 휴대폰 할부 개통, 차량·오토바이 할부가 뒤섞여 내게 맞는 절차부터 헷갈린다. 고수 제목은 '편리한 절차와 주의사항'에 그쳐 전환 가능 시점, 제외 결제, 수수료 부담이 드러나지 않는다. 첫머리에서 목적별로 갈라 준 뒤 카드 할부 전환의 조건표, 앱 신청 순서, 개월별 수수료 계산 예시로 끝낸다.",
+        "searchTargets": [
+          "할부비대면개통"
+        ],
+        "mustInclude": [
+          "카드 할부 전환·휴대폰 비대면 개통·차량 할부를 가르는 첫 화면 구분표",
+          "카드사별 할부 전환 신청 기한·최소 금액·가능 개월 표 (확인 필요: 각 카드사 앱·홈페이지)",
+          "전환이 안 되는 결제 유형 목록: 해외·체크카드 등 해당 여부 (확인 필요: 카드사 약관)",
+          "금액×수수료율×개월로 총수수료를 계산하는 예시 (요율 확인 필요: 카드사·여신금융협회 공시)",
+          "휴대폰 비대면 개통 시 단말기 할부수수료와 카드 할부의 차이 (확인 필요: 통신사 공지)"
+        ],
+        "mustAvoid": [
+          "카드 할부 전환을 현금서비스·카드론·리볼빙과 같은 것처럼 섞어 설명하는 것",
+          "'폰테크'를 할부 활용법으로 소개하거나 개통 대행 업체로 연결하는 것",
+          "무이자 행사가 결제 후 전환에도 그대로 적용된다고 단정하는 것"
+        ],
+        "checkBefore": [
+          "주요 카드사의 결제 후 할부 전환 기한·제외 대상·수수료율을 각 사 공식 앱과 상품설명서에서 확인",
+          "중도 선결제 방법과 남은 수수료 처리, 무이자 혜택 적용 여부를 카드사 약관에서 확인"
+        ],
+        "solves": [
+          "할부비대면개통 검색자가 카드 할부와 혼동 → 목적별 구분표로 휴대폰 개통 절차를 분리 안내",
+          "중고차·오토바이를 비대면 할부로 사려 함 → 카드 할부와 할부금융의 차이를 비교",
+          "비대면 중고차 결제에 무이자 할부가 되는지 궁금 → 수기결제 적용 여부 확인 항목 제시"
+        ],
+        "actionTitles": [
+          "카드 할부 비대면 신청하는 법, 전환 기한과 제외 결제 확인",
+          "카드 할부 전환 전 수수료 계산하는 법, 개월별 부담 비교",
+          "할부비대면개통 신청 전 확인, 카드 할부와 다른 점 비교"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "비대면 현금인출",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40101&docId=452060217&answerNo=3&qb=7ZWg67aAIOu5hOuMgOuptCDtjrjrpqztlZw=",
+          "views": 699,
+          "answers": 5,
+          "askedAt": "2023.08.10"
+        },
+        {
+          "title": "오토바이 할부",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=811&docId=478571501&answerNo=1&qb=7ZWg67aAIOu5hOuMgOuptCDtjrjrpqztlZw=",
+          "views": 459,
+          "answers": 2,
+          "askedAt": "2024.12.04"
+        },
+        {
+          "title": "중고차할부 구매를 해보려고 하는데요",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=8110201&docId=494103240&answerNo=19&qb=7ZWg67aAIOu5hOuMgOuptCDtjrjrpqztlZw=",
+          "views": 372,
+          "answers": 19,
+          "askedAt": "2026.07.08"
+        }
+      ]
+    },
+    {
+      "id": "114e9222cb48ce8e",
+      "urls": [
+        "https://www.uptoinfo.com/feeds/7328999735344462438/comments/default"
+      ],
+      "guide": {
+        "direction": "검색자는 영하권에 롱패딩이 꼭 필요한지, 숏·중경량으로 버틸 수 있는지, 충전재 표기를 어떻게 비교하는지에서 막힌다. 고수 제목은 충전재·기장을 말하지만 영하 11도에서 출퇴근과 장시간 야외 중 어느 조건에 무엇을 고를지가 관건이다. 상황별 조건표와 라벨에서 충전재·솜털 비율·충전량·필파워를 읽는 체크리스트로 후보를 직접 거르게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "영하 11도 기준 출퇴근·차량 이동·장시간 야외별 기장과 보온 사양 조건표",
+          "덕다운·구스다운·폴리 충전재의 보온·무게·세탁·가격대 비교표",
+          "솜털:깃털 비율·충전량(g)·필파워 읽는 법과 권장 기준 (확인 필요: KS·시험기관 자료)",
+          "키에 따라 무릎 위·아래 총장을 실측치로 고르는 법과 트임·투웨이 지퍼 확인",
+          "후보 제품의 충전량·총장·무게·현재가 표 (확인 필요: 브랜드 공식몰)"
+        ],
+        "mustAvoid": [
+          "제조사의 '영하 20도 대응' 같은 문구를 공인 보온 등급처럼 옮기는 것",
+          "필파워 숫자만으로 따뜻함 순위를 매기고 충전량을 빼는 것"
+        ],
+        "checkBefore": [
+          "추천 제품의 충전재 혼용률·충전량·필파워·총장을 브랜드 공식몰 상품정보에서 확인",
+          "'영하 11도'가 어느 지역·날짜의 기온인지 기상청 날씨누리에서 확인"
+        ],
+        "solves": [
+          "영하 몇 도부터 롱패딩을 입는지 모름 → 기온·야외 체류 시간별 착용 조건표",
+          "중경량·숏패딩으로 충분한지 고민 → 충전재·충전량·기장 차이를 비교해 판단",
+          "코스트코 네파 등 가성비 롱패딩이 다른 제품과 어떤지 궁금 → 같은 항목의 비교표"
+        ],
+        "actionTitles": [
+          "롱패딩 추천 전 확인, 영하 11도용 충전재·기장 고르는 법",
+          "롱패딩 충전재 비교하는 법, 솜털 비율·충전량·필파워 확인",
+          "롱패딩 vs 숏패딩 비교, 출퇴근·야외활동별로 고르는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "중경량숏패딩",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=5040103&docId=401027606&answerNo=4&qb=66Gx7Yyo65SpIOyYge2VmCDtlZztjIwg7J6F7J2EIOy2qeyghOyerA==",
+          "views": 934,
+          "answers": 4,
+          "askedAt": "2026.11.17"
+        },
+        {
+          "title": "롱패딩은 영하 몇 도부터 입으면 되나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=5040103&docId=460583484&answerNo=1&qb=66Gx7Yyo65SpIOyYge2VmCDtlZztjIwg7J6F7J2EIOy2qeyghOyerA==",
+          "views": 439,
+          "answers": 2,
+          "askedAt": "2023.12.18"
+        },
+        {
+          "title": "룰루레몬 패딩, 실제로 착용해보니 어떤가요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70402&docId=495988114&answerNo=2&qb=66Gx7Yyo65SpIOyYge2VmCDtlZztjIwg7J6F7J2EIOy2qeyghOyerA==",
+          "views": 265,
+          "answers": 4,
+          "askedAt": "2026.11.17"
+        }
+      ]
+    },
+    {
+      "id": "94e384ebff50e530",
+      "urls": [
+        "https://moduuri1004.tistory.com/11843953"
+      ],
+      "guide": {
+        "direction": "검색자는 '별거한 지 오래면 다른 사람을 만나도 위자료를 안 무는가'에서 막혀 있다. 고수 제목은 판시 문장을 옮겼을 뿐이라, 내 별거가 '회복 불가능한 파탄'인지 가를 기준이 비어 있다. 파탄 인정 정황, 부족한 정황, 입증자료를 조건표로 나누고 만남 시점을 대입해 보게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "근거 판례: 대법원 2014.11.20. 선고 2011므2997 전원합의체 (확인 필요: 종합법률정보)",
+          "조건표: 별거기간·연락·생활비·왕래·이혼 의사 합치별 파탄 판단 요소",
+          "시점 타임라인: 파탄 전에 시작한 관계와 파탄 후 시작한 관계의 책임 차이",
+          "입증자료 목록: 별거 거주 증빙, 생활비 중단 내역, 이혼 논의 문자, 소장 접수일",
+          "구분표: 제3자 손해배상, 배우자 간 이혼 청구, 재산분할은 판단 기준이 서로 다름"
+        ],
+        "mustAvoid": [
+          "'별거하면 만나도 된다', '몇 년 지나면 면책'처럼 기간만으로 단정하기",
+          "이혼하기로 말만 했거나 이혼소송 중이면 자동으로 파탄이라고 쓰기"
+        ],
+        "checkBefore": [
+          "판례 번호·선고일·판시 원문: 대법원 종합법률정보 또는 국가법령정보센터",
+          "이후 하급심에서 파탄을 인정한 사례와 부정한 사례: 법원 판결문 열람, 원문 확인 가능한 판례만 인용"
+        ],
+        "solves": [
+          "별거 중 다른 사람을 만나도 되는지 불안 → 파탄 판단 요소를 체크리스트로 점검",
+          "주소 이전 없이 별거해 인정될지 모름 → 주소 외에 실제 별거를 보여줄 자료 정리",
+          "장기 별거면 이혼·재산분할이 어떻게 되는지 혼동 → 쟁점별 비교표로 분리"
+        ],
+        "actionTitles": [
+          "장기 별거 중 상간소송, 위자료 책임 기준 판례로 확인하는 법",
+          "별거 중 이성 만남, 불법행위가 되는지 체크리스트로 확인",
+          "별거 중 상간소송 대응, 혼인파탄 입증자료와 시점 확인하기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "이혼하기로 하고 별거중입니다.",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80102&docId=477070048&answerNo=5&qb=67aA67aAIOyepeq4sOqwhCDrs4TqsbAg7Iuk7KeI7KCBIOu2gOu2gOqzteuPmeyDne2ZnA==",
+          "views": 1226,
+          "answers": 5,
+          "askedAt": "2025.06.11"
+        },
+        {
+          "title": "10년 별거 후 이혼, 재산분할",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60204&docId=495450160&answerNo=23&qb=67aA67aAIOyepeq4sOqwhCDrs4TqsbAg7Iuk7KeI7KCBIOu2gOu2gOqzteuPmeyDne2ZnA==",
+          "views": 963,
+          "answers": 26,
+          "askedAt": "2026.11.04"
+        },
+        {
+          "title": "경제적학대",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60204&docId=495329238&answerNo=10&qb=67aA67aAIOyepeq4sOqwhCDrs4TqsbAg7Iuk7KeI7KCBIOu2gOu2gOqzteuPmeyDne2ZnA==",
+          "views": 398,
+          "answers": 10,
+          "askedAt": "2026.10.02"
+        }
+      ]
+    },
+    {
+      "id": "53370c0e46ff6b25",
+      "urls": [
+        "https://sooahealth.com/entry/2027%EB%85%84-%EC%A0%95%EB%AF%B8%EB%85%84-%EB%B6%89%EC%9D%80-%EC%96%91%EB%9D%A0%EC%9D%98-%EB%9C%BB%EA%B3%BC-2%EC%9B%94%EC%83%9D-%EB%9D%A0-%EA%B5%AC%EB%B6%84"
+      ],
+      "guide": {
+        "direction": "검색자는 2027년 초, 특히 2월에 태어날 아이가 말띠인지 양띠인지에서 막힌다. 고수 제목은 뜻과 2월생 구분을 묶었지만, 생일을 넣어 바로 판정하는 답이 더 필요하다. 입춘 기준과 설날 기준을 날짜 구간표로 나란히 놓고, 두 결과가 갈리는 날짜를 따로 표시해 끝낸다.",
+        "searchTargets": [
+          "정미년 붉은 양 뜻",
+          "정미년 붉은 양의 해 의미",
+          "2027 정미년 붉은 양"
+        ],
+        "mustInclude": [
+          "구간표: 1월 1일~입춘 전, 입춘~설 전, 설 이후 출생의 기준별 띠",
+          "2027년 입춘 2월 4일과 시각 (확인 필요: 한국천문연구원 월력요항)",
+          "2027년 설날 2월 7일, 입춘과 사이 날짜는 띠가 갈림 (확인 필요: 천문연 월력요항)",
+          "뜻 풀이: 정(丁)은 불·붉은색, 미(未)는 양",
+          "직전 정미년은 1967년, 60갑자 주기로 2027년에 다시 돌아옴"
+        ],
+        "mustAvoid": [
+          "붉은 양띠 아이의 성격·팔자·재물운을 사실처럼 단정하거나 출산 시기를 권하기",
+          "출생신고상 연도, 입춘 기준(사주), 설 기준(일상 관습)을 섞어 하나만 정답이라 하기",
+          "병오년 '붉은 말'과 정미년 '붉은 양'의 적용 날짜를 1월 1일로 나눠 버리기"
+        ],
+        "checkBefore": [
+          "2027년 입춘 절입 시각과 설날 날짜: 한국천문연구원 천문우주지식정보 월력요항"
+        ],
+        "solves": [
+          "27년생 아이 띠와 사주 기준이 헷갈림 → 생년월일 구간표로 입춘·설 기준 각각 판정",
+          "음력 설과 입춘 중 무엇이 맞는지 모름 → 사주와 일상 관습의 쓰임을 비교",
+          "붉은 양이 왜 붉은지 궁금함 → 정(丁)과 미(未)를 한 글자씩 풀이"
+        ],
+        "actionTitles": [
+          "2027년 정미년 붉은 양띠 뜻과 2월생 아이 띠 확인하는 법",
+          "2027년 2월 4일 전후 출생, 말띠일까 양띠일까 기준별 확인",
+          "정미년 붉은 양의 해 의미, 우리 아이 띠 생일로 바로 확인"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "27년 붉은 양띠 아이가 태어나면 아이 사주가 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31504&docId=493631728&answerNo=9&qb=7KCV66+464WEIOu2ieydgCDslpHrnaAg65y76rO8IOq1rOu2hA==",
+          "views": 4213,
+          "answers": 10,
+          "askedAt": "2026.10.13"
+        },
+        {
+          "title": "2027년은",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31504&docId=496001031&answerNo=4&qb=7KCV66+464WEIOu2ieydgCDslpHrnaAg65y76rO8IOq1rOu2hA==",
+          "views": 2892,
+          "answers": 15,
+          "askedAt": "2026.11.18"
+        },
+        {
+          "title": "2027년에 해당하는 띠는 뭐예요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31504&docId=496443857&answerNo=6&qb=7KCV66+464WEIOu2ieydgCDslpHrnaAg65y76rO8IOq1rOu2hA==",
+          "views": 2024,
+          "answers": 27,
+          "askedAt": "2026.12.23"
+        }
+      ]
+    },
+    {
+      "id": "727f7f68084984ae",
+      "urls": [
+        "https://comstory50s.tistory.com/entry/%EB%8F%99%ED%83%842-%EC%8B%A0%EC%A3%BC%EA%B1%B0%EB%AC%B8%ED%99%94%ED%83%80%EC%9A%B4%EF%BD%9C%EC%9A%A9%EC%9D%B8-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B5%AD%EA%B0%80%EC%82%B0%EB%8B%A8%EA%B3%BC-%EA%B5%90%ED%86%B5%EB%A7%9D-%EC%A3%BC%EC%9A%94-%EC%95%84%ED%8C%8C%ED%8A%B8-%EC%9E%85%EC%A7%80-%EB%B6%84%EC%84%9D"
+      ],
+      "guide": {
+        "direction": "수집된 지식인·자동완성은 없지만, 제목상 핵심 고민은 신주거문화타운의 어느 단지가 산단 출퇴근과 생활에 유리한가다. 고수 제목은 산단·교통·입지를 나열해 단지 간 우열을 가릴 기준이 약하다. 단지별 산단 이동시간, 동탄역 접근, 학교, 입주연도, 실거래가를 한 표로 비교해 고르게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "신주거문화타운의 범위 지도와 포함 단지 목록 (확인 필요: LH·화성시 지구계획)",
+          "국가산단(처인구 이동·남사읍)까지 단지별 차량 이동거리·시간 (확인 필요: 지도 앱)",
+          "교통망을 운행 중·공사 중·계획으로 나눈 표: GTX-A, 동탄 트램, 도로 (확인 필요: 국토부·화성시)"
+        ],
+        "mustAvoid": [
+          "삼성 중심의 이동·남사 국가산단과 SK하이닉스 원삼 일반산단을 혼동하기"
+        ],
+        "checkBefore": [
+          "국가산단 최신 추진 상황과 이전 논의·일정 변동 여부: 국토교통부·LH 보도자료"
+        ],
+        "actionTitles": [
+          "동탄2 신주거문화타운 아파트 입지, 단지별 교통·거리 비교",
+          "용인 반도체 국가산단 출퇴근, 동탄2 단지별 이동시간 비교",
+          "동탄2 신주거문화타운 교통망, 착공·개통 단계 확인하는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "517baad5b787c7af",
+      "urls": [
+        "https://mypost.tistory.com/entry/%ED%95%9C%EB%B6%80%EB%AA%A8%EA%B0%80%EC%A1%B1-%EC%A7%80%EC%9B%90-%EC%8B%A0%EC%B2%AD"
+      ],
+      "guide": {
+        "direction": "검색자는 신청 장소보다 '내가 대상인지, 뭘 내야 하는지, 결과는 언제 오는지, 증명서와 지원은 몇 살까지인지'에서 막힌다. 고수 제목의 '절차·서류 총정리'에 빠지기 쉬운 결과 확인과 지원 종료 시점, 연말연시 기준 변경까지 다룬다. 자격 조건표 → 가구 상황별 서류 → 온라인·방문 신청 → 결과 문의 → 증명서 발급 순서로 한 번에 끝내게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "2026년과 2027년 소득인정액 기준의 가구원수별 비교표(확인 필요: 성평등가족부 고시·사업안내)",
+          "증명서 발급 대상과 복지급여 대상의 기준 차이 표(확인 필요: 한부모가족 지원사업 안내)",
+          "공통 서류와 이혼·사별·미혼 등 상황별 추가 서류 체크리스트(확인 필요: 복지로·주민센터)",
+          "복지로·정부24·주민센터 신청 경로, 처리기간, 결과 문의처(확인 필요: 정부24 민원안내)",
+          "자녀 지원 종료 나이와 취학·병역 시 연장 조건(확인 필요: 한부모가족지원법 제4조)"
+        ],
+        "mustAvoid": [
+          "2026년 소득기준·지원금액을 2027년에도 그대로인 것처럼 쓰는 것",
+          "한부모가족 증명서만 받으면 아동양육비가 모두 지급되는 것처럼 뭉뚱그리는 것",
+          "지식인의 양천구·제주 사례 절차나 지자체 추가 지원을 전국 공통으로 일반화하는 것"
+        ],
+        "checkBefore": [
+          "2027년 선정기준·지원금액·변경사항: 성평등가족부 공지와 2027년 한부모가족 지원사업 안내",
+          "온라인 신청 가능 범위와 처리기간: 복지로·정부24의 해당 민원 안내",
+          "지원 연령과 연장 조건: 국가법령정보센터의 한부모가족지원법 현행·시행예정 조문"
+        ],
+        "solves": [
+          "지원 내용과 신청절차를 모름 → 자격 판정표와 서류, 신청 순서를 한 흐름으로 제시",
+          "신청했는데 결과가 언제 오는지 모름 → 처리기간 확인법과 행정복지센터 복지팀 문의 안내",
+          "증명서를 언제까지 발급받는지 헷갈림 → 자녀 나이·취학·병역별 종료 시점 표 제시"
+        ],
+        "actionTitles": [
+          "한부모가족 지원 신청 방법, 주민센터 가기 전 자격·서류 확인",
+          "한부모가족 지원금 신청 후 결과, 언제 어디에 확인할까",
+          "한부모가족 증명서 발급 방법과 지원 종료 나이 확인하기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "한부모가정 지원금 궁금합니다",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100101&docId=493951366&answerNo=3&qb=7ZWc67aA66qo6rCA7KGxIOyjvOuvvOyEvO2EsA==",
+          "views": 1047,
+          "answers": 4,
+          "askedAt": "2026.06.20"
+        },
+        {
+          "title": "한부모가족 지원금 신청 절차, 어렵지 않나요....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=601&docId=494100921&answerNo=9&qb=7ZWc67aA66qo6rCA7KGxIOyjvOuvvOyEvO2EsA==",
+          "views": 326,
+          "answers": 12,
+          "askedAt": "2026.08.07"
+        },
+        {
+          "title": "한부모가족 지원 결과 언제쯤?(지역-제주도 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6010103&docId=496114286&answerNo=3&qb=7ZWc67aA66qo6rCA7KGxIOyjvOuvvOyEvO2EsA==",
+          "views": 189,
+          "answers": 4,
+          "askedAt": "2026.11.27"
+        }
+      ]
+    },
+    {
+      "id": "d64a69577e33fb00",
+      "urls": [
+        "https://moneyinftong.tistory.com/entry/%EC%9D%BC%EC%83%81-15%EA%B0%9C-%EC%98%81%EC%97%AD%EC%9D%98-%ED%95%A0%EC%9D%B8-%ED%98%9C%ED%83%9D%EC%9D%84-%EB%8B%B4%EC%9D%80-KB-PRIME-%EC%B2%B4%ED%81%AC%EC%B9%B4%EB%93%9C-%EC%B6%9C%EC%8B%9C-%EA%B8%B0%EB%85%90-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EC%9D%98-%ED%98%9C%ED%83%9D3-%EA%B2%BD%ED%92%88%EC%9D%B4-%EC%95%84%EB%8B%8C-%EA%B2%83%EC%9D%80"
+      ],
+      "guide": {
+        "direction": "제목 형태로 보아 검색자는 'KB PRIME 체크카드 혜택3 경품이 아닌 것'이라는 퀴즈의 정답을 바로 찾으려는 것으로 판단된다. 고수 제목은 문제만 옮겼으므로, 공식 이벤트 페이지로 확인한 정답과 혜택3 경품 목록을 글 첫머리에 보여 주면 더 낫다. 이어서 혜택1·2·3의 조건과 경품, 15개 할인 영역을 표로 정리해 이벤트 참여 여부까지 판단하게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "퀴즈 정답과 혜택3 실제 경품 전체 목록(확인 필요: KB국민카드 이벤트 페이지)",
+          "혜택1·2·3별 참여 조건·경품·당첨 인원 비교표(확인 필요: 이벤트 유의사항)",
+          "이벤트 기간, 응모 필요 여부, 당첨 발표일(확인 필요: KB국민카드 이벤트 페이지)",
+          "15개 영역별 할인율·전월 실적·월 할인한도 표(확인 필요: 카드 상품설명서)"
+        ],
+        "mustAvoid": [
+          "공식 경품 목록을 보지 않고 보기를 추측해 정답으로 적는 것",
+          "혜택1·2의 경품을 혜택3 경품과 섞거나 다른 KB 체크카드 이벤트와 혼동하는 것",
+          "전월 실적·한도 설명 없이 15개 영역이 모두 할인되는 것처럼 쓰는 것"
+        ],
+        "checkBefore": [
+          "혜택3 경품과 퀴즈 보기·정답: KB국민카드 공식 이벤트 페이지와 퀴즈 출제 앱 원문",
+          "발행 시점에 이벤트와 퀴즈가 유효한지: 이벤트 기간 공지",
+          "할인 영역·실적·한도: KB국민카드 상품설명서"
+        ],
+        "solves": [
+          "혜택3 경품이 아닌 것을 모름 → 실제 경품 목록과 대조해 정답을 첫머리에 제시",
+          "이벤트 혜택별 경품이 헷갈림 → 혜택1·2·3의 조건과 경품을 한 표로 구분"
+        ],
+        "actionTitles": [
+          "KB PRIME 체크카드 퀴즈 정답 확인, 혜택3 경품 아닌 것은",
+          "KB PRIME 체크카드 출시 이벤트 참여 전 경품·조건 비교",
+          "KB PRIME 체크카드 15개 영역 할인, 실적·한도 확인하는 법"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "031b18b542618526",
+      "urls": [
+        "https://hanoelswould.com/entry/%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EC%82%AC%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EC%9B%90-%EC%B6%94%EC%B2%9C%EB%B6%80%ED%84%B0-%EC%B7%A8%EC%97%85%EA%B9%8C%EC%A7%80-%ED%95%9C-%EB%B2%88%EC%97%90",
+        "https://hanoelswould.com/entry/%EC%9A%B8%EC%82%B0-%EB%B3%B4%EC%9C%A1%EA%B5%90%EC%82%AC-%EA%B5%90%EC%9C%A1%EC%9B%90-%EB%93%B1%EB%A1%9D%EA%B8%88%EB%B6%80%ED%84%B0-%EC%B7%A8%EC%97%85%EA%B9%8C%EC%A7%80-%EC%99%84%EB%B2%BD-%EB%8C%80%EB%B9%84"
+      ],
+      "guide": {
+        "direction": "검색자는 어느 교육원이 정식 인가 기관인지, 전문대졸·4년제 등 내 학력에서 사회복지사 2급까지 무엇을 더 들어야 하는지에서 막힌다. '추천부터 취업까지'라는 고수 제목에는 기관을 직접 검증하는 기준과 실습·취업의 현실 조건을 더해야 나아진다. 평가인정 조회 → 학력별 과목·기간 확인 → 총비용 계산 → 실습 지원 비교 순서로 스스로 고르게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "학점은행 평가인정 기관·과목 조회 순서(확인 필요: 국가평생교육진흥원 학점은행)",
+          "고졸·전문대졸·4년제졸별 필요 학점·과목·예상 학기 표(확인 필요: 학점은행·협회)",
+          "현장실습 시간, 선수과목, 실습처 섭외 주체, 세미나 지역(확인 필요: 협회·교육원)",
+          "총비용 계산식: 과목 수×수강료+실습비+학점 등록·자격증 발급비(확인 필요: 각 기관)",
+          "2급 취득 뒤 취업처별 추가 요건과 채용공고 확인처(확인 필요: 복지넷 공고)"
+        ],
+        "mustAvoid": [
+          "취업 보장이나 단기 취득을 내세워 특정 교육원 상담 광고처럼 읽히게 쓰는 것",
+          "사회복지사 2급 과정을 평생교육사나 울산 보육교사 교육원 과정과 섞는 것",
+          "전문학사·2급 보유자의 4년제 학위 취득과 2급 신규 취득 경로를 한 조건으로 설명하는 것"
+        ],
+        "checkBefore": [
+          "2급 이수과목·실습 기준과 2027년 이후 제도 변경 여부: 한국사회복지사협회·보건복지부",
+          "교육원의 평가인정 현황: 국가평생교육진흥원 학점은행 알리미",
+          "수강료·실습 지원·개강일: 비교할 각 교육원의 공식 모집요강"
+        ],
+        "solves": [
+          "교육원 추천 기준을 모름 → 평가인정·실습 지원·총비용을 견주는 비교표 제공",
+          "전문대졸 등 내 학력에서 경로가 헷갈림 → 학력별 2급·학위 취득 경로를 분리해 안내",
+          "채용 시기를 모름 → 상시 채용 여부를 공고 사이트에서 확인하는 방법 제시"
+        ],
+        "actionTitles": [
+          "사회복지사평생교육원 추천 받기 전 평가인정 조회하는 법",
+          "사회복지사 2급 평생교육원 비교, 학력별 기간·비용 계산",
+          "사회복지사 2급 실습부터 취업까지, 수강 전 확인할 조건"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "사회복지사평생교육원추천 도와주실선생님? ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110408&docId=338409617&answerNo=4&qb=7IKs7ZqM67O17KeA7IKs7Y+J7IOd6rWQ7Jyh7JuQIOy3qOyXhSDrsojsl5A=",
+          "views": 1971,
+          "answers": 19,
+          "askedAt": "2025.04.06"
+        },
+        {
+          "title": "[전문대 + 평생교육원 사회복지사 2급] 4년제 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=11050402&docId=492655362&answerNo=4&qb=7IKs7ZqM67O17KeA7IKs7Y+J7IOd6rWQ7Jyh7JuQIOy3qOyXhSDrsojsl5A=",
+          "views": 415,
+          "answers": 9,
+          "askedAt": "2026.03.26"
+        },
+        {
+          "title": "사회복지사, 평생교육사 자격증",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110703&docId=495790176&answerNo=9&qb=7IKs7ZqM67O17KeA7IKs7Y+J7IOd6rWQ7Jyh7JuQIOy3qOyXhSDrsojsl5A=",
+          "views": 244,
+          "answers": 20,
+          "askedAt": "2026.11.12"
+        }
+      ]
+    },
+    {
+      "id": "5f19a9cd37b35c67",
+      "urls": [
+        "https://moduuri1004.tistory.com/11843952"
+      ],
+      "guide": {
+        "direction": "검색자가 막히는 곳은 대출 때 떼였거나 당일 낸 인지대·수수료·공증료가 이자로 계산되는지, 그래서 얼마가 초과분인지다. 판결 요지를 옮긴 제목만으로는 항목별 이자 해당 여부와 '불공정한 법률행위'와 '최고이자율 초과 무효'의 차이가 풀리지 않는다. 항목별 판정표, 실수령액 기준 계산 예시(가정 수치), 내 대출내역 점검 순서로 끝낸다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "인지대·신용조사료·취급수수료·공증료·당일 지급금의 이자 간주 여부 표(확인 필요: 판결문·대부업법 시행령)",
+          "약정원금과 실수령액을 나눠 초과분을 구하는 계산식과 가정 수치 예시",
+          "대출일별 적용 최고이자율 표(연 24% 시기와 현재 상한, 확인 필요: 국가법령정보센터)",
+          "초과 지급분의 원금 충당·반환청구 순서(확인 필요: 대부업법·이자제한법 조문)",
+          "준비 서류: 대출약정서, 입금·이체 내역, 수수료 영수증, 상환내역"
+        ],
+        "mustAvoid": [
+          "수수료·신용조사료는 전부 돌려받는다고 단정하기(법령상 제외되는 부대비용이 있을 수 있음)",
+          "판결의 연 24%를 지금의 법정 상한처럼 쓰기"
+        ],
+        "checkBefore": [
+          "대출 시점별 최고이자율과 이자에서 제외되는 비용 범위를 국가법령정보센터의 대부업법·시행령에서 확인"
+        ],
+        "solves": [
+          "대출 때 뗀 수수료도 이자인가 → 명목별 판정표로 구분",
+          "원금 일부만 받았는데 이자율은 어떻게 보나 → 실수령액 기준 계산 순서 제공",
+          "한도를 넘긴 이자는 어떻게 되나 → 무효 범위와 원금 충당·반환 확인 절차 안내"
+        ],
+        "actionTitles": [
+          "대출취급수수료도 이자일까? 연 24% 초과분 계산하는 법",
+          "선이자·공증료 뗀 저축은행 대출, 법정 한도 초과 확인하는 법",
+          "대출 때 떼인 인지대·수수료, 이자 해당 여부 확인과 반환 순서"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "de1a883fbc6596b0",
+      "urls": [
+        "https://spiegel.tistory.com/entry/%EB%B9%84%ED%8A%B8%EC%A6%99-%EB%A7%88%EC%8B%9C%EB%A9%B4-%EB%9F%AC%EB%8B%9D-%EA%B8%B0%EB%A1%9D%EC%9D%B4-%EC%A2%8B%EC%95%84%EC%A7%88%EA%B9%8C-%EC%A7%80%EA%B5%AC%EB%A0%A5-%ED%96%A5%EC%83%81-%ED%9A%A8%EA%B3%BC%EC%99%80-%EC%84%AD%EC%B7%A8-%EC%8B%9C%EA%B0%84-%EB%B6%80%EC%9E%91%EC%9A%A9%EA%B9%8C%EC%A7%80"
+      ],
+      "guide": {
+        "direction": "검색자의 핵심 고민은 비트즙을 '언제, 얼마나' 마셔야 러닝 기록에 도움이 되는지, 시판 즙으로도 되는지다(제시된 지식인 질문은 체지방·소모 칼로리 고민이라 직접 근거로 쓰기 어렵다). 고수 제목이 효과·시간·부작용을 나열하는 데서 나아가 질산염 함량과 러너 수준·거리별 기대치를 가른다. 대회 전 섭취 시간표와 피해야 할 사람 체크리스트로 끝낸다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "질산염→산화질소 작용과 연구상 섭취량(확인 필요: 스포츠영양 학회 자료·메타분석)",
+          "출발 시각에서 거꾸로 잡는 섭취 시간표(통상 2~3시간 전, 확인 필요: 연구 원문)",
+          "초보·숙련 러너, 단거리·장거리별 효과 차이표(확인 필요: 메타분석)",
+          "시판 비트즙과 연구용 농축액의 질산염 함량 차이, 라벨 확인법"
+        ],
+        "mustAvoid": [
+          "'마시면 기록이 몇 초 단축된다'처럼 개인 효과를 보장하기",
+          "비트즙을 체지방 감량·칼로리 소모용 식품으로 연결하기",
+          "신장결석 병력자나 혈압약 복용자에게도 그대로 권하는 섭취법"
+        ],
+        "checkBefore": [
+          "섭취량·섭취 시점·효과 크기를 PubMed 메타분석과 국제 스포츠영양 관련 학회 입장문에서 확인"
+        ],
+        "solves": [
+          "러닝 전 언제 마셔야 하나 → 출발 시각 기준 역산 시간표",
+          "정말 기록이 좋아지나 → 러너 수준·거리별로 기대할 수 있는 범위 표"
+        ],
+        "actionTitles": [
+          "비트즙 러닝 섭취 시간, 출발 전 언제 마실지 계산하는 법",
+          "비트즙 지구력 효과, 내 러닝 수준에 맞는지 확인하는 법",
+          "비트즙 부작용 체크리스트, 러닝 전에 마셔도 되는지 확인"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "37세 남자 다이어트질문좀요 ㅠㅠ 체지방제거",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=8030401&docId=485848014&answerNo=6&qb=67mE7Yq47KaZIOuniOyLnOuptCDrn6zri50g6riw66GdIOyii+yVhOyniOq5jA==",
+          "views": 437,
+          "answers": 9,
+          "askedAt": "2025.06.04"
+        }
+      ]
+    },
+    {
+      "id": "c57b08ef49df0218",
+      "urls": [
+        "https://acecomm.tistory.com/entry/%EC%BA%84%ED%8C%8C%EB%88%8C%EB%9D%BC-%EA%BD%83%EB%A7%90%EA%B3%BC-%EC%9D%B4%EB%A6%84%EC%9D%98-%EC%9C%A0%EB%9E%98-%EC%83%9D%EC%9C%A1-%ED%99%98%EA%B2%BD-%EC%A0%95%EB%B3%B4-%EC%A0%95%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "자동완성이 보라·핑크·흰색으로 갈리는 만큼, 검색자는 선물하거나 들이려는 '그 색'의 꽃말을 바로 알고 싶어 한다. 고수 제목은 꽃말·유래·환경을 묶었을 뿐 색상별 답과 출처에 따라 다른 꽃말의 구분이 드러나지 않는다. 첫 화면에 색상별 꽃말표를 두고, 선물 문구 예시와 구입 후 관리 체크리스트로 끝낸다.",
+        "searchTargets": [
+          "캄파눌라 꽃말",
+          "캄파눌라 꽃말 보라",
+          "캄파눌라 꽃말 핑크",
+          "캄파눌라 꽃말 흰색"
+        ],
+        "mustInclude": [
+          "보라·핑크·흰색 꽃말 비교표(확인 필요: 화훼 자료, 색별 구분 근거가 없으면 그렇다고 표기)",
+          "이름 유래: 라틴어로 '작은 종'을 뜻하는 말과 종 모양 꽃(확인 필요: 국립수목원·식물사전)"
+        ],
+        "mustAvoid": [
+          "근거 없이 색마다 다른 꽃말을 만들어 채우기",
+          "품종이 다양한 캄파눌라를 토종 초롱꽃과 같은 식물처럼 설명하고 관리법을 섞기"
+        ],
+        "checkBefore": [
+          "대표 꽃말과 색상별 꽃말의 출처를 화훼 관련 기관·식물사전에서 대조"
+        ],
+        "solves": [
+          "캄파눌라 꽃말이 뭔가 → 글 첫머리에서 대표 꽃말과 유래를 바로 답함",
+          "보라·핑크·흰색은 뜻이 다른가 → 색상별 비교표와 출처 차이 설명"
+        ],
+        "actionTitles": [
+          "캄파눌라 꽃말 색상별 비교, 보라·핑크·흰색 뜻 확인하기",
+          "캄파눌라 꽃말과 이름 유래 확인하고 오래 키우는 법까지"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "31927893b8d662f5",
+      "urls": [
+        "https://acecomm.tistory.com/entry/%EC%BD%94%EC%8A%A4%ED%8A%B8%EC%BD%94%EC%82%BC%EA%B0%81%EA%B9%80%EB%B0%A5%EA%B3%BC-%EC%B6%A9%EB%AC%B4%EA%B9%80%EB%B0%A5-%EA%B0%80%EA%B2%A9-%EB%B9%84%EA%B5%90-%EB%B0%8F-%ED%8A%B9%EC%A7%95-%EC%A0%95%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "검색자는 코스트코 삼각김밥 묶음과 충무김밥 1인분 중 어느 쪽이 한 끼·나들이용으로 덜 드는지 판단이 안 되는 상태로 보인다(자동완성·지식인 자료 없음). 고수 제목의 '가격·특징 정리'에서 더 나아가 판매가를 개당·100g당·1인 한 끼 비용으로 환산한다. 인원수별 총액표와 보관·이동·반찬 구성 조건표로 고르게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "코스트코 삼각김밥 판매가·입수·개당 중량·맛 구성 (확인 필요: 매장 가격표)",
+          "충무김밥 1인분 가격·김밥 개수·중량 (확인 필요: 비교할 가게 메뉴판)",
+          "개당·100g당·1인 한 끼 비용 환산표, 충무김밥은 오징어무침·섞박지 포함 표시",
+          "2인·4인·단체별 총액과 남는 수량 비교",
+          "보관법·소비기한·데우기·야외 휴대 편의 비교 (확인 필요: 제품 라벨)"
+        ],
+        "mustAvoid": [
+          "지역·가게마다 다른 충무김밥 값을 하나의 대표가처럼 쓰는 것",
+          "속 재료가 든 삼각김밥과 반찬을 따로 먹는 충무김밥을 개수만으로 비교하는 것",
+          "코스트코의 다른 김밥류나 편의점 삼각김밥 가격을 섞어 쓰는 것"
+        ],
+        "checkBefore": [
+          "코스트코 삼각김밥의 현재 판매 여부·가격·구성: 매장 방문 또는 코스트코 코리아 온라인몰",
+          "충무김밥 비교 대상(통영 원조 가게인지, 프랜차이즈인지, 코스트코 상품인지)과 가격: 해당 판매처 메뉴판"
+        ],
+        "solves": [
+          "묶음 가격만 보면 비싼지 알기 어려움 → 개당·100g당 환산표"
+        ],
+        "actionTitles": [
+          "코스트코 삼각김밥 vs 충무김밥 가격 비교, 한 끼 비용 계산하기",
+          "충무김밥 가격 비교 전 확인, 코스트코 삼각김밥과 양·구성 따지기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "cdda673dc78a1c9a",
+      "urls": [
+        "https://simplelifeguide.com/entry/%EC%83%81%EC%86%8D%EC%84%B8-%EC%9E%90%EB%85%80-%EA%B3%B5%EC%A0%9C-5%EC%96%B5-%ED%95%9C%EB%8F%84-%EA%B0%9C%EC%A0%95%EC%95%88%EA%B3%BC-1%EC%9D%B8%EB%8B%B9-%EA%B3%B5%EC%A0%9C%EC%95%A1-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "지식인 검색자는 '자녀 1인당 5억 공제'가 시행된 줄 알고, 일괄공제 5억과 자녀공제 5천만 원을 더하는지 골라야 하는지에서 막혀 있다. 고수 제목은 개정안과 현행 공제를 한데 묶으므로, 첫 화면에서 '현행 / 개정 논의'를 날짜와 함께 갈라 보여준다. 배우자 유무·자녀 수·미성년 여부를 넣어 큰 공제액을 고르는 계산표로 끝낸다.",
+        "searchTargets": [
+          "상속세 자녀공제 5억",
+          "상속세 자녀공제 1인당",
+          "상속세 자녀공제 개정안",
+          "상속세 자녀 면제한도"
+        ],
+        "mustInclude": [
+          "첫머리에 1인당 5억 상향안의 국회 통과 여부와 기준일 (확인 필요: 의안정보시스템)",
+          "'기초공제+인적공제'와 '일괄공제 5억' 중 큰 금액 선택 구조 (확인 필요: 국세청)",
+          "자녀 1~7명별 비교표: 기초공제 2억+1인당 5천만 원 (확인 필요: 국세청)",
+          "배우자 있음·없음·배우자 단독상속, 미성년 자녀 사례별 계산 (확인 필요: 법령)",
+          "신고기한과 기한 내 미신고 시 일괄공제 적용 방식 (확인 필요: 국세청)"
+        ],
+        "mustAvoid": [
+          "개정안의 '1인당 5억'을 시행 중인 것처럼 표나 제목에 쓰는 것",
+          "일괄공제 5억에 자녀공제 5천만 원씩을 더해 계산하는 것",
+          "'10억까지 무조건 비과세'처럼 배우자·사전증여·상속인 구성을 빼고 단정하는 것"
+        ],
+        "checkBefore": [
+          "2026년 12월 현재 상속세 및 증여세법의 공제 규정과 최근 세법개정 결과(2027년 시행분 포함): 국가법령정보센터·기획재정 당국 발표",
+          "자녀공제 상향안과 일괄공제 확대안의 발의·부결·계류 상태: 국회 의안정보시스템"
+        ],
+        "solves": [
+          "5억 원 공제가 정말 다 되나 → 현행과 개정안을 구분한 판정표",
+          "일괄공제와 자녀공제 중 무엇을 쓰나 → 자녀 수별 두 방식 비교표",
+          "자녀 상속세 면제한도가 얼마인가 → 배우자 유무별 계산 예시"
+        ],
+        "actionTitles": [
+          "상속세 자녀공제 5억 적용될까? 현행 확인하고 공제액 계산하기",
+          "상속세 자녀공제 1인당 5천만 원과 일괄공제 5억 비교하는 법",
+          "상속세 자녀 면제한도 계산, 배우자·자녀 수별 공제 확인하기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "자녀 상속세 면제한도, 5억 원 공제 정말 다 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40201&docId=492211210&answerNo=11&qb=7IOB7IaN7IS4IOyekOuFgCDqsJzsoJXslYgg6rO17KCc7JWh",
+          "views": 4458,
+          "answers": 19,
+          "askedAt": "2026.06.25"
+        },
+        {
+          "title": "상속세 자녀공제 계산",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40303&docId=489458867&answerNo=10&qb=7IOB7IaN7IS4IOyekOuFgCDqsJzsoJXslYgg6rO17KCc7JWh",
+          "views": 2765,
+          "answers": 10,
+          "askedAt": "2026.10.14"
+        },
+        {
+          "title": "상속세법 자녀1인5억원까지 공제로 개정되었....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40303&docId=487855261&answerNo=11&qb=7IOB7IaN7IS4IOyekOuFgCDqsJzsoJXslYgg6rO17KCc7JWh",
+          "views": 2711,
+          "answers": 12,
+          "askedAt": "2026.09.10"
+        }
+      ]
+    },
+    {
+      "id": "62938f95ef76b4fb",
+      "urls": [
+        "https://acecomm.tistory.com/entry/%EC%95%84%EC%9B%83%EB%B0%B1-%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC%ED%95%98%EC%9A%B0%EC%8A%A4-%ED%95%A0%EC%9D%B8-%EB%B0%A9%EB%B2%95%EA%B3%BC-%EB%B6%80%EB%A9%94%EB%9E%91-%EC%BF%A0%ED%8F%B0-%ED%86%B5%EC%8B%A0%EC%82%AC-%EC%A4%91%EB%B3%B5-%ED%98%9C%ED%83%9D-%EC%A0%95%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "지식인 검색자는 런치에도 부메랑 쿠폰과 통신사 할인이 함께 되는지, 어느 것이 먼저 깎여 최종 얼마를 내는지에서 막혀 있다. 고수 제목의 '중복 혜택 정리'를 넘어 통신사·런치/디너·매장/포장/배달별 가능 여부를 확인일과 함께 가른다. 주문액을 넣어 따라 하는 계산식과 주문 전 직원에게 확인할 체크리스트로 끝낸다.",
+        "searchTargets": [
+          "아웃백 스테이크하우스 런치",
+          "아웃백 스테이크하우스 주문방법",
+          "아웃백 스테이크하우스 세트가격",
+          "아웃백스테이크하우스 예약"
+        ],
+        "mustInclude": [
+          "부메랑 쿠폰 금액·최소 주문액(1만 원/7만 원 이상 답변 있음, 확인 필요: 공식 앱)",
+          "SKT·KT·LG U+ 할인율·한도·횟수·등급 조건 (확인 필요: 각 멤버십 앱)",
+          "쿠폰 정액 차감 후 통신사 % 적용 순서와 영수증식 계산 예시 (확인 필요: 매장)",
+          "런치·디너, 매장·포장·배달별 중복 가능 조건표",
+          "상품권 병행 결제 가능 여부와 결제 때 제시 순서 (확인 필요: 아웃백 고객센터)"
+        ],
+        "mustAvoid": [
+          "지식인 답변만으로 '모든 매장 중복 가능'이라고 단정하는 것",
+          "종료된 통신사 혜택이나 지난 연도 부메랑 쿠폰 조건을 현재 것처럼 싣는 것",
+          "상품권 결제, 쿠폰 할인, 통신사 할인을 모두 같은 '중복 할인'으로 묶는 것"
+        ],
+        "checkBefore": [
+          "부메랑클럽 쿠폰 조건·유효기간·제외 메뉴: 아웃백 공식 앱·홈페이지 공지",
+          "통신사별 현재 혜택과 2027년 1월 변경 예고: 각 통신사 멤버십 공지",
+          "특수 매장 제외 여부와 연말연시 적용 제한: 방문 매장 문의"
+        ],
+        "solves": [
+          "부메랑 쿠폰과 통신사 할인이 중복되나 → 통신사별 가능 조건표",
+          "런치에도 적용되나 → 런치·디너 구분표와 직원 확인 문구",
+          "실제 결제액이 얼마인가 → 쿠폰 차감 후 % 적용 계산 예시"
+        ],
+        "actionTitles": [
+          "아웃백 부메랑 쿠폰·통신사 중복 할인, 결제 금액 계산하는 법",
+          "아웃백 런치 할인 받는 법, 부메랑 쿠폰 적용 순서 확인하기",
+          "아웃백 주문방법별 할인 비교, 부메랑·통신사 중복 확인하기"
+        ]
+      },
+      "at": "2026-12-25T11:55:50.092Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "아웃백 부메랑클럽 통신사할인 중복",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80208&docId=290919585&answerNo=1&qb=7JWE7JuD67CxIOyKpO2FjOydtO2BrO2VmOyasOyKpCDrtoDrqZTrnpEg7Ya17Iug7IKsIOykkeuztQ==",
+          "views": 5330,
+          "answers": 1,
+          "askedAt": "2017.12.24"
+        },
+        {
+          "title": "아웃백 런치, 부메랑 쿠폰과 통신사 중복 할....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110103&docId=486868104&answerNo=2&qb=7JWE7JuD67CxIOyKpO2FjOydtO2BrO2VmOyasOyKpCDrtoDrqZTrnpEg7Ya17Iug7IKsIOykkeuztQ==",
+          "views": 1197,
+          "answers": 3,
+          "askedAt": "2025.07.09"
+        },
+        {
+          "title": "아웃백 런치, 부메랑쿠폰과 통신사 할인 중복....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80208&docId=487089296&answerNo=1&qb=7JWE7JuD67CxIOyKpO2FjOydtO2BrO2VmOyasOyKpCDrtoDrqZTrnpEg7Ya17Iug7IKsIOykkeuztQ==",
+          "views": 1186,
+          "answers": 1,
+          "askedAt": "2025.07.15"
+        }
+      ]
     }
   ],
   "misses": [
@@ -88193,6 +90601,14 @@
     {
       "id": "e7520b09bacf0f51",
       "at": "2026-12-25T11:31:13.891Z"
+    },
+    {
+      "id": "d59c67d6749a468e",
+      "at": "2026-12-25T11:55:49.165Z"
+    },
+    {
+      "id": "4c015be27e89cc2c",
+      "at": "2026-12-25T11:55:49.165Z"
     }
   ]
 }
