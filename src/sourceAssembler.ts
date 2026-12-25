@@ -9,7 +9,13 @@ import { assessQueryCoverage, mergeCandidateRounds } from './content/researchRou
 import { resolveResearchQueriesForCollection } from './content/researchQueryRoute.js';
 import { auditSourceMaterial, classifySourceKind } from './content/sourceMaterialAudit.js';
 import { buildMaterialTierNotice } from './content/materialTierNotice.js';
-import { buildSupplementQuery, filterOnTopicSupplement, isOnTopicForKeyword, isPrimaryTopicMaterial, scoreTopicMatch } from './content/supplementTopicGuard.js';
+import { askAgainWhenBusy } from './crawler/textResearch/askAgainWhenBusy.js';
+import { consumeInOrder, readConcurrency } from './crawler/textResearch/orderedPrefetch.js';
+import { isCommerceLink, supplementLinkSource } from './crawler/textResearch/linkSupplement.js';
+import { collectProductResearch } from './crawler/textResearch/productResearch.js';
+import { appendTranscripts } from './crawler/textResearch/transcriptMaterial.js';
+import { collectYoutubeTranscripts } from './crawler/textResearch/youtubeTranscript.js';
+import { isOnTopicForKeyword, isPrimaryTopicMaterial, scoreTopicMatch } from './content/supplementTopicGuard.js';
 import Parser from 'rss-parser';
 import * as iconv from 'iconv-lite';
 import type { ContentSource, ContentGeneratorProvider, ArticleType } from './contentGenerator.js';
@@ -834,12 +840,12 @@ async function searchNaverForContent(
   try {
     console.log(`[네이버 검색 API] "${query}" 검색 중 (${searchType}, ${displayCount}개)...`);
 
-    const response = await naverSearchResponse(
+    const response = await askAgainWhenBusy(() => naverSearchResponse(
       searchType,
       { query, display: displayCount, sort },
       clientId,
       clientSecret,
-    );
+    ));
 
     if (!response.ok) {
       console.warn(`[네이버 검색 API] HTTP ${response.status}: ${response.statusText}`);
@@ -1768,6 +1774,19 @@ const FULLTEXT_STOP_MARGIN_MS = 2000;
  */
 // [2026-10-13 심층 리서치 A1] 20초 → 45초: 수집은 순차라 16건이면 시간이 더 필요하다.
 const FULLTEXT_COLLECT_BUDGET_MS = 45000;
+// Articles are read side by side (at most four, so one host never gets more requests than that at once).
+const FULLTEXT_CONCURRENCY = readConcurrency();
+const FULLTEXT_LOOKAHEAD = FULLTEXT_CONCURRENCY * 2;
+
+export interface FullTextOptions {
+  /** Search news only: the candidates for a personal blog post's supplement. */
+  newsOnly?: boolean;
+  /** Addresses that must not come back (the article the user gave). */
+  excludeUrls?: readonly string[];
+  maxSuccess?: number;
+  /** Skip the question-splitting research rounds. */
+  skipResearch?: boolean;
+}
 
 export async function collectTopArticleFullTexts(
   keyword: string,
@@ -1776,7 +1795,16 @@ export async function collectTopArticleFullTexts(
   logger: (message: string) => void = console.log,
   /** 이 시각까지만 수집한다 (epoch ms). 없으면 지금까지처럼 끝까지 돈다. */
   deadlineAt?: number,
+  options: FullTextOptions = {},
 ): Promise<{ text: string; count: number; urls: string[]; documents: SourceDocument[] }> {
+  const maxSuccess = options.maxSuccess ?? FULLTEXT_MAX_SUCCESS;
+  const blogSearch = (query: string, count: number, sort: 'date' | 'sim') =>
+    options.newsOnly ? Promise.resolve([]) : searchNaverForContent(query, clientId, clientSecret, 'blog', count, sort);
+  const excluded = new Set(options.excludeUrls ?? []);
+  // Nate forbids automated collection in robots.txt.
+  const allowed = (c: { link?: string; originalLink?: string }): boolean =>
+    !excluded.has(String(c.link || '')) && !excluded.has(String(c.originalLink || ''))
+    && !/(^|\/\/|\.)nate\.com\//i.test(String(c.link || ''));
   const remainingMs = (): number => (deadlineAt ? deadlineAt - Date.now() : Number.POSITIVE_INFINITY);
   const documents: SourceDocument[] = [];
   const researchPhotos: ReturnType<typeof collectResearchPhotos> = [];
@@ -1800,12 +1828,14 @@ export async function collectTopArticleFullTexts(
       logger(`[상위글 수집] 🔎 검색어를 좁힙니다: "${keyword}" → "${searchKeyword}"`);
     }
     // [2026-10-13 심층 리서치 A3] 질문 분해(선택 엔진 저비용 1회)는 기본 검색과 겹쳐 돌린다 — 실패·구독 CLI 면 빈 목록.
-    const extraQueriesPromise = resolveResearchQueriesForCollection(searchKeyword, undefined, logger);
+    const extraQueriesPromise = options.skipResearch
+      ? Promise.resolve([] as string[])
+      : resolveResearchQueriesForCollection(searchKeyword, undefined, logger);
     const settled = await Promise.allSettled([
       // [2026-10-13 심층 리서치 A1] 후보 풀 8/4/8/6 → 12/8/12/8: 성공 상한 16건을 채우려면 풀이 더 커야 한다.
-      searchNaverForContent(searchKeyword, clientId, clientSecret, 'blog', 12, 'sim'),
+      blogSearch(searchKeyword, 12, 'sim'),
       searchNaverForContent(searchKeyword, clientId, clientSecret, 'news', 8, 'sim'),
-      searchNaverForContent(searchKeyword, clientId, clientSecret, 'blog', 12, 'date'),
+      blogSearch(searchKeyword, 12, 'date'),
       // [2026-08-27] 최신 기사를 따로 찾는다. 이슈 키워드는 방금 나온 기사가 뼈대다 —
       //   sim 만 보면 오래된 기사가 상위를 차지해 지금 사건을 놓친다.
       searchNaverForContent(searchKeyword, clientId, clientSecret, 'news', 8, 'date'),
@@ -1835,12 +1865,12 @@ export async function collectTopArticleFullTexts(
     if (extraQueries.length > 0 && remainingMs() > FULLTEXT_STOP_MARGIN_MS) {
       const extraSettled = await Promise.allSettled(extraQueries.flatMap((q) => [
         searchNaverForContent(q, clientId, clientSecret, 'news', 4, 'sim'),
-        searchNaverForContent(q, clientId, clientSecret, 'blog', 4, 'sim'),
+        blogSearch(q, 4, 'sim'),
       ]));
       extraCandidates = extraSettled.flatMap((r) => (r.status === 'fulfilled' ? r.value : [])) as typeof baseCandidates;
       logger(`[심층 리서치] 질문 ${extraQueries.length}개 검색 → 후보 ${extraCandidates.length}건 추가 (기본 ${baseCandidates.length}건)`);
     }
-    const candidates = mergeCandidateRounds(baseCandidates, extraCandidates);
+    const candidates = mergeCandidateRounds(baseCandidates, extraCandidates).filter(allowed);
 
     const parts: string[] = [];
     const usedUrls: string[] = [];
@@ -1852,126 +1882,130 @@ export async function collectTopArticleFullTexts(
 
     let stoppedByDeadline = false;
     const seenCandidateLinks = new Set(candidates.map((c) => String(c.link || '')));
-    const runRound = async (roundCandidates: typeof candidates): Promise<void> => {
-    for (const candidate of roundCandidates) {
-      if (parts.length >= FULLTEXT_MAX_SUCCESS || totalChars >= FULLTEXT_TOTAL_BUDGET_CHARS) break;
-      // 남은 시간이 없으면 새로 시작하지 않는다 — 확보한 만큼 돌려주는 게 전부 잃는 것보다 낫다
-      if (remainingMs() <= FULLTEXT_STOP_MARGIN_MS) { stoppedByDeadline = true; break; }
-      try {
-        /**
-         * 한 편이 통째로 늦어지는 것을 막는다. Playwright 폴백은 goto 만 18초라
-         * 한 편이 남은 예산을 다 먹을 수 있다. 시간이 지나면 그 편만 포기한다
-         * (진행 중인 크롤러는 자기 finally 에서 브라우저를 닫는다).
-         */
-        const perArticleMs = Math.max(
-          3000,
-          Math.min(FULLTEXT_PER_ARTICLE_TIMEOUT_MS, remainingMs() - FULLTEXT_STOP_MARGIN_MS),
-        );
-        const article = await Promise.race([
-          fetchArticleContent(candidate.link),
-          new Promise<{ title?: string; content?: string }>((resolve) =>
-            setTimeout(() => resolve({}), perArticleMs)),
-        ]);
-        const content = (article.content || '').trim();
-        if (content.length < 300) continue;
-        /*
-         * [2026-08-27] 검색어와 주제를 대조한다.
-         *
-         * 키워드 모드에는 기준이 될 원본 기사가 없어 filterOnTopicSupplement 를 쓸 수
-         * 없다. 블로그 여러 편이 대등하게 섞이고, 그중 하나가 자동차 얘기면 그대로
-         * 들어온다 — "서인영 46kg" 글에 미니 컨트리맨 스펙이 소제목 두 개를 차지했다.
-         * 기준이 없으면 검색어 자체를 기준으로 삼는다.
-         */
-        if (!isOnTopicForKeyword(`${article.title || candidate.title || ''} ${content}`, keyword)) {
-          offTopicSkipped += 1;
-          continue;
-        }
-        // [2026-09-22 P1] Same scorer as the ranking pass: an article whose body only mentions the
-        //   main entity in passing must not take one of the FULLTEXT_MAX_SUCCESS slots.
-        const precheck = precheckCollectedArticle(keyword, article.title || candidate.title || '', content);
-        if (!precheck.ok) {
-          offTopicSkipped += 1;
-          logger(`[본문 수집] ⏭️ 관련도 사전검사 ${precheck.reason} (${precheck.score.toFixed(2)}) — ${String(article.title || candidate.title || '').slice(0, 40)}`);
-          continue;
-        }
-        /*
-         * [2026-09-02] 통과한 자료를 본류와 곁가지로 나눈다.
-         * 본류(머리 명사를 말하고 주제어 절반 이상)는 예산 안에서 다 받는다.
-         * 곁가지는 예산의 FULLTEXT_SECONDARY_RATIO 까지만 — 그래야 창문 글의 절반이
-         * 화재 통계로 채워지지 않는다. 버린 건수는 로그로 남겨 추적 가능하게 한다.
-         */
-        const topicMatch = scoreTopicMatch(`${article.title || candidate.title || ''} ${content}`, keyword);
-        const excerptLength = Math.min(content.length, FULLTEXT_PER_ARTICLE_CHARS);
-        if (!isPrimaryTopicMaterial(topicMatch)) {
-          if (secondaryChars + excerptLength > FULLTEXT_TOTAL_BUDGET_CHARS * FULLTEXT_SECONDARY_RATIO) {
-            secondaryDropped += 1;
-            continue;
-          }
-          secondaryChars += excerptLength;
-        }
-        const excerpt = content.substring(0, FULLTEXT_PER_ARTICLE_CHARS);
-        if (content.length > FULLTEXT_PER_ARTICLE_CHARS) {
-          logger(`[플랫폼 콘텐츠 수집] ✂️ 자료 ${parts.length + 1} 본문 ${content.length}자 → ${FULLTEXT_PER_ARTICLE_CHARS}자 (편당 상한)`);
-        }
-        const title = article.title || candidate.title || '';
-        /**
-         * [2026-08-11] 자료 시점을 본문 앞에 박는다.
-         *   날짜가 없으면 모델은 그게 작년 자료인지 알 수 없고, 근거 대조도
-         *   "장부에 있는 값"이라 통과시켜 작년 조건이 그대로 실린다.
-         *   오래된 자료에는 "그대로 옮기지 말라"는 경고까지 붙는다.
-         * [2026-09-22 audit H7] resolveSourceDate reads BOTH blog postdate and news pubDate.
-         *   parseNaverPostDate only knew postdate, so every news article (the primary
-         *   source) went in without a date and without the stale warning.
-         */
-        const sourceDate = resolveSourceDate(candidate as { postdate?: unknown; pubDate?: unknown });
-        const dated = withFreshnessLabel(excerpt, sourceDate);
-        if (isStaleSource(sourceDate)) staleParts += 1;
-        // [2026-09-01] "[상위글 N]" 이라는 내부 라벨을 모델이 출처 이름으로 알고
-        //   본문에 옮겼다("상위 글에서 정리 주기는…"). 독자는 그게 무엇인지 모른다.
-        //   번호표만 남기고 우리 용어는 뺀다.
-        parts.push(`[자료 ${parts.length + 1}${title ? ` — ${title}` : ''}]\n${dated}`);
-        usedUrls.push(candidate.link);
-        totalChars += excerpt.length;
-        const kind = classifySourceKind(candidate.link) as SourceKind;
-        if ('images' in article && Array.isArray(article.images)) {
-          researchPhotos.push(...collectResearchPhotos({
-            title: title || '', link: candidate.link, images: article.images, imageContexts: article.imageContexts,
-            publishedAt: parseNaverPublishedAt(candidate.pubDate),
-          }));
-        }
-        // [P1 relevance v2] Resolve a real publisher name (never invented) + bare domain;
-        // deriveSourceName's hostname/Korean-label guess remains the fallback when unresolved.
-        const resolvedSource = resolveSourceName({
-          url: candidate.link,
-          originalLink: (candidate as { originalLink?: string }).originalLink,
-          title,
-          sourceType: kind === 'news' || kind === 'blog' ? kind : 'web',
-        });
-        documents.push({
-          id: makeSourceId(documents.length + 1),
-          title,
-          sourceType: kind === 'news' || kind === 'blog' ? kind : 'web',
-          sourceName: resolvedSource.sourceName ?? deriveSourceName(candidate.link, title),
-          domain: resolvedSource.domain,
-          url: candidate.link,
-          pubDate: sourceDate || undefined,
-          publishedAt: parseNaverPublishedAt(candidate.pubDate),
-          dateStatus: sourceDate ? 'KNOWN' : 'UNKNOWN_DATE',
-          body: excerpt,
-          sourceTier: classifySourceTier(candidate.link),
-        });
-        await new Promise((resolve) => setTimeout(resolve, 300));
-      } catch {
-        // Per-URL failures are expected (deleted posts, blocks) — keep going.
-      }
-    }
+    const loadArticle = async (candidate: (typeof candidates)[number]) => {
+      /**
+       * 한 편이 통째로 늦어지는 것을 막는다. Playwright 폴백은 goto 만 18초라
+       * 한 편이 남은 예산을 다 먹을 수 있다. 시간이 지나면 그 편만 포기한다
+       * (진행 중인 크롤러는 자기 finally 에서 브라우저를 닫는다).
+       */
+      const perArticleMs = Math.max(
+        3000,
+        Math.min(FULLTEXT_PER_ARTICLE_TIMEOUT_MS, remainingMs() - FULLTEXT_STOP_MARGIN_MS),
+      );
+      return Promise.race([
+        fetchArticleContent(candidate.link),
+        new Promise<Awaited<ReturnType<typeof fetchArticleContent>>>((resolve) =>
+          setTimeout(() => resolve({}), perArticleMs)),
+      ]);
     };
+    const takeArticle = (candidate: (typeof candidates)[number], article: Awaited<ReturnType<typeof fetchArticleContent>>): void => {
+      const content = (article.content || '').trim();
+      if (content.length < 300) return;
+      /*
+       * [2026-08-27] 검색어와 주제를 대조한다.
+       *
+       * 키워드 모드에는 기준이 될 원본 기사가 없어 filterOnTopicSupplement 를 쓸 수
+       * 없다. 블로그 여러 편이 대등하게 섞이고, 그중 하나가 자동차 얘기면 그대로
+       * 들어온다 — "서인영 46kg" 글에 미니 컨트리맨 스펙이 소제목 두 개를 차지했다.
+       * 기준이 없으면 검색어 자체를 기준으로 삼는다.
+       */
+      if (!isOnTopicForKeyword(`${article.title || candidate.title || ''} ${content}`, keyword)) {
+        offTopicSkipped += 1;
+        return;
+      }
+      // [2026-09-22 P1] Same scorer as the ranking pass: an article whose body only mentions the
+      //   main entity in passing must not take one of the FULLTEXT_MAX_SUCCESS slots.
+      const precheck = precheckCollectedArticle(keyword, article.title || candidate.title || '', content);
+      if (!precheck.ok) {
+        offTopicSkipped += 1;
+        logger(`[본문 수집] ⏭️ 관련도 사전검사 ${precheck.reason} (${precheck.score.toFixed(2)}) — ${String(article.title || candidate.title || '').slice(0, 40)}`);
+        return;
+      }
+      /*
+       * [2026-09-02] 통과한 자료를 본류와 곁가지로 나눈다.
+       * 본류(머리 명사를 말하고 주제어 절반 이상)는 예산 안에서 다 받는다.
+       * 곁가지는 예산의 FULLTEXT_SECONDARY_RATIO 까지만 — 그래야 창문 글의 절반이
+       * 화재 통계로 채워지지 않는다. 버린 건수는 로그로 남겨 추적 가능하게 한다.
+       */
+      const topicMatch = scoreTopicMatch(`${article.title || candidate.title || ''} ${content}`, keyword);
+      const excerptLength = Math.min(content.length, FULLTEXT_PER_ARTICLE_CHARS);
+      if (!isPrimaryTopicMaterial(topicMatch)) {
+        if (secondaryChars + excerptLength > FULLTEXT_TOTAL_BUDGET_CHARS * FULLTEXT_SECONDARY_RATIO) {
+          secondaryDropped += 1;
+          return;
+        }
+        secondaryChars += excerptLength;
+      }
+      const excerpt = content.substring(0, FULLTEXT_PER_ARTICLE_CHARS);
+      if (content.length > FULLTEXT_PER_ARTICLE_CHARS) {
+        logger(`[플랫폼 콘텐츠 수집] ✂️ 자료 ${parts.length + 1} 본문 ${content.length}자 → ${FULLTEXT_PER_ARTICLE_CHARS}자 (편당 상한)`);
+      }
+      const title = article.title || candidate.title || '';
+      /**
+       * [2026-08-11] 자료 시점을 본문 앞에 박는다.
+       *   날짜가 없으면 모델은 그게 작년 자료인지 알 수 없고, 근거 대조도
+       *   "장부에 있는 값"이라 통과시켜 작년 조건이 그대로 실린다.
+       *   오래된 자료에는 "그대로 옮기지 말라"는 경고까지 붙는다.
+       * [2026-09-22 audit H7] resolveSourceDate reads BOTH blog postdate and news pubDate.
+       *   parseNaverPostDate only knew postdate, so every news article (the primary
+       *   source) went in without a date and without the stale warning.
+       */
+      const sourceDate = resolveSourceDate(candidate as { postdate?: unknown; pubDate?: unknown });
+      const dated = withFreshnessLabel(excerpt, sourceDate);
+      if (isStaleSource(sourceDate)) staleParts += 1;
+      // [2026-09-01] "[상위글 N]" 이라는 내부 라벨을 모델이 출처 이름으로 알고
+      //   본문에 옮겼다("상위 글에서 정리 주기는…"). 독자는 그게 무엇인지 모른다.
+      //   번호표만 남기고 우리 용어는 뺀다.
+      parts.push(`[자료 ${parts.length + 1}${title ? ` — ${title}` : ''}]\n${dated}`);
+      usedUrls.push(candidate.link);
+      totalChars += excerpt.length;
+      const kind = classifySourceKind(candidate.link) as SourceKind;
+      if ('images' in article && Array.isArray(article.images)) {
+        researchPhotos.push(...collectResearchPhotos({
+          title: title || '', link: candidate.link, images: article.images, imageContexts: article.imageContexts,
+          publishedAt: parseNaverPublishedAt(candidate.pubDate),
+        }));
+      }
+      // [P1 relevance v2] Resolve a real publisher name (never invented) + bare domain;
+      // deriveSourceName's hostname/Korean-label guess remains the fallback when unresolved.
+      const resolvedSource = resolveSourceName({
+        url: candidate.link,
+        originalLink: (candidate as { originalLink?: string }).originalLink,
+        title,
+        sourceType: kind === 'news' || kind === 'blog' ? kind : 'web',
+      });
+      documents.push({
+        id: makeSourceId(documents.length + 1),
+        title,
+        sourceType: kind === 'news' || kind === 'blog' ? kind : 'web',
+        sourceName: resolvedSource.sourceName ?? deriveSourceName(candidate.link, title),
+        domain: resolvedSource.domain,
+        url: candidate.link,
+        pubDate: sourceDate || undefined,
+        publishedAt: parseNaverPublishedAt(candidate.pubDate),
+        dateStatus: sourceDate ? 'KNOWN' : 'UNKNOWN_DATE',
+        body: excerpt,
+        sourceTier: classifySourceTier(candidate.link),
+      });
+    };
+    const runRound = (roundCandidates: typeof candidates): Promise<void> => consumeInOrder(roundCandidates, {
+      concurrency: FULLTEXT_CONCURRENCY,
+      lookahead: FULLTEXT_LOOKAHEAD,
+      isFull: () => parts.length >= maxSuccess || totalChars >= FULLTEXT_TOTAL_BUDGET_CHARS,
+      // 남은 시간이 없으면 새로 시작하지 않는다 — 확보한 만큼 돌려주는 게 전부 잃는 것보다 낫다
+      canStart: () => {
+        if (remainingMs() <= FULLTEXT_STOP_MARGIN_MS) { stoppedByDeadline = true; return false; }
+        return true;
+      },
+      load: loadArticle,
+      consume: takeArticle,
+    });
     await runRound(candidates);
 
     // [2026-10-13 심층 리서치 A4] 갭 보충(모델 호출 없음): 수집 본문이 아직 답하지 않은 질문만 골라 한 번 더 찾는다.
     if (
       extraQueries.length > 0 && !stoppedByDeadline
-      && parts.length < FULLTEXT_MAX_SUCCESS && totalChars < FULLTEXT_TOTAL_BUDGET_CHARS
+      && parts.length < maxSuccess && totalChars < FULLTEXT_TOTAL_BUDGET_CHARS
       && remainingMs() > FULLTEXT_STOP_MARGIN_MS + 6000
     ) {
       const coverage = assessQueryCoverage(extraQueries, parts.join('\n'), keyword);
@@ -1981,10 +2015,10 @@ export async function collectTopArticleFullTexts(
       } else {
         const secondSettled = await Promise.allSettled(missing.flatMap((q) => [
           searchNaverForContent(q, clientId, clientSecret, 'news', 4, 'sim'),
-          searchNaverForContent(q, clientId, clientSecret, 'blog', 4, 'sim'),
+          blogSearch(q, 4, 'sim'),
         ]));
         const secondRound = mergeCandidateRounds([], secondSettled.flatMap((r) => (r.status === 'fulfilled' ? r.value : [])) as typeof candidates)
-          .filter((c) => !seenCandidateLinks.has(String(c.link || '')));
+          .filter((c) => !seenCandidateLinks.has(String(c.link || '')) && allowed(c));
         const before = parts.length;
         logger(`[심층 리서치] 빠진 질문 ${missing.length}개(${missing.join(' · ')}) → 2차 후보 ${secondRound.length}건 수집 시작`);
         await runRound(secondRound);
@@ -1993,7 +2027,7 @@ export async function collectTopArticleFullTexts(
     } else if (extraQueries.length > 0) {
       // [2026-10-20 실측] 13건·40,000자 예산을 1차에서 다 쓰면 2차가 조용히 빠졌다 — 이유를 남긴다.
       const why = stoppedByDeadline ? '시간 마감'
-        : parts.length >= FULLTEXT_MAX_SUCCESS ? `건수 상한 ${FULLTEXT_MAX_SUCCESS}건`
+        : parts.length >= maxSuccess ? `건수 상한 ${maxSuccess}건`
         : totalChars >= FULLTEXT_TOTAL_BUDGET_CHARS ? `글자 예산 ${FULLTEXT_TOTAL_BUDGET_CHARS.toLocaleString()}자`
         : '남은 시간 부족';
       logger(`[심층 리서치] 2차 검색 생략 — ${why} (1차 ${parts.length}건 · ${totalChars.toLocaleString()}자)`);
@@ -2071,6 +2105,34 @@ export async function collectTopArticleFullTexts(
  * Call sites: `skip ? EMPTY_FULL_TEXTS : await collectTopArticleFullTexts(...)`.
  */
 const EMPTY_FULL_TEXTS = { text: '', count: 0, urls: [], documents: [] } as unknown as Awaited<ReturnType<typeof collectTopArticleFullTexts>>;
+
+/** What was said on YouTube about the keyword. Never rejects; [] when it is not wanted. */
+function transcriptsFor(keyword: string, skip: boolean, logger: (message: string) => void = console.log): Promise<SourceDocument[]> {
+  if (skip) return Promise.resolve([]);
+  const narrowed = narrowSearchQueries(keyword);
+  return collectYoutubeTranscripts(narrowed[1] || narrowed[0] || keyword, { logger });
+}
+
+/** A shopping link's material also gets what others wrote and said about the very same product. */
+async function withProductResearch(
+  source: ContentSource,
+  contentMode: unknown,
+  naverClientId?: string,
+  naverClientSecret?: string,
+  keyword?: string,
+): Promise<ContentSource> {
+  if (contentMode === 'business' || contentMode === 'custom') return source;
+  const extra = await collectProductResearch(source.title || '', {
+    searchBlogs: async (query) => (naverSearchAvailable(naverClientId, naverClientSecret)
+      ? searchNaverForContent(query, naverClientId ?? '', naverClientSecret ?? '', 'blog', 10, 'sim')
+      : []),
+    fetchArticle: (url) => fetchArticleContent(url),
+    collectTranscripts: (query, deadlineAt) => collectYoutubeTranscripts(query, { deadlineAt }),
+  }, keyword).catch(() => '');
+  if (!extra) return source;
+  console.log(`[쇼핑 자료] ✅ 같은 제품을 다룬 글·영상 ${extra.length.toLocaleString()}자 추가`);
+  return { ...source, rawText: `${source.rawText}\n${extra}\n` };
+}
 
 // [v2.11.133] Reader-situation material for empathy-driven modes (homefeed/
 // business/mate): real 지식iN questions show what readers actually face before
@@ -7185,10 +7247,12 @@ ${reviewSection}
             collectedImages: productInfo.mainImage ? [productInfo.mainImage, ...(productInfo.galleryImages || [])] : [],
           };
 
+          const enriched = await withProductResearch(source, (input as any).contentMode, naverClientId, naverClientSecret, keywords[0]);
+
           console.log(`   ✅ crawlFromAffiliateLink 상품 정보 수집 완료! 이미지: ${source.images?.length || 0}개, 설명: ${productDescription.length}자`);
 
           return {
-            source,
+            source: enriched,
             // [v2.11.134] Surface the review-evidence tier in the user-visible
             // log so review-less(=spec-analysis) publishes are identifiable.
             warnings: [`✅ 직접 API로 "${productName}" 정보 수집 완료! (설명 ${productDescription.length}자, 구매자 리뷰 ${crawledReviews.length}건${crawledReviews.length === 0 ? ' — 스펙 분석 모드로 진행' : ''})`],
@@ -7226,7 +7290,8 @@ ${reviewSection}
                 images: retryInfo.mainImage ? [retryInfo.mainImage, ...(retryInfo.galleryImages || [])] : [],
                 collectedImages: retryInfo.mainImage ? [retryInfo.mainImage, ...(retryInfo.galleryImages || [])] : [],
               };
-              return { source: retrySource, warnings: [`✅ 재시도로 "${retryName}" 정보 수집 완료! (구매자 리뷰 ${retryReviews.length}건${retryReviews.length === 0 ? ' — 스펙 분석 모드로 진행' : ''})`] };
+              const enriched = await withProductResearch(retrySource, (input as any).contentMode, naverClientId, naverClientSecret, keywords[0]);
+              return { source: enriched, warnings: [`✅ 재시도로 "${retryName}" 정보 수집 완료! (구매자 리뷰 ${retryReviews.length}건${retryReviews.length === 0 ? ' — 스펙 분석 모드로 진행' : ''})`] };
             } else {
               console.log(`   ⚠️ crawlFromAffiliateLink 재시도도 실패 - 폴백 진행`);
             }
@@ -7268,7 +7333,8 @@ ${reviewSection}
               images: retryInfo.mainImage ? [retryInfo.mainImage, ...(retryInfo.galleryImages || [])] : [],
               collectedImages: retryInfo.mainImage ? [retryInfo.mainImage, ...(retryInfo.galleryImages || [])] : [],
             };
-            return { source: retrySource, warnings: [`✅ 재시도로 "${retryName}" 정보 수집 완료!`] };
+            const enriched = await withProductResearch(retrySource, (input as any).contentMode, naverClientId, naverClientSecret, keywords[0]);
+            return { source: enriched, warnings: [`✅ 재시도로 "${retryName}" 정보 수집 완료!`] };
           }
         } catch (retryErr2) {
           console.warn(`   ⚠️ crawlFromAffiliateLink 재시도도 실패: ${(retryErr2 as Error).message}`);
@@ -7294,6 +7360,9 @@ ${reviewSection}
     const startTime = Date.now();
 
     try {
+      const contentMode = (input as any).contentMode;
+      // Started first so it runs beside the searches and article reading.
+      const transcripts = transcriptsFor(searchQuery, contentMode === 'business' || contentMode === 'custom');
       const naverResult = await collectNaverSearchContent(searchQuery, naverClientId!, naverClientSecret!);
 
       if (naverResult.content.length > 1000) {
@@ -7311,9 +7380,10 @@ ${reviewSection}
         let fullTextCount = 0;
         try {
           const fullTextDeadline = Date.now() + FULLTEXT_COLLECT_BUDGET_MS;
-          const fullTexts = (input as any).contentMode === 'business' ? EMPTY_FULL_TEXTS : await collectTopArticleFullTexts(
+          const articles = contentMode === 'business' ? EMPTY_FULL_TEXTS : await collectTopArticleFullTexts(
             searchQuery, naverClientId!, naverClientSecret!, console.log, fullTextDeadline,
           );
+          const fullTexts = appendTranscripts(articles, await transcripts);
           if (fullTexts.text) {
             mergedContent = `${fullTexts.text}
 
@@ -7380,6 +7450,7 @@ ${naverResult.content}`;
   const extractedImages: string[] = [];
   const allUrls: string[] = [];
   let shoppingEvidence: ShoppingEvidenceSnapshot | undefined;
+  let crawledOk = false;
 
   // ✅ 네이버 API 결과를 우선 적용 (빠르고 안정적!)
   if (naverApiContent.length > 500) {
@@ -7474,6 +7545,7 @@ ${naverResult.content}`;
     }
 
     if (successfulSources.length > 0) {
+      crawledOk = true;
       console.log(`[다중 소스 크롤링 완료] ${successfulSources.length}/${urlPatterns.length}개 성공`);
 
       // 여러 소스의 제목 통합 (첫 번째 제목을 기본으로, 나머지는 참고용)
@@ -7637,6 +7709,40 @@ ${naverResult.content}`;
 
   if (draft) {
     baseBody = baseBody ? `${draft}\n\n---\n\n${baseBody}` : draft;
+  }
+
+  // A link also gets related news and videos behind the original, whatever its length
+  // (v2.11.136 did this only for 500-1500 characters). Stores get same-product material instead.
+  const originalBody = baseBody;
+  const contentModeForSupplement = (input as any).contentMode;
+  const mayResearch = urlPatterns.length > 0 && crawledOk && Boolean(baseBody)
+    && contentModeForSupplement !== 'business' && contentModeForSupplement !== 'custom';
+  const hasSupplementableUrl = mayResearch && !shoppingEvidence && !isNaverStoreUrl && !urlPatterns.some(isCommerceLink);
+  if (hasSupplementableUrl && hasNaverApi) {
+    const supplement = await supplementLinkSource({
+      title: baseTitle,
+      body: originalBody,
+      urls: urlPatterns,
+      keywords,
+      collectArticles: (query, options) => collectTopArticleFullTexts(
+        query, naverClientId ?? '', naverClientSecret ?? '', console.log, options.deadlineAt,
+        { newsOnly: options.newsOnly, excludeUrls: options.excludeUrls, maxSuccess: 9, skipResearch: true },
+      ),
+      // Broadcasters title videos with two words at most; the full headline query found none.
+      collectTranscripts: (query, deadlineAt) => collectYoutubeTranscripts(query.split(' ').slice(0, 2).join(' '), { deadlineAt }),
+    }).catch((error: Error) => {
+      console.warn('[링크 보강] 실패 (무시하고 원본으로 진행):', error.message);
+      return { text: '', count: 0 };
+    });
+    if (supplement.text) {
+      baseBody = `${originalBody}\n\n${supplement.text}`;
+      warnings.push(`✅ 관련 자료 ${supplement.count}건(${supplement.text.length}자)을 원본 뒤에 붙였습니다. (원본이 주 근거, 보충은 배경/맥락용)`);
+    }
+  } else if (mayResearch && isNaverStoreUrl && urlPatterns.length === 1 && /^\s*상품명:/m.test(baseBody)) {
+    const enriched = await withProductResearch(
+      { title: baseTitle, rawText: baseBody } as ContentSource, contentModeForSupplement, naverClientId, naverClientSecret, keywords[0],
+    );
+    baseBody = enriched.rawText;
   }
 
   // URL 크롤링이 성공했지만 본문이 없는 경우 처리
@@ -7822,61 +7928,6 @@ ${naverResult.content}`;
     }
   }
 
-  // ✅ [v2.11.136] URL 원본이 "어중간하게 빈약"할 때 심화 보강 (사용자 요청: 빈약 시에만).
-  //   위 500자 블록은 극단적으로 짧을 때 스니펫만 붙이지만, 1,000~1,500자짜리
-  //   빈약한 뉴스/웹 원본은 안 걸려 결과도 빈약했다. URL 모드에서 baseBody가
-  //   임계 미만이면 원본 주제로 상위글 풀텍스트를 수집해 "참고 자료"로 덧붙여
-  //   밀도를 올린다. 원본은 여전히 1순위이고, 보충은 실제 크롤링이라 환각 없음.
-  //   네이버 블로그/스마트스토어 URL은 단일 원본 충실도 유지 위해 제외.
-  const URL_THIN_SUPPLEMENT_THRESHOLD = 1500;
-  const hasSupplementableUrl =
-    urlPatterns.length > 0
-    && !urlPatterns.some((u) => /blog\.naver\.com/i.test(u))
-    && !isNaverStoreUrl;
-  if (
-    hasSupplementableUrl
-    && !isCustomMode
-    && baseBody
-    && baseBody.length >= 500
-    && baseBody.length < URL_THIN_SUPPLEMENT_THRESHOLD
-  ) {
-    const naverClientId = input.naverClientId || process.env.NAVER_CLIENT_ID;
-    const naverClientSecret = input.naverClientSecret || process.env.NAVER_CLIENT_SECRET;
-    /*
-     * [2026-08-27] 예전에는 기사 제목을 통째로 검색어에 넣었다. 매체명 꼬리("| 스타뉴스")와
-     * 따옴표 인용까지 들어가, 네이버가 긴 문장을 토큰으로 쪼개면서 "논란 해명" 같은
-     * 일반어로 엉뚱한 글이 걸렸다 — 윤은혜 기사에 김수현 글 4건이 붙어 주제가 바뀌었다.
-     */
-    const supplementQuery = buildSupplementQuery(baseTitle, keywords);
-    if (naverSearchAvailable(naverClientId, naverClientSecret) && supplementQuery) {
-      console.log(`[URL 심화보강] 원본 ${baseBody.length}자 < ${URL_THIN_SUPPLEMENT_THRESHOLD}자 → "${supplementQuery}" 상위글 풀텍스트 수집`);
-      try {
-        const deep = (input as any).contentMode === 'business' ? EMPTY_FULL_TEXTS : await collectTopArticleFullTexts(supplementQuery, (naverClientId ?? ''), (naverClientSecret ?? ''));
-        // 주제가 다른 자료는 배경이 아니라 오염이다. 얇은 원본이 바뀐 주제보다 낫다.
-        const onTopic = filterOnTopicSupplement(baseBody, deep.text);
-        if (onTopic.dropped > 0) {
-          console.warn(`[URL 심화보강] ⚠️ 주제가 다른 자료 ${onTopic.dropped}건 제외 (원본과 겹치는 고유명사 없음)`);
-        }
-        if (onTopic.overflowDropped > 0) {
-          // 원본이 얇을수록 보강이 글의 주인이 된다. 배경 자료는 원본을 넘지 않는다.
-          console.warn(
-            `[URL 심화보강] ⚠️ 분량 초과 ${onTopic.overflowDropped}건 제외 `
-            + `(원본 ${baseBody.length}자 기준 보강 상한 초과)`,
-          );
-        }
-        if (onTopic.text && onTopic.kept > 0) {
-          baseBody = `${baseBody}\n\n--- 참고 자료 (관련 상위글 ${onTopic.kept}건) ---\n\n${onTopic.text}`;
-          warnings.push(`✅ 원본이 빈약해 관련 상위글 ${onTopic.kept}건(${onTopic.text.length}자)을 보조 자료로 보강했습니다. (원본이 주 근거, 보충은 배경/맥락용)`);
-          console.log(`[URL 심화보강] ✅ ${onTopic.kept}건 / ${onTopic.text.length}자 보강`);
-        } else if (deep.count > 0) {
-          console.warn(`[URL 심화보강] ⛔ 수집한 ${deep.count}건이 전부 주제 밖 — 보강 없이 원본으로 진행한다.`);
-        }
-      } catch (error) {
-        console.warn('[URL 심화보강] 실패 (무시하고 원본으로 진행):', (error as Error).message);
-      }
-    }
-  }
-
   // ✅ 키워드/제목만 있을 때 네이버 검색 API로 콘텐츠 수집
   // ✅ [2026-03-08 FIX] 네이버 블로그 URL이 있으면 검색 API 폴백 차단
   // ✅ [2026-03-29 FIX] custom 모드(페러프레이징 등)에서는 수집 차단 (원문 오염 방지)
@@ -7995,7 +8046,7 @@ ${naverResult.content}`;
 
     // ✅ 2순위: 제목에서 키워드 감지
     const lowered = baseTitle.toLowerCase();
-    const lowerBody = baseBody.toLowerCase();
+    const lowerBody = (originalBody || baseBody).toLowerCase();
 
     // [2026-08-29] 공공정보 글은 리뷰로 보지 않는다.
     //   실측: "4차 민생지원금" 재료에 "상품"이 11건 있었다 — 전부 지역사랑상품권·
@@ -8160,6 +8211,7 @@ export async function collectContentFromPlatforms(
          * 모자라면 콜론 뒤 본체 · 접속어로 갈린 조각 순으로 좁혀 다시 찾는다.
          * 사장님 말대로 답은 생성을 멈추는 것이 아니라 자료를 제대로 찾는 것이다.
          */
+        const transcripts = transcriptsFor(keyword, options.skipBlogBodies === true, logger);
         let apiResult = await collectNaverSearchContent(keyword, (clientId ?? ''), (clientSecret ?? ''));
         /*
          * [2026-09-01 실측] 좁힘을 "500자 미만일 때만" 돌렸더니 큰 이득을 놓치고 있었다.
@@ -8197,9 +8249,11 @@ export async function collectContentFromPlatforms(
           //   **스니펫까지 포함해 수집 결과 전부가 폐기**되고 근거 0 상태로 글이 나갔다.
           //   렌더러 상한보다 넉넉히 앞서 끝내 확보한 만큼은 반드시 돌려준다.
           const fullTextDeadline = Date.now() + FULLTEXT_COLLECT_BUDGET_MS;
-          const fullTexts = options.skipBlogBodies === true ? EMPTY_FULL_TEXTS : await collectTopArticleFullTexts(
+          const articles = options.skipBlogBodies === true ? EMPTY_FULL_TEXTS : await collectTopArticleFullTexts(
             keyword, (clientId ?? ''), (clientSecret ?? ''), logger, fullTextDeadline,
           );
+          const videos = await transcripts;
+          const fullTexts = appendTranscripts(articles, videos);
           const collectedText = fullTexts.text
             ? `${fullTexts.text}\n\n=== 검색 결과 스니펫 (맥락 참고용) ===\n${apiResult.content}`
             : apiResult.content;
@@ -8209,7 +8263,7 @@ export async function collectContentFromPlatforms(
             sourceCount: apiResult.sources.length + fullTexts.count,
             urls: fullTexts.urls,
             success: true,
-            message: `네이버 검색 API로 ${apiResult.totalChars}자${fullTexts.count > 0 ? ` + 상위글 본문 ${fullTexts.count}건` : ''} 수집 완료 (${apiResult.sources.join(', ')})`,
+            message: `네이버 검색 API로 ${apiResult.totalChars}자${articles.count > 0 ? ` + 상위글 본문 ${articles.count}건` : ''}${videos.length > 0 ? ` + 유튜브 ${videos.length}개` : ''} 수집 완료 (${apiResult.sources.join(', ')})`,
             sourceDocuments: fullTexts.documents,
             searchStatus: buildSearchStatus(),
           };

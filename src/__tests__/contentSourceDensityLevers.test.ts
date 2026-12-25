@@ -37,7 +37,7 @@ describe('lever 1: full-text merge on top of snippets (keyword flows)', () => {
     // New optional param defaults to 'date' — existing snippet calls unchanged.
     expect(code).toMatch(/sort: 'date' \| 'sim' = 'date'/);
     // [2026-10-13 심층 리서치 A1] 후보 풀 8/4 → 12/8.
-    expect(code).toMatch(/'blog', 12, 'sim'/);
+    expect(code).toMatch(/blogSearch\(searchKeyword, 12, 'sim'\)/);
     expect(code).toMatch(/'news', 8, 'sim'/);
   });
 });

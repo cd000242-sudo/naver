@@ -1,44 +1,108 @@
 /**
- * [v2.11.136] URL 원본 빈약 시 심화 보강 회귀 잠금.
- *
- * 사용자 보고: URL로 생성 시 원본이 짧으면 결과도 빈약. URL 모드는 "원본
- * 100% 보존 + 부풀리지 말 것"이라, 확장 근거가 없어 안전하게 빈약해진다.
- * 사용자 선택 "빈약할 때만 자동 보강": baseBody < 1500자이고 보충 가능한
- * URL(네이버블로그/스토어 제외)이면 상위글 풀텍스트를 보조 자료로 덧붙인다.
- * 원본은 1순위 유지, 보충은 실제 크롤링이라 환각 없음.
+ * [v2.11.136] supplemented a URL source only when it was thin (500-1500 chars).
+ * [v2.11.450] the owner asked for related material behind every link. What must not change is
+ * the intent behind the old locks: the original stays first and no different story slips in.
+ * Blog links (formerly excluded) now take news only, sharing two proper nouns with the original.
  */
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import * as fs from 'fs';
 import * as path from 'path';
 
-const ROOT = path.resolve(__dirname, '..');
-const read = (rel: string): string => fs.readFileSync(path.join(ROOT, rel), 'utf-8');
+import { isCommerceLink, supplementLinkSource } from '../crawler/textResearch/linkSupplement';
 
-describe('URL 빈약 원본 심화 보강 배선', () => {
+const read = (rel: string): string => fs.readFileSync(path.resolve(__dirname, '..', rel), 'utf-8');
+const ORIGINAL = '개그맨 허경환이 결혼 소식을 알렸다. 허경환의 소속사는 결혼 준비 중이라고 했다. '
+  .repeat(45);
+const doc = (title: string, body: string) => ({
+  id: 'S01', title, sourceType: 'news' as const, url: `https://n/${title}`, dateStatus: 'UNKNOWN_DATE' as const, body, sourceTier: 'NEWS' as const,
+});
+const bundle = (items: ReadonlyArray<[string, string]>) => ({
+  text: `=== 사실 자료 ===\n${items.map(([t, b], i) => `[자료 ${i + 1} — ${t}]\n${b}`).join('\n\n')}`,
+  count: items.length,
+  urls: items.map(([t]) => `https://n/${t}`),
+  documents: items.map(([t, b]) => doc(t, b)),
+});
+const RELATED: [string, string] = ['허경환 결혼', '허경환이 결혼 상대를 직접 소개했다. 예식은 가을이라고 했다.'];
+const OTHER: [string, string] = ['박민수 결혼', '박민수가 결혼을 발표했다. 소속사도 인정했다.'];
+const silent = (): void => {};
+
+function run(url: string, articles = bundle([RELATED, OTHER]), videos = [doc('허경환 영상', '허경환이 결혼 이야기를 했다.')]) {
+  const collectArticles = vi.fn(async () => articles);
+  const collectTranscripts = vi.fn(async () => videos);
+  const result = supplementLinkSource({
+    title: '허경환, 결혼 발표', body: ORIGINAL, urls: [url], keywords: [], collectArticles, collectTranscripts, logger: silent,
+  });
+  return { result, collectArticles, collectTranscripts };
+}
+
+describe('link supplement', () => {
+  it('adds related news and videos to a news link of any length, without the other story', async () => {
+    const { result, collectArticles } = run('https://news.example.com/a');
+    const { text, count } = await result;
+    expect(ORIGINAL.length).toBeGreaterThan(1500);
+    expect(text).toContain('--- 참고 자료 (관련 글 2건) ---');
+    expect(text).toContain('[자료 2 — 허경환 영상]');
+    expect(text).not.toContain('박민수');
+    expect(count).toBe(2);
+    expect(collectArticles.mock.calls[0]).toMatchObject(['허경환 결혼 발표', { newsOnly: false, excludeUrls: ['https://news.example.com/a'] }]);
+  });
+
+  it('takes the subject from the search words, not from the quoted headline phrase', async () => {
+    const result = await supplementLinkSource({
+      title: '“이제는 혼자가 아니다” 허경환, 결혼 발표', body: `${ORIGINAL} 혼자 지내던 때와 다르다. 혼자가 아니다.`,
+      urls: ['https://x.com/a'], keywords: [], logger: silent,
+      collectArticles: async () => bundle([RELATED]), collectTranscripts: async () => [],
+    });
+    expect(result.count).toBe(1);
+  });
+
+  it('a Naver blog link takes news only', async () => {
+    const { result, collectArticles, collectTranscripts } = run('https://blog.naver.com/me/1');
+    expect((await result).count).toBe(1);
+    expect(collectArticles.mock.calls[0]).toMatchObject(['허경환 결혼 발표', { newsOnly: true }]);
+    expect(collectTranscripts).not.toHaveBeenCalled();
+  });
+
+  it('drops material sharing only one proper noun', async () => {
+    const one: [string, string] = ['허경환 근황', '허경환이 새 예능에 나온다.'];
+    expect((await run('https://blog.naver.com/me/1', bundle([one])).result).text).toBe('');
+  });
+
+  it('stays within three times the original or 12,000 characters', async () => {
+    const many = Array.from({ length: 12 }, (_, i): [string, string] => [`허경환 ${i}`, `허경환 결혼 ${'가'.repeat(3000)}`]);
+    const { result } = run('https://news.example.com/a', bundle(many));
+    expect((await result).text.length).toBeLessThanOrEqual(Math.max(ORIGINAL.length * 3, 24000) + 300);
+  });
+
+  it('survives a failing search', async () => {
+    const result = await supplementLinkSource({
+      title: '허경환, 결혼 발표', body: ORIGINAL, urls: ['https://x.com/a'], keywords: [], logger: silent,
+      collectArticles: async () => { throw new Error('down'); }, collectTranscripts: async () => { throw new Error('down'); },
+    });
+    expect(result).toEqual({ text: '', count: 0 });
+  });
+
+  it('knows commerce links', () => {
+    expect(isCommerceLink('https://www.coupang.com/vp/1')).toBe(true);
+    expect(isCommerceLink('https://news.example.com/a')).toBe(false);
+  });
+});
+
+describe('wiring', () => {
   const src = read('sourceAssembler.ts');
 
-  it('임계(1500자) 미만 + 보충 가능 URL일 때 상위글 풀텍스트를 수집한다', () => {
-    expect(src).toMatch(/URL_THIN_SUPPLEMENT_THRESHOLD = 1500/);
-    expect(src).toContain('const hasSupplementableUrl');
-    expect(src).toMatch(/collectTopArticleFullTexts\(supplementQuery, \(?naverClientId(?: \?\? '')?\)?, \(?naverClientSecret(?: \?\? '')?\)?\)/);
-    // 보강 실행 조건이 hasSupplementableUrl로 게이트됨
-    expect(src).toMatch(/if \(\s*hasSupplementableUrl/);
+  it('excludes business, custom, store and commerce links', () => {
+    expect(src).toMatch(/contentModeForSupplement !== 'business' && contentModeForSupplement !== 'custom'/);
+    expect(src).toMatch(/hasSupplementableUrl = mayResearch && !shoppingEvidence && !isNaverStoreUrl && !urlPatterns\.some\(isCommerceLink\)/);
   });
 
-  it('네이버 블로그/스마트스토어 URL은 보강 제외(단일 원본 충실도)', () => {
-    expect(src).toMatch(/hasSupplementableUrl\s*=[\s\S]{0,200}!urlPatterns\.some\(\(u\) => \/blog\\\.naver\\\.com\/i\.test\(u\)\)[\s\S]{0,60}!isNaverStoreUrl/);
+  it('puts the original first and continues with it when the supplement fails', () => {
+    expect(src).toContain('baseBody = `${originalBody}\\n\\n${supplement.text}`');
+    expect(src).toMatch(/링크 보강\] 실패[\s\S]{0,40}원본으로 진행/);
   });
 
-  it('원본이 충분(>=1500)하면 보강하지 않는다 (빈약할 때만)', () => {
-    // 하한 500 + 상한 1500 범위 조건이 명시돼 있어야 한다.
-    expect(src).toMatch(/baseBody\.length >= 500\s*&&\s*baseBody\.length < URL_THIN_SUPPLEMENT_THRESHOLD/);
-  });
-
-  it('보충 실패는 원본으로 계속 진행 (발행 무중단)', () => {
-    expect(src).toMatch(/URL 심화보강\] 실패[\s\S]{0,40}원본으로 진행/);
-  });
-
-  it('보충 자료는 "참고 자료"로 명확히 구분돼 원본과 섞이지 않음', () => {
-    expect(src).toMatch(/참고 자료 \(관련 상위글/);
+  it('both store paths add same-product material', () => {
+    expect((src.match(/await withProductResearch\(retrySource/g) || []).length).toBe(2);
+    expect(src).toContain('await withProductResearch(source,');
   });
 });

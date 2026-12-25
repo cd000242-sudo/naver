@@ -109,7 +109,7 @@ describe('보강 자료 주제 검증', () => {
 });
 
 describe('본선 배선', () => {
-  const src = readFileSync(resolve(__dirname, '../sourceAssembler.ts'), 'utf-8');
+  const src = readFileSync(resolve(__dirname, '../crawler/textResearch/linkSupplement.ts'), 'utf-8');
 
   it('심화보강이 정제된 검색어를 쓴다', () => {
     expect(src).toMatch(/buildSupplementQuery\(/);

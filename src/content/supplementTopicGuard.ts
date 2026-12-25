@@ -28,8 +28,9 @@ const MAX_QUERY_WORDS = 4;
 /** Below this the base is too thin to derive a topic from — do not judge. */
 const MIN_BASE_CHARS = 200;
 
-/** Blocks arrive labelled by collectTopArticleFullTexts. */
-const BLOCK_MARKER = /(?=\[상위글\s*\d+)/;
+/** Blocks arrive labelled by collectTopArticleFullTexts ("[자료 N — title]"; older bundles "[상위글 N"). */
+const BLOCK_MARKER = /(?=\[(?:상위글|자료)\s*\d+)/;
+const BLOCK_LABEL = /^\[(?:상위글|자료)\s*\d+/;
 
 /** A block must share at least this many proper nouns with the base to count as on-topic. */
 const MIN_SHARED_TOKENS = 1;
@@ -144,70 +145,85 @@ export interface SupplementFilterResult {
   readonly overflowDropped: number;
 }
 
+export interface SupplementFilterOptions {
+  /** Proper nouns a block must share with the base. Above 1 the guard fails closed: unjudgeable means nothing is added. */
+  readonly minShared?: number;
+  /** The subject of the base article; when given, a block has to mention it. */
+  readonly anchor?: string;
+  /** Character budget for the kept blocks; defaults to MAX_SUPPLEMENT_RATIO times the base. */
+  readonly maxChars?: number;
+}
+
+/** The first headline word that is also a repeated proper noun of the article: its subject. */
+export function pickAnchorToken(title: string | undefined, body: string | undefined): string | undefined {
+  const topic = extractKoreanFactTokens(String(body || ''), 12);
+  return String(title || '')
+    .split(/[^가-힣A-Za-z0-9]+/u)
+    .map((word) => topic.find((token) => word.startsWith(token)))
+    .find(Boolean);
+}
+
+// Whole blocks only, in order, up to the budget. Lenient mode always keeps the first block.
+function takeWithinBudget(blocks: readonly string[], budget: number, keepFirst: boolean): { within: string[]; overflowDropped: number } {
+  const within: string[] = [];
+  let used = 0;
+  let overflowDropped = 0;
+  for (const block of blocks) {
+    if ((within.length > 0 || !keepFirst) && used + block.length > budget) {
+      overflowDropped += 1;
+      continue;
+    }
+    within.push(block);
+    used += block.length + 2;
+  }
+  return { within, overflowDropped };
+}
+
+/** Labelled articles only: the bundle's own header lines are not material and are not judged. */
+function splitBlocks(supplement: string): string[] {
+  const blocks = supplement.split(BLOCK_MARKER).map((b) => b.trim()).filter(Boolean);
+  const labelled = blocks.filter((b) => BLOCK_LABEL.test(b));
+  return labelled.length > 0 ? labelled : blocks;
+}
+
 /**
  * Keeps only the supplement blocks that share proper nouns with the base article.
  *
  * Judged per block, because one off-topic result should not throw away three good ones.
- * When the base is too short to yield proper nouns, nothing is dropped — a guard that
- * cannot see must not act.
+ * By default, when the base is too short to yield proper nouns, nothing is dropped — a guard that
+ * cannot see must not act. With minShared above 1 the opposite holds (see SupplementFilterOptions).
  */
 export function filterOnTopicSupplement(
   baseBody: string | undefined,
   supplementText: string | undefined,
+  options: SupplementFilterOptions = {},
 ): SupplementFilterResult {
+  const none = { text: '', kept: 0, dropped: 0, overflowDropped: 0 };
+  const strict = (options.minShared ?? MIN_SHARED_TOKENS) > 1;
   try {
     const base = String(baseBody || '').trim();
     const supplement = String(supplementText || '').trim();
-    const asIs = (text: string) => ({ text, kept: 1, dropped: 0, overflowDropped: 0 });
-    if (!supplement) return { text: '', kept: 0, dropped: 0, overflowDropped: 0 };
-    if (base.length < MIN_BASE_CHARS) return asIs(supplement);
+    const unjudged = strict ? none : { text: supplement, kept: 1, dropped: 0, overflowDropped: 0 };
+    if (!supplement) return none;
+    if (!strict && base.length < MIN_BASE_CHARS) return unjudged;
 
     const topic = extractKoreanFactTokens(base, 12);
-    if (topic.length === 0) return asIs(supplement);
+    const minShared = options.minShared ?? MIN_SHARED_TOKENS;
+    if (topic.length === 0 || (strict && topic.length < minShared)) return unjudged;
 
-    const blocks = supplement.split(BLOCK_MARKER).map((b) => b.trim()).filter(Boolean);
-    if (blocks.length === 0) return asIs(supplement);
+    const blocks = splitBlocks(supplement);
+    if (blocks.length === 0) return unjudged;
+    const onTopic = blocks.filter((block) =>
+      topic.filter((token) => block.includes(token)).length >= minShared
+      && (!options.anchor || block.includes(options.anchor)));
+    const dropped = blocks.length - onTopic.length;
 
-    const onTopic: string[] = [];
-    let dropped = 0;
-    for (const block of blocks) {
-      const shared = topic.filter((token) => block.includes(token)).length;
-      if (shared >= MIN_SHARED_TOKENS) onTopic.push(block);
-      else dropped += 1;
-    }
-
-    // 헤더만 남는 경우를 막는다 — 본문 블록이 하나도 없으면 보강 자체가 없는 것과 같다.
-    const kept = onTopic.filter((b) => b.startsWith('[상위글')).length;
-    if (kept === 0 && dropped > 0) return { text: '', kept: 0, dropped, overflowDropped: 0 };
-
-    /*
-     * 예산 안에서만 붙인다. 블록은 통째로만 자른다 — 중간에서 끊으면 문장이 잘린다.
-     * 첫 블록이 예산보다 커도 하나는 남긴다: 보강이 통째로 사라지면 원본이 얇다는
-     * 문제를 그대로 두는 셈이라, 주제가 맞는 자료 하나는 배경으로 쓸 값어치가 있다.
-     */
-    const budget = base.length * MAX_SUPPLEMENT_RATIO;
-    const within: string[] = [];
-    let used = 0;
-    let overflowDropped = 0;
-    for (const block of onTopic) {
-      if (within.length > 0 && used + block.length > budget) {
-        overflowDropped += 1;
-        continue;
-      }
-      within.push(block);
-      used += block.length;
-    }
-
-    return {
-      text: within.join('\n\n'),
-      // 실제 상위글 블록만 센다 — 머리말 조각이 건수에 섞이면 로그가 어긋난다.
-      kept: within.filter((b) => b.startsWith('[상위글')).length || within.length,
-      dropped,
-      overflowDropped,
-    };
+    const budget = options.maxChars ?? base.length * MAX_SUPPLEMENT_RATIO;
+    const { within, overflowDropped } = takeWithinBudget(onTopic, budget, options.maxChars === undefined);
+    return { text: within.join('\n\n'), kept: within.length, dropped, overflowDropped };
   } catch {
-    // 검사 실패로 보강을 잃지 않는다 — 원래 동작으로 돌아간다.
-    return { text: String(supplementText || ''), kept: 1, dropped: 0, overflowDropped: 0 };
+    // 검사 실패로 보강을 잃지 않는다 — 원래 동작으로 돌아간다. (strict mode fails closed)
+    return strict ? none : { text: String(supplementText || ''), kept: 1, dropped: 0, overflowDropped: 0 };
   }
 }
 
