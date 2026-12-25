@@ -11,7 +11,7 @@
  */
 
 import JSON5 from 'json5';
-import { closeUnbalancedJson } from './jsonBracketCloser.js';
+import { closeUnbalancedJson, dropStrayClosers } from './jsonBracketCloser.js';
 
 /**
  * Thrown when the AI response could not be parsed into a complete JSON
@@ -380,7 +380,10 @@ export function fixJsonAtPosition(jsonString: string, position: number): string 
 }
 
 export function safeParseJson<T>(text: string): T {
-  let cleaned = cleanJsonOutput(text);
+  // [2026-12-25] 소제목 하나를 괄호 두 개로 닫은 응답은 아래 추출이 그 자리에서 글을 잘라 버린다 — 남는 괄호부터 뺀다.
+  const withoutStray = dropStrayClosers(text);
+  if (withoutStray) console.warn('[JSON 파싱] 남는 닫는 괄호를 빼고 읽습니다');
+  let cleaned = cleanJsonOutput(withoutStray ?? text);
 
   // 추가 정리: JSON 파싱 전 마지막 정리
   // 1. 따옴표 안의 제어 문자 제거
