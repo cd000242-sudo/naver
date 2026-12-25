@@ -16,7 +16,7 @@ import { appendHarmonyLedger } from './harmonyLedger.js';
 import { isHarmonyMode } from './harmonyModes.js';
 import { extractHarmonyPacket } from './harmonyPacketExtract.js';
 import { verifyHarmonyPacket } from './harmonyPacketVerify.js';
-import type { AgentHarmonyRecord, HarmonyVerification } from './harmonyPacketTypes.js';
+import type { AgentHarmonyRecord, HarmonyPacket, HarmonyVerification } from './harmonyPacketTypes.js';
 
 /**
  * env AGENT_HARMONY=1/0 (also true/false/on/off) overrides; otherwise ON unless the person picked the classic review
@@ -58,6 +58,15 @@ export function restoreAgentHarmony(content: unknown, run: object | null | undef
   if (!run || readAgentHarmony(content)) return;
   const record = recordsByRun.get(run);
   if (record) attachAgentHarmony(content, record);
+}
+
+/** Swaps in a packet that follows a later edit of the article (desk edit); `content` gets the new record too. */
+export function updateAgentHarmonyPacket(content: unknown, run: object | null | undefined, update: (packet: HarmonyPacket) => HarmonyPacket): void {
+  const record = readAgentHarmony(content) ?? recallAgentHarmony(run);
+  if (!record?.packet) return;
+  const next = { ...record, packet: update(record.packet) };
+  if (run) recordsByRun.set(run, next);
+  attachAgentHarmony(content, next);
 }
 
 /** The record remembered for this run (the last parsed attempt), for callers that only see a clone of the article. */

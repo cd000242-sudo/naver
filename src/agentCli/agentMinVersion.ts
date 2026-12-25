@@ -1,7 +1,7 @@
 // src/agentCli/agentMinVersion.ts
 // Minimum CLI versions the app's default models need. gpt-6.1-terra is only served by Codex CLI >= 0.159.0;
-// claude-sonnet-5-5 (the app's Claude default) needs Claude Code >= 2.1.284 and Haiku 5.5 needs >= 2.1.293, so 2.1.293
-// covers every Claude 5.5 model. An older CLI would answer "model not supported" on every call, so the app reports "업데이트 필요"
+// claude-sonnet-5-5 needs Claude Code >= 2.1.284 and Haiku 5.5 needs >= 2.1.293, so 2.1.293 covers every Claude 5.5 model.
+// The app's Claude defaults (claude-opus-5-6, claude-sonnet-5-6) answer on 2.1.250 and 2.1.319 alike. An older CLI would answer "model not supported" on every call, so the app reports "업데이트 필요"
 // (distinct from "설치 필요") and the connect button installs the pinned version into the app folder.
 // Pure: no imports besides a type.
 

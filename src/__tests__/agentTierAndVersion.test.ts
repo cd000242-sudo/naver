@@ -109,7 +109,7 @@ describe('Codex minimum version 0.159.0', () => {
     expect(isAgentVersionBelowMinimum('gemini', 'Antigravity CLI 0.1.0')).toBe(false);
   });
 
-  // [2026-11-07] The default model claude-sonnet-5-5 needs Claude Code >= 2.1.284 (Haiku 5.5: 2.1.293).
+  // [2026-11-07] claude-sonnet-5-5 needs Claude Code >= 2.1.284, Haiku 5.5 needs 2.1.293.
   it('claude: below 2.1.293 needs an update, 2.1.293 and newer do not', () => {
     expect(isAgentVersionBelowMinimum('claude', 'Claude Code 2.1.197')).toBe(true);
     expect(isAgentVersionBelowMinimum('claude', 'Claude Code 2.1.292')).toBe(true);

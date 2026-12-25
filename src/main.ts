@@ -4942,6 +4942,7 @@ import { resolveRunContentSource } from './account/runContentSource.js';
 import { generateWithHomefeedReview, titleReviewGrounding } from './content/homefeedTitleReview.js';
 import { guardTitleSwap } from './content/homefeedTitleSwapGuard.js';
 import { agentHarmonyApplies, resolveAgentHarmonyFlag } from './content/agentHarmony/harmonyRuntime.js';
+import { writesLikeTheButton } from './content/compactPrompt/unattendedWriting.js';
 import { harmonyModeLabel } from './content/agentHarmony/harmonyModes.js';
 import { dailySourceFingerprints } from './main/services/dailyPublishingExecutor.js';
 import { checkDailyPublishingEntitlement } from './licenseManager.js';
@@ -5963,6 +5964,8 @@ const handleMultiAccountPublish = async (_event: Electron.IpcMainInvokeEvent, ac
             const blogPerformance = await attachBlogPerformance({ store: blogPerformanceStoreAt(app.getPath('userData')), account, source });
             if (blogPerformance.digest) sendLog(`   📊 이 블로그 성과 관측 ${blogPerformance.digest.windows.reduce((n, w) => n + w.measured, 0)}건을 참고합니다(관측 비교 · 인과 아님).`);
 
+            if (writesLikeTheButton(source, String(multiAccountProvider || ''), currentConfig as any)) source.agentHarmony = true;
+
             const generate = async (generationSource: any) => {
               assertDailyScheduleDeadline(dailyContext);
               if (dailyContext) await assertDailyPublishingAccess();
@@ -6720,6 +6723,7 @@ ipcMain.handle(
     // ✅ 실행 직전 최신 설정 강제 동기화 (API 키 정합성 보장)
     const generationOperation = contentGenerationAbortRegistry.begin(payload.requestId);
     const generationRequestId = generationOperation.id;
+    const generationStartedAt = Date.now();
     const contentQualityV3OwnerKey = createContentQualityV3RendererOwnerKey(_event);
     console.log(`[Generation:${generationRequestId}] 시작`);
 
@@ -7188,7 +7192,7 @@ ipcMain.handle(
         () => {
           // ✅ [2026-04-03] 매 시도마다 abort 체크
           if (genSignal.aborted) throw new Error('사용자가 작업을 취소했습니다.');
-          return generateStructuredContentWithProductPolicy(source, { provider, minChars, signal: genSignal } as any);
+          return generateStructuredContentWithProductPolicy(source, { provider, minChars, signal: genSignal, startedAt: generationStartedAt } as any);
         },
         {
           maxRetries: GENERATE_STRUCTURED_CONTENT_RETRIES,
@@ -7204,7 +7208,7 @@ ipcMain.handle(
         }
       );
       // 2026-11-04 Release C1: agent harmony session — default ON, off only when config.agentHarmonyMode === false (env AGENT_HARMONY=1|0 wins).
-      // Only this person-run [글 생성] handler sets it; the unattended daily and multi-account paths never do.
+      // The unattended daily / multi-account path sets it only where the one-page instruction is used (writesLikeTheButton).
       if (resolveAgentHarmonyFlag((await loadConfig().catch(() => null)) as any, process.env)) {
         (source as any).agentHarmony = true;
         // 2026-11-04: say whether THIS article uses it — the session runs for agent engines in any text mode (photo excluded; an SEO run once logged "켜짐" while homefeed-only and confused the owner).

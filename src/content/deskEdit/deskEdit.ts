@@ -6,12 +6,16 @@
  */
 import type { StructuredContent } from '../../contentGenerator';
 import { applySectionEdits, buildArticleModel, renderVisibleArticle } from '../../quality/critique/sectionModel.js';
+import { findHeadingTitle } from '../headingLine.js';
 import { buildDeskPrompt, type DeskMode } from './deskPrompt.js';
-import { applyDeskEdits, createGuardContext, parseDeskReply, squash, type DeskOutcome } from './deskPatch.js';
+import { failureReason } from './passTime.js';
+import { applyDeskEdits, createGuardContext, parseDeskReply, readFindings, squash, type DeskEdit, type DeskOutcome } from './deskPatch.js';
 
 /** "0" skips the step. */
 export const DESK_EDIT_ENV = 'BLN_DESK_EDIT';
 export const DESK_EDIT_TIMEOUT_MS = 4 * 60 * 1000;
+/** API engines: up to 18 changes with the old and the new lines, plus the model's own thinking. */
+export const DESK_EDIT_MAX_TOKENS = 12_000;
 const TAG = '[편집장]';
 const MIN_ARTICLE_CHARS = 150;
 const MIN_RATIO = 0.75;
@@ -30,7 +34,8 @@ export interface DeskEditInput {
   readonly titleLocked: boolean;
   readonly resolveCall: () => Promise<((prompt: string) => Promise<string>) | null>;
   readonly env?: Record<string, string | undefined>;
-  readonly timeoutMs?: number;
+  /** null = there is no time left for this step. */
+  readonly timeoutMs?: number | null;
   readonly onLog?: (line: string) => void;
 }
 
@@ -38,6 +43,8 @@ export interface DeskEditResult {
   readonly status: 'done' | 'skipped' | 'failed';
   readonly content: StructuredContent;
   readonly changed: number;
+  /** The changes that were used, for records that quote the article (deskHarmony.ts). */
+  readonly edits: readonly DeskEdit[];
 }
 
 const oneLine = (value: unknown, max = 60): string => String(value instanceof Error ? value.message : value ?? '').replace(/\s+/g, ' ').trim().slice(0, max);
@@ -52,10 +59,10 @@ function withTimeout<T>(work: Promise<T>, ms: number): Promise<T> {
 function applyTitles(content: StructuredContent, outcome: DeskOutcome, titlesById: ReadonlyMap<string, { readonly index: number; readonly raw: string }>): StructuredContent {
   const renamed = new Map(Object.entries(outcome.headings).flatMap(([id, next]) => {
     const old = titlesById.get(id);
-    return old ? [[old.index, { from: old.raw, to: next }] as const] : [];
+    return old ? [[old.index, { from: old.raw, to: next, content: content.headings?.[old.index]?.content }] as const] : [];
   }));
-  const bodyPlain = [...renamed.values()].reduce((body, { from, to }) => {
-    const at = from ? body.indexOf(from) : -1;
+  const bodyPlain = [...renamed.values()].reduce((body, { from, to, content: text }) => {
+    const at = findHeadingTitle(body, from, 0, text);
     return at < 0 ? body : body.slice(0, at) + to + body.slice(at + from.length);
   }, String(content.bodyPlain ?? ''));
   const headings = (content.headings ?? []).map((h, i) => (renamed.has(i) ? { ...h, title: renamed.get(i)?.to ?? h.title } : h));
@@ -77,10 +84,11 @@ export async function runDeskEdit(input: DeskEditInput): Promise<DeskEditResult>
   const log = (line: string): void => { try { (input.onLog ?? console.log)(`${TAG} ${line}`); } catch { /* logging must not break the step */ } };
   const keep = (status: 'skipped' | 'failed', why: string): DeskEditResult => {
     log(status === 'skipped' ? `건너뜀(${why})` : `실패(${oneLine(why, 90)}) — 고치기 전 글로 계속 진행`);
-    return { status, content: draft, changed: 0 };
+    return { status, content: draft, changed: 0, edits: [] };
   };
   try {
     if ((input.env ?? process.env)[DESK_EDIT_ENV] === '0') return keep('skipped', `${DESK_EDIT_ENV}=0`);
+    if (input.timeoutMs === null) return keep('skipped', '남은 시간이 짧음');
     const { material, memo = '', request = '' } = input;
     const model = buildArticleModel(draft);
     const sections = model.sections.map((s) => ({ id: s.id, title: s.kind === 'section' ? s.title : '', text: s.text, editable: s.kind !== 'cta' }));
@@ -106,10 +114,11 @@ export async function runDeskEdit(input: DeskEditInput): Promise<DeskEditResult>
       ? [[s.id, { index: s.headingIndex, raw: String(draft.headings?.[s.headingIndex]?.title ?? '').trim() }] as const] : [])));
     const content = outcome.used.length === 0 ? draft : applyTitles(applySectionEdits(draft, model, outcome.sections), outcome, titlesById);
     log(`완료 — ${outcome.used.length}곳 고침 · ${Math.round((Date.now() - startedAt) / 1000)}초`);
+    for (const finding of readFindings(reply)) log(`찾은 것 — ${oneLine(finding, 110)}`);
     for (const edit of outcome.used) log(`${edit.why}: "${oneLine(edit.find)}" → "${oneLine(edit.replace) || '(뺌)'}"`);
     if (outcome.skipped.length > 0) log(`쓰지 않은 고침 ${outcome.skipped.length}개: ${outcome.skipped.join(', ')}`);
-    return { status: 'done', content, changed: outcome.used.length };
+    return { status: 'done', content, changed: outcome.used.length, edits: outcome.used };
   } catch (error: unknown) {
-    return keep('failed', oneLine(error, 90));
+    return keep('failed', failureReason(error));
   }
 }

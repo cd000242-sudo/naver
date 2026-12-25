@@ -5,7 +5,8 @@
  * change and the others still apply. The draft is always a valid fallback.
  */
 import { findOwnUseClaims } from '../affiliatePickerVoice.js';
-import { MAX_DESK_EDITS, type DeskMode } from './deskPrompt.js';
+import { countedKeys, numberProblem, numbersOf } from './deskNumbers.js';
+import { MAX_DESK_EDITS, MAX_RELAYS, type DeskMode } from './deskPrompt.js';
 
 export type DeskReason = '사실' | '알맹이' | '말맛' | '처음끝' | '소제목' | '제목';
 const REASONS: readonly string[] = ['사실', '알맹이', '말맛', '처음끝', '소제목', '제목'];
@@ -33,12 +34,17 @@ export function parseDeskReply(reply: string): DeskEdit[] | null {
   return NO_CHANGE.test(raw) ? [] : null;
 }
 
+/** What the desk wrote down before editing ("불만: … 없음"). Only for the log: it shows what was missing and whether it was mended. */
+export function readFindings(reply: string): string[] {
+  const [, rest = ''] = String(reply || '').replace(/\r\n/g, '\n').split('[찾은 것]');
+  return rest.split('@@')[0].split('\n').map((line) => line.trim()).filter((line) => /^[^:：]{1,8}[:：]\s*\S/.test(line)).slice(0, 8);
+}
+
 /** Spacing, quotation marks and sentence marks differ between a source and a post; letters and digits must not. */
 export function squash(text: string): string {
   return String(text || '').replace(/(\d),(?=\d{3})/g, '$1').replace(/[\s"'“”‘’「」『』.,…·!?~]+/g, '');
 }
 
-const numbersOf = (text: string): string[] => (String(text || '').replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) ?? []);
 const quotesOf = (text: string): string[] => [...String(text || '').matchAll(/["“]([^"“”]{4,}?)["”]/g)].map((m) => String(m[1]));
 /** Claims a shopping post may not make at all; elsewhere they need the material to say so. */
 const LOUD_WORDS = /최저가|완벽|최고|1위|유일|최초|최대|반드시|내돈내산|품절\s*임박|마감\s*임박/g;
@@ -47,6 +53,8 @@ const RELAY = /대요|다고\s*(?:해요|하네요|합니다)|(?:다|라)는\s*(
 const HOMEWORK = /확인(?:하|해|해\s*보)세요|(?:확인해|비교해|살펴|봐|따져)\s*(?:보세요|주세요|봐요)/g;
 /** What keeps a buyer from getting hurt or ruining the thing. The desk once softened it to "nothing to worry about". */
 const CAUTION = /뜨거|뜨겁|화상|장갑|맨손|식혔|식히|식혀|식힌|손세탁|다칠|다치|위험/g;
+/** The ad notice, the sponsorship line and every address belong to the app and the law, not to the desk. */
+const PROTECTED = /https?:\/\/|파트너스\s*활동|(?:수수료|원고료|대가|제품|협찬|소정의)[^\n]{0,14}(?:제공|지급|받)|유료\s*광고|광고(?:입니다|를?\s*포함|\s*표시)|협찬/;
 const countOf = (text: string, re: RegExp): number => (text.match(re) ?? []).length;
 const LAUGHS = /[ㅋㅎㅠㅜ]{2,}/;
 
@@ -56,14 +64,23 @@ export interface DeskGuardContext {
   readonly material: string;
   /** Numbers written anywhere in the material (thousands commas removed). */
   readonly materialNumbers: ReadonlySet<string>;
+  /** Numbers with what they count ("3억", "21일"), from the article and the material. */
+  readonly known: ReadonlySet<string>;
+  /** Numbers an accepted, sourced change of the same answer brought in: a heading may follow the body. */
+  readonly confirmed: ReadonlySet<string>;
   readonly article: string;
   /** The writer left a memo, so "I used it" can be true. */
   readonly ownExperience: boolean;
+  /** Lines of the article that already read a buyer's words out, counted again after every change. */
+  readonly relays: number;
 }
+
+/** Changes that carry the words of the material they came from. */
+const isFact = (edit: DeskEdit): boolean => edit.why === '사실' || edit.why === '알맹이';
 
 export function createGuardContext(mode: DeskMode, material: string, article: string, memo = ''): DeskGuardContext {
   const all = memo ? `${material}\n${memo}` : material;
-  return { mode, material: squash(all), materialNumbers: new Set(numbersOf(all)), article, ownExperience: Boolean(memo) };
+  return { mode, material: squash(all), materialNumbers: new Set(numbersOf(all)), known: new Set([...countedKeys(all), ...countedKeys(article)]), confirmed: new Set(), article, ownExperience: Boolean(memo), relays: countOf(article, RELAY) };
 }
 
 /** Returns why this change may not be used, or '' when it may. */
@@ -71,6 +88,7 @@ export function rejectReason(edit: DeskEdit, ctx: DeskGuardContext): string {
   const { find, replace } = edit;
   if (squash(find).length < 4) return '찾을 줄이 짧음';
   if (replace === find) return '바뀐 것 없음';
+  if (PROTECTED.test(find)) return '광고 고지나 주소 줄';
   if (ctx.mode === 'affiliate' && countOf(replace, CAUTION) < countOf(find, CAUTION)) return '조심할 말을 뺌';
   // Taking lines out is for wrong facts and a repeated ending. As "taste" it only ever removed the writer's own reactions.
   if (!replace) return edit.why === '사실' || edit.why === '처음끝' ? '' : '빼기만 함';
@@ -79,21 +97,23 @@ export function rejectReason(edit: DeskEdit, ctx: DeskGuardContext): string {
   const had = new Set(numbersOf(ctx.article));
   const strange = numbersOf(replace).filter((n) => !had.has(n) && !ctx.materialNumbers.has(n));
   if (strange.length > 0) return `자료에 없는 숫자 ${strange[0]}`;
+  const proof = squash(edit.proof);
+  const proven = proof.length >= 6 && ctx.material.includes(proof);
+  const retitled = edit.why === '소제목' || edit.why === '제목';
+  const wrong = numberProblem(find, replace, ctx.known, new Set([...(proven ? countedKeys(edit.proof) : []), ...ctx.confirmed, ...(retitled ? countedKeys(ctx.article) : [])]));
+  if (wrong) return wrong;
   const known = squash(ctx.article);
   const quote = quotesOf(replace).find((q) => !known.includes(squash(q)) && !ctx.material.includes(squash(q)));
   if (quote) return `자료에 없는 말 “${quote.slice(0, 16)}”`;
   const loud = (replace.match(LOUD_WORDS) ?? []).filter((w) => !find.includes(w));
   if (loud.some((w) => ctx.mode === 'affiliate' || !ctx.material.includes(squash(w)))) return `근거 없는 센 말 ${loud[0]}`;
   if (ctx.mode === 'affiliate' && !ctx.ownExperience && findOwnUseClaims(replace).length > findOwnUseClaims(find).length) return '산 사람처럼 읽힘';
-  if (ctx.mode === 'affiliate' && countOf(replace, RELAY) > countOf(find, RELAY)) return '남의 말을 옮기는 줄이 늘어남';
+  const relayed = countOf(replace, RELAY) - countOf(find, RELAY);
+  if (ctx.mode === 'affiliate' && relayed > 0 && (!isFact(edit) || ctx.relays + relayed > MAX_RELAYS)) return '남의 말을 옮기는 줄이 늘어남';
   if (ctx.mode === 'affiliate' && countOf(replace, HOMEWORK) > countOf(find, HOMEWORK)) return '독자에게 숙제를 줌';
   if (LAUGHS.test(replace) && !LAUGHS.test(ctx.article)) return '웃음을 새로 넣음';
   // A new or corrected fact must point at the words it came from.
-  if (edit.why === '사실' || edit.why === '알맹이') {
-    const proof = squash(edit.proof);
-    if (proof.length < 6 || !ctx.material.includes(proof)) return '근거가 자료에 없음';
-  }
-  return '';
+  return isFact(edit) && !proven ? '근거가 자료에 없음' : '';
 }
 
 const escapeRe = (text: string): string => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -130,14 +150,16 @@ export function applyDeskEdits(
   let texts: ReadonlyMap<string, string> = original;
   let headings: Readonly<Record<string, string>> = {};
   let title = article.title;
+  let relays = ctx.relays;
   const used: DeskEdit[] = [];
   const skipped: string[] = [];
   const editable = article.sections.filter((s) => s.editable);
+  const confirmed = new Set(edits.slice(0, MAX_DESK_EDITS).filter((edit) => isFact(edit) && !rejectReason(edit, ctx)).flatMap((edit) => [...countedKeys(edit.replace)]));
 
   for (const [i, edit] of edits.entries()) {
-    const skip = (why: string): void => { skipped.push(`${edit.why} ${i + 1}번(${why})`); };
+    const skip = (why: string): void => { skipped.push(`${edit.why} ${i + 1}번(${why} — ${edit.replace.replace(/\s+/g, ' ').slice(0, 60)})`); };
     if (i >= MAX_DESK_EDITS) { skip('개수 초과'); continue; }
-    const bad = rejectReason(edit, ctx);
+    const bad = rejectReason(edit, { ...ctx, relays, confirmed });
     if (bad) { skip(bad); continue; }
 
     const wanted = squash(edit.find.replace(/^#+\s*/, ''));
@@ -160,6 +182,7 @@ export function applyDeskEdits(
     const next = tidy(place.text.slice(0, place.spot.at) + edit.replace + place.text.slice(place.spot.at + place.spot.length));
     if (squash(next).length < squash(original.get(place.id) ?? '').length * MIN_SECTION_RATIO) { skip('대목이 너무 줄어듦'); continue; }
     texts = new Map([...texts, [place.id, next]]);
+    relays += countOf(edit.replace, RELAY) - countOf(edit.find, RELAY);
     used.push(edit);
   }
   const sections = Object.fromEntries([...texts].filter(([id, text]) => text !== original.get(id)));

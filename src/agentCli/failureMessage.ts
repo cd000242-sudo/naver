@@ -12,7 +12,7 @@ const GUIDANCE: Readonly<Record<AgentErrorCode, string>> = Object.freeze({
   aborted: '사용자 취소 또는 상위 작업 중단으로 요청을 종료했습니다.',
   spawn_failed: 'CLI 프로세스를 시작하지 못했습니다.',
   server_overloaded: 'AI 서버가 일시적으로 과부하 상태(529)입니다. 잠시 후 다시 시도해주세요.',
-  model_unavailable: '고른 모델을 이 구독에서 쓸 수 없습니다.',
+  model_unavailable: '고른 모델을 이 구독에서 쓸 수 없습니다. 설정에서 다른 모델을 골라주세요.',
   update_required: 'CLI 버전이 낮습니다. 설정에서 [연결하기]로 앱 전용 폴더에 새 버전을 설치해주세요.',
   nonzero_exit: 'CLI가 오류 상태로 종료되었습니다.',
   empty_output: 'CLI가 최종 응답을 반환하지 않았습니다.',

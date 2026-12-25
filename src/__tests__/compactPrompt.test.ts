@@ -135,6 +135,7 @@ describe('자료와 최근 글 정리', () => {
     const policy = '[CONTENT_POLICY_RECENT_POSTS_V1]\nCURRENT_BUSINESS_FACTS=["순금 103만원"]\n[{"title":"곽빈 이야기","introduction":"투수 2관왕인데","headings":["80표"]}]\n[/CONTENT_POLICY_RECENT_POSTS_V1]\n\n[블로그 설정]\n독자: 야구팬';
     const context = compactPolicyContext(policy);
     expect(context.recent).toContain('- 곽빈 이야기 / 투수 2관왕인데…');
+    expect(context.recent).toContain('소제목: 80표');
     expect(context.recent).not.toContain('순금');
     expect(context.rest).toBe('[블로그 설정]\n독자: 야구팬');
     expect(compactPolicyContext(undefined)).toEqual({ recent: '', rest: '' });

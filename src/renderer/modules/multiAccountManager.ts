@@ -3504,7 +3504,8 @@ async function initMultiAccountPublishModal() {
                             const apiResponse = await apiClient.call('generateStructuredContent', [contentPayload], {
                                 retryCount: 2,
                                 retryDelay: 3000,
-                                timeout: 900000
+                                // Subscription engines get the same 30 minutes as single and continuous publishing.
+                                timeout: String(contentPayload.assembly.generator || '').startsWith('agent-') ? 1800000 : 900000
                             });
                             const result = apiResponse.data || { success: false, message: apiResponse.error };
                             console.log('[FullAuto] 콘텐츠 생성 결과:', result);

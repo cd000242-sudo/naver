@@ -33,7 +33,7 @@ describe('Content Quality V3 production wiring', () => {
     expect(generator).not.toMatch(/process\.env\.CONTENT_PIPELINE_MODE/);
     expect(main).not.toContain('contentPipelineMode');
     expect(main).not.toContain('v3Allowlist');
-    expect(main).toMatch(/generateStructuredContentWithProductPolicy\(source, \{ provider, minChars, signal: genSignal \} as any\)/);
+    expect(main).toMatch(/generateStructuredContentWithProductPolicy\(source, \{ provider, minChars, signal: genSignal, startedAt: generationStartedAt \} as any\)/);
   });
 
   it('selects the compact prompt only inside the v3 driver and preserves the legacy builder branch', () => {

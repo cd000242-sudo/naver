@@ -75,7 +75,9 @@ import { shouldRestoreKeptDraft } from './content/regenerationRestorePolicy.js';
 import type { AgentHarmonyContext } from './agentCli/agentHarmonyEnvelope.js';
 import { buildCompactPromptFromSource, deskContextFromSource, resolveCompactMode } from './content/compactPrompt/compactSelect.js';
 import { finishDraftOnce } from './content/compactPrompt/compactUnfinished.js';
-import { createHarmonySwapGuard, handleAgentHarmonyResponse, readAgentHarmony, recallAgentHarmony, resolveAgentHarmonyRequest, restoreAgentHarmony } from './content/agentHarmony/harmonyRuntime.js';
+import { passTimeoutMs } from './content/deskEdit/passTime.js';
+import { withoutSupplement } from './crawler/textResearch/supplementMark.js';
+import { createHarmonySwapGuard, handleAgentHarmonyResponse, readAgentHarmony, recallAgentHarmony, resolveAgentHarmonyRequest, restoreAgentHarmony, updateAgentHarmonyPacket } from './content/agentHarmony/harmonyRuntime.js';
 import { isReviewAvailable, isReviewGuardEnabled, buildReviewGuardBlock } from './content/reviewGuard.js';
 import { isGeneralContentGuardEnabled, hasGroundingSource, buildGeneralContentGuardBlock } from './content/generalContentGuard.js';
 import { isCelebrityFactGuardEnabled, isCelebrityContext, buildCelebrityFactGuardBlock, detectCelebrityAssertionRisk } from './content/celebrityAssertionSanitizer.js';
@@ -1614,12 +1616,15 @@ export function finalizeStructuredContent(
     //   URL 모드: compression 0.85 / retention 0.92 (사실상 100% 보존 요구)
     const _isUrlMode = !!source.url || source.sourceType === 'naver_news' || source.sourceType === 'daum_news';
     const fidelityInput = {
-      rawText: source.rawText ?? '',
+      rawText: withoutSupplement(source.rawText),
       resultBody: _resultBodyForGates,
       ...(_isUrlMode ? { minCompressionRatio: 0.85, minRetentionScore: 0.92 } : {}),
     };
     const fidelity = checkSourceFidelity(fidelityInput);
-    if (!fidelity.passed) {
+    const chosenOnPurpose = Boolean(withActiveRun((run) => (run.meta.extra as { compactPrompt?: unknown } | undefined)?.compactPrompt));
+    if (chosenOnPurpose) {
+      console.log(`[Fidelity] 자료에서 골라 쓴 글이라 압축률은 재지 않습니다 (보존 ${fidelity.retainedFacts}/${fidelity.totalFacts})`);
+    } else if (!fidelity.passed) {
       const note = `⚠️ Source Fidelity 미달: ${fidelity.reason}`;
       console.warn(`[Fidelity] ${note} | 누락 샘플: ${fidelity.missingFacts.slice(0, 5).join(' / ')}`);
       finalContent.quality = finalContent.quality ?? ({ warnings: [], score: 0 } as any);
@@ -2643,6 +2648,8 @@ export interface GenerateOptions {
   minChars?: number;
   contentMode?: 'seo' | 'homefeed' | 'mate'; // ✅ SEO/홈판/네이버 메이트 노출 최적화 모드
   signal?: AbortSignal; // ✅ [2026-04-03] 중지 시 즉시 AI API 호출 abort
+  /** When the screen began to wait (collecting included); the passes after the article must fit into what is left. */
+  startedAt?: number;
   /**
    * Public generation defaults to one external submission. `legacy-retry` is
    * reserved for a future trusted compatibility runner and is not accepted
@@ -7347,10 +7354,17 @@ async function generateStructuredContentInternal(
       let parsed: StructuredContent;
       try {
         // [2026-12-25] A draft that stops after one section parses fine — ask the same engine once more before anything else runs.
+        // [2026-12-26] Once per article, and it uses up the parse retry below: together they had asked for the same post four times.
+        //   The Claude API bills per call: shopping posts there are asked again only by people who agreed to paid follow-up calls.
+        const mayAskAgain = !jsonParseRetryUsed
+          && (allowPaidPostGenerationRepair || provider !== 'claude' || (config as { claudeApiReviewConsent?: unknown } | null)?.claudeApiReviewConsent === true);
         parsed = compactMode
           ? await finishDraftOnce(
             () => safeParseJson<StructuredContent>(raw),
-            async () => safeParseJson<StructuredContent>(await callSelectedProviderForQualityRepair(bodyPrompt, adjustedMinChars)),
+            mayAskAgain ? async () => {
+              jsonParseRetryUsed = true;
+              return safeParseJson<StructuredContent>(await callSelectedProviderForQualityRepair(bodyPrompt, adjustedMinChars));
+            } : null,
             signal,
           )
           : safeParseJson<StructuredContent>(raw);
@@ -8450,9 +8464,11 @@ async function generateStructuredContentInternal(
            *   항상 미달 — 기준선 배치에서 매 편 통과 불가능한 유료 재생성 1회가 붙었다(편당 +$0.15).
            *   키워드 모드의 사실 규율은 조작 검사·설계도 사실 발췌·게이트가 맡는다. 환각 표지 검사는 유지.
            */
-          const _fid = _isUrlModeForRetry
+          // [2026-12-26] The one-page instruction chooses its facts on purpose, and related articles added behind a link are not the
+          //   original: both had every link post written a second time.
+          const _fid = _isUrlModeForRetry && !compactMode
             ? checkSourceFidelity({
-              rawText: source.rawText ?? '',
+              rawText: withoutSupplement(source.rawText),
               resultBody: _rb,
               minCompressionRatio: 0.85,
               minRetentionScore: 0.92,
@@ -9562,6 +9578,7 @@ async function generateStructuredContentWithRun(
   source: ContentSource,
   options: GenerateOptions,
 ): Promise<StructuredContent> {
+  const startedAt = options.startedAt ?? Date.now();
   source = prepareExperienceVoice(source);
   if (options.provider && source.generator !== options.provider) {
     source = { ...source, generator: options.provider };
@@ -9735,8 +9752,13 @@ async function generateStructuredContentWithRun(
     //   The Claude API route bills per call, so there it follows the same consent as the review below.
     const deskMode = (run.meta.extra as { compactPrompt?: 'homefeed' | 'affiliate' } | undefined)?.compactPrompt;
     let reviewed = looped.content;
+    // [2026-12-26] Both passes keep the draft on any error, so a stop by the person has to be read from the signal itself.
+    throwIfContentGenerationAborted(options.signal);
     if (deskMode && (selectedProvider !== 'claude' || loopConfig?.claudeApiReviewConsent === true)) {
-      const { runDeskEdit, DESK_EDIT_TIMEOUT_MS } = await import('./content/deskEdit/deskEdit.js');
+      const { runDeskEdit, DESK_EDIT_MAX_TOKENS, DESK_EDIT_TIMEOUT_MS } = await import('./content/deskEdit/deskEdit.js');
+      const deskTimeoutMs = passTimeoutMs({ provider: selectedProvider, startedAt, wantedMs: DESK_EDIT_TIMEOUT_MS });
+      const { followDeskEdits } = await import('./content/deskEdit/deskHarmony.js');
+      const draftTitle = String(reviewed.selectedTitle || '');
       const now = new Date();
       const desk = await runDeskEdit({
         content: reviewed,
@@ -9744,14 +9766,18 @@ async function generateStructuredContentWithRun(
         ...deskContextFromSource(source, deskMode, formatPrice(source.productPrice) ?? formatPrice(source.productInfo?.price) ?? undefined),
         today: `${now.getFullYear()}년 ${now.getMonth() + 1}월 ${now.getDate()}일`,
         titleLocked: Boolean(resolveKeywordAsTitleValue(source) || normalizeManualTitleOverride((source as any).manualTitleOverride)),
+        timeoutMs: deskTimeoutMs,
         resolveCall: async () => {
           const route = await resolveSideTaskRoute(source, 'desk-edit', 'quality');
-          return route ? (prompt: string) => route.callModel(prompt, { timeoutMs: DESK_EDIT_TIMEOUT_MS }) : null;
+          return route ? (prompt: string) => route.callModel(prompt, { timeoutMs: deskTimeoutMs ?? undefined, maxTokens: DESK_EDIT_MAX_TOKENS, signal: options.signal }) : null;
         },
       });
+      throwIfContentGenerationAborted(options.signal);
       reviewed = desk.content;
+      if (desk.changed > 0) updateAgentHarmonyPacket(reviewed, run, (packet) => followDeskEdits(packet, draftTitle, String(reviewed.selectedTitle || ''), desk.edits));
     }
     const { runSeoSkillReview, SEO_REVIEW_TIMEOUT_MS } = await import('./content/seoSkill/seoSkillReview.js');
+    const seoTimeoutMs = passTimeoutMs({ provider: selectedProvider, startedAt, wantedMs: SEO_REVIEW_TIMEOUT_MS });
     const seoReview = await runSeoSkillReview({
       content: reviewed,
       mode: String(source.contentMode || 'seo'),
@@ -9759,9 +9785,11 @@ async function generateStructuredContentWithRun(
       claudeApiReviewConsent: loopConfig?.claudeApiReviewConsent === true,
       resolveCall: async () => {
         const route = await resolveSideTaskRoute(source, 'seo-skill-review', 'quality');
-        return route ? (prompt: string) => route.callModel(prompt, { timeoutMs: SEO_REVIEW_TIMEOUT_MS }) : null;
+        return route ? (prompt: string) => route.callModel(prompt, { timeoutMs: seoTimeoutMs ?? undefined, signal: options.signal }) : null;
       },
+      timeoutMs: seoTimeoutMs,
     });
+    throwIfContentGenerationAborted(options.signal);
     // [2026-11-04 Release C1] Post-processing may have cloned the article; put the harmony record back (no-op when flag OFF).
     restoreAgentHarmony(seoReview.content, run);
     const finished = attachGenerationIntegrity(seoReview.content, run, { sourceBased, selectedProvider, pipeline, qualityLoop: looped.summary, previousPostHookRegister: resolvePreviousPostHookRegister(source) });

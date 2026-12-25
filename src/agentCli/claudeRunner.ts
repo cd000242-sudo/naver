@@ -39,7 +39,7 @@ export interface ClaudeRunOptions {
   schema?: Record<string, unknown>;
   /** A named model wins; without one the app default (agentModelDefaults) is used. */
   model?: string;
-  /** Both tiers use the same Sonnet model today; accepted so callers can say what the call is. */
+  /** 'main' writes the article, 'light' runs the small helper calls; each tier has its own default model. */
   tier?: AgentTier;
   /** Thinking depth (`--effort`). Without one the tier profile decides (agentModelDefaults). */
   effort?: 'low' | 'medium' | 'high';

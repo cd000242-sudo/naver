@@ -56,4 +56,18 @@ describe('buildCompactPromptFromSource', () => {
     expect(prompt).toContain('소제목이 비었다');
     expect(prompt).not.toContain('원래 제목');
   });
+
+  // [2026-12-26 review] The one-page instruction had dropped these three choices of the person.
+  it('passes on the rest of the keyword box and the picked category', () => {
+    const prompt = buildCompactPromptFromSource({ ...source, categoryHint: '연예', metadata: { keywords: ['허경환 결혼', '허경환 나이', ' ', '허경환 결혼'] } }, 'homefeed', { keyword: '허경환 결혼' });
+    expect(prompt).toContain('[같이 찾는 말] 허경환 나이\n');
+    expect(prompt).toContain('[블로그 카테고리] 연예');
+    expect(buildCompactPromptFromSource(source, 'homefeed', { keyword: '허경환 결혼' })).not.toMatch(/같이 찾는 말|블로그 카테고리/);
+  });
+
+  it('asks for the fact table in shopping posts unless the person turned it off', () => {
+    expect(buildCompactPromptFromSource(source, 'affiliate', {})).toContain('"summaryTable"');
+    expect(buildCompactPromptFromSource({ ...source, includeSummaryTable: false }, 'affiliate', {})).not.toContain('summaryTable');
+    expect(buildCompactPromptFromSource(source, 'homefeed', {})).not.toContain('summaryTable');
+  });
 });

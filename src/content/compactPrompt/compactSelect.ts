@@ -11,6 +11,8 @@
 import { homefeedSearchBrief } from '../homefeedSearchBrief.js';
 import { shouldRequireFactTable } from '../publicInfoFactTable.js';
 import { userAuthoredPrompt } from '../../contentRequestSections.js';
+import { classifyAffiliateEvidence } from '../affiliateAuthenticity.js';
+import { hookBlock } from './compactPersonChoices.js';
 import { buildCompactPrompt, compactMaterial } from './buildCompactPrompt.js';
 import type { CompactMode } from './compactOutput.js';
 
@@ -28,6 +30,13 @@ export interface CompactSource {
   readonly productSpec?: string;
   readonly productReviews?: readonly string[];
   readonly contentPolicyPrompt?: string;
+  readonly categoryHint?: string;
+  readonly metadata?: { readonly keywords?: unknown } | null;
+  /** The "맨 앞 요약표" checkbox; on unless it says false. */
+  readonly includeSummaryTable?: boolean;
+  readonly hookHint?: string;
+  readonly structureGuideBlock?: string;
+  readonly previousTitles?: readonly string[];
 }
 
 const MIN_MATERIAL_CHARS = 200;
@@ -69,7 +78,7 @@ export function deskContextFromSource(source: CompactSource, mode: CompactMode, 
   return {
     material: compactMaterial({ rawText: String(source.rawText || ''), product: productOf(source, mode, price) }),
     memo: String(source.personalExperience ?? '').trim().slice(0, 4000),
-    request: userAuthoredPrompt(String(source.customPrompt ?? '').trim()).slice(0, 2000),
+    request: [userAuthoredPrompt(String(source.customPrompt ?? '').trim()).slice(0, 2000), hookBlock(source.hookHint)].filter(Boolean).join('\n\n'),
   };
 }
 
@@ -83,10 +92,17 @@ export function buildCompactPromptFromSource(source: CompactSource, mode: Compac
     mode,
     rawText: String(source.rawText || ''),
     keyword: extra.keyword,
+    moreKeywords: Array.isArray(source.metadata?.keywords) ? source.metadata.keywords.slice(1).map(String) : [],
+    category: source.categoryHint,
+    summaryTable: source.includeSummaryTable !== false,
     originalTitle: source.title === extra.keyword ? '' : source.title,
     confirmedTitle: extra.confirmedTitle,
     customPrompt: source.customPrompt,
     memo: source.personalExperience,
+    hookHint: source.hookHint,
+    structureGuideBlock: source.structureGuideBlock,
+    previousTitles: source.previousTitles,
+    specOnly: mode === 'affiliate' && classifyAffiliateEvidence({ productReviews: source.productReviews }).reviewCount === 0 && !/실제 구매자 리뷰/.test(String(source.rawText || '')),
     toneStyle: source.toneStyle,
     product: productOf(source, mode, extra.price),
     policyPrompt: source.contentPolicyPrompt,

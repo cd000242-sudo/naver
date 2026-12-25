@@ -9,16 +9,24 @@
  */
 import { DAILY_EDITORIAL_MARKER, buildRequestChecklistBlock, userAuthoredPrompt } from '../../contentRequestSections.js';
 import { buildRequestedLengthReminder, parseRequestedBodyLength } from '../../contentRequestedLength.js';
-import { COMPACT_FACT_RULES, COMPACT_PUBLIC_INFO_RULE, COMPACT_SHOPPING_LAW_RULES } from './compactFactRules.js';
+import { COMPACT_FACT_RULES, COMPACT_PUBLIC_INFO_RULE, COMPACT_SHOPPING_LAW_RULES, COMPACT_SPEC_ONLY_RULE } from './compactFactRules.js';
 import { stripMaterialRules } from './compactMaterial.js';
 import { buildCompactOutputContract, type CompactMode } from './compactOutput.js';
+import { batchTitlesBlock, hookBlock, structureBlock } from './compactPersonChoices.js';
 import { compactPolicyContext } from './compactRecentPosts.js';
+import { buildShapeBlock } from './compactShapes.js';
 import { COMPACT_HOMEFEED_RULES, COMPACT_MEMO_RULE, COMPACT_SHOPPING_RULES, compactToneLine } from './compactVoiceRules.js';
 
 export interface CompactPromptInput {
   readonly mode: CompactMode;
   readonly rawText: string;
   readonly keyword?: string;
+  /** The rest of the keyword box, after the main one. */
+  readonly moreKeywords?: readonly string[];
+  /** Blog category the person picked for this post. */
+  readonly category?: string;
+  /** Shopping: a short fact table after the opening (the person's checkbox). */
+  readonly summaryTable?: boolean;
   /** Title of the source article or the product name: a hint about the subject, not a title to copy. */
   readonly originalTitle?: string;
   /** The title the person fixed: used as is. */
@@ -26,6 +34,14 @@ export interface CompactPromptInput {
   readonly customPrompt?: string;
   /** The writer's own experience, typed by the person. */
   readonly memo?: string;
+  /** One to three opening lines the person typed. */
+  readonly hookHint?: string;
+  /** Shape of a post the person picked as a model. */
+  readonly structureGuideBlock?: string;
+  /** Titles written earlier in the same batch. */
+  readonly previousTitles?: readonly string[];
+  /** Shopping: not one buyer review was collected. */
+  readonly specOnly?: boolean;
   readonly toneStyle?: string;
   readonly product?: { readonly name?: string; readonly price?: string; readonly spec?: string; readonly reviews?: readonly string[] };
   readonly policyPrompt?: string;
@@ -38,6 +54,7 @@ export interface CompactPromptInput {
 
 const MATERIAL_MARKER = '[원본 텍스트]';
 const MEMO_LIMIT = 4000;
+const MORE_KEYWORDS_LIMIT = 6;
 const clean = (value: unknown): string => (typeof value === 'string' ? value.trim() : '');
 /** The marker splits the prompt in two; text from outside must not be able to add a second one. */
 const defuse = (text: string): string => text.split(MATERIAL_MARKER).join('[원본]');
@@ -76,6 +93,12 @@ export function compactMaterial(input: Pick<CompactPromptInput, 'product' | 'raw
   return [productBlock(input.product, rawText), rawText].filter(Boolean).join('\n\n');
 }
 
+function moreKeywordsLine(input: CompactPromptInput): string {
+  const main = clean(input.keyword);
+  const words = [...new Set((input.moreKeywords ?? []).map(clean))].filter((word) => word && word !== main).slice(0, MORE_KEYWORDS_LIMIT);
+  return words.length === 0 ? '' : `[같이 찾는 말] ${words.join(', ')}\n이 이야기에 맞는 말만 본문에 한 번씩 자연스럽게 쓴다. 안 맞는 말은 버린다.`;
+}
+
 function requestBlock(input: CompactPromptInput): string {
   const custom = clean(input.customPrompt);
   const asked = userAuthoredPrompt(custom);
@@ -106,11 +129,12 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
   const shopping = input.mode === 'affiliate';
   const policy = compactPolicyContext(input.policyPrompt);
   const memo = clean(input.memo).slice(0, MEMO_LIMIT);
+  const summaryTable = shopping && input.summaryTable !== false;
   const system = [
     shopping ? COMPACT_SHOPPING_RULES : COMPACT_HOMEFEED_RULES,
     COMPACT_FACT_RULES,
     shopping && COMPACT_SHOPPING_LAW_RULES,
-    buildCompactOutputContract(input.mode),
+    buildCompactOutputContract(input.mode, summaryTable),
   ].filter(Boolean).join('\n\n');
   const user = [
     `오늘은 ${today}이다.`,
@@ -118,11 +142,18 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
     requestBlock(input),
     clean(input.confirmedTitle) && `[정해진 제목] "${clean(input.confirmedTitle)}"\n사용자가 정한 제목이다. selectedTitle 에 그대로 쓰고, 글 전체가 이 제목에 답한다. 후보 하나는 이 제목으로 둔다.`,
     clean(input.keyword) && `[찾는 말] ${clean(input.keyword)}\n글은 이 이야기 하나만 다룬다. 자료에 섞여 있는 다른 사건, 다른 상품은 쓰지 않는다. 이 말로 찾아온 사람이 알아볼 이름은 제목에 남기고, 검색어를 그대로 베낀 제목은 쓰지 않는다.`,
+    moreKeywordsLine(input),
+    clean(input.category) && `[블로그 카테고리] ${clean(input.category)}`,
     clean(input.originalTitle) && !clean(input.confirmedTitle) && `[원래 제목] ${clean(input.originalTitle)}`,
+    hookBlock(input.hookHint),
     memo && `[글쓴이 메모]\n${COMPACT_MEMO_RULE}\n${JSON.stringify(memo)}`,
     clean(input.searchBrief),
     input.publicInfo && COMPACT_PUBLIC_INFO_RULE,
+    shopping && input.specOnly && COMPACT_SPEC_ONLY_RULE,
     policy.recent,
+    batchTitlesBlock(input.previousTitles, policy.recent),
+    structureBlock(input.structureGuideBlock),
+    buildShapeBlock(input.mode, [clean(input.keyword), clean(input.originalTitle), today, policy.recent].join('|'), summaryTable),
     policy.rest,
     `[자료 — 표시(✔ ⚠)와 번호(S01)는 읽을 때만 참고하고 글에 옮기지 않는다. ⚠ 는 한 곳만 말한 값이다]\n${compactMaterial(input)}\n[자료 끝]`,
     closingBlock(input),

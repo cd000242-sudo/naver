@@ -4,7 +4,8 @@
  * Kept: selectedTitle, titleCandidates, finalVerdict (throughline check), introduction, headings (title, content, keywords,
  * imagePrompt, evidence), conclusion, hashtags, category, and harmonyPacket — the packet is what lets the app check the
  * title against the material and keeps the outer rewriting passes warn-only (agentHarmony/harmonyRuntime).
- * Dropped: preWritingAnalysis, per-heading summary and summaryTable. The candidate keys are the packet extractor's own list.
+ * summaryTable is asked for shopping posts only, and only while the person's checkbox is on; the app draws the table (summaryTable.ts).
+ * Dropped: preWritingAnalysis and per-heading summary. The candidate keys are the packet extractor's own list.
  */
 import { titleCandidateKeys } from '../../main/services/dailyPublishingTitleReviewContract.js';
 
@@ -25,16 +26,22 @@ function candidateExample(): string {
   return `{${titleCandidateKeys.map((key) => `"${key}": ${CANDIDATE_HINTS[key] ?? '""'}`).join(', ')}}`;
 }
 
-export function buildCompactOutputContract(mode: CompactMode): string {
+const TABLE_FIELD = `
+  "summaryTable": [{"label": "사기 전에 대볼 것", "value": "자료에 있는 값"}],`;
+const TABLE_RULE = `
+- summaryTable 은 도입 바로 아래에 붙는 작은 표다. 살지 말지 가르는 값만 세 줄에서 다섯 줄, 한 칸은 25자 안쪽으로 짧게 쓴다. 조건이 붙는 값은 조건까지 적고, 본문과 같은 값을 쓴다. 칭찬과 느낌은 넣지 않는다. 쓸 값이 두 개도 안 되면 빈 배열로 둔다.`;
+
+export function buildCompactOutputContract(mode: CompactMode, summaryTable = false): string {
   const central = mode === 'affiliate' ? '이 상품을 고른 이유 한 줄' : '글의 중심이 된 사실 한 줄';
   const reader = mode === 'affiliate' ? '이 물건이 필요해지는 순간 하나' : '이 글을 누를 사람 하나';
+  const verdict = mode === 'affiliate' ? '이 물건을 한마디로 권한다면' : '정해 둔 이 글의 한마디';
   return `[내는 모양]
 JSON 객체 하나만 낸다. 앞뒤에 설명, 인사, 코드 표시를 붙이지 않는다. 글 안의 줄바꿈은 \\n, 덩어리 사이는 \\n\\n 으로 적는다.
 {
   "selectedTitle": "고른 제목",
   "titleCandidates": [{"text": "후보 제목", "whyClick": "누르고 싶은 이유"}],
-  "finalVerdict": "이 글을 다 쓴 사람의 생각 한 문장",
-  "introduction": "도입",
+  "finalVerdict": "${verdict}",
+  "introduction": "도입",${summaryTable ? TABLE_FIELD : ''}
   "headings": [{"title": "소제목", "content": "본문", "keywords": ["사진을 찾을 말"], "imagePrompt": "이 대목에 어울리는 장면 한 줄", "evidence": ["이 대목의 숫자·날짜·이름이 적힌 자료 문장 그대로"]}],
   "conclusion": "끝",
   "hashtags": ["해시태그 다섯 개에서 여덟 개, # 없이"],
@@ -44,5 +51,5 @@ JSON 객체 하나만 낸다. 앞뒤에 설명, 인사, 코드 표시를 붙이�
 - 제목 후보는 서로 다른 이야기로 세 개. harmonyPacket 의 candidates 와 titleCandidates 는 같은 제목들이고, selectedTitle 은 chosenId 후보의 title 과 글자까지 같다.
 - sourceAnchors 는 자료에서, bodyAnchors 와 answerSentence 는 내가 쓴 글에서 한 글자도 바꾸지 않고 복사한다. 못 찾으면 그 후보를 버린다. 점수는 매기지 않는다.
 - 숫자를 안 쓴 대목의 evidence 는 빈 배열이다. 이미지 설명은 imagePrompt 에만 쓴다.
-- 도입에 쓴 말을 첫 소제목에서 되풀이하지 않는다.`;
+- 도입에 쓴 말을 첫 소제목에서 되풀이하지 않고, 소제목에 쓴 말을 바로 아래 첫 줄에서 되풀이하지 않는다.${summaryTable ? TABLE_RULE : ''}`;
 }

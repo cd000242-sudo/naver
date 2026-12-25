@@ -12,6 +12,7 @@
  */
 import type { StructuredContent } from '../../contentGenerator';
 import { applySectionEdits, buildArticleModel, renderVisibleArticle } from '../../quality/critique/sectionModel.js';
+import { failureReason } from '../deskEdit/passTime.js';
 import { loadSeoCriteria } from './seoSkillCriteria.js';
 import { applyArticlePatches, checkArticleSafety, MAX_PATCHES, parsePatchReply } from './seoSkillPatch.js';
 
@@ -85,7 +86,8 @@ export interface SeoSkillReviewInput {
   /** One text call on the selected engine; null when the engine has no route. */
   readonly resolveCall: () => Promise<((prompt: string) => Promise<string>) | null>;
   readonly env?: Record<string, string | undefined>;
-  readonly timeoutMs?: number;
+  /** null = there is no time left for this step. */
+  readonly timeoutMs?: number | null;
   readonly readSkill?: (relPath: string) => string;
   readonly onLog?: (line: string) => void;
 }
@@ -129,6 +131,7 @@ export async function runSeoSkillReview(input: SeoSkillReviewInput): Promise<Seo
     if (env[SEO_REVIEW_ENV] === '0') return skip(`${SEO_REVIEW_ENV}=0`);
     if (input.provider === 'claude' && input.claudeApiReviewConsent !== true) return skip('Claude API 추가 검수 미선택');
     if (input.provider !== 'agent-claude' && input.provider !== 'claude') return skip(`엔진: ${input.provider || '알 수 없음'}`);
+    if (input.timeoutMs === null) return skip('남은 시간이 짧음');
     const model = buildArticleModel(draft);
     const before = model.sections.map((s) => s.text).join('\n');
     if (before.replace(/\s+/g, '').length < MIN_REVIEW_CHARS) return skip('본문 없음');
@@ -159,6 +162,6 @@ export async function runSeoSkillReview(input: SeoSkillReviewInput): Promise<Seo
     if (!verdict.ok) return fail(`안전 검사 탈락: ${verdict.reason}`);
     return finish('done', `${TAG} 완료 — 바꾼 곳 ${patched.applied}`, applySectionEdits(draft, model, patched.edits), patched.applied);
   } catch (error: unknown) {
-    return fail(oneLine(error));
+    return fail(failureReason(error));
   }
 }

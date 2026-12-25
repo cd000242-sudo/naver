@@ -16,7 +16,8 @@ const hasText = (value: unknown): boolean => typeof value === 'string' && value.
 
 export function missingArticleParts(draft: DraftParts | null | undefined): string[] {
   const written = Array.isArray(draft?.headings)
-    ? draft.headings.filter((heading) => hasText((heading as { content?: unknown } | null)?.content)).length
+    // The reader of the answer (contentStructuredParsePolicy) accepts "body" for "content" as well.
+    ? draft.headings.map((heading) => heading as { content?: unknown; body?: unknown } | null).filter((heading) => hasText(heading?.content) || hasText(heading?.body)).length
     : 0;
   return [
     hasText(draft?.introduction) ? '' : '도입',
@@ -27,19 +28,24 @@ export function missingArticleParts(draft: DraftParts | null | undefined): strin
 
 export async function finishDraftOnce<T extends DraftParts>(
   read: () => T,
-  askAgain: () => Promise<T>,
+  /** null = this engine may not be asked a second time (it bills per call, or it was asked already). */
+  askAgain: (() => Promise<T>) | null,
   signal?: AbortSignal,
 ): Promise<T> {
   let draft: T;
   try {
     draft = read();
   } catch (error) {
-    if (signal?.aborted) throw error;
+    if (signal?.aborted || !askAgain) throw error;
     console.warn('[덜 쓴 글] 답을 읽을 수 없습니다 — 같은 AI에게 한 번 더 받습니다:', (error as Error)?.message?.split('\n')[0]);
     return askAgain();
   }
   const missing = missingArticleParts(draft);
   if (missing.length === 0) return draft;
+  if (!askAgain) {
+    console.warn(`[덜 쓴 글] ${missing.join(' · ')} 이(가) 없이 끝났습니다 — 발행 전에 확인이 필요합니다`);
+    return draft;
+  }
   console.warn(`[덜 쓴 글] ${missing.join(' · ')} 이(가) 없이 끝났습니다 — 같은 AI에게 한 번 더 받습니다`);
   try {
     const again = await askAgain();

@@ -7365,7 +7365,8 @@ ${reviewSection}
       const transcripts = transcriptsFor(searchQuery, contentMode === 'business' || contentMode === 'custom');
       const naverResult = await collectNaverSearchContent(searchQuery, naverClientId!, naverClientSecret!);
 
-      if (naverResult.content.length > 1000) {
+      // [2026-12-26] A thin search result used to throw away what the videos about the keyword had said.
+      if (naverResult.content.length > 1000 || (await transcripts).length > 0) {
         // [2026-08-28] 스니펙만으로는 답이 안 된다.
         //   검색 API 가 주는 description 은 100~200자 미리보기라, 기사 속
         //   "오는 29일" 처럼 **월이 빠진 날짜**와 잘린 고유명사만 남는다.
@@ -8235,7 +8236,7 @@ export async function collectContentFromPlatforms(
           }
         }
 
-        if (apiResult.content && apiResult.content.length > 500) {
+        if ((apiResult.content?.length || 0) > 500 || (await transcripts).length > 0) {
           logger(`[플랫폼 콘텐츠 수집] ✅ 네이버 API 성공: ${apiResult.content.length}자 (${apiResult.sources.join(', ')})`);
 
           // [v2.11.133] Snippets alone are 80-160 char previews with no usable
