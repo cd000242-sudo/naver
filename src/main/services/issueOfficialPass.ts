@@ -14,6 +14,7 @@ import type { CaptureTarget } from '../../crawler/pageCapture/capturePages.js';
 import type { ClipSection } from '../../crawler/pageCapture/clipPlan.js';
 import type { CaptureMatches, CaptureShot } from '../../crawler/pageCapture/matchCaptures.js';
 import { fetchNaverSearch } from '../../crawler/shared/naverApiCredentials.js';
+import { untilAborted } from './issueHeadlines.js';
 
 const MAX_TARGETS = 6;
 /** Where unused screens wait for the last resort: they belong to no heading. */
@@ -40,11 +41,16 @@ export const defaultOfficialPassDeps: OfficialPassDeps = {
   },
 };
 
+/** Domains many unrelated owners share: there only the whole host name says whose page it is. */
+const SHARED_DOMAIN_RE = /^(?:naver\.com|tistory\.com|google\.com|daum\.net|kakao\.com|youtube\.com|wordpress\.com|blogspot\.com|notion\.site|github\.io|medium\.com|cafe24\.com|wixsite\.com|imweb\.me|(?:seoul|busan|daegu|incheon|gwangju|daejeon|ulsan|gyeonggi|gangwon|chungbuk|chungnam|jeonbuk|jeonnam|gyeongbuk|gyeongnam|jeju)\.kr)$/;
+
 /** "support.claude.com" and "claude.com" are the same owner; "or.kr"-type endings keep one more label. */
 function ownerDomain(url: string): string {
   try {
-    const labels = new URL(url).hostname.toLowerCase().split('.');
-    return labels.slice(/^(?:co|or|go|ac|re|ne|pe)$/.test(labels[labels.length - 2] ?? '') ? -3 : -2).join('.');
+    const host = new URL(url).hostname.toLowerCase().replace(/^www\./, '');
+    const labels = host.split('.');
+    const domain = labels.slice(/^(?:co|or|go|ac|re|ne|pe)$/.test(labels[labels.length - 2] ?? '') ? -3 : -2).join('.');
+    return SHARED_DOMAIN_RE.test(domain) ? host : domain;
   } catch {
     return '';
   }
@@ -83,7 +89,10 @@ export async function collectOfficialScreens(payload: IssueCollectPayload, plan:
     const unique = captured.filter((item, i) => captured.findIndex(other => other.url === item.url) === i);
     const loaded = (await Promise.all(unique.map(deps.load))).filter((item): item is FetchedCandidate => item !== null);
     if (!loaded.length || options.signal?.aborted) return undefined;
-    const { placed: matches, spare } = await deps.match(plan.mainSubject, loaded, sections, options.visionRoute);
+    // The picture check cannot be interrupted, so a cancel stops waiting for it.
+    const judged = await untilAborted(deps.match(plan.mainSubject, loaded, sections, options.visionRoute), options.signal, undefined);
+    if (!judged || options.signal?.aborted) return undefined;
+    const { placed: matches, spare } = judged;
     for (const shot of spare) {
       const item = loaded.find(photo => photo.candidate.url === shot.candidate.url);
       if (item && options.creditedFallbackSink) addOverlayOnly(options.creditedFallbackSink, SPARE_SCREENS, { ...item, evidenceLevel: 'context', relevanceScore: 50, qualityScore: 60 }, true);

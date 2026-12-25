@@ -95,12 +95,28 @@ export function planClips(layout: PageLayout, sections: readonly ClipSection[], 
   });
 }
 
-const BLOCKED_TITLE_RE = /just a moment|attention required|access denied|forbidden|not found|page not found|error|로그인|sign in|log in|captcha|robot|차단|접근이? ?제한|찾을 수 없|오류|점검 ?중/i;
+/** A top large enough to tell the headline from the publisher's name and menus. */
+const HEADLINE_MATCH_CHARS = 12;
+const letters = (text: string): string => text.toLowerCase().replace(/[^가-힣a-z0-9]/g, '');
+
+/** The line that carries the article's title; undefined when the screen does not show it. */
+export function findTitleLine(layout: PageLayout, title: string): PageLine | undefined {
+  const head = letters(title).slice(0, HEADLINE_MATCH_CHARS);
+  return head ? layout.lines.find(line => letters(line.text).includes(head)) : undefined;
+}
+
+/** Words that may mean an error page: enough on their own only when the page has little to read. */
+const BLOCKED_TITLE_RE = /just a moment|attention required|access denied|forbidden|not found|error|로그인|sign in|log in|captcha|robot|차단|접근이? ?제한|찾을 수 없|오류|점검 ?중/i;
+/** A title part (the site's name aside) that is nothing but an error or block notice. */
+const ERROR_PHRASE_RE = /^(?:\d{3}\s*)?(?:just a moment|attention required|access(?: to this page)?(?: has been)? denied|forbidden|(?:page )?not found|(?:http )?error(?: \d{3})?|(?:네이버 )?로그인(?: 페이지)?|sign ?in|log ?in|captcha|robot check|are you (?:a robot|human)|(?:접근|접속)이? ?(?:차단|제한)(?:되었습니다|됨)?|차단된 페이지(?:입니다)?|(?:요청하신 )?페이지를? ?찾을 수 없(?:습니다|어요|음)|오류(?: ?페이지)?|오류가 (?:발생했습니다|발생하였습니다)|(?:시스템 |서비스 )?점검 ?(?:중(?:입니다)?|안내))[\s.!…]*$/i;
+const RICH_PAGE_CHARS = 200;
 
 /** Why a loaded page must not be used; undefined when it can be captured. */
 export function pageRefusal(status: number, layout: PageLayout): string | undefined {
   if (status >= 400) return `HTTP ${status}`;
-  if (BLOCKED_TITLE_RE.test(layout.title)) return `안내가 아닌 화면(${layout.title.slice(0, 40)})`;
-  if (layout.lines.reduce((sum, line) => sum + line.text.length, 0) < 120) return '글자가 거의 없는 화면';
+  const chars = layout.lines.reduce((sum, line) => sum + line.text.length, 0);
+  const notice = layout.title.split(/\s*\|\s*|\s+(?:-|–|—|:|::|·)\s+/).some(part => ERROR_PHRASE_RE.test(part.trim()));
+  if (notice || (chars < RICH_PAGE_CHARS && BLOCKED_TITLE_RE.test(layout.title))) return `안내가 아닌 화면(${layout.title.slice(0, 40)})`;
+  if (chars < 120) return '글자가 거의 없는 화면';
   return undefined;
 }

@@ -25,7 +25,8 @@ describe('pickTranscriptVideos', () => {
       video('e', '허경환 결혼 고백', { publishedText: '3일 전' }),
       video('f', '허경환 결혼 사건수첩', { verified: false, publishedText: '1일 전' }),
     ], '허경환 결혼 임신');
-    expect(picked.map((v) => v.videoId)).toEqual(['e', 'a']);
+    // 'a' is three years old and a current one exists, so it is left out.
+    expect(picked.map((v) => v.videoId)).toEqual(['e']);
   });
 });
 

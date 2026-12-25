@@ -20,6 +20,9 @@ export const OFFICIAL_PAGES_PLAN_RULE = `- officialPages: subjectType 이 "entit
 const PRIVATE_PATH_RE = /\/(?:login|signin|sign-in|signup|sign-up|account|settings|billing|checkout|cart|mypage|oauth)(?:[/?#.]|$)/i;
 const FILE_RE = /\.(?:pdf|hwpx?|docx?|xlsx?|pptx?|zip|jpe?g|png|gif|webp|mp4)(?:[?#]|$)/i;
 
+/** Social sites and a portal whose pages are other people's posts, not an official notice. */
+const BLOCKED_HOST_RE = /(?:^|\.)(?:instagram\.com|threads\.net|threads\.com|facebook\.com|nate\.com)$/i;
+
 /** An https address of a public page, without its fragment; undefined for anything else (including local addresses). */
 export function publicPageUrl(value: unknown): string | undefined {
   if (typeof value !== 'string') return undefined;
@@ -27,7 +30,8 @@ export function publicPageUrl(value: unknown): string | undefined {
     const url = new URL(value.trim());
     if (url.protocol !== 'https:' && url.protocol !== 'http:') return undefined;
     if (url.username || url.password || url.port) return undefined;
-    if (!/^(?:[a-z0-9-]+\.)+[a-z]{2,}$/i.test(url.hostname) || /\.(?:local|localhost|internal|test)$/i.test(url.hostname)) return undefined;
+    if (!/^(?:[a-z0-9-]+\.)+[a-z]{2,}$/i.test(url.hostname) || /\.(?:local|localhost|internal|test|lan|home|arpa|corp|intranet)$/i.test(url.hostname)) return undefined;
+    if (BLOCKED_HOST_RE.test(url.hostname)) return undefined;
     if (PRIVATE_PATH_RE.test(url.pathname) || FILE_RE.test(url.pathname)) return undefined;
     url.hash = '';
     return url.href;

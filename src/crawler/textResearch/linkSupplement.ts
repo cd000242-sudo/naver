@@ -11,7 +11,23 @@ const SEARCH_MS = 15_000;
 
 const COMMERCE_RE = /coupa\.ng|coupang\.com|gmarket\.co\.kr|11st\.co\.kr|auction\.co\.kr|shopping\.naver\.com|smartstore\.naver\.com|brand\.naver\.com|brandconnect\.naver\.com|aliexpress\.com|amazon\.co|wemakeprice\.com|tmon\.co\.kr|naver\.me\//i;
 
-export const isCommerceLink = (url: string): boolean => COMMERCE_RE.test(url);
+/** Matched against the host name (subdomains included), so "classg.com" is not "ssg.com". */
+const MALL_HOST_RE = /(?:^|\.)(?:oliveyoung\.co\.kr|musinsa\.com|ohou\.se|ssg\.com|lotteon\.com|kurly\.com|29cm\.co\.kr|interpark\.com|e-himart\.co\.kr|hmall\.com|gsshop\.com|cjonstyle\.com|shinsegaemall\.com|emart\.com|shopping\.toss\.im|shop\.toss\.im|toss\.shop|temu\.com|cafe24\.com)$/i;
+/** The usual product address of a shop's own site (cafe24 and the like); only as the first part of the path. */
+const PRODUCT_PATH_RE = /^\/(?:[\w-]+\/products\/|(?:product|products|goods)\/|shop\/[^/]*item|toss\/shop)/i;
+const PRODUCT_QUERY_RE = /[?&](?:goodsNo|product_no)=/i;
+
+export function isCommerceLink(url: string): boolean {
+  if (COMMERCE_RE.test(url)) return true;
+  try {
+    const { hostname, pathname, search } = new URL(url);
+    if (MALL_HOST_RE.test(hostname) || PRODUCT_QUERY_RE.test(search)) return true;
+    if (/(?:^|\.)toss\.im$/i.test(hostname)) return /^\/shop(?:ping)?(?:\/|$)/i.test(pathname);
+    return !/news/i.test(hostname) && PRODUCT_PATH_RE.test(pathname);
+  } catch {
+    return false;
+  }
+}
 
 export interface LinkSupplementInput {
   readonly title: string;

@@ -29,7 +29,7 @@ const MAX_QUERY_WORDS = 4;
 const MIN_BASE_CHARS = 200;
 
 /** Blocks arrive labelled by collectTopArticleFullTexts ("[자료 N — title]"; older bundles "[상위글 N"). */
-const BLOCK_MARKER = /(?=\[(?:상위글|자료)\s*\d+)/;
+const BLOCK_MARKER = /(?=^\[(?:상위글|자료)\s*\d+)/m;
 const BLOCK_LABEL = /^\[(?:상위글|자료)\s*\d+/;
 
 /** A block must share at least this many proper nouns with the base to count as on-topic. */

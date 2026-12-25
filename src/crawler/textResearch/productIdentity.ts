@@ -1,5 +1,6 @@
 // Decides whether a text is about the very same product. Material about a sibling model or
 // another brand is a serious error, so everything here fails closed.
+import { generationNumbers, isSameGeneration, separateNumbers } from './productGeneration.js';
 
 export interface ProductIdentity {
   /** Search phrases, best first. */
@@ -11,6 +12,10 @@ export interface ProductIdentity {
   readonly codes: readonly string[];
   readonly lines: readonly string[];
   readonly coreWords: readonly string[];
+  /** Model and generation numbers ("아이폰 17", "3세대"): every one must be in a title. */
+  readonly numbers: readonly string[];
+  /** The cleaned listing name, for the tier words ("프로", "울트라"). */
+  readonly name: string;
 }
 
 const PROMO_WORDS = new Set([
@@ -46,7 +51,8 @@ function lineNames(name: string): string[] {
 
 /** Null when the name carries too little to tell this product from its neighbours. */
 export function buildProductIdentity(name: string, keyword = ''): ProductIdentity | null {
-  const words = cleanProductName(name).split(' ').filter((w) => w.length >= 2 && !PROMO_WORDS.has(w) && !SEASON_RE.test(w));
+  const cleaned = separateNumbers(cleanProductName(name));
+  const words = cleaned.split(' ').filter((w) => w.length >= 2 && !PROMO_WORDS.has(w) && !SEASON_RE.test(w));
   const [brand, ...rest] = words;
   if (!brand) return null;
   const codes = rest.filter((w) => STOCK_CODE_RE.test(w));
@@ -56,7 +62,9 @@ export function buildProductIdentity(name: string, keyword = ''): ProductIdentit
   if (models.length === 0 && lines.length === 0 && coreWords.length < 2) return null;
   const seller = /\s:\s([^:]+)$/.exec(String(name || ''))?.[1]?.trim() ?? '';
   const brands = [...new Set([brand, seller].filter((b) => b.length >= 2))];
-  return { queries: buildQueries(brand, models, lines, coreWords, keyword), brands, models, codes, lines, coreWords };
+  const numbers = generationNumbers(name, cleaned);
+  const queries = buildQueries(brand, models, lines, coreWords, keyword).map((query) => withNumbers(query, numbers, cleaned));
+  return { queries: [...new Set(queries)], brands, models, codes, lines, coreWords, numbers, name: cleaned };
 }
 
 /** The writer's own search words first: they are how people name this product. Then the listing's words. */
@@ -67,6 +75,19 @@ function buildQueries(brand: string, models: readonly string[], lines: readonly 
   const fromHint = usable ? (hint.includes(brand) ? hint : `${brand} ${hint}`) : '';
   const fromName = [brand, ...models.slice(0, 1), ...lines.slice(0, 1), ...core.slice(0, models.length + lines.length > 0 ? 2 : 3)].join(' ');
   return [...new Set([fromHint, fromName].filter(Boolean))];
+}
+
+/** Puts a missing number back behind the word it followed in the listing ("아이폰 프로" → "아이폰 17 프로"). */
+function withNumbers(query: string, numbers: readonly string[], name: string): string {
+  const listed = name.split(' ');
+  return numbers.reduce((text, n) => {
+    if (new RegExp(`(^|[^A-Za-z0-9])${n}($|[^A-Za-z0-9])`).test(text)) return text;
+    const at = listed.findIndex((word) => word === n || word === `${n}세대`);
+    const word = at >= 0 ? listed[at] : `${n}세대`;
+    const words = text.split(' ');
+    const after = at > 0 ? words.indexOf(listed[at - 1]) : -1;
+    return (after >= 0 ? [...words.slice(0, after + 1), word, ...words.slice(after + 1)] : [...words, word]).join(' ');
+  }, query);
 }
 
 function containsModel(text: string, model: string): boolean {
@@ -82,6 +103,7 @@ export function isSameProduct(title: string, body: string, identity: ProductIden
   const has = (word: string): boolean => lower.includes(word.toLowerCase());
   if (identity.codes.some(has)) return true;
   if (!identity.brands.some(has)) return false;
+  if (!isSameGeneration(title, identity.name, identity.numbers, identity.models.length > 0)) return false;
   if (identity.models.length > 0) return identity.models.some((model) => containsModel(head, model));
   const shared = identity.coreWords.filter(has).length;
   if (identity.lines.some(has)) return shared >= 1 || identity.coreWords.length === 0;

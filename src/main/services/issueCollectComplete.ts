@@ -31,6 +31,7 @@ export interface CompleteDeps {
   lastResort?: LastResortDeps;
   time?: typeof COLLECT_TIME;
   graceMs?: number;
+  lastResortMs?: number;
 }
 
 const add = (a?: number, b?: number): number => (a ?? 0) + (b ?? 0);
@@ -63,6 +64,7 @@ async function timedSearch(payload: IssueCollectPayload, options: IssueHarnessOp
     stats: { ...emptyStats(plan), visionInspected: options.visionBudget?.inspected ?? 0, cleanTotal: placed.size },
   });
   const timers: Array<ReturnType<typeof setTimeout>> = [];
+  let answered = false;
   const timeUp = new Promise<IssueCollectResult>(resolve => {
     timers.push(setTimeout(() => {
       stop.abort(TIME_UP);
@@ -71,6 +73,8 @@ async function timedSearch(payload: IssueCollectPayload, options: IssueHarnessOp
   });
   const running = deps.search(payload, {
     ...options, softStopAt: Date.now() + softMs, signal: options.signal ? AbortSignal.any([options.signal, stop.signal]) : stop.signal,
+    // A step left behind by the time limit keeps running; its progress lines must not mix with what follows.
+    onProgress: progress => { if (!answered && !stop.signal.aborted) options.onProgress?.(progress); },
     onPhotosPlaced: (heading, photos) => {
       if (photos[0]) placed.set(heading, photos[0].candidate);
       if (!stop.signal.aborted) options.onPhotosPlaced?.(heading, photos);
@@ -81,6 +85,7 @@ async function timedSearch(payload: IssueCollectPayload, options: IssueHarnessOp
   try {
     return await Promise.race([running, timeUp]);
   } finally {
+    answered = true;
     timers.forEach(clearTimeout);
   }
 }
@@ -110,5 +115,5 @@ export async function collectComplete(payload: IssueCollectPayload, given: Issue
     }
   })();
   const merged = mergeOfficial(official, found);
-  return given.signal?.aborted ? merged : fillLastResort(payload, plan, merged, sink, registry, options, deps.lastResort);
+  return given.signal?.aborted ? merged : fillLastResort(payload, plan, merged, sink, registry, { ...options, timeLimitMs: deps.lastResortMs }, deps.lastResort);
 }

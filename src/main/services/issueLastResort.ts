@@ -11,10 +11,13 @@ import type { PhashRegistry } from '../../crawler/issueHarness/funnel.js';
 import type { IssueCandidateImage, IssueCollectPayload, IssueHarnessOptions, IssueHarnessResult, IssueQueryPlan } from '../../crawler/issueHarness/types.js';
 import type { CaptureTarget } from '../../crawler/pageCapture/capturePages.js';
 import { fetchNaverSearch } from '../../crawler/shared/naverApiCredentials.js';
+import { headlineScreens } from './issueHeadlines.js';
 
 const SAME_PHOTO_DISTANCE = 8;
+/** The article step's own limit: what was filled by then is the result. */
+const LAST_RESORT_MS = 45_000;
 
-export interface NewsHit { readonly title: string; readonly url: string }
+export interface NewsHit { readonly title: string; readonly url: string; readonly pubDate?: string }
 export interface LastResortDeps {
   news(query: string): Promise<NewsHit[]>;
   capture(targets: readonly CaptureTarget[], sections: ReadonlyArray<{ heading: string }>, options: { signal?: AbortSignal }): Promise<IssueCandidateImage[]>;
@@ -24,11 +27,11 @@ const plain = (html: string): string => html.replace(/<[^>]+>/g, '').replace(/&q
 
 export const defaultLastResortDeps: LastResortDeps = {
   async news(query) {
-    const data = await fetchNaverSearch<{ items?: Array<{ title?: string; link?: string; originallink?: string }> }>('news', { query, display: 10, sort: 'sim' });
+    const data = await fetchNaverSearch<{ items?: Array<{ title?: string; link?: string; originallink?: string; pubDate?: string }> }>('news', { query, display: 10, sort: 'sim' });
     // The portal copy opens without pop-ups; the publisher's own address is used when there is none.
-    return (data?.items ?? []).flatMap(({ title, link, originallink }) => {
+    return (data?.items ?? []).flatMap(({ title, link, originallink, pubDate }) => {
       const url = /^https:\/\/(?:n\.|m\.)?news\.naver\.com\//.test(link ?? '') ? link : originallink || link;
-      return title && url && !isRiskyPressUrl(url) && !isRiskyPressUrl(originallink) ? [{ title: plain(title), url }] : [];
+      return title && url && !isRiskyPressUrl(url) && !isRiskyPressUrl(originallink) ? [{ title: plain(title), url, ...(pubDate ? { pubDate } : {}) }] : [];
     });
   },
   async capture(targets, sections, options) {
@@ -41,7 +44,8 @@ const total = (entry: OverlayOnlyEntry): number => (entry.relevanceScore ?? 0) *
 interface Filling { readonly heading: string; readonly candidate: IssueCandidateImage; readonly dhash?: bigint }
 
 /** Steps 1 and 2. A photo (or a re-post of it) is used once; a private person's name never brings a stranger's photo. */
-export function fillFromSeen(empty: readonly string[], sink: CreditedFallbackSink, usedUrls: ReadonlySet<string>, usedHashes: readonly bigint[], allowOtherHeadings: boolean): Filling[] {
+export function fillFromSeen(empty: readonly string[], sink: CreditedFallbackSink, usedUrls: ReadonlySet<string>, usedHashes: readonly bigint[], allowOtherHeadings: boolean,
+  ownSubject: ReadonlySet<string> = new Set()): Filling[] {
   const pick = (entries: readonly OverlayOnlyEntry[], done: readonly Filling[]): OverlayOnlyEntry | undefined => {
     const urls = new Set([...usedUrls, ...done.map(item => item.candidate.url)]);
     const hashes = [...usedHashes, ...done.flatMap(item => item.dhash === undefined ? [] : [item.dhash])];
@@ -52,39 +56,24 @@ export function fillFromSeen(empty: readonly string[], sink: CreditedFallbackSin
     ? [...done, { heading, candidate: { ...entry.candidate, evidenceLevel: entry.evidenceLevel, relevanceScore: entry.relevanceScore, qualityScore: entry.qualityScore, creditedFallback: true }, dhash: entry.dhash }] : done;
   const own = empty.reduce<Filling[]>((done, heading) => add(done, heading, pick(sink.get(heading.trim()) ?? [], done)), []);
   if (!allowOtherHeadings) return own;
-  const everything = [...sink.values()].flat();
-  return empty.filter(heading => !own.some(item => item.heading === heading)).reduce<Filling[]>((done, heading) => add(done, heading, pick(everything, done)), own);
-}
-
-/** Step 3: one different article per heading, and only an article whose title names the subject. */
-async function headlineScreens(empty: readonly string[], plan: IssueQueryPlan, deps: LastResortDeps, signal?: AbortSignal): Promise<Filling[]> {
-  const targets: CaptureTarget[] = [];
-  for (const heading of empty) {
-    const set = plan.querySets.find(item => item.heading.trim() === heading.trim());
-    const subject = set?.sectionSubject || plan.mainSubject;
-    const queries = [...new Set([set?.focusedQuery, set?.koreanQuery, subject].filter((query): query is string => Boolean(query?.trim())))];
-    for (const query of queries) {
-      if (signal?.aborted) return [];
-      const hit = (await deps.news(query).catch(() => [] as NewsHit[])).find(item => item.title.replace(/\s+/g, '').includes(subject.replace(/\s+/g, '')) && !targets.some(target => target.url === item.url));
-      if (!hit) continue;
-      targets.push({ url: hit.url, headings: [heading], mode: 'headline' });
-      break;
-    }
-  }
-  if (!targets.length) return [];
-  const shots = await deps.capture(targets, empty.map(heading => ({ heading })), { signal }).catch(() => [] as IssueCandidateImage[]);
-  return shots.map(candidate => ({ heading: candidate.query, candidate }));
+  // A heading about its own person or product neither borrows nor lends: the picture would show someone else.
+  const shared = [...sink].flatMap(([heading, entries]) => ownSubject.has(heading) ? [] : entries);
+  return empty.filter(heading => !ownSubject.has(heading.trim()) && !own.some(item => item.heading === heading))
+    .reduce<Filling[]>((done, heading) => add(done, heading, pick(shared, done)), own);
 }
 
 export async function fillLastResort<T extends IssueHarnessResult>(payload: IssueCollectPayload, plan: IssueQueryPlan, value: T, sink: CreditedFallbackSink,
-  registry: PhashRegistry, options: Pick<IssueHarnessOptions, 'signal' | 'log'>, deps: LastResortDeps = defaultLastResortDeps): Promise<T> {
+  registry: PhashRegistry, options: Pick<IssueHarnessOptions, 'signal' | 'log'> & { readonly timeLimitMs?: number }, deps: LastResortDeps = defaultLastResortDeps): Promise<T> {
   const emptyOf = (images: IssueHarnessResult['images']): string[] => payload.headings.map(heading => heading.title).filter(title => !images[title]?.length);
   const empty = emptyOf(value.images);
   if (!empty.length || options.signal?.aborted) return value;
   const used = new Set(Object.values(value.images).flat());
-  const seen = fillFromSeen(empty, sink, used, registry.hashes, plan.subjectType !== 'private');
+  const ownSubject = new Set(plan.querySets.filter(set => set.sectionSubject).map(set => set.heading.trim()));
+  const seen = fillFromSeen(empty, sink, used, registry.hashes, plan.subjectType !== 'private', ownSubject);
   const left = empty.filter(heading => !seen.some(item => item.heading === heading));
-  const headlines = left.length ? await headlineScreens(left, plan, deps, options.signal) : [];
+  const limit = AbortSignal.timeout(options.timeLimitMs ?? LAST_RESORT_MS);
+  const signal = options.signal ? AbortSignal.any([options.signal, limit]) : limit;
+  const headlines = left.length ? await headlineScreens(left, plan, deps, signal, options.signal) : [];
   const filled = [...seen, ...headlines];
   if (!filled.length) return value;
   options.log?.(`🧩 딱 맞는 사진이 없던 ${filled.length}칸은 가장 가까운 자료로 채웠습니다 — ${filled.map(item => item.heading).join(', ')}`);

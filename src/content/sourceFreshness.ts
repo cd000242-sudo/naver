@@ -131,6 +131,10 @@ function elapsedLabel(months: number): string {
   return rest === 0 ? `${years}년 전` : `${years}년 ${rest}개월 전`;
 }
 
+/** The warning in front of old material; also used where only a relative age is known. */
+export const STALE_WARNING = '⚠️ 오래된 자료입니다. 여기 적힌 금액·기간·조건은 그 시점 기준이라 지금과 다를 수 있습니다. '
+  + '현재 기준으로 확인되지 않은 값은 본문에 옮기지 마세요';
+
 /** 오래된 자료인가 */
 export function isStaleSource(isoDate: string, now: Date = new Date()): boolean {
   if (!isoDate) return false;
@@ -145,9 +149,7 @@ export function buildFreshnessLabel(isoDate: string, now: Date = new Date()): st
   if (!isoDate) return '';
   const months = monthsBetween(isoDate, now);
   if (months < STALE_AFTER_MONTHS) return `[${isoDate} 작성 · ${elapsedLabel(months)}]`;
-  return `[${isoDate} 작성 · ${elapsedLabel(months)} ⚠️ 오래된 자료입니다. `
-    + `여기 적힌 금액·기간·조건은 그 시점 기준이라 지금과 다를 수 있습니다. `
-    + `현재 기준으로 확인되지 않은 값은 본문에 옮기지 마세요]`;
+  return `[${isoDate} 작성 · ${elapsedLabel(months)} ${STALE_WARNING}]`;
 }
 
 /**

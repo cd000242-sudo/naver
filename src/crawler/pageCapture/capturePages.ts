@@ -4,9 +4,10 @@
 
 import type { Browser, Page } from 'playwright';
 import { launchAdaptedBrowser } from '../../automation/browserAdapter.js';
+import { publicPageUrl } from '../issueHarness/officialPages.js';
 import { PAGE_CAPTURE_SOURCE, pruneOldPageCaptures, savePageCapture } from '../issueHarness/pageCaptureFiles.js';
 import type { IssueCandidateImage } from '../issueHarness/types.js';
-import { CLIP_WIDTH, CLIP_HEIGHT, clipSpan, pageRefusal, planClips, type ClipSection, type PageClip, type PageLayout } from './clipPlan.js';
+import { CLIP_WIDTH, CLIP_HEIGHT, clipSpan, findTitleLine, pageRefusal, planClips, type ClipSection, type PageClip, type PageLayout } from './clipPlan.js';
 import { readLayoutInPage } from './readLayout.js';
 
 const LOG = '[PageCapture]';
@@ -21,6 +22,8 @@ export interface CaptureTarget {
   readonly headings?: readonly string[];
   /** 'headline' takes only the top of the article (title + lead photo), not the best matching part. */
   readonly mode?: 'sections' | 'headline';
+  /** The article's title: a headline clip starts at it, and a screen that does not show it is dropped. */
+  readonly title?: string;
 }
 
 export interface CaptureOptions {
@@ -35,8 +38,10 @@ function hostOf(url: string): string {
 }
 
 /** The article's own headline sits at the first large heading; the clip starts just above it. */
-export function headlineClip(layout: PageLayout, heading: string): PageClip {
-  const y = Math.max(0, Math.min(Math.round((layout.anchors[0] ?? 0) - 28), Math.max(0, layout.height - CLIP_HEIGHT)));
+export function headlineClip(layout: PageLayout, heading: string, title?: string): PageClip | undefined {
+  const found = title ? findTitleLine(layout, title) : undefined;
+  if (title && !found) return undefined;
+  const y = Math.max(0, Math.min(Math.round((found?.y ?? layout.anchors[0] ?? 0) - 28), Math.max(0, layout.height - CLIP_HEIGHT)));
   const text = layout.lines.filter(line => line.y >= y && line.y < y + CLIP_HEIGHT).map(line => line.text).join(' ').slice(0, 600);
   return { y, height: Math.min(CLIP_HEIGHT, Math.max(1, layout.height - y)), text, heading, score: 1 };
 }
@@ -47,13 +52,17 @@ const sizeOf = (layout: PageLayout, clip: PageClip): { width: number; height: nu
 async function shootPage(page: Page, target: CaptureTarget, sections: readonly ClipSection[], perSection: number): Promise<IssueCandidateImage[]> {
   const response = await page.goto(target.url, { waitUntil: 'domcontentloaded', timeout: LOAD_TIMEOUT_MS });
   await page.waitForTimeout(SETTLE_MS);
+  // A redirect may end somewhere the first address would never have been allowed.
+  if (!publicPageUrl(page.url())) throw new Error('이동한 주소가 열 수 없는 곳');
   // A bundler that keeps function names wraps them in __name(), which does not exist inside the page.
   await page.evaluate('globalThis.__name = globalThis.__name || ((fn) => fn)');
   const layout = await page.evaluate(readLayoutInPage);
   const refusal = pageRefusal(response?.status() ?? 0, layout);
   if (refusal) throw new Error(refusal);
   const mine = target.headings ? sections.filter(section => target.headings?.includes(section.heading)) : sections;
-  const clips = target.mode === 'headline' ? mine.slice(0, 1).map(section => headlineClip(layout, section.heading)) : planClips(layout, mine, perSection);
+  const clips = target.mode === 'headline'
+    ? mine.slice(0, 1).flatMap(section => headlineClip(layout, section.heading, target.title) ?? [])
+    : planClips(layout, mine, perSection);
   const shots = new Map<number, string>();
   const pageUrl = page.url().split('#')[0];
   for (const clip of clips) {
