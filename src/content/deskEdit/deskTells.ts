@@ -8,6 +8,7 @@
 import { isWornTitle } from '../compactPrompt/compactTitleShape.js';
 import { findHabitHints } from './deskHabits.js';
 import type { DeskMode } from './deskPrompt.js';
+import { findRepeats, findUnasked } from './deskSpareLines.js';
 
 export interface MachineTells {
   readonly hints: readonly string[];
@@ -141,6 +142,9 @@ export function findMachineTells(article: string, mode: DeskMode): MachineTells 
   // The last one stays whatever the desk answers: what the reader still has to wait for is told near the end.
   const unsettled = notYet.slice(0, -NOT_YET_KEPT).map((block) => block.join('\n'));
   const bare = blocks.flatMap((block) => block.filter((line) => BARE_FEELING.test(line.replace(/["“][^"”]*["”]/gu, ''))));
+  // A shopping post says its point twice on purpose.
+  const again = mode === 'homefeed' ? findRepeats(blocks.flat()) : [];
+  const unasked = mode === 'homefeed' ? findUnasked(blocks.flat()) : [];
   const folded = foldedBack(sections);
   const called = folded ? null : callback(sections);
   // A shopping post sells with remarks ("~거든요", "~잖아요"); there only the ones that close a section are a habit.
@@ -154,8 +158,10 @@ export function findMachineTells(article: string, mode: DeskMode): MachineTells 
     contrasts.length > NOT_A_BUT_B_KEPT ? `"A가 아니라 B", "A보다 B" 꼴이 ${contrasts.length}번 나온다. 하나만 남기고 B 만 바로 말한다: ${shown(contrasts.map((block) => block.join('\n')))}` : '',
     acting.length > 0 ? `놀란 척, 확인한 척, 뒤집으려고 지어낸 오해다. 뺀다(군더더기). 바로 뒷줄이 어색해지면 같이 고친다: ${shown(acting)}` : '',
     bare.length > 0 ? `느꼈다고만 하고 까닭이 없다. 앞뒤 사실로 까닭이 바로 보이게 고치거나 뺀다(군더더기): ${shown(bare)}` : '',
+    again.length > 0 ? `앞에서 다 한 말을 다시 한다. 새로 알려 주는 것이 없으면 뺀다(군더더기). 빼서 끊기면 자료에 있는 다른 사실로 바꾼다(알맹이): ${shown(again)}` : '',
+    unasked.length > 0 ? `아무도 묻지 않은 것을 해명한다. 모르면 읽는 사람이 손해 보는 것만 두고 뺀다(군더더기): ${shown(unasked)}` : '',
     notYet.length > NOT_YET_KEPT ? `"아직 안 정해졌다"가 ${notYet.length}번 나온다. 끝 쪽의 한 곳만 남긴다: ${shown(notYet.map((block) => block.join('\n')))}` : '',
     isWornTitle(title) ? `제목이 기계가 쓴 꼴이다("…" 뒤에 차분히 뒤집기, "~다니", "~에 생긴 일", "없었다", "~하는 이유"로 끝내기). 글에 있는 그 사람 말 한마디나 제일 눈에 보이는 장면 하나로 열고, 이름이나 물건으로 툭 끝낸다(제목): "${title}"` : '',
   ].filter(Boolean);
-  return { hints, removable: [...(closers.length > CLOSERS_KEPT ? closers : []), ...loose, ...[...acting, ...bare].filter(factless), ...(folded?.spare ? [folded.text] : []), ...(called && factless(called.text) ? [called.text] : []), ...unsettled.filter(factless)] };
+  return { hints, removable: [...(closers.length > CLOSERS_KEPT ? closers : []), ...loose, ...[...acting, ...bare].filter(factless), ...(folded?.spare ? [folded.text] : []), ...(called && factless(called.text) ? [called.text] : []), ...unsettled.filter(factless), ...again, ...unasked.filter(factless)] };
 }

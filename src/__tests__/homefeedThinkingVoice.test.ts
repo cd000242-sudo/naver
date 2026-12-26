@@ -83,7 +83,7 @@ describe('GPT 는 생각부터 적고 쓴다 (홈판만)', () => {
   it('지시문에서는 이번 글 쪽에 한 번만 실린다', () => {
     const prompt = buildCompactPrompt({ mode: 'homefeed', rawText: '자료', keyword: '가인', now: new Date('2026-12-26T00:00:00Z'), engineNote: COMPACT_GPT_HOMEFEED_NOTE });
     expect(prompt.split(COMPACT_GPT_HOMEFEED_NOTE)).toHaveLength(2);
-    expect(prompt.indexOf('"thoughts"')).toBeGreaterThan(prompt.indexOf('[원본 텍스트]'));
+    expect(prompt.indexOf('"lines"')).toBeGreaterThan(prompt.indexOf('[원본 텍스트]'));
   });
 });
 

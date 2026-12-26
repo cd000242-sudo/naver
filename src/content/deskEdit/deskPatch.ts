@@ -5,6 +5,7 @@
  * change and the others still apply. The draft is always a valid fallback.
  */
 import { findOwnUseClaims } from '../affiliatePickerVoice.js';
+import { countRelayEnds } from './deskHabits.js';
 import { countedKeys, numberProblem, numbersOf } from './deskNumbers.js';
 import { MAX_DESK_EDITS, MAX_RELAYS, type DeskMode } from './deskPrompt.js';
 import { findMachineTells } from './deskTells.js';
@@ -122,6 +123,9 @@ export function rejectReason(edit: DeskEdit, ctx: DeskGuardContext): string {
   if (ctx.mode === 'affiliate' && !ctx.ownExperience && findOwnUseClaims(replace).length > findOwnUseClaims(find).length) return '산 사람처럼 읽힘';
   const relayed = countOf(replace, RELAY) - countOf(find, RELAY);
   if (ctx.mode === 'affiliate' && relayed > 0 && (!isFact(edit) || ctx.relays + relayed > MAX_RELAYS)) return '남의 말을 옮기는 줄이 늘어남';
+  // GPT as the desk turned "the moment a prize was put on it ㅋㅋ he said double" into "he answered double" (2026-12-26).
+  //   Bringing in somebody's real words is still welcome.
+  if (!isFact(edit) && countRelayEnds(replace) > countRelayEnds(find) && quotesOf(replace).length <= quotesOf(find).length) return '내 말을 옮기는 말로 바꿈';
   if (ctx.mode === 'affiliate' && countOf(replace, HOMEWORK) > countOf(find, HOMEWORK)) return '독자에게 숙제를 줌';
   if (LAUGHS.test(replace) && !LAUGHS.test(ctx.article)) return '웃음을 새로 넣음';
   // A new or corrected fact must point at the words it came from.

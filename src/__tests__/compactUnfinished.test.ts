@@ -30,6 +30,13 @@ describe('missingArticleParts', () => {
     expect(missingArticleParts({ ...WHOLE, headings: WHOLE.headings.slice(0, 2) })).toEqual([]);
   });
 
+  it('three sections and the keys after the ending mean it ends inside its last section', () => {
+    const three = { ...WHOLE, headings: [section('하나'), section('둘'), section('셋')], conclusion: '' };
+    expect(missingArticleParts(three)).toEqual([]);
+    expect(missingArticleParts({ ...three, hashtags: undefined })).toEqual(['맺음말']);
+    expect(missingArticleParts({ ...three, headings: three.headings.slice(0, 2) })).toEqual(['맺음말']);
+  });
+
   it('names what an article cut short does not have', () => {
     expect(missingArticleParts(STUB)).toEqual(['소제목', '맺음말']);
     expect(missingArticleParts({ ...WHOLE, introduction: ' ' })).toEqual(['도입']);

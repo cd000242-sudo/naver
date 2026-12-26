@@ -10,6 +10,7 @@ interface DraftParts {
   introduction?: unknown;
   headings?: unknown;
   conclusion?: unknown;
+  hashtags?: unknown;
 }
 
 const hasText = (value: unknown): boolean => typeof value === 'string' && value.trim().length > 0;
@@ -19,10 +20,13 @@ export function missingArticleParts(draft: DraftParts | null | undefined): strin
     // The reader of the answer (contentStructuredParsePolicy) accepts "body" for "content" as well.
     ? draft.headings.map((heading) => heading as { content?: unknown; body?: unknown } | null).filter((heading) => hasText(heading?.content) || hasText(heading?.body)).length
     : 0;
+  // Three sections and the keys that come after the ending: the article is whole and simply ends inside its last section. Asking again
+  //   cost a second full article and came back the same (2026-12-26).
+  const endsInside = written >= 3 && Array.isArray(draft?.hashtags) && draft.hashtags.length > 0;
   return [
     hasText(draft?.introduction) ? '' : '도입',
     written >= 2 ? '' : '소제목',
-    hasText(draft?.conclusion) ? '' : '맺음말',
+    hasText(draft?.conclusion) || endsInside ? '' : '맺음말',
   ].filter(Boolean);
 }
 

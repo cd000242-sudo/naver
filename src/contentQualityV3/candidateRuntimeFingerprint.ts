@@ -255,6 +255,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/content/deskEdit/deskNumbers.ts',
   'src/content/deskEdit/deskPatch.ts',
   'src/content/deskEdit/deskPrompt.ts',
+  'src/content/deskEdit/deskSpareLines.ts',
   'src/content/deskEdit/deskTells.ts',
   'src/content/deskEdit/deskTitles.ts',
   'src/content/deskEdit/passTime.ts',

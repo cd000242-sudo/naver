@@ -4,24 +4,27 @@ import { buildDeskPrompt } from '../content/deskEdit/deskPrompt';
 import { findMachineTells } from '../content/deskEdit/deskTells';
 
 const FACTS = '유튜브 영상에서 양상국이 물었어요\n허경환이 받아쳤습니다\n옆에 있던 김원효가 웃었습니다';
+/** A different scene per section: the same lines twice are a tell of their own (deskSpareLines.ts). */
+const SCENES = [FACTS, '저녁에는 국밥집으로 옮겼습니다\n박영진이 먼저 와 있었습니다\n반찬은 깍두기뿐이었습니다', '다음 날은 비가 왔습니다\n택시가 한참 늦었습니다\n우산은 하나였습니다', '사진은 새벽에 올라왔습니다\n축하 이모티콘이 줄을 이었습니다\n댓글이 금세 쌓였습니다'];
+const scene = (i: number): string => SCENES[i % SCENES.length] ?? FACTS;
 const ARTICLE = `# 허경환 결혼
 
 리그 선발은 0번
 그런 선수가 골을 넣었습니다
 
 ## 첫 대목
-${FACTS}
+${scene(0)}
 
 물어본 사람만 한 대 맞았네요 ㅋㅋ
 
 ## 둘째 대목
-${FACTS}
+${scene(1)}
 
 총각 졸업 인사를
 자기 유행어로 하네요 ㅋㅋㅋㅋ
 
 ## 셋째 대목
-${FACTS}
+${scene(2)}
 
 여기서 진짜? 했습니다
 
@@ -38,7 +41,7 @@ describe('AI 티를 코드로 찾기', () => {
   });
 
   it('사실로 끝나는 글, 날짜가 다시 나온 끝, 따옴표 말은 건드리지 않는다', () => {
-    const plain = `# 제목\n\n12월 6일 경기였습니다\n\n## 하나\n${FACTS}\n\n"해야죠" 하고 웃었습니다\n\n## 둘\n${FACTS}\n\n다음 경기는 12월 6일입니다`;
+    const plain = `# 제목\n\n12월 6일 경기였습니다\n\n## 하나\n${FACTS}\n\n"해야죠" 하고 웃었습니다\n\n## 둘\n${scene(1)}\n\n다음 경기는 12월 6일입니다`;
     expect(findMachineTells(plain, 'homefeed')).toEqual({ hints: [], removable: [] });
     expect(findMachineTells('', 'homefeed')).toEqual({ hints: [], removable: [] });
   });
@@ -57,7 +60,7 @@ describe('AI 티를 코드로 찾기', () => {
 
 describe('까닭 없는 감상, 자꾸 긋는 선', () => {
   const HEDGED = ['가격은 기아가 아직 발표하지 않았습니다', '기아는 어느 쪽인지 확인해 준 적이 없습니다'];
-  const article = (lines: string[]): string => `# 새 차 소식\n\n${lines.map((line, i) => `## 대목 ${i + 1}\n${FACTS}\n\n${line}`).join('\n\n')}`;
+  const article = (lines: string[]): string => `# 새 차 소식\n\n${lines.map((line, i) => `## 대목 ${i + 1}\n${scene(i)}\n\n${line}`).join('\n\n')}`;
 
   it('느꼈다고만 하는 줄을 짚고, 남이 따옴표 안에서 한 말은 세지 않는다', () => {
     const tells = findMachineTells(article(['저는 이 대목이 참 좋습니다', '그는 "이 장면이 제일 좋았다"고 했습니다']), 'homefeed');
@@ -73,7 +76,7 @@ describe('까닭 없는 감상, 자꾸 긋는 선', () => {
 });
 
 describe('빼면 손해인 줄은 군더더기로 치지 않는다', () => {
-  const article = (first: string, lines: string[]): string => `# 새 소식\n\n${first}\n\n${lines.map((line, i) => `## 대목 ${i + 1}\n${FACTS}\n\n${line}`).join('\n\n')}`;
+  const article = (first: string, lines: string[]): string => `# 새 소식\n\n${first}\n\n${lines.map((line, i) => `## 대목 ${i + 1}\n${scene(i)}\n\n${line}`).join('\n\n')}`;
   const read = (first: string, lines: string[]) => findMachineTells(article(first, lines), 'homefeed');
 
   it('끝에 다시 적은 신청 기한과 금액', () => {

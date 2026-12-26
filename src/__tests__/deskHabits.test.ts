@@ -39,6 +39,39 @@ describe('한 글에 박힌 말버릇 세기', () => {
     expect(findHabitHints('나라면 갔다\n나 같으면 숨었다\n저라면 안 간다').join('')).toContain('3번 나온다');
   });
 
+  it('쇼핑: 흠을 말하고 되돌아와 권하는 줄이 세 번이면 짚는다', () => {
+    const lines = ['골라 드리면 라지예요', '소매가 좀 길어요 그래도 저는 이쪽이에요', '저라면 회색을 권해요'];
+    expect(findHabitHints(lines.slice(0, 2).join('\n'))).toEqual([]);
+    expect(findHabitHints(lines.join('\n')).join('')).toContain('3번 나온다');
+    expect(findHabitHints('회사가 권한 자리였어요\n문 쪽이 막혔어요\n이쪽 길로 갔어요')).toEqual([]);
+  });
+
+  it('줄마다 붙는 단서는 하나만 두되, 뜨거움과 세탁에 붙은 것은 남기라고 말한다', () => {
+    expect(findHabitHints('차마다 달라요')).toEqual([]);
+    const [hint] = findHabitHints('차마다 달라요\n사람마다 다를 수 있어요');
+    expect(hint).toContain('2번 나온다');
+    expect(hint).toMatch(/뜨거움.*세탁.*남기고/u);
+    expect(findHabitHints('해마다 다녀와요\n집집마다 있어요')).toEqual([]);
+  });
+
+  it('까닭 없는 감상이 되풀이되면 왜 그런지를 말하게 한다', () => {
+    expect(findHabitHints('그 표정이 자꾸 마음에 남아요')).toEqual([]);
+    expect(findHabitHints('그 표정이 마음에 남아요\n빈자리가 눈에 들어와요').join('')).toContain('앞뒤 사실로');
+    expect(findHabitHints('딱 두 자리 남아요\n한 시간 남아요')).toEqual([]);
+  });
+
+  it('누가 말했다는 줄이 잇달아 나오면 둘째 줄부터 짚고, 떨어져 있으면 둔다', () => {
+    const hints = findHabitHints('영숙은 안 간다고 말했어요\n민수도 괜찮다고 답했어요\n그날은 비가 왔어요').join('');
+    expect(hints).toContain('잇달아 나온다');
+    expect(hints).toContain('"민수도 괜찮다고 답했어요"');
+    expect(hints).not.toContain('"영숙은 안 간다고 말했어요"');
+    expect(findHabitHints('영숙은 안 간다고 말했어요\n그날은 비가 왔어요\n민수도 괜찮다고 답했어요')).toEqual([]);
+  });
+
+  it('표의 칸은 세지 않는다', () => {
+    expect(findHabitHints('| 차마다 달라요 | 가 |\n| 사람마다 달라요 | 나 |')).toEqual([]);
+  });
+
   it('날짜가 줄마다 나오면 꼭 필요한 날만 두게 한다', () => {
     const dated = [3, 7, 11, 15, 19].map((day) => `12월 ${day}일에 올라왔어요`);
     expect(findHabitHints(dated.slice(0, 4).join('\n'))).toEqual([]);

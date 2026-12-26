@@ -62,6 +62,7 @@ describe('a change must hold against the material', () => {
     expect(rejectReason(edit({ replace: '한 달 전 영상이 다시 떴다고 해요' }), shop)).toMatch(/옮기는/);
     expect(rejectReason(edit({ replace: '한 달 전 영상이 다시 뜬 사례가 있어요' }), shop)).toMatch(/옮기는/);
     expect(rejectReason(edit({ replace: '길이는 맞는지 값도 같이 봐 주세요' }), shop)).toMatch(/숙제/);
+    expect(rejectReason(edit({ why: '말맛', replace: '한 달 전 영상을 다시 봤다고 말했어요' }), ctx)).toMatch(/옮기는 말로/);
     expect(rejectReason(edit({ replace: '한 달 전 영상이 다시 떴다고 해요' }), ctx)).toBe('');
   });
   // [2026-12-25] Blind judging: the desk turned "wear gloves or let it cool" into "the heat is nothing to worry about".
