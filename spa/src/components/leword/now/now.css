@@ -119,6 +119,9 @@
 .nw-hero h2 { max-width: 12.5em; font-size: clamp(32px, 4.8cqi, 54px); line-height: 1.2; text-wrap: balance; }
 .nw-hero h2 span { white-space: nowrap; }
 .nw-hero .nw-proof { font-size: 18px; font-weight: 500; }
+/* The file is still on its way: the gold field and the blank phone stand at their real size, without a word. */
+.nw-hero.is-wait :is(.nw-card-copy, .nw-phone-bar span, .nw-phone time, .nw-phone em) { visibility: hidden; }
+.nw-hero.is-wait .nw-phone li { background: #f1efe8; color: #6b6555; animation: none; }
 
 /* The phone: it stands on the bottom edge of the gold field, cut by it. */
 .nw-phone { align-self: end; margin: 0; padding: 14px 14px 0; border: 8px solid var(--nw-ink); border-bottom: 0; border-radius: 34px 34px 0 0; background: #fff; }

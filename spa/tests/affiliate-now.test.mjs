@@ -1,7 +1,10 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
 import { boughtText, categoriesOf, isRising, measuredLabel, parseAffiliateNow, perSale, proofLine, reasonTags, rowLine, spokenAge, withinDays } from '../src/lib/affiliateNow.mjs';
+import { createLoader, fakeBrowser, restoreBrowser } from './helpers/load-ts.mjs';
 
 const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
 const row = (more = {}) => ({
@@ -64,4 +67,18 @@ test('before login the first screen shows the seats but not the search word', ()
   assert.match(read('../src/components/auth/LewordGate.tsx'), /<LewordHero masked action/);
   assert.match(hero, /measuredLabel\(data\.builtAt, now\)\.old\) return null/);
   assert.match(read('../src/pages/LewordPage.tsx'), /if \(session\) selectTab\('affiliate'\); else setAuthOpen\(true\)/);
+});
+
+test('while the file is on its way the first screen already has its place, so nothing below it jumps', () => {
+  fakeBrowser();
+  try {
+    const load = createLoader();
+    const Hero = load('../../src/components/leword/now/LewordHero.tsx').default;
+    const html = renderToStaticMarkup(createElement(Hero, { masked: true, action: (count) => createElement('a', { href: '/login' }, `오늘 글감 ${count}개`) }));
+    assert.match(html, /^<section class="nw nw-hero is-wait" aria-hidden="true"/, 'the place is held, and a screen reader is not told about it');
+    assert.equal((html.match(/<li/g) ?? []).length, 9, 'as many seats as the real phone');
+    assert.match(html, /nw-facts[\s\S]*nw-actions/, 'the same parts as the real card');
+  } finally { restoreBrowser(); }
+  const css = read('../src/components/leword/now/now.css');
+  assert.match(css, /\.nw-hero\.is-wait [^{]*\.nw-card-copy[^{]*\{ visibility: hidden; \}/, 'its words and its button can be neither read nor pressed');
 });
