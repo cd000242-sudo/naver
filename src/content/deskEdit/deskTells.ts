@@ -1,7 +1,7 @@
 /**
  * The habits a reader takes for a machine, found by code so that they are found whatever engine wrote the article (2026-12-26).
  *
- * The writer is told about them (compactMachineTells.ts), but a model does not see its own habits: every section of its draft closes on
+ * The writer is told about them (compactVoiceRules.ts), but a model does not see its own habits: every section of its draft closes on
  * a neat remark and each remark looks good alone. Counting shows it. The desk gets the exact lines, and only these lines may be taken
  * out without a fact behind the change (deskPatch.ts) - "remove what you dislike" once cost the articles every human reaction they had.
  */
@@ -101,6 +101,33 @@ function foldedBack(sections: readonly Section[]): { readonly text: string; read
   return { text: hit.join('\n'), spare: numbersIn(joined(hit)).every((n) => told.has(n)) };
 }
 
+const JOSA = /(?:으로|에서|에게|한테|까지|부터|처럼|이랑|이나|보다|은|는|이|가|을|를|의|에|로|와|과|도|만|랑)$/u;
+/** Words every article uses anywhere; seeing one of them twice calls nothing back. */
+const PLAIN_WORD = /^(?:그것|이것|저것|그때|이때|이번|올해|내년|작년|지난|오늘|어제|내일|사람|사람들|이야기|얘기|생각|마음|정도|자리|때문|하나|우리|본인|아직|진짜|정말|그냥|일단|솔직히|조금|다시|먼저|처음|마지막|다음|그날|요즘|지금|이제|이름|영상|방송|기자|발표|만원|억원|천만원|개정|확정|예정|계획|결정|시행|가격|때는|것은|것도|거기|여기|누가|무엇|어떻게|그래서|그런데|그리고)$/u;
+
+function nounsIn(text: string): Set<string> {
+  const words = text.replace(/[^가-힣A-Za-z\s]/gu, ' ').split(/\s+/).map((word) => word.replace(JOSA, ''));
+  return new Set(words.filter((word) => word.length >= 2 && !PLAIN_WORD.test(word) && !/(?:다|요|죠|네|까|지|고|서|면|데|게|던|한|할|된|될|인|는)$/u.test(word)));
+}
+
+/**
+ * The last lines call up a thing from an earlier section to close on a smile (the lettuce, the car for the sister): five of five
+ * articles ended that way (2026-12-26). A thing counts when the last section itself never spoke of it before its last block; a name
+ * that runs through the article (more than half of the sections) is only its subject.
+ */
+function callback(sections: readonly Section[]): { readonly text: string; readonly word: string } | null {
+  const last = sections[sections.length - 1];
+  const ending = last?.blocks[last.blocks.length - 1];
+  if (sections.length < 4 || !ending || (last?.blocks.length ?? 0) < 2 || ACTIONABLE.test(joined(ending))) return null;
+  const own = nounsIn(`${last?.title ?? ''} ${(last?.blocks ?? []).slice(0, -1).map(joined).join(' ')}`);
+  const earlier = sections.slice(0, -1).map((section) => nounsIn(section.blocks.map(joined).join(' ')));
+  const word = [...nounsIn(joined(ending))].find((noun) => {
+    const seen = earlier.filter((words) => words.has(noun)).length;
+    return !own.has(noun) && seen > 0 && seen <= earlier.length / 2;
+  });
+  return word ? { text: ending.join('\n'), word } : null;
+}
+
 const shown = (blocks: readonly string[]): string => blocks.slice(0, LINES_SHOWN).map((block) => `"${block.replace(/\n/g, ' / ').slice(0, 60)}"`).join(', ');
 
 export function findMachineTells(article: string, mode: DeskMode): MachineTells {
@@ -115,12 +142,14 @@ export function findMachineTells(article: string, mode: DeskMode): MachineTells 
   const unsettled = notYet.slice(0, -NOT_YET_KEPT).map((block) => block.join('\n'));
   const bare = blocks.flatMap((block) => block.filter((line) => BARE_FEELING.test(line.replace(/["“][^"”]*["”]/gu, ''))));
   const folded = foldedBack(sections);
+  const called = folded ? null : callback(sections);
   // A shopping post sells with remarks ("~거든요", "~잖아요"); there only the ones that close a section are a habit.
   const loose = (mode === 'homefeed' ? looseRemarks(blocks) : []).filter((block) => !closers.includes(block));
   const hints = [
     closers.length > CLOSERS_KEPT ? `대목을 내 한마디로 닫은 곳이 ${closers.length}군데다. 제일 좋은 하나만 남기고 그 줄들을 뺀다(군더더기). 앞줄의 사실이나 말에서 그냥 끝낸다: ${shown(closers)}` : '',
-    loose.length > 0 ? `사실 몇 줄마다 내 한마디가 붙는다. 정말 웃기거나 뜻밖인 것만 두고 절반 넘게 뺀다(군더더기): ${shown(loose)}` : '',
+    loose.length > 0 ? `사실과 떨어져 혼자 선 내 한마디가 많다. 바로 앞 사실을 말하는 문장 안으로 넣어 한 문장으로 잇거나(말맛), 없어도 되면 뺀다(군더더기): ${shown(loose)}` : '',
     folded ? `끝에서 첫머리의 말이나 숫자를 다시 불러 맞췄다. ${folded.spare ? '그 줄을 빼고 앞에서 끝내거나, ' : ''}하던 이야기로 고쳐 끝낸다: ${shown([folded.text])}` : '',
+    called ? `마지막 덩어리가 앞 대목에 나온 "${called.word}"을(를) 다시 불러 맞추며 닫는다. 기계 글의 제일 흔한 끝이다. ${factless(called.text) ? '그 줄을 빼고(군더더기) 바로 앞에서 끝내거나, ' : ''}마지막 대목에서 하던 이야기로만 고쳐 끝낸다(처음끝): ${shown([called.text])}` : '',
     ...findHabitHints(article),
     contrasts.length > NOT_A_BUT_B_KEPT ? `"A가 아니라 B", "A보다 B" 꼴이 ${contrasts.length}번 나온다. 하나만 남기고 B 만 바로 말한다: ${shown(contrasts.map((block) => block.join('\n')))}` : '',
     acting.length > 0 ? `놀란 척, 확인한 척, 뒤집으려고 지어낸 오해다. 뺀다(군더더기). 바로 뒷줄이 어색해지면 같이 고친다: ${shown(acting)}` : '',
@@ -128,5 +157,5 @@ export function findMachineTells(article: string, mode: DeskMode): MachineTells 
     notYet.length > NOT_YET_KEPT ? `"아직 안 정해졌다"가 ${notYet.length}번 나온다. 끝 쪽의 한 곳만 남긴다: ${shown(notYet.map((block) => block.join('\n')))}` : '',
     isWornTitle(title) ? `제목이 기계가 쓴 꼴이다("…" 뒤에 차분히 뒤집기, "~다니", "~에 생긴 일", "없었다", "~하는 이유"로 끝내기). 글에 있는 그 사람 말 한마디나 제일 눈에 보이는 장면 하나로 열고, 이름이나 물건으로 툭 끝낸다(제목): "${title}"` : '',
   ].filter(Boolean);
-  return { hints, removable: [...(closers.length > CLOSERS_KEPT ? closers : []), ...loose, ...[...acting, ...bare].filter(factless), ...(folded?.spare ? [folded.text] : []), ...unsettled.filter(factless)] };
+  return { hints, removable: [...(closers.length > CLOSERS_KEPT ? closers : []), ...loose, ...[...acting, ...bare].filter(factless), ...(folded?.spare ? [folded.text] : []), ...(called && factless(called.text) ? [called.text] : []), ...unsettled.filter(factless)] };
 }

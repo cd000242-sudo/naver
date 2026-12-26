@@ -52,6 +52,8 @@ export interface CompactPromptInput {
   readonly publicInfo?: boolean;
   /** Tool warnings and retry instructions of this attempt. */
   readonly extraInstruction?: string;
+  /** What only this engine needs to be told (compactGptNote.ts). */
+  readonly engineNote?: string;
   readonly now?: Date;
 }
 
@@ -120,6 +122,7 @@ function closingBlock(input: CompactPromptInput): string {
     asked && `[다시 확인 — 사용자가 직접 적은 부탁]\n${asked.slice(0, 2000)}`,
     asked && buildRequestChecklistBlock(custom),
     length && buildRequestedLengthReminder(length),
+    clean(input.engineNote),
     clean(input.extraInstruction) && `[이번 글에만 해당하는 안내]\n${clean(input.extraInstruction)}`,
     // Nothing here may ask for a rewrite: "read it again and fix the line lengths" doubled the thinking time.
     '이제 바로 쓴다. JSON 하나만 낸다.',

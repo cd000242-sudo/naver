@@ -24,14 +24,17 @@ describe('resolveCompactMode', () => {
     expect(pick({ mode: 'seo' })).toBeNull();
   });
 
-  // [2026-12-25] The owner was promised that nothing switches before it was compared side by side. Codex could not be run.
+  // [2026-12-25] The owner was promised that nothing switches before it was compared side by side. GPT: homefeed only (2026-12-26).
   it('switches over only the engines it was measured on, unless the person or the environment turns it on', () => {
     expect(pick({ env: {} })).toBe('homefeed');
     expect(pick({ env: {}, provider: 'claude' })).toBe('homefeed');
     expect(pick({ env: {}, provider: 'agent-gemini' })).toBe('homefeed');
     expect(pick({ env: {}, provider: 'gemini' })).toBeNull();
-    expect(pick({ env: {}, provider: 'agent-codex' })).toBeNull();
-    expect(pick({ env: {}, provider: 'agent-codex', config: { compactPromptMode: true } })).toBe('homefeed');
+    for (const gpt of ['agent-codex', 'openai']) {
+      expect(pick({ env: {}, provider: gpt })).toBe('homefeed');
+      expect(pick({ env: {}, provider: gpt, mode: 'affiliate' })).toBeNull();
+      expect(pick({ env: {}, provider: gpt, mode: 'affiliate', config: { compactPromptMode: true } })).toBe('affiliate');
+    }
     expect(pick({ provider: 'agent-codex' })).toBe('homefeed');
     expect(pick({ env: {}, config: { compactPromptMode: false } })).toBeNull();
   });

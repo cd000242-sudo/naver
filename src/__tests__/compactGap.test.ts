@@ -102,12 +102,12 @@ describe('글마다 다른 웃음과 소제목 결', () => {
   const line = (seed: string, head: string) => buildShapeBlock('homefeed', seed).split('\n').find((row) => row.startsWith(head)) || '';
 
   it('홈판 글은 웃는 법과 소제목 결을 하나씩 받고, 여러 편이면 고루 갈린다', () => {
-    for (const head of ['웃는 법:', '소제목 결:', '글쓴이가 보이는 만큼:']) expect(new Set(seeds.map((seed) => line(seed, head))).size, head).toBeGreaterThanOrEqual(5);
+    for (const head of ['웃는 법:', '소제목 결:', '글쓴이의 결(글에는 적지 않는다):']) expect(new Set(seeds.map((seed) => line(seed, head))).size, head).toBeGreaterThanOrEqual(5);
     expect(buildShapeBlock('affiliate', '글')).not.toContain('웃는 법:');
   });
 
   it('의견을 "저는 ~ 편이에요" 한 덩어리로 넣으라고 시키지 않는다', () => {
     expect(COMPACT_HOMEFEED_RULES).toContain('의견 덩어리는 만들지 않는다');
-    for (const seed of seeds) expect(line(seed, '글쓴이가 보이는 만큼:')).not.toContain('대놓고 든다');
+    for (const seed of seeds) expect(line(seed, '글쓴이의 결(글에는 적지 않는다):')).not.toContain('대놓고 든다');
   });
 });

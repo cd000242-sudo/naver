@@ -75,7 +75,7 @@ describe('이번 글의 짜임', () => {
 
   it('쇼핑 글에 소제목 순서를 하나로 못 박지 않는다', () => {
     expect(COMPACT_SHOPPING_RULES).not.toContain('[순서 —');
-    expect(COMPACT_SHOPPING_RULES).toContain('순서와 자리는 글마다 다르다');
+    expect(COMPACT_SHOPPING_RULES).toContain('어디에 넣을지는 네가 정하고');
     expect(COMPACT_SHOPPING_RULES).toContain('계절 이야기로 소제목 하나를 따로 세우지 않는다');
   });
 

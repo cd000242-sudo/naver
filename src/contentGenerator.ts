@@ -7059,6 +7059,7 @@ async function generateStructuredContentInternal(
               price: formatPrice(source.productPrice) ?? formatPrice(source.productInfo?.price) ?? undefined,
               // The first attempt's extra instruction is category wording for the long prompt; a retry's says what went wrong.
               retryInstruction: attempt > 0 ? extraInstruction : '',
+              provider: String(provider),
             })
           : buildModeBasedPrompt(source, mode, metrics, adjustedMinChars);
       if (compactMode) {

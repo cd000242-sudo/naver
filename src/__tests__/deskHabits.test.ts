@@ -23,8 +23,8 @@ describe('한 글에 박힌 말버릇 세기', () => {
   });
 
   it('"그런데"로 뒤집는 줄, "~고요"로 끊은 줄, "아니 ~" 농담이 되풀이되면 짚는다', () => {
-    const hints = findHabitHints(post('그런데 달랐어요', '그런데 또 있어요', '근데 이건 몰랐죠', '갔고요', '왔고요', '봤고요', '했고요', '아니 이걸요', '아니 진짜요')).join('\n');
-    for (const part of ['"그런데", "근데"로 뒤집는 줄: 3번', '"~고요"로 끊은 줄: 4번', '"아니 ~"로 시작하는 농담: 2번']) expect(hints).toContain(part);
+    const hints = findHabitHints(post('그런데 달랐어요', '그런데 또 있어요', '근데 이건 몰랐죠', '근데 갔죠', '그런데 왔죠', '갔고요', '왔고요', '봤고요', '했고요', '아니 이걸요', '아니 진짜요')).join('\n');
+    for (const part of ['"그런데", "근데"로 뒤집는 줄: 5번', '"~고요"로 끊은 줄: 4번', '"아니 ~"로 시작하는 농담: 2번']) expect(hints).toContain(part);
     expect(findHabitHints('그런데도 갔어요\n근데기\n그런데이\n')).toEqual([]);
   });
 
@@ -32,6 +32,11 @@ describe('한 글에 박힌 말버릇 세기', () => {
     const lines = ['올렸는데요', '있는데요', '자리였는데요', '그런 날인데요', '읊는데요'];
     expect(findHabitHints(lines.slice(0, 4).join('\n'))).toEqual([]);
     expect(findHabitHints(lines.join('\n'))[0]).toContain('5번 나온다');
+  });
+
+  it('"나라면"을 되풀이하면 짚고, "하나라면"과 남의 말은 세지 않는다', () => {
+    expect(findHabitHints('나라면 갔다\n나였으면 숨었다\n하나라면 산다\n"나라면 안 가"라고 했다')).toEqual([]);
+    expect(findHabitHints('나라면 갔다\n나 같으면 숨었다\n저라면 안 간다').join('')).toContain('3번 나온다');
   });
 
   it('날짜가 줄마다 나오면 꼭 필요한 날만 두게 한다', () => {

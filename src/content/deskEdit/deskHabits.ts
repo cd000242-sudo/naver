@@ -18,7 +18,12 @@ const HABITS: readonly Habit[] = [
   { name: '"~네요"', pattern: new RegExp(`네요${TAIL}`, 'u'), kept: 4, advice: SPEAK_PLAIN },
   { name: '"~죠"', pattern: new RegExp(`죠${TAIL}`, 'u'), kept: 5, advice: SPEAK_PLAIN },
   { name: '"~더라고요"', pattern: new RegExp(`더라[고구]요${TAIL}`, 'u'), kept: 3, advice: SPEAK_PLAIN },
-  { name: '"그런데", "근데"로 뒤집는 줄', pattern: /^(?:그런데|근데)(?=[\s,])/u, kept: 2, advice: '나머지는 그 말만 떼고 그냥 이어 말한다(말맛)' },
+  { name: '"그런데", "근데"로 뒤집는 줄', pattern: /^(?:그런데|근데)(?=[\s,])/u, kept: 4, advice: '나머지는 그 말만 떼고 그냥 이어 말한다(말맛)' },
+  // Allowing an open question made "I am not sure" the new closing line: five times in the first two articles (2026-12-26).
+  { name: '"잘 모르겠다"', pattern: /모르겠(?:습니다|어요|네요|다|음|고|는데)/u, kept: 1, advice: '나머지는 그 말을 빼고 앞줄에서 그냥 다음 이야기로 간다(말맛)' },
+  // Thinking in front of the fact has its own shortcut: four "if it were me" lines in one article (2026-12-26).
+  { name: '"나라면", "나였으면"', pattern: /(?<![가-힣])(?:나|저)(?:라면|였으면|였다면|\s같으면)(?=[\s,])/u, kept: 2, advice: '나머지는 그 말을 떼고 느낀 것을 바로 말한다(말맛)' },
+  { name: '"~하면 됩니다"', pattern: /면\s*(?:됩니다|돼요|되죠|되고요)/u, kept: 2, advice: '설명서 말투다. 나머지는 그냥 그렇게 한다고 말한다(말맛)' },
   { name: '"아니 ~"로 시작하는 농담', pattern: /^아니[\s,]/u, kept: 1, advice: '나머지는 다른 말로 바꾼다(말맛)' },
 ];
 const DATE = /\d+월\s*\d+일/gu;

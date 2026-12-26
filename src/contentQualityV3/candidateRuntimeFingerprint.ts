@@ -234,7 +234,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/content/compactPrompt/buildCompactPrompt.ts',
   'src/content/compactPrompt/compactAngleRules.ts',
   'src/content/compactPrompt/compactFactRules.ts',
-  'src/content/compactPrompt/compactMachineTells.ts',
+  'src/content/compactPrompt/compactGptNote.ts',
   'src/content/compactPrompt/compactMaterial.ts',
   'src/content/compactPrompt/compactOutput.ts',
   'src/content/compactPrompt/compactPersonChoices.ts',

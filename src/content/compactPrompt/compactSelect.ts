@@ -1,18 +1,19 @@
 /**
  * When the one-page instruction is used, and how the generator's source becomes its input (2026-12-25).
  *
- * Used for homefeed and shopping reviews written by Claude Code, the Claude API or the Gemini subscription as a harmony session,
- * because the packet they return is what keeps the outer rewriting passes from undoing the voice.
- * Everything else (Codex, the OpenAI / Gemini / Perplexity APIs, other modes, expert shopping analysis, top-post upgrade) keeps the
- * long instruction.
+ * Used for homefeed posts written by Claude Code, the Claude API, the Gemini subscription, Codex or the OpenAI API, and for shopping
+ * reviews by the first three, as a harmony session, because the packet they return is what keeps the outer rewriting passes from
+ * undoing the voice. Everything else (the Gemini / Perplexity APIs, other modes, expert shopping analysis, top-post upgrade) keeps
+ * the long instruction.
  * A mode and an engine are switched over only after a side-by-side run showed the new way is not behind the long instruction
- * (COMPACT_DEFAULTS, MEASURED_PROVIDERS). Codex is still on the long one: its limit was used up when the runs were made.
+ * (COMPACT_DEFAULTS, MEASURED_PROVIDERS).
  * config.compactPromptMode true / false overrides both; env COMPACT_PROMPT=1 / 0 wins over everything.
  */
 import { homefeedSearchBrief } from '../homefeedSearchBrief.js';
 import { shouldRequireFactTable } from '../publicInfoFactTable.js';
 import { userAuthoredPrompt } from '../../contentRequestSections.js';
 import { classifyAffiliateEvidence } from '../affiliateAuthenticity.js';
+import { gptEngineNote } from './compactGptNote.js';
 import { hookBlock } from './compactPersonChoices.js';
 import { buildCompactPrompt, compactMaterial } from './buildCompactPrompt.js';
 import type { CompactMode } from './compactOutput.js';
@@ -46,15 +47,19 @@ export const COMPACT_DEFAULTS: Readonly<Record<CompactMode, boolean>> = { homefe
 
 /**
  * Engines whose articles were judged side by side with names hidden: Claude on 13 topics (2026-12-25), the Gemini subscription on three
- * (2026-12-26, its quota ended there). Add Codex after its own run.
+ * (2026-12-26, its quota ended there), Codex and the OpenAI API on four homefeed topics each (2026-12-26): the new way was the less
+ * machine-like one in every pair, with both judges. Both still read more like a machine than Claude does (86 against 73 of 100).
  */
-const MEASURED_PROVIDERS: ReadonlySet<string> = new Set(['agent-claude', 'claude', 'agent-gemini']);
+const MEASURED_PROVIDERS: Readonly<Record<CompactMode, ReadonlySet<string>>> = {
+  homefeed: new Set(['agent-claude', 'claude', 'agent-gemini', 'openai', 'agent-codex']),
+  affiliate: new Set(['agent-claude', 'claude', 'agent-gemini']),
+};
 
 export function compactPromptEnabled(mode: CompactMode, provider: string, config: { readonly compactPromptMode?: unknown } | null | undefined, env: NodeJS.ProcessEnv = process.env): boolean {
   const value = String(env.COMPACT_PROMPT ?? '').trim().toLowerCase();
   if (value === '0' || value === 'false' || value === 'off') return false;
   if (value === '1' || value === 'true' || value === 'on') return true;
-  return typeof config?.compactPromptMode === 'boolean' ? config.compactPromptMode : COMPACT_DEFAULTS[mode] && MEASURED_PROVIDERS.has(provider);
+  return typeof config?.compactPromptMode === 'boolean' ? config.compactPromptMode : COMPACT_DEFAULTS[mode] && MEASURED_PROVIDERS[mode].has(provider);
 }
 
 export function resolveCompactMode(args: {
@@ -91,6 +96,7 @@ export function buildCompactPromptFromSource(source: CompactSource, mode: Compac
   readonly confirmedTitle?: string;
   readonly price?: string;
   readonly retryInstruction?: string;
+  readonly provider?: string;
 }): string {
   return buildCompactPrompt({
     mode,
@@ -113,5 +119,6 @@ export function buildCompactPromptFromSource(source: CompactSource, mode: Compac
     searchBrief: homefeedSearchBrief(mode, source.homefeedSeo),
     publicInfo: shouldRequireFactTable({ ...source } as never),
     extraInstruction: extra.retryInstruction,
+    engineNote: gptEngineNote(mode, extra.provider),
   });
 }
