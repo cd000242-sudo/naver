@@ -8,23 +8,23 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "동국대 탄핵 규탄",
-          "title": "동국대 탄핵 규탄",
-          "rawKeyword": "동국대 탄핵 규탄",
+          "keyword": "헐 시티 대 리버풀",
+          "title": "헐 시티 대 리버풀",
+          "rawKeyword": "헐 시티 대 리버풀",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "탄핵규탄 뜻",
-            "탄핵규탄",
-            "조희대 탄핵 규탄",
-            "탄핵소추 규탄 뜻",
-            "동국대학교",
-            "동국대 wise",
-            "동국대 입학처",
-            "동국대일산병원"
+            "시티브리즈",
+            "시티병원",
+            "델리스파이스의 뮤직시티",
+            "파일시티",
+            "시티즌",
+            "파라다이스시티",
+            "송파 헬리오시티",
+            "헬리오시티"
           ],
-          "expansionSeed": "동국대"
+          "expansionSeed": "시티"
         },
         {
           "id": "naver-2",
@@ -50,32 +50,95 @@
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "군함초밥",
-          "title": "군함",
-          "rawKeyword": "군함",
+          "keyword": "이재명 공공기관 지방 이전",
+          "title": "이재명 공공기관 지방 이전",
+          "rawKeyword": "이재명 공공기관 지방 이전",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
           "expansions": [
-            "군함도",
-            "군함초밥",
-            "군함맥주",
-            "군함조",
-            "군함새",
-            "레고 군함",
-            "군함도 윤경호",
-            "타코와사비군함"
+            "공공기관 지방이전",
+            "지방이전",
+            "공공기관 이전",
+            "한은 지방이전",
+            "지방이전 발표",
+            "2차 공공기관 이전",
+            "공공기관 2차 이전",
+            "이재명 지지율"
           ],
-          "expansionSeed": "군함"
+          "expansionSeed": "이재명"
         },
         {
           "id": "naver-4",
           "rank": 4,
+          "keyword": "이가 시비몽테크의 강력한 서브",
+          "title": "이가 시비몽테크의 강력한 서브",
+          "rawKeyword": "이가 시비몽테크의 강력한 서브",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "강력한 고압세척기",
+            "강력한 자석",
+            "강력한파",
+            "강력한 바퀴벌레약",
+            "강력한 영어로",
+            "강력한 양면테이프",
+            "강력한 청소기",
+            "강력한 테이프"
+          ],
+          "expansionSeed": "강력한"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "삼지연 스키문화휴양지 김정은",
+          "title": "삼지연 스키문화휴양지 김정은",
+          "rawKeyword": "삼지연 스키문화휴양지 김정은",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "삼지연 날씨",
+            "삼지연 평양냉면",
+            "삼지연시",
+            "삼지연펜션",
+            "삼지연폭포",
+            "삼지연 공항",
+            "삼지연 위치",
+            "삼지연 스키장"
+          ],
+          "expansionSeed": "삼지연"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "기사 시험일정",
+          "title": "기사",
+          "rawKeyword": "기사",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "기상청 날씨누리",
+            "기상청",
+            "다시 사는 이야기 기사회생",
+            "기사 시험일정",
+            "기상청 동네예보",
+            "기상청 레이더",
+            "산업안전기사",
+            "기사 자격증"
+          ],
+          "expansionSeed": "기사"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
           "keyword": "민주콩고 에볼라 사망자",
           "title": "민주콩고 에볼라 사망자",
           "rawKeyword": "민주콩고 에볼라 사망자",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 94,
           "source": "naver",
           "expansions": [
             "에볼라바이러스",
@@ -90,117 +153,67 @@
           "expansionSeed": "에볼라"
         },
         {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "전국 강추위 눈",
-          "title": "전국 강추위 눈",
-          "rawKeyword": "전국 강추위 눈",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "전국 강추위 눈 예보"
-          ],
-          "expansionSeed": "전국 강추위 눈"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "신의 구슬",
-          "title": "신의 구슬",
-          "rawKeyword": "신의 구슬",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "신의 구슬 재방송",
-            "신의 구슬 ott",
-            "신의 구슬 몇부작",
-            "신의 구슬 등장인물",
-            "신의 구슬 넷플릭스",
-            "신의 구슬 시청률",
-            "신의 구슬 나무위키",
-            "신의 구슬 원작"
-          ],
-          "expansionSeed": "신의 구슬"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "사발렌카 리바키나에 설욕",
-          "title": "사발렌카 리바키나에 설욕",
-          "rawKeyword": "사발렌카 리바키나에 설욕",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "아리나 사발렌카",
-            "사발렌카 경기",
-            "사발렌카 국적",
-            "사발렌카 오사카",
-            "사발렌카 라켓",
-            "아리나 사발렌카 랭킹",
-            "사발렌카 나오미",
-            "사발렌카 테니스"
-          ],
-          "expansionSeed": "사발렌카"
-        },
-        {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "임종훈",
-          "title": "임종훈",
-          "rawKeyword": "임종훈",
+          "keyword": "가비 결혼과 DJ상 수상",
+          "title": "가비 결혼과 DJ상 수상",
+          "rawKeyword": "가비 결혼과 DJ상 수상",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "탁구 임종훈",
-            "임종훈 신유빈"
+            "가비 나무위키",
+            "가비 로브",
+            "가비 축구선수",
+            "가비엔제이",
+            "가비 라디오",
+            "로브 가비",
+            "가비 장태인",
+            "가비 정우성"
           ],
-          "expansionSeed": "임종훈"
+          "expansionSeed": "가비"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "이재명 핵추진잠수함 건조",
-          "title": "이재명 핵추진잠수함 건조",
-          "rawKeyword": "이재명 핵추진잠수함 건조",
+          "keyword": "군함초밥",
+          "title": "군함",
+          "rawKeyword": "군함",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "이재명 지지율",
-            "이재명 탄핵",
-            "이재명 임기",
-            "이재명 대통령",
-            "이재명 재판",
-            "이재명 탄핵 집회",
-            "이재명 형",
-            "이재명 계엄"
+            "군함도",
+            "군함초밥",
+            "군함맥주",
+            "군함조",
+            "군함새",
+            "레고 군함",
+            "군함도 윤경호",
+            "타코와사비군함"
           ],
-          "expansionSeed": "이재명"
+          "expansionSeed": "군함"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "김정은의 삼지연 스키장 방문",
-          "title": "김정은의 삼지연 스키장 방문",
-          "rawKeyword": "김정은의 삼지연 스키장 방문",
+          "keyword": "시흥 아파트 화재",
+          "title": "시흥 아파트 화재",
+          "rawKeyword": "시흥 아파트 화재",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "삼지연 스키장",
-            "방문택배 신청",
-            "방문 손잡이",
-            "방문교체",
-            "방문 틈새막이",
-            "방문 스토퍼",
-            "방문 시트지",
-            "방문 방음"
+            "시흥 날씨",
+            "시흥아울렛",
+            "시흥 가볼만한곳",
+            "시흥 맛집",
+            "시흥시청",
+            "시흥 거북섬",
+            "시흥 아쿠아리움",
+            "시흥 웨이브파크"
           ],
-          "expansionSeed": "김정은"
+          "expansionSeed": "시흥"
         }
       ]
     },
@@ -427,32 +440,11 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "KBS 연예대상",
-          "title": "KBS 연예대상",
-          "rawKeyword": "KBS 연예대상",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
-          "source": "nate",
-          "expansions": [
-            "kbs 연예대상",
-            "2026 kbs 연예대상 후보",
-            "2026 kbs 연예대상",
-            "kbs 연예대상 후보",
-            "kbs 연예대상 방청신청",
-            "kbs 연예대상 방청",
-            "2025 kbs 연예대상",
-            "2024 kbs 연예대상"
-          ],
-          "expansionSeed": "KBS 연예대상"
-        },
-        {
-          "id": "nate-2",
-          "rank": 2,
           "keyword": "미라 안드레예바 강하게",
           "title": "미라 안드레예바 강하게",
           "rawKeyword": "미라 안드레예바 강하게",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 100,
           "source": "nate",
           "expansions": [
             "미라 안드레예바",
@@ -465,6 +457,27 @@
             "강하게 일본어로"
           ],
           "expansionSeed": "강하게"
+        },
+        {
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "KBS 연예대상",
+          "title": "KBS 연예대상",
+          "rawKeyword": "KBS 연예대상",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "kbs 연예대상",
+            "2026 kbs 연예대상 후보",
+            "2026 kbs 연예대상",
+            "kbs 연예대상 후보",
+            "kbs 연예대상 방청신청",
+            "kbs 연예대상 방청",
+            "2025 kbs 연예대상",
+            "2024 kbs 연예대상"
+          ],
+          "expansionSeed": "KBS 연예대상"
         },
         {
           "id": "nate-3",
@@ -490,32 +503,11 @@
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "이가 시비몽테크 서브",
-          "title": "이가 시비몽테크 서브",
-          "rawKeyword": "이가 시비몽테크 서브",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "nate",
-          "expansions": [
-            "이가 시비옹테크",
-            "서브웨이",
-            "서브웨이 메뉴",
-            "서브웨이 꿀조합",
-            "서브웨이 빵",
-            "서브마켓",
-            "서브 뜻",
-            "서브스턴스"
-          ],
-          "expansionSeed": "시비몽테크"
-        },
-        {
-          "id": "nate-5",
-          "rank": 5,
           "keyword": "삼지연 스키문화휴양지 김정은",
           "title": "삼지연 스키문화휴양지 김정은",
           "rawKeyword": "삼지연 스키문화휴양지 김정은",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 97,
           "source": "nate",
           "expansions": [
             "삼지연 날씨",
@@ -528,6 +520,27 @@
             "삼지연 스키장"
           ],
           "expansionSeed": "삼지연"
+        },
+        {
+          "id": "nate-5",
+          "rank": 5,
+          "keyword": "이가 시비몽테크 서브",
+          "title": "이가 시비몽테크 서브",
+          "rawKeyword": "이가 시비몽테크 서브",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "nate",
+          "expansions": [
+            "이가 시비옹테크",
+            "서브웨이",
+            "서브웨이 메뉴",
+            "서브웨이 꿀조합",
+            "서브웨이 빵",
+            "서브마켓",
+            "서브 뜻",
+            "서브스턴스"
+          ],
+          "expansionSeed": "시비몽테크"
         }
       ]
     },
@@ -1634,8 +1647,8 @@
             "kbs 연예대상"
           ],
           "expansionSeed": "대상",
-          "ago": "48분 전",
-          "agoMinutes": 48,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-26T16:19:54.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122700452571672_1.jpg",
           "insight": {
@@ -1667,7 +1680,7 @@
               "\"누구보다 날 미워했다\"..김영희, 눈물의 '대상'"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T17:09:19.922Z"
+            "collectedAt": "2026-12-26T18:09:24.295Z"
           }
         },
         {
@@ -1692,8 +1705,8 @@
             "수원 신혼집커튼"
           ],
           "expansionSeed": "구준엽",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-26T15:51:55.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122700474667952_1.jpg",
           "insight": {
@@ -1727,7 +1740,7 @@
               "구준엽, 故서희원과 추억 깃든 신혼집 결국 매각..8억 손해"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T17:09:19.922Z"
+            "collectedAt": "2026-12-26T18:09:24.295Z"
           }
         },
         {
@@ -1752,8 +1765,8 @@
             "슈퍼모델 뜻"
           ],
           "expansionSeed": "이기용",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-26T15:40:12.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122700245394895_1.jpg",
           "insight": {
@@ -1787,7 +1800,7 @@
               "'슈퍼모델 1위' 이기용, 데뷔 첫 출연료 20만원..\"반년간 100만원 벌어\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T17:09:19.922Z"
+            "collectedAt": "2026-12-26T18:09:24.295Z"
           }
         },
         {
@@ -1812,8 +1825,8 @@
             "롱샷 은지원"
           ],
           "expansionSeed": "은지원",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-26T15:27:01.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122700213061777_1.jpg",
           "insight": {
@@ -1847,7 +1860,7 @@
               "은지원, '최우수상' 받았다 \"보잘것없는 내가..\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T17:09:19.922Z"
+            "collectedAt": "2026-12-26T18:09:24.295Z"
           }
         },
         {
@@ -1872,8 +1885,8 @@
             "성시경 채령"
           ],
           "expansionSeed": "성시경",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-26T15:16:35.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122700103072378_1.jpg",
           "insight": {
@@ -1907,7 +1920,7 @@
               "'고막 남친' 성시경 \"내가 '대상 후보'? 가당치도 않다\"..올해의 예능인상"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T17:09:19.922Z"
+            "collectedAt": "2026-12-26T18:09:24.295Z"
           }
         },
         {
@@ -1932,8 +1945,8 @@
             "전현무 김국"
           ],
           "expansionSeed": "전현무",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-26T15:10:11.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122700083497798_1.jpg",
           "insight": {
@@ -1967,7 +1980,7 @@
               "'또 대상 후보' 전현무 \"'엿' 잘 먹었다\" 파격 수상 소감"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T17:09:19.922Z"
+            "collectedAt": "2026-12-26T18:09:24.295Z"
           }
         },
         {
@@ -1992,8 +2005,8 @@
             "kbs 연예대상"
           ],
           "expansionSeed": "KBS",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-26T15:04:08.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122623574275226_1.jpg",
           "insight": {
@@ -2027,7 +2040,7 @@
               "'KBS 연예대상' 발칵..핑클 이진, 24년 전 '쟁반' 맞던 미모 그대로 '뼈말라' 드레스 자태"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T17:09:19.922Z"
+            "collectedAt": "2026-12-26T18:09:24.295Z"
           }
         },
         {
@@ -2086,7 +2099,7 @@
               "김재중 \"母 암 치료 중 새 암 발견, 많이 편찮으셔..제발 부탁\" 모두를 울린 소감"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T17:09:19.922Z"
+            "collectedAt": "2026-12-26T18:09:24.295Z"
           }
         },
         {
@@ -2145,7 +2158,7 @@
               "류지광, 母 빚보증에 가세 몰락..\"소속사 대표에게 돈 빌려\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T17:09:19.922Z"
+            "collectedAt": "2026-12-26T18:09:24.295Z"
           }
         },
         {
@@ -2204,11 +2217,11 @@
               "'최고령 산모' 일냈다..한다감 \"이런 날 올 줄이야\" 베스트 엔터테이너상 수상"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-26T17:09:19.922Z"
+            "collectedAt": "2026-12-26T18:09:24.295Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-26T17:11:27.373Z"
+  "updatedAt": "2026-12-26T18:11:32.630Z"
 }
