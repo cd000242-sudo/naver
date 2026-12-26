@@ -50,7 +50,10 @@ export async function insertPreviousPostTailBlock(
 
   // [2026-12-01] Homefeed: hook in the body's own register without emoji (lecture 1탄 97~98); other modes keep the legacy list.
   const randomPrevHook = pickPreviousPostHook(
-    { contentMode: resolved.contentMode, register: resolved.structuredContent?.previousPostHookRegister },
+    {
+      contentMode: resolved.contentMode, register: resolved.structuredContent?.previousPostHookRegister,
+      nouns: [resolved.keyword, ...(resolved.hashtags ?? [])], cardTitles: cards.map((card) => card.title),
+    },
     PREV_POST_HOOKS,
   );
   const previousPostTitle = String(resolved.previousPostTitle || '이전 글 보기').trim();

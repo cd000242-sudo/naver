@@ -1,4 +1,5 @@
 import { normalizePreviousPostCategoryId, parsePreviousPostUrl, type PreviousPostCandidate, type PreviousPostScope } from './previousPostPolicy.js';
+import { RELATED_SCORE, relevanceScore, tokenizeForRelevance, topicWeights } from './previousPostTopic.js';
 
 /** Why a card took its slot; useful for logs and tests. */
 export type PreviousPostCardReason = 'pinned' | 'related' | 'popular' | 'latest';
@@ -31,9 +32,6 @@ type SlotKind = 'related' | 'popular';
 const SLOT_PLAN: readonly SlotKind[] = ['related', 'related', 'popular'];
 export const MAX_PREVIOUS_POST_CARDS = SLOT_PLAN.length;
 
-/** Longest ending (in characters) still treated as a particle, e.g. "아이폰" vs "아이폰을" or "배터리까지". */
-const MAX_PARTICLE_SUFFIX = 2;
-
 interface Entry {
   readonly candidate: PreviousPostCandidate;
   readonly key: string;
@@ -46,23 +44,6 @@ interface Entry {
   readonly popularity: number;
   /** Position in recentUrls (0 = attached most recently); -1 when never attached recently. */
   readonly recentRank: number;
-}
-
-export function tokenizeForRelevance(text: unknown): string[] {
-  const tokens = String(text || '').toLowerCase().match(/[가-힣a-z0-9]+/g) || [];
-  return [...new Set(tokens.filter(token => token.length >= 2))];
-}
-
-function tokensMatch(a: string, b: string): boolean {
-  if (a === b) return true;
-  const [shorter, longer] = a.length <= b.length ? [a, b] : [b, a];
-  return shorter.length >= 2 && longer.startsWith(shorter) && longer.length - shorter.length <= MAX_PARTICLE_SUFFIX;
-}
-
-/** Number of query words that also appear in the candidate title. */
-export function relevanceScore(queryTokens: readonly string[], title: unknown): number {
-  const titleTokens = tokenizeForRelevance(title);
-  return queryTokens.filter(query => titleTokens.some(token => tokensMatch(query, token))).length;
 }
 
 /**
@@ -80,10 +61,9 @@ function postKey(url: unknown): string | undefined {
 }
 
 function buildEntries(input: PreviousPostCardSelectionInput, blogId: string, categoryId: string | undefined, now: number): Entry[] {
-  const queryTokens = tokenizeForRelevance([input.title, ...(input.keywords || [])].join(' '));
   const recentKeys = (input.recentUrls || []).map(postKey);
   const seen = new Set<string>();
-  const entries: Entry[] = [];
+  const entries: Omit<Entry, 'relevance'>[] = [];
   for (const candidate of Array.isArray(input.candidates) ? input.candidates : []) {
     if (!candidate || (input.excludePostId && candidate.id === input.excludePostId)) continue;
     if (candidate.isPublished === false || candidate.publishMode !== 'publish') continue;
@@ -101,18 +81,18 @@ function buildEntries(input: PreviousPostCardSelectionInput, blogId: string, cat
       categoryId: candidateCategory,
       sameCategory: candidateCategory === categoryId,
       publishedMs,
-      relevance: relevanceScore(queryTokens, candidate.title),
       popularity: popularityScore(candidate),
       recentRank: recentKeys.indexOf(key),
     });
   }
-  return entries;
+  const titles = entries.map(entry => tokenizeForRelevance(entry.title));
+  const weights = topicWeights(input.title, input.keywords || [], titles);
+  return entries.map((entry, index) => ({ ...entry, relevance: relevanceScore(weights, titles[index]) }));
 }
 
 function bySlot(kind: SlotKind) {
   return (a: Entry, b: Entry): number => {
-    const primary = kind === 'related' ? b.relevance - a.relevance : b.popularity - a.popularity;
-    return primary || b.publishedMs - a.publishedMs || a.key.localeCompare(b.key);
+    return (kind === 'popular' ? b.popularity - a.popularity : 0) || b.publishedMs - a.publishedMs || a.key.localeCompare(b.key);
   };
 }
 
@@ -126,15 +106,27 @@ function tiersOf(pool: readonly Entry[]): Entry[][] {
   ];
 }
 
+/**
+ * Posts about the same subject, best first. They come before the "fresh first" tiers: a reader who just finished this post does not
+ * know which cards other posts carried, but does notice when none of the three has anything to do with it. Only the cards of the
+ * very last post stay out, so two posts in a row never end the same way.
+ */
+function relatedOf(pool: readonly Entry[]): Entry[] {
+  const rank = (entry: Entry) => entry.relevance + (entry.sameCategory ? 0.1 : 0) - (entry.recentRank >= 0 ? 0.3 : 0);
+  return pool.filter(entry => entry.relevance >= RELATED_SCORE && !(entry.recentRank >= 0 && entry.recentRank < SLOT_PLAN.length))
+    .sort((a, b) => rank(b) - rank(a) || b.publishedMs - a.publishedMs || a.key.localeCompare(b.key));
+}
+
 function pickForSlot(pool: readonly Entry[], kind: SlotKind): { entry: Entry; reason: PreviousPostCardReason } | null {
+  const [related] = kind === 'related' ? relatedOf(pool) : [];
+  if (related) return { entry: related, reason: 'related' };
   const tier = tiersOf(pool).find(list => list.length > 0);
   if (!tier) return null;
   const compare = bySlot(kind);
   // Recently used cards come back oldest-first, so the same card does not return on consecutive posts.
   const sorted = [...tier].sort((a, b) => (a.recentRank >= 0 ? b.recentRank - a.recentRank : 0) || compare(a, b));
   const entry = sorted[0];
-  const score = kind === 'related' ? entry.relevance : entry.popularity;
-  return { entry, reason: score > 0 ? kind : 'latest' };
+  return { entry, reason: kind === 'popular' && entry.popularity > 0 ? 'popular' : 'latest' };
 }
 
 function toPick(entry: Entry, reason: PreviousPostCardReason): PreviousPostCardPick {
@@ -157,7 +149,7 @@ export function selectPreviousPostCards(input: PreviousPostCardSelectionInput): 
   const taken = new Set<string>();
   const pinnedKey = postKey(input.pinned?.publishedUrl);
   const pinnedParsed = parsePreviousPostUrl(input.pinned?.publishedUrl);
-  let slots = SLOT_PLAN.slice(0, count);
+  let slots: readonly SlotKind[] = SLOT_PLAN.slice(0, count);
   if (input.pinned && pinnedKey && pinnedParsed?.blogId === blogId) {
     const pinnedEntry = entries.find(entry => entry.key === pinnedKey);
     picks.push(pinnedEntry ? toPick(pinnedEntry, 'pinned') : {
@@ -168,6 +160,12 @@ export function selectPreviousPostCards(input: PreviousPostCardSelectionInput): 
     });
     taken.add(pinnedKey);
     slots = SLOT_PLAN.slice(1, count);
+  }
+  // Nothing in this category is about the subject but another category has it: open with this category's best-liked post and keep
+  // both related places, instead of spending one on an unrelated newest post.
+  if (picks.length === 0 && slots.length === SLOT_PLAN.length) {
+    const related = relatedOf(entries);
+    if (related.length > 0 && !related.some(entry => entry.sameCategory)) slots = ['popular', 'related', 'related'];
   }
   for (const kind of slots) {
     let pool = entries.filter(entry => !taken.has(entry.key));

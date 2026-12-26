@@ -5,8 +5,10 @@
  * everything else keeps polite endings. The old hook lines were 해요체 with an emoji, which clashed with both.
  * Homefeed posts now take a hook in the body's own register, without emoji. Every other mode keeps the legacy list
  * (shopping centering still recognises those exact lines), so this module changes nothing outside homefeed.
- * No imports: the automation layer and the generator can both use the register type.
+ * [2026-12-26] When a card really is about the same person or thing, the line says so by name: "이어서 읽으면 좋은 글이에요" fits any
+ * post, and a line that fits any post gives nobody a reason to press.
  */
+import { sharedTopicWord } from '../shared/previousPostTopic.js';
 
 export type PreviousPostHookRegister = 'plain' | 'polite';
 
@@ -28,8 +30,17 @@ export const PREV_POST_HOOKS_POLITE: readonly string[] = [
   '앞서 다룬 글도 함께 보세요',
 ];
 
+/** With the shared subject in it. Neutral on purpose: the subject can be a death as well as a wedding. No particle after the word. */
+const TOPIC_HOOKS: Readonly<Record<PreviousPostHookRegister, readonly string[]>> = {
+  plain: ['{w} 이야기, 여기 더 있다', '{w} 글이 더 있다', '{w} 이야기는 여기서 이어진다'],
+  polite: ['{w} 이야기, 여기 더 있어요', '{w} 글이 더 있어요', '{w} 이야기는 여기서 이어져요'],
+};
+
 export interface PreviousPostHookContext {
   readonly contentMode?: string;
+  /** Clean nouns of this post: keyword box and hashtags. */
+  readonly nouns?: readonly unknown[];
+  readonly cardTitles?: readonly unknown[];
   /** Stamped on the generated content; missing means the register is unknown. */
   readonly register?: string;
 }
@@ -43,9 +54,12 @@ export function pickPreviousPostHook(
   legacyHooks: readonly string[],
   random: () => number = Math.random,
 ): string {
-  const pool = context.contentMode === 'homefeed'
-    ? (context.register === 'plain' ? PREV_POST_HOOKS_PLAIN : PREV_POST_HOOKS_POLITE)
-    : legacyHooks;
+  const homefeed = context.contentMode === 'homefeed';
+  const word = homefeed ? sharedTopicWord(context.nouns ?? [], context.cardTitles ?? []) : '';
+  const register: PreviousPostHookRegister = context.register === 'plain' ? 'plain' : 'polite';
+  const pool = !homefeed ? legacyHooks
+    : word ? TOPIC_HOOKS[register].map((line) => line.replace('{w}', word))
+    : register === 'plain' ? PREV_POST_HOOKS_PLAIN : PREV_POST_HOOKS_POLITE;
   if (pool.length === 0) return '';
   return pool[Math.min(pool.length - 1, Math.floor(random() * pool.length))];
 }
