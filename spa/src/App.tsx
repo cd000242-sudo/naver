@@ -4,6 +4,7 @@ import Layout from './components/Layout';
 import { recordPageView } from './lib/siteOps';
 import LewordGate from './components/auth/LewordGate';
 import RequireLogin from './components/auth/RequireLogin';
+import { readyPage } from './lib/readyPage';
 import IndexPage from './pages/IndexPage';
 
 const ProductsPage = lazy(() => import('./pages/ProductsPage'));
@@ -23,8 +24,8 @@ const DownloadPage = lazy(() => import('./pages/DownloadPage'));
 const ChatbotsPage = lazy(() => import('./pages/ChatbotsPage'));
 const MuseTokensPage = lazy(() => import('./pages/MuseTokensPage'));
 const ReviewsPage = lazy(() => import('./pages/ReviewsPage'));
-const CommunityEntry = lazy(() => import('./pages/CommunityEntry'));
-const PublicPostPage = lazy(() => import('./pages/PublicPostPage'));
+const CommunityEntry = readyPage(() => import('./pages/CommunityEntry'));
+const PublicPostPage = readyPage(() => import('./pages/PublicPostPage'));
 const MyPage = lazy(() => import('./pages/MyPage'));
 const LookupPage = lazy(() => import('./pages/LookupPage'));
 const RefundPage = lazy(() => import('./pages/RefundPage'));
@@ -32,6 +33,15 @@ const TermsPage = lazy(() => import('./pages/TermsPage'));
 const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
 const BankOrderPage = lazy(() => import('./pages/BankOrderPage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
+
+/**
+ * The community pages arrive with their screen already drawn (scripts/prerender.mjs). Their code is waited for before
+ * React takes the page over, so the drawn screen is never replaced by a "loading" page in between.
+ */
+export function firstScreenReady(pathname: string): Promise<unknown> {
+    if (/^\/(news|notice)\/[^/]+$/.test(pathname)) return PublicPostPage.ready();
+    return /^\/(community|news|notice)(\.html)?\/?$/.test(pathname) ? CommunityEntry.ready() : Promise.resolve();
+}
 
 function PageFallback() {
     return (

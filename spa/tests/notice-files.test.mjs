@@ -96,24 +96,19 @@ test('홈 공지 및 캐시에 검증된 메타데이터만 남고 예전 공지
     } finally { restoreBrowser(); globalThis.fetch = old; }
 });
 
-test('회원·비회원 공지 상세와 펼친 카드에서만 내려받고 일반 글은 표시하지 않는다', () => {
+test('회원·비회원 공지 상세에서만 내려받고 일반 글은 표시하지 않는다', () => {
     const load = createLoader();
     const { normalizePost } = load('../../src/lib/communityData.ts');
-    const { bodyFromReply } = load('../../src/lib/communityNoticeLead.mjs');
     const post = normalizePost(raw);
-    const detail = bodyFromReply({ ok: true, post: raw });
     assert.deepEqual(post.attachments, [file]);
-    assert.deepEqual(detail.attachments, [file]);
-    const { NoticeLeadView } = load('../../src/components/community/NoticeLeadCard.tsx');
     const View = load('../../src/components/community/PostView.tsx').default;
-    const props = { post, boards: load('../../src/lib/communityModel.mjs').boardList(null), boardId: 'notice', sort: 'latest', avatars: {} };
+    const props = { post, boards: load('../../src/lib/communityModel.mjs').boardList(null), boardId: 'notice' };
     const render = (component, overrides) => renderToStaticMarkup(createElement(StaticRouter, { location: '/community' },
         createElement(component, { ...props, ...overrides })));
-    for (const html of [render(View), render(NoticeLeadView, { detail: null }), render(NoticeLeadView, { detail, post: normalizePost({ ...raw, attachments: undefined }) })]) {
-        assert.ok(html.includes(file.name));
-        assert.match(html, /다운로드/);
-        assert.doesNotMatch(html, /bad\.invalid|not for the feed/);
-    }
+    const html = render(View);
+    assert.ok(html.includes(file.name));
+    assert.match(html, /다운로드/);
+    assert.doesNotMatch(html, /bad\.invalid|not for the feed/);
     const ordinary = normalizePost({ ...raw, id: 'news1' });
     assert.equal(ordinary.attachments, undefined);
     assert.doesNotMatch(render(View, { post: ordinary }), /다운로드/);

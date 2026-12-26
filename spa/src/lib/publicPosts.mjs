@@ -24,11 +24,11 @@ export function readEmbeddedPost(id, doc = globalThis.document) {
     }
 }
 
-/** `{ <imageId>: address }` of the picture files that were published with the page; only our own picture folder counts. */
+/** `{ <imageId>: { src, width, height } }` of the picture files that were published with the post; only our own picture folder counts. */
 export function embeddedPictures(raw) {
     const pictures = {};
     for (const [id, value] of Object.entries(raw?.pictures ?? {})) {
-        if (ID.test(id) && /^\/post-img\/[A-Za-z0-9_.-]+\.jpg$/.test(value?.src ?? '')) pictures[id] = value.src;
+        if (ID.test(id) && /^\/post-img\/[A-Za-z0-9_.-]+\.jpg$/.test(value?.src ?? '')) pictures[id] = { src: value.src, width: Number(value.width) || 0, height: Number(value.height) || 0 };
     }
     return pictures;
 }

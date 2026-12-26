@@ -126,3 +126,12 @@ test('guest comments: one line and a login button; a post with comments closed s
     assert.match(open, /href="\/login\?next=/);
     assert.equal(render('../../src/components/community/GuestComments.tsx', { commentable: false, next: '/community' }), '');
 });
+
+test('login screen of the community: says this board is for members (공지·최근 소식 are open now); other areas unchanged', () => {
+    const page = (props) => text(render('../../src/components/auth/LoginRequired.tsx', props));
+    const community = page({ area: 'community', next: '/community?board=free' });
+    assert.match(community, /이 게시판은 로그인한 분만 볼 수 있어요/);
+    assert.ok(!/커뮤니티는 로그인한 분만/.test(community));
+    assert.match(page({ area: 'leword', next: '/leword' }), /LEWORD 는 로그인한 분만 쓸 수 있어요/);
+    assert.match(page({ area: 'account', next: '/account' }), /내 정보는 로그인한 분만 볼 수 있어요/);
+});

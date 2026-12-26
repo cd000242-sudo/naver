@@ -86,8 +86,10 @@ export function isMusicSuppressed(): boolean {
  * hidden 이면 보이는 부분만 감춘다 — **소리는 계속 난다**.
  * 접기는 "우하단을 치워 달라"는 뜻이지 "음악을 꺼 달라"가 아니다.
  * 오디오 엘리먼트는 이 아래 별도로 렌더되어 그대로 살아 있다.
+ *
+ * onDemand: nothing of the player is downloaded until the button is pressed. Music that already plays goes on.
  */
-function MusicPlayer({ hidden = false }: { hidden?: boolean } = {}) {
+function MusicPlayer({ hidden = false, onDemand = false }: { hidden?: boolean; onDemand?: boolean } = {}) {
     const hostRef = useRef<HTMLDivElement | null>(null);
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const playerElementIdRef = useRef('');
@@ -131,7 +133,7 @@ function MusicPlayer({ hidden = false }: { hidden?: boolean } = {}) {
     useEffect(() => {
         if (!musicConfig.enabled || musicConfig.audioUrl) return;
         // 이번 창에서 이미 껐으면 스스로 켜지지 않는다. 버튼을 누르면 그때 켜진다.
-        if (isOffThisSession()) return;
+        if (onDemand || isOffThisSession()) return;
         const loadWhenIdle = () => setShouldLoadApi(true);
         const idleWindow = window as any;
         const idleId = 'requestIdleCallback' in idleWindow
@@ -141,7 +143,7 @@ function MusicPlayer({ hidden = false }: { hidden?: boolean } = {}) {
             if ('cancelIdleCallback' in idleWindow && typeof idleId === 'number') idleWindow.cancelIdleCallback(idleId);
             else window.clearTimeout(idleId);
         };
-    }, [musicConfig.audioUrl, musicConfig.enabled]);
+    }, [musicConfig.audioUrl, musicConfig.enabled, onDemand]);
 
     useEffect(() => {
         if (!musicConfig.enabled || musicConfig.audioUrl || !shouldLoadApi) return;
@@ -247,6 +249,7 @@ function MusicPlayer({ hidden = false }: { hidden?: boolean } = {}) {
     }, [musicConfig.audioUrl, musicConfig.title]);
 
     useEffect(() => {
+        if (onDemand) return undefined;
         const tryPlay = () => {
             try {
                 if (musicConfig.audioUrl && audioRef.current) {
@@ -267,7 +270,7 @@ function MusicPlayer({ hidden = false }: { hidden?: boolean } = {}) {
                 document.removeEventListener(eventName, tryPlay)
             );
         };
-    }, [musicConfig.audioUrl]);
+    }, [musicConfig.audioUrl, onDemand]);
 
     useEffect(() => {
         const id = window.setInterval(() => {
@@ -345,6 +348,7 @@ function MusicPlayer({ hidden = false }: { hidden?: boolean } = {}) {
                     ref={audioRef}
                     src={musicConfig.audioUrl}
                     loop
+                    preload={onDemand ? 'none' : undefined}
                     onPlay={() => setIsPlaying(true)}
                     onPause={() => setIsPlaying(false)}
                     style={{ display: 'none' }}

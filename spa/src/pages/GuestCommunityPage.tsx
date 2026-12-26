@@ -35,7 +35,7 @@ export function GuestReader({ view, next, legacy, first = null }: ReaderProps) {
         document.title = title;
         return () => { document.title = previous; };
     }, [title]);
-    return <GuestCommunityView view={view} feed={feed} boards={boards} next={next} legacy={legacy} blocked={blocked} onBlocked={() => setBlocked(true)} newBoards={newBoards} first={first} />;
+    return <GuestCommunityView view={view} feed={feed} boards={boards} next={next} legacy={legacy} blocked={blocked} onBlocked={() => setBlocked(true)} newBoards={newBoards} />;
 }
 
 export default GuestCommunityPage;

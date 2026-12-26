@@ -1,5 +1,6 @@
 // Pure pieces of the public post pages: text -> HTML, page head, sitemap and RSS. No network, no files.
 import { parseRichBody } from '../src/lib/communityRich.mjs';
+import { plainBlocks } from '../src/lib/plainBlocks.mjs';
 import { splitLinks } from '../src/lib/plainLinks.mjs';
 import { EMBED_ID, publicPostPath } from '../src/lib/publicPosts.mjs';
 
@@ -19,23 +20,14 @@ const runs = (list) => list.map((run) => {
     return run.href ? link(run.href, html) : html;
 }).join('');
 
-/** A plain notice: "■" lines are headings, "•" and "1." lines are lists, the rest are paragraphs. */
+/** A plain notice as HTML (its blocks are read by the same code the screen uses). */
 export function plainHtml(body) {
-    const out = [];
-    let open = '';
-    const close = () => { if (open) out.push(`</${open}>`); open = ''; };
-    const item = (tag, text) => { if (open !== tag) { close(); out.push(`<${tag}>`); open = tag; } out.push(`<li>${inline(text)}</li>`); };
-    for (const raw of String(body ?? '').split(/\r?\n/)) {
-        const line = raw.trim();
-        if (!line) { close(); continue; }
-        const bullet = /^[•\-]\s+(.+)$/.exec(line);
-        const step = /^\d{1,2}\.\s+(.+)$/.exec(line);
-        if (bullet) item('ul', bullet[1]);
-        else if (step) item('ol', step[1]);
-        else { close(); out.push(line.startsWith('■') ? `<h2>${inline(line.slice(1).trim())}</h2>` : `<p>${inline(line)}</p>`); }
-    }
-    close();
-    return out.join('');
+    const items = (list) => list.map((text) => `<li>${inline(text)}</li>`).join('');
+    return plainBlocks(body).map((block) => {
+        if (block.t === 'h') return `<h2>${inline(block.x)}</h2>`;
+        if (block.t === 'p') return `<p>${block.lines.map(inline).join('<br />')}</p>`;
+        return block.t === 'ol' && block.start > 1 ? `<ol start="${block.start}">${items(block.items)}</ol>` : `<${block.t}>${items(block.items)}</${block.t}>`;
+    }).join('');
 }
 
 function blockHtml(block, pictures) {
@@ -61,7 +53,7 @@ export function bodyHtml(post) {
 
 /** Up to 150 characters for search results: the opening words without the greeting. */
 export function describe(post) {
-    const words = bodyHtml(post).replace(/<\/(p|li|h2|h3)>/g, ' ').replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    const words = bodyHtml(post).replace(/<\/(p|li|h2|h3)>|<br \/>/g, ' ').replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
         .replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim().replace(GREETING, '');
     const letters = [...words];
     return letters.length > 150 ? `${letters.slice(0, 149).join('').trimEnd()}…` : words;
@@ -120,17 +112,17 @@ const intoRoot = (html, inner) => {
     return html.replace('<div id="root">', () => `<div id="root">${inner}`);
 };
 
-export function postPage(template, post, siblings = []) {
+/** `data` = the post for the app (postData), `drawn` = its screen as the app draws it; without it a plain article. */
+export function postPage(template, post, siblings = [], { data = null, drawn = '' } = {}) {
     const [image] = pictureList(post);
     const card = image ?? `${ORIGIN}/og/${post.board === 'notice' ? 'updates' : 'community'}.jpg`;
     // The site-wide <noscript> text has a heading of its own; this page already carries its whole text.
     let html = withHead(template.replace(/<noscript>(?:(?!<\/noscript>)[\s\S])*<h1[\s\S]*?<\/noscript>/g, ''), { title: `${post.title} | ${SITE}`, description: describe(post), url: ORIGIN + publicPostPath(post), image: card });
     html = attr(html, /(<meta property="og:type" content=")[^"]*"/, 'article');
     html = html.replace('</head>', () => `<script type="application/ld+json">${structured(post)}</script>\n</head>`);
-    html = intoRoot(html, articleHtml(post, siblings));
-    const { pictures, ...rest } = post;
-    const data = JSON.stringify({ ...rest, pictures: pictures ?? {} }).replace(/</g, '\\u003c');
-    return html.replace('</body>', () => `<script type="application/json" id="${EMBED_ID}">${data}</script>\n</body>`);
+    html = intoRoot(html, drawn || articleHtml(post, siblings));
+    const embedded = JSON.stringify(data ?? { ...post, pictures: post.pictures ?? {} }).replace(/</g, '\\u003c');
+    return html.replace('</body>', () => `<script type="application/json" id="${EMBED_ID}">${embedded}</script>\n</body>`);
 }
 
 const listHtml = (name, posts) => `<section><h2>${name}</h2><ul>${posts.map((post) => `<li><a href="${publicPostPath(post)}">${esc(post.title)}</a> <time datetime="${esc(post.createdAt)}">${day(post.createdAt)}</time><p>${esc(describe(post))}</p></li>`).join('')}</ul></section>`;

@@ -12,7 +12,7 @@ function PostImage({ postId, imageId, alt }: Props) {
     const [again, setAgain] = useState(0);
     const [lost, setLost] = useState(false);
     const published = useContext(PublishedPictures)[imageId];
-    const ready = published && !lost ? published : '';
+    const ready = published && !lost ? published : null;
 
     useEffect(() => {
         const element = holder.current;
@@ -32,7 +32,7 @@ function PostImage({ postId, imageId, alt }: Props) {
     }, [near, ready, postId, imageId, again]);
 
     if (ready) {
-        return <figure className="cm-pic"><img src={ready} alt={alt} loading="lazy" decoding="async" onError={() => setLost(true)} /></figure>;
+        return <figure className="cm-pic"><img src={ready.src} alt={alt} width={ready.width || undefined} height={ready.height || undefined} loading="lazy" decoding="async" onError={() => setLost(true)} /></figure>;
     }
 
     if (state && 'src' in state) {

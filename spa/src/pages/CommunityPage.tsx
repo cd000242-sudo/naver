@@ -12,15 +12,18 @@ import NicknameForm from '../components/community/NicknameForm';
 import PostDetail from '../components/community/PostDetail';
 import PostList from '../components/community/PostList';
 import PostWriteForm from '../components/community/PostWriteForm';
+import ReadingList from '../components/community/reading/ReadingList';
+import ReadingShell from '../components/community/reading/ReadingShell';
 import TopGrid from '../components/community/TopGrid';
 import WeeklyTop from '../components/community/WeeklyTop';
+import { isReadingBoard } from '../lib/boardArchive.mjs';
 import { REPORTS_PATH, REWARDS_PATH, canModerate, isReportsView, isRewardsView } from '../lib/accountModel.mjs';
 import { gradeGuide, scoreRulesText } from '../lib/communityGrades.mjs';
 import { boardApi, type PostDraft } from '../lib/communityApi';
 import type { PostItem } from '../lib/communityData';
 import { findKnownPost } from '../lib/communityFeed';
 import {
-    ALL_BOARD, boardLabel, boardList, communityPath, describeVisit, parseCommunityQuery, reportReasons, showWriteButton,
+    ALL_BOARD, boardLabel, boardList, canWriteBoard, communityPath, describeVisit, parseCommunityQuery, reportReasons, showWriteButton,
 } from '../lib/communityModel.mjs';
 import { associateWriteState } from '../lib/communityLevel.mjs';
 import { LEVELUP_BOARD, SECRET_BOARD, secretAccess } from '../lib/communitySecret.mjs';
@@ -134,6 +137,47 @@ function CommunityPage() {
     // 시크릿 클래스 outside the class: the lock screen (the server sends no post of it anyway).
     const secretLocked = view.board === SECRET_BOARD && !secretAccess(profile).allowed;
 
+    const nickCard = profile.needsNickname || !profile.nickname ? (
+        <section className="lp-box cm-nick-card" aria-labelledby="cm-nick-title">
+            <h2 id="cm-nick-title">닉네임을 정해 주세요</h2>
+            <p className="au-help">글과 댓글에 보이는 이름이에요. 정하면 글쓰기와 댓글이 열려요.</p>
+            <NicknameForm onDone={refresh} />
+        </section>
+    ) : null;
+    const noticeLine = notice ? <p className={`cm-notice${notice.tone === 'info' ? ' is-info' : ''}`} role="status">{notice.text}</p> : null;
+    const deskLinks = (
+        <>
+            {moderator && !reportsView ? <Link className="lp-btn lp-btn-line" to={REPORTS_PATH}>신고 목록</Link> : null}
+            {moderator && !rewardsView ? <Link className="lp-btn lp-btn-line" to={REWARDS_PATH}>보상 승인</Link> : null}
+        </>
+    );
+
+    // A post, and the list of an open board, are read on the plain one-column page.
+    if (view.post && !view.write && !editing && !deskView) {
+        return (
+            <ReadingShell post>
+                {noticeLine}
+                {nickCard}
+                <PostDetail key={view.post} id={view.post} boards={boards} boardId={view.board} profile={profile} reportConfig={config}
+                    preview={preview} onEdit={setEditing} onDeleted={() => { refresh(); navigate(communityPath({ board: view.board })); }} onVisit={visit} onModerated={refresh} />
+            </ReadingShell>
+        );
+    }
+    if (showList && isReadingBoard(view.board)) {
+        const target = boards.find((board) => board.id === view.board);
+        const canWriteHere = target ? canWriteBoard(target, profile) && writeState.open : false;
+        return (
+            <ReadingShell tabs={<BoardTabs boards={boards} boardId={view.board} newBoards={newBoards} />}>
+                {noticeLine}
+                {nickCard}
+                <ReadingList key={view.board} board={view.board} page={view.page} feed={feed} moderator={moderator}
+                    hrefOf={(post) => communityPath({ board: view.board, post: post.id })}
+                    local={local} onRetryLocal={(post) => outbox.retry(post.id)} onDiscardLocal={(post) => outbox.discard(post.id)}
+                    actions={<>{deskLinks}{canWriteHere ? <Link className="lp-btn lp-btn-dark" to={communityPath({ board: view.board, write: true })}>글쓰기</Link> : null}</>} />
+            </ReadingShell>
+        );
+    }
+
     return (
         <div className="lp cm">
             <header className="cm-head">
@@ -144,8 +188,7 @@ function CommunityPage() {
                     </div>
                     <div className="cm-head-actions">
                         {moderator && deskView ? <Link className="lp-btn lp-btn-line" to={communityPath({ board: view.board })}>← 커뮤니티로</Link> : null}
-                        {moderator && !reportsView ? <Link className="lp-btn lp-btn-line" to={REPORTS_PATH}>신고 목록</Link> : null}
-                        {moderator && !rewardsView ? <Link className="lp-btn lp-btn-line" to={REWARDS_PATH}>보상 승인</Link> : null}
+                        {deskLinks}
                         {view.write || editing || deskView || secretLocked || !showWriteButton(view.board, boards) ? null : writeState.open ? (
                             <Link className="lp-btn lp-btn-dark" to={communityPath({ board: view.board, platform: view.platform, write: true })}>글쓰기</Link>
                         ) : (
@@ -158,16 +201,10 @@ function CommunityPage() {
                 <CommunitySidebar profile={profile} boards={boards} boardId={view.board} counts={feed.counts} newBoards={newBoards} grades={grades} scoreRules={scoreRules} />
                 <div className="cm-main">
                     <BoardTabs boards={boards} boardId={view.board} newBoards={newBoards} />
-                    {notice ? <p className={`cm-notice${notice.tone === 'info' ? ' is-info' : ''}`} role="status">{notice.text}</p> : null}
+                    {noticeLine}
                     {levelOpen ? <LevelUpCard profile={profile} hint={writeState.message || '등업 후 쓸 수 있어요.'} onDone={refresh} onClose={() => setLevelOpen(false)} /> : null}
                     {view.board === 'promo' && showList ? <PromoTabs platform={view.platform} sort={view.sort} /> : null}
-                    {profile.needsNickname || !profile.nickname ? (
-                        <section className="lp-box cm-nick-card" aria-labelledby="cm-nick-title">
-                            <h2 id="cm-nick-title">닉네임을 정해 주세요</h2>
-                            <p className="au-help">글과 댓글에 보이는 이름이에요. 정하면 글쓰기와 댓글이 열려요.</p>
-                            <NicknameForm onDone={refresh} />
-                        </section>
-                    ) : null}
+                    {nickCard}
                     {reportsView ? (
                         <ModerationPanel />
                     ) : rewardsView ? (
@@ -178,9 +215,6 @@ function CommunityPage() {
                     ) : view.write ? (
                         <PostWriteForm boards={boards} defaultBoard={view.board} defaultPlatform={view.platform} profile={profile}
                             onDone={afterWrite} onSubmitNew={submitNew} onCancel={() => navigate(communityPath({ board: view.board, platform: view.platform }))} />
-                    ) : view.post ? (
-                        <PostDetail key={view.post} id={view.post} boards={boards} boardId={view.board} profile={profile} reportConfig={config}
-                            preview={preview} onEdit={setEditing} onDeleted={() => { refresh(); navigate(communityPath({ board: view.board })); }} onVisit={visit} onModerated={refresh} />
                     ) : null}
                     {showList && secretLocked ? <SecretLockCard /> : null}
                     {showList && !secretLocked ? (

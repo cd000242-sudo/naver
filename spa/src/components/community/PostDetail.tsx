@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import { isReadingBoard } from '../../lib/boardArchive.mjs';
 import { boardApi } from '../../lib/communityApi';
 import { normalizeComments, normalizePost, type CommentItem, type PostItem } from '../../lib/communityData';
 import { createLikeToggle } from '../../lib/communityLikeSync';
@@ -10,14 +11,18 @@ import { isQnaPost } from '../../lib/communityQna.mjs';
 import { reportAction } from '../../lib/communityReport.mjs';
 import { buildShareText, isPublished, sharePost } from '../../lib/communityShare.mjs';
 import { copyWithSelection } from '../../lib/copyWithSelection';
+import { usePublishedPost } from '../../lib/publishedPost';
 import { useAcceptAnswer } from '../../lib/useAcceptAnswer';
 import { loginPath } from '../../lib/siteAuthModel.mjs';
 import type { CommunityProfile } from '../../lib/communitySession';
+import BackLink from './BackLink';
 import CommentSection from './CommentSection';
 import PostAdminBar from './PostAdminBar';
 import PostPreview from './PostPreview';
 import PostView from './PostView';
 import { PrivateCard } from './PrivatePost';
+import { PublishedPictures } from './publishedPictures';
+import MoreNews from './reading/MoreNews';
 import ReportDialog from './ReportDialog';
 
 type Props = {
@@ -77,12 +82,16 @@ function PostDetail({ id, boards, boardId, profile, reportConfig, preview = null
     // 질문하기: the asker's accept buttons. Hooks stay above the early returns below.
     const accepting = useAcceptAnswer({ post, comments, setPost, setComments, notify: setNotice, onDone: () => onModerated?.() });
 
+    // A post of an open board is also published as a file: its text is drawn while the member's own read (2-3 s) is out.
+    const copy = usePublishedPost(id, isReadingBoard(boardId) || isReadingBoard(preview?.board ?? ''));
     const back = communityPath({ board: boardId });
 
     if (status === 'loading') {
-        return preview
-            ? <PostPreview post={preview} boards={boards} back={back} />
-            : <section className="lp-box cm-post"><p className="cm-empty" role="status">불러오는 중이에요</p></section>;
+        return (
+            <PublishedPictures.Provider value={copy.pictures}>
+                <PostPreview post={copy.post ?? preview} boards={boards} boardId={boardId} />
+            </PublishedPictures.Provider>
+        );
     }
     if (status === 'error' || !post) {
         return (
@@ -143,21 +152,24 @@ function PostDetail({ id, boards, boardId, profile, reportConfig, preview = null
 
     return (
         <div className="cm-detail">
-            <Link className="cm-back" to={back}>← 목록으로</Link>
+            <BackLink boardId={boardId} boards={boards} />
             {notice ? <p className="lp-note" role="status">{notice}</p> : null}
-            <PostView post={post} boards={boards} busy={busy} onLike={like} onEdit={() => onEdit(post)}
+            <PublishedPictures.Provider value={copy.pictures}>
+                <PostView post={post} boards={boards} busy={busy} onLike={like} onEdit={() => onEdit(post)}
                 onDelete={() => { void remove(); }} onVisit={() => onVisit(post)} onShare={() => { void share(); }} shareNote={shareNote} reportMode={reportAction(post, profile)}
                 onReport={() => {
                     // Nobody logged in: the report starts at the login page and comes back here.
                     if (reportAction(post, profile) === 'login') { navigate(loginPath(communityPath({ board: boardId, post: post.id }))); return; }
                     setReportError(''); setReportDraft(undefined); setReport({ targetType: 'post', targetId: post.id });
                 }} />
+            </PublishedPictures.Provider>
             <PostAdminBar post={post} boards={boards} profile={profile} onRemoved={onDeleted} onSaved={onModerated}
                 onChanged={(change) => setPost((current) => (current ? { ...current, ...change } : current))} />
             <CommentSection postId={post.id} comments={comments} profile={profile} onComments={setComments} onReload={load}
                 commentable={post.commentable}
                 qna={isQnaPost(post) && post.mine ? accepting : undefined}
                 onReport={(targetType, targetId) => { setReportError(''); setReportDraft(undefined); setReport({ targetType, targetId }); }} />
+            {isReadingBoard(post.board) ? <MoreNews near={copy.near} board={post.board} hrefOf={(next) => communityPath({ board: next.board, post: next.id })} /> : null}
             {report ? (
                 <ReportDialog reasons={reportReasons(reportConfig)} busy={busy} error={reportError} initial={reportDraft}
                     onSubmit={(input) => { void sendReport(input); }} onClose={() => setReport(null)} />

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { fetchThumb, peekThumb } from '../../lib/communityThumbFetch';
+import { publishedPicture } from '../../lib/useBoardArchive';
 import { useNearScreen } from '../../lib/useNearScreen';
 import './community-thumb.css';
 
@@ -13,12 +14,12 @@ type Props = {
 
 /**
  * The picture of a list row or card, cover-fitted into whatever box the parent gives it. Our own pictures are asked
- * for only when the row comes near the screen (four at a time, kept in memory); a promo address is left to the
- * browser's own lazy loading. A picture that cannot be had hides the box instead of leaving a grey square.
+ * for only when the row comes near the screen (four at a time, kept in memory); one that was published as a file is
+ * shown from there, and a promo address is left to the browser's own lazy loading. A picture that cannot be had hides the box instead of leaving a grey square.
  */
 function PostThumb({ postId, thumbId, thumbUrl }: Props) {
     const [holder, near] = useNearScreen<HTMLSpanElement>();
-    const [src, setSrc] = useState(() => (thumbId ? peekThumb(postId, thumbId) : ''));
+    const [src, setSrc] = useState(() => (thumbId ? publishedPicture(postId)?.s || peekThumb(postId, thumbId) : ''));
     const [failed, setFailed] = useState(false);
 
     useEffect(() => {

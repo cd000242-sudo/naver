@@ -13,6 +13,8 @@ export default defineConfig({
     outDir: 'dist',
     sourcemap: false,
     target: 'es2020',
+    // Read by scripts/build-public-posts.mjs: which files a community page needs (dist/.vite is not deployed).
+    manifest: true,
     // 청크 분할: react/router는 별도 chunk → 캐시 효율 ↑
     rollupOptions: {
       output: {

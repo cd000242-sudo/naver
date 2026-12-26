@@ -1,9 +1,12 @@
 import { useMemo } from 'react';
+import { isReadingBoard } from '../../lib/boardArchive.mjs';
 import { Link, useNavigate } from 'react-router-dom';
 import LoginRequired from '../auth/LoginRequired';
 import { gradeGuide, scoreRulesText } from '../../lib/communityGrades.mjs';
 import type { PostItem } from '../../lib/communityData';
 import { guestBoardHref, guestScreen, isLoginReply } from '../../lib/communityGuest.mjs';
+import { publicPostPath } from '../../lib/publicPosts.mjs';
+import { isPublishedRow } from '../../lib/useBoardArchive';
 import { ALL_BOARD, boardLabel, communityPath, showWriteButton, type BoardConfig, type CommunityView } from '../../lib/communityModel.mjs';
 import { reportAction } from '../../lib/communityReport.mjs';
 import type { BoardNewMap } from '../../lib/boardNew.mjs';
@@ -15,7 +18,8 @@ import GuestSideCard from './GuestSideCard';
 import PostList from './PostList';
 import SecretLockCard from './SecretLockCard';
 import TopGrid from './TopGrid';
-import WeeklyTop from './WeeklyTop';
+import ReadingList from './reading/ReadingList';
+import ReadingShell from './reading/ReadingShell';
 import '../../styles/light-page.css';
 import './community.css';
 import './community-detail.css';
@@ -36,18 +40,18 @@ type Props = {
     onBlocked?: () => void;
     /** Boards with a post the reader has not seen: the board menu and the phone tabs mark them with the yellow NEW!. */
     newBoards?: BoardNewMap;
-    /** The post built into the page, when it was opened by its public address (/news/<id>, /notice/<id>). */
-    first?: PostItem | null;
 };
 
 const ALL_NOTE = '전체글은 게시판마다 최신 글 20개씩 모아 보여 드려요.';
 const nothing = () => undefined;
+/** A published post opens under its own public address (a real page, good to share); a newer one inside the community. */
+const hrefOf = (post: PostItem) => (isPublishedRow(post.id) && publicPostPath(post)) || communityPath({ board: post.board, post: post.id });
 
 /**
  * /community for a visitor who is not logged in: the 공지사항 / 최근 소식 lists and posts, read only. Writing, the other
  * boards and an old members-only server (LOGIN_REQUIRED) show the login screen of today.
  */
-function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false, onBlocked = nothing, newBoards = {}, first = null }: Props) {
+function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false, onBlocked = nothing, newBoards = {} }: Props) {
     const navigate = useNavigate();
     const grades = useMemo(() => gradeGuide(feed.config), [feed.config]);
     const scoreRules = useMemo(() => scoreRulesText(feed.config?.scoreRules), [feed.config]);
@@ -61,6 +65,20 @@ function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false,
         return <LoginRequired area="community" next={next} legacy={legacy} />;
     }
     const toLogin = (post: PostItem) => navigate(loginPath(communityPath({ board: view.board, post: post.id })));
+    if (view.post) {
+        return (
+            <ReadingShell post>
+                <GuestPostDetail key={view.post} id={view.post} boards={boards} boardId={view.board} preview={preview} hrefOf={hrefOf} onBlocked={onBlocked} />
+            </ReadingShell>
+        );
+    }
+    if (isReadingBoard(view.board)) {
+        return (
+            <ReadingShell tabs={<BoardTabs boards={boards} boardId={view.board} hrefOf={guestBoardHref} newBoards={newBoards} />}>
+                <ReadingList key={view.board} board={view.board} page={view.page} feed={feed} hrefOf={hrefOf} />
+            </ReadingShell>
+        );
+    }
     const title = view.board === ALL_BOARD ? '전체글' : boardLabel(view.board, boards);
     const note = view.board === ALL_BOARD ? ALL_NOTE : boards.find((board) => board.id === view.board)?.note;
     return (
@@ -72,7 +90,7 @@ function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false,
                         <p>모르는 건 묻고, 잘된 건 나누는 곳</p>
                     </div>
                     <div className="cm-head-actions">
-                        {view.post || locked || !showWriteButton(view.board, boards) ? null : (
+                        {locked || !showWriteButton(view.board, boards) ? null : (
                             <Link className="lp-btn lp-btn-dark" to={loginPath(communityPath({ board: view.board, write: true }))}>글쓰기</Link>
                         )}
                     </div>
@@ -83,15 +101,11 @@ function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false,
                     boards={boards} boardId={view.board} counts={feed.counts} newBoards={newBoards} grades={grades} scoreRules={scoreRules} />
                 <div className="cm-main">
                     <BoardTabs boards={boards} boardId={view.board} hrefOf={guestBoardHref} newBoards={newBoards} />
-                    {locked ? <SecretLockCard /> : view.post ? (
-                        <GuestPostDetail key={view.post} id={view.post} boards={boards} boardId={view.board} preview={preview} first={first} onBlocked={onBlocked} />
-                    ) : (
+                    {locked ? <SecretLockCard /> : (
                         <>
                             {/* An empty ranking at the top only says "nobody is here"; it comes back with the first liked post. */}
                             {view.page === 1 && feed.status !== 'loading' && feed.weekly.length > 0
-                                ? view.board === ALL_BOARD
-                                    ? <TopGrid posts={feed.weekly} boardId={view.board} boards={boards} />
-                                    : <WeeklyTop posts={feed.weekly.slice(0, 6)} boardId={view.board} />
+                                ? <TopGrid posts={feed.weekly} boardId={view.board} boards={boards} />
                                 : null}
                             <PostList title={title} note={note} boardId={view.board} boards={boards} pinned={feed.pinned} posts={feed.posts}
                                 total={feed.total} page={view.page} totalPages={feed.totalPages} sort={view.sort}

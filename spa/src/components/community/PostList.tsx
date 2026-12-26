@@ -4,16 +4,12 @@ import {
     SORTS, boardLabel, communityPath, formatPostDate, pageNumbers,
     type BoardConfig, type SortKey,
 } from '../../lib/communityModel.mjs';
-import { splitLead } from '../../lib/communityLead.mjs';
-import { splitNoticeLead } from '../../lib/communityNoticeLead.mjs';
 import { QNA_BOARD, QNA_EMPTY_TEXT } from '../../lib/communityQna.mjs';
 import { pickRowThumb } from '../../lib/communityThumb.mjs';
 import { useAvatars } from '../../lib/useAvatars';
 import Avatar from './Avatar';
 import { GradeBadge, NoticeBadge, QnaChip, StatusBadge } from './Badges';
-import LeadCard from './LeadCard';
 import LockMark from './LockMark';
-import NoticeLeadCard from './NoticeLeadCard';
 import PostThumb from './PostThumb';
 import { PrivateChip } from './PrivatePost';
 import RowMenu from './RowMenu';
@@ -56,7 +52,7 @@ type RowProps = {
 };
 
 /** The right-hand cell of a post the reader is sending: its state, and the resend when it failed. */
-function LocalState({ post, onRetryLocal, onDiscardLocal }: Pick<RowProps, 'post' | 'onRetryLocal' | 'onDiscardLocal'>) {
+export function LocalState({ post, onRetryLocal, onDiscardLocal }: Pick<RowProps, 'post' | 'onRetryLocal' | 'onDiscardLocal'>) {
     if (post.delivery === 'sending') return <span className="cm-sending" role="status">보내는 중</span>;
     return (
         <span className="cm-resend">
@@ -124,8 +120,8 @@ function PostRow({ post, pinned, boardId, boards, sort, now, moderator, avatars,
     );
 }
 
-/** The board table: sorts, rows (pinned first), pager. Sorting and paging are links, so back/forward work. */
-function Skeleton() {
+/** Grey bars while a list has nothing to draw yet. */
+export function Skeleton() {
     return (
         <div className="cm-skel" role="status" aria-live="polite" aria-busy="true">
             <p className="cm-skel-msg">불러오는 중이에요</p>
@@ -136,19 +132,16 @@ function Skeleton() {
     );
 }
 
+/** The board table: sorts, rows (pinned first), pager. Sorting and paging are links, so back/forward work. */
 function PostList({ title, note, boardId, boards, pinned, posts, total, page, totalPages, sort, loading, refreshing = false, local = [], onRetryLocal, onDiscardLocal, error, now = Date.now(), moderator = false, onVisit, onRetry, onReport, reportMode }: Props) {
     const empty = !loading && !error && local.length === 0 && pinned.length === 0 && posts.length === 0;
     // Photos fill in after the rows are drawn (letters first); the list never waits for them.
     const avatars = useAvatars([...local, ...pinned, ...posts].map((post) => post.avatarKey));
     const rowProps = { boardId, boards, sort, now, moderator, avatars, onVisit, onReport, reportMode };
-    // 최근 소식, page 1: the first ordinary post is one big card, the others stay rows.
-    // 공지사항, page 1, newest first: the top post is drawn open with its whole body.
-    const notice = splitNoticeLead({ boardId, page, sort, posts });
-    const { lead, rest } = splitLead({ boardId, page, posts: notice.rest });
     // Marks a list in which some row has a picture (the row layout itself is the same for every list).
-    const anyThumb = [...pinned, ...rest].some((post) => pickRowThumb(post).has);
+    const anyThumb = [...pinned, ...posts].some((post) => pickRowThumb(post).has);
     return (
-        <section className={`lp-box cm-board${anyThumb ? ' has-thumbs' : ''}${lead ? ' has-lead' : ''}${notice.lead ? ' has-nlead' : ''}`} aria-labelledby="cm-board-title">
+        <section className={`lp-box cm-board${anyThumb ? ' has-thumbs' : ''}`} aria-labelledby="cm-board-title">
             <div className="cm-board-head">
                 <h2 id="cm-board-title">{title}</h2>
                 {loading ? null : <span className="cm-count">{total}개</span>}
@@ -179,9 +172,7 @@ function PostList({ title, note, boardId, boards, pinned, posts, total, page, to
             <ul className="cm-rows" aria-busy={refreshing || undefined}>
                 {local.map((post) => <PostRow key={`local-${post.id}`} post={post} pinned={false} {...rowProps} onRetryLocal={onRetryLocal} onDiscardLocal={onDiscardLocal} />)}
                 {pinned.map((post) => <PostRow key={`pin-${post.id}`} post={post} pinned {...rowProps} />)}
-                {notice.lead ? <NoticeLeadCard key={`nlead-${notice.lead.id}`} post={notice.lead} boardId={boardId} sort={sort} now={now} avatars={avatars} /> : null}
-                {lead ? <LeadCard key={`lead-${lead.id}`} post={lead} boardId={boardId} sort={sort} now={now} moderator={moderator} avatars={avatars} onReport={onReport} reportMode={reportMode} /> : null}
-                {rest.map((post) => <PostRow key={post.id} post={post} pinned={false} {...rowProps} />)}
+                {posts.map((post) => <PostRow key={post.id} post={post} pinned={false} {...rowProps} />)}
             </ul>
             {totalPages > 1 ? (
                 <nav className="cm-pager" aria-label="쪽 이동">

@@ -34,6 +34,8 @@ function Layout() {
      * 예전엔 LEWORD 콘솔도 함께 껐는데, 콘솔에서 오래 작업하는 사람이야말로
      * 틀어 놓고 싶어 한다(사장님 2026-08-20 "노래 재생 버튼은 어따 팔아먹었냐").
      */
+    // Reading pages: the player (1.8-4.8 MB of YouTube) is fetched only when the reader presses the button.
+    const quietMusic = /^\/(community|news|notice|updates|tips)(\.html)?(\/|$)/.test(pathname);
     const musicOff = isMusicSuppressed() || pathname === '/classroom' || pathname === '/classroom.html';
     // One scroll-reveal scope for every page inside <main>; targets are listed in motion/revealTargets.ts.
     const mainRef = useRef<HTMLElement>(null);
@@ -53,7 +55,7 @@ function Layout() {
                 <Outlet />
             </main>
             {!isLewordConsole && <Footer />}
-            {!musicOff && <MusicPlayer hidden={!floatOpen} />}
+            {!musicOff && <MusicPlayer hidden={!floatOpen} onDemand={quietMusic} />}
             {/*
               * 문의·단톡방·유튜브 버튼은 콘솔에서도 보인다(사장님 지시 2026-08-20
               * "우측 하단에 있던 버튼들이 다 어디 갔나요?"). 콘솔이라고 문의 경로를

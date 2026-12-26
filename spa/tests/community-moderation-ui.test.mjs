@@ -81,20 +81,19 @@ test('post admin bar: my own post leaves the delete to the author buttons', () =
     assert.deepEqual(buttonTexts(adminBar(make({ mine: true }), profile)), ['숨기기', '고정']);
 });
 
-test('post view: a notice shows its category, its date, no view count, no edit / delete / report, and keeps the like button', () => {
+test('post view: a notice shows its title and its date only, no badges, no view count, no edit / delete / report, and keeps the like button', () => {
     const notice = make({ id: 'nt_5', board: 'news', badge: 'update', views: 0, likes: 2, mine: true });
     const html = show('../../src/components/community/PostView.tsx', { post: notice, boards: boards(), now: NOW, onLike() {}, onReport() {}, onEdit() {}, onDelete() {}, onVisit() {} });
-    assert.match(html, /<span class="lp-state lp-state-notice">공지<\/span>/);
-    assert.match(html, /<span class="lp-state lp-state-notice-kind">업데이트<\/span>/);
+    assert.match(html, /<h1 class="cm-post-title">[^<]+<\/h1><p class="rd-by"><time[^>]*>11월 8일<\/time> · 리더남<\/p>/);
+    assert.doesNotMatch(html, /lp-state/, 'the list it came from already says it is a notice');
     assert.doesNotMatch(words(html), /조회/);
     assert.deepEqual(buttonTexts(html).filter((text) => ['수정', '삭제', '신고'].includes(text)), []);
     assert.match(html, /aria-pressed/, 'likes stay open unless the server closes them');
 });
 
-test('post view: a notice wears the 공지 badge and has no like button when the server says likes are closed', () => {
+test('post view: a notice has no like button when the server says likes are closed', () => {
     const notice = make({ id: 'nt_1', board: 'news', likable: false, likes: 7 });
     const html = show('../../src/components/community/PostView.tsx', { post: notice, boards: boards(), now: NOW, onLike() {}, onReport() {}, onEdit() {}, onDelete() {}, onVisit() {} });
-    assert.match(html, /<span class="lp-state lp-state-notice">공지<\/span>/);
     assert.match(html, /cm-like-static/);
     assert.doesNotMatch(html, /aria-pressed/);
     const plain = show('../../src/components/community/PostView.tsx', { post: make({}), boards: boards(), now: NOW, onLike() {}, onReport() {}, onEdit() {}, onDelete() {}, onVisit() {} });

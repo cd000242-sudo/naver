@@ -1,9 +1,8 @@
 import { useMemo } from 'react';
 import { Navigate, useLocation, useParams } from 'react-router-dom';
-import { PublishedPictures } from '../components/community/publishedPictures';
 import { normalizePost } from '../lib/communityData';
 import { communityPath, parseCommunityQuery } from '../lib/communityModel.mjs';
-import { embeddedPictures, readEmbeddedPost } from '../lib/publicPosts.mjs';
+import { peekPublished } from '../lib/publishedPost';
 import { useCommunityVisit } from '../lib/useCommunityNews';
 import { useSiteSession } from '../lib/useSiteSession';
 import { GuestReader } from './GuestCommunityPage';
@@ -19,15 +18,9 @@ function PublicPostPage({ board }: { board: 'news' | 'notice' }) {
     useCommunityVisit();
     const target = communityPath({ board, post: postId });
     const view = useMemo(() => parseCommunityQuery(target.slice(target.indexOf('?'))), [target]);
-    const raw = useMemo(() => readEmbeddedPost(postId), [postId]);
-    const first = useMemo(() => (raw ? normalizePost(raw) : null), [raw]);
-    const pictures = useMemo(() => embeddedPictures(raw), [raw]);
+    const first = useMemo(() => { const raw = peekPublished(postId); return raw ? normalizePost(raw) : null; }, [postId]);
     if (site.community || !view.post) return <Navigate to={view.post ? target : communityPath({ board })} replace />;
-    return (
-        <PublishedPictures.Provider value={pictures}>
-            <GuestReader view={view} next={target} legacy={Boolean(site.leword)} first={first} />
-        </PublishedPictures.Provider>
-    );
+    return <GuestReader view={view} next={target} legacy={Boolean(site.leword)} first={first} />;
 }
 
 export default PublicPostPage;

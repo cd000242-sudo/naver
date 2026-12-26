@@ -38,7 +38,7 @@ const within = (value, low, high, label) => assert.ok(value >= low && value <= h
 const full = body([
     ['lead', { t: 'p', c: [run('머리말 첫 문단')] }],
     ['second', { t: 'p', c: [run('머리말 둘째 문단')] }],
-    ['summary', { t: 'h', l: 2, c: [run('3줄 요약')] }],
+    ['summary', { t: 'h', l: 2, c: [run('오늘 볼 것')] }],
     ['list', { t: 'ol', items: [[run('하나')], [run('둘')], [run('셋')]] }],
     ['afterList', { t: 'p', c: [run('목록 다음 문단')] }],
     ['intro', { t: 'p', c: [run('목록 앞 문단')] }],

@@ -47,11 +47,12 @@ test('write form opened from 공지사항: no notice option, and one sentence sa
     assert.ok(!/공지/.test(text(free)), 'other boards show no notice sentence');
 });
 
-test('notice rows: the list names the board 공지사항 and hides views; the post header too', () => {
+test('notice rows: the list names the board 공지사항; the post itself has its title, day and writer', () => {
     const rows = posts(rawPost('nt_5', 'news', { notice: true, badge: 'update', views: 0 }), rawPost('n_1', 'news'));
-    const html = render('../../src/components/community/PostList.tsx', listProps({ posts: rows, total: 2, page: 2, totalPages: 2 })); // page 1 newest first opens the top post: community-notice-lead.test.mjs
+    const html = render('../../src/components/community/PostList.tsx', listProps({ posts: rows, total: 2, page: 2, totalPages: 2 }));
     assert.match(html, /cm-row-board[^>]*>공지사항</);
     assert.match(html, /cm-row-board[^>]*>최근 소식</);
     const view = render('../../src/components/community/PostView.tsx', { post: rows[0], boards: loadLib().model.boardList(null), onLike() {}, onReport() {}, onEdit() {}, onDelete() {}, onVisit() {}, now: NOW });
-    assert.match(view, /cm-board-tag[^>]*>공지사항</);
+    assert.match(view, /class="rd-by"><time[^>]*>11월 8일<\/time> · 리더남</);
+    assert.doesNotMatch(view, /cm-board-tag|조회/);
 });

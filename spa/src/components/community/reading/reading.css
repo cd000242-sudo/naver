@@ -1,0 +1,160 @@
+/*
+ * The reading pages of the community: the lists of 최근 소식 / 공지사항 and every post page. White, one column, no side
+ * menu, nothing above the title. Needs src/styles/light-page.css (.lp tokens). Letters are 15px or more.
+ */
+.cm-read { background: var(--lp-surface); padding-bottom: 72px; }
+/* The menu bar is made for coloured pages; over white its deep shadow looks like dirt, a thin line is enough. */
+body:has(.cm-read) .site-nav:not(.is-scrolled) { box-shadow: 0 1px 0 var(--sn-line); }
+body:has(.cm-read) .site-nav.is-scrolled { box-shadow: 0 1px 0 var(--sn-line), 0 6px 18px rgba(20, 24, 28, 0.08); }
+.cm-read .cm-empty { padding: 32px 0; text-align: left; }
+.rd-wide { width: min(1120px, 100% - 40px); margin: 0 auto; }
+.rd-column { width: min(740px, 100% - 40px); margin: 0 auto; padding-top: 26px; display: grid; gap: 16px; }
+.rd-column > * { min-width: 0; }
+
+/* The boards as one quiet line of words; a yellow dot marks a board with a new post. */
+.cm-read .cm-htabs { display: flex; gap: 26px; margin-top: 14px; padding: 0; border-bottom: 1px solid var(--lp-line); }
+.cm-read .cm-htabs::-webkit-scrollbar { display: none; }
+.cm-read .cm-htab, .cm-read .cm-htab.cm-silver, .cm-read .cm-htab.cm-silver:hover {
+    position: relative; height: auto; min-height: 52px; padding: 2px 0 0; border: 0; border-bottom: 3px solid transparent; border-radius: 0; background: none; box-shadow: none;
+    color: var(--lp-faint); font-size: 17px; font-weight: 600; white-space: nowrap;
+}
+.cm-read .cm-htab:hover { color: var(--lp-text); }
+.cm-read .cm-htab.on { background: none; color: var(--lp-text); font-weight: 800; border-color: var(--lp-text); }
+/* Beside the word, not in the line: the dot comes with the server's answer and must not push the other boards. */
+.cm-read .cm-htab .new-mark { position: absolute; top: 14px; right: -10px; width: 7px; height: 7px; margin: 0; padding: 0; overflow: hidden; font-size: 0; }
+
+.rd-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 34px 0 26px; }
+.rd-head h1 { font-size: 34px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; }
+.rd-head p { margin-top: 6px; color: var(--lp-muted); font-size: 17px; }
+.rd-head .cm-head-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.rd-error { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; padding: 12px 16px; border-radius: 12px; background: var(--lp-surface-2); font-size: 16px; color: var(--lp-muted); }
+.rd-local { margin-bottom: 24px; border: 1px solid var(--lp-line); border-radius: 14px; }
+.rd-local li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 14px 18px; }
+
+/* A picture box has its shape before the picture is there, so nothing moves when it comes. */
+.rd-pic { display: block; aspect-ratio: 16 / 10; overflow: hidden; border: 1px solid var(--lp-line); border-radius: 14px; background: var(--lp-surface-2); }
+.rd-pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.rd-pic .cm-thumb { border-radius: 0; }
+.rd-pic.is-none { display: grid; place-items: center; background: var(--lp-brand-soft); }
+.rd-pic.is-none img { width: 56px; height: 56px; border-radius: 14px; opacity: 0.85; }
+
+.rd-when { display: block; font-size: 15px; font-weight: 500; color: var(--lp-faint); }
+.rd-when b { margin-right: 8px; font-weight: 800; color: var(--lp-brand); }
+.rd-marks { display: flex; gap: 6px; margin-top: 8px; }
+:is(.rd-lead, .rd-card, .rd-line, .rd-note, .rd-next-link):hover :is(h2, h3, b) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+/* 최근 소식 */
+.rd-lead { display: grid; grid-template-columns: 1.25fr 1fr; gap: 36px; align-items: center; padding-bottom: 40px; border-bottom: 1px solid var(--lp-line); }
+.rd-lead h2 { margin-top: 10px; font-size: 30px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.35; }
+.rd-lead-sum { margin-top: 12px; color: var(--lp-muted); font-size: 18px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.rd-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 38px 28px; padding: 36px 0 44px; }
+.rd-card { display: block; }
+.rd-card h3 { margin: 14px 0 6px; font-size: 19px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.rd-past h2 { padding-bottom: 12px; border-bottom: 2px solid var(--lp-text); font-size: 21px; font-weight: 800; }
+.rd-line { display: grid; grid-template-columns: 116px minmax(0, 1fr) auto; gap: 16px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--lp-line); }
+.rd-line time { font-size: 15px; color: var(--lp-faint); }
+.rd-line b { font-size: 18px; font-weight: 600; }
+.rd-more { display: block; width: 100%; min-height: 54px; margin-top: 24px; border: 1px solid var(--lp-line-strong); border-radius: 14px; font-size: 17px; font-weight: 700; }
+.rd-more:hover { background: var(--lp-surface-2); }
+.rd-more em { margin-left: 6px; font-style: normal; font-weight: 500; font-size: 15px; color: var(--lp-faint); }
+
+/* 공지사항 */
+.rd-now { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 30px; }
+.rd-now-link { display: block; height: 100%; padding: 18px 20px; border: 1px solid var(--lp-line); border-radius: 14px; }
+.rd-now-link:hover { border-color: var(--lp-line-strong); background: var(--lp-surface-2); }
+.rd-now small { display: block; font-size: 15px; font-weight: 600; color: var(--lp-muted); }
+.rd-now b { font-size: 25px; font-weight: 800; letter-spacing: -0.02em; }
+.rd-now time { margin-left: 6px; font-size: 15px; color: var(--lp-faint); }
+.rd-kinds { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.rd-kinds button { flex: none; min-height: 46px; padding: 0 18px; border: 1px solid var(--lp-line-strong); border-radius: 23px; font-size: 16px; font-weight: 600; }
+.rd-kinds button:hover { background: var(--lp-surface-2); }
+.rd-kinds button[aria-pressed="true"] { background: var(--lp-text); border-color: var(--lp-text); color: var(--lp-surface); }
+.rd-kinds em { margin-left: 4px; font-style: normal; font-size: 15px; opacity: 0.7; }
+.rd-day { display: grid; grid-template-columns: 130px minmax(0, 1fr); padding: 20px 0; border-top: 1px solid var(--lp-line); }
+.rd-day h2 { padding-top: 13px; font-size: 18px; font-weight: 800; }
+.rd-day h2 small { display: block; font-size: 15px; font-weight: 500; color: var(--lp-faint); }
+.rd-day li + li { border-top: 1px solid var(--lp-surface-2); }
+.rd-note { display: grid; grid-template-columns: 172px minmax(0, 1fr) auto; gap: 18px; align-items: baseline; padding: 13px 0; }
+.rd-about { font-size: 15px; font-weight: 700; color: var(--lp-muted); }
+.rd-about i { display: block; font-style: normal; font-weight: 500; color: var(--lp-faint); }
+.rd-note-title b { font-size: 18px; font-weight: 600; line-height: 1.5; }
+.rd-must { margin-right: 8px; font-style: normal; font-size: 15px; font-weight: 800; color: var(--lp-danger); }
+.rd-files { font-size: 15px; font-weight: 700; color: var(--lp-accent); white-space: nowrap; }
+
+/* A post */
+.cm-read .cm-back { width: fit-content; gap: 6px; font-size: 16px; color: var(--lp-muted); }
+.cm-read .cm-back:hover { color: var(--lp-text); }
+.cm-read .cm-detail { gap: 20px; }
+.cm-read .cm-post { padding: 0; border: 0; border-radius: 0; box-shadow: none; gap: 0; }
+.cm-read .cm-post-title { font-size: 36px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.32; }
+.cm-read .cm-post-meta { margin-bottom: 12px; }
+.cm-read .cm-post-by, .rd-by { margin-top: 14px; font-size: 16px; color: var(--lp-faint); }
+.cm-read .cm-body { margin-top: 26px; padding: 28px 0 8px; font-size: 18px; line-height: 1.85; }
+.cm-read .cm-preview-excerpt, .cm-read .cm-body-wait { margin-top: 26px; }
+.cm-read .cm-rich-body > * + * { margin-top: 16px; }
+.cm-read .cm-rich-body h2 { margin-top: 50px; font-size: 25px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.4; }
+.cm-read .cm-rich-body h3 { margin-top: 30px; font-size: 20px; font-weight: 800; line-height: 1.45; }
+.cm-read .cm-rich-body > :first-child { margin-top: 0; }
+.cm-read .cm-rich-body > .cm-pic { margin-top: 26px; }
+.cm-read .cm-pic img { width: 100%; border: 1px solid var(--lp-line); border-radius: 14px; }
+.cm-read .cm-rich-body hr { margin: 34px 0 0; border-top: 1px solid var(--lp-line); }
+.cm-read .cm-rich-body hr + h2 { margin-top: 34px; }
+.cm-read .cm-sum + hr { display: none; }
+.cm-read .cm-pic.is-wait { aspect-ratio: 16 / 10; }
+.cm-read .cm-rich-body > .cm-pic + p { margin-top: 8px; font-size: 15px; line-height: 1.6; color: var(--lp-faint); }
+.cm-read .cm-rich-body :is(ul, ol) { padding-left: 0; list-style: none; }
+.cm-read .cm-rich-body li { position: relative; padding-left: 22px; line-height: 1.75; }
+.cm-read .cm-rich-body li + li { margin-top: 8px; }
+.cm-read .cm-rich-body ul > li::before { content: ''; position: absolute; left: 5px; top: 0.8em; width: 5px; height: 5px; border-radius: 50%; background: var(--lp-faint); }
+.cm-read .cm-rich-body ol { counter-reset: rd-step var(--from, 0); }
+.cm-read .cm-rich-body ol > li { counter-increment: rd-step; padding-left: 34px; }
+.cm-read .cm-rich-body ol > li::before { content: counter(rd-step); position: absolute; left: 0; top: 4px; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--lp-text); color: var(--lp-surface); font-size: 14px; font-weight: 700; line-height: 1; }
+.cm-read .cm-sum { padding: 22px 26px 24px; border-radius: 16px; background: var(--lp-brand-soft); }
+.cm-read .cm-rich-body > .cm-sum { margin-top: 28px; }
+.cm-read .cm-rich-body .cm-sum h2 { margin: 0 0 12px; font-size: 19px; }
+.cm-read .cm-post-actions { margin-top: 28px; }
+.cm-read .lp-box:not(.cm-post) { box-shadow: none; }
+
+.rd-next { margin-top: 36px; padding-top: 20px; border-top: 2px solid var(--lp-text); }
+.rd-next h2 { margin-bottom: 6px; font-size: 20px; font-weight: 800; }
+.rd-next-link { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 18px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--lp-line); font-size: 17px; }
+.rd-next-link b { font-weight: 600; }
+.rd-next-link.is-plain { align-items: baseline; }
+.rd-next-link time { font-size: 15px; color: var(--lp-faint); }
+.rd-next .rd-pic { border-radius: 10px; }
+
+@media (max-width: 720px) {
+    .rd-wide, .rd-column { width: calc(100% - 36px); }
+    .rd-column { padding-top: 10px; }
+    .cm-read .cm-htabs { gap: 22px; margin: 4px -18px 0; padding: 0 18px; }
+    .rd-head { padding: 22px 0 18px; }
+    .rd-head h1 { font-size: 27px; }
+    .rd-head p { font-size: 16px; }
+
+    .rd-lead { grid-template-columns: 1fr; gap: 16px; padding-bottom: 26px; }
+    .rd-lead h2 { margin-top: 6px; font-size: 23px; }
+    .rd-lead-sum { margin-top: 8px; font-size: 17px; -webkit-line-clamp: 2; }
+    .rd-grid { grid-template-columns: 1fr; gap: 0; padding: 0 0 34px; }
+    .rd-card { position: relative; min-height: 125px; padding: 18px 132px 18px 0; border-bottom: 1px solid var(--lp-line); }
+    .rd-card .rd-pic { position: absolute; top: 18px; right: 0; width: 116px; height: 88px; aspect-ratio: auto; border-radius: 10px; }
+    .rd-card h3 { margin: 0 0 4px; font-size: 17.5px; -webkit-line-clamp: 3; }
+    .rd-line { grid-template-columns: 1fr; gap: 2px; padding: 14px 0; }
+    .rd-line b { font-size: 17.5px; }
+
+    .rd-now { grid-template-columns: 1fr; gap: 0; margin-bottom: 20px; padding: 4px 16px; border: 1px solid var(--lp-line); border-radius: 14px; }
+    .rd-now li + li { border-top: 1px solid var(--lp-line); }
+    .rd-now-link { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; min-height: 48px; padding: 11px 0; border: 0; }
+    .rd-now b { font-size: 19px; }
+    .rd-kinds { flex-wrap: nowrap; margin: 0 -18px 14px; padding: 0 18px; overflow-x: auto; scrollbar-width: none; }
+    .rd-day { grid-template-columns: 1fr; padding: 16px 0 6px; }
+    .rd-day h2 { padding: 0 0 4px; }
+    .rd-day h2 small { display: inline; margin-left: 2px; }
+    .rd-note { grid-template-columns: 1fr; gap: 2px; }
+    .rd-about i { display: inline; margin-left: 6px; }
+    .rd-note-title b { font-size: 17.5px; }
+
+    .cm-read .cm-post-title { font-size: 27px; }
+    .cm-read .cm-body { margin-top: 20px; padding-top: 22px; }
+    .cm-read .cm-rich-body h2 { margin-top: 42px; font-size: 22px; }
+    .cm-read .cm-sum { padding: 18px 18px 20px; }
+}

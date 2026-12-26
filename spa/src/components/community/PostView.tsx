@@ -1,12 +1,9 @@
 import type { PostItem } from '../../lib/communityData';
-import { boardLabel, formatPostDate, type BoardConfig } from '../../lib/communityModel.mjs';
+import type { BoardConfig } from '../../lib/communityModel.mjs';
 import { PROMO_PLATFORMS, promoPlatformOf } from '../../lib/communityPlatform.mjs';
 import { reportAction } from '../../lib/communityReport.mjs';
-import { useAvatars } from '../../lib/useAvatars';
-import Avatar from './Avatar';
-import { GradeBadge, NoticeBadge, QnaChip, StatusBadge } from './Badges';
-import { PrivateChip } from './PrivatePost';
 import PlainBody from './PlainBody';
+import PostHead from './PostHead';
 import RichBody from './RichBody';
 import NoticeAttachments from '../NoticeAttachments';
 
@@ -32,25 +29,9 @@ type Props = {
 function PostView({ post, boards, busy = false, onLike, onReport, onEdit, onDelete, onVisit, onShare, shareNote = '', reportMode, now = Date.now() }: Props) {
     const promo = post.board === 'promo';
     const mode = reportMode ?? reportAction(post, {});
-    const photos = useAvatars([post.avatarKey]);
     return (
         <article className="lp-box cm-post">
-            <header className="cm-post-head">
-                <div className="cm-post-meta">
-                    {post.notice ? <NoticeBadge kind={post.noticeBadge} /> : null}
-                    <span className="cm-board-tag">{boardLabel(post.board, boards)}</span>
-                    {post.isPrivate ? <PrivateChip /> : null}
-                    {post.board === 'qna' ? <QnaChip post={post} /> : <StatusBadge board={post.board} status={post.status} />}
-                </div>
-                <h1 className="cm-post-title">{post.title}</h1>
-                <div className="cm-post-by">
-                    <Avatar name={post.nickname} src={photos[post.avatarKey]} size={36} />
-                    <GradeBadge grade={post.grade} isOperator={post.isOperator} />
-                    <b className="cm-nick">{post.nickname}</b>
-                    <time>{formatPostDate(post.createdAt, now)}</time>
-                    {post.notice ? null : <span>조회 {post.views}</span>}
-                </div>
-            </header>
+            <PostHead post={post} boards={boards} now={now} counted />
             {promo ? (
                 <div className="cm-promo">
                     <span className="cm-promo-plat">{PROMO_PLATFORMS.find((entry) => entry.key === promoPlatformOf(post))?.label}</span>

@@ -1,0 +1,16 @@
+export const ARCHIVE_ID: string;
+export const ARCHIVE_URL: string;
+export const LIST_STEP: number;
+export type ArchivePicture = { s: string; m: string; w: number; h: number };
+export type ArchiveEntry = { raw: Record<string, unknown> & { id: string; board: string; createdAt: string }; picture: ArchivePicture | null };
+export function isReadingBoard(id: string): boolean;
+export function readArchive(value: unknown): ArchiveEntry[];
+export function mergeRows<T extends { id: string; createdAt: string }>(input: { fresh: readonly T[] | null; known: readonly T[]; firstPage?: boolean; totalPages?: number }): T[];
+export function plainExcerpt(text: string): string;
+export function dayLabel(iso: string, now?: number): string;
+export function weekdayLabel(iso: string): string;
+export function isRecent(iso: string, now?: number): boolean;
+export function groupByDay<T extends { createdAt: string }>(rows: readonly T[], now?: number): Array<{ day: string; weekday: string; rows: T[] }>;
+export function describeNotice(title: string): { id: string; label: string; version: string; title: string };
+export function noticeKinds(rows: ReadonlyArray<{ title: string }>): Array<{ id: string; label: string; count: number }>;
+export function latestVersions<T extends { title: string }>(rows: readonly T[]): Array<{ id: string; label: string; version: string; row: T }>;

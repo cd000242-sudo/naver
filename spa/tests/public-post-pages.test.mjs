@@ -64,7 +64,7 @@ test('the page has its own title, description without the greeting, card picture
     const doc = { getElementById: () => ({ textContent: /id="public-post">(.*?)<\/script>/.exec(html)[1] }) };
     assert.equal(readEmbeddedPost('p_1', doc).title, NEWS.title);
     assert.equal(readEmbeddedPost('p_2', doc), null);
-    assert.deepEqual(embeddedPictures(readEmbeddedPost('p_1', doc)), { pic1: '/post-img/p_1-pic1.jpg' });
+    assert.deepEqual(embeddedPictures(readEmbeddedPost('p_1', doc)), { pic1: { src: '/post-img/p_1-pic1.jpg', width: 800, height: 450 } });
     assert.deepEqual(embeddedPictures({ pictures: { a: { src: 'https://evil.kr/a.jpg' } } }), {});
     assert.ok([...summary({ ...NEWS, format: '', body: '가'.repeat(400) })].length <= 150);
 });

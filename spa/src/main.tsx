@@ -1,7 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
-import App from './App';
+import App, { firstScreenReady } from './App';
 import AppErrorBoundary from './components/AppErrorBoundary';
 import { installChunkRecovery } from './lib/chunkRecovery.mjs';
 import './styles/global.css';
@@ -31,12 +31,16 @@ if (purgeLegacyClaudeState()) {
         .catch(() => { /* 다음 키 저장 때 다시 올라간다 */ });
 }
 
-ReactDOM.createRoot(document.getElementById('root')!).render(
-    <React.StrictMode>
-        <BrowserRouter>
-            <AppErrorBoundary>
-                <App />
-            </AppErrorBoundary>
-        </BrowserRouter>
-    </React.StrictMode>
-);
+function start() {
+    ReactDOM.createRoot(document.getElementById('root')!).render(
+        <React.StrictMode>
+            <BrowserRouter>
+                <AppErrorBoundary>
+                    <App />
+                </AppErrorBoundary>
+            </BrowserRouter>
+        </React.StrictMode>
+    );
+}
+// A page whose code cannot be fetched still starts: the route then asks again and shows its own error.
+firstScreenReady(window.location.pathname).then(start, start);
