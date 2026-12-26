@@ -7,9 +7,11 @@
 import type { StructuredContent } from '../../contentGenerator';
 import { applySectionEdits, buildArticleModel, renderVisibleArticle } from '../../quality/critique/sectionModel.js';
 import { findHeadingTitle } from '../headingLine.js';
+import { namesKeywordSubject } from '../keywordTitlePrefixPolicy.js';
 import { buildDeskPrompt, type DeskMode } from './deskPrompt.js';
 import { failureReason } from './passTime.js';
-import { applyDeskEdits, createGuardContext, parseDeskReply, readFindings, squash, type DeskEdit, type DeskOutcome } from './deskPatch.js';
+import { applyDeskEdits, createGuardContext, parseDeskReply, readFindings, rejectReason, squash, type DeskEdit, type DeskOutcome } from './deskPatch.js';
+import { describeDeskTitles, otherDeskTitles, parseDeskTitles, pickDeskTitle } from './deskTitles.js';
 
 /** "0" skips the step. */
 export const DESK_EDIT_ENV = 'BLN_DESK_EDIT';
@@ -30,6 +32,9 @@ export interface DeskEditInput {
   readonly request?: string;
   /** "2026년 12월 25일" */
   readonly today: string;
+  /** What the article is found by. With `searched` (the person ticked search exposure) a new title may not lose its subject. */
+  readonly keyword?: string;
+  readonly searched?: boolean;
   /** The title is the person's own choice and stays. */
   readonly titleLocked: boolean;
   readonly resolveCall: () => Promise<((prompt: string) => Promise<string>) | null>;
@@ -98,22 +103,34 @@ export async function runDeskEdit(input: DeskEditInput): Promise<DeskEditResult>
     if (!call) return keep('skipped', '고른 엔진으로 부를 수 없음');
 
     const article = renderVisibleArticle({ ...model, sections: model.sections.filter((s) => s.kind !== 'cta'), hashtags: [] });
-    const prompt = buildDeskPrompt({ mode: input.mode, article, material, today: input.today, titleLocked: input.titleLocked, memo, request });
+    const prompt = buildDeskPrompt({ mode: input.mode, article, material, today: input.today, titleLocked: input.titleLocked, memo, request, keyword: input.keyword, searched: input.searched });
     log('다 쓴 글을 자료와 맞춰 보는 중');
     const startedAt = Date.now();
     const reply = await withTimeout(Promise.resolve().then(() => call(prompt)), input.timeoutMs ?? DESK_EDIT_TIMEOUT_MS);
-    const edits = parseDeskReply(reply);
-    if (!edits) return keep('failed', '답을 읽을 수 없음');
+    const guard = createGuardContext(input.mode, material, article, memo);
+    const holds = (edit: DeskEdit): boolean => !rejectReason(edit, guard);
+    const retitles = input.mode === 'homefeed' && !input.titleLocked;
+    const keyword = String(input.keyword ?? '').trim();
+    const keepsSubject = Boolean(input.searched) && namesKeywordSubject(keyword, model.title);
+    const holdsTitle = (edit: DeskEdit): boolean => holds(edit) && (!keepsSubject || namesKeywordSubject(keyword, edit.replace));
+    const retitled = retitles ? pickDeskTitle(reply, model.title, holdsTitle) : null;
+    const others = retitles ? otherDeskTitles(reply, model.title, retitled?.replace ?? '', holdsTitle) : [];
+    const parsed = parseDeskReply(reply) ?? (parseDeskTitles(reply) ? [] : null);
+    if (!parsed) return keep('failed', '답을 읽을 수 없음');
+    // The picked title goes first so that the limit on changes can never cut it off, and it replaces any smaller mend of the old one.
+    const edits = retitled ? [retitled, ...parsed.filter((edit) => squash(edit.find.replace(/^#+\s*/, '')) !== squash(model.title))] : parsed;
 
-    const outcome = applyDeskEdits({ title: model.title, sections, titleLocked: input.titleLocked }, edits, createGuardContext(input.mode, material, article, memo));
+    const outcome = applyDeskEdits({ title: model.title, sections, titleLocked: input.titleLocked }, edits, guard);
     const after = sections.map((s) => outcome.sections[s.id] ?? s.text).join('\n');
     const ratio = squash(after).length / squash(before).length;
     if (ratio < MIN_RATIO || ratio > MAX_RATIO) return keep('failed', `글 길이가 ${Math.round(ratio * 100)}%로 바뀜`);
 
     const titlesById = new Map(model.sections.flatMap((s) => (typeof s.headingIndex === 'number'
       ? [[s.id, { index: s.headingIndex, raw: String(draft.headings?.[s.headingIndex]?.title ?? '').trim() }] as const] : [])));
-    const content = outcome.used.length === 0 ? draft : applyTitles(applySectionEdits(draft, model, outcome.sections), outcome, titlesById);
+    const mended = outcome.used.length === 0 ? draft : applyTitles(applySectionEdits(draft, model, outcome.sections), outcome, titlesById);
+    const content = others.length === 0 ? mended : { ...mended, titleAlternatives: [...new Set([...(mended.titleAlternatives ?? []), ...others])] };
     log(`완료 — ${outcome.used.length}곳 고침 · ${Math.round((Date.now() - startedAt) / 1000)}초`);
+    if (retitles && describeDeskTitles(reply)) log(`제목 후보 — ${describeDeskTitles(reply)}`);
     for (const finding of readFindings(reply)) log(`찾은 것 — ${oneLine(finding, 110)}`);
     for (const edit of outcome.used) log(`${edit.why}: "${oneLine(edit.find)}" → "${oneLine(edit.replace) || '(뺌)'}"`);
     if (outcome.skipped.length > 0) log(`쓰지 않은 고침 ${outcome.skipped.length}개: ${outcome.skipped.join(', ')}`);

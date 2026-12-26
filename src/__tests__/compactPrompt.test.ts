@@ -16,9 +16,9 @@ const shop = (extra = {}) => buildCompactPrompt({
 });
 
 describe('한 장짜리 지시문 — 크기와 모양', () => {
-  it('지시문은 한 장이다: 자료를 뺀 길이가 10,000자를 넘지 않는다', () => {
-    expect(home().length - material.length).toBeLessThan(10_000);
-    expect(shop().length).toBeLessThan(10_000);
+  it('지시문은 한 장이다: 자료를 뺀 길이가 11,500자를 넘지 않는다', () => {
+    expect(home().length - material.length).toBeLessThan(11_500);
+    expect(shop().length).toBeLessThan(11_500);
   });
 
   it('[원본 텍스트] 표지는 하나뿐이고, 앞부분은 글이 달라도 같다', () => {
@@ -120,7 +120,7 @@ describe('한 장짜리 지시문 — 심사에서 나온 흠 (2026-12-25)', () 
   });
 
   it('홈판: 내 생각 한 번, 날짜 섞기 금지, 뻔한 양자택일 질문을 막는다', () => {
-    for (const kept of ['내 생각을 두세 줄로', '그 말이 나온 날이 섞이지 않게', '둘 가운데 고르라는 질문은', '구 이름까지만']) expect(home()).toContain(kept);
+    for (const kept of ['의견 덩어리는 만들지 않는다', '그 말이 나온 날이 섞이지 않게', '이 글에서만 나올 수 있는 질문으로', '구 이름까지만']) expect(home()).toContain(kept);
   });
 });
 

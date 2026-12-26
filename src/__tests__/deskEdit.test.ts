@@ -154,7 +154,7 @@ describe('what the desk is told', () => {
     const home = buildDeskPrompt({ ...base, mode: 'homefeed' });
     const shop = buildDeskPrompt({ ...base, mode: 'affiliate', titleLocked: true });
     for (const text of ['자료 본문', '# 제목', '오늘은 2026년 12월 25일', '[사실 — 다른 모든 규칙보다 위]']) { expect(home).toContain(text); expect(shop).toContain(text); }
-    expect(home).toContain('이 글이 사람 글인 이유');
+    expect(home).toContain('이야기 한가운데서 터진 웃음과 혼잣말');
     expect(home).not.toContain('[법과 심의');
     expect(shop).toContain('[법과 심의');
     expect(shop).toContain('제목은 고치지 않는다');

@@ -52,7 +52,6 @@ describe('이번 글의 짜임', () => {
     for (const seed of ['가', '나', '다', '라', '마', '바', '사', '아']) expect(buildShapeBlock('affiliate', seed)).not.toMatch(/딱 맞는지|딱인/);
     expect(COMPACT_SHOPPING_RULES).not.toMatch(/솔직하게 (?:정리|말한)/);
     expect(COMPACT_SHOPPING_RULES).toContain('파는 글마다 나오는 말');
-    expect(COMPACT_HOMEFEED_RULES).toContain('예고하는 줄 없이');
     expect(COMPACT_FACT_RULES).toContain('어디서 읽었는지');
     expect(COMPACT_FACT_RULES).not.toContain('글 전체에 한 번이면 된다');
   });
@@ -80,14 +79,14 @@ describe('이번 글의 짜임', () => {
     expect(COMPACT_SHOPPING_RULES).toContain('계절 이야기로 소제목 하나를 따로 세우지 않는다');
   });
 
-  it('홈판 글을 질문으로만 끝내게 하지 않고, 글의 한마디를 먼저 정하게 한다', () => {
+  it('홈판 글을 질문으로만 끝내게 하지 않고, 의견을 한 덩어리로 끼우지 않게 한다', () => {
     expect(COMPACT_HOMEFEED_RULES).not.toContain('- 끝: 읽은 사람이 한마디로 답할 수 있는 질문 하나');
-    expect(COMPACT_HOMEFEED_RULES).toContain('이 글의 한마디를 정한다');
-    expect(COMPACT_HOMEFEED_RULES).toContain('날짜, 그 사람의 말, 내 한마디');
+    expect(COMPACT_HOMEFEED_RULES).toContain('의견 덩어리는 만들지 않는다');
+    expect(COMPACT_HOMEFEED_RULES).toContain('질문으로 맺는 것은 정말 묻고 싶을 때만');
   });
 
-  it('남은 소식을 뒤에 붙이지 않고, 끝을 절차 한 줄에서 끊지 않는다 (눈가림 심사 1226)', () => {
-    for (const rule of ['자료를 다 쓰려고 하지 않는다', '뒤로 갈수록 세진다', '"덤으로 하나 더"라며 붙이지 않는다', '절차나 일정 한 줄에서 뚝 끊지 않는다', '아직 안 정해졌다고 적은 것']) expect(COMPACT_HOMEFEED_RULES).toContain(rule);
+  it('남은 소식을 뒤에 붙이지 않고, 안 정해졌다는 말을 의무처럼 넣지 않는다 (눈가림 심사 1226)', () => {
+    for (const rule of ['안 쓰면 아쉬운 것까지 버려야', '뒤로 갈수록 세진다', '"덤으로 하나 더"라며 붙이지 않는다', '여운을 만들려고 한 줄 더 붙이지 않고', '의무처럼 붙이는 "아직 발표는 없습니다"는 뺀다']) expect(COMPACT_HOMEFEED_RULES).toContain(rule);
     for (const seed of ['가', '나', '다', '라', '마', '바']) expect(buildShapeBlock('homefeed', seed)).not.toContain('덤처럼');
   });
 

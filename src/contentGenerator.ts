@@ -74,6 +74,7 @@ import { HARMONY_NO_PACKET_LOG, createHarmonyRepairGate, harmonyPreservesTitlePr
 import { shouldRestoreKeptDraft } from './content/regenerationRestorePolicy.js';
 import type { AgentHarmonyContext } from './agentCli/agentHarmonyEnvelope.js';
 import { buildCompactPromptFromSource, deskContextFromSource, resolveCompactMode } from './content/compactPrompt/compactSelect.js';
+import { takeAngleNotes } from './content/compactPrompt/compactAngleRules.js';
 import { finishDraftOnce } from './content/compactPrompt/compactUnfinished.js';
 import { passTimeoutMs } from './content/deskEdit/passTime.js';
 import { withoutSupplement } from './crawler/textResearch/supplementMark.js';
@@ -6793,7 +6794,7 @@ async function generateStructuredContentInternal(
   // [2026-12-25 owner] One-page instruction for homefeed / shopping articles (compactPrompt/compactSelect). It picks its own
   //   facts from the material, so the separate blueprint call is skipped as well.
   const compactMode = resolveCompactMode({
-    harmony: resolveAgentHarmonyRequest({ flag: source.agentHarmony, provider: String(provider), isV3Prompt, mode: blueprintMode }),
+    harmony: resolveAgentHarmonyRequest({ flag: source.agentHarmony, provider: String(provider), isV3Prompt, mode: blueprintMode, compact: true }),
     provider: String(provider),
     mode: blueprintMode,
     source,
@@ -7037,7 +7038,7 @@ async function generateStructuredContentInternal(
       // ✅ 모드별 프롬프트 및 온도 설정 가져오기
       const mode = (source.contentMode || 'seo') as PromptMode;
       // [2026-11-04 Release C1] Observe-mode harmony session: flag + Claude API/Claude Code/Codex + a text mode (photo returns earlier) + legacy prompt only.
-      const agentHarmonyRequest = resolveAgentHarmonyRequest({ flag: source.agentHarmony, provider: String(provider), isV3Prompt, mode });
+      const agentHarmonyRequest = resolveAgentHarmonyRequest({ flag: source.agentHarmony, provider: String(provider), isV3Prompt, mode, compact: Boolean(compactMode) });
       // [2026-11-04 Release C2] Under a live harmony session the outer LLM repairs below are warn-only (one log line each);
       //   fact-type regeneration and the JSON completeness retry never ask this gate. Flag OFF: always false, no extra work.
       //   "Live" = requested AND this attempt's response carried a packet that extracted (an agent that ignored the envelope,
@@ -7368,6 +7369,10 @@ async function generateStructuredContentInternal(
             signal,
           )
           : safeParseJson<StructuredContent>(raw);
+        // [2026-12-26] Which angles the writer weighed, and which were already taken: shown in the log, never published.
+        const angled = takeAngleNotes(parsed);
+        parsed = angled.article;
+        for (const note of angled.notes) console.log(`[각도 찾기] ${note}`);
         console.log(`[ContentGenerator] 시도 ${attempt + 1}/${MAX_ATTEMPTS + 1}: JSON 파싱 성공`);
         // [2026-11-04 Release C1] Harmony session: strip harmonyPacket/complementReport from the article FIRST (they must never
         //   reach bodyPlain or the publish payload), then verify against the real material, attach `_agentHarmony`, log, write
@@ -9749,7 +9754,8 @@ async function generateStructuredContentWithRun(
     // [2026-11-16 사장님 요청] Claude Code와 별도 검수에 동의한 Claude API 글을 점검한다.
     //   실패·시간 초과·안전 검사 탈락이면 점검 전 글 그대로 발행까지 간다. BLN_SEO_SKILL_REVIEW=0 이면 건너뛴다.
     // [2026-12-25 owner] Articles from the one-page instruction go past the desk once: same engine, material next to the draft.
-    //   The Claude API route bills per call, so there it follows the same consent as the review below.
+    //   The Claude API route bills per call, so there it follows the same consent as the review below. On the other paid APIs it takes
+    //   the place of the blueprint call the one-page instruction does without: one quality call either way.
     const deskMode = (run.meta.extra as { compactPrompt?: 'homefeed' | 'affiliate' } | undefined)?.compactPrompt;
     let reviewed = looped.content;
     // [2026-12-26] Both passes keep the draft on any error, so a stop by the person has to be read from the signal itself.
@@ -9765,6 +9771,8 @@ async function generateStructuredContentWithRun(
         mode: deskMode,
         ...deskContextFromSource(source, deskMode, formatPrice(source.productPrice) ?? formatPrice(source.productInfo?.price) ?? undefined),
         today: `${now.getFullYear()}년 ${now.getMonth() + 1}월 ${now.getDate()}일`,
+        keyword: getPrimaryKeywordFromSource(source) || '',
+        searched: deskMode === 'homefeed' && source.homefeedSeo === true,
         titleLocked: Boolean(resolveKeywordAsTitleValue(source) || normalizeManualTitleOverride((source as any).manualTitleOverride)),
         timeoutMs: deskTimeoutMs,
         resolveCall: async () => {

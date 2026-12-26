@@ -7,9 +7,10 @@
 import { findOwnUseClaims } from '../affiliatePickerVoice.js';
 import { countedKeys, numberProblem, numbersOf } from './deskNumbers.js';
 import { MAX_DESK_EDITS, MAX_RELAYS, type DeskMode } from './deskPrompt.js';
+import { findMachineTells } from './deskTells.js';
 
-export type DeskReason = '사실' | '알맹이' | '말맛' | '처음끝' | '소제목' | '제목';
-const REASONS: readonly string[] = ['사실', '알맹이', '말맛', '처음끝', '소제목', '제목'];
+export type DeskReason = '사실' | '알맹이' | '군더더기' | '말맛' | '처음끝' | '소제목' | '제목';
+const REASONS: readonly string[] = ['사실', '알맹이', '군더더기', '말맛', '처음끝', '소제목', '제목'];
 
 export interface DeskEdit {
   readonly why: DeskReason;
@@ -73,6 +74,8 @@ export interface DeskGuardContext {
   readonly ownExperience: boolean;
   /** Lines of the article that already read a buyer's words out, counted again after every change. */
   readonly relays: number;
+  /** squash()ed lines the app itself pointed out as machine habits (deskTells.ts): these may simply go. */
+  readonly removable: readonly string[];
 }
 
 /** Changes that carry the words of the material they came from. */
@@ -80,7 +83,15 @@ const isFact = (edit: DeskEdit): boolean => edit.why === '사실' || edit.why ==
 
 export function createGuardContext(mode: DeskMode, material: string, article: string, memo = ''): DeskGuardContext {
   const all = memo ? `${material}\n${memo}` : material;
-  return { mode, material: squash(all), materialNumbers: new Set(numbersOf(all)), known: new Set([...countedKeys(all), ...countedKeys(article)]), confirmed: new Set(), article, ownExperience: Boolean(memo), relays: countOf(article, RELAY) };
+  return { mode, material: squash(all), materialNumbers: new Set(numbersOf(all)), known: new Set([...countedKeys(all), ...countedKeys(article)]), confirmed: new Set(), article, ownExperience: Boolean(memo), relays: countOf(article, RELAY), removable: findMachineTells(article, mode).removable.map(squash) };
+}
+
+/** Pointed out by the app, or already said elsewhere in the article (the desk quotes the earlier line as its proof). */
+function isFiller(edit: DeskEdit, ctx: DeskGuardContext): boolean {
+  const gone = squash(edit.find);
+  if (ctx.removable.some((line) => line.includes(gone) || (gone.includes(line) && gone.length <= line.length * 1.5 && !/[\d"“”]/u.test(gone.replace(line, ''))))) return true;
+  const earlier = squash(edit.proof);
+  return earlier.length >= 6 && !gone.includes(earlier) && squash(ctx.article).includes(earlier) && numbersOf(edit.find).every((n) => countOf(ctx.article, new RegExp(escapeRe(n), 'g')) > 1);
 }
 
 /** Returns why this change may not be used, or '' when it may. */
@@ -90,8 +101,9 @@ export function rejectReason(edit: DeskEdit, ctx: DeskGuardContext): string {
   if (replace === find) return '바뀐 것 없음';
   if (PROTECTED.test(find)) return '광고 고지나 주소 줄';
   if (ctx.mode === 'affiliate' && countOf(replace, CAUTION) < countOf(find, CAUTION)) return '조심할 말을 뺌';
-  // Taking lines out is for wrong facts and a repeated ending. As "taste" it only ever removed the writer's own reactions.
-  if (!replace) return edit.why === '사실' || edit.why === '처음끝' ? '' : '빼기만 함';
+  // Taking lines out is for wrong facts, a repeated ending and lines the app or the article itself proves are filler.
+  //   As "taste" it only ever removed the writer's own reactions.
+  if (!replace) return edit.why === '사실' || edit.why === '처음끝' || (edit.why === '군더더기' && isFiller(edit, ctx)) ? '' : '빼기만 함';
   if (/https?:\/\/|<<<|>>>|@@/.test(replace)) return '본문에 쓸 수 없는 글자';
   if (squash(replace).length > squash(find).length * 2 + 60) return '너무 길어짐';
   const had = new Set(numbersOf(ctx.article));

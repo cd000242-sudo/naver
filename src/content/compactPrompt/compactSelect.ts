@@ -1,9 +1,10 @@
 /**
  * When the one-page instruction is used, and how the generator's source becomes its input (2026-12-25).
  *
- * Used for homefeed and shopping reviews written by Claude Code, Codex or the Claude API — the engines that already run as a
- * harmony session, because the packet they return is what keeps the outer rewriting passes from undoing the voice.
- * Everything else (OpenAI / Gemini API, other modes, expert shopping analysis, top-post upgrade) keeps the long instruction.
+ * Used for homefeed and shopping reviews written by Claude Code, the Claude API or the Gemini subscription as a harmony session,
+ * because the packet they return is what keeps the outer rewriting passes from undoing the voice.
+ * Everything else (Codex, the OpenAI / Gemini / Perplexity APIs, other modes, expert shopping analysis, top-post upgrade) keeps the
+ * long instruction.
  * A mode and an engine are switched over only after a side-by-side run showed the new way is not behind the long instruction
  * (COMPACT_DEFAULTS, MEASURED_PROVIDERS). Codex is still on the long one: its limit was used up when the runs were made.
  * config.compactPromptMode true / false overrides both; env COMPACT_PROMPT=1 / 0 wins over everything.
@@ -43,8 +44,11 @@ const MIN_MATERIAL_CHARS = 200;
 
 export const COMPACT_DEFAULTS: Readonly<Record<CompactMode, boolean>> = { homefeed: true, affiliate: true };
 
-/** Engines whose articles were judged side by side with names hidden (2026-12-25, 13 topics). Add Codex after its own run. */
-const MEASURED_PROVIDERS: ReadonlySet<string> = new Set(['agent-claude', 'claude']);
+/**
+ * Engines whose articles were judged side by side with names hidden: Claude on 13 topics (2026-12-25), the Gemini subscription on three
+ * (2026-12-26, its quota ended there). Add Codex after its own run.
+ */
+const MEASURED_PROVIDERS: ReadonlySet<string> = new Set(['agent-claude', 'claude', 'agent-gemini']);
 
 export function compactPromptEnabled(mode: CompactMode, provider: string, config: { readonly compactPromptMode?: unknown } | null | undefined, env: NodeJS.ProcessEnv = process.env): boolean {
   const value = String(env.COMPACT_PROMPT ?? '').trim().toLowerCase();

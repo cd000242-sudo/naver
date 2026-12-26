@@ -4,6 +4,7 @@
  * hands the desk the exact lines. Pure functions, no I/O. A hint is a suggestion: the desk still decides, deskPatch.ts still checks.
  */
 import type { DeskMode } from './deskPrompt.js';
+import { findMachineTells } from './deskTells.js';
 
 /** Ending → how many of it a whole article can carry before it is heard as a tic. */
 const ENDING_LIMITS: ReadonlyArray<readonly [name: string, ending: RegExp, limit: number]> = [
@@ -32,7 +33,7 @@ const ONE_PERSON: Readonly<Record<DeskMode, string>> = {
 };
 const NAME_LIMIT = 5;
 const MAX_LISTED = 6;
-const MAX_HINTS = 6;
+const MAX_HINTS = 9;
 
 const bare = (line: string): string => line.replace(/[\s.!?~…ㅋㅎㅠㅜ"”'’)]+$/u, '');
 const listed = (lines: readonly string[]): string => lines.slice(0, MAX_LISTED).map((line) => `"${line.slice(0, 40)}"`).join(', ');
@@ -68,5 +69,5 @@ export function findDeskHints(article: string, mode: DeskMode): string[] {
   });
   const name = repeatedName(lines);
   const repeated = name ? [`"${name[0]}"이 ${name[1]}번 나온다. 처음과 꼭 필요한 곳만 남기고 "이 색", "그 말"처럼 바꿔 부른다`] : [];
-  return [...relay, ...tics, ...endings, ...repeated].slice(0, MAX_HINTS);
+  return [...findMachineTells(article, mode).hints, ...relay, ...tics, ...endings, ...repeated].slice(0, MAX_HINTS);
 }

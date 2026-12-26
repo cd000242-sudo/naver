@@ -891,7 +891,8 @@ export async function generateContentFromUrl(
     // ✅ [2026-03-15 FIX] coreKeyword가 URL이면 빈 문자열로 처리
     const _rawCoreKeyword = (keywords || '').split(',').map((k) => k.trim()).filter(Boolean)[0] || '';
     const coreKeyword = /^https?:\/\//i.test(_rawCoreKeyword) ? '' : _rawCoreKeyword;
-    if (!manualTitleOverride && coreKeyword && !isShoppingConnectModeActive()) {
+    // [2026-12-26] A homefeed title keeps its own opening: the generator already made sure it names the subject (contentKeywordPrefix.ts).
+    if (!manualTitleOverride && coreKeyword && !isShoppingConnectModeActive() && contentMode !== 'homefeed') {
       const currentTitle = String(structuredContent.selectedTitle || structuredContent.title || '');
       // ✅ [2026-03-10 FIX] currentTitle이 URL이면 키워드 접두사 적용 건너뛰
       if (/^https?:\/\//i.test(currentTitle.trim())) {

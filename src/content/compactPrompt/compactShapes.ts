@@ -9,11 +9,29 @@
  */
 import type { CompactMode } from './compactOutput.js';
 
-interface ShapeDeck { readonly shapes: readonly string[]; readonly openings: readonly string[]; readonly endings: readonly string[]; readonly picks?: readonly string[]; readonly prices?: readonly string[] }
+interface ShapeDeck {
+  readonly shapes: readonly string[]; readonly openings: readonly string[]; readonly endings: readonly string[];
+  /** How the length is shared out, and how much of the writer shows. One card each: read side by side, eight posts had the same beat. */
+  readonly flows: readonly string[]; readonly voices: readonly string[];
+  /** How this one laughs, and how its section names sound. Judged side by side (2026-12-26), "four ㅋ, then two", one tidy "저는 ~ 편이에요" and
+   *  bare-noun section names were what tied eight good articles on eight subjects to one hand. */
+  readonly laughs?: readonly string[]; readonly heads?: readonly string[];
+  /** Where the lines break. All eight of ours broke at 15-19 letters; ranked posts range from 15 to a whole sentence per line. */
+  readonly lines: readonly string[];
+  /** One person, one way of ending a sentence (deskHabits.ts has the counts). A different person for every article. */
+  readonly tails: readonly string[];
+  readonly picks?: readonly string[]; readonly prices?: readonly string[];
+}
+
+const LINES: readonly string[] = [
+  '스무 자 안팎이면 숨 쉬는 곳에서 줄을 바꾼다', '한 줄에 한 문장. 마흔 자까지는 끊지 않고 그대로 둔다', '보통은 한 문장을 한 줄에 그대로 두고, 꽂힌 대목에서만 짧게 뚝뚝 끊는다',
+  '스무 자 안팎으로 끊되, 이어지는 이야기는 여덟아홉 줄도 비우지 않고 붙여 간다',
+];
 
 const HOMEFEED: ShapeDeck = {
+  lines: LINES,
   shapes: [
-    '뒤집기: 다들 짐작하는 이야기를 먼저 꺼내고 사실 하나로 뒤집은 뒤, 어쩌다 그렇게 됐는지로 간다',
+    '결과부터: 어떻게 됐는지를 먼저 다 말해 버리고, 어쩌다 그렇게 됐는지로 간다',
     '거꾸로 되짚기: 지금 벌어진 일에서 출발해 앞서 있던 일을 하나씩 거슬러 올라간다',
     '한 장면에 오래: 제일 센 장면 하나를 두 소제목에 걸쳐 눈에 보이게 풀고, 나머지는 짧게 몬다',
     '사람마다 다르게: 소제목마다 다른 사람의 말이나 처지로 간다(서로 다른 말을 한 자료일 때)',
@@ -22,15 +40,41 @@ const HOMEFEED: ShapeDeck = {
     '숫자 하나 따라가기: 제일 놀라운 숫자가 어디서 나왔고 무엇을 뜻하는지로 끌고 간다',
   ],
   openings: [
-    '그 사람의 말 한마디', '눈에 보이는 장면 하나', '놀라운 숫자 하나', '사람들이 반대로 알고 있던 것', '내 놀람 한 줄', '날짜와 자리를 못 박는 한 줄',
+    '그 사람의 말 한마디', '눈에 보이는 장면 하나', '놀라운 숫자 하나', '그 사람이 누구인지 한 줄(하는 일, 나이, 요즘 하던 것)', '툭 던지는 혼잣말 한 줄', '날짜와 자리를 못 박는 한 줄',
   ],
   endings: [
-    '이 글에서만 나올 수 있는 질문 하나', '그 사람의 말 한마디에서 뚝', '앞으로 남은 날짜 하나와 그날 무엇이 갈리는지', '글의 한마디를 짧게 한 번 더, 다른 말로',
-    '첫 장면으로 돌아가 달라진 것 하나', '읽는 사람이 오늘 해 둘 일 하나(돈, 제도, 신청 이야기일 때)',
+    '이 글에서만 나올 수 있는 질문 하나', '그 사람의 말 한마디에서 뚝', '앞으로 남은 날 하나(읽은 사람이 정말 기다릴 일일 때만)', '마지막 사실 하나를 말하고 그대로 끝',
+    '하던 이야기가 끝난 자리에서 그냥 끝(따로 맺지 않는다)', '내 마음 한 줄로 끝(부럽다, 축하한다, 좀 아쉽다처럼 짧게. 교훈은 아니다)', '지나가는 딴소리 한 줄로 싱겁게 끝', '읽는 사람이 오늘 해 둘 일 하나(돈, 제도, 신청 이야기일 때)',
+  ],
+  flows: [
+    '한 대목이 글의 절반을 차지하고 나머지는 짧다', '앞의 두 대목은 짧게 몰고 마지막 대목에서 제일 오래 머문다', '소제목 세 개로 짧고 빠르게 끝낸다', '첫 대목에서 제일 오래 머물고 뒤로 갈수록 빨라진다',
+    '길고 짧은 대목이 번갈아 나온다',
+  ],
+  voices: [
+    '글쓴이는 거의 안 보인다. 내 말은 글 전체에 두세 줄뿐이고, 어느 장면을 오래 보여 주느냐로만 마음이 드러난다',
+    '웃기거나 어이없는 대목 하나에서 서너 줄 내리 떠들고, 다른 데서는 조용하다',
+    '첫머리부터 한쪽으로 기울어 있다. 편을 든다고 따로 말하지 않고, 고르는 낱말과 장면에서 처음부터 끝까지 드러난다',
+    '제 말에 괄호로 토를 단다(글 전체에 한두 번). 다른 데서는 이야기만 한다',
+    '짧은 혼잣말이 두어 번 끼어든다. 자신 없는 짐작도 그대로 흘리고 결론은 내지 않는다',
+    '한 대목에서 까닭도 없이 한마디로 잘라 말하고 바로 다음 이야기로 간다',
+  ],
+  laughs: [
+    'ㅋㅋㅋ 를 쓴다. 한두 번이면 된다', 'ㅎㅎ 를 쓰는 사람이다. ㅋㅋ 는 안 쓴다', '제일 어이없는 한 군데서 ㅋㅋㅋㅋㅋㅋ 터지고, 다른 데서는 안 웃는다',
+    'ㅋㅋ 를 문장 가운데나 끝에 가볍게 붙인다', 'ㅠㅠ, ㅎㄷㄷ, ;; 가 ㅋㅋ 보다 많다', 'ㅋ큐ㅠ, ㅋㅋㅋ, ㅎ 처럼 그때그때 손 가는 대로다',
+    '웃음 표시를 안 쓴다. 웃긴 말은 그대로 들려주기만 한다', '글 끝까지 덤덤하다가 딱 한 줄에서만 ㅋㅋ',
+  ],
+  tails: [
+    '~습니다 로 말하는 사람. 놀란 데서만 ~네요 가 나온다', '~어요, ~해요 로 말하는 사람. ~습니다 는 거의 안 쓴다', '~어요 로 말하고 혼잣말만 반말로 툭 나온다', '~습니다 로 말하는데 ~죠 가 서너 번 섞인다',
+    '~어요 로 말하고 놀란 데서만 ~더라고요, ~네요 가 두세 번 나온다', '~습니다 로 말하고 바로 이어질 말이 있을 때만 ~는데요 로 끊는다(서너 번)', '~습니다 로 가다가 꽂힌 대목에서만 말이 짧아진다(~했음, ~인 듯, ~인데..)',
+  ],
+  heads: [
+    '그 사람이 한 말을 그대로 딴 것이 많다', '무슨 이야기인지 바로 아는 짧은 문장', '이름과 무슨 일인지를 그대로 적는다(찾는 사람이 칠 만한 말)',
+    '읽는 사람이 속으로 물을 말 한두 개를 섞는다', '저마다 꼴이 다르다. 긴 것도 있고 한 낱말도 있다',
   ],
 };
 
 const SHOPPING: ShapeDeck = {
+  lines: LINES,
   shapes: [
     '걱정 먼저: 사려다 멈추는 제일 큰 이유를 첫 소제목에서 바로 풀고, 그다음에 좋은 점으로 간다',
     '고르기 먼저: 뭘 골라야 할지부터 딱 정해 주고, 그 까닭을 하나씩 댄다(색, 크기, 종류가 많을 때)',
@@ -44,7 +88,17 @@ const SHOPPING: ShapeDeck = {
   ],
   endings: [
     '이 물건이 제일 반가울 사람을 한 줄로 그리고 뚝', '이 물건이 있는 하루의 한 장면', '제일 망설이던 것에 대한 마지막 대답', '고를 것 하나만 다시 짚고 바로',
-    '도입의 그 순간이 어떻게 달라지는지', '받으면 제일 먼저 해 볼 것 하나',
+    '하던 이야기가 끝난 자리에서 그냥 끝(따로 맺지 않는다)', '받으면 제일 먼저 해 볼 것 하나',
+  ],
+  flows: [
+    '한 대목이 글의 절반을 차지하고 나머지는 짧다', '앞은 짧게 몰고 망설이는 이유를 푸는 대목에서 제일 오래 머문다', '소제목 세 개로 짧고 빠르게 끝낸다', '사연 한 토막에서 제일 오래 머문다',
+    '길고 짧은 대목이 번갈아 나온다',
+  ],
+  voices: [
+    '고르는 사람의 깐깐함이 한 대목에 몰려 있다', '물건 이야기만 담백하게 하고 내 말은 두세 줄뿐이다', '짧은 혼잣말이 두어 번 끼어든다', '하나를 대놓고 편든다. 다른 옵션을 왜 걸렀는지까지 말한다',
+  ],
+  tails: [
+    '~어요, ~해요 로 말하는 사람', '~습니다 로 말하고 권할 때만 ~요 가 나온다', '~어요 로 말하는데 ~죠, ~잖아요 가 서너 번 섞인다', '~습니다 로 말하고 반가운 데서만 ~네요 가 두세 번 나온다', '~어요 로 말하고 혼잣말만 반말로 툭 나온다',
   ],
   // None of these may read as "I bought it".
   picks: ['골라 드리면', '하나만 고르라면', '고민되면 이쪽', '저라면 이걸 권해요', '딱 하나만 담는다면', '망설이는 분은 이걸로'],
@@ -78,8 +132,10 @@ export function buildShapeBlock(mode: CompactMode, seed: string, priceInTable = 
   const calm = mode === 'affiliate' ? '' : ' 사고, 사건, 죽음 이야기면 이 짜임 대신 위의 차분한 순서를 따른다.';
   const price = priceInTable ? PRICE_IN_TABLE : deck.prices && `값을 말하는 결: ${deal(deck.prices, `${seed}|c`)[0]}`;
   return `[이번 글의 짜임 — 재료에 제일 잘 맞는 것으로 하나씩 고른다]
-셋 다 안 맞으면 네가 짠다. 고른 이름은 글에 쓰지 않는다.${calm}
+셋 다 안 맞으면 네가 짠다. 고른 이름은 글에 쓰지 않는다. 길이 나누기부터 아래는 적힌 대로 한다.${calm}
 ${numbered(deal(deck.shapes, `${seed}|s`))}
 여는 법: ${deal(deck.openings, `${seed}|o`).join(' / ')}
-맺는 법: ${deal(deck.endings, `${seed}|e`).join(' / ')}${deck.picks ? `\n골라 주는 말: ${deal(deck.picks, `${seed}|p`).join(' / ')}` : ''}${price ? `\n${price}` : ''}`;
+맺는 법: ${deal(deck.endings, `${seed}|e`).join(' / ')}
+길이 나누기: ${deal(deck.flows, `${seed}|f`)[0]}
+글쓴이가 보이는 만큼: ${deal(deck.voices, `${seed}|v`)[0]}${deck.laughs ? `\n웃는 법: ${deal(deck.laughs, `${seed}|l`)[0]}` : ''}${deck.heads ? `\n소제목 결: ${deal(deck.heads, `${seed}|h`)[0]}` : ''}\n줄 모양: ${deal(deck.lines, `${seed}|n`)[0]}\n말끝: ${deal(deck.tails, `${seed}|t`)[0]}${deck.picks ? `\n골라 주는 말: ${deal(deck.picks, `${seed}|p`).join(' / ')}` : ''}${price ? `\n${price}` : ''}`;
 }

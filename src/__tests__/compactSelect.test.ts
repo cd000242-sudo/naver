@@ -28,6 +28,8 @@ describe('resolveCompactMode', () => {
   it('switches over only the engines it was measured on, unless the person or the environment turns it on', () => {
     expect(pick({ env: {} })).toBe('homefeed');
     expect(pick({ env: {}, provider: 'claude' })).toBe('homefeed');
+    expect(pick({ env: {}, provider: 'agent-gemini' })).toBe('homefeed');
+    expect(pick({ env: {}, provider: 'gemini' })).toBeNull();
     expect(pick({ env: {}, provider: 'agent-codex' })).toBeNull();
     expect(pick({ env: {}, provider: 'agent-codex', config: { compactPromptMode: true } })).toBe('homefeed');
     expect(pick({ provider: 'agent-codex' })).toBe('homefeed');

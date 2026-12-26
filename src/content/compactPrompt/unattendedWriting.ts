@@ -15,6 +15,6 @@ export function writesLikeTheButton(
   env: NodeJS.ProcessEnv = process.env,
 ): boolean {
   const mode = String(source.contentMode || '');
-  const harmony = resolveAgentHarmonyRequest({ flag: resolveAgentHarmonyFlag(config, env), provider, isV3Prompt: false, mode });
+  const harmony = resolveAgentHarmonyRequest({ flag: resolveAgentHarmonyFlag(config, env), provider, isV3Prompt: false, mode, compact: true });
   return resolveCompactMode({ harmony, provider, mode, source, config, env }) !== null;
 }

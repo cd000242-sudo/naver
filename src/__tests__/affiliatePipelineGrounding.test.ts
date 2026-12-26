@@ -77,6 +77,8 @@ describe('affiliate pipeline grounding', () => {
     const multi = read('renderer/modules/multiAccountManager.ts');
 
     expect(single).toContain('if (!hasEvidenceBoundTitle && productName');
+    // A homefeed title keeps its own opening too: gluing the keyword on undid the title picked after writing (2026-12-26).
+    expect(single).toContain("!isShoppingConnectModeActive() && contentMode !== 'homefeed'");
     expect(single).toContain('coreKeyword && !isShoppingConnectModeActive()');
     expect(publishing).toContain('if (!hasEvidenceBoundTitle && productName');
     expect(multi).toContain('if (!hasEvidenceBoundTitle && productName');

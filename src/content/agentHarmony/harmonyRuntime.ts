@@ -35,10 +35,14 @@ export function agentHarmonyApplies(mode: unknown, provider: unknown): boolean {
   return isHarmonyMode(mode) && (provider === 'claude' || provider === 'agent-claude' || provider === 'agent-codex');
 }
 
-/** The harmony session needs the flag, a supported writing engine, a text mode (photo excluded) and the legacy (non-V3) prompt path. */
-export function resolveAgentHarmonyRequest(args: { flag: unknown; provider: string; isV3Prompt: boolean; mode: string }): AgentHarmonyContext | undefined {
+/**
+ * The harmony session needs the flag, a supported writing engine, a text mode (photo excluded) and the legacy (non-V3) prompt path.
+ * `compact` (2026-12-26): the one-page instruction carries the packet contract itself, so any engine can hold a session with it - the
+ * engine list above is only about the envelope that is wrapped around the long instruction.
+ */
+export function resolveAgentHarmonyRequest(args: { flag: unknown; provider: string; isV3Prompt: boolean; mode: string; compact?: boolean }): AgentHarmonyContext | undefined {
   if (args.flag !== true || args.isV3Prompt || !isHarmonyMode(args.mode)) return undefined;
-  return agentHarmonyApplies(args.mode, args.provider) ? { mode: args.mode } : undefined;
+  return args.compact === true || agentHarmonyApplies(args.mode, args.provider) ? { mode: args.mode } : undefined;
 }
 
 /** Non-enumerable: survives in-process hand-offs, but JSON.stringify / structured clone (IPC) / spreads never carry it. */

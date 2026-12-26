@@ -43,11 +43,11 @@ describe('one-page instruction, end to end (mocked agent CLI)', () => {
     generateWithAgentMock.mockReset().mockResolvedValue({ text: JSON.stringify(ARTICLE), durationMs: 5 });
   });
 
-  async function write(contentMode: string, config: object = {}) {
+  async function write(contentMode: string, config: object = {}, engine = 'agent-claude') {
     loadConfigMock.mockResolvedValue(config);
     const content = await generateStructuredContent(
-      { sourceType: 'custom_text', rawText: RAW, contentMode, generator: 'agent-claude', agentHarmony: true } as ContentSource,
-      { provider: 'agent-claude' } as never,
+      { sourceType: 'custom_text', rawText: RAW, contentMode, generator: engine, agentHarmony: true } as ContentSource,
+      { provider: engine } as never,
     );
     return { content, prompts: generateWithAgentMock.mock.calls.map((call) => String(call[0]?.prompt ?? '')) };
   }
@@ -64,6 +64,14 @@ describe('one-page instruction, end to end (mocked agent CLI)', () => {
     const { content } = await write('homefeed');
     expect(content.headings?.[0]?.content).toBe(SPOKEN);
     expect(content.introduction).toContain('김모씨가\n서울의');
+  });
+
+  // [2026-12-26] The person's wish: no machine tells whatever engine writes. The Gemini subscription takes the same road.
+  it('gives the Gemini subscription the same page, on Gemini itself', async () => {
+    const { prompts, content } = await write('homefeed', {}, 'agent-gemini');
+    expect(prompts[0]).toContain('[사실 — 다른 모든 규칙보다 위]');
+    expect(content.headings?.[0]?.content).toBe(SPOKEN);
+    expect(generateWithAgentMock.mock.calls.every((call) => call[0]?.provider === 'gemini')).toBe(true);
   });
 
   it('goes back to the long instruction when the setting says so', async () => {

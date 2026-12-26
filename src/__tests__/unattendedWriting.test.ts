@@ -11,6 +11,7 @@ describe('writesLikeTheButton', () => {
     expect(writesLikeTheButton(source('homefeed'), 'agent-claude', {}, {})).toBe(true);
     expect(writesLikeTheButton(source('affiliate'), 'claude', {}, {})).toBe(true);
     expect(writesLikeTheButton(source('seo'), 'agent-claude', {}, {})).toBe(false);
+    expect(writesLikeTheButton(source('homefeed'), 'agent-gemini', {}, {})).toBe(true);
     expect(writesLikeTheButton(source('homefeed'), 'agent-codex', {}, {})).toBe(false);
     expect(writesLikeTheButton(source('homefeed'), 'gemini', {}, {})).toBe(false);
   });

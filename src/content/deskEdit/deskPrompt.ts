@@ -9,11 +9,12 @@
 import { COMPACT_FACT_RULES, COMPACT_SHOPPING_LAW_RULES } from '../compactPrompt/compactFactRules.js';
 import { COMPACT_MEMO_RULE } from '../compactPrompt/compactVoiceRules.js';
 import { findDeskHints } from './deskHints.js';
+import { DESK_TITLE_OUTPUT, DESK_TITLE_RULES, titleSubjectRule } from './deskTitles.js';
 
 export type DeskMode = 'homefeed' | 'affiliate';
 
 /** More than this and the desk is rewriting the article instead of editing it. */
-export const MAX_DESK_EDITS = 18;
+export const MAX_DESK_EDITS = 24;
 /**
  * Lines that read a buyer's words out, over the whole shopping article. One buyer's complaint can only be told as that buyer's words,
  * so a sourced fact may add one up to this many. The desk is TOLD the number: while the limit was hidden, three good facts of one
@@ -38,18 +39,19 @@ const HOMEFEED_FINDINGS = `빠진 것 1: 읽는 사람이 이 일에서 제일 �
 반대: 글의 이야기와 어긋나거나 균형을 잡아 주는 사실이나 말
 임자: 글에 나온 값 가운데 어림한 값이거나 한 사람만 말한 값인데 그렇다고 안 밝힌 것("누가 어림해 본 값"이면 된다. 어느 블로그, 어느 기사인지는 적지 않는다)
 장면: 자료에 있는 제일 생생한 장면(표정, 목소리, 화면, 옆 사람)
-미정: 자료가 아직 안 정해졌다고 적은 것(일정, 값, 확정 여부)
+식는 곳: 읽던 사람이 나갈 것 같은 첫 줄(앞이야기와 상관없는 곁가지, 숫자 몰림, 같은 말 되풀이, 교훈이나 충고). 글의 줄을 그대로 옮긴다
+미정: 글은 정해진 일처럼 적었는데 자료는 안 정해졌다고 한 것(일정, 값, 확정 여부)
 앞선 일: 글이 "처음", "먼저", "다시", "몇 년 만"으로 적은 일보다 앞서 자료에 나오는 같은 종류의 일(그 전 출연, 그 전 발표). 있으면 그 줄은 틀린 것이다`;
 
 const HOMEFEED_VOICE = `- ㅋㅋ, ㅎㅎ, ㅎㄷㄷ, ㅠㅠ 가 웃기지도 슬프지도 않은 줄에 붙어 있으면 뗀다. 있어야 할 자리에 있는 것은 그대로 둔다.
-- 글쓴이의 놀람, 혼잣말, 빗대기는 이 글이 사람 글인 이유다. 사실이 틀렸을 때만 손대고, 밋밋하다고 빼거나 점잖게 바꾸지 않는다.
+- 이야기 한가운데서 터진 웃음과 혼잣말, 한쪽 편을 드는 말은 그대로 둔다. 밋밋하다고 빼거나 점잖게 바꾸지 않는다. 다만 대목 끝마다 얹은 재치 한 줄, 꾸며 낸 비유, 놀란 척은 기계 티라 뺀다. 교훈, 충고, "대단하다", "지켜보자"도 뺀다.
 - 자료에 없는 속마음이나 사람들 반응을 넘겨짚은 줄은 뺀다.
 - 사고, 죽음, 수사를 다룬 글이면 의심 쪽으로 기우는 줄, 그 사람 처지를 평하는 줄, 발견된 곳이나 방법을 자세히 짚은 줄부터 뺀다.`;
 
 const SHOPPING_VOICE = `- 남의 후기를 읽어 주는 줄("~대요", "~라는 분이", "~분도 있고요")이 글 전체에서 두 번을 넘으면, 나머지는 그 성질을 바로 말하는 줄로 바꾼다. 한 사람만 한 말을 모두 그런 것처럼 키우지는 않는다. 세탁, 튼튼함, 소리, 크기처럼 틀리면 손해 보는 말이 한 사람 것이면 물건을 주어로 낮춰 말한다("원단이 조금 약해 보일 수 있어요").
 - 산 사람마다 산 옵션(색, 소재, 크기)이 다르다. 골라 준 옵션 이름이 나온 대목은 줄마다 그 말을 한 후기의 옵션을 찾아보고, 다른 옵션에서 나온 말이면 고치거나 뺀다.
 - 값이 적힌 줄을 꼭 본다. 어느 구성의 값인지 자료에 없는데 골라 준 구성(PRO, 양쪽 세트)의 값으로 읽히면, 상품에 적힌 값이고 구성마다 다를 수 있다는 뜻으로 고친다.
-- 먼저 찾아 적은 불만, 반대, 돈, 안전이 글에 없거나 약하면 겁주지 않는 한두 줄로 넣고, 그래도 맞는 사람이 누구인지 이어 준다. 한 사람 말이면 "~할 수 있어요", "~하기도 해요"처럼 낮춰 적는다. 두 개나 세트를 권하면서 값이 하나만 적혀 있으면 그 값이 합친 값이 아닐 수 있다고 붙인다. 알려 주기만 하고, 확인하라고 시키지 않는다.
+- 먼저 찾아 적은 불만, 반대, 돈, 안전이 글에 없거나 약하면 겁주지 않는 한두 줄로 넣고(글에 흠을 말하는 줄이 이미 여섯 줄쯤이면 더하지 말고 덜 중요한 흠과 바꾼다), 그래도 맞는 사람이 누구인지 이어 준다. 한 사람 말이면 "~할 수 있어요", "~하기도 해요"처럼 낮춰 적는다. 두 개나 세트를 권하면서 값이 하나만 적혀 있으면 그 값이 합친 값이 아닐 수 있다고 붙인다. 알려 주기만 하고, 확인하라고 시키지 않는다.
 - 반대로 말한 후기는 누구에게 그쪽이 맞는지로 넣는다. 치수 사례는 그 사람이 아이인지 어른인지, 평소 치수가 무엇인지까지 맞춘다.
 - 뜨거움, 다칠 일, 세탁 표시를 알리는 줄은 약하게 고치지 않는다. 상품 이름이 글에 한 번도 없으면 앞쪽에 넣는다.
 - 글쓴이 메모가 없으면, 내가 샀다, 써 봤다, 입어 봤다로 읽히는 줄은 고친다. 사고 싶어지게 하는 줄은 약하게 만들지 않는다.
@@ -62,12 +64,16 @@ export function buildDeskPrompt(input: {
   readonly material: string;
   readonly today: string;
   readonly titleLocked?: boolean;
+  readonly keyword?: string;
+  /** The person wants the article found by search too: a title without the subject of the keyword is thrown away. */
+  readonly searched?: boolean;
   /** The writer's own experience and the person's own request: the desk must not edit either of them away. */
   readonly memo?: string;
   readonly request?: string;
 }): string {
   const shopping = input.mode === 'affiliate';
   const hints = findDeskHints(input.article, input.mode);
+  const retitle = !shopping && !input.titleLocked;
   return `너는 네이버 블로그 글을 내보내기 전에 마지막으로 보는 편집장이다. 아래 글을 자료 옆에 놓고 읽고, 흠이 있는 줄만 고친다. 글쓴이의 말투와 줄 모양은 그대로 살린다. 좋은 줄은 한 글자도 건드리지 않는다. 오늘은 ${input.today}이다.
 
 [차례로 본다]
@@ -78,25 +84,29 @@ export function buildDeskPrompt(input: {
 - "처음", "먼저", "다시", "늘", "몇 년 만에"가 붙은 줄은 자료 전체에 그보다 앞선 일이나 어긋나는 일이 없는지 본다. 있으면 자료대로 고친다.
 - 따옴표 안의 말은 어느 날 어느 자리에서 나온 말인지까지 맞춘다. 다른 날 영상의 말이 앞줄의 날에 한 말처럼 읽히면 날짜를 붙인다.
 - 다른 때, 다른 사람, 다른 제품의 이야기가 붙어서 하나처럼 읽히면 떼어 놓는다. 검토 중인 일이 정해진 일처럼 적혀 있으면 자료대로 낮춘다.
-2. 알맹이. 앞에서 한 이야기를 다시 하는 줄, 없어도 되는 뻔한 설명 줄을 찾아 자료에 있는데 글에 안 나온 센 사실로 바꿔 넣는다. 바꿔 넣을 사실이 없으면 그대로 둔다. 먼저 찾아 적은 것 가운데 글에 없는 것부터 넣는다.
+2. 알맹이. 앞에서 한 이야기를 낱말만 바꿔 다시 하는 줄, 없어도 되는 뻔한 설명 줄을 찾아 자료에 있는데 글에 안 나온 센 사실로 바꿔 넣는다. 바꿔 넣을 사실이 없으면 되풀이하는 줄은 뺀다(군더더기). 먼저 찾아 적은 것 가운데 글에 없는 것부터 넣되, 글의 이야기와 이어지지 않는 사실은 넣지 않는다.
 3. 말맛. 소리 내어 읽으면 걸리는 줄, 한 번에 뜻이 안 들어오는 줄, 번역투와 보도자료 말투를 글쓴이가 말하듯 고친다. 멀쩡한 줄을 취향대로 다듬지 않는다.
 ${shopping ? SHOPPING_VOICE : HOMEFEED_VOICE}
-4. 처음과 끝. 첫 덩어리가 밋밋하면 글 안의 제일 센 장면으로 바꾼다. 마지막 덩어리가 앞말을 되풀이하거나 말이 꼬이면 짧게 고친다. 절차나 일정 한 줄, 곁다리 소식에서 뚝 끊기면 글쓴이가 하려던 한마디나 첫 장면과 이어지게 고친다.
-5. 소제목. 바로 아래 첫 줄이 소제목의 말을 그대로 되풀이하면 첫 줄을 고친다. 아래 내용과 어긋나거나 어느 글에나 붙일 수 있는 소제목만 고친다.${input.titleLocked ? ' 제목은 고치지 않는다.' : ' 제목은 사실이 틀렸거나, 글이 지키지 못할 말을 하거나, 쉰 자를 넘을 때만 고친다.'}${hints.length ? `
+4. 처음과 끝. 첫 덩어리가 밋밋하면 글 안의 제일 센 장면으로 바꾼다. 마지막 덩어리가 앞말을 되풀이하거나 첫머리를 다시 불러 딱 맞추면 그 앞에서 끝낸다. 말이 꼬이면 짧게 고친다. 싱거운 끝은 그대로 둔다. 여운을 만들려고 줄을 보태지 않는다.
+5. 소제목. 바로 아래 첫 줄이 소제목의 말을 그대로 되풀이하면 첫 줄을 고친다. 아래 내용과 어긋나거나 어느 글에나 붙일 수 있는 소제목만 고친다.${input.titleLocked ? ' 제목은 고치지 않는다.' : ' 제목은 사실이 틀렸거나, 글이 지키지 못할 말을 하거나, 쉰 자를 넘거나, 앱이 기계가 쓴 꼴이라고 짚었을 때만 고친다.'}${hints.length ? `
 
-[앱이 세어 본 것 — 말맛으로 고친다. 뜻과 사실은 그대로 둔다]
+[앱이 세어 본 것 — 하나도 빠뜨리지 않고 고친다. 뜻과 사실은 그대로 둔다. 빼라고 한 줄은 군더더기로 뺀다]
 ${hints.map((hint) => `- ${hint}`).join('\n')}` : ''}
 
 ${COMPACT_FACT_RULES}
 ${shopping ? `\n${COMPACT_SHOPPING_LAW_RULES}\n` : ''}
 [고치는 법]
 - 고칠 곳만 많아야 ${MAX_DESK_EDITS}곳. 글 전체를 다시 쓰지 않는다. 고칠 데가 없으면 "고칠 곳 없음"이라고만 쓴다.
-- 고친 줄도 원래 글처럼 짧게 끊는다. 한 줄에 스무 자 안팎, 줄 끝 마침표는 찍지 않는다.
+- 고친 줄은 원래 글의 줄 길이에 맞춘다. 줄 끝 마침표는 찍지 않는다.
+- 줄을 그냥 빼는 것은 사실이 틀렸을 때와 군더더기일 때뿐이다. 군더더기는 앱이 짚은 줄이거나, 앞에서 한 말을 되풀이하는 줄이다. 되풀이하는 줄이면 근거 자리에 앞에서 그 말을 한 줄을 글에서 그대로 옮긴다.
 - 사실을 고치거나 새로 넣으면 자료에서 그대로 옮긴 구절을 근거로 붙인다. 근거가 자료에 없으면 앱이 그 고침을 버린다.
 - 숫자 하나 때문에 줄을 통째로 빼지 않는다. 고칠 수 있으면 고친다.
 - 고친 줄이 원래 줄의 두 배보다 훨씬 길면 앱이 버린다. 넣을 사실이 여럿이면 자리를 나눠 짧게 넣는다.${shopping ? `
 - "~다는 분", "~대요", "후기"처럼 남의 말을 옮기는 줄이 글 전체에 ${MAX_RELAYS}개를 넘으면 앱이 그 고침을 버린다. 새 사실은 바로 말하는 줄로 쓰고("호스는 따로 사야 할 수 있어요"), 한 사람 말이라 옮겨야 하면 덜 중요한 옮기는 줄과 바꿔 넣는다.` : ''}
-${input.request ? `
+${retitle ? `
+
+${DESK_TITLE_RULES}${titleSubjectRule(input.keyword, input.searched)}
+` : ''}${input.request ? `
 [사용자가 글쓴이에게 한 부탁 — 여기에 맞게 쓴 줄은 고치지 않는다]
 ${input.request}
 ` : ''}${input.memo ? `
@@ -124,5 +134,5 @@ ${shopping ? SHOPPING_FINDINGS : HOMEFEED_FINDINGS}
 고친 줄(빼려면 비워 둔다)
 >>>
 근거: 자료에서 그대로 옮긴 짧은 구절
-@@ 뒤에는 사실, 알맹이, 말맛, 처음끝, 소제목, 제목 가운데 하나를 쓴다. 근거 줄은 사실과 알맹이에만 붙인다.`;
+@@ 뒤에는 사실, 알맹이, 군더더기, 말맛, 처음끝, 소제목, 제목 가운데 하나를 쓴다. 근거 줄은 사실, 알맹이, 되풀이하는 군더더기에만 붙인다.${retitle ? `\n${DESK_TITLE_OUTPUT}` : ''}`;
 }

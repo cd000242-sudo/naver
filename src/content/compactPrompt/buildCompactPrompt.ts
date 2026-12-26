@@ -15,6 +15,9 @@ import { buildCompactOutputContract, type CompactMode } from './compactOutput.js
 import { batchTitlesBlock, hookBlock, structureBlock } from './compactPersonChoices.js';
 import { compactPolicyContext } from './compactRecentPosts.js';
 import { buildShapeBlock } from './compactShapes.js';
+import { COMPACT_ANGLE_RULES } from './compactAngleRules.js';
+import { buildTitleShapeBlock } from './compactTitleShape.js';
+import { buildUsedAnglesBlock } from './compactUsedAngles.js';
 import { COMPACT_HOMEFEED_RULES, COMPACT_MEMO_RULE, COMPACT_SHOPPING_RULES, compactToneLine } from './compactVoiceRules.js';
 
 export interface CompactPromptInput {
@@ -130,8 +133,9 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
   const policy = compactPolicyContext(input.policyPrompt);
   const memo = clean(input.memo).slice(0, MEMO_LIMIT);
   const summaryTable = shopping && input.summaryTable !== false;
+  const seed = [clean(input.keyword), clean(input.originalTitle), today, policy.recent].join('|');
   const system = [
-    shopping ? COMPACT_SHOPPING_RULES : COMPACT_HOMEFEED_RULES,
+    shopping ? COMPACT_SHOPPING_RULES : `${COMPACT_HOMEFEED_RULES}\n\n${COMPACT_ANGLE_RULES}`,
     COMPACT_FACT_RULES,
     shopping && COMPACT_SHOPPING_LAW_RULES,
     buildCompactOutputContract(input.mode, summaryTable),
@@ -153,7 +157,9 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
     policy.recent,
     batchTitlesBlock(input.previousTitles, policy.recent),
     structureBlock(input.structureGuideBlock),
-    buildShapeBlock(input.mode, [clean(input.keyword), clean(input.originalTitle), today, policy.recent].join('|'), summaryTable),
+    buildShapeBlock(input.mode, seed, summaryTable),
+    !shopping && !clean(input.confirmedTitle) && buildTitleShapeBlock(seed, String(input.rawText || ''), policy.recent, input.previousTitles),
+    !shopping && buildUsedAnglesBlock(input.rawText),
     policy.rest,
     `[자료 — 표시(✔ ⚠)와 번호(S01)는 읽을 때만 참고하고 글에 옮기지 않는다. ⚠ 는 한 곳만 말한 값이다]\n${compactMaterial(input)}\n[자료 끝]`,
     closingBlock(input),

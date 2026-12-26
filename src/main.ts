@@ -7209,13 +7209,14 @@ ipcMain.handle(
       );
       // 2026-11-04 Release C1: agent harmony session — default ON, off only when config.agentHarmonyMode === false (env AGENT_HARMONY=1|0 wins).
       // The unattended daily / multi-account path sets it only where the one-page instruction is used (writesLikeTheButton).
-      if (resolveAgentHarmonyFlag((await loadConfig().catch(() => null)) as any, process.env)) {
+      const harmonyConfig = (await loadConfig().catch(() => null)) as any;
+      if (resolveAgentHarmonyFlag(harmonyConfig, process.env)) {
         (source as any).agentHarmony = true;
         // 2026-11-04: say whether THIS article uses it — the session runs for agent engines in any text mode (photo excluded; an SEO run once logged "켜짐" while homefeed-only and confused the owner).
-        const harmonyApplies = agentHarmonyApplies(String(contentMode || ''), String(provider || ''));
+        const harmonyApplies = agentHarmonyApplies(String(contentMode || ''), String(provider || '')) || writesLikeTheButton(source as any, String(provider || ''), harmonyConfig);
         console.log(harmonyApplies
           ? `[AgentHarmony] 조화 모드 켜짐 — 이번 ${harmonyModeLabel(String(contentMode || ''))} 글은 에이전트가 한 세션 안에서 제목 비교 · 자기점검 · 보완 보고까지 합니다.`
-          : `[AgentHarmony] 조화 모드 설정은 켜져 있지만 이번 글에는 적용하지 않습니다(모드 ${String(contentMode || '-')} · 엔진 ${String(provider || '-')} — 사진 모드를 뺀 글쓰기 모드 + Claude Code/Codex/Claude API에서만).`);
+          : `[AgentHarmony] 조화 모드 설정은 켜져 있지만 이번 글에는 적용하지 않습니다(모드 ${String(contentMode || '-')} · 엔진 ${String(provider || '-')} — 사진 모드를 뺀 글쓰기 모드 + Claude Code/Codex/Gemini 구독/Claude API에서만).`);
       }
       // [2026-11-17] Remember the generator's URL-mode keyword pick from whatever it returned (review may call it more than once).
       let manualAutoKeywordPick: unknown;
