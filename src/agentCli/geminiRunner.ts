@@ -31,6 +31,8 @@ import { resolveAgentRunModel, type AgentTier } from './agentModelDefaults.js';
 /** Let agy report its own timeout before spawnCollect SIGKILLs it. */
 const PRINT_TIMEOUT_MARGIN_MS = 5_000;
 const MIN_PRINT_TIMEOUT_SEC = 30;
+/** agy 1.6.4, measured 2026-12-26: "invalid model selection (--model "…"): model … is not recognized as a known model". */
+const WITHDRAWN_MODEL = /invalid model selection|not recognized as a known model/i;
 
 export interface GeminiRunOptions {
   /** Provided for API symmetry with codex; agy has no output-schema flag, so it is unused here. */
@@ -57,18 +59,16 @@ function printTimeoutArgs(timeoutMs?: number): string[] {
  */
 export async function runGemini(prompt: string, opts: GeminiRunOptions = {}): Promise<string> {
   const { timeoutMs, signal } = opts;
-  // [2026-11-17] No model named -> the app default (3.8 Flash) instead of whatever agy would pick.
+  // [2026-11-17] No model named -> the app default instead of whatever agy would pick.
   const model = resolveAgentRunModel('gemini', opts.model, opts.tier);
+  const named = Boolean(String(opts.model ?? '').trim());
   // Throwaway cwd so project context files near the caller's cwd are not auto-discovered.
   const dir = await mkdtemp(join(tmpdir(), 'agentcli-gemini-'));
 
   try {
-    const args = [...printTimeoutArgs(timeoutMs)];
-    if (model) args.push('--model', model);
-
-    const res = await spawnCollect({
+    const run = (modelArgs: readonly string[]) => spawnCollect({
       command: agentCommandName('gemini'),
-      args,
+      args: [...printTimeoutArgs(timeoutMs), ...modelArgs],
       provider: 'gemini',
       cwd: dir,
       stdin: prompt,
@@ -76,6 +76,13 @@ export async function runGemini(prompt: string, opts: GeminiRunOptions = {}): Pr
       signal,
       env: buildGeminiSubscriptionEnv(),
     });
+    let res = await run(model ? ['--model', model] : []);
+    // agy updates itself and withdraws old names (1.6.1 dropped all of them at once). The refusal comes before a turn runs. A model the
+    // PERSON named still stops with a clear message; the app's own default falls back to the model agy itself starts with.
+    if (res.code !== 0 && !named && WITHDRAWN_MODEL.test(`${res.stderr}\n${res.stdout}`)) {
+      console.warn(`[Agent] Gemini 기본 모델(${model})이 이 버전의 agy 에 없어 agy 가 정한 기본 모델로 다시 실행합니다.`);
+      res = await run([]);
+    }
 
     if (res.code !== 0) {
       const code = classifyExit('gemini', res.stderr, res.stdout);

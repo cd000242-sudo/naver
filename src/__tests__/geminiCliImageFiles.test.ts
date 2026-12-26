@@ -12,7 +12,7 @@ const CHILD = '9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d';
 const ndjson = (...events: unknown[]): string => `${events.map((event) => JSON.stringify(event)).join('\n')}\n`;
 const init = (id: unknown) => ({
   event: 'init', conversation_id: id,
-  init: { model: 'gemini-3.8-flash-low', cwd: 'C:/tmp', tools: ['invoke_subagent'], permission_mode: 'default' },
+  init: { model: 'gemini-helium-low', cwd: 'C:/tmp', tools: ['invoke_subagent'], permission_mode: 'default' },
 });
 const subagent = (child: unknown, type = 'image-generator', state = 'DONE') => ({
   event: 'step_update',

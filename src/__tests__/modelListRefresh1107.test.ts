@@ -213,11 +213,8 @@ describe('agent (subscription CLI) model candidates', () => {
   it('agy = the measured `agy models` list, nothing else', async () => {
     const { AGENT_MODEL_PRESETS } = await load();
     expect(values(AGENT_MODEL_PRESETS['agent-gemini']).sort()).toEqual([
-      'claude-opus-5-5-high', 'claude-opus-5-5-low', 'claude-opus-5-5-medium',
-      'claude-sonnet-5-5-high', 'claude-sonnet-5-5-low', 'claude-sonnet-5-5-medium',
-      'gemini-3.8-flash-high', 'gemini-3.8-flash-low', 'gemini-3.8-flash-medium',
-      'gemini-4-argon-high', 'gemini-4-argon-low', 'gemini-4-argon-medium',
-      'gpt-oss-120b-medium',
+      'gemini-4-hydrogen-high', 'gemini-4-hydrogen-low', 'gemini-4-hydrogen-medium', 'gemini-4-hydrogen-xhigh',
+      'gemini-helium-high', 'gemini-helium-low', 'gemini-helium-medium', 'gemini-helium-xhigh',
     ]);
   });
   it('every candidate still passes the safe-format check unchanged', async () => {
@@ -228,12 +225,11 @@ describe('agent (subscription CLI) model candidates', () => {
     }
   });
   it.each([
-    ['gemini-3.7-flash-high', 'gemini-3.8-flash-high'],
-    ['gemini-3.6-flash-high', 'gemini-3.8-flash-high'],
-    ['gemini-3.6-flash-low', 'gemini-3.8-flash-low'],
-    ['gemini-3.1-pro-high', 'gemini-4-argon-high'],
-    ['claude-opus-4-6-thinking', 'claude-opus-5-5-high'],
-    ['claude-sonnet-4-6', 'claude-sonnet-5-5-high'],
+    ['gemini-3.8-flash-medium', 'gemini-helium-medium'],
+    ['gemini-3.7-flash-high', 'gemini-helium-high'],
+    ['gemini-3.6-flash-low', 'gemini-helium-low'],
+    ['gemini-3.1-pro-high', 'gemini-helium-high'],
+    ['gemini-4-argon-medium', 'gemini-helium-medium'],
   ])('a saved agy value %s moves to %s', async (saved, expected) => {
     const { migrateRetiredAgentModelId, resolveAgentModel } = await load();
     expect(migrateRetiredAgentModelId('agent-gemini', saved)).toBe(expected);
@@ -241,7 +237,9 @@ describe('agent (subscription CLI) model candidates', () => {
   });
   it('values that are in the list, or belong to another agent, are left alone', async () => {
     const { migrateRetiredAgentModelId, resolveAgentModel } = await load();
-    expect(migrateRetiredAgentModelId('agent-gemini', 'gemini-4-argon-medium')).toBe('gemini-4-argon-medium');
+    expect(migrateRetiredAgentModelId('agent-gemini', 'gemini-4-hydrogen-medium')).toBe('gemini-4-hydrogen-medium');
+    // No sibling left inside agy: the person is asked to pick, Gemini is not slipped in.
+    expect(migrateRetiredAgentModelId('agent-gemini', 'claude-opus-5-5-high')).toBe('claude-opus-5-5-high');
     expect(migrateRetiredAgentModelId('agent-gemini', 'my-own-model')).toBe('my-own-model');
     expect(migrateRetiredAgentModelId('agent-claude', 'claude-sonnet-4-6')).toBe('claude-sonnet-4-6');
     expect(resolveAgentModel('agent-claude', { agentClaudeModel: 'claude-fable-5' })).toBe('claude-fable-5');

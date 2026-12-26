@@ -34,15 +34,14 @@ const SAFE_MODEL_ID = /^[A-Za-z0-9][A-Za-z0-9._:-]*$/;
 
 /*
  * [2026-11-07] agy(안티그래비티)가 더 이상 내놓지 않는 이름 -> 가장 가까운 새 이름.
- * `agy models` 실측에서 3.7/3.6 Flash, 3.1 Pro, Claude 4.6 이 사라졌다. 저장돼 있던 값을 그대로 넘기면 CLI 가
- * "모르는 모델" 로 거부하므로 실행 직전에 옮긴다. 단계(low/medium/high)는 그대로 가져간다.
+ * 저장돼 있던 값을 그대로 넘기면 CLI 가 "모르는 모델" 로 거부하므로 실행 직전에 옮긴다. 단계(low/medium/high)는 그대로 가져간다.
+ * [2026-12-26] agy 1.6.1 이 목록을 통째로 바꿨다(헬륨 · 하이드로젠만 남음). 제미나이 이름은 헬륨으로 옮긴다.
+ * agy 안의 Claude · GPT-OSS 는 이어받을 같은 계열이 없다 — 몰래 제미나이로 바꾸지 않고, 골라 달라는 안내를 보게 둔다.
  * 정규식 표는 식별자를 하나만 쓴다 — 렌더러 인라인 번들(copy-static)에서 이름이 겹치면 안 된다.
  */
 const RETIRED_AGY_MODEL_RULES: ReadonlyArray<readonly [RegExp, string]> = [
-  [/^gemini-3\.[67]-flash-(low|medium|high)$/, 'gemini-3.8-flash-$1'],
-  [/^gemini-3\.1-pro-(low|medium|high)$/, 'gemini-4-argon-$1'],
-  [/^claude-opus-4-6-thinking$/, 'claude-opus-5-5-high'],
-  [/^claude-sonnet-4-6$/, 'claude-sonnet-5-5-high'],
+  [/^gemini-3\.[678]-flash-(low|medium|high)$/, 'gemini-helium-$1'],
+  [/^gemini-(?:3\.1-pro|4-argon)-(low|medium|high)$/, 'gemini-helium-$1'],
 ];
 
 /** 저장된 에이전트 모델이 agy 에서 사라진 이름이면 새 이름으로, 아니면 그대로(다른 에이전트 값은 건드리지 않는다). */
@@ -77,8 +76,7 @@ export function resolveAgentModel(
  *   claude --help  → "an alias for the latest model (e.g. 'fable', 'opus', or 'sonnet')
  *                     or a model's full name (e.g. 'claude-fable-5')"
  *                    별칭은 opus→Opus 5.6, sonnet→Sonnet 5.6, haiku→Haiku 5.5, fable→Fable 5.2 (2026-12-25 공식 문서)
- *   agy models     → 2026-11-07 실측: gemini-4-argon-*, gemini-3.8-flash-*, claude-opus-5-5-*,
- *                    claude-sonnet-5-5-*, gpt-oss-120b-medium (low/medium/high 는 목록 그대로)
+ *   agy models     → 2026-12-26 실측(1.6.4): gemini-helium-*, gemini-4-hydrogen-* 뿐 (low/medium/high/xhigh)
  *   codex          → 2026-11-07 구독 모델 목록 (gpt-5.5 는 10/14 은퇴)
  *
  * 목록에 없는 모델은 화면의 "직접 입력" 으로 넣는다 — 벤더가 새 모델을 내면 앱 업데이트를
@@ -108,19 +106,14 @@ export const AGENT_MODEL_PRESETS: Readonly<Record<string, ReadonlyArray<{ value:
     { value: 'claude-haiku-5-5', label: 'claude-haiku-5-5 (버전 고정)' },
   ],
   'agent-gemini': [
-    { value: 'gemini-4-argon-high', label: 'Gemini 4 Argon (High · 최상위·비용 큼)' },
-    { value: 'gemini-4-argon-medium', label: 'Gemini 4 Argon (Medium)' },
-    { value: 'gemini-4-argon-low', label: 'Gemini 4 Argon (Low)' },
-    { value: 'gemini-3.8-flash-high', label: 'Gemini 3.8 Flash (High · 최신)' },
-    { value: 'gemini-3.8-flash-medium', label: 'Gemini 3.8 Flash (Medium)' },
-    { value: 'gemini-3.8-flash-low', label: 'Gemini 3.8 Flash (Low)' },
-    { value: 'claude-opus-5-5-high', label: 'Claude Opus 5.5 (High)' },
-    { value: 'claude-opus-5-5-medium', label: 'Claude Opus 5.5 (Medium)' },
-    { value: 'claude-opus-5-5-low', label: 'Claude Opus 5.5 (Low)' },
-    { value: 'claude-sonnet-5-5-high', label: 'Claude Sonnet 5.5 (High)' },
-    { value: 'claude-sonnet-5-5-medium', label: 'Claude Sonnet 5.5 (Medium)' },
-    { value: 'claude-sonnet-5-5-low', label: 'Claude Sonnet 5.5 (Low)' },
-    { value: 'gpt-oss-120b-medium', label: 'GPT-OSS 120B (Medium)' },
+    { value: 'gemini-helium-medium', label: '제미나이 헬륨 (보통 · 추천)' },
+    { value: 'gemini-helium-high', label: '제미나이 헬륨 (깊게)' },
+    { value: 'gemini-helium-xhigh', label: '제미나이 헬륨 (가장 깊게 · 한도를 많이 씀)' },
+    { value: 'gemini-helium-low', label: '제미나이 헬륨 (가볍게)' },
+    { value: 'gemini-4-hydrogen-medium', label: '제미나이 하이드로젠 (보통)' },
+    { value: 'gemini-4-hydrogen-high', label: '제미나이 하이드로젠 (깊게)' },
+    { value: 'gemini-4-hydrogen-xhigh', label: '제미나이 하이드로젠 (가장 깊게)' },
+    { value: 'gemini-4-hydrogen-low', label: '제미나이 하이드로젠 (가볍게)' },
   ],
 });
 

@@ -98,7 +98,7 @@ describe('배선 핀 — 설정에서 CLI 까지 관통한다', () => {
  *
  * 목록은 **전부 CLI 에서 실측했다**(2026-09-10). 지어낸 이름을 넣으면 CLI 가 거부한다.
  *   claude --help  → "an alias for the latest model (e.g. 'fable', 'opus', or 'sonnet')"
- *   agy models     → gemini-3.8-flash-high … 그대로
+ *   agy models     → 2026-12-26: gemini-helium-*, gemini-4-hydrogen-* 만 남았다
  *   codex          → ~/.codex/config.toml 의 model = "gpt-6-astra"
  */
 describe('AGENT_MODEL_PRESETS — CLI 실측 목록', () => {
@@ -115,10 +115,10 @@ describe('AGENT_MODEL_PRESETS — CLI 실측 목록', () => {
     expect(values).toEqual(expect.arrayContaining(['fable', 'opus', 'sonnet']));
   });
 
-  it('안티그래비티에 3.8 플래시가 있다', async () => {
+  it('안티그래비티에 헬륨이 있다', async () => {
     const { AGENT_MODEL_PRESETS } = await import('../runtime/agentModelPolicy');
     const values = AGENT_MODEL_PRESETS['agent-gemini'].map((m) => m.value);
-    expect(values).toContain('gemini-3.8-flash-high');
+    expect(values).toContain('gemini-helium-high');
   });
 
   it('모든 후보가 안전 형식을 통과한다 — 목록에 있는 값이 거부되면 안 된다', async () => {

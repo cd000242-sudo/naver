@@ -9,8 +9,8 @@
 // Precedence: a model the caller names (settings field, explicit option) always wins; this default only
 // fills the gap. Codex ignores the user's ~/.codex/config.toml (runCodex passes --ignore-user-config),
 // so the effort below is what actually runs.
-// [2026-11-17 owner] Gemini (agy) defaults to 3.8 Flash too. agy names carry the effort in the model id
-// (gemini-3.8-flash-medium), so its profiles have no separate effort.
+// [2026-11-17 owner] Gemini (agy) has app defaults too. agy names carry the effort in the model id
+// (gemini-helium-medium), so its profiles have no separate effort.
 //
 // Tier: 'main' = long article generation, 'light' = short helper calls (connection check, search-plan
 // analysis, JSON judgments, title/prompt inference). Callers say which; the default is 'main'.
@@ -45,10 +45,12 @@ export const AGENT_TIER_PROFILES: Readonly<Record<AgentDefaultModelProvider, Rea
     main: Object.freeze({ model: 'gpt-6.1-terra', effort: 'medium' as const }),
     light: Object.freeze({ model: 'gpt-6.1-terra', effort: 'low' as const }),
   }),
-  // Verified against `agy models` (2026-11-17): gemini-3.8-flash-high / -medium / -low exist.
+  // [2026-12-26] agy 1.6.1 withdrew every older name (3.8 Flash, 4 Argon, Claude, GPT-OSS) and refuses them before a turn runs, so every
+  //   article failed. `agy models` on 1.6.4 lists only gemini-helium-* and gemini-4-hydrogen-* (low / medium / high / xhigh).
+  //   Same instruction and material on both: Helium read livelier, Hydrogen flatter and repeated a heading line as text.
   gemini: Object.freeze({
-    main: Object.freeze({ model: 'gemini-3.8-flash-medium' }),
-    light: Object.freeze({ model: 'gemini-3.8-flash-low' }),
+    main: Object.freeze({ model: 'gemini-helium-medium' }),
+    light: Object.freeze({ model: 'gemini-helium-low' }),
   }),
 });
 
@@ -61,8 +63,8 @@ export const AGENT_TIER_PROFILES: Readonly<Record<AgentDefaultModelProvider, Rea
 export const AGENT_IMAGE_PROFILES: Readonly<Record<'codex' | 'gemini', AgentTierProfile>> = Object.freeze({
   codex: Object.freeze({ model: 'gpt-6-luna', effort: 'low' as const }),
   // [2026-11-17] 'gemini-cli-image': agy names carry the effort in the model id (-low), so there is no separate
-  //   effort - the same as the Gemini text profiles above. Verified against `agy models` the same day.
-  gemini: Object.freeze({ model: 'gemini-3.8-flash-low' }),
+  //   effort - the same as the Gemini text profiles above. [2026-12-26] 3.8 Flash was withdrawn by agy 1.6.1.
+  gemini: Object.freeze({ model: 'gemini-helium-low' }),
 });
 
 export function resolveAgentImageProfile(provider: 'codex' | 'gemini', named?: string | null): AgentTierProfile {
@@ -82,7 +84,7 @@ export const AGENT_DEFAULT_MODELS: Readonly<Record<AgentDefaultModelProvider, st
 export const AGENT_DEFAULT_MODEL_LABELS: Readonly<Record<AgentDefaultModelProvider, string>> = Object.freeze({
   claude: 'Opus 5.6',
   codex: 'GPT-6.1 Terra',
-  gemini: 'Gemini 3.8 Flash',
+  gemini: 'Gemini Helium',
 });
 
 function hasDefault(provider: string): provider is AgentDefaultModelProvider {

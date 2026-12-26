@@ -23,7 +23,7 @@ afterEach(async () => { await Promise.all(dirs.splice(0).map((dir) => rm(dir, { 
 
 const ndjson = (...events: unknown[]): string => `${events.map((event) => JSON.stringify(event)).join('\n')}\n`;
 const successOut = (): string => ndjson(
-  { event: 'init', conversation_id: PARENT, init: { model: 'gemini-3.8-flash-low' } },
+  { event: 'init', conversation_id: PARENT, init: { model: 'gemini-helium-low' } },
   { event: 'result', result: { conversation_id: PARENT, status: 'SUCCESS', response: 'teapot_1.jpg\n' } },
 );
 

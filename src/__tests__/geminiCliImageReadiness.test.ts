@@ -14,18 +14,18 @@ describe('Gemini 구독 이미지 - 엔진 이름과 모델', () => {
   });
 
   it('이미지 프로필: gemini 는 모델 이름에 강도가 들어 있어 effort 가 없다', () => {
-    expect(AGENT_IMAGE_PROFILES.gemini).toEqual({ model: 'gemini-3.8-flash-low' });
+    expect(AGENT_IMAGE_PROFILES.gemini).toEqual({ model: 'gemini-helium-low' });
     expect('effort' in AGENT_IMAGE_PROFILES.gemini).toBe(false);
-    expect(resolveAgentImageProfile('gemini')).toEqual({ model: 'gemini-3.8-flash-low' });
-    expect(resolveAgentImageProfile('gemini', ' gemini-3.8-flash-high ')).toEqual({ model: 'gemini-3.8-flash-high' });
-    expect(resolveAgentImageProfile('gemini', null)).toEqual({ model: 'gemini-3.8-flash-low' });
+    expect(resolveAgentImageProfile('gemini')).toEqual({ model: 'gemini-helium-low' });
+    expect(resolveAgentImageProfile('gemini', ' gemini-helium-high ')).toEqual({ model: 'gemini-helium-high' });
+    expect(resolveAgentImageProfile('gemini', null)).toEqual({ model: 'gemini-helium-low' });
   });
 
   it('codex 이미지 프로필과 gemini 글 생성 기본값은 그대로다', () => {
     expect(AGENT_IMAGE_PROFILES.codex).toEqual({ model: 'gpt-6-luna', effort: 'low' });
     expect(resolveAgentImageProfile('codex', ' gpt-x ')).toEqual({ model: 'gpt-x', effort: 'low' });
-    expect(AGENT_TIER_PROFILES.gemini.main.model).toBe('gemini-3.8-flash-medium');
-    expect(AGENT_TIER_PROFILES.gemini.light.model).toBe('gemini-3.8-flash-low');
+    expect(AGENT_TIER_PROFILES.gemini.main.model).toBe('gemini-helium-medium');
+    expect(AGENT_TIER_PROFILES.gemini.light.model).toBe('gemini-helium-low');
   });
 });
 

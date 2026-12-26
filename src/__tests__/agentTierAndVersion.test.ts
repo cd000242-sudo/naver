@@ -43,7 +43,7 @@ describe('tier profiles (codex main/light, claude opus/sonnet)', () => {
     expect(AGENT_TIER_PROFILES.claude.main).toEqual({ model: 'claude-opus-5-6', effort: 'low' });
     expect(AGENT_TIER_PROFILES.claude.light).toEqual({ model: 'claude-sonnet-5-6', effort: 'low' });
     // [2026-11-17 owner] Gemini (agy) has defaults now; the effort lives in the model id, so no effort field.
-    expect(resolveAgentRunProfile('gemini', { tier: 'light' })).toEqual({ model: 'gemini-3.8-flash-low', tier: 'light' });
+    expect(resolveAgentRunProfile('gemini', { tier: 'light' })).toEqual({ model: 'gemini-helium-low', tier: 'light' });
   });
 
   it('runCodex passes the model and effort itself, ignoring the user config; default tier is main', async () => {
@@ -96,17 +96,19 @@ describe('usage-limit notice with the reset moment', () => {
 describe('Codex minimum version 0.159.0', () => {
   beforeEach(() => { spawnMock.mockReset(); clearAgentDetectionCache('codex'); });
 
-  it('version comparison; unreadable versions never block; gemini (agy) has no minimum', () => {
+  it('version comparison; unreadable versions never block; gemini (agy) needs 1.6.1 for the new model names', () => {
     expect(AGENT_MIN_VERSIONS.codex).toBe('0.159.0');
     expect(AGENT_MIN_VERSIONS.claude).toBe('2.1.293');
-    expect(AGENT_MIN_VERSIONS.gemini).toBeUndefined();
+    expect(AGENT_MIN_VERSIONS.gemini).toBe('1.6.1');
     expect(isAgentVersionBelowMinimum('codex', 'Codex CLI 0.158.9')).toBe(true);
     expect(isAgentVersionBelowMinimum('codex', 'Codex CLI 0.144.1')).toBe(true);
     expect(isAgentVersionBelowMinimum('codex', 'Codex CLI 0.159.0')).toBe(false);
     expect(isAgentVersionBelowMinimum('codex', 'Codex CLI 0.166.0')).toBe(false);
     expect(isAgentVersionBelowMinimum('codex', 'Codex CLI')).toBe(false);
     expect(isAgentVersionBelowMinimum('claude', 'Claude Code')).toBe(false);
-    expect(isAgentVersionBelowMinimum('gemini', 'Antigravity CLI 0.1.0')).toBe(false);
+    expect(isAgentVersionBelowMinimum('gemini', 'Antigravity CLI 1.5.9')).toBe(true);
+    expect(isAgentVersionBelowMinimum('gemini', 'Antigravity CLI 1.6.4')).toBe(false);
+    expect(isAgentVersionBelowMinimum('gemini', 'Antigravity CLI')).toBe(false);
   });
 
   // [2026-11-07] claude-sonnet-5-5 needs Claude Code >= 2.1.284, Haiku 5.5 needs 2.1.293.

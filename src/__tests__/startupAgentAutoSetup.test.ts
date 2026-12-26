@@ -280,10 +280,10 @@ describe('startup entry', () => {
 
 describe('Gemini CLI default model', () => {
   it('is 3.8 Flash when the user named none; a named model still wins', () => {
-    expect(resolveAgentRunModel('gemini', '')).toBe('gemini-3.8-flash-medium');
-    expect(resolveAgentRunModel('gemini', '', 'light')).toBe('gemini-3.8-flash-low');
-    expect(resolveAgentRunModel('gemini', 'gemini-4-argon-high')).toBe('gemini-4-argon-high');
-    expect(describeAgentModelLine('gemini', '')).toBe('기본 모델: Gemini 3.8 Flash');
+    expect(resolveAgentRunModel('gemini', '')).toBe('gemini-helium-medium');
+    expect(resolveAgentRunModel('gemini', '', 'light')).toBe('gemini-helium-low');
+    expect(resolveAgentRunModel('gemini', 'gemini-4-hydrogen-high')).toBe('gemini-4-hydrogen-high');
+    expect(describeAgentModelLine('gemini', '')).toBe('기본 모델: Gemini Helium');
     expect(src('src/agentCli/geminiRunner.ts')).toMatch(/resolveAgentRunModel\('gemini', opts\.model, opts\.tier\)/);
   });
 

@@ -33,7 +33,7 @@ describe('Gemini 구독 이미지 - 엔진 등록', () => {
     expect(spec?.costKrw).toBe(0);
     expect(spec?.koreanText).toBe(true);
     expect(spec?.forceModelKey).toBeNull();
-    expect(spec?.model).toBe('agy/gemini-3.8-flash-low');
+    expect(spec?.model).toBe('agy/gemini-helium-low');
     expect(spec?.model).toBe(`agy/${AGENT_IMAGE_PROFILES.gemini.model}`);
   });
 

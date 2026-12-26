@@ -29,7 +29,7 @@ function mockAgy(modelsResult: { code: number; stdout: string; stderr: string })
   spawnMock.mockImplementation((opts: { args?: string[] }) => {
     const args = opts?.args ?? [];
     if (args.includes('--version')) {
-      return Promise.resolve({ code: 0, stdout: '1.1.5', stderr: '' });
+      return Promise.resolve({ code: 0, stdout: '1.6.4', stderr: '' });
     }
     if (args.includes('models')) return Promise.resolve(modelsResult);
     return Promise.resolve({ code: 0, stdout: '', stderr: '' });

@@ -77,7 +77,7 @@ describe('Gemini 구독 이미지 - 한 세션에 한 장, 동시 2개', () => {
     expect(images.map((i) => i.filePath)).toEqual(['C:/gemini/1.jpg', 'C:/gemini/2.jpg', 'C:/gemini/3.jpg']);
     expect(images.every((i) => String(i.provider) === 'gemini-cli-image')).toBe(true);
     expect([...seen].sort((a, b) => a[1] - b[1])).toEqual([['소제목 1', 0, 3], ['소제목 2', 1, 3], ['소제목 3', 2, 3]]);
-    expect(logText(h)).toContain('🎨 Gemini 구독 이미지 3장 생성 중 (gemini-3.8-flash-low)');
+    expect(logText(h)).toContain('🎨 Gemini 구독 이미지 3장 생성 중 (gemini-helium-low)');
   });
 
   it('세션마다 제한 시간 240초와 취소 신호를 받는다', async () => {

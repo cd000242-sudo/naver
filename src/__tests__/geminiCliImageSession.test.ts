@@ -24,7 +24,7 @@ afterEach(async () => {
 const ndjson = (...events: unknown[]): string => `${events.map((event) => JSON.stringify(event)).join('\n')}\n`;
 const initEvent = (id: unknown) => ({
   event: 'init', conversation_id: id,
-  init: { model: 'gemini-3.8-flash-low', cwd: 'C:/tmp', tools: ['invoke_subagent'], permission_mode: 'default' },
+  init: { model: 'gemini-helium-low', cwd: 'C:/tmp', tools: ['invoke_subagent'], permission_mode: 'default' },
 });
 const echoEvent = (text: string) => ({ event: 'step_update', step_update: { conversation_id: PARENT, step_index: 0, state: 'DONE', step_type: 'user_input', text_delta: text } });
 const subagentEvent = {
@@ -78,7 +78,7 @@ describe('runGeminiCliImageSession - 실행 방식', () => {
     expect(calls[0].command).toBe('agy');
     expect(calls[0].provider).toBe('gemini');
     expect(args[args.indexOf('--output-format') + 1]).toBe('stream-json');
-    expect(args[args.indexOf('--model') + 1]).toBe('gemini-3.8-flash-low');
+    expect(args[args.indexOf('--model') + 1]).toBe('gemini-helium-low');
     expect(args[args.indexOf('--print-timeout') + 1]).toBe('235s');
     for (const banned of ['--print', '-p', '--dangerously-skip-permissions']) expect(args).not.toContain(banned);
     expect(args.join(' ')).not.toContain('draw a teapot');
@@ -97,8 +97,8 @@ describe('runGeminiCliImageSession - 실행 방식', () => {
   it('이름을 준 모델이 앱 기본 모델보다 먼저다', async () => {
     const home = await tempHome();
     const { spawn, calls } = fakeSpawn(home, [{ folder: PARENT, files: [['a.jpg', 5]] }]);
-    await runGeminiCliImageSession('p', { model: ' gemini-3.8-flash-high ' }, makeDeps(home, spawn));
-    expect(calls[0].args[calls[0].args.indexOf('--model') + 1]).toBe('gemini-3.8-flash-high');
+    await runGeminiCliImageSession('p', { model: ' gemini-helium-high ' }, makeDeps(home, spawn));
+    expect(calls[0].args[calls[0].args.indexOf('--model') + 1]).toBe('gemini-helium-high');
   });
 
   it('취소 신호와 제한 시간을 spawn 에 그대로 넘긴다', async () => {

@@ -25,7 +25,7 @@ import { clearAgentDetectionCache, detectAgent } from '../agentCli/detect';
  * 여지가 남는다. 그 잔여분은 생성 시점에 걸러지므로 여기서 단언하지 않는다.
  */
 
-const VERSION_OK = { code: 0, stdout: '1.4.0', stderr: '' };
+const VERSION_OK = { code: 0, stdout: '1.6.4', stderr: '' };
 
 /** detectAgent가 실제로 spawn한 명령 목록 */
 function spawnedCommands(): Array<{ command: string; args: string[] }> {

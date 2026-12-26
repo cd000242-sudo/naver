@@ -5,11 +5,14 @@
 // (distinct from "설치 필요") and the connect button installs the pinned version into the app folder.
 // Pure: no imports besides a type.
 
+// [2026-12-26] agy: 1.6.1 replaced its whole model list (agentModelDefaults), and the new names need that version or newer.
+
 import type { AgentProvider } from './types.js';
 
 export const AGENT_MIN_VERSIONS: Readonly<Partial<Record<AgentProvider, string>>> = Object.freeze({
   codex: '0.159.0',
   claude: '2.1.293',
+  gemini: '1.6.1',
 });
 
 const SEMVER_TRIPLE = /(\d+)\.(\d+)\.(\d+)/;

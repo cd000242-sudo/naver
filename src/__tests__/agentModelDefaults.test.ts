@@ -36,10 +36,10 @@ describe('agent default models (2026-11-03)', () => {
 
   // [2026-11-17 owner] Gemini (agy) now defaults to 3.8 Flash as well.
   // [2026-12-25] Claude Code writes on Opus 5.6 (measured: better article, half the time, fewer tokens than Sonnet 5.5).
-  it('claude = claude-opus-5-6, codex = gpt-6.1-terra, gemini = gemini-3.8-flash-medium', () => {
+  it('claude = claude-opus-5-6, codex = gpt-6.1-terra, gemini = gemini-helium-medium', () => {
     expect(AGENT_DEFAULT_MODELS.claude).toBe('claude-opus-5-6');
     expect(AGENT_DEFAULT_MODELS.codex).toBe('gpt-6.1-terra');
-    expect(resolveAgentRunModel('gemini', '')).toBe('gemini-3.8-flash-medium');
+    expect(resolveAgentRunModel('gemini', '')).toBe('gemini-helium-medium');
   });
 
   it('a named model wins over the default; blank falls to the default', () => {
@@ -100,7 +100,7 @@ describe('agent default models (2026-11-03)', () => {
     expect(describeAgentModelLine('claude', '')).toBe('기본 모델: Opus 5.6');
     expect(describeAgentModelLine('codex', undefined)).toBe('기본 모델: GPT-6.1 Terra');
     expect(describeAgentModelLine('codex', 'gpt-6-astra')).toBe('모델: gpt-6-astra');
-    expect(describeAgentModelLine('gemini', '')).toBe('기본 모델: Gemini 3.8 Flash');
+    expect(describeAgentModelLine('gemini', '')).toBe('기본 모델: Gemini Helium');
   });
 
   it('renderer wiring: card status line, inline registration, fingerprint', () => {
