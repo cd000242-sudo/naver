@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T17:00:51.504Z",
+  "generatedAt": "2026-12-27T21:29:08.414Z",
   "rules": "2026-12-25-angle",
   "model": "opus",
   "packs": [
@@ -2020,154 +2020,6 @@
         ]
       },
       "at": "2026-12-25T20:32:00.613Z",
-      "rules": "2026-12-25-angle",
-      "provider": "claude"
-    },
-    {
-      "id": "de8f789c86def1eb",
-      "keyword": "얼마나 예뻤길래 가요대전을 영화제로 만들어버린",
-      "category": "문화·연예",
-      "urls": [
-        "https://blog.naver.com/minariari/224530994188",
-        "https://blog.naver.com/orotday/224530607525"
-      ],
-      "pack": {
-        "seen": "23세 안유진이 가요대전에서 영화제 여배우 같은 드레스를 입어 예뻤다는 이야기",
-        "hooks": [
-          {
-            "word": "청바지 멤버들",
-            "text": "아이브 멤버들이 청바지를 입은 사이에서 안유진 홀로 드레스 차림이었다.",
-            "url": "https://blog.naver.com/orotday/224530607525"
-          },
-          {
-            "word": "수지 2부 드레스",
-            "text": "지난 5월 백상에서 수지가 입은 2부 드레스도 같은 리차드 퀸 컬렉션이다.",
-            "url": "https://blog.naver.com/orotday/224530607525"
-          },
-          {
-            "word": "어깨 덮는 옷",
-            "text": "런웨이 모델은 어깨를 감싸는 형태로 입었지만 안유진은 어깨를 드러냈다.",
-            "url": "https://blog.naver.com/minariari/224530994188"
-          },
-          {
-            "word": "웨딩드레스숍",
-            "text": "국내 웨딩드레스숍에서도 같은 튜브톱 디자인을 볼 수 있다.",
-            "url": "https://blog.naver.com/orotday/224530607525"
-          },
-          {
-            "word": "수천만원대 주얼리",
-            "text": "풍성한 드레스에 수천만원대 주얼리까지 착용했다.",
-            "url": "https://blog.naver.com/orotday/224530607525"
-          }
-        ],
-        "angles": [
-          {
-            "kind": "나란히 비교",
-            "why": "수지의 백상 드레스와 같은 컬렉션인 줄 모르고 지나친 사람이 많아서",
-            "photo": "안유진과 수지의 꽃 장식 드레스 전신을 나란히 붙인 컷",
-            "facts": [
-              {
-                "text": "수지는 지난 5월 백상예술대상 2부에서 블랙과 화이트에 큰 꽃 장식 드레스를 입었다.",
-                "url": "https://blog.naver.com/orotday/224530607525"
-              },
-              {
-                "text": "두 사람 모두 리차드 퀸의 2025 F/W 컬렉션을 선택했다.",
-                "url": "https://blog.naver.com/orotday/224530607525"
-              },
-              {
-                "text": "리차드 퀸은 영국 디자이너 브랜드다.",
-                "url": "https://blog.naver.com/minariari/224530994188"
-              },
-              {
-                "text": "안유진이 가요대전에서 입은 드레스는 이 컬렉션의 15번 룩이다.",
-                "url": "https://blog.naver.com/minariari/224530994188"
-              },
-              {
-                "text": "안유진 드레스는 블랙 튜브톱에 화이트 튤 스커트와 커다란 장미가 달렸다.",
-                "url": "https://blog.naver.com/orotday/224530607525"
-              }
-            ],
-            "titles": [
-              "안유진 장미 드레스, 5월 백상 수지 옷과 같은 컬렉션이었다",
-              "수지가 백상에서, 안유진이 가요대전에서.. 둘 다 고른 꽃 드레스 어디 옷?"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "옆 사람",
-            "why": "독사진만 봐서는 옆 멤버들이 무엇을 입었는지 알 수 없어서",
-            "photo": "청바지 차림 멤버들 사이에 드레스로 선 안유진 단체 컷",
-            "facts": [
-              {
-                "text": "가요대전에서 아이브 멤버들은 청바지를 입었다.",
-                "url": "https://blog.naver.com/orotday/224530607525"
-              },
-              {
-                "text": "안유진은 그 사이에서 홀로 여배우처럼 드레스를 입고 등장했다.",
-                "url": "https://blog.naver.com/orotday/224530607525"
-              },
-              {
-                "text": "보통 걸그룹은 레드카펫에서 멤버들끼리 비슷한 콘셉트로 입는다.",
-                "url": "https://blog.naver.com/orotday/224530607525"
-              },
-              {
-                "text": "23세 안유진은 이날 가요대전 MC를 맡았다.",
-                "url": "https://blog.naver.com/minariari/224530994188"
-              },
-              {
-                "text": "안유진의 드레스는 화이트 튤 스커트에 커다란 장미가 달린 옷이다.",
-                "url": "https://blog.naver.com/orotday/224530607525"
-              },
-              {
-                "text": "팬들 사이에서도 영화제 같다며 감탄하는 반응이 나왔다.",
-                "url": "https://blog.naver.com/orotday/224530607525"
-              }
-            ],
-            "titles": [
-              "멤버들은 청바지, 안유진만 장미 드레스.. 같은 날 아이브 맞아?",
-              "청바지 입은 아이브 사이, 혼자 드레스 입고 MC 본 23세 안유진"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "보이는 것",
-            "why": "안유진이 입은 모습과 런웨이 원래 모습이 어떻게 다른지 덜 알려져서",
-            "photo": "어깨를 드러낸 안유진과 어깨를 감싼 런웨이 모델 컷",
-            "facts": [
-              {
-                "text": "런웨이 모델은 이 드레스를 어깨를 감싸는 형태로 착용했다.",
-                "url": "https://blog.naver.com/minariari/224530994188"
-              },
-              {
-                "text": "안유진은 어깨를 드러내 튜브톱으로 연출했다.",
-                "url": "https://blog.naver.com/minariari/224530994188"
-              },
-              {
-                "text": "상체는 슬림한 블랙 튜브톱이고 골반 아래로 화이트 튤 스커트가 펼쳐진다.",
-                "url": "https://blog.naver.com/minariari/224530994188"
-              },
-              {
-                "text": "머리는 잔머리 없이 깔끔하게 올려 묶고 쇼메 주얼리를 매치했다.",
-                "url": "https://blog.naver.com/minariari/224530994188"
-              },
-              {
-                "text": "국내 웨딩드레스숍 프리다브라이덜에서도 같은 튜브톱 디자인을 볼 수 있다.",
-                "url": "https://blog.naver.com/orotday/224530607525"
-              }
-            ],
-            "titles": [
-              "어깨 덮는 드레스였는데.. 안유진은 런웨이와 다르게 입었다",
-              "웨딩드레스숍에도 있다고? 안유진이 가요대전에 입은 검정 튜브톱 드레스"
-            ],
-            "search": ""
-          }
-        ],
-        "avoid": [
-          "영화제 같다, 배우상이다 하는 감탄만 되풀이하는 글",
-          "자료에 없는 드레스값·주얼리값을 짐작하거나 멤버 옷을 깎아내리는 글"
-        ]
-      },
-      "at": "2026-12-26T00:44:49.926Z",
       "rules": "2026-12-25-angle",
       "provider": "claude"
     },
@@ -4769,161 +4621,6 @@
       "provider": "claude"
     },
     {
-      "id": "40d4feb1c43e504e",
-      "keyword": "김영희 2026 KBS 연예대상 대상",
-      "category": "문화·연예",
-      "urls": [
-        "https://blog.naver.com/thanatosv/224532063361",
-        "https://blog.naver.com/thanatosv/224532062767",
-        "https://blog.naver.com/travelhyuk/224532053507",
-        "https://blog.naver.com/thanatosv/224532038895",
-        "https://blog.naver.com/thanatosv/224532036414"
-      ],
-      "pack": {
-        "seen": "김영희가 '말자쇼'로 긴 공백기를 딛고 생애 첫 KBS 연예대상을 받으며 눈물",
-        "hooks": [
-          {
-            "word": "맥줏집 공연",
-            "text": "일이 많지 않던 시절 김영희는 맥줏집에서 짧은 스탠드업 공연을 이어갔다.",
-            "url": "https://blog.naver.com/thanatosv/224532062767"
-          },
-          {
-            "word": "비워둔 일정",
-            "text": "다음 녹화가 확정되기 전까지 일정을 비워둔다고 1주년 방송에서 고백했다.",
-            "url": "https://blog.naver.com/thanatosv/224532063361"
-          },
-          {
-            "word": "개콘 세 번째",
-            "text": "개그콘서트 활약으로 대상을 받은 건 박준형, 김준호에 이어 세 번째다.",
-            "url": "https://blog.naver.com/travelhyuk/224532053507"
-          },
-          {
-            "word": "사연 1,000개",
-            "text": "말자쇼에 1년 동안 접수된 관객 사연이 약 1,000개에 이르렀다.",
-            "url": "https://blog.naver.com/thanatosv/224532063361"
-          },
-          {
-            "word": "월요일 밤 10시",
-            "text": "시청률이 잘 나오지 않는 시간대에 관객 고민을 즉석에서 받아 한 시간을 이끈다.",
-            "url": "https://blog.naver.com/travelhyuk/224532053507"
-          }
-        ],
-        "angles": [
-          {
-            "kind": "예전과 지금",
-            "why": "대상 소식은 봤어도 일 없던 때 어느 무대에 섰는지는 잘 모른다",
-            "photo": "작은 무대에서 마이크를 잡고 공연하는 김영희",
-            "facts": [
-              {
-                "text": "일이 많지 않던 시절 맥줏집에서 짧은 스탠드업 공연을 이어갔다.",
-                "url": "https://blog.naver.com/thanatosv/224532062767"
-              },
-              {
-                "text": "연극 무대에서는 비어 있는 대사를 애드리브로 채웠다.",
-                "url": "https://blog.naver.com/thanatosv/224532062767"
-              },
-              {
-                "text": "그 경험이 고민을 듣고 즉석에서 답하는 말자 할매 캐릭터의 바탕이 됐다.",
-                "url": "https://blog.naver.com/thanatosv/224532062767"
-              },
-              {
-                "text": "2023년 개그콘서트가 부활하며 말자 할매로 재기에 성공했다.",
-                "url": "https://blog.naver.com/travelhyuk/224532053507"
-              },
-              {
-                "text": "26일 서울 여의도 KBS홀에서 '말자쇼'로 대상 트로피를 받았다.",
-                "url": "https://www.newsis.com/view/NISX20261227_0003924512"
-              }
-            ],
-            "titles": [
-              "맥줏집에서 짧은 공연하던 개그우먼, KBS홀 대상 트로피 든 김영희였다",
-              "연극 빈 대사 애드리브로 채우던 김영희.. 그 실력이 말자 할매가 됐다고?"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "나란히 비교",
-            "why": "개콘 스타는 많았는데 대상까지 간 사람이 누구였는지 헷갈린다",
-            "photo": "대상 트로피를 들고 무대에 선 김영희",
-            "facts": [
-              {
-                "text": "개그콘서트 활약으로 KBS 연예대상을 받은 건 김영희가 세 번째다.",
-                "url": "https://blog.naver.com/travelhyuk/224532053507"
-              },
-              {
-                "text": "첫 번째는 2003년 박준형이었다.",
-                "url": "https://blog.naver.com/travelhyuk/224532053507"
-              },
-              {
-                "text": "두 번째는 2013년 김준호였다.",
-                "url": "https://blog.naver.com/travelhyuk/224532053507"
-              },
-              {
-                "text": "말자쇼는 개그콘서트 코너 '소통왕 말자 할매'를 독립시켜 만든 프로그램이다.",
-                "url": "https://blog.naver.com/travelhyuk/224532053507"
-              },
-              {
-                "text": "말자 할매 코너는 2023년 11월에 출발했다.",
-                "url": "https://blog.naver.com/thanatosv/224532063361"
-              },
-              {
-                "text": "김영희는 2010년 KBS 25기 공채 개그맨이다.",
-                "url": "https://news.jtbc.co.kr/article/NB12334950?influxDiv=NAVER"
-              }
-            ],
-            "titles": [
-              "개그콘서트로 연예대상 받은 세 번째 사람 김영희, 앞의 두 명은 누구?",
-              "박준형이 받은 게 2003년.. 개콘으로 대상 탄 김영희는 몇 번째일까"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "뜻밖의 사실",
-            "why": "말자쇼가 잘됐는데도 김영희가 마음을 못 놓았다는 게 의외라서",
-            "photo": "말자 할매 분장으로 방청객 사연을 듣는 김영희",
-            "facts": [
-              {
-                "text": "1주년 방송에서 다음 녹화가 확정되기 전까지 일정을 비워둔다고 고백했다.",
-                "url": "https://blog.naver.com/thanatosv/224532063361"
-              },
-              {
-                "text": "이 고백은 프로그램의 성공 뒤에도 이어진 불안과 책임감을 보여줬다.",
-                "url": "https://blog.naver.com/thanatosv/224532063361"
-              },
-              {
-                "text": "말자쇼 숏폼 콘텐츠의 합산 조회수는 10억 회를 넘긴 것으로 소개됐다.",
-                "url": "https://blog.naver.com/thanatosv/224532063361"
-              },
-              {
-                "text": "1년 동안 접수된 관객 사연은 약 1,000개에 이르렀다.",
-                "url": "https://blog.naver.com/thanatosv/224532063361"
-              },
-              {
-                "text": "12월 7일 방송은 전국 시청률 3.8%로 자체 최고 기록을 세웠다.",
-                "url": "https://blog.naver.com/thanatosv/224532063361"
-              },
-              {
-                "text": "2027년 구체적인 새 시즌 일정은 확정되지 않았다.",
-                "url": "https://blog.naver.com/thanatosv/224532063361"
-              }
-            ],
-            "titles": [
-              "다음 녹화 잡힐 때까지 일정 비워둔다는 대상 수상자, 김영희였다",
-              "숏폼 10억 회 넘긴 말자쇼.. 그런데 김영희는 일정을 비워두고 기다렸다"
-            ],
-            "search": ""
-          }
-        ],
-        "avoid": [
-          "부모 빚투 논란과 과거 비호감 발언을 다시 꺼내 앞세우는 방향",
-          "김종민 내년 대상설처럼 블로거 개인 추측을 사실로 쓰는 방향"
-        ]
-      },
-      "at": "2026-12-26T18:49:40.317Z",
-      "rules": "2026-12-25-angle",
-      "provider": "claude"
-    },
-    {
       "id": "ae9071d2abe06566",
       "keyword": "카스트로를 3루수로 KIA 이범호 감독의",
       "category": "스포츠·게임",
@@ -5587,153 +5284,6 @@
       "provider": "claude"
     },
     {
-      "id": "247b6cf9c0f4949e",
-      "keyword": "집값 빼고 금융자산만 10억 이상",
-      "category": "생활경제·주거",
-      "urls": [
-        "https://blog.naver.com/kusi1004/224531393867"
-      ],
-      "pack": {
-        "seen": "집값 빼고 금융자산 10억 이상 가진 한국인이 54만 5,000명, 인구 1%를 넘었다",
-        "hooks": [
-          {
-            "word": "27년 9개월",
-            "text": "월 300만원씩 저축해 이자와 투자 수익 없이 10억원을 모으는 데 걸리는 시간이다.",
-            "url": "https://blog.naver.com/kusi1004/224531393867"
-          },
-          {
-            "word": "월평균 250만원",
-            "text": "금융자산 10억원에 연 3% 수익이 난다고 가정한 세전 금액이다.",
-            "url": "https://blog.naver.com/kusi1004/224531393867"
-          },
-          {
-            "word": "300억원 이상",
-            "text": "금융자산만 이만큼 가진 초고자산가가 1만 명이 넘는다.",
-            "url": "https://blog.naver.com/kusi1004/224531393867"
-          },
-          {
-            "word": "1억 4,890만원",
-            "text": "국내 가구의 평균 금융자산으로 전년보다 8.8% 늘었다.",
-            "url": "https://weekly.chosun.com/news/articleView.html?idxno=60385"
-          },
-          {
-            "word": "예적금 앞지른 주식",
-            "text": "한국 부자들의 전체 자산에서 주식 비중이 예적금 비중을 앞질렀다.",
-            "url": "https://blog.naver.com/kusi1004/224531393867"
-          }
-        ],
-        "angles": [
-          {
-            "kind": "돈과 값",
-            "why": "10억이 크다는데 모으는 시간과 다달이 생기는 돈은 감이 안 와서",
-            "photo": "통장과 계산기, 만원권이 함께 놓인 책상",
-            "facts": [
-              {
-                "text": "월 300만원씩 이자와 투자 수익 없이 10억원을 모으려면 약 27년 9개월이 걸린다.",
-                "url": "https://blog.naver.com/kusi1004/224531393867"
-              },
-              {
-                "text": "금융자산 10억원에 연 3% 수익을 가정하면 연간 3,000만원이다.",
-                "url": "https://blog.naver.com/kusi1004/224531393867"
-              },
-              {
-                "text": "이를 월평균으로 따지면 250만원에 해당한다.",
-                "url": "https://blog.naver.com/kusi1004/224531393867"
-              },
-              {
-                "text": "이 금액은 세전이며 실제 수익률은 달라질 수 있다.",
-                "url": "https://blog.naver.com/kusi1004/224531393867"
-              },
-              {
-                "text": "집값이 10억원 올랐다고 해서 매달 생활비가 늘어나는 것은 아니다.",
-                "url": "https://blog.naver.com/kusi1004/224531393867"
-              }
-            ],
-            "titles": [
-              "매달 300만원씩 꼬박 모아도.. 10억 통장까지 몇 년 걸릴까",
-              "연 3%로 월 250만원 받으려면.. 통장에 얼마 있어야 할까"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "뜻밖의 사실",
-            "why": "10억 부자 수만 알려졌지 그 안에서 돈이 어디 몰렸는지는 덜 알려져서",
-            "photo": "높이 차이가 크게 나는 동전 탑 두 개",
-            "facts": [
-              {
-                "text": "금융자산만 300억원 이상인 사람이 1만 명이 넘는다.",
-                "url": "https://blog.naver.com/kusi1004/224531393867"
-              },
-              {
-                "text": "300억원 이상 초고자산가는 전체 부자의 2.2%에 불과하다.",
-                "url": "https://blog.naver.com/kusi1004/224531393867"
-              },
-              {
-                "text": "이들이 한국 부자들이 보유한 금융자산의 46.6%를 차지한다.",
-                "url": "https://blog.naver.com/kusi1004/224531393867"
-              },
-              {
-                "text": "금융자산만 100억원 이상 보유한 사람은 약 4만 5,700명이다.",
-                "url": "https://blog.naver.com/kusi1004/224531393867"
-              },
-              {
-                "text": "여기서 부자는 부동산을 빼고 금융자산만 10억원 이상 가진 사람이다.",
-                "url": "https://blog.naver.com/kusi1004/224531393867"
-              }
-            ],
-            "titles": [
-              "300억 넘게 가진 사람이 1만 명.. 한국 부자들 돈 절반 가까이 쥐었다",
-              "10억 부자도 다 같은 부자가 아니네요.. 돈의 46.6%가 몰린 곳"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "나란히 비교",
-            "why": "상위 1% 말고 보통 가구 평균과 견주면 우리 집은 어디쯤인지 궁금해서",
-            "photo": "식탁 위에 펼쳐 놓은 통장과 가계부",
-            "facts": [
-              {
-                "text": "국내 가구의 평균 금융자산은 1억 4,890만원으로 전년보다 8.8% 늘었다.",
-                "url": "https://weekly.chosun.com/news/articleView.html?idxno=60385"
-              },
-              {
-                "text": "가구 평균 실물자산은 4억 4,588만원으로 3.7% 증가했다.",
-                "url": "https://weekly.chosun.com/news/articleView.html?idxno=60385"
-              },
-              {
-                "text": "국내 가구의 평균 자산은 6억원에 육박했다.",
-                "url": "https://weekly.chosun.com/news/articleView.html?idxno=60385"
-              },
-              {
-                "text": "자산 불평등은 통계 작성 이후 역대 최대로 벌어졌다.",
-                "url": "https://weekly.chosun.com/news/articleView.html?idxno=60385"
-              },
-              {
-                "text": "금융자산만 10억원 이상 가진 사람은 전체 인구의 1.07%로 추산된다.",
-                "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750217"
-              },
-              {
-                "text": "5억원짜리 집과 금융자산 10억원을 갖고 빚이 없으면 순자산은 15억원이다.",
-                "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750217"
-              }
-            ],
-            "titles": [
-              "우리 집 통장은 평균쯤 될까.. 한 집 금융자산 1억 4,890만원이라는데",
-              "10억 부자 부럽다가 멈칫.. 한국 가구 평균 금융자산은 얼마일까"
-            ],
-            "search": ""
-          }
-        ],
-        "avoid": [
-          "양도세·집값 여야 공방으로 틀면 정치 다툼 글이 된다",
-          "개인 부자 수와 가구 평균은 기준이 달라 몇 배라고 셈하면 위험하다"
-        ]
-      },
-      "at": "2026-12-26T18:49:40.317Z",
-      "rules": "2026-12-25-angle",
-      "provider": "claude"
-    },
-    {
       "id": "3d2164160e5f3080",
       "keyword": "HPT6 탄력크림 성분을 세럼으로 탄력",
       "category": "패션·뷰티",
@@ -6285,157 +5835,6 @@
       "provider": "claude"
     },
     {
-      "id": "cf2bca76f33f8420",
-      "keyword": "진짜 2천이면 스포티지 누가 사나",
-      "category": "자동차·IT",
-      "urls": [
-        "https://blog.naver.com/tripfirstclass/224531551735",
-        "https://blog.naver.com/gdora/224519464727"
-      ],
-      "pack": {
-        "seen": "중국서 1시간에 4만 6천 대 팔린 샤오펑 L03, 스포티지보다 폭 넓다",
-        "hooks": [
-          {
-            "word": "무중력 조수석",
-            "text": "조수석은 다리받침을 펴고 눕듯이 기대며 14곳 마사지까지 된다.",
-            "url": "https://blog.naver.com/tripfirstclass/224531551735"
-          },
-          {
-            "word": "앞쪽 102L 트렁크",
-            "text": "전기차 버전은 앞쪽에 102L짜리 트렁크가 하나 더 있다.",
-            "url": "https://blog.naver.com/tripfirstclass/224531551735"
-          },
-          {
-            "word": "4,999만원 모델Y",
-            "text": "L03의 국내 예상값이 모델Y 후륜구동과 겹치는 4천만~5천만원대다.",
-            "url": "https://blog.naver.com/tripfirstclass/224531551735"
-          },
-          {
-            "word": "보조금 60점",
-            "text": "정부 평가 100점 중 60점을 넘겨야 보조금을 받을 수 있다.",
-            "url": "https://blog.naver.com/tripfirstclass/224531551735"
-          },
-          {
-            "word": "26.8인치 앞 유리",
-            "text": "앞 유리에 26.8인치 크기로 정보를 띄우는 장치가 기본이다.",
-            "url": "https://blog.naver.com/tripfirstclass/224531551735"
-          }
-        ],
-        "angles": [
-          {
-            "kind": "돈과 값",
-            "why": "2천만원대라는 말만 돌고 한국에서 낼 값은 덜 알려져서",
-            "photo": "샤오펑 모나 L03 앞모습이 크게 보이는 외관 사진",
-            "facts": [
-              {
-                "text": "중국 시작가 12만 3,800위안을 환산하면 약 2,500만원이다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "업계는 국내에 내놓을 차 값을 4천만~5천만원대로 보고 있다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "모델Y 후륜구동은 4,999만원이라 더 무난한 선택일 수 있다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "한국에 온다 해도 빨라야 2027년 상반기다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "같은 브랜드에서도 G6나 X9가 먼저 거론되고 있다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              }
-            ],
-            "titles": [
-              "중국선 2,500만원인데.. 한국 오면 모델Y 값 된다는 샤오펑 SUV"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "보이는 것",
-            "why": "값과 주문량에 가려 차 안에 뭐가 들었는지는 덜 나와서",
-            "photo": "다리받침을 펴고 뒤로 기울인 L03 조수석",
-            "facts": [
-              {
-                "text": "조수석은 다리받침을 펴고 눕듯이 기대는 무중력 모드를 갖췄다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "조수석에는 14곳 마사지 기능도 들어갔다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "스피커는 20개가 달렸고 가운데 화면은 15.6인치다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "앞 유리에 26.8인치 크기로 정보를 띄우는 장치가 기본이다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "짐칸은 중국 기준 539L, 뒷좌석을 접으면 1,640L까지 늘어난다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "전기차 버전은 앞쪽에 102L짜리 트렁크가 하나 더 있다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              }
-            ],
-            "titles": [
-              "눕듯이 기대는 조수석에 마사지 14곳.. 이게 샤오펑 SUV라고?",
-              "앞쪽에 102L 트렁크가 또 있네요.. 짐칸 두 개인 샤오펑 전기 SUV"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "조건과 예외",
-            "why": "한국에 와도 보조금과 주행 보조가 그대로 될지 몰라서",
-            "photo": "L03 운전석에서 본 운전대와 가운데 화면",
-            "facts": [
-              {
-                "text": "보조금은 정부 평가 100점 중 60점을 넘겨야 받을 수 있다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "BYD도 이 보조금 평가에서 떨어졌다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "BYD는 한국 진출 2년 차에 수입차 4위에 올랐다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "주행 보조는 국내 인증을 거쳐야 어디까지 쓸 수 있을지 알 수 있다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "12월 1일 한국 대표가 취임해 출시 준비가 막바지라는 해석이 나온다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              },
-              {
-                "text": "L03이 한국행 모델로 정해졌다는 말은 소문이고 확정된 건 없다.",
-                "url": "https://blog.naver.com/tripfirstclass/224531551735"
-              }
-            ],
-            "titles": [
-              "BYD도 보조금 평가에서 떨어졌다.. 샤오펑 L03이 넘어야 할 점수",
-              "자랑하던 주행 보조, 한국선 어디까지 될지 모른다는 샤오펑 SUV"
-            ],
-            "search": ""
-          }
-        ],
-        "avoid": [
-          "한국에서도 2천만원대에 살 수 있는 것처럼 쓰는 방향",
-          "한국 출시가 확정된 것처럼 소문을 사실로 쓰는 방향"
-        ]
-      },
-      "at": "2026-12-26T18:49:40.317Z",
-      "rules": "2026-12-25-angle",
-      "provider": "claude"
-    },
-    {
       "id": "16bc68e84688a6f4",
       "keyword": "모자까지 달려서 너무 귀여운데 가격은",
       "category": "여행·생활",
@@ -6545,307 +5944,6 @@
         "avoid": [
           "후드·모자 낱말만 겹치는 흉기 사건이나 정준영 옛 기사를 엮는 방향",
           "자료에 없는 품절, 할인, 협찬 여부를 짐작해 쓰는 방향"
-        ]
-      },
-      "at": "2026-12-26T18:49:40.317Z",
-      "rules": "2026-12-25-angle",
-      "provider": "claude"
-    },
-    {
-      "id": "041f680e2881b20f",
-      "keyword": "증상 있다면 당장 병원가세요 뇌종양",
-      "category": "건강",
-      "urls": [
-        "https://blog.naver.com/nagoya07/224531894423",
-        "https://blog.naver.com/el512/224528912101",
-        "https://blog.naver.com/nagoya07/224529247059",
-        "https://blog.naver.com/nagoya07/224525213194"
-      ],
-      "pack": {
-        "seen": "아침에 심해지는 두통, 구토, 시야 이상 등 뇌종양 초기증상 4가지 나열",
-        "hooks": [
-          {
-            "word": "젓가락질",
-            "text": "한쪽 팔다리에 힘이 빠지거나 감각이 둔해지면 젓가락질이 서툴러질 수 있다.",
-            "url": "https://blog.naver.com/nagoya07/224531894423"
-          },
-          {
-            "word": "안경 도수",
-            "text": "도수를 맞춰도 침침함이 그대로라면 눈 문제만이 아닐 수 있다.",
-            "url": "https://blog.naver.com/nagoya07/224531894423"
-          },
-          {
-            "word": "점잖던 사람",
-            "text": "점잖던 사람이 갑자기 화를 잘 내는 변화가 나타날 수 있다.",
-            "url": "https://blog.naver.com/nagoya07/224531894423"
-          },
-          {
-            "word": "10만 명당 20명",
-            "text": "뇌종양은 인구 10만 명당 연간 20명 정도 생기는 비교적 드문 질환이다.",
-            "url": "https://blog.naver.com/nagoya07/224531894423"
-          },
-          {
-            "word": "발작 5분",
-            "text": "발작이 5분 이상 이어지면 응급 진료가 필요하다.",
-            "url": "https://blog.naver.com/nagoya07/224531894423"
-          }
-        ],
-        "angles": [
-          {
-            "kind": "보이는 것",
-            "why": "두통만 떠올렸지 밥상과 안경에서 보이는 변화는 잘 모른다",
-            "photo": "젓가락으로 집던 반찬을 놓치는 손과 식탁 위 안경",
-            "facts": [
-              {
-                "text": "한쪽 팔다리에 힘이 빠지거나 감각이 둔해지고 젓가락질이 서툴러질 수 있다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "안경 도수를 맞춰도 침침함이 그대로라면 눈 문제만이 아닐 수 있다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "종양이 시신경을 압박하면 시력 저하와 시야장애가 나타날 수 있다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "시야 한쪽이 가려져 옆에서 오는 것을 자꾸 못 본다면 주의가 필요하다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "힘 빠짐과 언어 이상이 며칠에서 몇 주에 걸쳐 심해지면 진료를 미루지 말아야 한다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              }
-            ],
-            "titles": [
-              "젓가락질이 갑자기 서툴러졌다면.. 손 말고 뇌를 봐야 할 때가 있다",
-              "안경 도수 맞춰도 침침한 눈, 뇌종양 볼 때 같이 살피는 신호였다"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "옆 사람",
-            "why": "본인은 모르고 지나가니 가족이 무엇을 봐야 할지 궁금하다",
-            "photo": "거실에서 멍하니 앉은 사람을 바라보는 가족의 뒷모습",
-            "facts": [
-              {
-                "text": "점잖던 사람이 갑자기 화를 잘 내거나 기억력이 떨어질 수 있다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "멍해지는 시간이 늘 수 있다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "이런 변화는 본인보다 가족이 먼저 알아채는 경우가 많다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "두통과 함께 의식이 흐려지고 자꾸 잠만 자려 한다면 기다리지 말아야 한다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "말이 어눌해지거나 단어가 잘 떠오르지 않는 것도 신경학적 신호다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              }
-            ],
-            "titles": [
-              "점잖던 사람이 버럭.. 뇌종양 신호, 가족이 먼저 알아챈다고?",
-              "자꾸 잠만 자려는 가족, 두통까지 있다면 기다리면 안 되는 때"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "조건과 예외",
-            "why": "두통은 흔한데 어디서부터 검사나 응급실인지 헷갈린다",
-            "photo": "진통제 한 알과 두통 시작 날짜를 적은 메모지",
-            "facts": [
-              {
-                "text": "뇌종양은 인구 10만 명당 연간 20명 정도 생기는 비교적 드문 질환이다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "두통은 대부분 긴장성 두통이나 편두통 같은 흔한 원인이 많다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "두통이 새로 생겼거나 점점 심해지고 구토, 시력 변화, 힘 빠짐이 함께 오면 검사를 받는다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "처음 겪는 발작이 생기거나 발작이 5분 이상 이어지면 응급 진료가 필요하다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "한쪽 얼굴이 처지고 말이 어눌하며 힘이 빠지면 뇌졸중일 수도 있어 즉시 응급실로 간다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              },
-              {
-                "text": "진료 전에 두통이 시작된 시기와 달라진 양상, 함께 나타난 증상을 적어 가면 도움이 된다.",
-                "url": "https://blog.naver.com/nagoya07/224531894423"
-              }
-            ],
-            "titles": [
-              "한 해 10만 명당 20명 뇌종양, 두통을 그냥 넘기면 안 되는 때는",
-              "발작이 5분 이상 이어지면 응급 진료.. 처음 겪었다면 더 짧아도 간다"
-            ],
-            "search": ""
-          }
-        ],
-        "avoid": [
-          "두통이나 건망증 하나로 뇌종양이라고 단정해 겁주는 글",
-          "앉았다 일어날 때 허리·다리 통증을 뇌종양 신호로 엮는 글"
-        ]
-      },
-      "at": "2026-12-26T18:49:40.317Z",
-      "rules": "2026-12-25-angle",
-      "provider": "claude"
-    },
-    {
-      "id": "994b585f76ad51c3",
-      "keyword": "전업주부 국민연금 58세에 처음 가입하려는데",
-      "category": "생활경제·주거",
-      "urls": [
-        "https://blog.naver.com/8starstarstar8/224531853299"
-      ],
-      "pack": {
-        "seen": "58세에 처음 가입하면 65세까지 내도 7년뿐, 10년에서 3년이 모자란다",
-        "hooks": [
-          {
-            "word": "342만원",
-            "text": "기준소득월액 100만원으로 36개월을 추납할 때의 단순 계산 금액이다.",
-            "url": "https://blog.naver.com/8starstarstar8/224531853299"
-          },
-          {
-            "word": "한 달 납부 이력",
-            "text": "전업주부는 과거 보험료를 한 달 이상 낸 뒤의 적용 제외 기간 등이 있어야 추납할 수 있다.",
-            "url": "https://blog.naver.com/8starstarstar8/224531853299"
-          },
-          {
-            "word": "386만명",
-            "text": "공단이 지역가입자로 편입하려는 전업주부 등 무소득 배우자의 수다.",
-            "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285778"
-          },
-          {
-            "word": "결혼 전 3년",
-            "text": "과거에 3년을 냈다면 앞으로 7년을 더해 10년을 채울 수 있다.",
-            "url": "https://blog.naver.com/8starstarstar8/224531853299"
-          },
-          {
-            "word": "119개월 치",
-            "text": "추후납부로 추가 인정받을 수 있는 가입기간의 최대치다.",
-            "url": "https://blog.naver.com/8starstarstar8/224531853299"
-          }
-        ],
-        "angles": [
-          {
-            "kind": "돈과 값",
-            "why": "3년 치를 한꺼번에 내면 얼마인지, 나도 낼 수 있는지 모른다",
-            "photo": "계산기 옆에 놓인 연금 고지서와 만원권",
-            "facts": [
-              {
-                "text": "보험료율 9.5%, 기준소득월액 100만원이면 월 보험료는 9만5,000원이다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531853299"
-              },
-              {
-                "text": "부족한 3년, 36개월을 추납하면 단순 계산으로 342만원이다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531853299"
-              },
-              {
-                "text": "12개월 추납은 114만원, 24개월 추납은 228만원이다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531853299"
-              },
-              {
-                "text": "전업주부는 보험료를 한 달 이상 낸 뒤 적용 제외된 기간 등이 있어야 추납할 수 있다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531853299"
-              },
-              {
-                "text": "한 번도 낸 적이 없으면 전업주부로 지낸 기간은 추납 대상에서 제외된다.",
-                "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780043"
-              },
-              {
-                "text": "실제 추납보험료는 관련 산정 기준에 따라 결정된다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531853299"
-              }
-            ],
-            "titles": [
-              "국민연금 36개월에 342만원.. 같은 전업주부인데 못 내는 사람은?",
-              "월 9만5,000원 국민연금.. 전업주부가 3년 치 한꺼번에 내면 얼마?"
-            ],
-            "search": "전업주부 국민연금 추납 계산"
-          },
-          {
-            "kind": "다음 일",
-            "why": "내년에 추진된다는데 내가 들어가는지, 뭐가 바뀌는지 모른다",
-            "photo": "새해 달력 옆에 펼쳐 둔 국민연금 안내문",
-            "facts": [
-              {
-                "text": "국민연금공단이 내년 중점 사업으로 '1인 1연금'을 추진한다.",
-                "url": "https://www.hankookilbo.com/news/article/A2026121513170003806?did=NA"
-              },
-              {
-                "text": "전업주부 등 무소득 배우자 약 386만명을 지역가입자로 편입하는 내용이다.",
-                "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285778"
-              },
-              {
-                "text": "법이 개정돼 무소득 배우자가 납부예외자가 되면 추후납부를 이용할 수 있게 된다.",
-                "url": "https://www.hankookilbo.com/news/article/A2026121513170003806?did=NA"
-              },
-              {
-                "text": "추후납부로 인정받을 수 있는 가입기간은 최대 119개월이다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531853299"
-              },
-              {
-                "text": "개편 전까지 무소득 배우자는 임의가입을 통해 국민연금에 가입할 수 있다.",
-                "url": "http://www.joseilbo.com/news/news_read.php?uid=577902&class=1&grp="
-              },
-              {
-                "text": "임의가입은 보험료를 본인이 전액 부담해야 한다.",
-                "url": "http://www.joseilbo.com/news/news_read.php?uid=577902&class=1&grp="
-              }
-            ],
-            "titles": [
-              "“결혼하면 국민연금 제외?” 전업주부 등 386만명, 내년엔 뭐가 달라지나",
-              "국민연금 119개월 치 나중에 낸다? 전업주부, 법 바뀌면 생기는 일"
-            ],
-            "search": "전업주부 국민연금 가입"
-          },
-          {
-            "kind": "조건과 예외",
-            "why": "결혼 전 잠깐 낸 보험료가 아직 남아 있는지 확인해 본 적이 없다",
-            "photo": "휴대폰 화면에 띄운 국민연금 가입내역 조회",
-            "facts": [
-              {
-                "text": "결혼 전 직장에서 국민연금을 낸 기간은 현재 가입기간에 합산할 수 있다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531853299"
-              },
-              {
-                "text": "과거에 3년을 냈다면 앞으로 7년을 추가해 최소 가입기간 10년을 채울 수 있다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531853299"
-              },
-              {
-                "text": "58세에 처음 가입한 사람은 65세까지 내도 약 7년밖에 채우지 못한다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531853299"
-              },
-              {
-                "text": "반환일시금을 받았다면 일정 요건에 따라 이자를 더해 반납하고 가입기간을 복원할 수 있다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531853299"
-              },
-              {
-                "text": "공단 홈페이지나 '내 곁에 국민연금' 앱에서 자신의 가입내역을 조회할 수 있다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531853299"
-              }
-            ],
-            "titles": [
-              "결혼 전 회사 다닌 3년, 58세 전업주부 국민연금에서 살아 있었다",
-              "예전에 찾아간 국민연금 도로 넣으면.. 전업주부 가입기간 살아날까"
-            ],
-            "search": "전업주부 국민연금 10년"
-          }
-        ],
-        "avoid": [
-          "전업주부면 누구나 3년 치를 추납할 수 있다는 식의 단정",
-          "추진 단계인 386만명 편입을 이미 확정된 일처럼 쓰는 것"
         ]
       },
       "at": "2026-12-26T18:49:40.317Z",
@@ -7296,302 +6394,6 @@
       "provider": "claude"
     },
     {
-      "id": "bd46457d68f900be",
-      "keyword": "같이 연극 하자고 김민재 이선균과",
-      "category": "스포츠·게임",
-      "urls": [
-        "https://blog.naver.com/imgng/224531254644",
-        "https://news.nate.com/view/20261226n02343"
-      ],
-      "pack": {
-        "seen": "김민재가 이선균 사망 전날 통화에서 제주 연극을 약속했다고 3주기 앞두고 공개",
-        "hooks": [
-          {
-            "word": "카키색 바바리 재킷",
-            "text": "김민재는 이선균이 입던 재킷을 기장이 좀 길었던 옷으로 떠올렸다.",
-            "url": "https://blog.naver.com/imgng/224531254644"
-          },
-          {
-            "word": "전집 막걸리잔",
-            "text": "두 사람은 불이 환한 전집에 마주 앉아 막걸리잔을 기울이곤 했다.",
-            "url": "https://blog.naver.com/imgng/224531254644"
-          },
-          {
-            "word": "4주 연속 TOP 10",
-            "text": "유작 '행복의 나라'가 개봉 2년 만에 넷플릭스 국내 영화 순위에 올랐다.",
-            "url": "https://blog.naver.com/imgng/224531254644"
-          },
-          {
-            "word": "이상우쌤",
-            "text": "김민재는 올해 4월 별세한 이상우 연출가도 글에서 함께 불렀다.",
-            "url": "https://blog.naver.com/imgng/224531254644"
-          },
-          {
-            "word": "아득히 먼 곳",
-            "text": "추모글 배경음악은 이선균이 직접 부른 노래였다고 전해졌다.",
-            "url": "https://blog.naver.com/imgng/224531254644"
-          }
-        ],
-        "angles": [
-          {
-            "kind": "보이는 것",
-            "why": "통화 이야기에 가려 김민재가 떠올린 옷과 저녁 자리는 덜 알려졌다",
-            "photo": "김민재가 올린 사진 중 이선균의 옷차림이 보이는 컷",
-            "facts": [
-              {
-                "text": "김민재는 \"형이 입던 카키색 바바리 재킷\"을 글에 적었다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "그는 \"기장이 좀 길었던 그 옷과 모자. 참 좋았는데\"라고 했다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "\"불이 환한 전집에 마주 앉아 막걸리잔을 기울이던 저녁\"도 떠올렸다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "글에는 이선균과 함께 찍은 사진 여러 장이 함께 올라왔다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "배경음악은 이선균이 직접 부른 '아득히 먼 곳'이었다고 전해졌다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              }
-            ],
-            "titles": [
-              "“기장이 좀 길었던 그 옷”.. 김민재가 떠올린 故 이선균의 재킷",
-              "전집에서 막걸리 마시던 형.. 김민재가 글에 적은 故 이선균의 옷 한 벌"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "예전과 지금",
-            "why": "극장에서 놓친 이선균의 유작을 뒤늦게 찾아본 사람이 많다",
-            "photo": "영화 '행복의 나라' 속 이선균이 나온 공식 스틸",
-            "facts": [
-              {
-                "text": "'행복의 나라'는 이선균의 유작이다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "극장 관객은 약 71만 명에 그쳤다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "개봉 2년 만에 넷플릭스 국내 영화 TOP 10에 4주 연속 올랐다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "이선균은 2023년 12월 27일 향년 48세로 세상을 떠났다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              }
-            ],
-            "titles": [
-              "극장 관객 71만 명이던 이선균 유작, 2년 뒤 넷플릭스에서 벌어진 일",
-              "4주 연속 톱10에 오른 故 이선균의 유작.. 극장에선 조용했던 그 영화"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "옆 사람",
-            "why": "김민재가 글에서 이선균과 나란히 부른 '이상우쌤'이 누구인지 덜 알려졌다",
-            "photo": "이상우 연출가와 이선균이 나란히 웃는 사진",
-            "facts": [
-              {
-                "text": "김민재는 이상우쌤, 형과 다 모여 연극 한 편 했으면 좋겠다고 적었다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "이상우 연출가는 올해 4월 26일 향년 75세로 별세했다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "김민재는 2016년 이상우 연출의 연극 '양덕원 이야기'에서 장남 관우 역을 맡았다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "김민재는 \"선생님은 저에게 아버지이자 스승이었다\"고 추모했다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "당시 이상우 연출가와 이선균이 나란히 웃는 사진을 올렸다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              },
-              {
-                "text": "사진과 함께 \"추억하고 사랑합니다. 우리 꼭 다시 만나요\"라고 적었다.",
-                "url": "https://blog.naver.com/imgng/224531254644"
-              }
-            ],
-            "titles": [
-              "김민재가 이선균과 함께 부른 한 사람.. 올해 4월 떠난 연극 스승이었다",
-              "이선균 옆에서 웃던 연출가도 떠났다.. 김민재가 추모하며 올린 사진"
-            ],
-            "search": ""
-          }
-        ],
-        "avoid": [
-          "마지막 통화 속 심경이나 사망 까닭을 짐작하는 글",
-          "묘소 위치나 유족 근황을 캐고 수사 내용을 다시 들추는 글"
-        ]
-      },
-      "at": "2026-12-26T18:49:40.317Z",
-      "rules": "2026-12-25-angle",
-      "provider": "claude"
-    },
-    {
-      "id": "19f2da8690636290",
-      "keyword": "갤럭시 핏4 설명서 82쪽 통째로",
-      "category": "자동차·IT",
-      "urls": [
-        "https://blog.naver.com/whitepolarbear/224531650882",
-        "https://blog.naver.com/techwhat/224513415791"
-      ],
-      "pack": {
-        "seen": "설명서 82쪽 유출로 알려진 핏4 기능과 11만 원 예상가, 출시일 미정",
-        "hooks": [
-          {
-            "word": "15분마다",
-            "text": "긴급 신호를 보낸 뒤 15분마다, 최대 24시간 동안 위치를 다시 알려준다.",
-            "url": "https://blog.naver.com/whitepolarbear/224531650882"
-          },
-          {
-            "word": "삼성 월렛 메뉴",
-            "text": "핏4 전용 앱에서 삼성 월렛 관련 메뉴 이야기가 나왔다.",
-            "url": "https://www.betanews.net/article/view/beta202612030119"
-          },
-          {
-            "word": "2028년",
-            "text": "갤럭시 워치 10은 2028년에 나올 수 있다는 보도가 있었다.",
-            "url": "https://blog.naver.com/techwhat/224513415791"
-          },
-          {
-            "word": "아쿠아 그린",
-            "text": "블랙, 실버와 함께 나온 색으로 옆모습 사진까지 풀렸다.",
-            "url": "https://blog.naver.com/whitepolarbear/224531650882"
-          },
-          {
-            "word": "79.90유로",
-            "text": "프랑스에서 나온 핏4 가격으로 우리 돈 11만원 정도다.",
-            "url": "https://blog.naver.com/whitepolarbear/224531650882"
-          }
-        ],
-        "angles": [
-          {
-            "kind": "뜻밖의 사실",
-            "why": "부모님 손목에 채우면 위급할 때 무엇이 오는지 아직 잘 모른다",
-            "photo": "부모님 손목에 찬 밴드와 긴급 신호 화면",
-            "facts": [
-              {
-                "text": "긴급 신호를 보내면 등록한 가족에게 위치가 전송된다.",
-                "url": "https://blog.naver.com/whitepolarbear/224531650882"
-              },
-              {
-                "text": "핏4는 그 뒤로도 15분마다, 최대 24시간 동안 위치를 다시 알려준다.",
-                "url": "https://blog.naver.com/whitepolarbear/224531650882"
-              },
-              {
-                "text": "처음 보낸 자리에서 어느 정도 움직였을 때만 위치를 새로 보낸다.",
-                "url": "https://blog.naver.com/whitepolarbear/224531650882"
-              },
-              {
-                "text": "넘어짐 감지도 들어 있다.",
-                "url": "https://blog.naver.com/whitepolarbear/224531650882"
-              },
-              {
-                "text": "5ATM에 IPX8 등급이라 손 씻고 샤워할 때 풀어둘 필요가 없다.",
-                "url": "https://blog.naver.com/whitepolarbear/224531650882"
-              }
-            ],
-            "titles": [
-              "SOS 한 번에 최대 24시간 위치 알림.. 부모님 손목에 채울 갤럭시 핏4",
-              "혼자 사는 엄마 손목에 갤럭시 핏4? 긴급 신호 뒤 15분마다 오는 것"
-            ],
-            "search": "갤럭시 핏4 기능"
-          },
-          {
-            "kind": "조건과 예외",
-            "why": "앱에는 월렛 메뉴가 보였는데 결제가 되는지는 아직 헷갈린다",
-            "photo": "결제 단말기 옆에 댄 손목 밴드",
-            "facts": [
-              {
-                "text": "핏4 전용 앱에서는 삼성 월렛 관련 메뉴 이야기가 나왔다.",
-                "url": "https://www.betanews.net/article/view/beta202612030119"
-              },
-              {
-                "text": "설명서 82쪽 어디에도 GPS, 와이파이, NFC 얘기가 확인되지 않는다.",
-                "url": "https://blog.naver.com/whitepolarbear/224531650882"
-              },
-              {
-                "text": "손목 결제는 기대하기 어렵다.",
-                "url": "https://blog.naver.com/whitepolarbear/224531650882"
-              },
-              {
-                "text": "폰 없이 뛰면 이동 경로가 남지 않을 수 있다.",
-                "url": "https://blog.naver.com/whitepolarbear/224531650882"
-              },
-              {
-                "text": "전작 핏3도 내장 GPS가 없다는 점이 단점으로 지적됐다.",
-                "url": "https://zdnet.co.kr/view/?no=20261202081502"
-              },
-              {
-                "text": "유출 정보는 아직 '초안'으로 봐야 한다.",
-                "url": "https://www.wikitree.co.kr/articles/1186479"
-              }
-            ],
-            "titles": [
-              "앱엔 삼성 월렛 메뉴가 떴는데.. 갤럭시 핏4 손목 결제 될까?",
-              "82쪽을 뒤져도 GPS 얘기가 없다.. 갤럭시 핏4, 폰 두고 뛰면?"
-            ],
-            "search": "삼성 갤럭시 핏4"
-          },
-          {
-            "kind": "다음 일",
-            "why": "워치를 기다릴지 핏4를 살지 정하려면 둘의 순서를 알아야 한다",
-            "photo": "갤럭시 워치와 핏4를 나란히 놓은 장면",
-            "facts": [
-              {
-                "text": "삼성전자가 갤럭시 워치 출시 주기를 2년으로 바꿀 가능성이 보도됐다.",
-                "url": "https://blog.naver.com/techwhat/224513415791"
-              },
-              {
-                "text": "갤럭시 워치 10과 울트라 3는 2028년에 등장할 수 있다고 한다.",
-                "url": "https://blog.naver.com/techwhat/224513415791"
-              },
-              {
-                "text": "핏4는 갤럭시 S27이 나오는 1~2월 행사에서 함께 소개될 수 있다는 예상이 많다.",
-                "url": "https://blog.naver.com/whitepolarbear/224531650882"
-              },
-              {
-                "text": "핏4는 유럽 소매점 웹사이트에 잇따라 등록됐다.",
-                "url": "https://kbench.com/?q=node/283933"
-              },
-              {
-                "text": "핏4는 글로벌 주요 규제 당국의 인증도 잇따라 받았다.",
-                "url": "https://www.theguru.co.kr/news/article.html?no=108861"
-              },
-              {
-                "text": "삼성은 핏4의 출시일을 밝히지 않았고 설명서에도 날짜는 없다.",
-                "url": "https://blog.naver.com/whitepolarbear/224531650882"
-              }
-            ],
-            "titles": [
-              "새 갤럭시 워치는 2028년 얘기까지.. 먼저 나올 건 핏4?",
-              "갤럭시 S27 행사에 손목 밴드도 나올까.. 날짜 빈칸인 핏4 근황"
-            ],
-            "search": "갤럭시 핏4 출시 예정일"
-          }
-        ],
-        "avoid": [
-          "출시일과 국내 가격을 확정된 것처럼 쓰는 글",
-          "82쪽 기능을 처음부터 끝까지 늘어놓는 글"
-        ]
-      },
-      "at": "2026-12-26T18:49:40.317Z",
-      "rules": "2026-12-25-angle",
-      "provider": "claude"
-    },
-    {
       "id": "8af30c20014dc7fb",
       "keyword": "목까지 꽁꽁 가렸길래 몰랐는데 뒤돌자마자",
       "category": "문화·연예",
@@ -7733,267 +6535,6 @@
         "avoid": [
           "뒤돌면 등이 파였다는 이야기만 되풀이하는 글",
           "몸매 관리법이나 시술을 짐작하고 드레스 값을 지어내는 글"
-        ]
-      },
-      "at": "2026-12-26T18:49:40.317Z",
-      "rules": "2026-12-25-angle",
-      "provider": "claude"
-    },
-    {
-      "id": "8b45b7a27464cd03",
-      "keyword": "동네한바퀴 영천 돔배기 피편 산골식당",
-      "category": "여행·생활",
-      "urls": [
-        "https://blog.naver.com/danakim1222/224531546382",
-        "https://blog.naver.com/jaymedia443/224529938912"
-      ],
-      "pack": {
-        "seen": "1년에 제사 13번 지낸 안주인의 돔배기·피편 산골식당 위치와 가격 안내",
-        "hooks": [
-          {
-            "word": "묵 같은 상어껍질",
-            "text": "상어 껍질을 푹 고아 굳힌 뒤 묵처럼 썰어낸 음식이 피편이다.",
-            "url": "https://blog.naver.com/danakim1222/224531546382"
-          },
-          {
-            "word": "닭가슴살 같은 상어",
-            "text": "돔배기는 구우면 닭가슴살처럼 담백하고 간이 배어 짭조름하다.",
-            "url": "https://blog.naver.com/jaymedia443/224529938912"
-          }
-        ],
-        "angles": [
-          {
-            "kind": "돈과 값",
-            "why": "방송에 나온 상어 밥상이 실제로 한 상에 얼마인지, 뭐가 더 비싼지 모른다",
-            "photo": "돔배기와 피편이 놓인 반상과 안골주",
-            "facts": [
-              {
-                "text": "가장 싼 안골반상은 17,000원이다.",
-                "url": "https://blog.naver.com/danakim1222/224531546382"
-              },
-              {
-                "text": "숲속반상은 22,000원, 채약반상은 33,000원이다.",
-                "url": "https://blog.naver.com/danakim1222/224531546382"
-              },
-              {
-                "text": "안골주는 25,000원이다.",
-                "url": "https://blog.naver.com/danakim1222/224531546382"
-              },
-              {
-                "text": "2026 블루리본 서베이에서 블루리본 1개를 받았다.",
-                "url": "https://blog.naver.com/danakim1222/224531546382"
-              },
-              {
-                "text": "부부가 직접 농사지은 제철 재료로 상을 차린다.",
-                "url": "https://blog.naver.com/danakim1222/224531546382"
-              },
-              {
-                "text": "인원과 예산에 맞춰 예약할 때 반상을 정해두면 편하다.",
-                "url": "https://blog.naver.com/jaymedia443/224529938912"
-              }
-            ],
-            "titles": [
-              "밥상은 17,000원인데 술이 25,000원? 영천 산골식당 메뉴판",
-              "블루리본 받은 산골 밥상.. 동네한바퀴 영천 식당, 17,000원부터"
-            ],
-            "search": "동네한바퀴 영천"
-          },
-          {
-            "kind": "조건과 예외",
-            "why": "방송만 보고 갔다가 문이 닫혔거나 피편을 못 먹을까 걱정된다",
-            "photo": "식당으로 들어가는 좁고 구불구불한 길",
-            "facts": [
-              {
-                "text": "돔배기전과 피편이 그날 상에 오르는지 전화할 때 확인해야 한다.",
-                "url": "https://blog.naver.com/jaymedia443/224529938912"
-              },
-              {
-                "text": "제철 재료로 차려 계절마다 반찬이 조금씩 달라진다.",
-                "url": "https://blog.naver.com/jaymedia443/224529938912"
-              },
-              {
-                "text": "들어가는 길이 좁고 구불구불하며 가게 앞 자갈마당에 차를 댄다.",
-                "url": "https://blog.naver.com/jaymedia443/224529938912"
-              }
-            ],
-            "titles": [
-              "상어껍질 먹으러 갔다 헛걸음? 영천 산골식당은 전화로 물어볼 게 있다"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "나란히 비교",
-            "why": "10월에 본 영천 편과 이번 편이 어떻게 다른지 헷갈린다",
-            "photo": "보리떡과 상어 피편을 나란히 놓은 두 컷",
-            "facts": [
-              {
-                "text": "12월 26일 400회 특집으로 다시 영천을 찾는다.",
-                "url": "https://blog.naver.com/jaymedia443/224529938912"
-              },
-              {
-                "text": "이번에는 채약산 농가맛집에서 상어로 만든 돔배기와 피편을 만난다.",
-                "url": "https://enter.etoday.co.kr/news/view/307194"
-              },
-              {
-                "text": "이번 편에는 31살 청년농부 이현진 씨의 딸기 농장도 나온다.",
-                "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793325"
-              }
-            ],
-            "titles": [
-              "한우 먹던 영천에 이번엔 상어고기? 이만기가 같은 도시를 또 찾았다"
-            ],
-            "search": "동네한바퀴 영천 보리떡"
-          }
-        ],
-        "avoid": [
-          "제사 13번과 종갓집 손맛을 다시 앞세우는 글은 이미 나와 늦다",
-          "상어 수은이나 건강 효능은 자료가 끊겨 있어 단정하면 위험하다"
-        ]
-      },
-      "at": "2026-12-26T18:49:40.317Z",
-      "rules": "2026-12-25-angle",
-      "provider": "claude"
-    },
-    {
-      "id": "df610e011d24e029",
-      "keyword": "정기예금 이자 8% 받던 1억원인데",
-      "category": "생활경제·주거",
-      "urls": [
-        "https://blog.naver.com/8starstarstar8/224531848434"
-      ],
-      "pack": {
-        "seen": "연 3.8% 정기예금도 만기 지나 그대로 두면 연 0.2%까지 떨어진다",
-        "hooks": [
-          {
-            "word": "금리 13%",
-            "text": "1996년에 가입한 3년 만기 정기예금 금리가 13%였다는 회고가 나왔다.",
-            "url": "https://www.newsis.com/view/NISX20261226_0003924376"
-          },
-          {
-            "word": "월급 안 옮겨도",
-            "text": "카드를 안 쓰고 월급을 안 옮겨도 되는 연 4% 예금이 등장했다.",
-            "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004095"
-          },
-          {
-            "word": "4% 예금 12개",
-            "text": "1년 만기 정기예금 중 최고 금리가 연 4% 이상인 상품이 12개다.",
-            "url": "https://biz.chosun.com/stock/finance/2026/12/26/C7KDAKIDUFCMTIKH2WPIFHP32A/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-          },
-          {
-            "word": "58만5,200원",
-            "text": "1억원을 연 3.8%로 1년 맡기면 이자에서 세금으로 58만5,200원이 빠진다.",
-            "url": "https://blog.naver.com/8starstarstar8/224531848434"
-          }
-        ],
-        "angles": [
-          {
-            "kind": "조건과 예외",
-            "why": "1억원까지 보호된다고만 알고 이자가 한도에 포함되는 줄은 모른다",
-            "photo": "1억원이 찍힌 예금 통장과 예금자보호 안내 문구",
-            "facts": [
-              {
-                "text": "예금자보호한도는 금융회사별 1인당 원금과 이자를 합해 1억원이다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531848434"
-              },
-              {
-                "text": "원금만 1억원을 넣었다면 이자까지 모두 보호한도에 들어오는 것은 아니다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531848434"
-              },
-              {
-                "text": "1억원을 연 3.8%로 1년 맡기면 세후 이자는 321만4,800원이다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531848434"
-              },
-              {
-                "text": "이 경우 만기 수령액은 1억321만4,800원이다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531848434"
-              },
-              {
-                "text": "은행과 저축은행 예금은 금융사별로 원금과 이자를 합쳐 1억원까지 보호된다.",
-                "url": "https://biz.chosun.com/stock/finance/2026/12/26/C7KDAKIDUFCMTIKH2WPIFHP32A/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-              },
-              {
-                "text": "상호금융 예·적금은 조합(금고)별로 1억원까지 예금자 보호를 받는다.",
-                "url": "https://www.hankyung.com/article/202612241516i"
-              }
-            ],
-            "titles": [
-              "은행에 1억원 딱 맞춰 넣었는데.. 예금자보호에서 빠지는 돈이 있다",
-              "이자 321만4,800원은 보호 밖? 1억원 꽉 채워 넣은 정기예금"
-            ],
-            "search": "1억 정기예금"
-          },
-          {
-            "kind": "돈과 값",
-            "why": "높은 금리엔 카드 실적과 급여이체가 붙는 줄 알고 지레 포기한다",
-            "photo": "연 4% 금리가 보이는 정기예금 가입 화면",
-            "facts": [
-              {
-                "text": "카드를 안 쓰고 월급을 안 옮겨도 되는 연 4% 예금이 등장했다.",
-                "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004095"
-              },
-              {
-                "text": "5,000만원을 연 4% 정기예금에 1년 맡기면 세금을 떼고 약 169만원을 받는다.",
-                "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004095"
-              },
-              {
-                "text": "SC제일은행 e-그린세이브 예금은 최고 연 4.25% 금리를 준다.",
-                "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004095"
-              },
-              {
-                "text": "우대금리까지 포함하면 연 4%대 예금의 선택지는 더 넓어진다.",
-                "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004095"
-              },
-              {
-                "text": "1년 만기 정기예금 가운데 최고 금리가 연 4% 이상인 상품은 12개다.",
-                "url": "https://biz.chosun.com/stock/finance/2026/12/26/C7KDAKIDUFCMTIKH2WPIFHP32A/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-              },
-              {
-                "text": "1억원 기준으로 금리 0.1%p 차이는 연간 세전 10만원이다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531848434"
-              }
-            ],
-            "titles": [
-              "카드 안 쓰고 월급 안 옮겨도 연 4%.. 5,000만원 넣으면 이자 얼마?",
-              "세금 떼고도 이자 169만원.. 5,000만원 넣고 월급은 안 옮겨도 된다고?"
-            ],
-            "search": "정기예금 이자 비교"
-          },
-          {
-            "kind": "예전과 지금",
-            "why": "그 시절 예금을 기억하는 세대는 지금 금리와 견줘 보고 싶어 한다",
-            "photo": "1990년대 종이 예금통장을 펼친 모습",
-            "facts": [
-              {
-                "text": "1996년에 가입한 3년 만기 정기예금의 금리가 13%였다.",
-                "url": "https://www.newsis.com/view/NISX20261226_0003924376"
-              },
-              {
-                "text": "이 예금에 들었던 사람은 \"지금 금리는 3%만 줘도 감사하다\"고 말했다.",
-                "url": "https://www.newsis.com/view/NISX20261226_0003924376"
-              },
-              {
-                "text": "투자자문사 자료는 1억원을 굴릴 은행 예금의 평균 금리를 3.3%로 잡았다.",
-                "url": "https://www.newsis.com/view/NISX20261226_0003924376"
-              },
-              {
-                "text": "지금은 1년 만기 최고 금리가 연 4% 이상인 정기예금이 12개다.",
-                "url": "https://biz.chosun.com/stock/finance/2026/12/26/C7KDAKIDUFCMTIKH2WPIFHP32A/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-              },
-              {
-                "text": "1억원을 연 3.8%로 1년 예치하면 세전 이자는 380만원이다.",
-                "url": "https://blog.naver.com/8starstarstar8/224531848434"
-              }
-            ],
-            "titles": [
-              "금리 13% 주던 1996년 정기예금, 지금은 얼마까지 내려왔을까",
-              "“3%만 줘도 감사하다” 정기예금 13% 시절 겪은 사람이 본 요즘 금리"
-            ],
-            "search": "1억 정기예금 이율"
-          }
-        ],
-        "avoid": [
-          "만기 뒤 연 0.2%로 떨어진다는 이야기를 숫자만 바꿔 되풀이하기",
-          "보호한도를 넘은 이자는 무조건 떼인다고 겁주거나 특정 은행 가입을 권하기"
         ]
       },
       "at": "2026-12-26T18:49:40.317Z",
@@ -16405,155 +14946,6 @@
       "provider": "claude"
     },
     {
-      "id": "416923497bebd15f",
-      "keyword": "대상 받을 만했지 말자쇼로 18년",
-      "category": "문화·연예",
-      "urls": [
-        "https://blog.naver.com/ldmswl3655/224532404181",
-        "https://blog.naver.com/slaypopo/224531166555",
-        "https://news.nate.com/view/20261227n00334"
-      ],
-      "pack": {
-        "seen": "맥줏집에서 15분씩 개그하던 김영희, 말자쇼로 생애 첫 연예대상 수상",
-        "hooks": [
-          {
-            "word": "시상식장 상담소",
-            "text": "김영희와 정범균이 시상식장에 상담소를 열어 예능인들의 고민을 듣는 무대가 예고됐다.",
-            "url": "https://blog.naver.com/slaypopo/224531166555"
-          },
-          {
-            "word": "3년 연속 합격",
-            "text": "김영희는 OBS, MBC, KBS 공채 개그맨 시험에 해마다 붙었다.",
-            "url": "https://blog.naver.com/ldmswl3655/224532404181"
-          },
-          {
-            "word": "20여 년 만에 첫 상",
-            "text": "말자쇼를 함께 이끈 정범균이 데뷔 20여 년 만에 첫 개인상을 받았다.",
-            "url": "https://blog.naver.com/ldmswl3655/224532404181"
-          },
-          {
-            "word": "10년 간격 대상",
-            "text": "함께 후보였던 신동엽은 2002·2012·2022년에 대상을 받았다.",
-            "url": "https://blog.naver.com/slaypopo/224531166555"
-          },
-          {
-            "word": "파일럿 세 차례",
-            "text": "말자쇼는 세 차례 파일럿 방송을 거쳐 올해 1월 정규 편성됐다.",
-            "url": "https://blog.naver.com/ldmswl3655/224532404181"
-          }
-        ],
-        "angles": [
-          {
-            "kind": "옆 사람",
-            "why": "대상에 가려 말자쇼 짝꿍 정범균도 상을 받은 건 덜 알려져서",
-            "photo": "말자쇼 무대에 나란히 선 김영희와 정범균",
-            "facts": [
-              {
-                "text": "말자쇼를 함께 이끌어온 정범균도 우수상을 받았다.",
-                "url": "https://blog.naver.com/ldmswl3655/224532404181"
-              },
-              {
-                "text": "정범균에게는 데뷔 20여 년 만의 첫 개인상이다.",
-                "url": "https://blog.naver.com/ldmswl3655/224532404181"
-              },
-              {
-                "text": "김영희와 정범균이 시상식장에 상담소를 열어 예능인들의 고민을 듣는 무대가 예고됐다.",
-                "url": "https://blog.naver.com/slaypopo/224531166555"
-              },
-              {
-                "text": "말자 할매는 관객들의 고민을 듣고 즉석에서 답변해 주는 코너다.",
-                "url": "https://blog.naver.com/ldmswl3655/224532404181"
-              },
-              {
-                "text": "김영희는 같은 시상식에서 대상을 차지했다.",
-                "url": "https://news.nate.com/view/20261227n00334"
-              }
-            ],
-            "titles": [
-              "20여 년 만에 첫 개인상.. 대상 김영희 옆에서 같이 상 받은 이 남자",
-              "시상식장에 상담소 연다던 두 사람.. 김영희·정범균 둘 다 상 받았다"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "뜻밖의 사실",
-            "why": "말자 할매로만 알던 사람은 방송사 세 곳에 다 붙은 걸 몰라서",
-            "photo": "KBS 입사 첫해 '두분토론' 무대에 선 김영희",
-            "facts": [
-              {
-                "text": "김영희는 3년 연속 방송사 공채 개그맨 시험에 합격했다.",
-                "url": "https://blog.naver.com/ldmswl3655/224532404181"
-              },
-              {
-                "text": "합격한 곳은 2008년 OBS, 2009년 MBC, 2010년 KBS다.",
-                "url": "https://blog.naver.com/ldmswl3655/224532404181"
-              },
-              {
-                "text": "KBS 입사 첫해 '두분토론'으로 신인상을 받았다.",
-                "url": "https://blog.naver.com/ldmswl3655/224532404181"
-              },
-              {
-                "text": "이후 '끝사랑' 등 인기 코너를 탄생시켰다.",
-                "url": "https://blog.naver.com/ldmswl3655/224532404181"
-              },
-              {
-                "text": "올해는 '2026 KBS 연예대상'의 대상을 차지했다.",
-                "url": "https://news.nate.com/view/20261227n00334"
-              }
-            ],
-            "titles": [
-              "OBS·MBC·KBS 다 붙었다.. 3년 내리 개그맨 시험 합격한 김영희",
-              "KBS 첫해에 신인상 탔던 김영희, 그전에 붙은 방송국이 두 곳 더 있었다"
-            ],
-            "search": ""
-          },
-          {
-            "kind": "나란히 비교",
-            "why": "김영희가 어떤 기록을 가진 후보들과 겨뤘는지 덜 알려져서",
-            "photo": "시상식 진행석에 선 신동엽과 나연, 성시경",
-            "facts": [
-              {
-                "text": "대상 후보는 김숙, 김영희, 김종민, 박서진, 성시경, 신동엽, 전현무 7명이었다.",
-                "url": "https://blog.naver.com/slaypopo/224531166555"
-              },
-              {
-                "text": "신동엽은 2002·2012·2022년에 10년 간격으로 대상을 받았다.",
-                "url": "https://blog.naver.com/slaypopo/224531166555"
-              },
-              {
-                "text": "신동엽은 나연, 성시경과 함께 이날 시상식 사회를 봤다.",
-                "url": "https://blog.naver.com/slaypopo/224531166555"
-              },
-              {
-                "text": "전현무는 지난해 KBS 첫 대상을 받았고 올해 2연패에 도전했다.",
-                "url": "https://blog.naver.com/slaypopo/224531166555"
-              },
-              {
-                "text": "김영희는 이번이 생애 첫 KBS 대상 도전이었다.",
-                "url": "https://blog.naver.com/slaypopo/224531166555"
-              },
-              {
-                "text": "김영희는 2020년 김숙 이후 6년 만의 여성 대상 수상자다.",
-                "url": "https://blog.naver.com/ldmswl3655/224532404181"
-              }
-            ],
-            "titles": [
-              "10년마다 대상 받던 신동엽, 올해는 진행석에.. 트로피는 김영희 차지",
-              "작년 대상 전현무도 후보였는데.. 7명 중 김영희가 가져간 첫 KBS 대상"
-            ],
-            "search": ""
-          }
-        ],
-        "avoid": [
-          "데뷔 17년과 18년이 자료마다 달라 햇수를 제목에 걸면 위험",
-          "방송이 뜸했던 시절의 까닭이나 속사정을 짐작하는 글"
-        ]
-      },
-      "at": "2026-12-27T09:36:50.094Z",
-      "rules": "2026-12-25-angle",
-      "provider": "claude"
-    },
-    {
       "id": "23835cb3d4488a49",
       "keyword": "박동원도 떠났는데 정보근 정도면 괜찮지",
       "category": "스포츠·게임",
@@ -22607,6 +20999,3672 @@
         ]
       },
       "at": "2026-12-27T16:57:03.201Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "cdab2486fab05e57",
+      "keyword": "신인감독 김연경2 결말 원더독스 창단",
+      "category": "문화·연예",
+      "urls": [
+        "https://blog.naver.com/travelhyuk/224533200588",
+        "https://blog.naver.com/petalbit/224533148890",
+        "https://blog.naver.com/euene1111/224533130596",
+        "https://blog.naver.com/treewg/224533122444",
+        "https://blog.naver.com/ldmswl3655/224533118309"
+      ],
+      "pack": {
+        "seen": "원더독스가 수퍼스에 2대 3으로 지고 창단도 무산돼 시즌3가 어렵다는 이야기",
+        "hooks": [
+          {
+            "word": "1년 70억 원",
+            "text": "프로배구단은 1년 운영비만 70억 원 이상이 든다고 방송에서 언급됐다.",
+            "url": "https://blog.naver.com/travelhyuk/224533200588"
+          },
+          {
+            "word": "방송 하루 전",
+            "text": "가장 유력했던 기업이 마지막 방송을 하루 앞두고 참여하지 못하겠다고 했다.",
+            "url": "https://blog.naver.com/euene1111/224533130596"
+          },
+          {
+            "word": "\"안 들려요\"",
+            "text": "4세트 작전 지시 중 지민경이 한 대답에 김연경 입에서 식빵이 나왔다.",
+            "url": "https://blog.naver.com/petalbit/224533148890"
+          },
+          {
+            "word": "라디오 광고",
+            "text": "제작진은 라디오 광고까지 내보내며 네이밍 스폰서를 찾았다.",
+            "url": "https://blog.naver.com/travelhyuk/224533200588"
+          },
+          {
+            "word": "진로 고민",
+            "text": "3세트 동점 블로킹을 잡은 이예담은 새로운 진로를 고민하고 있다.",
+            "url": "https://blog.naver.com/petalbit/224533148890"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "돈과 값",
+            "why": "그렇게 화제였는데 왜 나서는 기업이 없었는지 돈으로 따져 본 글이 드물다",
+            "photo": "PD에게 소식을 듣는 김연경의 방송 장면",
+            "facts": [
+              {
+                "text": "프로배구단의 1년 운영비만 70억 원 이상이 든다고 방송에서 언급됐다.",
+                "url": "https://blog.naver.com/travelhyuk/224533200588"
+              },
+              {
+                "text": "티켓과 굿즈를 아무리 많이 팔아도 상당한 적자를 감수해야 한다.",
+                "url": "https://blog.naver.com/travelhyuk/224533200588"
+              },
+              {
+                "text": "제작진은 라디오 광고까지 내보내며 네이밍 스폰서를 찾았다.",
+                "url": "https://blog.naver.com/travelhyuk/224533200588"
+              },
+              {
+                "text": "제작진이 창단 이야기를 나눈 곳만 수십여 곳이었다고 한다.",
+                "url": "https://blog.naver.com/euene1111/224533130596"
+              },
+              {
+                "text": "마지막 방송 하루 전인 12월 26일, 가장 유력한 기업의 참여 불가 소식이 전해졌다.",
+                "url": "https://blog.naver.com/travelhyuk/224533200588"
+              },
+              {
+                "text": "여전히 관심을 보이는 곳들이 있어 논의는 계속하기로 했다.",
+                "url": "https://blog.naver.com/euene1111/224533130596"
+              }
+            ],
+            "titles": [
+              "1년에 70억 원 든다고? 김연경도 못 넘은 배구단 창단의 벽",
+              "라디오 광고까지 냈는데.. 김연경 팀, 마지막 방송 하루 전 받은 답"
+            ],
+            "search": "신인감독 김연경2 결말"
+          },
+          {
+            "kind": "다음 일",
+            "why": "창단이 안 됐으니 정든 선수들이 지금 어디서 뛰는지 궁금하다",
+            "photo": "블로킹에 성공한 이예담의 경기 장면",
+            "facts": [
+              {
+                "text": "이예담은 수퍼스전 3세트에서 블로킹으로 동점을 만들었다.",
+                "url": "https://blog.naver.com/euene1111/224533130596"
+              },
+              {
+                "text": "이예담은 현재 새로운 진로를 고민하고 있다고 전해졌다.",
+                "url": "https://blog.naver.com/petalbit/224533148890"
+              },
+              {
+                "text": "세터 김다솔은 정관장 레드스파크스에 영입돼 프로팀에서 다시 뛰게 됐다.",
+                "url": "https://blog.naver.com/petalbit/224533148890"
+              },
+              {
+                "text": "김다솔은 원더독스가 아니었다면 복귀 제안도 부정적으로 생각했을 거라고 했다.",
+                "url": "https://blog.naver.com/euene1111/224533130596"
+              },
+              {
+                "text": "인쿠시는 한국 프로리그 진출을 위해 귀화를 준비 중이다.",
+                "url": "https://blog.naver.com/travelhyuk/224533200588"
+              },
+              {
+                "text": "백채림, 윤영인, 김보빈, 하효림은 수원특례시청에서 선수 생활을 이어가고 있다.",
+                "url": "https://blog.naver.com/petalbit/224533148890"
+              }
+            ],
+            "titles": [
+              "동점 블로킹 잡은 이예담, 김연경 팀 끝나고 어디로 갔나 봤더니",
+              "귀화 준비하는 인쿠시.. 김연경 팀에서 프로 간 선수는 따로 있다"
+            ],
+            "search": "신인감독 김연경2"
+          },
+          {
+            "kind": "옆 사람",
+            "why": "김연경과 창단 소식에 가려 황연주의 마지막 경기는 제대로 못 봤다",
+            "photo": "수퍼스전이 끝난 뒤 코트에 선 황연주",
+            "facts": [
+              {
+                "text": "황연주는 수퍼스전을 끝으로 선수 생활을 마무리했다.",
+                "url": "https://blog.naver.com/travelhyuk/224533200588"
+              },
+              {
+                "text": "마지막 직관 경기 현장에는 3,500여 명의 관중이 모였다.",
+                "url": "https://enter.etoday.co.kr/news/view/307244"
+              },
+              {
+                "text": "원더독스는 5세트를 5대 15로 내주며 졌다.",
+                "url": "https://blog.naver.com/euene1111/224533130596"
+              },
+              {
+                "text": "황연주는 고개 숙인 선수들에게 가족과 팬들이 왔으니 어두운 표정은 짓지 말자고 했다.",
+                "url": "https://blog.naver.com/euene1111/224533130596"
+              },
+              {
+                "text": "김연경은 경기가 끝난 뒤 \"열받아 죽겠어 진짜\"라며 분한 마음을 숨기지 않았다.",
+                "url": "https://blog.naver.com/euene1111/224533130596"
+              },
+              {
+                "text": "황연주는 현재 여자배구 해설위원으로 활동 중이다.",
+                "url": "https://blog.naver.com/petalbit/224533148890"
+              }
+            ],
+            "titles": [
+              "은퇴 경기 지고도 후배부터 챙긴 황연주, 코트 떠나 앉은 자리",
+              "3,500여 명 앞 마지막 경기.. 고개 숙인 후배들에게 황연주가 한 말"
+            ],
+            "search": "신인감독 김연경2 직관"
+          }
+        ],
+        "avoid": [
+          "방송에 안 나온 불참 기업의 이름을 짐작하는 글",
+          "특정 선수의 실력을 창단 무산 탓으로 돌리는 글"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "c384dd5ad4eb04fc",
+      "keyword": "요즘 유행하는 네일 장갑 스타일링",
+      "category": "패션·뷰티",
+      "urls": [
+        "https://blog.naver.com/tjthdus94/224533067636"
+      ],
+      "pack": {
+        "seen": "니트 장갑 손끝에 색실로 손톱을 수놓는 네일 장갑이 유행한다는 소개",
+        "hooks": [
+          {
+            "word": "2천원짜리 장갑",
+            "text": "다이소 2천원짜리 기본 니트 장갑을 네일 장갑 바탕으로 골랐다.",
+            "url": "https://blog.naver.com/tjthdus94/224533067636"
+          },
+          {
+            "word": "노란 실 반지",
+            "text": "장갑 손가락에 노란색 실로 반지를 수놓고 다른 색 실로 보석을 얹는다.",
+            "url": "https://blog.naver.com/tjthdus94/224533067636"
+          },
+          {
+            "word": "58세 새끼손가락",
+            "text": "배우 김광규는 새끼손가락에 네일아트를 하고 프로그램에 나왔다.",
+            "url": "https://www.xportsnews.com/article/2224997"
+          },
+          {
+            "word": "불붙는 케이크",
+            "text": "지드래곤 손톱 위에 진짜 불붙는 케이크를 만든 네일 아티스트가 있다.",
+            "url": "https://www.harpersbazaar.co.kr/article/1909007"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "보이는 것",
+            "why": "손톱 자수는 봤어도 반지와 보석까지 실로 만드는 건 덜 알려져서",
+            "photo": "노란 실 반지와 보석이 수놓인 니트 장갑 손가락",
+            "facts": [
+              {
+                "text": "멀리서 보면 장갑을 낀 채로 매니큐어와 반지를 한 듯한 모습이다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              },
+              {
+                "text": "손톱이 완성되면 노란색 실로 반지 모양을 세로로 만든다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              },
+              {
+                "text": "반지 위에 다른 컬러의 실로 보석을 표현하면 완성이다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              },
+              {
+                "text": "손톱은 너비가 넓지 않게 하는 쪽이 귀엽다고 했다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              },
+              {
+                "text": "실을 너무 세게 당기면 니트가 울거나 손가락이 조일 수 있다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              }
+            ],
+            "titles": [
+              "장갑 위에 노란 반지 꼈다? 가까이 보니 실로 수놓은 보석이었다",
+              "매니큐어에 반지까지 한 손인데.. 멀리서 보면 속는 니트 장갑"
+            ],
+            "search": "요즘 유행하는 네일아트"
+          },
+          {
+            "kind": "돈과 값",
+            "why": "얼마면 재료가 다 모이는지, 어떤 장갑을 집어야 하는지 궁금해서",
+            "photo": "다이소 아이보리 니트 장갑과 쨍한 색실 묶음",
+            "facts": [
+              {
+                "text": "다이소 2천원짜리 기본 장갑으로 도전했다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              },
+              {
+                "text": "다이소에서 4천원이면 장갑 꾸미기 준비물이 완료된다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              },
+              {
+                "text": "장갑을 고른 기준은 손목이 길 것, 바탕색이 아이보리일 것이었다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              },
+              {
+                "text": "장갑을 껴서 손톱 위치를 확인한 뒤 실을 가로로 왔다 갔다 통과시킨다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              },
+              {
+                "text": "손톱을 다 만들면 노란색 실로 반지 모양을 수놓는다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              }
+            ],
+            "titles": [
+              "4천원이면 반지까지 낀다.. 다이소에서 고른 겨울 장갑 재료",
+              "2천원짜리 다이소 장갑, 네일 장갑 만들 땐 이 색을 골랐어요"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "예전과 지금",
+            "why": "진짜 손톱은 수수해졌다는데 장갑 손톱은 왜 쨍한지 엇갈려 보여서",
+            "photo": "빨간 실 손톱을 수놓은 아이보리 장갑과 맨손톱 손",
+            "facts": [
+              {
+                "text": "큼직한 파츠와 글리터, 스톤으로 손끝을 채우던 유행이 지났다고 전했다.",
+                "url": "https://www.hankyung.com/article/2026061965417"
+              },
+              {
+                "text": "단정하고 자연스러운 손톱을 세련된 스타일로 생각하는 분위기다.",
+                "url": "https://kormedi.com/?p=2862563"
+              },
+              {
+                "text": "네일 장갑은 베이지나 아이보리 바탕에 레드 네일을 조합하면 키치하다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              },
+              {
+                "text": "예전에는 가방에 키링을 달아 꾸미는 백꾸가 유행했다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              },
+              {
+                "text": "이제는 니트 장갑 손가락 끝에 컬러 실로 손톱 모양을 수놓는다.",
+                "url": "https://blog.naver.com/tjthdus94/224533067636"
+              }
+            ],
+            "titles": [
+              "맨손톱이 대세라더니.. 올겨울 장갑에는 빨간 손톱을 수놓는다",
+              "가방에 키링 달더니 이제 장갑까지? 손끝에 수놓은 건 손톱이었다"
+            ],
+            "search": "요즘 유행하는 네일 스타일"
+          }
+        ],
+        "avoid": [
+          "김광규의 집 마련과 결혼 이야기로 새면 장갑 소재와 끊긴다",
+          "젤 네일이 손톱 건강에 나쁘다고 단정하는 방향은 근거가 모자란다"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "f59a432b56775bbc",
+      "keyword": "미우새 허경환 예비신부 공개 9살",
+      "category": "사회·이슈",
+      "urls": [
+        "https://blog.naver.com/travelhyuk/224533178689",
+        "https://blog.naver.com/thanatosv/224533174327",
+        "https://blog.naver.com/euene1111/224533119811",
+        "https://blog.naver.com/thanatosv/224533080990",
+        "https://blog.naver.com/issuemax/224533008988"
+      ],
+      "pack": {
+        "seen": "9살 연하 마케팅업 예비신부, 이세희 닮은꼴에 \"키만 작은 사람\" 통화까지 공개",
+        "hooks": [
+          {
+            "word": "새벽 4시 문자",
+            "text": "김광규가 너무 놀라서 잠이 안 온다며 허경환에게 새벽 4시에 문자를 보냈다.",
+            "url": "https://blog.naver.com/euene1111/224533119811"
+          },
+          {
+            "word": "국그릇에 쏟은 물",
+            "text": "소식을 들은 아버지는 \"어, 그래\" 한마디만 하고 물을 국그릇에 쏟았다.",
+            "url": "https://blog.naver.com/euene1111/224533119811"
+          },
+          {
+            "word": "설운도",
+            "text": "11월 15일 미우새에서 허경환에게 여자가 있다고 먼저 말한 사람이다.",
+            "url": "https://blog.naver.com/euene1111/224533119811"
+          },
+          {
+            "word": "5~10분 지각",
+            "text": "허경환은 약속에 5~10분 늦게 가서 키부터 보여준다고 했고 실제로 그랬다.",
+            "url": "https://blog.naver.com/euene1111/224533119811"
+          },
+          {
+            "word": "교토 커플 사진",
+            "text": "일본 교토에서 찍은 커플 사진까지 보여주고서야 두 형이 믿었다.",
+            "url": "https://blog.naver.com/travelhyuk/224533178689"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "옆 사람",
+            "why": "예비신부 얘기만 돌고 형과 아버지가 어떤 반응이었는지는 덜 알려졌다",
+            "photo": "허경환 집에서 청첩장을 받고 놀란 김광규",
+            "facts": [
+              {
+                "text": "김광규는 새벽 4시에 너무 놀라서 잠이 안 온다는 문자를 보냈다.",
+                "url": "https://blog.naver.com/euene1111/224533119811"
+              },
+              {
+                "text": "부모님도 아닌데 왜 형이 잠을 못 자냐는 말이 나왔다.",
+                "url": "https://blog.naver.com/euene1111/224533119811"
+              },
+              {
+                "text": "소식을 들은 아버지는 \"어, 그래\" 한마디만 하고 물을 국그릇에 쏟았다.",
+                "url": "https://blog.naver.com/euene1111/224533119811"
+              },
+              {
+                "text": "허경환은 김광규와 서장훈을 집으로 초대해 직접 만든 청첩장을 건넸다.",
+                "url": "https://blog.naver.com/travelhyuk/224533178689"
+              },
+              {
+                "text": "서장훈은 사진을 보고 AI 아니냐, 합성 아니냐고 의심했다.",
+                "url": "https://blog.naver.com/euene1111/224533119811"
+              },
+              {
+                "text": "일본 교토에서 함께 찍은 커플 사진까지 보고서야 두 사람은 믿었다.",
+                "url": "https://blog.naver.com/travelhyuk/224533178689"
+              }
+            ],
+            "titles": [
+              "새벽 4시에 온 김광규 문자.. 허경환 결혼 소식에 잠을 못 잤다",
+              "물을 국그릇에 쏟은 아버지.. 장가가는 허경환에게 건넨 한마디"
+            ],
+            "search": "미우새 허경환"
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "웃기던 개그맨이 어떻게 비연예인과 연인이 됐는지 과정이 덜 알려졌다",
+            "photo": "예비신부와 통화하며 웃는 허경환",
+            "facts": [
+              {
+                "text": "허경환은 약속에 5~10분 늦게 가서 키부터 보여준다고 말해 왔다.",
+                "url": "https://blog.naver.com/euene1111/224533119811"
+              },
+              {
+                "text": "실제로 그렇게 나타났고, 예비신부는 거기서 오히려 자신감을 봤다.",
+                "url": "https://blog.naver.com/euene1111/224533119811"
+              },
+              {
+                "text": "첫 모임 날 허경환은 떠들기 싫어 가만히 있었는데 그 모습이 진중해 보였다.",
+                "url": "https://blog.naver.com/euene1111/224533119811"
+              },
+              {
+                "text": "사귀자는 말은 따로 없이 몇 번 만나다 자연스럽게 연인이 됐다.",
+                "url": "https://blog.naver.com/euene1111/224533119811"
+              },
+              {
+                "text": "허경환이 결정을 못 하고 헤맬 때 예비신부가 차분하게 정리해 줬다.",
+                "url": "https://blog.naver.com/euene1111/224533119811"
+              }
+            ],
+            "titles": [
+              "키부터 보여주려 늦게 간 허경환.. 예비신부 눈엔 뭐가 보였나",
+              "사귀자는 말도 없었다.. 스파게티 먹고 연인 된 허경환"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "예비신부 이름, 회사, 신혼집 위치를 캐거나 사진을 퍼 나르는 글",
+          "공개 안 된 출산 예정일이나 결혼식 날짜를 짐작하는 글"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "e01acc056bf44adc",
+      "keyword": "구본혁 있는데 LG 박민·박지훈까지 내야수만",
+      "category": "스포츠·게임",
+      "urls": [
+        "https://blog.naver.com/writedo/224533185298",
+        "https://blog.naver.com/gaoblade/224533106152",
+        "https://blog.naver.com/maximaldaily/224532900145",
+        "https://blog.naver.com/young2542/224532837880",
+        "https://blog.naver.com/winephk/224532232064"
+      ],
+      "pack": {
+        "seen": "LG가 구본혁이 있는데도 보상선수로 내야수 박민·박지훈만 데려왔다",
+        "hooks": [
+          {
+            "word": "60번 중 51번",
+            "text": "오지환·신민재 대신 선발로 나선 60번 중 51번이 구본혁이었다",
+            "url": "https://blog.naver.com/writedo/224533185298"
+          },
+          {
+            "word": "계약금 26억",
+            "text": "박동원은 두산과 4년 최대 50억원, 계약금 26억원에 계약했다",
+            "url": "https://www.starnewskorea.com/sports/2026/12/28/2026122801051724718"
+          },
+          {
+            "word": "유격수 361이닝",
+            "text": "박민은 올해 KIA에서 유격수로 가장 오래 뛴 선수였다",
+            "url": "https://blog.naver.com/writedo/224533185298"
+          },
+          {
+            "word": "투아웃 만루",
+            "text": "박지훈을 대타로 내고 그대로 3루에 넣으면 선수 한 명을 아낀다",
+            "url": "https://blog.naver.com/writedo/224533185298"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "돈과 값",
+            "why": "50억원 포수가 떠난 자리에 어떤 선수가 왔는지 견줘 보고 싶어서",
+            "photo": "LG 유니폼을 입은 박지훈",
+            "facts": [
+              {
+                "text": "박동원은 두산과 4년 최대 50억원에 계약했다",
+                "url": "https://www.starnewskorea.com/sports/2026/12/28/2026122801051724718"
+              },
+              {
+                "text": "계약금 26억원, 연봉 총액 12억원, 인센티브 12억원이다",
+                "url": "https://www.starnewskorea.com/sports/2026/12/28/2026122801051724718"
+              },
+              {
+                "text": "LG는 27일 박동원의 보상선수로 내야수 박지훈(26)을 지명했다",
+                "url": "https://www.yna.co.kr/view/AKR20261227033800007?input=1195m"
+              },
+              {
+                "text": "박지훈은 올해 두산에서 114경기에 나와 타율 0.270, 26타점을 올렸다",
+                "url": "https://blog.naver.com/writedo/224533185298"
+              },
+              {
+                "text": "박지훈은 올해 1루수로 218이닝, 3루수로 292⅓이닝을 뛰었다",
+                "url": "https://blog.naver.com/writedo/224533185298"
+              },
+              {
+                "text": "우익수로 39이닝, 좌익수로 27이닝도 소화했다",
+                "url": "https://blog.naver.com/writedo/224533185298"
+              }
+            ],
+            "titles": [
+              "50억 박동원 보낸 LG, 대신 받은 26세는 1루도 외야도 본다",
+              "계약금만 26억 박동원.. 두산이 대신 내준 선수는 114경기 뛴 내야수"
+            ],
+            "search": "lg 트윈스 fa 현황"
+          },
+          {
+            "kind": "나란히 비교",
+            "why": "구본혁과 박지훈 중 누가 더 나은지 기록으로 보고 싶어서",
+            "photo": "구본혁과 박지훈의 경기 모습을 나란히 붙인 사진",
+            "facts": [
+              {
+                "text": "구본혁은 올해 신설된 KBO 수비상 유틸리티 부문 1위다",
+                "url": "https://blog.naver.com/gaoblade/224533106152"
+              },
+              {
+                "text": "구본혁은 135경기에서 타율 0.278, 출루율 0.345를 기록했다",
+                "url": "https://blog.naver.com/writedo/224533185298"
+              },
+              {
+                "text": "박지훈은 114경기에서 타율 0.270, 출루율 0.349를 기록했다",
+                "url": "https://blog.naver.com/writedo/224533185298"
+              },
+              {
+                "text": "OPS는 박지훈이 0.700, 구본혁이 0.665였다",
+                "url": "https://blog.naver.com/gaoblade/224533106152"
+              },
+              {
+                "text": "구본혁은 2루수·3루수·유격수·외야수로 모두 뛰었다",
+                "url": "https://blog.naver.com/gaoblade/224533106152"
+              }
+            ],
+            "titles": [
+              "수비상 1위 구본혁 있는 LG, 2위 박지훈까지 두산에서 데려왔다",
+              "구본혁보다 타율은 낮은데.. LG 온 박지훈, 출루율은 더 높았네요"
+            ],
+            "search": "LG 트윈스"
+          },
+          {
+            "kind": "다음 일",
+            "why": "내년에 주전이 쉬는 날 그 자리에 누가 설지 아직 몰라서",
+            "photo": "유격수 자리에서 공을 잡는 박민",
+            "facts": [
+              {
+                "text": "오지환과 신민재는 올해 각자 자리에서 114경기씩 선발로 나섰다",
+                "url": "https://blog.naver.com/writedo/224533185298"
+              },
+              {
+                "text": "두 자리의 빈 선발 60번 중 51번을 구본혁이 맡았다",
+                "url": "https://blog.naver.com/writedo/224533185298"
+              },
+              {
+                "text": "구본혁은 유격수·2루수·3루수 세 자리에서만 90경기를 선발로 뛰었다",
+                "url": "https://blog.naver.com/writedo/224533185298"
+              },
+              {
+                "text": "박민은 유격수로 361이닝을 뛰어 KIA 선수 중 가장 많았다",
+                "url": "https://blog.naver.com/writedo/224533185298"
+              },
+              {
+                "text": "박민은 91경기에서 홈런 3개를 쳤지만 타율은 0.192였다",
+                "url": "https://blog.naver.com/writedo/224533185298"
+              },
+              {
+                "text": "원문 글쓴이는 오지환이 쉬는 날 박민을 먼저 써보고 싶다고 했다",
+                "url": "https://blog.naver.com/writedo/224533185298"
+              }
+            ],
+            "titles": [
+              "오지환 쉬는 날 유격수는 박민? KIA에서 가장 오래 그 자리 봤다",
+              "구본혁 혼자 세 자리 선발 90경기.. 내년 LG는 누가 나눠 뛸까"
+            ],
+            "search": "LG 트윈스 선수단"
+          }
+        ],
+        "avoid": [
+          "구본혁 키움 트레이드설은 블로그 추측뿐이라 사실처럼 쓰면 위험",
+          "수뇌부가 문보경에게 격노했다는 말은 확인 안 된 후문"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "3cacfb63ac6d5675",
+      "keyword": "50세에 정도라니 연예대상에 등장한 9등신",
+      "category": "건강",
+      "urls": [
+        "https://blog.naver.com/rokcorps52/224531958394"
+      ],
+      "pack": {
+        "seen": "50세 야노시호가 연예대상에 흰 드레스로 나와 모델 비율을 뽐냈다",
+        "hooks": [
+          {
+            "word": "허리 사선 주름",
+            "text": "흰 드레스 허리를 잔잔한 플리츠가 사선으로 감싼다.",
+            "url": "https://blog.naver.com/rokcorps52/224531958394"
+          },
+          {
+            "word": "장식 하나 없는",
+            "text": "연예대상 레드카펫에 화려한 장식 하나 없는 드레스를 입었다.",
+            "url": "https://blog.naver.com/rokcorps52/224531958394"
+          },
+          {
+            "word": "일본 톱모델",
+            "text": "사랑이 엄마로 익숙하지만 일본에서 활동한 톱모델 출신이다.",
+            "url": "https://blog.naver.com/rokcorps52/224531958394"
+          },
+          {
+            "word": "목 감싼 홀터넥",
+            "text": "목은 감싸고 어깨는 시원하게 드러낸 순백 드레스였다.",
+            "url": "https://blog.naver.com/rokcorps52/224531958394"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "보이는 것",
+            "why": "흰 드레스인 건 알아도 허리 주름은 못 보고 지나쳐서",
+            "photo": "드레스 허리의 사선 주름이 보이는 상반신",
+            "facts": [
+              {
+                "text": "드레스 허리를 잔잔한 플리츠 디테일이 사선으로 감싼다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              },
+              {
+                "text": "목을 감싸는 홀터넥 디자인이다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              },
+              {
+                "text": "어깨를 시원하게 드러냈다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              },
+              {
+                "text": "야노시호는 26일 서울 여의도 2026 KBS 연예대상에 이 드레스를 입고 왔다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              }
+            ],
+            "titles": [
+              "허리에 비스듬히 잡힌 주름.. 야노시호 흰 드레스, 가까이 보니 달랐다",
+              "목은 감싸고 어깨는 훤히.. 연예대상에 야노시호가 입고 온 흰 드레스"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "예전과 지금",
+            "why": "사랑이 엄마로만 익숙해 원래 하던 일을 잊고 있어서",
+            "photo": "레드카펫에서 환하게 웃는 야노시호 전신",
+            "facts": [
+              {
+                "text": "야노시호는 일본에서 활동한 톱모델 출신이다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              },
+              {
+                "text": "사랑이 엄마라는 이미지가 너무 익숙하다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              },
+              {
+                "text": "올해 50세가 됐다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              },
+              {
+                "text": "26일 2026 KBS 연예대상 레드카펫에 섰다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              },
+              {
+                "text": "이날 순백의 홀터넥 드레스를 입고 환하게 웃었다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              }
+            ],
+            "titles": [
+              "사랑이 엄마로만 알았는데.. 50세 야노시호, 일본 톱모델이었다",
+              "일본 톱모델이 50세에 선 레드카펫.. 사랑이 엄마 야노시호였네요"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "화려할 줄 안 시상식에서 무엇을 덜어냈는지 궁금해서",
+            "photo": "뒤로 묶은 머리와 귀, 목선이 보이는 얼굴 사진",
+            "facts": [
+              {
+                "text": "화려한 장식 하나 없는 드레스를 입었다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              },
+              {
+                "text": "머리는 뒤로 깔끔하게 넘겨 묶었다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              },
+              {
+                "text": "액세서리도 최소화했다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              },
+              {
+                "text": "올해 50세인 야노시호가 연예대상 레드카펫에서 보여준 차림이다.",
+                "url": "https://blog.naver.com/rokcorps52/224531958394"
+              }
+            ],
+            "titles": [
+              "연예대상인데 장식이 하나도 없다? 야노시호가 입은 순백 드레스",
+              "머리 뒤로 묶고 액세서리도 거의 없이.. 레드카펫에 선 50세 야노시호"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "추성훈과의 부부 사이를 짐작하는 방향, 자료에 근거가 없다",
+          "몸매 관리법이나 시술 추측, 자료에 없고 건강 짐작이 된다"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "9d65e8dc7e10cdbe",
+      "keyword": "수지 뱀파이어 변신 통했다 디즈니+",
+      "category": "여행·생활",
+      "urls": [
+        "https://blog.naver.com/thanatosv/224533201868",
+        "https://blog.naver.com/shoutbanana/224528083116",
+        "https://blog.naver.com/tjdrhdgkwk2021/224526974734",
+        "https://blog.naver.com/chokolatte80/224526676565"
+      ],
+      "pack": {
+        "seen": "수지가 뱀파이어로 변신한 '현혹', 1월 6일 공개와 예고편 1317만 뷰",
+        "hooks": [
+          {
+            "word": "등에 핀 홍매화",
+            "text": "뱀파이어 송정화의 등에 붉은 홍매화가 피어난다.",
+            "url": "https://blog.naver.com/thanatosv/224533201868"
+          },
+          {
+            "word": "70세 노인 초상화",
+            "text": "김선호가 맡은 화가는 70세 노인을 그려 달라는 의뢰를 받고 호텔로 향한다.",
+            "url": "https://news.jtbc.co.kr/article/NB12334598?influxDiv=NAVER"
+          },
+          {
+            "word": "귀신 김윤석",
+            "text": "김선호는 뱀파이어 수지에 이어 다음 드라마에서 귀신 김윤석을 만난다.",
+            "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/21/2026122109003253900"
+          },
+          {
+            "word": "반세기 넘게",
+            "text": "송정화는 반세기가 넘도록 세상 밖으로 모습을 드러내지 않았다.",
+            "url": "https://www.etoday.co.kr/news/view/2664637"
+          },
+          {
+            "word": "2020년 스타트업",
+            "text": "수지와 김선호는 2020년 드라마 '스타트업' 이후 다시 만났다.",
+            "url": "https://www.tenasia.co.kr/article/2026122526574"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "뜻밖의 사실",
+            "why": "노인을 그리러 간 화가 앞에 왜 젊은 수지가 있는지 궁금하다",
+            "photo": "남문호텔에서 마주한 수지와 김선호 스틸",
+            "facts": [
+              {
+                "text": "스틸 속 김선호는 70세 노인의 초상화를 의뢰받고 남문호텔로 향한다.",
+                "url": "https://news.jtbc.co.kr/article/NB12334598?influxDiv=NAVER"
+              },
+              {
+                "text": "호텔에서 마주한 송정화는 오랜 세월이 무색할 만큼 젊고 아름답다.",
+                "url": "https://blog.naver.com/thanatosv/224533201868"
+              },
+              {
+                "text": "송정화는 반세기가 넘도록 외부에 모습을 드러내지 않은 여인이다.",
+                "url": "https://blog.naver.com/thanatosv/224533201868"
+              },
+              {
+                "text": "수지는 남문호텔의 주인이자 뱀파이어인 송정화를 연기한다.",
+                "url": "https://www.mk.co.kr/article/12241274"
+              },
+              {
+                "text": "김선호가 맡은 윤이호는 독립군이자 화가다.",
+                "url": "https://www.mk.co.kr/article/12241274"
+              }
+            ],
+            "titles": [
+              "70세 노인 그리러 갔더니 수지였다.. 김선호가 드라마에서 만난 여인",
+              "반세기 넘게 숨어 산 호텔 주인이 수지라고? 초상화 그리러 간 김선호"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "보이는 것",
+            "why": "송곳니는 봤어도 등에 핀 붉은 꽃은 그냥 지나친 사람이 많다",
+            "photo": "수지 등에 붉은 홍매화가 피어난 장면",
+            "facts": [
+              {
+                "text": "송정화의 등에는 붉은 홍매화가 피어난다.",
+                "url": "https://blog.naver.com/thanatosv/224533201868"
+              },
+              {
+                "text": "홍매화는 송정화의 정체성과 과거를 암시하는 장치로 해석된다.",
+                "url": "https://blog.naver.com/thanatosv/224533201868"
+              },
+              {
+                "text": "수지는 창백한 피부와 푸른 눈동자, 핏빛 입술로 나온다.",
+                "url": "https://blog.naver.com/thanatosv/224533201868"
+              },
+              {
+                "text": "날카로운 송곳니가 더해져 청순한 분위기와 다른 서늘한 매력을 보인다.",
+                "url": "https://blog.naver.com/thanatosv/224533201868"
+              },
+              {
+                "text": "'현혹'은 1935년 경성을 배경으로 한 뱀파이어 미스터리다.",
+                "url": "https://www.etoday.co.kr/news/view/2664637"
+              }
+            ],
+            "titles": [
+              "등에 붉은 홍매화가 핀 수지, 뱀파이어 송곳니 말고 또 있었네요",
+              "푸른 눈에 송곳니까지.. 청순하던 수지가 1935년 경성에서 맡은 역할"
+            ],
+            "search": "수지 뱀파이어"
+          },
+          {
+            "kind": "다음 일",
+            "why": "수지와의 작품만 알려져 김선호의 다음 드라마는 모르는 사람이 많다",
+            "photo": "'의원님이 보우하사' 속 김선호와 김윤석",
+            "facts": [
+              {
+                "text": "수지와 김선호의 '현혹'은 2027년 1월 6일 디즈니+에서 공개된다.",
+                "url": "https://blog.naver.com/thanatosv/224533201868"
+              },
+              {
+                "text": "'의원님이 보우하사'는 2027년 1월 16일 오후 9시 10분 첫 방송된다.",
+                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/21/2026122109003253900"
+              },
+              {
+                "text": "김선호는 뱀파이어 수지에 이어 귀신 김윤석과 호흡을 맞춘다.",
+                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/21/2026122109003253900"
+              },
+              {
+                "text": "'의원님이 보우하사'는 tvN 새 토일드라마다.",
+                "url": "https://www.sedaily.com/article/20130833?ref=naver"
+              },
+              {
+                "text": "이 드라마에는 국회의원 귀신과 손잡은 평범한 인물이 나온다.",
+                "url": "https://www.sedaily.com/article/20130833?ref=naver"
+              },
+              {
+                "text": "'현혹'에서는 화가와 뱀파이어 사냥 단체의 리더로 1인 2역을 한다.",
+                "url": "https://www.mk.co.kr/article/12241274"
+              }
+            ],
+            "titles": [
+              "뱀파이어 다음은 귀신이라고? 1월에만 두 번 나오는 김선호 새 드라마",
+              "1월 6일엔 수지, 16일엔 귀신 김윤석.. 김선호가 연달아 만나는 상대"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "예고편 1317만 뷰와 공개일·출연진 나열은 이미 다 나왔다",
+          "극 중 멜로를 두 배우의 실제 사이처럼 엮는 것은 근거가 없다"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "d63954d96e2f19f8",
+      "keyword": "미국 반도체 vs 중국 희토류",
+      "category": "자동차·IT",
+      "urls": [
+        "https://blog.naver.com/ranto28/224532313154",
+        "https://blog.naver.com/ordinary_sound/224481593035",
+        "https://blog.naver.com/gamizwa/224464022518"
+      ],
+      "pack": {
+        "seen": "미국 의회가 반도체 통제법을 통과시켜 중국이 희토류로 반격할 수 있다는 이야기",
+        "hooks": [
+          {
+            "word": "창문 모터 속 자석",
+            "text": "운전석, 창문, 사이드미러를 움직이는 작은 모터에는 강력한 자석이 필요하다.",
+            "url": "https://blog.naver.com/ranto28/224532313154"
+          },
+          {
+            "word": "희토류 1천원어치",
+            "text": "100만원짜리 자석에 1천원어치만 들어가도 중국 허가 대상이 되는 규정이었다.",
+            "url": "https://blog.naver.com/ranto28/224532313154"
+          },
+          {
+            "word": "익스플로러 일주일",
+            "text": "2025년 5월 시카고 포드 공장에서 익스플로러 생산이 일주일간 멈췄다.",
+            "url": "https://blog.naver.com/ranto28/224532313154"
+          },
+          {
+            "word": "이틀 뒤",
+            "text": "트럼프가 상호관세를 발표하고 이틀 뒤 중국이 희토류 허가제를 내놨다.",
+            "url": "https://blog.naver.com/ranto28/224532313154"
+          },
+          {
+            "word": "2.5개월",
+            "text": "이번 법으로 미중 AI 기술 격차가 약 2.5개월 더 벌어질 수 있다는 분석이 나왔다.",
+            "url": "https://www.mt.co.kr/world/2026/12/26/2026122610282718603"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "보이는 것",
+            "why": "희토류가 내 차 어디에 들어가는지는 잘 모른다",
+            "photo": "자동차 창문 모터와 그 안의 자석을 가까이 찍은 장면",
+            "facts": [
+              {
+                "text": "2025년 5월 미국 시카고 포드 공장에서 익스플로러 생산이 일주일간 중단됐다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              },
+              {
+                "text": "코로나 때는 차량용 반도체가 없었지만 이번에 구하지 못한 것은 자석이었다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              },
+              {
+                "text": "운전석을 움직이고 창문을 올리고 사이드미러를 접을 때 작은 모터들이 돌아간다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              },
+              {
+                "text": "자동차 한 대에 모터가 수십 개 들어가고, 작고 센 모터에는 강력한 자석이 필요하다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              },
+              {
+                "text": "네오디뮴 자석은 온도가 올라가면 자력이 약해져 디스프로슘이나 터븀을 첨가한다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              },
+              {
+                "text": "중국은 2025년 4월 4일 터븀, 디스프로슘 등을 수출할 때 허가를 받게 했다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              }
+            ],
+            "titles": [
+              "작년 익스플로러 공장 일주일 세운 부품.. 반도체가 아니었다",
+              "차 창문 올리는 모터 속 자석.. 이게 없어서 포드 공장이 멈췄다"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "돈과 값",
+            "why": "중국 밖에서 만든 물건까지 왜 걸리는지 낯설다",
+            "photo": "작은 네오디뮴 자석 옆에 천원짜리 한 장을 놓은 장면",
+            "facts": [
+              {
+                "text": "2025년 10월 9일 중국은 해외에서 생산되는 희토류 품목까지 수출통제를 발표했다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              },
+              {
+                "text": "자석 가격에서 중국산 희토류 비중이 0.1% 이상이면 중국 정부 허가를 받으라는 내용이다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              },
+              {
+                "text": "일본에서 만든 100만원짜리 자석에 희토류 1천원어치가 들어간 경우를 가정해 볼 수 있다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              },
+              {
+                "text": "외국에서 만든 물건을 외국 회사가 다른 나라에 팔 때도 허가를 받으라는 것이었다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              },
+              {
+                "text": "열흘 전 미국은 블랙리스트 기업이 지분 50% 이상을 가진 회사도 통제한다고 발표했다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              },
+              {
+                "text": "이후 미국과 중국은 수출 규제 강화를 서로 자제하기로 합의했다.",
+                "url": "https://www.segye.com/newsView/20261227507811?OutUrl=naver"
+              }
+            ],
+            "titles": [
+              "희토류 1천원어치 넣었다고.. 100만원 자석도 허가받으라던 중국",
+              "일본에서 만들어 한국에 파는 자석, 왜 중국 허가가 필요했을까"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "중국을 막는 법인데 트럼프가 반기지 않았다",
+            "photo": "굳은 표정의 트럼프 대통령과 미국 의회 건물이 보이는 장면",
+            "facts": [
+              {
+                "text": "미국 의회가 반도체 수출통제를 강화하는 법안을 만장일치로 통과시켰다.",
+                "url": "https://blog.naver.com/ranto28/224532313154"
+              },
+              {
+                "text": "트럼프 대통령은 의회의 법안 처리에 강한 불만을 드러낸 것으로 전해졌다.",
+                "url": "https://www.hankyung.com/article/2026122845027"
+              },
+              {
+                "text": "트럼프 대통령은 이 과정에서 중국의 대만 침공 가능성을 거론한 것으로 전해졌다.",
+                "url": "https://www.hankyung.com/article/2026122845027"
+              },
+              {
+                "text": "미중이 무역휴전을 6개월 연장하기로 합의한 직후 미국의 규제 수위가 올라갔다.",
+                "url": "https://www.chosun.com/economy/tech_it/2026/12/26/YT3MIX3SGZB45FBH26HH4A363Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+              },
+              {
+                "text": "'매치법'은 일본·네덜란드의 장비 수출 통제를 미국과 같은 수준으로 올리게 한다.",
+                "url": "https://www.yna.co.kr/view/AKR20261225049352089?input=1195m"
+              },
+              {
+                "text": "중국 상무부와 주미 중국대사관은 \"단호한 대응 조치\"를 예고했다.",
+                "url": "https://www.chosun.com/economy/tech_it/2026/12/26/YT3MIX3SGZB45FBH26HH4A363Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+              }
+            ],
+            "titles": [
+              "중국 막는 반도체법에 트럼프가 불만.. 자기 나라 의회가 통과시켰는데",
+              "미중 무역휴전 6개월 늘리자마자 반도체법 통과.. 트럼프는 불만이었다"
+            ],
+            "search": "미국 반도체 규제법"
+          }
+        ],
+        "avoid": [
+          "반도체 주식이나 ETF가 오르내린다고 점치는 글은 자료에 근거가 없다",
+          "대만 침공을 정해진 일처럼 쓰면 전해진 발언을 사실로 부풀리게 된다"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "ac7dc135ae4e9ccc",
+      "keyword": "노후자금 얼마 있어야 안심할까 65세",
+      "category": "생활경제·주거",
+      "urls": [
+        "https://blog.naver.com/8starstarstar8/224533015502"
+      ],
+      "pack": {
+        "seen": "65세에 현금 5억원보다 매달 200만원 연금이 든든하다는 비교",
+        "hooks": [
+          {
+            "word": "49만 5,000원",
+            "text": "ISA 만기 자금을 연금계좌로 옮기면 최대 이만큼 추가로 환급된다.",
+            "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791384"
+          },
+          {
+            "word": "85세 10개월",
+            "text": "현금 5억원을 65세부터 월 200만원씩 쓰면 이 무렵 바닥난다.",
+            "url": "https://blog.naver.com/8starstarstar8/224533015502"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "돈과 값",
+            "why": "5억, 10억 말은 많은데 우리 집이 매달 얼마 모자랄지는 모른다",
+            "photo": "식탁에서 가계부와 계산기를 놓고 앉은 부부",
+            "facts": [
+              {
+                "text": "65~90세 25년간 부족분을 메우려면 4억 9,500만원이 더 필요하다.",
+                "url": "https://www.mk.co.kr/article/12236593"
+              },
+              {
+                "text": "노후 대비의 출발점은 지금 내 지출을 기준으로 매달 모자랄 돈을 아는 것이다.",
+                "url": "https://www.mk.co.kr/article/12236593"
+              },
+              {
+                "text": "월 생활비 300만원인 부부가 연금 200만원을 받으면 부족분은 월 100만원이다.",
+                "url": "https://blog.naver.com/8starstarstar8/224533015502"
+              }
+            ],
+            "titles": [
+              "노후자금 4억 9,500만원이 더 필요하다고? 매달 모자란 돈이 얼마길래"
+            ],
+            "search": "노후자금 얼마 필요한가"
+          },
+          {
+            "kind": "다음 일",
+            "why": "올해가 며칠 안 남아 지금 옮겨도 되는지, 묶이지는 않는지 궁금하다",
+            "photo": "12월 31일에 동그라미 친 달력과 통장",
+            "facts": [
+              {
+                "text": "31일 오후 4시 전에 연금을 넣으면 수백만원 이득이라고 기사는 전했다.",
+                "url": "https://www.mk.co.kr/article/12232297"
+              },
+              {
+                "text": "연금계좌는 노후자금을 마련하면서 세금도 아낄 수 있는 절세 수단으로 꼽힌다.",
+                "url": "https://www.mk.co.kr/article/12232297"
+              },
+              {
+                "text": "ISA 만기 자금을 연금계좌로 옮기면 최대 49만 5,000원을 추가로 환급받는다.",
+                "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791384"
+              },
+              {
+                "text": "만기 자금을 일반 계좌로 받기 전에 본인의 계좌 만기일부터 확인해야 한다.",
+                "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791384"
+              },
+              {
+                "text": "연금계좌로 옮긴 돈은 노후자금으로 묶인다는 점도 미리 고려해야 한다.",
+                "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791384"
+              }
+            ],
+            "titles": [
+              "31일 오후 4시 전에 넣어야 수백만원 이득.. 연말 연금계좌에 걸린 시간",
+              "최대 49만 5,000원 더 돌려받는다.. ISA 만기 자금, 어디로 옮기길래"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "옆 사람",
+            "why": "자식이 손 내밀면 거절하기 어려운데 내 노후는 누가 챙기나 싶다",
+            "photo": "부모가 자녀에게 돈 봉투를 건네는 손",
+            "facts": [
+              {
+                "text": "60대는 자녀에게 돈을 빌려주다 노후자금을 잃을 수도 있다.",
+                "url": "https://www.wikitree.co.kr/articles/1185103"
+              },
+              {
+                "text": "20대엔 친구 만나느라, 40대엔 학원비로 노후 돈줄이 끊긴다고 기사는 짚었다.",
+                "url": "https://www.wikitree.co.kr/articles/1185103"
+              },
+              {
+                "text": "자녀를 우선하려니 노후가 걱정된다는 고민을 다룬 은퇴·상속 신간이 나왔다.",
+                "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001245"
+              },
+              {
+                "text": "노후 계산 없이 지원하면 병원비가 필요할 때 자녀에게 손을 벌릴 수 있다.",
+                "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001245"
+              },
+              {
+                "text": "연금이 많아도 갑작스러운 의료비나 간병비로 목돈이 필요할 수 있다.",
+                "url": "https://blog.naver.com/8starstarstar8/224533015502"
+              }
+            ],
+            "titles": [
+              "40대엔 학원비, 60대엔 이것.. 자식 챙기다 노후자금 잃을 수도 있다",
+              "자식에게 돈 빌려준 60대, 정작 병원비는 누구에게 손 벌리게 될까"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "현금 5억원과 월 200만원 연금의 누적액 비교표를 또 옮기는 글",
+          "월 200만원을 국민연금 평균 수령액처럼 쓰는 것(비교용 가정)"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "a0cbfbdae58b7e28",
+      "keyword": "손태영 벨벳 패딩 처음 들어보는데",
+      "category": "사회·이슈",
+      "urls": [
+        "https://blog.naver.com/tjthdus94/224532945911"
+      ],
+      "pack": {
+        "seen": "손태영이 입은 고급스러운 벨벳 패딩이 이탈리아 명품 파비아나 필리피였다",
+        "hooks": [
+          {
+            "word": "벨트 없는 허리",
+            "text": "벨트를 매지 않아도 허리에 자연스럽게 셔링이 잡혀 있다.",
+            "url": "https://blog.naver.com/tjthdus94/224532945911"
+          },
+          {
+            "word": "회색 골지 소매",
+            "text": "갈색 패딩의 하이넥과 소매에 그레이 골지 니트가 들어갔다.",
+            "url": "https://blog.naver.com/tjthdus94/224532945911"
+          },
+          {
+            "word": "캐시미어 니트",
+            "text": "패딩을 만든 브랜드는 처음에 캐시미어 니트를 전문으로 만들었다.",
+            "url": "https://blog.naver.com/tjthdus94/224532945911"
+          },
+          {
+            "word": "크리스마스 소품",
+            "text": "손태영이 미국에서 크리스마스 소품을 쇼핑할 때 입은 패딩이다.",
+            "url": "https://blog.naver.com/tjthdus94/224532945911"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "보이는 것",
+            "why": "부해 보이기 쉬운 벨벳 패딩인데 허리선이 어떻게 살았는지 궁금해서",
+            "photo": "허리 주름과 회색 니트 소매가 보이는 패딩 사진",
+            "facts": [
+              {
+                "text": "별도의 벨트를 매지 않아도 허리에 자연스럽게 셔링이 잡혀 있다.",
+                "url": "https://blog.naver.com/tjthdus94/224532945911"
+              },
+              {
+                "text": "목을 감싸는 하이넥과 소매에 그레이 골지 니트가 들어가 있다.",
+                "url": "https://blog.naver.com/tjthdus94/224532945911"
+              },
+              {
+                "text": "패딩은 브라운 컬러에 은은한 벨벳 광택이 돈다.",
+                "url": "https://blog.naver.com/tjthdus94/224532945911"
+              },
+              {
+                "text": "손태영은 패딩과 톤온톤인 브라운 팬츠를 함께 입었다.",
+                "url": "https://blog.naver.com/tjthdus94/224532945911"
+              },
+              {
+                "text": "글쓴이는 벨벳에 패딩 볼륨이 더해지면 촌스러울 거라 생각했다.",
+                "url": "https://blog.naver.com/tjthdus94/224532945911"
+              }
+            ],
+            "titles": [
+              "벨트도 안 맸는데 허리가 쏙.. 손태영 갈색 패딩에 잡힌 주름",
+              "패딩에 바지까지 갈색으로 맞춘 손태영, 목과 소매만 회색이었다"
+            ],
+            "search": "손태영 벨벳 패딩"
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "처음 듣는 이름인데 원래 무엇을 만들던 곳인지는 덜 알려져서",
+            "photo": "패딩 목과 소매의 골지 니트를 가까이 잡은 장면",
+            "facts": [
+              {
+                "text": "파비아나 필리피는 1985년 이탈리아 움브리아 지역에서 탄생했다.",
+                "url": "https://blog.naver.com/tjthdus94/224532945911"
+              },
+              {
+                "text": "처음에는 캐시미어 니트를 전문으로 만들었다.",
+                "url": "https://blog.naver.com/tjthdus94/224532945911"
+              },
+              {
+                "text": "이후 여성복, 가방, 슈즈로 제품을 넓혔다.",
+                "url": "https://blog.naver.com/tjthdus94/224532945911"
+              },
+              {
+                "text": "손태영이 입은 것은 이 브랜드의 브라운 벨벳 패딩이다.",
+                "url": "https://blog.naver.com/tjthdus94/224532945911"
+              },
+              {
+                "text": "올드머니 룩을 좋아하는 사람들이 이 브랜드를 많이 찾는다고 한다.",
+                "url": "https://blog.naver.com/tjthdus94/224532945911"
+              }
+            ],
+            "titles": [
+              "캐시미어 니트 짜던 집이 만든 패딩? 손태영이 고른 건 벨벳이었다",
+              "손태영 패딩 만든 이탈리아 브랜드, 1985년엔 뭘 만들었을까"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "처음 듣는 명품이라는 브랜드 이름 공개만 되풀이하기",
+          "미국 집 위치나 가족 생활, 씀씀이를 짐작하는 이야기"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "f9a3c3d770d54339",
+      "keyword": "나는솔로 35기 영자 어차피 영수이면서",
+      "category": "문화·연예",
+      "urls": [
+        "https://blog.naver.com/19hwang74/224533073543",
+        "https://blog.naver.com/now_on_fire/224526370492"
+      ],
+      "pack": {
+        "seen": "첫인상은 영수를 고른 35기 영자가 영식의 말에 감동해 첫날부터 울었다는 이야기",
+        "hooks": [
+          {
+            "word": "손도장 두 개",
+            "text": "영수의 흰 티셔츠에 영자와 옥순의 손도장이 나란히 생겼다.",
+            "url": "https://blog.naver.com/now_on_fire/224526370492"
+          },
+          {
+            "word": "세 번째 영자",
+            "text": "영수는 첫날 인터뷰에서 정숙, 옥순, 영자 순으로 이름을 댔다.",
+            "url": "https://blog.naver.com/now_on_fire/224526370492"
+          },
+          {
+            "word": "배우 영자",
+            "text": "35기 영자는 기사에서 배우로 소개되며 인기를 독차지했다.",
+            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026520"
+          },
+          {
+            "word": "삼성전자 영철",
+            "text": "영식에 이어 영철도 영자를 1순위로 꼽았다.",
+            "url": "https://blog.naver.com/now_on_fire/224526370492"
+          },
+          {
+            "word": "패션에 무관심",
+            "text": "영수가 패션에 별 관심이 없다고 하자 영자가 반가워했다.",
+            "url": "https://blog.naver.com/now_on_fire/224526370492"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "보이는 것",
+            "why": "눈물 장면에 묻혀 첫날 누가 누구 티셔츠에 손도장을 찍었는지는 덜 알려졌다",
+            "photo": "손도장이 찍힌 남자 출연자의 흰 티셔츠",
+            "facts": [
+              {
+                "text": "영수의 흰 티셔츠에는 영자와 옥순의 손도장 두 개가 생겼다.",
+                "url": "https://blog.naver.com/now_on_fire/224526370492"
+              },
+              {
+                "text": "영수와 영호에 이어 상철까지 남자 셋이 정숙을 골랐다.",
+                "url": "https://blog.naver.com/now_on_fire/224526370492"
+              },
+              {
+                "text": "정숙의 손도장은 영식의 흰 티셔츠에 찍혔다.",
+                "url": "https://blog.naver.com/now_on_fire/224526370492"
+              },
+              {
+                "text": "정숙은 앞에 선 영수와 영호에게 “내가 얼마나 예쁘다고 생각해?”라고 물었다.",
+                "url": "https://blog.naver.com/now_on_fire/224526370492"
+              },
+              {
+                "text": "영수는 손도장을 찍은 영자, 옥순과 한 차를 타고 숙소로 갔다.",
+                "url": "https://blog.naver.com/now_on_fire/224526370492"
+              }
+            ],
+            "titles": [
+              "흰 티에 찍힌 손도장 두 개.. 나는솔로 35기 영자 말고 또 누구?",
+              "남자 셋이 골랐는데.. 나는솔로 35기 정숙이 손도장 찍은 티셔츠는"
+            ],
+            "search": "나는솔로 35기 여자"
+          },
+          {
+            "kind": "옆 사람",
+            "why": "영자를 1순위로 꼽은 남자가 영식 말고 또 있고 직업도 막 공개됐다",
+            "photo": "저녁 자리에서 영자와 영식, 영철이 함께 잡힌 장면",
+            "facts": [
+              {
+                "text": "35기 영자는 배우로 소개됐다.",
+                "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026520"
+              },
+              {
+                "text": "영자는 영식에 이어 영철의 1순위로도 꼽혔다.",
+                "url": "https://www.newsis.com/view/NISX20261224_0003923203"
+              },
+              {
+                "text": "영식은 KB손보, 영철은 삼성전자로 소개됐다.",
+                "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026520"
+              },
+              {
+                "text": "첫째 날 밤 저녁 준비 때 영식과 광수는 ‘요섹남’ 자존심 대결을 벌였다.",
+                "url": "https://www.bntnews.co.kr/article/view/bnt202612240006"
+              },
+              {
+                "text": "관심이 몰렸지만 영자가 알아보고 싶은 사람은 따로 있었다.",
+                "url": "https://www.newsis.com/view/NISX20261224_0003923203"
+              }
+            ],
+            "titles": [
+              "직업이 배우였네.. 나는솔로 35기 영자를 1순위로 꼽은 두 남자의 직장",
+              "KB손보 영식에 삼성전자 영철까지.. 나는솔로 35기 배우 영자에게 몰렸다"
+            ],
+            "search": "나는솔로 35기 직업"
+          },
+          {
+            "kind": "나란히 비교",
+            "why": "영자는 영수를 골랐는데 정작 영수가 영자를 몇 번째로 꼽았는지는 덜 알려졌다",
+            "photo": "영수 차 조수석에 앉아 이야기하는 영자",
+            "facts": [
+              {
+                "text": "영자는 영수 차 조수석에 앉아 숙소로 갔다.",
+                "url": "https://blog.naver.com/now_on_fire/224526370492"
+              },
+              {
+                "text": "영수가 평소 패션에 별 관심이 없다고 하자 영자가 반가워했다.",
+                "url": "https://blog.naver.com/now_on_fire/224526370492"
+              },
+              {
+                "text": "영자는 영수의 인상이 차분해서 좋았고 생각까지 비슷하다고 느꼈다.",
+                "url": "https://blog.naver.com/now_on_fire/224526370492"
+              },
+              {
+                "text": "영수도 영자가 예쁘고 살갑게 대해줘서 설렜다고 했다.",
+                "url": "https://blog.naver.com/now_on_fire/224526370492"
+              },
+              {
+                "text": "영수가 첫날 꼽은 1순위는 정숙, 두 번째는 옥순, 영자는 세 번째였다.",
+                "url": "https://blog.naver.com/now_on_fire/224526370492"
+              },
+              {
+                "text": "다른 차에 탄 정숙도 상철이나 영수를 알아보고 싶다고 했다.",
+                "url": "https://blog.naver.com/now_on_fire/224526370492"
+              }
+            ],
+            "titles": [
+              "옷 얘기까지 통했는데.. 나는솔로 35기 영수 마음속 영자는 몇 번째?",
+              "세 번째로 불린 이름이 영자였다.. 나는솔로 35기 영수가 먼저 댄 둘은"
+            ],
+            "search": "나는솔로 35기 영자"
+          }
+        ],
+        "avoid": [
+          "영자를 빌런이나 어장관리로 몰며 눈물의 속마음을 짐작하는 글",
+          "본명, 인스타, 직장 위치를 캐거나 최종 커플을 단정하는 글"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "8ec5110b0a80b7eb",
+      "keyword": "얼굴이 박은빈인데 이게 최선이었나요 380만원짜리",
+      "category": "패션·뷰티",
+      "urls": [
+        "https://blog.naver.com/minariari/224533174711",
+        "https://blog.naver.com/somethingthatilove/224530788087"
+      ],
+      "pack": {
+        "seen": "380만원대 돌체앤가바나 장미 원피스가 화려해 박은빈 얼굴을 못 살렸다는 평",
+        "hooks": [
+          {
+            "word": "장미색 레드립",
+            "text": "붉은 장미 원피스에 입술까지 붉은색으로 맞췄다.",
+            "url": "https://blog.naver.com/minariari/224533174711"
+          },
+          {
+            "word": "허리 리본",
+            "text": "큰 장미가 가득한 민소매 원피스 허리에 리본 장식이 들어갔다.",
+            "url": "https://blog.naver.com/minariari/224533174711"
+          },
+          {
+            "word": "나도 몰랐던 내 얼굴",
+            "text": "박은빈은 '하이퍼나이프'를 찍으며 몰랐던 얼굴을 발견했다고 했다.",
+            "url": "https://www.news1.kr/entertain/broadcast-tv/5721247"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "나란히 비교",
+            "why": "장미 원피스가 아쉽다면 박은빈에게 잘 맞은 명품은 무엇이었는지 궁금하다",
+            "photo": "보테가베네타 공항룩과 장미 원피스를 나란히 둔 사진",
+            "facts": [
+              {
+                "text": "미니멀한 스타일로 입은 보테가베네타 공항룩은 반응이 좋았다.",
+                "url": "https://blog.naver.com/somethingthatilove/224530788087"
+              },
+              {
+                "text": "박은빈은 그동안 많은 명품 브랜드 옷을 입었다.",
+                "url": "https://blog.naver.com/somethingthatilove/224530788087"
+              },
+              {
+                "text": "화려한 명품 옷을 입을 때는 올드한 분위기라는 반응이 많았다고 한다.",
+                "url": "https://blog.naver.com/somethingthatilove/224530788087"
+              },
+              {
+                "text": "이번 장미 원피스는 돌체앤가바나 제품이다.",
+                "url": "https://blog.naver.com/minariari/224533174711"
+              }
+            ],
+            "titles": [
+              "장미 원피스는 갸웃했는데.. 박은빈 공항룩은 반응 좋았던 명품 브랜드",
+              "보테가베네타 입고 공항 간 박은빈, 장미 원피스 때와 반응이 달랐다"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "보이는 것",
+            "why": "다들 장미 무늬만 봐서 입술색과 허리 장식은 자세히 안 짚었다",
+            "photo": "붉은 입술과 허리 리본이 함께 보이는 상반신 사진",
+            "facts": [
+              {
+                "text": "박은빈은 장미 원피스에 긴 생머리와 선명한 레드립을 매치했다.",
+                "url": "https://blog.naver.com/minariari/224533174711"
+              },
+              {
+                "text": "원피스 허리에는 리본 장식이 들어갔다.",
+                "url": "https://blog.naver.com/minariari/224533174711"
+              },
+              {
+                "text": "블랙 바탕에 붉은 장미와 초록색 잎사귀가 들어간 민소매 원피스다.",
+                "url": "https://blog.naver.com/minariari/224533174711"
+              },
+              {
+                "text": "제품명은 로즈 프린트 포플린 드레스, 가격은 약 380만원대다.",
+                "url": "https://blog.naver.com/minariari/224533174711"
+              },
+              {
+                "text": "박은빈은 1992년생으로 올해 만 34세다.",
+                "url": "https://blog.naver.com/minariari/224533174711"
+              }
+            ],
+            "titles": [
+              "입술까지 장미색으로 맞춘 박은빈, 380만원대 원피스 허리에도 눈이 가네",
+              "허리에 리본 달린 장미 원피스.. 34세 박은빈이 바른 입술색은?"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "예전과 지금",
+            "why": "맑은 이미지의 박은빈이 전혀 다른 얼굴을 보여준 작품이 다시 궁금해진다",
+            "photo": "'하이퍼나이프' 속 세옥을 연기하는 박은빈 장면",
+            "facts": [
+              {
+                "text": "박은빈은 디즈니+ '하이퍼나이프'에서 세옥을 연기했다.",
+                "url": "http://www.dispatch.co.kr/2319933"
+              },
+              {
+                "text": "박은빈은 몰랐던 얼굴을 발견하며 '이게 세옥의 얼굴이구나' 느꼈다고 했다.",
+                "url": "https://www.news1.kr/entertain/broadcast-tv/5721247"
+              },
+              {
+                "text": "김정현 감독은 아예 상상조차 안 되는 역할을 박은빈이 해준다고 해 기대했다.",
+                "url": "https://www.news1.kr/entertain/broadcast-tv/5721247"
+              },
+              {
+                "text": "박은빈은 '이상한 변호사 우영우'로 글로벌 무대에서 반향을 일으켰다.",
+                "url": "https://www.sportschosun.com/entertainment/2025-03-17/202503170100105990015590"
+              },
+              {
+                "text": "이번 사진에서는 장미 원피스에 긴 생머리를 했다.",
+                "url": "https://blog.naver.com/minariari/224533174711"
+              }
+            ],
+            "titles": [
+              "우영우였던 박은빈이 “나도 몰랐던 내 얼굴”이라고 한 드라마 속 역할"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "할머니 옷 같다며 나이와 얼굴을 깎아내리는 방향",
+          "같은 옷 입은 50대 여배우 비교, 이름과 옷이 자료에 없음"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "1dc7064c7f55337e",
+      "keyword": "기프트 5회·6회 줄거리 선수 등급표",
+      "category": "스포츠·게임",
+      "urls": [
+        "https://blog.naver.com/niceguy20c/224532979914",
+        "https://blog.naver.com/soulreviewer/224523240956",
+        "https://blog.naver.com/sunshine4838/224506862602"
+      ],
+      "pack": {
+        "seen": "선수 등급표가 유출돼 뒤집힌 덕천고, 5주 합숙 뒤 영인고에 첫 경기 패배",
+        "hooks": [
+          {
+            "word": "주장 엄마",
+            "text": "등급표를 밖으로 흘린 사람은 덕천고 주장 허승일의 엄마였다.",
+            "url": "https://blog.naver.com/soulreviewer/224523240956"
+          },
+          {
+            "word": "D+ 투수",
+            "text": "손에 피가 맺힌 에이스 대신 투수 등급 D+인 김찬영이 마운드에 올랐다.",
+            "url": "https://blog.naver.com/niceguy20c/224532979914"
+          },
+          {
+            "word": "박지혁 유니폼",
+            "text": "정민용은 달아난 찬영에게 찬영이 좋아하는 선수의 유니폼을 선물했다.",
+            "url": "https://blog.naver.com/niceguy20c/224532979914"
+          },
+          {
+            "word": "스승의 딸",
+            "text": "술에 취한 정민용이 스승인 줄 알고 끌어안은 사람은 윤서진이었다.",
+            "url": "https://blog.naver.com/niceguy20c/224532979914"
+          },
+          {
+            "word": "시청률 7.4%",
+            "text": "3.8%로 출발한 기프트가 6회에 7.4%를 기록했다.",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16305957"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "뜻밖의 사실",
+            "why": "등급표가 샌 건 알아도 흘린 사람이 선수 엄마인 건 덜 알려졌다",
+            "photo": "승일 엄마와 정민용이 마주 선 장면",
+            "facts": [
+              {
+                "text": "등급표를 유출한 사람은 다름 아닌 허승일의 엄마였다.",
+                "url": "https://blog.naver.com/soulreviewer/224523240956"
+              },
+              {
+                "text": "허승일은 10년 동안 투수로 뛰었지만 투수 등급은 C였다.",
+                "url": "https://blog.naver.com/soulreviewer/224523240956"
+              },
+              {
+                "text": "승일의 엄마는 아들의 타자 전향이 정민용의 강요였다고 생각했다.",
+                "url": "https://blog.naver.com/soulreviewer/224523240956"
+              },
+              {
+                "text": "정민용은 투수라는 꿈을 포기하지 못하는 건 엄마가 아니냐고 되물었다.",
+                "url": "https://blog.naver.com/soulreviewer/224523240956"
+              },
+              {
+                "text": "전지훈련 중 정민용이 뒤쫓은 수상한 사람은 승일의 엄마였다.",
+                "url": "https://blog.naver.com/soulreviewer/224523240956"
+              },
+              {
+                "text": "승일은 타자로서 재미를 느끼고, 어머니도 아들의 선택을 지켜보기로 했다.",
+                "url": "https://blog.naver.com/niceguy20c/224532979914"
+              }
+            ],
+            "titles": [
+              "기프트 등급표 흘린 사람, 주장 엄마였다.. 10년 투수 아들은 몇 등급?",
+              "기프트 훈련장 수상한 사람.. 김우빈이 쫓아가 보니 등급표 흘린 엄마"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "보이는 것",
+            "why": "경기 도중 사라진 찬영이 어디서 무엇을 받았는지는 덜 다뤄졌다",
+            "photo": "맨더스 경기장에서 유니폼을 받는 찬영",
+            "facts": [
+              {
+                "text": "차태훈의 손에 피가 맺히자 투수 등급 D+인 김찬영이 대신 올라왔다.",
+                "url": "https://blog.naver.com/niceguy20c/224532979914"
+              },
+              {
+                "text": "영인고 선수들은 이 교체를 비웃었고 찬영은 부담감에 흔들렸다.",
+                "url": "https://blog.naver.com/niceguy20c/224532979914"
+              },
+              {
+                "text": "비로 경기가 중단된 사이 찬영은 어머니에게 미안하다는 메시지를 남기고 사라졌다.",
+                "url": "https://blog.naver.com/niceguy20c/224532979914"
+              },
+              {
+                "text": "정민용은 자신이 몸담았던 프로팀 맨더스 경기장에서 찬영을 찾았다.",
+                "url": "https://blog.naver.com/niceguy20c/224532979914"
+              },
+              {
+                "text": "정민용은 찬영이 좋아하는 선수 박지혁의 유니폼을 선물하고 라커룸도 보여줬다.",
+                "url": "https://blog.naver.com/niceguy20c/224532979914"
+              },
+              {
+                "text": "찬영은 믿어준 감독에게 또 실망을 안겨줄까 봐 두려웠다고 털어놨다.",
+                "url": "https://blog.naver.com/niceguy20c/224532979914"
+              }
+            ],
+            "titles": [
+              "기프트 D+ 투수가 경기 중 사라졌다.. 김우빈이 찾아낸 곳은 프로야구장",
+              "엄마에게 미안하다 남기고 사라진 투수.. 기프트 김우빈이 선물한 유니폼"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "옆 사람",
+            "why": "사사건건 부딪히던 두 사람이 왜 끌어안게 됐는지 궁금하다",
+            "photo": "정민용이 윤서진을 끌어안은 장면",
+            "facts": [
+              {
+                "text": "술에 취한 정민용은 윤서진을 스승으로 착각하고 꼭 끌어안았다.",
+                "url": "https://blog.naver.com/niceguy20c/224532979914"
+              },
+              {
+                "text": "정민용은 \"이제야 안아보네\"라며 눈물을 보였다.",
+                "url": "https://blog.naver.com/niceguy20c/224532979914"
+              },
+              {
+                "text": "윤서진은 세상을 떠난 스승 윤 감독의 딸이자 덕천고 야구부장이다.",
+                "url": "https://blog.naver.com/sunshine4838/224506862602"
+              },
+              {
+                "text": "정민용은 안기만과 똑같다는 기자의 말을 듣고 만취했다.",
+                "url": "https://blog.naver.com/soulreviewer/224523240956"
+              },
+              {
+                "text": "환영으로 나타난 윤 감독은 아이들이 프로가 아닌 아마추어라고 일깨웠다.",
+                "url": "https://blog.naver.com/soulreviewer/224523240956"
+              },
+              {
+                "text": "윤서진은 재능 등급을 좇는 정민용과 사사건건 부딪혀 온 사이다.",
+                "url": "https://blog.naver.com/sunshine4838/224506862602"
+              }
+            ],
+            "titles": [
+              "기프트 김우빈, 술김에 스승인 줄 알고 끌어안은 사람이 하필",
+              "“이제야 안아보네” 기프트 김우빈이 취해서 안은 사람은 스승의 딸"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "5회·6회 줄거리를 차례대로 다시 옮기는 글",
+          "차태훈 등급은 자료마다 S와 SS로 달라 제목에 쓰면 위험"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "cf078738bfc2cba4",
+      "keyword": "메가커피 뉴욕 맨해튼점 아아 가격",
+      "category": "여행·생활",
+      "urls": [
+        "https://blog.naver.com/kusi1004/224532763507",
+        "https://blog.naver.com/pro_grower_cara/224523842420"
+      ],
+      "pack": {
+        "seen": "뉴욕 메가커피 아아가 3.95달러로 한국의 두 배가 넘는다는 가격 비교",
+        "hooks": [
+          {
+            "word": "믹스커피 4.45달러",
+            "text": "뉴욕점에서는 메가 믹스커피가 3.95달러인 일반 아메리카노보다 비싸다.",
+            "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+          },
+          {
+            "word": "신규 주문 중단",
+            "text": "가오픈 때 손님이 예상보다 몰려 새 주문을 잠시 받지 않았다고 한다.",
+            "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+          },
+          {
+            "word": "인절미 크루아상",
+            "text": "뉴욕 메뉴판에 인절미 크림 크루아상이 올라 있다.",
+            "url": "https://blog.naver.com/kusi1004/224532763507"
+          },
+          {
+            "word": "노란색 매장",
+            "text": "국내에서 보던 노란색 인테리어와 로고를 맨해튼에 그대로 살렸다.",
+            "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "돈과 값",
+            "why": "아아 값만 알려졌고 믹스커피가 더 비싼 줄은 잘 모른다",
+            "photo": "믹스커피와 아메리카노 가격이 보이는 뉴욕점 메뉴판",
+            "facts": [
+              {
+                "text": "메가 믹스커피는 4.45달러, 킹 메가 믹스커피는 4.95달러다.",
+                "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+              },
+              {
+                "text": "아메리카노 가격은 뜨거운 것과 차가운 것 모두 3.95달러다.",
+                "url": "https://www.mk.co.kr/article/12233454"
+              },
+              {
+                "text": "메가 믹스커피에는 미숫가루가 들어간다.",
+                "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+              },
+              {
+                "text": "할메가커피, 미숫커피, 큐브라떼, 퐁크러쉬도 현지 메뉴판에 등장했다.",
+                "url": "https://blog.naver.com/kusi1004/224532763507"
+              },
+              {
+                "text": "인절미 크림 크루아상 같은 한국식 메뉴도 선보였다.",
+                "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+              }
+            ],
+            "titles": [
+              "믹스커피가 아메리카노보다 비싸다고?.. 뉴욕 메가커피 메뉴판",
+              "미숫가루 탄 믹스커피가 4.45달러.. 뉴욕 간 메가커피가 내건 한국 메뉴"
+            ],
+            "search": "메가커피 뉴욕 커피 가격"
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "가격 얘기만 돌고 문 연 직후 매장 상황은 덜 알려졌다",
+            "photo": "노란 간판이 보이는 맨해튼 매장 앞 손님들",
+            "facts": [
+              {
+                "text": "지난 12월 10일 뉴욕 맨해튼에서 가오픈 형태로 영업을 시작했다.",
+                "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+              },
+              {
+                "text": "예상보다 손님이 몰리면서 신규 주문을 일시적으로 중단할 정도였다고 한다.",
+                "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+              },
+              {
+                "text": "플랫아이언 빌딩과 매디슨 스퀘어파크가 가까운 곳이다.",
+                "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+              },
+              {
+                "text": "직장인과 관광객이 많이 오가는 핵심 상권이다.",
+                "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+              },
+              {
+                "text": "국내에서 익숙한 노란색 인테리어와 브랜드 로고를 그대로 살렸다.",
+                "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+              },
+              {
+                "text": "맨해튼에는 코티 커피와 루이싱 커피 등 중국계 저가 커피 업체들이 있다.",
+                "url": "https://www.g-enews.com/view.php?ud=202611271605438867740eacf404_1"
+              }
+            ],
+            "titles": [
+              "주문을 잠깐 막았다.. 뉴욕 맨해튼에 문 연 메가커피에 벌어진 일",
+              "\"커피 주문이 안 된다고?\" 노란 간판 그대로 뉴욕 간 메가커피 첫 영업"
+            ],
+            "search": "메가커피 뉴욕"
+          },
+          {
+            "kind": "나란히 비교",
+            "why": "뉴욕이 첫 해외 매장인 줄 아는 사람이 많을 만하다",
+            "photo": "메가커피 몽골 매장의 노란 간판",
+            "facts": [
+              {
+                "text": "캄보디아에서는 4개 매장을 운영하고 있다.",
+                "url": "https://biz.heraldcorp.com/article/10952471?ref=naver"
+              },
+              {
+                "text": "메가커피는 몽골에서 해외 사업 첫발을 뗐다.",
+                "url": "https://www.kpinews.kr/newsView/1065579180227941"
+              },
+              {
+                "text": "2015년 국내 1호점을 시작해 몽골과 캄보디아를 거쳐 미국까지 진출했다.",
+                "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+              },
+              {
+                "text": "뉴욕 맨해튼 매장은 북미 1호점이다.",
+                "url": "https://www.g-enews.com/view.php?ud=202611271605438867740eacf404_1"
+              },
+              {
+                "text": "뉴욕 매장은 가맹점이 아니라 본사가 직접 운영하는 직영점이다.",
+                "url": "https://blog.naver.com/pro_grower_cara/224523842420"
+              }
+            ],
+            "titles": [
+              "캄보디아엔 4개, 뉴욕엔 이제 1호점.. 메가커피가 해외에 문 연 순서"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "아아 3.95달러를 원화로 바꿔 비싸다고만 하는 글은 이미 늦었다",
+          "가오픈 때 손님이 몰린 것만으로 미국 성공이라 단정하면 위험하다"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "94dfcf511d851f15",
+      "keyword": "이게 110만원대 삼성이 해냈다 아이폰18",
+      "category": "자동차·IT",
+      "urls": [
+        "https://blog.naver.com/cjm03199/224532930916",
+        "https://blog.naver.com/zerobity/224532755663",
+        "https://blog.naver.com/whitepolarbear/224531875150",
+        "https://blog.naver.com/djusti/224530971379",
+        "https://blog.naver.com/junhyuk8704/224523169200"
+      ],
+      "pack": {
+        "seen": "갤럭시 S26 울트라, 구독클럽으로 1년 쓰고 반납하면 부담이 110만원대",
+        "hooks": [
+          {
+            "word": "13~14개월 차",
+            "text": "구독클럽 반납은 가입 13~14개월 차에만 된다.",
+            "url": "https://blog.naver.com/cjm03199/224532930916"
+          },
+          {
+            "word": "220만원 프로",
+            "text": "갤럭시 S27 프로는 유출가 기준 약 220만원으로 전망됐다.",
+            "url": "https://www.betanews.net/article/view/beta202612070134"
+          },
+          {
+            "word": "먼저 나온 케이스",
+            "text": "발표도 전에 케이스 업체가 S27 프로용 제품을 팔기 시작했다.",
+            "url": "https://blog.naver.com/whitepolarbear/224531875150"
+          },
+          {
+            "word": "사라진 3배 망원",
+            "text": "S27 울트라에서 1,000만 화소 3배 망원이 빠진다는 유출이 나왔다.",
+            "url": "https://blog.naver.com/zerobity/224532755663"
+          },
+          {
+            "word": "계정 남은 폰",
+            "text": "안 켜지거나 계정이 남은 폰은 구독클럽 반납에서 빠진다.",
+            "url": "https://blog.naver.com/cjm03199/224532930916"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "돈과 값",
+            "why": "새로 나올 작은 프로가 지금 울트라보다 비쌀지 아직 모른다",
+            "photo": "S27 프로와 S26 울트라를 나란히 놓고 가격을 적은 장면",
+            "facts": [
+              {
+                "text": "갤럭시 S27 프로 가격은 약 220만원으로 전망됐다.",
+                "url": "https://www.betanews.net/article/view/beta202612070134"
+              },
+              {
+                "text": "220만원은 그리스 유출가 1,550유로 기준이라 국내 가격은 다를 수 있다.",
+                "url": "https://blog.naver.com/whitepolarbear/224531875150"
+              },
+              {
+                "text": "갤럭시 S26 울트라 256GB 정가는 194만7,000원이다.",
+                "url": "https://blog.naver.com/cjm03199/224532930916"
+              },
+              {
+                "text": "S27 프로는 6.47인치 크기로 거론돼 왔다.",
+                "url": "https://www.gukjenews.com/news/articleView.html?idxno=3728577"
+              },
+              {
+                "text": "S27 프로에는 S펜이 없고 망원은 1천만 화소 3배 줌이라고 한다.",
+                "url": "https://blog.naver.com/whitepolarbear/224531875150"
+              },
+              {
+                "text": "5배 망원은 프로가 아니라 울트라에 들어간다고 한다.",
+                "url": "https://blog.naver.com/whitepolarbear/224531875150"
+              }
+            ],
+            "titles": [
+              "유출가 220만원 갤럭시 S27 프로, S26 울트라보다 비싼데 S펜이 없다",
+              "6.47인치 작은 갤럭시가 220만원? S27 프로에서 빠진 것 보니"
+            ],
+            "search": "갤럭시 s27 프로 가격"
+          },
+          {
+            "kind": "조건과 예외",
+            "why": "절반 돌려준다는 말만 퍼지고 못 받는 경우는 덜 알려졌다",
+            "photo": "휘거나 깨진 갤럭시 S26 울트라를 손에 든 장면",
+            "facts": [
+              {
+                "text": "S26 울트라 256GB를 1년 뒤 반납하면 89만8,700원을 돌려받는다.",
+                "url": "https://blog.naver.com/cjm03199/224532930916"
+              },
+              {
+                "text": "반납은 가입 13~14개월 차에만 된다.",
+                "url": "https://blog.naver.com/cjm03199/224532930916"
+              },
+              {
+                "text": "깨지거나 휜 폰, 안 켜지거나 계정이 남은 폰은 빠진다.",
+                "url": "https://blog.naver.com/cjm03199/224532930916"
+              },
+              {
+                "text": "자급제 폰을 살 때 가입해 월 6,900원을 내고, 1년 뒤 출시가 절반을 받는다.",
+                "url": "https://blog.naver.com/cjm03199/224532930916"
+              },
+              {
+                "text": "살 때 건너뛰면 나중에 구독클럽에 가입할 수 없다.",
+                "url": "https://blog.naver.com/cjm03199/224532930916"
+              },
+              {
+                "text": "2년형은 40%, 3년형은 25%만 돌려준다.",
+                "url": "https://blog.naver.com/cjm03199/224532930916"
+              }
+            ],
+            "titles": [
+              "89만8,700원 돌려받는 갤럭시 반납, 13~14개월 차 지나면 끝?",
+              "계정 안 지운 갤럭시, 월 6,900원 내고도 절반 못 돌려받는다고?"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "보이는 것",
+            "why": "공식 사진이 없으니 프로가 어떻게 생겼는지 케이스로 짐작한다",
+            "photo": "S27 프로용 케이스의 카메라 구멍이 보이는 뒷면",
+            "facts": [
+              {
+                "text": "케이스 업체는 벌써 S27 프로용 제품을 팔기 시작했다.",
+                "url": "https://blog.naver.com/whitepolarbear/224531875150"
+              },
+              {
+                "text": "케이스 그림을 보면 뒷모습이 울트라와 거의 쌍둥이다.",
+                "url": "https://blog.naver.com/whitepolarbear/224531875150"
+              },
+              {
+                "text": "유출 도면 속 S27 프로 본체 크기는 154.06×73.77㎜다.",
+                "url": "https://zdnet.co.kr/view/?no=20261218112355"
+              },
+              {
+                "text": "공개는 1월 말에서 2월 초로 예상되며 삼성의 공식 발표는 아직 없다.",
+                "url": "https://blog.naver.com/whitepolarbear/224531875150"
+              }
+            ],
+            "titles": [
+              "폰은 발표도 안 했는데 케이스부터 판다.. 갤럭시 S27 프로 뒷모습",
+              "울트라인 줄 알았는데 프로.. 먼저 팔리는 갤럭시 S27 케이스 그림"
+            ],
+            "search": "갤럭시 s27 프로 케이스"
+          }
+        ],
+        "avoid": [
+          "S27 유출 사양과 가격을 삼성이 확정한 것처럼 쓰는 방향",
+          "110만원대에 산다고만 쓰고 선결제와 반납 조건을 빼는 방향"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "adb60b33977f9f51",
+      "keyword": "18만원에 팔면 땅을 칠까 삼성전자",
+      "category": "문화·연예",
+      "urls": [
+        "https://blog.naver.com/swifty_7/224532988289",
+        "https://blog.naver.com/uyongb1/224527368088"
+      ],
+      "pack": {
+        "seen": "삼성전자가 내년 HBM 세계 1위에 오른다니 18만원대 주가가 싸 보인다는 이야기",
+        "hooks": [
+          {
+            "word": "영업이익의 7%",
+            "text": "키움증권이 예상한 올해 삼성전자 영업이익 약 378조원 가운데 HBM의 몫은 7%다.",
+            "url": "https://blog.naver.com/swifty_7/224532988289"
+          },
+          {
+            "word": "255조원",
+            "text": "내년 472조원까지 늘어날 영업이익이 이듬해 255조원으로 줄 것으로 키움증권은 예상했다.",
+            "url": "https://blog.naver.com/swifty_7/224532988289"
+          },
+          {
+            "word": "미국 새집 주방",
+            "text": "삼성전자가 미국 주택 건설사 메리티지 홈즈와 가전 독점 공급 계약을 맺었다.",
+            "url": "https://blog.naver.com/uyongb1/224527368088"
+          },
+          {
+            "word": "이미 다 팔렸다",
+            "text": "내년에 공급할 HBM은 지난 10월 실적 발표 때 이미 다 팔린 상태였다.",
+            "url": "https://blog.naver.com/swifty_7/224532988289"
+          },
+          {
+            "word": "누수 감지",
+            "text": "앱 연동에 동의하면 보험사가 누수 감지 기능을 확인해 주택보험료를 깎아 주는 방식이다.",
+            "url": "https://blog.naver.com/uyongb1/224527368088"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "돈과 값",
+            "why": "HBM 1위 소식은 들었어도 정작 돈을 어디서 버는지는 모른다",
+            "photo": "클린룸에서 작업 중인 삼성전자 반도체 직원",
+            "facts": [
+              {
+                "text": "키움증권이 예상한 올해 삼성전자 영업이익은 약 378조원이다.",
+                "url": "https://blog.naver.com/swifty_7/224532988289"
+              },
+              {
+                "text": "그 영업이익 가운데 HBM의 몫은 7%에 불과하다.",
+                "url": "https://blog.naver.com/swifty_7/224532988289"
+              },
+              {
+                "text": "범용 D램의 몫은 HBM의 열 배인 70%가량이다.",
+                "url": "https://blog.naver.com/swifty_7/224532988289"
+              },
+              {
+                "text": "키움증권 예상대로라면 내년에도 가장 큰 돈벌이는 범용 D램이다.",
+                "url": "https://blog.naver.com/swifty_7/224532988289"
+              },
+              {
+                "text": "카운터포인트리서치는 삼성전자가 내년 HBM 점유율 40%로 세계 1위에 오를 것으로 봤다.",
+                "url": "https://blog.naver.com/swifty_7/224532988289"
+              }
+            ],
+            "titles": [
+              "HBM은 고작 7%였다.. 삼성전자 영업이익 70% 벌어 온 진짜 효자",
+              "378조원 버는 삼성전자, 떠들썩한 HBM보다 돈 더 번 건 따로 있었네요"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "다음 일",
+            "why": "내년이 좋다는 말만 나왔지 그다음 해 이야기는 덜 나왔다",
+            "photo": "삼성전자 24일 종가 18만3700원이 뜬 시세 화면",
+            "facts": [
+              {
+                "text": "삼성전자의 24일 종가는 18만3700원이다.",
+                "url": "https://blog.naver.com/swifty_7/224532988289"
+              },
+              {
+                "text": "이 주가는 키움증권이 예상한 내년 주당순이익 5만4377원의 약 3.4배다.",
+                "url": "https://blog.naver.com/swifty_7/224532988289"
+              },
+              {
+                "text": "키움증권은 내년 2분기부터 범용 D램 가격이 하락세로 돌아설 것으로 봤다.",
+                "url": "https://blog.naver.com/swifty_7/224532988289"
+              },
+              {
+                "text": "키움증권은 내년 영업이익이 472조원까지 늘어날 것으로 예상했다.",
+                "url": "https://blog.naver.com/swifty_7/224532988289"
+              },
+              {
+                "text": "그 이듬해 영업이익은 255조원으로 거의 반 토막이 날 것으로 예상했다.",
+                "url": "https://blog.naver.com/swifty_7/224532988289"
+              }
+            ],
+            "titles": [
+              "472조원 벌고 이듬해 반 토막? 삼성전자 18만원이 싸 보일 때 볼 숫자",
+              "내년 2분기부터 꺾인다는 D램 값.. 삼성전자 이익 전망은 얼마나 줄까"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "삼성전자 하면 반도체만 떠올려 미국 새집 가전 계약은 낯설다",
+            "photo": "삼성 냉장고와 오븐이 들어간 미국 새집 주방",
+            "facts": [
+              {
+                "text": "삼성전자는 12월 16일 메리티지 홈즈와 가전 독점 공급 계약을 맺었다고 밝혔다.",
+                "url": "https://blog.naver.com/uyongb1/224527368088"
+              },
+              {
+                "text": "메리티지 홈즈는 미국 12개 주에서 집을 짓는 주택 건설사다.",
+                "url": "https://blog.naver.com/uyongb1/224527368088"
+              },
+              {
+                "text": "이 회사가 지난해 새로 공급한 주택은 약 1만5000채에 달한다.",
+                "url": "https://blog.naver.com/uyongb1/224527368088"
+              },
+              {
+                "text": "삼성전자는 그 자리를 오래 지켜 온 다른 공급사를 밀어냈다.",
+                "url": "https://blog.naver.com/uyongb1/224527368088"
+              },
+              {
+                "text": "내년 1월 라스베이거스 CES 2027에서 이 협업을 소개할 예정이다.",
+                "url": "https://blog.naver.com/uyongb1/224527368088"
+              },
+              {
+                "text": "앱 연동에 동의하면 보험사가 누수 감지 기능 등을 확인해 주택보험료를 깎아 준다.",
+                "url": "https://blog.naver.com/uyongb1/224527368088"
+              }
+            ],
+            "titles": [
+              "미국 새집 주방에 삼성 가전이 먼저.. 한 해 1만5000채 짓는 회사 잡았다",
+              "누수 잡는 가전 쓰면 집 보험료 할인? 삼성전자가 미국 새집에서 벌인 일"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "지금 사라거나 팔지 말라고 부추기는 매수·매도 권유",
+          "증권사 전망치를 이미 정해진 실적처럼 단정하는 글"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "c1e634cb468eb24c",
+      "keyword": "다이소 이거 단종 아니었어요 사라질까",
+      "category": "사회·이슈",
+      "urls": [
+        "https://blog.naver.com/choyujin0801/224533140450",
+        "https://blog.naver.com/charm77h/224510700218"
+      ],
+      "pack": {
+        "seen": "다시 보이면 쟁여 두라는 다이소 재등장 상품 네 가지 추천 목록",
+        "hooks": [
+          {
+            "word": "4개에서 5개로",
+            "text": "옷걸이형 가방 걸이는 기존 4개에서 1개가 늘어난 5개입이다.",
+            "url": "https://blog.naver.com/choyujin0801/224533140450"
+          },
+          {
+            "word": "뚜껑 속 스프링",
+            "text": "유청분리기 뚜껑 안쪽 스테인리스304 스프링이 요거트를 위에서 꾹 눌러 준다.",
+            "url": "https://blog.naver.com/choyujin0801/224533140450"
+          },
+          {
+            "word": "날아가는 글씨",
+            "text": "개인정보 지우개를 바르면 영수증 글씨가 휘발돼 날아가는 것처럼 사라진다.",
+            "url": "https://blog.naver.com/charm77h/224510700218"
+          },
+          {
+            "word": "분홍 하트 뽁뽁이",
+            "text": "연분홍색 에어캡의 공기방울 하나하나가 하트 모양이다.",
+            "url": "https://blog.naver.com/charm77h/224510700218"
+          },
+          {
+            "word": "가죽느낌 자석단추",
+            "text": "뜨개 가방에 바느질로 달면 가까이 대기만 해도 착 붙는다.",
+            "url": "https://blog.naver.com/choyujin0801/224533140450"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "돈과 값",
+            "why": "가방 걸이 개수가 늘어난 걸 모르고 지나친 사람이 많아서",
+            "photo": "옷장 행거에 가방 걸이 5개로 가방을 나란히 건 모습",
+            "facts": [
+              {
+                "text": "옷걸이형 가방 걸이 5개입의 가격은 1,000원이다.",
+                "url": "https://blog.naver.com/choyujin0801/224533140450"
+              },
+              {
+                "text": "기존 4개에서 1개가 늘어난 5개입이다.",
+                "url": "https://blog.naver.com/choyujin0801/224533140450"
+              },
+              {
+                "text": "가방을 옷장 바닥에 쌓아 두면 모양이 찌그러지고 아래쪽은 꺼내기 어렵다.",
+                "url": "https://blog.naver.com/choyujin0801/224533140450"
+              },
+              {
+                "text": "위쪽 고리를 행거에 걸고 아래쪽 둥근 부분에 가방끈을 건다.",
+                "url": "https://blog.naver.com/choyujin0801/224533140450"
+              },
+              {
+                "text": "에코백, 숄더백, 토트백은 물론 머플러나 모자도 걸 수 있다.",
+                "url": "https://blog.naver.com/choyujin0801/224533140450"
+              },
+              {
+                "text": "너무 무거운 가방은 걸지 말고 표시된 하중을 지켜야 한다.",
+                "url": "https://blog.naver.com/choyujin0801/224533140450"
+              }
+            ],
+            "titles": [
+              "4개 들었던 다이소 가방 걸이, 이번엔 5개.. 값은 얼마일까",
+              "옷장 바닥에 눌린 가방들.. 다이소 1,000원짜리로 다 걸린다고?"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "나란히 비교",
+            "why": "면포로 거르던 사람은 스프링 통이 뭐가 다른지 궁금해서",
+            "photo": "유청분리기 뚜껑 안쪽에 달린 스프링을 가까이 찍은 장면",
+            "facts": [
+              {
+                "text": "면포에 요거트를 붓고 무거운 반찬통을 올려 냉장고에 하루 정도 두는 방식이 있다.",
+                "url": "https://www.wikitree.co.kr/articles/1142664"
+              },
+              {
+                "text": "면포는 매번 빨아야 하고 꾸덕해지기까지 오래 걸린다.",
+                "url": "https://blog.naver.com/choyujin0801/224533140450"
+              },
+              {
+                "text": "유청분리기는 뚜껑 안쪽 스테인리스304 스프링이 위에서 꾹 눌러 준다.",
+                "url": "https://blog.naver.com/choyujin0801/224533140450"
+              },
+              {
+                "text": "유청분리기 대 사이즈는 최대 약 500ml이고 가격은 5,000원이다.",
+                "url": "https://blog.naver.com/choyujin0801/224533140450"
+              },
+              {
+                "text": "원유가 98% 이상 들어 있고 젤라틴이 없는 플레인 요거트를 써야 잘 분리된다.",
+                "url": "https://blog.naver.com/choyujin0801/224533140450"
+              },
+              {
+                "text": "유청을 빼는 동안에는 반드시 냉장 보관해야 한다.",
+                "url": "https://blog.naver.com/choyujin0801/224533140450"
+              }
+            ],
+            "titles": [
+              "면포 빨고 반찬통 올리던 그릭요거트, 다이소 스프링이 대신 누른다",
+              "뚜껑에 스프링 달린 다이소 5,000원 유청분리기, 아무 요거트나 될까?"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "조건과 예외",
+            "why": "송장 글씨가 지워진다는데 어떤 종이까지 되는지 몰라서",
+            "photo": "영수증 글씨 위에 지우개를 발라 일부가 사라진 장면",
+            "facts": [
+              {
+                "text": "영수증과 택배 송장에 써 보니 글씨가 잘 지워졌다고 한다.",
+                "url": "https://blog.naver.com/charm77h/224510700218"
+              },
+              {
+                "text": "검은색으로 덮는 도장과 달리 글씨 자체가 날아가는 것처럼 사라진다.",
+                "url": "https://blog.naver.com/charm77h/224510700218"
+              },
+              {
+                "text": "끝부분을 종이에 꾹 눌러 적신 다음 지우고 싶은 곳에 바른다.",
+                "url": "https://blog.naver.com/charm77h/224510700218"
+              },
+              {
+                "text": "감열지 전용이라 일반 종이에 인쇄된 글씨에는 쓸 수 없다.",
+                "url": "https://blog.naver.com/charm77h/224510700218"
+              },
+              {
+                "text": "송장도 종이 종류에 따라 지워지는 정도가 다르다.",
+                "url": "https://blog.naver.com/charm77h/224510700218"
+              }
+            ],
+            "titles": [
+              "택배 박스 버리기 전 이름만 쓱.. 다이소에 이런 지우개가 있었네"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "네 상품이 단종됐거나 곧 사라진다고 단정하기(자료에 근거 없음)",
+          "기사2의 6만 원대 비교를 제품명도 없이 이 상품들에 갖다 붙이기"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "850e6387994536d3",
+      "keyword": "기프트 8회 줄거리 김우빈 만년",
+      "category": "스포츠·게임",
+      "urls": [
+        "https://blog.naver.com/kkknews_/224533069549",
+        "https://blog.naver.com/soulreviewer/224533009098"
+      ],
+      "pack": {
+        "seen": "만년 벤치 임채환이 대타로 나와 몸에 맞는 공으로 출루하고 덕천고가 우승했다",
+        "hooks": [
+          {
+            "word": "3억 빚",
+            "text": "차태훈은 3억 빚에도 야구를 택하고 아버지에게 결별을 선언했다.",
+            "url": "https://www.mk.co.kr/article/12243765"
+          },
+          {
+            "word": "상상 홈런",
+            "text": "대타 임채환이 친 홈런은 실제가 아니라 본인의 상상이었다.",
+            "url": "https://blog.naver.com/soulreviewer/224533009098"
+          },
+          {
+            "word": "좌타석 우타석",
+            "text": "임채환은 한 타석에서 좌타와 우타를 번갈아 서며 투수를 흔들었다.",
+            "url": "https://blog.naver.com/soulreviewer/224533009098"
+          },
+          {
+            "word": "달 보고 소원",
+            "text": "임채환은 딱 한 타석만 서게 해달라고 달을 보며 빌었다.",
+            "url": "https://blog.naver.com/soulreviewer/224533009098"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "조건과 예외",
+            "why": "한 타석에서 좌우를 오간 장면이 진짜 야구에서도 되는지 궁금해서",
+            "photo": "타석에 들어선 임채환이 방망이를 든 장면",
+            "facts": [
+              {
+                "text": "임채환은 한 타석에서 좌타와 우타를 번갈아가며 상대 투수를 흔들었다.",
+                "url": "https://blog.naver.com/soulreviewer/224533009098"
+              },
+              {
+                "text": "실제 야구에서도 투수가 투구 준비에 들어가기 전이라면 좌우 타자석을 바꿀 수 있다.",
+                "url": "https://blog.naver.com/soulreviewer/224533009098"
+              },
+              {
+                "text": "정민용은 상대 투수를 분석했던 임채환에게 투수를 흔들 방법을 묻고 대타로 내보냈다.",
+                "url": "https://blog.naver.com/soulreviewer/224533009098"
+              },
+              {
+                "text": "우스꽝스러운 모습과 과할 정도로 넘치는 에너지가 임채환만의 무기였다.",
+                "url": "https://blog.naver.com/soulreviewer/224533009098"
+              },
+              {
+                "text": "임채환의 카드는 타자 E+에서 좌타 D로 바뀌었다.",
+                "url": "https://blog.naver.com/kkknews_/224533069549"
+              }
+            ],
+            "titles": [
+              "한 타석에서 좌우를 왔다 갔다.. 기프트 임채환, 실제 야구에서도 될까",
+              "\"저래도 반칙 아니야?\" 기프트 8회 임채환이 타석에서 벌인 행동"
+            ],
+            "search": "기프트 8회"
+          },
+          {
+            "kind": "한 말",
+            "why": "누구보다 열심히 응원하던 후보가 왜 팀의 패배를 바랐는지 궁금해서",
+            "photo": "다큐멘터리 인터뷰 중 눈물을 보이는 임채환",
+            "facts": [
+              {
+                "text": "임채환은 다큐멘터리 인터뷰에서 팀이 졌으면 좋겠다는 속마음을 털어놓았다.",
+                "url": "https://blog.naver.com/soulreviewer/224533009098"
+              },
+              {
+                "text": "8회 방송을 앞두고 박성현의 \"우리 팀이 졌으면\" 눈물의 고백이 소개됐다.",
+                "url": "https://www.topstarnews.net/news/articleView.html?idxno=16310980"
+              },
+              {
+                "text": "우승해도 한 게 없는 자신은 함께 기뻐할 자격이 없다고 생각했다.",
+                "url": "https://blog.naver.com/soulreviewer/224533009098"
+              },
+              {
+                "text": "경기에 나가지 못해도 누구보다 열심히 동료들을 응원했던 선수였다.",
+                "url": "https://blog.naver.com/soulreviewer/224533009098"
+              },
+              {
+                "text": "달을 보며 딱 한 타석만 설 수 있게 해달라고 소원을 빌었다.",
+                "url": "https://blog.naver.com/soulreviewer/224533009098"
+              }
+            ],
+            "titles": [
+              "\"우리 팀이 졌으면\" 기프트에서 가장 열심히 응원하던 후보가 울었다",
+              "달 보며 한 타석만 빌던 기프트 임채환, 팀이 지길 바란 속마음"
+            ],
+            "search": "기프트 8회 예고"
+          },
+          {
+            "kind": "돈과 값",
+            "why": "빚을 안을 뻔한 차태훈이 아버지와 어떻게 갈라섰는지 궁금해서",
+            "photo": "차태훈과 아버지가 마주 선 7회 장면",
+            "facts": [
+              {
+                "text": "차태훈(한시현)은 3억 빚에도 야구를 택했다.",
+                "url": "https://www.mk.co.kr/article/12243765"
+              },
+              {
+                "text": "차태훈은 아버지 역의 양동근에게 결별을 선언했다.",
+                "url": "https://www.mk.co.kr/article/12243765"
+              },
+              {
+                "text": "김우빈은 아버지 빚 3억을 떠안을 위기에 처한 한시현을 지켰다.",
+                "url": "https://sports.donga.com/ent/article/all/20261227/135269610/1"
+              },
+              {
+                "text": "기프트 7회 시청률은 전국 가구 평균 6.0%, 최고 7.5%였다.",
+                "url": "https://sports.donga.com/ent/article/all/20261227/135269610/1"
+              },
+              {
+                "text": "아버지와의 관계를 정리한 차태훈이 남은 경기에서 보여줄 모습에 관심이 쏠린다.",
+                "url": "https://www.mk.co.kr/article/12243765"
+              }
+            ],
+            "titles": [
+              "아버지 빚 3억 떠안을 뻔한 기프트 차태훈, 그래도 야구를 택했다",
+              "양동근에게 등 돌린 기프트 아들.. 3억 빚 앞에서 김우빈은 누구 편?"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "8회 줄거리를 순서대로 옮기는 글은 이미 여럿 나와 늦다",
+          "임채환이 홈런을 쳤거나 A급이 됐다고 쓰면 사실과 다르다"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "0bc263f44bdb9ee7",
+      "keyword": "450만원짜리 차에 수리비만 천만원 범죄도시",
+      "category": "자동차·IT",
+      "urls": [
+        "https://blog.naver.com/chacha-603/224532795149",
+        "https://blog.naver.com/carderra/224531496029"
+      ],
+      "pack": {
+        "seen": "김성규가 450만원에 산 갤로퍼에 수리비만 천만원 넘게 썼다",
+        "hooks": [
+          {
+            "word": "열쇠 꽂는 문",
+            "text": "김성규의 차는 문도 열쇠를 꽂아서 연다",
+            "url": "https://blog.naver.com/chacha-603/224532795149"
+          },
+          {
+            "word": "재떨이",
+            "text": "25년 된 갤로퍼 실내에 CD 플레이어와 재떨이가 있다",
+            "url": "https://blog.naver.com/chacha-603/224532795149"
+          },
+          {
+            "word": "화장실보다 보닛",
+            "text": "휴게소에 서면 화장실보다 보닛부터 열어 엔진을 식힌다",
+            "url": "https://blog.naver.com/chacha-603/224532795149"
+          },
+          {
+            "word": "길에서 밤샘",
+            "text": "캠핑 가던 길에 엔진이 펑 터져 길에서 밤을 새웠다",
+            "url": "https://blog.naver.com/chacha-603/224532795149"
+          },
+          {
+            "word": "나무 수납함",
+            "text": "대시보드 왼쪽 끝의 작은 수납함을 나무로 짰다",
+            "url": "https://blog.naver.com/carderra/224531496029"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "보이는 것",
+            "why": "수리비 얘기만 돌아서 차 안에 뭐가 있는지는 덜 알려졌다",
+            "photo": "재떨이와 CD 플레이어가 보이는 갤로퍼 실내",
+            "facts": [
+              {
+                "text": "김성규가 타는 차는 2001년형 현대 갤로퍼다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              },
+              {
+                "text": "실내에는 CD 플레이어와 재떨이가 있다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              },
+              {
+                "text": "앞좌석 위로 검은색 누빔 천장이 보인다",
+                "url": "https://blog.naver.com/carderra/224531496029"
+              },
+              {
+                "text": "대시보드 왼쪽 끝의 작은 수납함은 나무로 짰다",
+                "url": "https://blog.naver.com/carderra/224531496029"
+              },
+              {
+                "text": "은색과 짙은 녹색이 섞인 차체 뒤에 스페어타이어가 매달려 있다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              }
+            ],
+            "titles": [
+              "재떨이에 CD플레이어까지.. 김성규가 타는 2001년형 갤로퍼 실내",
+              "아직도 열쇠 꽂아 문 여는 차, 범죄도시 김성규가 타고 나왔다"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "엔진이 터진 차를 어떻게 달래 가며 타는지 궁금하다",
+            "photo": "휴게소에서 보닛을 열어 둔 갤로퍼와 김성규",
+            "facts": [
+              {
+                "text": "캠핑을 가던 길에 열받은 엔진이 펑 터졌다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              },
+              {
+                "text": "그날 김성규는 결국 길에서 밤을 새웠다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              },
+              {
+                "text": "휴게소에 차를 세우면 차에 “고생했어” 한마디를 건넨다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              },
+              {
+                "text": "화장실보다 보닛부터 열고 엔진이 식을 때까지 기다린다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              },
+              {
+                "text": "그동안 차 옆에 캠핑 의자를 펴고 앉아 커피를 마신다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              }
+            ],
+            "titles": [
+              "화장실보다 보닛부터 연다.. 김성규가 휴게소에서 꼭 하는 행동",
+              "캠핑 가다 엔진이 펑, 길에서 밤새운 김성규가 차에 건넨 한마디"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "옆 사람",
+            "why": "요즘 보기 드문 수동 운전을 누구에게 배웠는지 덜 알려졌다",
+            "photo": "긴 기어봉을 잡고 운전하는 김성규",
+            "facts": [
+              {
+                "text": "김성규는 수동 운전을 아버지께 꽤 혹독하게 배웠다고 한다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              },
+              {
+                "text": "아버지도 이 갤로퍼를 좋아하신다고 한다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              },
+              {
+                "text": "길쭉한 5단 수동 기어를 손으로 하나하나 넣어 가며 탄다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              },
+              {
+                "text": "브레이크 왼쪽에 클러치 페달이 하나 더 있다",
+                "url": "https://blog.naver.com/carderra/224531496029"
+              },
+              {
+                "text": "이 차를 직접 몰고 강원도에 있는 숯가마까지 갔다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              },
+              {
+                "text": "이 차를 타면 그 시절로 가는 느낌이 좋다고 했다",
+                "url": "https://blog.naver.com/chacha-603/224532795149"
+              }
+            ],
+            "titles": [
+              "김성규에게 수동 운전 혹독하게 가르친 사람, 갤로퍼도 좋아한다",
+              "5단 기어 손으로 넣는 배우 김성규, 운전 선생님은 아버지였다"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "수리 횟수와 부품별 비용은 공개되지 않아 짐작하면 틀린다",
+          "450만원과 수리비 천만원을 또 앞세우면 이미 본 글이 된다"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "3a6b72636c20c758",
+      "keyword": "패딩계급도 뒤집은 내기준 1등 패딩",
+      "category": "여행·생활",
+      "urls": [
+        "https://blog.naver.com/kims718/224532489440",
+        "https://blog.naver.com/man_is_best/224526169937"
+      ],
+      "pack": {
+        "seen": "명품이 상위권인 패딩 계급도, 정작 내 옷장 1등은 다른 구스다운이라는 이야기",
+        "hooks": [
+          {
+            "word": "464만원 몽클레어",
+            "text": "몽클레어 후드 롱 다운 코트는 464만원이라 매일 입기엔 부담이 큰 편이다.",
+            "url": "https://blog.naver.com/man_is_best/224526169937"
+          },
+          {
+            "word": "남극 연구소 대원",
+            "text": "코오롱스포츠 안타티카는 남극 연구소 대원들의 필드 테스트로 만든 시리즈다.",
+            "url": "https://blog.naver.com/man_is_best/224526169937"
+          },
+          {
+            "word": "손 안 가는 캐나다구스",
+            "text": "계급도 상위권인 캐나다구스도 요즘은 손이 잘 안 간다고 했다.",
+            "url": "https://blog.naver.com/kims718/224532489440"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "돈과 값",
+            "why": "비싼 패딩이 출근길에도 1등인지, 얼마짜리면 되는지 궁금하다",
+            "photo": "출근길에 입은 아이보리 미드 기장 패딩 전신",
+            "facts": [
+              {
+                "text": "몽클레어 Harfang 후드 롱 다운 코트는 464만원이라 매일 입기엔 부담이 큰 편이다.",
+                "url": "https://blog.naver.com/man_is_best/224526169937"
+              },
+              {
+                "text": "출퇴근과 친구 약속 두 칸 1등은 디스커버리 에어웰 켈리 구스 미드패딩이다.",
+                "url": "https://blog.naver.com/man_is_best/224526169937"
+              },
+              {
+                "text": "매일 입을 패딩은 경량성과 핏을 먼저 봤다.",
+                "url": "https://blog.naver.com/man_is_best/224526169937"
+              },
+              {
+                "text": "충전재는 유러피안 구스다운 80:20이고 후드의 폭스퍼는 뗄 수 있다.",
+                "url": "https://blog.naver.com/man_is_best/224526169937"
+              },
+              {
+                "text": "격식 있는 자리 1등인 듀베티카 마라테아 미드는 159만원대다.",
+                "url": "https://blog.naver.com/man_is_best/224526169937"
+              }
+            ],
+            "titles": [
+              "464만원 몽클레어 제쳤다.. 출근길 1등 오른 패딩은 어디 거?"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "남극에서 시험한 패딩이 어디에 맞고 얼마인지는 덜 알려졌다",
+            "photo": "눈 덮인 산에서 롱 헤비 다운을 입은 모습",
+            "facts": [
+              {
+                "text": "코오롱스포츠 안타티카는 남극 연구소 대원들의 필드 테스트로 만든 시리즈다.",
+                "url": "https://blog.naver.com/man_is_best/224526169937"
+              },
+              {
+                "text": "안타티카 롱 헤비 다운재킷은 상황별 패딩 계급도에서 등산 1등을 받았다.",
+                "url": "https://blog.naver.com/man_is_best/224526169937"
+              },
+              {
+                "text": "안타티카 롱 헤비 다운재킷의 가격은 110만원이다.",
+                "url": "https://blog.naver.com/man_is_best/224526169937"
+              },
+              {
+                "text": "구스다운 90:10에 필파워는 800이다.",
+                "url": "https://blog.naver.com/man_is_best/224526169937"
+              },
+              {
+                "text": "보온만 보고 고르면 출근길 지하철에서 덥고 무거워 손이 잘 안 갔다고 했다.",
+                "url": "https://blog.naver.com/man_is_best/224526169937"
+              },
+              {
+                "text": "출퇴근 1등은 디스커버리 에어웰 켈리 구스 미드패딩이다.",
+                "url": "https://blog.naver.com/man_is_best/224526169937"
+              }
+            ],
+            "titles": [
+              "남극 대원들이 시험한 패딩이 등산 1등.. 그럼 출근길 1등은?",
+              "110만원짜리 등산 1등 패딩, 누가 시험했나 봤더니 남극 대원들"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "보이는 것",
+            "why": "키가 작아도 빵빵한 패딩이 둔해 보이지 않을지 궁금하다",
+            "photo": "크롭 푸퍼 패딩에 스커트를 입은 전신",
+            "facts": [
+              {
+                "text": "계급도 상위권인 캐나다구스도 요즘은 손이 잘 안 간다고 했다.",
+                "url": "https://blog.naver.com/kims718/224532489440"
+              },
+              {
+                "text": "푸퍼 스타일 패딩은 이번이 첫 도전이었고 처음엔 볼륨감이 살짝 부담스러웠다.",
+                "url": "https://blog.naver.com/kims718/224532489440"
+              },
+              {
+                "text": "적당한 크롭 기장이라 둔해 보이지 않고 키가 커 보이는 효과가 있다고 했다.",
+                "url": "https://blog.naver.com/kims718/224532489440"
+              },
+              {
+                "text": "매서운 한파 속 강원도 여행에도 함께한 올겨울 최애 패딩이다.",
+                "url": "https://blog.naver.com/kims718/224532489440"
+              },
+              {
+                "text": "턱 밑까지 감싸는 하이넥에 거위 솜털 80%, 깃털 20%를 채웠다.",
+                "url": "https://blog.naver.com/kims718/224532489440"
+              }
+            ],
+            "titles": [
+              "캐나다구스는 옷장에 두고.. 강원도 한파에 입고 간 짧은 패딩",
+              "빵빵해서 부담이라더니.. 키 작은 블로거가 1등 준 크롭 패딩"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "개인이 매긴 1등을 공식 순위나 판매 1위처럼 쓰는 것",
+          "원문1에 없는 브랜드명과 가격을 짐작해 밝히는 것"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "6017add6b6a611c9",
+      "keyword": "얼굴은 20대에 멈췄는데 40대 송혜교",
+      "category": "패션·뷰티",
+      "urls": [
+        "https://blog.naver.com/redopamine/224531108205",
+        "https://blog.naver.com/minariari/224528526334"
+      ],
+      "pack": {
+        "seen": "송혜교 얼굴은 20대 그대로, 초록 스타킹에서 40대 우아한 드레스로 바뀐 취향",
+        "hooks": [
+          {
+            "word": "초록색 목걸이",
+            "text": "2004년 KBS 연기대상에서 스타킹에 이어 목걸이까지 초록빛으로 맞췄다.",
+            "url": "https://blog.naver.com/minariari/224528526334"
+          },
+          {
+            "word": "85만 4,000원",
+            "text": "23세 때 입은 보라색 프라다 드레스에 적힌 가격이다.",
+            "url": "https://blog.naver.com/minariari/224528526334"
+          },
+          {
+            "word": "국내 맞춤 드레스",
+            "text": "2016년 대상을 받은 날 국내 커스텀 브랜드 드레스를 입었다.",
+            "url": "https://blog.naver.com/minariari/224528526334"
+          },
+          {
+            "word": "풍성한 블랙",
+            "text": "2023년 청룡시리즈어워즈에서는 풍성하게 펼쳐지는 블랙 드레스를 입었다.",
+            "url": "https://blog.naver.com/minariari/224528526334"
+          },
+          {
+            "word": "소매 러플",
+            "text": "2023년 백상 드레스에서 장식은 소매 러플뿐이었다.",
+            "url": "https://blog.naver.com/redopamine/224531108205"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "돈과 값",
+            "why": "초록 스타킹만 화제였지 그 위 드레스의 브랜드와 값은 덜 알려졌다",
+            "photo": "보라 드레스에 초록 목걸이와 스타킹을 한 2004년 전신",
+            "facts": [
+              {
+                "text": "송혜교는 23세이던 2004년 KBS 연기대상에 참석했다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              },
+              {
+                "text": "드라마 '풀하우스'로 한창 인기를 끌던 시절이다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              },
+              {
+                "text": "보라색 드레스에 초록색 스타킹을 신고 목걸이까지 초록빛으로 맞췄다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              },
+              {
+                "text": "드레스 브랜드는 프라다, 제품명은 2005 컬러블록 셔링 시폰 드레스다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              }
+            ],
+            "titles": [
+              "목걸이까지 초록색이었네.. 23세 송혜교 보라 드레스, 어디 옷이었나"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "대상 받은 장면은 기억해도 그날 드레스가 어디 것인지는 잘 모른다",
+            "photo": "살구빛 레이스 드레스에 올림머리를 한 2016년 시상식",
+            "facts": [
+              {
+                "text": "송혜교는 35세이던 2016년 '태양의 후예'로 대상을 받았다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              },
+              {
+                "text": "그날 은은한 살구빛 레이스 드레스를 입었다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              },
+              {
+                "text": "브랜드는 국내 커스텀 드레스 브랜드인 미리정아뜰리에다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              },
+              {
+                "text": "스퀘어 네크라인에 소매는 팔꿈치 아래로 내려온다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              },
+              {
+                "text": "앞머리를 살짝 내린 올림머리를 했다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              },
+              {
+                "text": "별다른 주얼리 없이도 화사한 차림이었다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              }
+            ],
+            "titles": [
+              "국내 맞춤 드레스였네.. ‘태양의 후예’로 대상 받던 날의 송혜교",
+              "대상 받는 날 별다른 주얼리도 없이.. 35세 송혜교가 입은 살구빛 드레스"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "나란히 비교",
+            "why": "20대와 40대는 견줘 봤어도 같은 해 두 시상식은 나란히 놓지 않았다",
+            "photo": "백상 크림색 드레스와 청룡 블랙 드레스를 좌우로 붙인 컷",
+            "facts": [
+              {
+                "text": "2023년 백상예술대상에서는 네크라인이 깊은 크림색 드레스를 입었다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              },
+              {
+                "text": "백상 드레스는 아보아보의 커스텀 드레스다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              },
+              {
+                "text": "백상 드레스의 장식은 소매 러플뿐이었다.",
+                "url": "https://blog.naver.com/redopamine/224531108205"
+              },
+              {
+                "text": "백상 무대에서 꽃다발을 안고 놀란 표정으로 소감을 말했다.",
+                "url": "https://blog.naver.com/redopamine/224531108205"
+              },
+              {
+                "text": "같은 해 청룡시리즈어워즈에서는 블랙 드레스를 입었다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              },
+              {
+                "text": "블랙 드레스는 허리선을 잡아주면서 풍성하게 펼쳐지는 모양이다.",
+                "url": "https://blog.naver.com/minariari/224528526334"
+              }
+            ],
+            "titles": [
+              "백상은 크림색, 청룡은 블랙.. 같은 해 송혜교가 입은 두 드레스",
+              "꽃다발 안고 놀란 송혜교.. 같은 해 블랙 드레스는 허리선부터 달랐다"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "얼굴이 그대로라며 시술이나 관리 비결을 짐작하는 글",
+          "깊게 파인 네크라인을 앞세워 몸매 이야기로 끄는 글"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "0fb2dda92776d28f",
+      "keyword": "나는솔로 35기 영숙 남사친과 등장해",
+      "category": "사회·이슈",
+      "urls": [
+        "https://blog.naver.com/whdgus269/224533061231",
+        "https://blog.naver.com/slfpic/224532011134"
+      ],
+      "pack": {
+        "seen": "남사친과 온 삼성전자 과장 영숙, 5천 원대 에코백과 연애 기준",
+        "hooks": [
+          {
+            "word": "파채무침",
+            "text": "영식은 순자의 파채무침을 본 뒤 2순위였던 영숙을 3순위로 돌렸다.",
+            "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026520"
+          },
+          {
+            "word": "사내연애 두 번",
+            "text": "영숙은 캠퍼스 연애와 사내연애를 각각 두 번 해봤다고 말했다.",
+            "url": "https://blog.naver.com/whdgus269/224533061231"
+          },
+          {
+            "word": "머리핀",
+            "text": "다시 나온 영숙에게 데프콘이 머리핀 꽂은 거냐고 장난쳤다.",
+            "url": "https://blog.naver.com/slfpic/224532011134"
+          },
+          {
+            "word": "왼쪽 가슴 손도장",
+            "text": "첫인상 선택에서 영숙은 남자 셔츠 왼쪽 가슴에 손도장을 찍었다.",
+            "url": "https://blog.naver.com/slfpic/224532011134"
+          },
+          {
+            "word": "3.99달러 에코백",
+            "text": "첫 등장에 멘 흰색 트레이더조 가방의 미국 정가는 3.99달러다.",
+            "url": "https://blog.naver.com/slfpic/224532011134"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "옆 사람",
+            "why": "영숙을 2순위로 꼽았던 영식의 마음이 왜 움직였는지 덜 알려졌다",
+            "photo": "아침 데이트에 나선 영숙과 영식",
+            "facts": [
+              {
+                "text": "영식은 첫인상 선택 당시 영숙을 2순위로 꼽았다.",
+                "url": "https://www.etoday.co.kr/news/view/2664895"
+              },
+              {
+                "text": "영식은 전날 순자의 파채무침을 본 뒤 영숙을 3순위로 돌렸다.",
+                "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026520"
+              },
+              {
+                "text": "영자를 바랐던 영식은 영숙과 매칭됐다.",
+                "url": "http://www.joynews24.com/view/9991642"
+              },
+              {
+                "text": "영숙은 영식과 아침 데이트를 나갔다.",
+                "url": "https://blog.naver.com/slfpic/224532011134"
+              },
+              {
+                "text": "영식이 물을 빌리러 오자 영숙은 이미 입을 대고 마셨다고 말했다.",
+                "url": "https://blog.naver.com/whdgus269/224533061231"
+              }
+            ],
+            "titles": [
+              "파채무침에 밀린 나솔 35기 영숙, 다음 날 그 남자와 아침 데이트했다",
+              "2순위에서 3순위로.. 나솔 35기 영숙 순위 바꾼 건 다른 여자의 파채무침"
+            ],
+            "search": "35기 영숙"
+          },
+          {
+            "kind": "보이는 것",
+            "why": "가방 말고 아침 데이트 때 영숙의 모습은 아직 덜 다뤄졌다",
+            "photo": "화장을 거의 안 하고 아침 데이트에 나온 영숙",
+            "facts": [
+              {
+                "text": "영숙은 늦잠을 자고 화장도 거의 안 한 민낯으로 나왔다.",
+                "url": "https://blog.naver.com/slfpic/224532011134"
+              },
+              {
+                "text": "영숙은 준비할 시간을 준다고 해서 다시 나왔다.",
+                "url": "https://blog.naver.com/slfpic/224532011134"
+              },
+              {
+                "text": "데프콘은 뭐가 바뀐 거냐며 머리핀 꽂은 거냐고 장난쳤다.",
+                "url": "https://blog.naver.com/slfpic/224532011134"
+              },
+              {
+                "text": "영숙은 자신의 매력으로 잘 웃는 모습을 꼽았다.",
+                "url": "https://blog.naver.com/whdgus269/224533061231"
+              }
+            ],
+            "titles": [
+              "늦잠 자고 민낯으로 데이트 나온 나솔 35기 영숙.. 다시 나왔을 때 바뀐 건",
+              "머리핀 꽂은 거냐고? 데프콘이 장난친 나솔 35기 영숙 아침 민낯 데이트"
+            ],
+            "search": "나솔 35기 영숙"
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "사내연애를 해본 영숙 앞에 같은 회사 출연자가 있어 눈길이 간다",
+            "photo": "자기소개하는 영숙과 영철을 나란히 놓은 장면",
+            "facts": [
+              {
+                "text": "영숙은 캠퍼스 연애와 사내연애를 각각 두 번 경험했다고 말했다.",
+                "url": "https://blog.naver.com/whdgus269/224533061231"
+              },
+              {
+                "text": "같은 35기 영철도 삼성전자에 근무한다고 소개됐다.",
+                "url": "https://blog.naver.com/whdgus269/224533061231"
+              },
+              {
+                "text": "영숙은 11년 차 과장으로 직업을 공개했다.",
+                "url": "https://www.bntnews.co.kr/article/view/bnt202612240006"
+              },
+              {
+                "text": "영숙은 삼성전자 메모리사업부 영업팀 과장으로 알려졌다.",
+                "url": "https://blog.naver.com/slfpic/224532011134"
+              },
+              {
+                "text": "영숙은 자신을 대문자 I라면서도 이번엔 더 적극적으로 임하겠다고 했다.",
+                "url": "https://blog.naver.com/whdgus269/224533061231"
+              }
+            ],
+            "titles": [
+              "사내연애 두 번 해봤다는 35기 영숙.. 이번에도 같은 회사 남자가 있다",
+              "삼성전자 11년 차 과장 영숙, 나솔 35기에서 마주친 같은 회사 남자는?"
+            ],
+            "search": "35기 영숙 직업"
+          }
+        ],
+        "avoid": [
+          "커뮤니티 예상 보상액 8억을 영숙 개인 연봉처럼 쓰는 것",
+          "남사친과의 사이를 짐작하거나 본명, 인스타 등 신상을 캐는 것"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "fbf7cb55c2c4e4bb",
+      "keyword": "별다른 장식도 없는 검은 코트였는데",
+      "category": "패션·뷰티",
+      "urls": [
+        "https://blog.naver.com/dojin1983/224532414499",
+        "https://blog.naver.com/viva-a/224524387439"
+      ],
+      "pack": {
+        "seen": "이부진의 검은 코트는 770만원 셀린느, 가방까지 더하면 1,410만원이라는 이야기",
+        "hooks": [
+          {
+            "word": "아이보리색 바지",
+            "text": "이부진은 검은색 롱코트에 아이보리색 바지를 맞춰 입었다.",
+            "url": "https://blog.naver.com/dojin1983/224532414499"
+          },
+          {
+            "word": "울 100%",
+            "text": "공식 홈페이지 가격 770만원인 셀린느 코트는 울 100%로 제작됐다.",
+            "url": "https://blog.naver.com/dojin1983/224532414499"
+          },
+          {
+            "word": "차에서 내릴 때 든 가방",
+            "text": "로로피아나 엑스트라 백 L27로 추정된다는 보도가 나왔다.",
+            "url": "https://blog.naver.com/dojin1983/224532414499"
+          },
+          {
+            "word": "640만원 가방",
+            "text": "로로피아나 공식몰 가격이며 실제 얼마에 구매했는지는 알 수 없다.",
+            "url": "https://blog.naver.com/dojin1983/224532414499"
+          },
+          {
+            "word": "1천만원대 드레스",
+            "text": "차정원의 두 번째 웨딩드레스는 비즈나 레이스 없이도 1천만원대다.",
+            "url": "https://blog.naver.com/viva-a/224524387439"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "나란히 비교",
+            "why": "장식 없는 옷이 왜 눈길을 끄는지 코트 하나만 봐서는 감이 안 온다",
+            "photo": "이부진 검은 롱코트와 차정원 두 번째 드레스를 나란히",
+            "facts": [
+              {
+                "text": "이부진이 입은 옷은 셀린느 롱 슬림 더블 브레스트 울 코트다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              },
+              {
+                "text": "이 코트의 국내 공식 홈페이지 가격은 770만원이다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              },
+              {
+                "text": "차정원의 두 번째 웨딩드레스는 플루레 스튜디오 제품으로 1천만원대다.",
+                "url": "https://blog.naver.com/viva-a/224524387439"
+              },
+              {
+                "text": "차정원 드레스는 비즈나 레이스 없이도 존재감이 상당하다.",
+                "url": "https://blog.naver.com/viva-a/224524387439"
+              },
+              {
+                "text": "드레스는 골반까지 몸을 따라 떨어지다 그 아래부터 풍성하게 퍼진다.",
+                "url": "https://blog.naver.com/viva-a/224524387439"
+              },
+              {
+                "text": "이부진의 코트도 별다른 장식이 없는 검은색이다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              }
+            ],
+            "titles": [
+              "770만원 이부진 코트와 1천만원대 차정원 드레스, 둘 다 없는 한 가지",
+              "장식 하나 없는데 1천만원대.. 이부진 코트 옆에 놓아 본 차정원 웨딩드레스"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "보이는 것",
+            "why": "가격은 봤어도 겉모습에서 무엇이 빠져 있는지는 아직 안 짚었다",
+            "photo": "검은 롱코트에 아이보리색 바지 차림의 이부진 전신",
+            "facts": [
+              {
+                "text": "이부진은 검은색 롱코트에 아이보리색 바지를 입었다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              },
+              {
+                "text": "이부진 패션에서는 브랜드 이름이 큼지막하게 들어간 옷이 잘 보이지 않는다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              },
+              {
+                "text": "자세히 찾아봐야 어느 브랜드인지 알 수 있는 경우가 많다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              },
+              {
+                "text": "검은 코트는 셀린느의 롱 슬림 더블 브레스트 울 코트였다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              },
+              {
+                "text": "명품을 잘 모르면 그냥 단정한 검은 코트로 지나칠 수도 있다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              }
+            ],
+            "titles": [
+              "아이보리 바지에 검은 롱코트.. 이부진 옷에서 잘 안 보이는 것 하나",
+              "명품인 줄 모르고 지나칠 뻔.. 이부진이 입은 단정한 검은 코트의 정체"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "조건과 예외",
+            "why": "합친 금액만 퍼져서 가방이 추정 모델이라는 점은 묻혀 있다",
+            "photo": "차량에서 내리는 이부진의 손에 들린 가방",
+            "facts": [
+              {
+                "text": "이부진이 차량에서 내릴 때 가방을 들고 있었다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              },
+              {
+                "text": "가방은 로로피아나 엑스트라 백 L27 스무드 카프스킨으로 추정된다고 보도됐다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              },
+              {
+                "text": "추정된 가방의 공식몰 가격은 640만원이다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              },
+              {
+                "text": "코트와 가방의 판매가를 더하면 1,410만원이다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              },
+              {
+                "text": "가방은 보도에서 추정한 모델이고 실제 구매 가격은 알 수 없다.",
+                "url": "https://blog.naver.com/dojin1983/224532414499"
+              }
+            ],
+            "titles": [
+              "로로피아나일까? 이부진이 차에서 내릴 때 든 640만원 가방, 아직 추정",
+              "1,410만원이 다 확인된 값은 아니다.. 이부진 코트와 가방 중 추정인 쪽"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "가방 모델과 실제 구매가를 확정된 사실처럼 쓰는 것",
+          "코트와 가방 값만 다시 더해 보여 주는 글"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "c6f22466f3a903fb",
+      "keyword": "50홈런 타자가 외국인 선수 자리를",
+      "category": "스포츠·게임",
+      "urls": [
+        "https://blog.naver.com/yyjj2814/224531406775",
+        "https://blog.naver.com/chan-do1/224522152797"
+      ],
+      "pack": {
+        "seen": "디아즈가 한국인이 되고 싶다고 했고, 귀화하면 삼성에 외국인 자리가 하나 빈다",
+        "hooks": [
+          {
+            "word": "교체 선수의 교체 선수",
+            "text": "디아즈는 2024시즌 도중 교체 선수의 교체 선수로 삼성에 왔다",
+            "url": "https://www.maniareport.com/view.php?ud=202612171338466116dad9f33a29_19"
+          },
+          {
+            "word": "연봉 삭감",
+            "text": "디아즈는 연봉이 깎였는데도 2027시즌 계약서에 도장을 찍었다",
+            "url": "https://blog.naver.com/chan-do1/224522152797"
+          },
+          {
+            "word": "140만 달러",
+            "text": "디아즈의 재계약 총액은 140만 달러이고 전액 보장이다",
+            "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295324&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news"
+          },
+          {
+            "word": "니퍼트",
+            "text": "한국인 여성과 결혼한 니퍼트도 한국 국적을 취득하지는 않았다",
+            "url": "https://blog.naver.com/yyjj2814/224531406775"
+          },
+          {
+            "word": "뜬공 54%",
+            "text": "뜬공 비율은 47.0%에서 54.0%로 늘었는데 홈런은 24개 줄었다",
+            "url": "https://blog.naver.com/chan-do1/224522152797"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "조건과 예외",
+            "why": "귀화만 하면 바로 국내 선수가 되는 줄 아는데 등록은 전례가 없어서",
+            "photo": "삼성 유니폼을 입고 타석에 선 디아즈",
+            "facts": [
+              {
+                "text": "디아즈가 SNS를 통해 한국인이 되고 싶다는 마음을 전했다",
+                "url": "https://blog.naver.com/yyjj2814/224531406775"
+              },
+              {
+                "text": "일반귀화는 5년 이상 국내에 계속 주소를 두고 영주 가능한 체류자격 등을 갖춰야 한다",
+                "url": "https://blog.naver.com/yyjj2814/224531406775"
+              },
+              {
+                "text": "체육 분야 우수 인재에게 적용될 수 있는 특별귀화 제도도 있다",
+                "url": "https://blog.naver.com/yyjj2814/224531406775"
+              },
+              {
+                "text": "KBO 규정은 계약 당시 한국 국적이 없는 선수를 외국인 선수로 정의한다",
+                "url": "https://blog.naver.com/yyjj2814/224531406775"
+              },
+              {
+                "text": "외국인 선수로 입단한 뒤 귀화한 전례가 없어 국내 선수 등록은 KBO 확인이 필요하다",
+                "url": "https://blog.naver.com/yyjj2814/224531406775"
+              },
+              {
+                "text": "니퍼트는 한국인 여성과 결혼했지만 한국 국적을 취득하지는 않았다",
+                "url": "https://blog.naver.com/yyjj2814/224531406775"
+              }
+            ],
+            "titles": [
+              "니퍼트도 한국 국적은 안 땄는데.. 디아즈 일반귀화에 붙는 5년 조건",
+              "한국인 되고 싶다는 디아즈, 국적 따면 바로 국내 선수로 뛸 수 있을까"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "돈과 값",
+            "why": "50홈런을 쳤던 타자가 얼마에 남았는지, 왜 깎였는지 궁금해서",
+            "photo": "디아즈가 재계약서에 서명하거나 유니폼을 든 장면",
+            "facts": [
+              {
+                "text": "디아즈는 연봉 삭감에도 계약서에 도장을 찍고 2027시즌에도 삼성에서 뛴다",
+                "url": "https://blog.naver.com/chan-do1/224522152797"
+              },
+              {
+                "text": "삼성은 디아즈와 총액 140만 달러(전액 보장)에 재계약했다고 발표했다",
+                "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295324&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news"
+              },
+              {
+                "text": "2025시즌 디아즈는 전 경기에 나와 50홈런 158타점을 기록했다",
+                "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436829"
+              },
+              {
+                "text": "올해는 144경기 타율 0.305, 26홈런, 129타점을 올렸다",
+                "url": "https://www.maniareport.com/view.php?ud=202612171338466116dad9f33a29_19"
+              },
+              {
+                "text": "같은 팀 투수 후라도는 170만 달러, 마타는 90만 달러다",
+                "url": "https://blog.naver.com/yyjj2814/224531406775"
+              },
+              {
+                "text": "재계약 발표 뒤 한국인이 되고 싶다는 디아즈의 말이 기사로 전해졌다",
+                "url": "https://blog.naver.com/yyjj2814/224531406775"
+              }
+            ],
+            "titles": [
+              "연봉 깎이고도 도장 찍었다.. 한국인 되고 싶다는 50홈런 타자 디아즈",
+              "140만 달러 전액 보장, 홈런 반토막 난 디아즈에게 삼성이 내민 계약"
+            ],
+            "search": ""
+          },
+          {
+            "kind": "예전과 지금",
+            "why": "50홈런만 기억하지 처음에 어떤 자리로 왔는지는 잘 몰라서",
+            "photo": "2024시즌 삼성에 막 합류했을 때의 디아즈",
+            "facts": [
+              {
+                "text": "디아즈는 2024시즌 도중 교체 선수의 교체 선수로 삼성에 왔다",
+                "url": "https://www.maniareport.com/view.php?ud=202612171338466116dad9f33a29_19"
+              },
+              {
+                "text": "첫 시즌에는 29경기에서 타율 0.282, 7홈런, 19타점을 기록했다",
+                "url": "https://www.mydaily.co.kr/page/view/2026122621093260036"
+              },
+              {
+                "text": "2025시즌에는 외국인 타자 최초로 50홈런을 터뜨렸다",
+                "url": "http://www.osen.co.kr/article/G1112927922"
+              },
+              {
+                "text": "2025시즌 158타점은 KBO 역대 한 시즌 타점 신기록이다",
+                "url": "http://www.osen.co.kr/article/G1112927922"
+              },
+              {
+                "text": "재계약으로 디아즈는 4년째 삼성에서 뛴다",
+                "url": "https://www.maniareport.com/view.php?ud=202612171338466116dad9f33a29_19"
+              }
+            ],
+            "titles": [
+              "교체 선수의 교체로 온 디아즈, 29경기 뛰고 이듬해 벌인 일",
+              "첫해 홈런 7개였던 대체 선수가 4년째 삼성에.. 디아즈가 바꾼 기록"
+            ],
+            "search": ""
+          }
+        ],
+        "avoid": [
+          "귀화가 확정됐거나 절차에 들어간 것처럼 쓰는 방향",
+          "외국인 타자를 한 명 더 쓴다는 가상 타선 이야기의 반복"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "dc560b816d340acf",
+      "keyword": "천천히 강렬하게 ost 민희 1집",
+      "category": "문화·연예",
+      "urls": [
+        "https://blog.naver.com/nsyncbye1004/224532957016",
+        "https://blog.naver.com/ldmswl3655/224530962239",
+        "https://blog.naver.com/entpicknow/224524560400"
+      ],
+      "pack": {
+        "seen": "설현이 극 중 가수 민희 이름으로 낸 3곡, 하루 만에 멜론 핫100 전곡 진입",
+        "hooks": [
+          {
+            "word": "민요 선생님",
+            "text": "AOA 출신 설현이 민요 전공 선생님에게 발성을 배웠다.",
+            "url": "https://blog.naver.com/ldmswl3655/224530962239"
+          },
+          {
+            "word": "8개월",
+            "text": "설현은 민희를 연기하기 위해 8개월간 노래를 연습했다.",
+            "url": "https://blog.naver.com/ldmswl3655/224530962239"
+          },
+          {
+            "word": "1935년 노래",
+            "text": "이하늬가 극 중에서 부른 'Cheek To Cheek'은 1935년 발표곡이다.",
+            "url": "https://blog.naver.com/entpicknow/224524560400"
+          },
+          {
+            "word": "민희 제1집",
+            "text": "앨범 커버에 '민희 제1집'이라는 문구가 새겨져 있다.",
+            "url": "https://blog.naver.com/nsyncbye1004/224532957016"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "뜻밖의 사실",
+            "why": "AOA 때와 목소리가 달라 어떻게 연습했는지 궁금해한다",
+            "photo": "민희로 분한 설현이 마이크 앞에서 노래하는 장면",
+            "facts": [
+              {
+                "text": "설현은 민희를 연기하기 위해 8개월간 노래를 연습했다.",
+                "url": "https://blog.naver.com/ldmswl3655/224530962239"
+              },
+              {
+                "text": "민요 전공 선생님에게 발성을 배웠다.",
+                "url": "https://blog.naver.com/ldmswl3655/224530962239"
+              },
+              {
+                "text": "영화 '드림걸스' OST, 판소리 '흥보가' 등을 참고했다.",
+                "url": "https://www.bntnews.co.kr/article/view/bnt202612240145"
+              },
+              {
+                "text": "당시 유행했던 가요와 팝송도 연습했다.",
+                "url": "https://blog.naver.com/ldmswl3655/224530962239"
+              },
+              {
+                "text": "AOA 출신인 설현은 기존 음악 스타일과는 또 다른 음색을 들려줬다.",
+                "url": "https://blog.naver.com/nsyncbye1004/224532957016"
+              },
+              {
+                "text": "'별이 떨어지네', '비 오는 새벽 소리', '눈물이 나'를 직접 불렀다.",
+                "url": "https://blog.naver.com/nsyncbye1004/224532957016"
+              }
+            ],
+            "titles": [
+              "판소리 흥보가까지 참고했다.. 설현이 민희 되려고 8개월간 한 일",
+              "민요 선생님에게 발성 배운 AOA 출신 설현, 어떤 노래가 나왔나"
+            ],
+            "search": "천천히 강렬하게 ost 가수"
+          },
+          {
+            "kind": "예전과 지금",
+            "why": "듣다 보면 진짜 옛 가요를 다시 부른 것인지 헷갈린다",
+            "photo": "민희가 복고풍 무대에서 '별이 떨어지네'를 부르는 장면",
+            "facts": [
+              {
+                "text": "차승원은 '별이 떨어지네'가 당시 유행을 참고해 새롭게 만든 곡이라고 했다.",
+                "url": "https://blog.naver.com/ldmswl3655/224530962239"
+              },
+              {
+                "text": "제작발표회에서 설현과 차승원 모두 '별이 떨어지네'를 가장 마음에 드는 곡으로 꼽았다.",
+                "url": "https://blog.naver.com/ldmswl3655/224530962239"
+              },
+              {
+                "text": "설현은 쓸쓸한 노랫말과 달리 밝고 경쾌한 멜로디가 민희와 잘 어울린다고 했다.",
+                "url": "https://blog.naver.com/ldmswl3655/224530962239"
+              },
+              {
+                "text": "드라마를 본 블로거는 70년대 노래를 듣는 느낌이라고 적었다.",
+                "url": "https://blog.naver.com/ldmswl3655/224530962239"
+              },
+              {
+                "text": "'별이 떨어지네'가 담긴 앨범은 2026년 12월 25일 오후 6시에 발매됐다.",
+                "url": "https://blog.naver.com/nsyncbye1004/224532957016"
+              }
+            ],
+            "titles": [
+              "70년대 가요인 줄 알았는데.. 설현이 부른 '별이 떨어지네' 올해 신곡이었다",
+              "차승원도 설현도 꼽은 '천천히 강렬하게' 노래, 옛날 곡이 아니라고?"
+            ],
+            "search": "천천히 강렬하게 ost 노래"
+          },
+          {
+            "kind": "옆 사람",
+            "why": "설현 노래만 알려져 이하늬가 부른 팝송 제목은 아직 찾는다",
+            "photo": "이하늬가 1960년대 클럽 무대에서 노래하는 장면",
+            "facts": [
+              {
+                "text": "이하늬는 극 중에서 'Cheek To Cheek'을 부른다.",
+                "url": "https://blog.naver.com/entpicknow/224524560400"
+              },
+              {
+                "text": "'Cheek To Cheek'은 어빙 벌린이 작사·작곡한 1935년 발표곡이다.",
+                "url": "https://blog.naver.com/entpicknow/224524560400"
+              },
+              {
+                "text": "1960년대 클럽 무대의 분위기를 표현하는 데 잘 어울리는 곡이다.",
+                "url": "https://blog.naver.com/entpicknow/224524560400"
+              },
+              {
+                "text": "김국희와 이하늬는 'I Say a Little Prayer'를 함께 불렀다.",
+                "url": "https://blog.naver.com/entpicknow/224524560400"
+              },
+              {
+                "text": "'I Say a Little Prayer'는 디온 워윅의 1967년 발표곡이다.",
+                "url": "https://blog.naver.com/entpicknow/224524560400"
+              },
+              {
+                "text": "민희는 메리 홉킨의 1968년 발표곡 'Those Were the Days'를 부른다.",
+                "url": "https://blog.naver.com/entpicknow/224524560400"
+              }
+            ],
+            "titles": [
+              "1935년 노래를 부른 이하늬.. '천천히 강렬하게' 클럽 무대 곡 제목은?",
+              "김국희와 이하늬가 같이 부른 팝송, 천천히 강렬하게 속 그 노래 찾았다"
+            ],
+            "search": "천천히 강렬하게 ost 팝송"
+          }
+        ],
+        "avoid": [
+          "발매일·수록곡·멜론 순위만 다시 나열하는 글은 이미 넘친다",
+          "가사 전문을 옮겨 싣는 글은 저작권 문제가 생길 수 있다"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "13ee403096ef6850",
+      "keyword": "나는솔로 35기 상철 거의 공황",
+      "category": "여행·생활",
+      "urls": [
+        "https://blog.naver.com/celebbite/224532226921",
+        "https://blog.naver.com/passion_cell/224529250276"
+      ],
+      "pack": {
+        "seen": "상철이 자기소개 전 숙소 앞에서 혼자 춤 연습하며 “반 공황 상태”라고 한 미방분",
+        "hooks": [
+          {
+            "word": "남색 머그컵",
+            "text": "화병이 없자 정숙이 숙소에 있던 남색 머그컵을 줄줄이 꺼내 꽃을 꽂았다.",
+            "url": "https://blog.naver.com/celebbite/224532226921"
+          },
+          {
+            "word": "찹쌀떡",
+            "text": "영식이 정숙을 위해 찹쌀떡을 따로 챙겨 놓았다.",
+            "url": "https://www.starnewskorea.com/broadcast-show/2026/12/24/2026122407493160177"
+          },
+          {
+            "word": "분당 최고 4.9%",
+            "text": "분당 최고 시청률이 나온 대목이 상철의 자기소개 장면이었다.",
+            "url": "https://www.newscj.com/news/articleView.html?idxno=3460211"
+          },
+          {
+            "word": "가위 대신 철사",
+            "text": "정숙이 가위를 가지러 간 사이 영자가 꽃다발 속 철사를 꺼내 썼다.",
+            "url": "https://blog.naver.com/celebbite/224532226921"
+          },
+          {
+            "word": "위스키 30ml",
+            "text": "집에 술이 120병 넘게 있는 상철이 평일 운동 뒤 마시는 양이다.",
+            "url": "https://blog.naver.com/passion_cell/224529250276"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "옆 사람",
+            "why": "상철이 누구를 두고 누구와 겹쳤는지는 춤 연습 이야기에 안 나왔다",
+            "photo": "첫날 밤 저녁 자리에 모여 앉은 상철과 영수",
+            "facts": [
+              {
+                "text": "첫째 날 밤 저녁 식사 자리에서 상철과 영수는 서로 정숙이 1순위라는 사실을 확인했다.",
+                "url": "https://sports.khan.co.kr/article/202612240755003?pt=nv"
+              },
+              {
+                "text": "상철은 영수에게 “동지예요, 우리!”라고 외쳤다.",
+                "url": "https://www.etoday.co.kr/news/view/2664895"
+              },
+              {
+                "text": "영수는 “동지가 왜 이렇게 많아?”라고 했다.",
+                "url": "https://www.etoday.co.kr/news/view/2664895"
+              },
+              {
+                "text": "영식도 정숙을 위해 찹쌀떡을 따로 챙겨 놓았다.",
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/24/2026122407493160177"
+              },
+              {
+                "text": "상철, 영수, 영식 셋이 정숙에게 호감을 보였다.",
+                "url": "http://www.joynews24.com/view/9991642"
+              },
+              {
+                "text": "상철은 “나 평화주의자인데 싸우기 싫어”라고 하소연했다.",
+                "url": "http://www.joynews24.com/view/9991642"
+              }
+            ],
+            "titles": [
+              "찹쌀떡 따로 챙긴 영식까지.. 나솔 35기 정숙에게 호감 보인 남자 셋",
+              "“동지예요, 우리!” 외친 나솔 35기 상철, 영수가 바로 되물은 한마디"
+            ],
+            "search": "나는솔로 35기"
+          },
+          {
+            "kind": "보이는 것",
+            "why": "같은 날 아침 여자 숙소에서 꽃을 어디에 꽂았는지는 덜 알려졌다",
+            "photo": "남색 머그컵 여러 개에 나눠 꽂은 꽃",
+            "facts": [
+              {
+                "text": "정숙은 첫인상 선택에서 3표를 받아 증명서와 꽃다발을 받았다.",
+                "url": "https://blog.naver.com/celebbite/224532226921"
+              },
+              {
+                "text": "자기소개를 앞둔 2일 차 오전, 정숙은 숙소에서 화병을 찾았다.",
+                "url": "https://blog.naver.com/celebbite/224532226921"
+              },
+              {
+                "text": "화병이 없어 숙소에 있던 남색 머그컵을 줄줄이 꺼내 놓았다.",
+                "url": "https://blog.naver.com/celebbite/224532226921"
+              },
+              {
+                "text": "정숙이 가위를 가지러 간 사이 영자가 혼자 꽃다발 끈을 풀었다.",
+                "url": "https://blog.naver.com/celebbite/224532226921"
+              },
+              {
+                "text": "영자는 꽃다발 안에 있던 철사까지 꺼내 썼다.",
+                "url": "https://blog.naver.com/celebbite/224532226921"
+              },
+              {
+                "text": "영자는 귀엽다며 풀을 하나씩 더했고, 옆에서 벼 같다는 말이 나왔다.",
+                "url": "https://blog.naver.com/celebbite/224532226921"
+              }
+            ],
+            "titles": [
+              "첫인상 3표 받은 꽃다발을 머그컵에? 나솔 35기 정숙의 자기소개 날 아침",
+              "가위 대신 철사 꺼낸 나솔 35기 영자.. 남색 머그컵이 꽃병이 됐네요"
+            ],
+            "search": "나는솔로 35기 영자"
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "그렇게 떨던 상철의 자기소개가 방송에서 어땠는지는 덜 알려졌다",
+            "photo": "솔로나라에서 자기소개하는 상철",
+            "facts": [
+              {
+                "text": "분당 최고 시청률은 상철의 자기소개 장면에서 4.9%까지 올랐다.",
+                "url": "https://www.newscj.com/news/articleView.html?idxno=3460211"
+              },
+              {
+                "text": "상철은 자기소개 전 숙소 앞에서 혼자 춤 동작을 반복했다.",
+                "url": "https://blog.naver.com/celebbite/224532226921"
+              },
+              {
+                "text": "입으로 박자를 세면서 동작을 맞췄다.",
+                "url": "https://blog.naver.com/celebbite/224532226921"
+              },
+              {
+                "text": "친구와 통화하면서도 또 연습하고 있었다.",
+                "url": "https://blog.naver.com/celebbite/224532226921"
+              },
+              {
+                "text": "상철은 “더 이상 연습 안 한다, 기세다”를 외치고 걸어 나갔다.",
+                "url": "https://blog.naver.com/celebbite/224532226921"
+              },
+              {
+                "text": "상철은 건축공학과 출신 HJ중공업 직원이자 조주기능사로 소개됐다.",
+                "url": "https://www.bntnews.co.kr/article/view/bnt202612240011"
+              }
+            ],
+            "titles": [
+              "“연습 안 한다, 기세다” 외친 나솔 35기 상철.. 분당 시청률 4.9%",
+              "숙소 앞에서 혼자 춤추던 나솔 상철, 방송에서 시청률이 가장 높았던 장면은?"
+            ],
+            "search": "나는솔로 35기 상철"
+          }
+        ],
+        "avoid": [
+          "“반 공황 상태”라는 말을 실제 건강 문제로 짐작하는 글",
+          "얼굴이 가려진 고깃집 상대를 누구라고 단정하는 글"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
+      "rules": "2026-12-25-angle",
+      "provider": "claude"
+    },
+    {
+      "id": "863e97edf2be85a9",
+      "keyword": "LG이노텍 주가 전망 휴머노이드 로봇이",
+      "category": "자동차·IT",
+      "urls": [
+        "https://blog.naver.com/vipro/224529258460",
+        "https://blog.naver.com/simsimply83/224518755162"
+      ],
+      "pack": {
+        "seen": "LG이노텍이 CES 2027에서 로봇의 눈과 손이 될 부품을 처음 공개한다",
+        "hooks": [
+          {
+            "word": "목표가 70만원",
+            "text": "전 거래일 종가 32만3000원에 대신증권은 목표 주가 70만원을 유지했다.",
+            "url": "https://www.edaily.co.kr/News/Read?newsId=01784326645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+          },
+          {
+            "word": "13만6600원",
+            "text": "LG이노텍이 지난해 3월 31일 거래를 마친 가격이다.",
+            "url": "https://www.econovill.com/news/articleView.html?idxno=734131"
+          },
+          {
+            "word": "2030년까지 부족",
+            "text": "대신증권은 반도체 기판 FC-BGA 공급 부족이 2030년까지 이어진다고 봤다.",
+            "url": "https://www.etoday.co.kr/news/view/2662488"
+          },
+          {
+            "word": "손바닥 카메라",
+            "text": "LG이노텍은 로봇 손바닥에 들어가는 초소형 카메라도 선보인다.",
+            "url": "https://blog.naver.com/vipro/224529258460"
+          }
+        ],
+        "angles": [
+          {
+            "kind": "돈과 값",
+            "why": "로봇 얘기만 들어서 목표가 70만원의 근거는 모른다",
+            "photo": "목표 주가 70만원이 적힌 증권사 보고서 화면",
+            "facts": [
+              {
+                "text": "대신증권은 LG이노텍 투자의견 '매수'와 목표 주가 70만원을 유지했다.",
+                "url": "https://www.edaily.co.kr/News/Read?newsId=01784326645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+              },
+              {
+                "text": "대신증권은 고부가 반도체 기판(FC-BGA) 투자 확대를 새 성장동력으로 꼽았다.",
+                "url": "https://www.press9.kr/news/articleView.html?idxno=90436"
+              },
+              {
+                "text": "대신증권은 FC-BGA 공급 부족이 2030년까지 지속될 것이라고 밝혔다.",
+                "url": "https://www.etoday.co.kr/news/view/2662488"
+              },
+              {
+                "text": "목표 주가는 주가수익비율(P/E) 27.6배를 적용해 산출했다.",
+                "url": "https://biz.chosun.com/stock/stock_general/2026/12/18/XE4TYQEGP5CI5DOZ7MCKUXBDQA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+              },
+              {
+                "text": "영업이익은 올해 8340억원으로 추정했고 내년은 8450억원으로 전망했다.",
+                "url": "https://biz.chosun.com/stock/stock_general/2026/12/18/XE4TYQEGP5CI5DOZ7MCKUXBDQA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+              }
+            ],
+            "titles": [
+              "로봇 말고 반도체 기판이었다.. LG이노텍 목표가 70만원 유지한 증권사"
+            ],
+            "search": "lg이노텍 주가 전망 목표가"
+          },
+          {
+            "kind": "뜻밖의 사실",
+            "why": "주가 얘기만 많고 한 주에 배당을 얼마 주는지는 안 나왔다",
+            "photo": "주당 배당금 1,880원이 보이는 증권 앱 화면",
+            "facts": [
+              {
+                "text": "LG이노텍의 주당 배당금은 1,880원이다.",
+                "url": "https://www.joongangenews.com/news/articleView.html?idxno=562712"
+              },
+              {
+                "text": "11월 10일 기사 기준 배당수익률은 0.68%다.",
+                "url": "https://www.joongangenews.com/news/articleView.html?idxno=562712"
+              },
+              {
+                "text": "대신증권은 LG이노텍의 올해 영업이익을 8340억원으로 추정했다.",
+                "url": "https://biz.chosun.com/stock/stock_general/2026/12/18/XE4TYQEGP5CI5DOZ7MCKUXBDQA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+              }
+            ],
+            "titles": [
+              "영업이익 8340억원 내다보는 LG이노텍, 한 주 배당금은 얼마일까"
+            ],
+            "search": "lg이노텍 주가 배당금"
+          }
+        ],
+        "avoid": [
+          "로봇 부품 공개를 공급계약이나 실적 확정처럼 쓰는 방향",
+          "기사10의 52주 최고가 1,814,000원을 확인 없이 옮기는 것"
+        ]
+      },
+      "at": "2026-12-27T21:24:58.377Z",
       "rules": "2026-12-25-angle",
       "provider": "claude"
     }
