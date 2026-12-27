@@ -1,7 +1,7 @@
 // Issue photo collection shared by the image tab and opted-in homefeed drafts.
 // Inline bundle = single scope → all top-level identifiers prefixed issueCollect*.
 
-import { ensureIssueCopyrightConsent, ensureIssueVisionChoice } from './issueCollectConsent.js';
+import { ensureIssueCopyrightConsent, ensureIssueVisionChoice, issueVisionChoiceDirect } from './issueCollectConsent.js';
 import { photoCheckRetryLoop } from './photoCheckChoice.js';
 import { ISSUE_COLLECT_TITLE_ONLY_HINT, issueCollectReadArticleBody, issueCollectReadIntro } from './issueCollectArticle.js';
 import { issueCollectMissingRequired, issueCollectReplacedLine, issueCollectSaveSlotImages, issueCollectSlotAction, issueCollectSummaryLine } from './issueCollectPlacement.js';
@@ -43,7 +43,7 @@ function issueCollectBuildHeadingInputs(headingTitles: string[]): Array<{ title:
 export async function runIssueEndgameCollect(
     searchKeyword: string,
     appendLogFn: (msg: string) => void,
-    opts?: { onlyEmptyHeadings?: boolean; mainKeyword?: string; isCurrentDraft?: () => boolean },
+    opts?: { onlyEmptyHeadings?: boolean; mainKeyword?: string; isCurrentDraft?: () => boolean; direct?: boolean },
 ): Promise<number> {
     const draftChanged = () => opts?.isCurrentDraft?.() === false;
     const progressModal = (window as any).aiProgressModal || null;
@@ -60,7 +60,7 @@ export async function runIssueEndgameCollect(
         appendLogFn('⛔ 저작권 동의가 없어 이슈 수집을 중단했습니다.');
         return 0;
     }
-    const visionChoice = await ensureIssueVisionChoice();
+    const visionChoice = await (opts?.direct ? issueVisionChoiceDirect() : ensureIssueVisionChoice());
     if (draftChanged()) return stopForDraftChange();
     if (!visionChoice) {
         appendLogFn('⛔ 이미지 검사 방식을 고르지 않아 수집을 중단했습니다.');

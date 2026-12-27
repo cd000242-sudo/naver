@@ -27,6 +27,7 @@ beforeEach(() => {
     <input type="checkbox" id="unified-skip-images">
     <button id="ai-auto-collect-save-btn">사진 수집</button>
     <div id="tab-content-keyword"><button id="generate-manual-btn">생성</button></div>
+    <div id="tab-content-url"><button id="generate-from-url-btn">주소로 생성</button></div>
     <div id="prompts-container"><div class="prompt-item" data-heading-title="우승 뒤 첫 인터뷰"></div>
     <div class="prompt-item" data-heading-title="선수단의 반응"></div></div>`;
   Object.assign(window, { currentStructuredContent: article, _contentGenerationCancelled: false });
@@ -68,13 +69,39 @@ describe('홈판 키워드 사진 자동 배치', () => {
     mode().dispatchEvent(new Event('change'));
     expect(getBox().parentElement?.style.display).toBe('flex');
   });
+  it('주소로 생성 버튼 앞에도 같은 칸이 있고 어느 쪽을 눌러도 둘이 같이 바뀐다', async () => {
+    const urlBox = () => document.querySelector<HTMLInputElement>('#semi-auto-collect-images-on-generate-url')!;
+    injectAutoCollectCheckboxUI();
+    expect(document.querySelectorAll('#semi-auto-collect-images-on-generate-url')).toHaveLength(1);
+    expect(document.querySelector('#generate-from-url-btn')?.previousElementSibling?.contains(urlBox())).toBe(true);
+    urlBox().click();
+    expect(getBox().checked).toBe(true);
+    await start({ keyword: '우승 뒤 첫 인터뷰' });
+    expect(run).toHaveBeenCalledOnce();
+    getBox().click();
+    expect(urlBox().checked).toBe(false);
+    mode().value = 'seo';
+    mode().dispatchEvent(new Event('change'));
+    expect(urlBox().parentElement?.style.display).toBe('none');
+  });
+  it('주소로 만든 글도 완성된 원고를 고정해 같은 수집으로 넘긴다', () => {
+    const source = readFileSync('src/renderer/modules/contentGeneration.ts', 'utf8');
+    const flow = source.slice(source.indexOf('export async function generateContentFromUrl('), source.indexOf('export async function normalizeKeywordsForGeneration('));
+    expect(flow).toMatch(/fillSemiAutoFields\(structuredContent\);\s*const urlPhotoDraft = \(window as any\)\.currentStructuredContent;/);
+    // An address is not a search word: without a typed keyword the finished title is used, as the image tab button does.
+    expect(flow).toContain('content: urlPhotoDraft, keyword: coreKeyword || structuredContent.selectedTitle');
+    // Refilling the fields after minutes of collecting would throw away what the owner typed meanwhile.
+    const renderer = readFileSync('src/renderer/renderer.ts', 'utf8');
+    const click = renderer.slice(renderer.indexOf("generateFromUrlBtn.addEventListener('click'"), renderer.indexOf("generateFromUrlBtn.textContent = '🔄 URL로 AI 글 생성하기'"));
+    expect(click).not.toMatch(/^\s*fillSemiAutoFields\(/m);
+  });
   it('원래 검색어와 완성된 제목을 전달하고 URL 경로의 기존 수집은 켜지지 않는다', async () => {
     getBox().click();
     expect(shouldRunAutoImageSearch(false)).toBe(false);
     await start();
     expect(hide).toHaveBeenCalledOnce();
     expect(run).toHaveBeenCalledExactlyOnceWith(article.selectedTitle, log, {
-      onlyEmptyHeadings: true, mainKeyword: '대표팀', isCurrentDraft: expect.any(Function),
+      onlyEmptyHeadings: true, mainKeyword: '대표팀', isCurrentDraft: expect.any(Function), direct: true,
     });
     const guard = (run.mock.calls[0] as unknown as [string, unknown, { isCurrentDraft: () => boolean }])[2].isCurrentDraft;
     expect(guard()).toBe(true);

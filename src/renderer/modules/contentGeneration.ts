@@ -671,6 +671,29 @@ async function augmentKeywordListWithBlueOcean(keywordList: string[]): Promise<v
   }
 }
 
+/** Last step of a finished draft (keyword or address): collect its photos when the owner ticked the box, then close the dialog. */
+async function finishDraftWithPhotos(draft: Parameters<typeof collectKeywordHomefeedPhotos>[0], title: string): Promise<void> {
+  // The collector reuses this progress dialog. Never schedule a delayed close
+  // over its consent, vision choice or live progress. The draft is already saved.
+  let handedOff = false;
+  try {
+    await collectKeywordHomefeedPhotos(draft, {
+      run: runIssueEndgameCollect,
+      log: appendLog,
+      hide: () => {
+        syncImageTabTitle(title);
+        aiProgressModal.hide?.();
+        handedOff = true;
+      },
+    });
+  } catch {
+    appendLog('⚠️ 글은 생성됐지만 사진 수집을 완료하지 못했습니다. 이미지 관리에서 다시 시도해 주세요.');
+  }
+  if (!handedOff && !draft.suppressModal && aiProgressModal.hide) {
+    setTimeout(() => aiProgressModal.hide(), 1500);
+  }
+}
+
 export async function generateContentFromUrl(
   url: string,
   keywordsOverride?: string,
@@ -951,6 +974,8 @@ export async function generateContentFromUrl(
 
     // 필드 자동 채움
     fillSemiAutoFields(structuredContent);
+    const urlPhotoDraft = (window as any).currentStructuredContent; // the filled fields replaced the object: this one is on screen
+    let urlHeadingsAnalyzed = false;
 
     // ✅ [v2.10.27] CTA/소제목 분석/이미지 수집 진입 전 취소 재확인.
     if ((window as any)._contentGenerationCancelled === true) {
@@ -972,6 +997,7 @@ export async function generateContentFromUrl(
       try {
         appendLog('🔍 소제목 분석 자동 실행 중...');
         await autoAnalyzeHeadings(structuredContent);
+        urlHeadingsAnalyzed = true;
         appendLog('✅ 소제목 분석 완료! 이미지 생성이 준비되었습니다.');
       } catch (error) {
         appendLog(`⚠️ 소제목 자동 분석 실패: ${(error as Error).message}`);
@@ -1006,13 +1032,12 @@ export async function generateContentFromUrl(
     }
     if (activeModal.addLog) activeModal.addLog(`✅ 콘텐츠 생성 완료 (${structuredContent.bodyPlain?.length || 0}자)`);
 
-    // 개별 모달인 경우에만 닫기 (풀오토 모달은 유지해야 함)
-    if (!suppressModal && aiProgressModal.hide) {
-      setTimeout(() => aiProgressModal.hide(), 1500); // 1.5초 후 모달 자동 닫기
-    }
-
     // ✅ 위험 지표 업데이트 (AI탐지, 법적위험, SEO점수)
     updateRiskIndicators(structuredContent);
+
+    await finishDraftWithPhotos({
+      content: urlPhotoDraft, keyword: coreKeyword || structuredContent.selectedTitle || '', contentMode, suppressModal, analyzed: urlHeadingsAnalyzed,
+    }, structuredContent.selectedTitle);
 
     toastManager.success('✅ AI 글 생성이 완료되었습니다!');
 
@@ -1704,27 +1729,9 @@ export async function generateContentFromKeywords(
     }
     if (activeModal.addLog) activeModal.addLog(`✅ 콘텐츠 생성 완료 (${structuredContent.bodyPlain?.length || 0}자)`);
 
-    // The collector reuses this progress dialog. Never schedule a delayed close
-    // over its consent, vision choice or live progress. The draft is already saved.
-    let handedOff = false;
-    try {
-      await collectKeywordHomefeedPhotos({
-        content: keywordPhotoDraft, keyword: searchQuery, contentMode, suppressModal, analyzed: keywordHeadingsAnalyzed,
-      }, {
-        run: runIssueEndgameCollect,
-        log: appendLog,
-        hide: () => {
-          syncImageTabTitle(structuredContent.selectedTitle);
-          aiProgressModal.hide?.();
-          handedOff = true;
-        },
-      });
-    } catch {
-      appendLog('⚠️ 글은 생성됐지만 사진 수집을 완료하지 못했습니다. 이미지 관리에서 다시 시도해 주세요.');
-    }
-    if (!handedOff && !suppressModal && aiProgressModal.hide) {
-      setTimeout(() => aiProgressModal.hide(), 1500);
-    }
+    await finishDraftWithPhotos({
+      content: keywordPhotoDraft, keyword: searchQuery, contentMode, suppressModal, analyzed: keywordHeadingsAnalyzed,
+    }, structuredContent.selectedTitle);
 
     toastManager.success('✅ AI 글 생성이 완료되었습니다!');
 

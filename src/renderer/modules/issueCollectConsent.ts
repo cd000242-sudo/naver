@@ -227,3 +227,16 @@ export async function ensureIssueVisionChoice(): Promise<IssueVisionChoice | nul
         document.body.appendChild(overlay);
     });
 }
+
+/**
+ * [2026-12-27 owner] "풀오토발행처럼 바로" — the box in front of the generate button already said yes, so a writer whose own
+ * subscription can look at the photos (no extra charge) starts at once. Anything else still asks: a paid check is never picked here,
+ * and the caption judgement is less exact, so neither is chosen silently. The image tab button keeps asking every time.
+ */
+export async function issueVisionChoiceDirect(): Promise<IssueVisionChoice | null> {
+    if (issueVisionChoiceRemembered) return ensureIssueVisionChoice();
+    const [settings, connection] = await Promise.all([issueVisionReadSettings(), photoCheckReadConnection()]);
+    const own = buildIssueVisionOptions({ ...settings, connection })
+        .find((option) => option.pick === settings.textEngine && option.pick.startsWith('agent-') && !option.disabled);
+    return own ? issueVisionChoiceOf(own) : ensureIssueVisionChoice();
+}

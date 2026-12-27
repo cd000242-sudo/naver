@@ -21,6 +21,8 @@ declare function updateReserveImagesThumbnails(): void;
 // ─── 상수 ─────────────────────────────────────────────
 
 const CHECKBOX_ID = 'semi-auto-collect-images-on-generate';
+/** The same box in front of the "URL로 생성" button; both boxes always show one shared setting. */
+const URL_CHECKBOX_ID = `${CHECKBOX_ID}-url`;
 const SEMI_AUTO_IMAGE_STORAGE_KEY = 'semiAutoCollectImagesOnGenerate';
 const LOG_PREFIX = '[SemiAutoImageCollect]';
 
@@ -75,10 +77,10 @@ interface KeywordPhotoRequest {
     analyzed: boolean;
 }
 
-/** Hand off to the same consent, review and placement flow as the image tab. */
+/** Hand off to the same consent, review and placement flow as the image tab. [2026-12-27] Articles made from an address use it too. */
 export async function collectKeywordHomefeedPhotos(input: KeywordPhotoRequest, actions: {
     run: (title: string, log: (msg: string) => void, options: {
-        onlyEmptyHeadings: boolean; mainKeyword: string; isCurrentDraft: () => boolean;
+        onlyEmptyHeadings: boolean; mainKeyword: string; isCurrentDraft: () => boolean; direct: boolean;
     }) => Promise<number>;
     log: (msg: string) => void;
     hide: () => void;
@@ -105,7 +107,7 @@ export async function collectKeywordHomefeedPhotos(input: KeywordPhotoRequest, a
     try {
         actions.hide();
         await actions.run(input.content.selectedTitle?.trim() || keyword, actions.log, {
-            onlyEmptyHeadings: true, mainKeyword: keyword, isCurrentDraft,
+            onlyEmptyHeadings: true, mainKeyword: keyword, isCurrentDraft, direct: true,
         });
     } finally {
         if (manual) manual.disabled = false;
@@ -364,56 +366,35 @@ export async function runAutoImageSearch(
 // ─── UI: 체크박스 삽입 ──────────────────────────────────
 
 /**
- * "글 생성 시 이미지 수집" 체크박스를 풀오토 이미지 소스 영역에 추가
- * - 쇼핑커넥트 모드에서는 자동 숨김
- * - localStorage로 상태 영속화
+ * "글 생성 후 사진 자동 수집·배치" box in front of both generate buttons (keyword and, since 2026-12-27, address).
+ * Hidden outside homefeed and in shopping connect mode; the choice is kept in localStorage.
  */
 export function injectAutoCollectCheckboxUI(): void {
-    // 이미 존재하면 스킵
     if (document.getElementById(CHECKBOX_ID)) return;
-
-    const generateButton = document.querySelector('#tab-content-keyword #generate-manual-btn');
-    if (!generateButton) return;
-
-    const container = document.createElement('div');
-    container.id = `${CHECKBOX_ID}-container`;
-    container.style.cssText = `
-    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.05));
-    border: 1px solid rgba(16, 185, 129, 0.3);
-    border-radius: 8px;
-    padding: 0.75rem;
-    margin-bottom: 1rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  `;
-
-    // localStorage에서 이전 상태 복원
-    const savedState = localStorage.getItem(SEMI_AUTO_IMAGE_STORAGE_KEY) === 'true';
-
-    container.innerHTML = `
-    <input type="checkbox" id="${CHECKBOX_ID}" data-scope="keyword-homefeed"
-      ${savedState ? 'checked' : ''}
-      style="width: 18px; height: 18px; cursor: pointer; accent-color: #10b981; flex-shrink: 0;">
-    <label for="${CHECKBOX_ID}" style="cursor: pointer; font-size: 0.85rem; color: var(--text-strong); display: flex; flex-direction: column; gap: 0.15rem;">
-      <span style="font-weight: 600;">글 생성 후 사진 자동 수집·배치</span>
-      <span style="font-size: 0.8rem; color: var(--text-muted);">사진 검사 방식을 확인한 뒤 대표 이미지와 소제목의 빈칸을 채웁니다.</span>
-    </label>
-  `;
-
-    generateButton.before(container);
-
-    // 체크박스 상태 변경 시 localStorage 저장
-    const checkbox = document.getElementById(CHECKBOX_ID) as HTMLInputElement;
-    checkbox?.addEventListener('change', () => {
-        localStorage.setItem(SEMI_AUTO_IMAGE_STORAGE_KEY, String(checkbox.checked));
-        console.log(`${LOG_PREFIX} 체크박스 변경: ${checkbox.checked}`);
+    const places = [
+        { id: CHECKBOX_ID, button: document.querySelector('#tab-content-keyword #generate-manual-btn'), gap: '0 0 1rem' },
+        { id: URL_CHECKBOX_ID, button: document.querySelector('#tab-content-url #generate-from-url-btn'), gap: '1rem 0' },
+    ];
+    if (!places[0].button) return;
+    const saved = localStorage.getItem(SEMI_AUTO_IMAGE_STORAGE_KEY) === 'true';
+    const containers = places.flatMap(({ id, button, gap }) => {
+        if (!button || document.getElementById(id)) return [];
+        const container = buildAutoCollectBox(id, saved, gap);
+        button.before(container);
+        return [container];
     });
+    const boxes = containers.map(container => container.querySelector('input') as HTMLInputElement);
+    boxes.forEach(box => box.addEventListener('change', () => {
+        boxes.forEach(other => { other.checked = box.checked; });
+        localStorage.setItem(SEMI_AUTO_IMAGE_STORAGE_KEY, String(box.checked));
+        console.log(`${LOG_PREFIX} 체크박스 변경: ${box.checked}`);
+    }));
 
     // 쇼핑커넥트 모드에서는 숨김 (기존 수집 로직 존재)
     const updateVisibility = () => {
         const mode = document.getElementById('unified-content-mode') as HTMLInputElement | null;
-        container.style.display = mode?.value === 'homefeed' && !isShoppingConnectModeActive() ? 'flex' : 'none';
+        const shown = mode?.value === 'homefeed' && !isShoppingConnectModeActive();
+        containers.forEach(container => { container.style.display = shown ? 'flex' : 'none'; });
     };
 
     updateVisibility();
@@ -427,5 +408,30 @@ export function injectAutoCollectCheckboxUI(): void {
         new MutationObserver(updateVisibility).observe(contentModeSelect, { attributes: true, attributeFilter: ['value'] });
     }
 
-    console.log(`${LOG_PREFIX} ✅ 체크박스 UI 추가됨 (초기값: ${savedState})`);
+    console.log(`${LOG_PREFIX} ✅ 체크박스 UI 추가됨 (초기값: ${saved})`);
+}
+
+function buildAutoCollectBox(id: string, checked: boolean, margin: string): HTMLDivElement {
+    const container = document.createElement('div');
+    container.id = `${id}-container`;
+    container.style.cssText = `
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.05));
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    border-radius: 8px;
+    padding: 0.75rem;
+    margin: ${margin};
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  `;
+    container.innerHTML = `
+    <input type="checkbox" id="${id}" data-scope="keyword-homefeed"
+      ${checked ? 'checked' : ''}
+      style="width: 18px; height: 18px; cursor: pointer; accent-color: #10b981; flex-shrink: 0;">
+    <label for="${id}" style="cursor: pointer; font-size: 0.85rem; color: var(--text-strong); display: flex; flex-direction: column; gap: 0.15rem;">
+      <span style="font-weight: 600;">글 생성 후 사진 자동 수집·배치</span>
+      <span style="font-size: 0.8rem; color: var(--text-muted);">글이 완성되면 바로 이어서 대표 이미지와 소제목의 빈칸을 채웁니다.</span>
+    </label>
+  `;
+    return container;
 }

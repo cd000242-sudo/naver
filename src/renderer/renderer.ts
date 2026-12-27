@@ -5285,9 +5285,9 @@ URL: ${firstUrl}
         await generateContentFromUrl(urls[0], undefined, toneStyle, undefined, undefined, undefined, true);
 
         // ✅ 반자동 미리보기 섹션 강제 표시
+        // [2026-12-27] The generator filled the fields already. Photos may have been collected for minutes since then, so filling
+        //   them again here would throw away what the owner typed meanwhile (the keyword button dropped its second fill the same way).
         if (currentStructuredContent) {
-          console.log('[Unified] URL 생성 완료 -> 반자동 필드 채우기 실행', currentStructuredContent);
-          fillSemiAutoFields(currentStructuredContent);
           const semiAutoElem = document.getElementById('unified-semi-auto-section');
           if (semiAutoElem) semiAutoElem.style.display = 'block';
         } else {

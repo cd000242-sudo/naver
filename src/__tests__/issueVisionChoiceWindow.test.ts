@@ -121,3 +121,38 @@ describe('saved keys', () => {
     await expect(again).resolves.toMatchObject({ paid: false, mode: 'caption' });
   });
 });
+
+/** [2026-12-27 owner] "풀오토발행처럼 바로": collecting that starts by itself after an article does not stop at this window. */
+describe('issueVisionChoiceDirect', () => {
+  const overlayNow = () => document.getElementById('issue-vision-choice-overlay');
+
+  it('starts at once with the writer\'s own subscription', async () => {
+    stubApi({ primaryGeminiTextModel: 'agent-claude', openaiApiKey: 'sk-test' });
+    const { issueVisionChoiceDirect } = await import(CONSENT_MODULE);
+    await expect(issueVisionChoiceDirect()).resolves.toMatchObject({ paid: false, mode: 'agent-claude' });
+    expect(overlayNow()).toBeNull();
+  });
+
+  it.each([
+    ['an API writer', { primaryGeminiTextModel: 'gpt-any-api-model', openaiApiKey: 'sk-test' }, true],
+    ['the Gemini subscription, which cannot open pictures', { primaryGeminiTextModel: 'agent-gemini' }, true],
+    ['a subscription that is not connected', { primaryGeminiTextModel: 'agent-codex' }, false],
+  ])('still asks for %s instead of choosing a paid or weaker check silently', async (_name, config, available) => {
+    stubApi(config, available);
+    const { issueVisionChoiceDirect } = await import(CONSENT_MODULE);
+    const pending = issueVisionChoiceDirect();
+    await vi.waitFor(() => expect(overlayNow()).toBeTruthy());
+    (overlayNow()!.querySelector('#issue-vision-cancel') as HTMLButtonElement).click();
+    await expect(pending).resolves.toBeNull();
+  });
+
+  it('keeps the pick the owner told it to remember for this run', async () => {
+    stubApi({ primaryGeminiTextModel: 'agent-claude' });
+    const { pending, overlay } = await openWindow();
+    (overlay.querySelector('#issue-vision-remember') as HTMLInputElement).checked = true;
+    button(overlay, 'caption').click();
+    await pending;
+    const { issueVisionChoiceDirect } = await import(CONSENT_MODULE);
+    await expect(issueVisionChoiceDirect()).resolves.toMatchObject({ mode: 'caption' });
+  });
+});
