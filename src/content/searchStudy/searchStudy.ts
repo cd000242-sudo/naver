@@ -56,10 +56,10 @@ async function askPlan(input: StudyInput, screen: SearchScreen | null, deps: Stu
 }
 
 /** Articles that are not in the material yet, one block per question. */
-async function lookUp(plan: StudyPlan, material: string, deps: StudyDeps): Promise<ReadonlyMap<string, string>> {
+export async function lookUpGaps(plan: Pick<StudyPlan, 'gaps'>, material: string, deps: Pick<StudyDeps, 'search'>, most = MAX_SEARCHES): Promise<ReadonlyMap<string, string>> {
   const known = flat(material);
   const deadlineAt = Date.now() + SEARCH_MS;
-  const wanted = plan.gaps.filter((gap) => !gap.found && gap.search).slice(0, MAX_SEARCHES);
+  const wanted = plan.gaps.filter((gap) => !gap.found && gap.search).slice(0, most);
   const found = await Promise.all(wanted.map(async (gap) => {
     const documents = await deps.search(gap.search, { max: DOCS_PER_SEARCH, deadlineAt }).catch(() => [] as readonly FoundDocument[]);
     const fresh = documents.filter((doc) => { const sample = flat(doc.body).slice(40, 140); return sample.length >= 60 && !known.includes(sample); });
@@ -82,7 +82,7 @@ export async function studyBeforeWriting(input: StudyInput, deps: StudyDeps): Pr
   if (!plan) return { study: screen ? { screen, reader: '', told: [], gaps: [], conflict: '' } : null, extraMaterial: '' };
 
   for (const told of plan.told) deps.log(`${TAG} 벌써 다 아는 이야기: ${told}`);
-  const looked = await lookUp(plan, input.material, deps);
+  const looked = await lookUpGaps(plan, input.material, deps);
   const gaps: StudyGap[] = plan.gaps.map(({ question, why, found }) => ({ question, why, answer: found ? 'material' : looked.has(question) ? 'searched' : 'open' }));
   const said = { material: '모은 자료에 답이 있음', searched: '더 찾아서 답을 넣음', open: '답을 못 찾아 뺌' } as const;
   for (const gap of gaps) deps.log(`${TAG} 빈자리: ${gap.question} (${said[gap.answer]})`);

@@ -77,7 +77,7 @@ import { buildCompactPromptFromSource, deskContextFromSource, resolveCompactMode
 import { takeAngleNotes } from './content/compactPrompt/compactAngleRules.js';
 import { finishDraftOnce } from './content/compactPrompt/compactUnfinished.js';
 import type { CompactMode } from './content/compactPrompt/compactOutput.js';
-import { studySource } from './content/searchStudy/studySource.js';
+import { searchWith, studySource } from './content/searchStudy/studySource.js';
 import { screenTitles } from './content/searchStudy/studyBlock.js';
 import type { SearchStudy } from './content/searchStudy/studyTypes.js';
 import { passTimeoutMs } from './content/deskEdit/passTime.js';
@@ -9837,6 +9837,39 @@ async function generateStructuredContentWithRun(
       throwIfContentGenerationAborted(options.signal);
       reviewed = desk.content;
       if (desk.changed > 0) updateAgentHarmonyPacket(reviewed, run, (packet) => followDeskEdits(packet, draftTitle, String(reviewed.selectedTitle || ''), desk.edits));
+    }
+    // [2026-12-28 owner] "Catch exactly whether this post would really be shown": people read the finished article, what they would still
+    //   have to search for is looked up, and only the mends that win a blind choice are used (readerGate/). Any failure keeps the article.
+    if (deskMode) {
+      const { runReaderGate, READER_GATE_TIMEOUT_MS } = await import('./content/readerGate/runReaderGate.js');
+      const { followDeskEdits } = await import('./content/deskEdit/deskHarmony.js');
+      const now = new Date();
+      const gate = await runReaderGate({
+        content: reviewed,
+        mode: deskMode,
+        provider: selectedProvider,
+        ...deskContextFromSource(source, deskMode),
+        keyword: getPrimaryKeywordFromSource(source) || '',
+        study: source.searchStudy,
+        today: `${now.getFullYear()}년 ${now.getMonth() + 1}월 ${now.getDate()}일`,
+        ending: resolveSentenceEnding({ chosen: source.sentenceEnding, toneStyle: source.toneStyle, category: source.categoryHint }),
+        timeoutMs: passTimeoutMs({ provider: selectedProvider, startedAt, wantedMs: READER_GATE_TIMEOUT_MS }),
+        search: searchWith({ mode: deskMode, credentials: await loadSearchCredentials() }, console.log),
+        resolveCall: async () => {
+          const route = await resolveSideTaskRoute(source, 'reader-gate', 'quality');
+          return route ? (prompt: string, timeoutMs: number) => route.callModel(prompt, { timeoutMs, signal: options.signal }) : null;
+        },
+      });
+      throwIfContentGenerationAborted(options.signal);
+      reviewed = gate.content;
+      if (gate.edits.length > 0) {
+        const title = String(reviewed.selectedTitle || '');
+        updateAgentHarmonyPacket(reviewed, run, (packet) => followDeskEdits(packet, title, title, gate.edits));
+        if (gate.extraMaterial) {
+          source = { ...source, rawText: `${String(source.rawText || '')}\n\n${gate.extraMaterial}` };
+          run.writeResearchInput(String(source.rawText));
+        }
+      }
     }
     // [2026-12-27 owner] The homefeed title is settled on the finished article: several directions, three blind readers, one check
     //   against the text (titleContest/). It decides for itself which engines it runs on; any failure keeps the desk's title.

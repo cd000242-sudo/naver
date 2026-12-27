@@ -36,7 +36,7 @@ export interface StudyWiring {
   readonly log?: (line: string) => void;
 }
 
-function searchWith(wiring: StudyWiring, log: (line: string) => void): StudyDeps['search'] {
+export function searchWith(wiring: Pick<StudyWiring, 'mode' | 'credentials'>, log: (line: string) => void): StudyDeps['search'] {
   return async (query, { max, deadlineAt }): Promise<readonly FoundDocument[]> => {
     const { clientId, clientSecret } = wiring.credentials;
     if (!clientId || !clientSecret) return [];

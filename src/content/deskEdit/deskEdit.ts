@@ -66,7 +66,7 @@ function withTimeout<T>(work: Promise<T>, ms: number): Promise<T> {
 }
 
 /** New title and headings, in every place the publisher and the candidate list read them from. */
-function applyTitles(content: StructuredContent, outcome: DeskOutcome, titlesById: ReadonlyMap<string, { readonly index: number; readonly raw: string }>): StructuredContent {
+export function applyTitles(content: StructuredContent, outcome: DeskOutcome, titlesById: ReadonlyMap<string, { readonly index: number; readonly raw: string }>): StructuredContent {
   const renamed = new Map(Object.entries(outcome.headings).flatMap(([id, next]) => {
     const old = titlesById.get(id);
     return old ? [[old.index, { from: old.raw, to: next, content: content.headings?.[old.index]?.content }] as const] : [];
