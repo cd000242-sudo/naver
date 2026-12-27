@@ -16,6 +16,7 @@ import {
   type NaverApiMode, type NaverCredential, type NaverSearchParams, type NaverSearchType,
 } from './apiEndpoints.js';
 import { resolveAllNaverCredentials, type NaverCredentialPayload } from './apiCredentials.js';
+import { newestFirst, withinSearchLimits } from './searchLimits.js';
 import { classifyHttpStatus, type SearchStatus } from '../content/searchStatus.js';
 
 export type NaverFetch = (url: string, init?: any) => Promise<any>;
@@ -221,7 +222,8 @@ export async function callNaverSearch<T>(
       searchStatus: 'SEARCH_ERROR',
     };
   }
-  const result = await callWithFailover<T>(type, (cred) => buildNaverSearchUrl(type, params, cred), { method: 'GET' }, options);
+  const answered = await callWithFailover<T>(type, (cred) => buildNaverSearchUrl(type, withinSearchLimits(type, params, cred.mode), cred), { method: 'GET' }, options);
+  const result = { ...answered, data: newestFirst(answered.data, params, answered.mode) };
   const itemCount = extractSearchItemCount(result.data);
   const searchStatus = classifyHttpStatus(result.status, itemCount, result.error);
   return { ...result, searchStatus };

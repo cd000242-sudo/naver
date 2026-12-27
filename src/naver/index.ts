@@ -2,3 +2,4 @@
 export * from './apiEndpoints.js';
 export * from './apiCredentials.js';
 export * from './apiClient.js';
+export * from './searchLimits.js';

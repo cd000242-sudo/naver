@@ -7,7 +7,7 @@
  */
 
 import * as cheerio from 'cheerio';
-import { callNaverSearch, naverSearchAvailable, resolveAllNaverCredentials } from '../naver/index.js';
+import { callNaverSearch, isTotalCapped, naverSearchAvailable, resolveAllNaverCredentials } from '../naver/index.js';
 import { lookupSearchAdKeyword, searchAdCredentials } from './searchAdKeyword.js';
 
 export interface TrendKeyword {
@@ -391,7 +391,8 @@ class TrendAnalyzer {
         { credentials, maxAttempts: Math.max(2, credentials.length), rotateOnQuota: true },
       );
 
-      if (!result.ok) return 0;
+      // From 2027-01-25 the HUB key only says "200 or more"; read as a count it would call every keyword uncontested.
+      if (!result.ok || isTotalCapped(result.data?.total, result.mode)) return 0;
 
       return result.data?.total || 0;
     } catch {
