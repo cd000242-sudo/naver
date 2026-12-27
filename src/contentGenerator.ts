@@ -76,6 +76,10 @@ import type { AgentHarmonyContext } from './agentCli/agentHarmonyEnvelope.js';
 import { buildCompactPromptFromSource, deskContextFromSource, resolveCompactMode } from './content/compactPrompt/compactSelect.js';
 import { takeAngleNotes } from './content/compactPrompt/compactAngleRules.js';
 import { finishDraftOnce } from './content/compactPrompt/compactUnfinished.js';
+import type { CompactMode } from './content/compactPrompt/compactOutput.js';
+import { studySource } from './content/searchStudy/studySource.js';
+import { screenTitles } from './content/searchStudy/studyBlock.js';
+import type { SearchStudy } from './content/searchStudy/studyTypes.js';
 import { passTimeoutMs } from './content/deskEdit/passTime.js';
 import { withoutSupplement } from './crawler/textResearch/supplementMark.js';
 import { createHarmonySwapGuard, handleAgentHarmonyResponse, readAgentHarmony, recallAgentHarmony, resolveAgentHarmonyRequest, restoreAgentHarmony, updateAgentHarmonyPacket } from './content/agentHarmony/harmonyRuntime.js';
@@ -1538,7 +1542,10 @@ JSON:
  * [2026-09-03 라이브 224399815476] 문장형 소제목("출발 전엔 개화와 혼잡을 따로 봐야 해요")은 경고만 하고 발행됐다.
  * 검색형 모드(쇼핑 제외)에서는 저비용 모델로 명사구/질문형으로 한 번 고쳐 쓴다. 키가 없거나 실패하면 원본 유지.
  */
-async function repairHeadingsBeforeFinalize(content: StructuredContent, source: ContentSource): Promise<void> {
+async function repairHeadingsBeforeFinalize(content: StructuredContent, source: ContentSource, writtenByHand: unknown = null): Promise<void> {
+  // [2026-12-27] The one-page instruction asks for headings a person would write ("전입신고가 늦었다면 그 전에 낸 월세는 빠져요") and the
+  //   desk has read them. This pass exists for the long instruction and turned exactly those into noun phrases.
+  if (writtenByHand) return;
   try {
     // [2026-09-03 사장님] 보정도 사용자가 고른 엔진으로 — OpenAI 키를 박아 쓰지 않는다. 고른 엔진의 키/구독이
     //   없으면 건너뛴다(다른 벤더로 조용히 넘어가지 않는다).
@@ -2467,6 +2474,8 @@ export interface ContentSource {
   isReviewType?: boolean; // ✅ 리뷰형 글 (구매전환 유도)
   customPrompt?: string; // ✅ 사용자 정의 프롬프트 (추가 지시사항)
   // ✅ [v1.4.20] 업체 홍보 모드 전용 - 업체 정보 (가짜 번호 생성 방지)
+  /** [2026-12-27] What the result page and the gap study said before writing (content/searchStudy). */
+  searchStudy?: SearchStudy | null;
   businessInfo?: {
     name?: string;       // 업체명
     phone?: string;      // 전화번호
@@ -9332,10 +9341,10 @@ async function generateStructuredContentInternal(
 
         // ✅ 최종 구조화 및 클리닝 (이모지, [공지], ?: 등 제거)
         if (finalStructuredContent !== optimized) {
-          await repairHeadingsBeforeFinalize(finalStructuredContent, source);
+          await repairHeadingsBeforeFinalize(finalStructuredContent, source, compactMode);
           return finalizeStructuredContent(finalStructuredContent, source, promptVariant);
         }
-        await repairHeadingsBeforeFinalize(optimized, source);
+        await repairHeadingsBeforeFinalize(optimized, source, compactMode);
         return finalizeStructuredContent(optimized, source, promptVariant);
       }
 
@@ -9399,7 +9408,7 @@ async function generateStructuredContentInternal(
         console.log(`[ContentGenerator] 본문 ${plainLength}자 (요청 ${minChars}자) — 분량은 판정 기준이 아니다`);
 
         // ✅ 이모지 자동 제거 (AI가 생성한 이모지 제거)
-        await repairHeadingsBeforeFinalize(optimized, source);
+        await repairHeadingsBeforeFinalize(optimized, source, compactMode);
         return finalizeStructuredContent(optimized, source, promptVariant);
       }
 
@@ -9487,7 +9496,7 @@ async function generateStructuredContentInternal(
           );
         }
 
-        await repairHeadingsBeforeFinalize(optimized, source);
+        await repairHeadingsBeforeFinalize(optimized, source, compactMode);
         return finalizeStructuredContent(optimized, source, promptVariant);
       }
 
@@ -9578,6 +9587,21 @@ export async function generateStructuredContent(
   options: GenerateOptions = {},
 ): Promise<StructuredContent> {
   return museGenerationSignal.run(options.signal, () => generateStructuredContentWithRun(source, options));
+}
+
+async function loadCompactConfig(): Promise<Record<string, unknown> | null> {
+  try {
+    const { loadConfig } = await import('./configManager.js');
+    return ((await loadConfig()) as unknown as Record<string, unknown> | null) ?? null;
+  } catch {
+    return null;
+  }
+}
+
+async function loadSearchCredentials(): Promise<{ clientId?: string; clientSecret?: string }> {
+  const config = (await loadCompactConfig()) ?? {};
+  const text = (value: unknown): string | undefined => (typeof value === 'string' && value.trim() ? value.trim() : undefined);
+  return { clientId: text(config.naverClientId) ?? text(config.naverDatalabClientId), clientSecret: text(config.naverClientSecret) ?? text(config.naverDatalabClientSecret) };
 }
 
 async function generateStructuredContentWithRun(
@@ -9708,6 +9732,24 @@ async function generateStructuredContentWithRun(
       console.log(`[ReviewHygiene] 리뷰 재료 정리 ${hygiene.changed}건 (옵션 라벨${firstPerson ? ' · 신상 절 제거' : ''})`);
     }
   }
+  // [2026-12-27 owner] Before the first line: read the result page, find what nobody has answered, look it up. Any failure leaves the
+  //   collected material as it is. The run keeps what was found (searchStudy) for the writer and the desk.
+  source = await studySource(source, {
+    keyword: runKeyword,
+    mode: resolveCompactMode({
+      harmony: resolveAgentHarmonyRequest({ flag: source.agentHarmony, provider: selectedProvider, isV3Prompt: false, mode: runMode, compact: true }),
+      provider: selectedProvider,
+      mode: runMode,
+      source,
+      config: await loadCompactConfig(),
+      beforeStudy: true,
+    }),
+    resolveRoute: () => resolveSideTaskRoute(source, 'search-study', 'utility'),
+    credentials: await loadSearchCredentials(),
+    signal: options.signal,
+  });
+  throwIfContentGenerationAborted(options.signal);
+  if (source.searchStudy) run.writeResearchInput(String(source.rawText || ''));
   const activation = resolveProductionContentQualityV3Activation(
     source.contentMode,
     options.provider,
@@ -9757,7 +9799,7 @@ async function generateStructuredContentWithRun(
     // [2026-12-25 owner] Articles from the one-page instruction go past the desk once: same engine, material next to the draft.
     //   The Claude API route bills per call, so there it follows the same consent as the review below. On the other paid APIs it takes
     //   the place of the blueprint call the one-page instruction does without: one quality call either way.
-    const deskMode = (run.meta.extra as { compactPrompt?: 'homefeed' | 'affiliate' } | undefined)?.compactPrompt;
+    const deskMode = (run.meta.extra as { compactPrompt?: CompactMode } | undefined)?.compactPrompt;
     let reviewed = looped.content;
     // [2026-12-26] Both passes keep the draft on any error, so a stop by the person has to be read from the signal itself.
     throwIfContentGenerationAborted(options.signal);
@@ -9774,6 +9816,7 @@ async function generateStructuredContentWithRun(
         today: `${now.getFullYear()}년 ${now.getMonth() + 1}월 ${now.getDate()}일`,
         keyword: getPrimaryKeywordFromSource(source) || '',
         searched: deskMode === 'homefeed' && source.homefeedSeo === true,
+        rivals: screenTitles(source.searchStudy),
         titleLocked: Boolean(resolveKeywordAsTitleValue(source) || normalizeManualTitleOverride((source as any).manualTitleOverride)),
         timeoutMs: deskTimeoutMs,
         resolveCall: async () => {

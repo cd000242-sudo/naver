@@ -1,5 +1,5 @@
 /**
- * One-page writing instruction for homefeed and shopping articles (2026-12-25, owner approved).
+ * One-page writing instruction (2026-12-25, owner approved: homefeed and shopping; 2026-12-27: every text mode).
  *
  * Order matters: everything before the "[원본 텍스트]" marker is the same for every article of a mode (cacheable system part,
  * promptSplitter), everything after it belongs to this article. What the person typed comes right after the marker and is
@@ -11,9 +11,13 @@ import { DAILY_EDITORIAL_MARKER, buildRequestChecklistBlock, userAuthoredPrompt 
 import { buildRequestedLengthReminder, parseRequestedBodyLength } from '../../contentRequestedLength.js';
 import { COMPACT_FACT_RULES, COMPACT_PUBLIC_INFO_RULE, COMPACT_SHOPPING_LAW_RULES, COMPACT_SPEC_ONLY_RULE } from './compactFactRules.js';
 import { stripMaterialRules } from './compactMaterial.js';
-import { buildCompactOutputContract, type CompactMode } from './compactOutput.js';
+import { COMPACT_BUSINESS_RULES } from './compactBusinessRules.js';
+import { COMPACT_CUSTOM_NOTE, COMPACT_INFO_RULES } from './compactInfoRules.js';
+import { buildCompactOutputContract, isInfoMode, type CompactMode } from './compactOutput.js';
 import { batchTitlesBlock, hookBlock, structureBlock } from './compactPersonChoices.js';
 import { compactPolicyContext } from './compactRecentPosts.js';
+import { buildHookBlock, buildStudyBlock, screenTitles } from '../searchStudy/studyBlock.js';
+import type { SearchStudy } from '../searchStudy/studyTypes.js';
 import { buildShapeBlock } from './compactShapes.js';
 import { COMPACT_ANGLE_RULES } from './compactAngleRules.js';
 import { buildTitleShapeBlock } from './compactTitleShape.js';
@@ -54,6 +58,10 @@ export interface CompactPromptInput {
   readonly extraInstruction?: string;
   /** What only this engine needs to be told (compactGptNote.ts). */
   readonly engineNote?: string;
+  /** What the result page and the gap study said (content/searchStudy). */
+  readonly study?: SearchStudy | null;
+  /** Business posts: the filled-in business form, rendered. */
+  readonly businessInfo?: string;
   readonly now?: Date;
 }
 
@@ -133,12 +141,17 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
   const now = input.now ?? new Date();
   const today = `${now.getFullYear()}년 ${now.getMonth() + 1}월 ${now.getDate()}일`;
   const shopping = input.mode === 'affiliate';
+  const homefeed = input.mode === 'homefeed';
+  const info = isInfoMode(input.mode);
+  // In the custom mode the person's own instruction decides the shape; dealt cards would argue with it.
+  const ownRules = input.mode === 'custom' && Boolean(userAuthoredPrompt(clean(input.customPrompt)));
   const policy = compactPolicyContext(input.policyPrompt);
   const memo = clean(input.memo).slice(0, MEMO_LIMIT);
-  const summaryTable = shopping && input.summaryTable !== false;
+  const summaryTable = !homefeed && input.summaryTable !== false;
   const seed = [clean(input.keyword), clean(input.originalTitle), today, policy.recent].join('|');
   const system = [
-    shopping ? COMPACT_SHOPPING_RULES : `${COMPACT_HOMEFEED_RULES}\n\n${COMPACT_ANGLE_RULES}`,
+    shopping ? COMPACT_SHOPPING_RULES : info ? COMPACT_INFO_RULES : `${COMPACT_HOMEFEED_RULES}\n\n${COMPACT_ANGLE_RULES}`,
+    input.mode === 'business' && COMPACT_BUSINESS_RULES,
     COMPACT_FACT_RULES,
     shopping && COMPACT_SHOPPING_LAW_RULES,
     buildCompactOutputContract(input.mode, summaryTable),
@@ -146,23 +159,27 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
   const user = [
     `오늘은 ${today}이다.`,
     compactToneLine(input.toneStyle),
+    ownRules && COMPACT_CUSTOM_NOTE,
     requestBlock(input),
     clean(input.confirmedTitle) && `[정해진 제목] "${clean(input.confirmedTitle)}"\n사용자가 정한 제목이다. selectedTitle 에 그대로 쓰고, 글 전체가 이 제목에 답한다. 후보 하나는 이 제목으로 둔다.`,
-    clean(input.keyword) && `[찾는 말] ${clean(input.keyword)}\n글은 이 이야기 하나만 다룬다. 자료에 섞여 있는 다른 사건, 다른 상품은 쓰지 않는다. 이 말로 찾아온 사람이 알아볼 이름은 제목에 남기고, 검색어를 그대로 베낀 제목은 쓰지 않는다.`,
+    clean(input.keyword) && `[찾는 말] ${clean(input.keyword)}\n글은 이 이야기 하나만 다룬다. 자료에 섞여 있는 다른 사건, 다른 상품은 쓰지 않는다. ${info ? '이 말로 찾아온 사람이 자기 이야기인 줄 알게 제목 앞쪽에 자연스럽게 넣고, 본문에서는 억지로 되풀이하지 않는다.' : '이 말로 찾아온 사람이 알아볼 이름은 제목에 남기고, 검색어를 그대로 베낀 제목은 쓰지 않는다.'}`,
     moreKeywordsLine(input),
     clean(input.category) && `[블로그 카테고리] ${clean(input.category)}`,
     clean(input.originalTitle) && !clean(input.confirmedTitle) && `[원래 제목] ${clean(input.originalTitle)}`,
     hookBlock(input.hookHint),
     memo && `[글쓴이 메모]\n${COMPACT_MEMO_RULE}\n${JSON.stringify(memo)}`,
+    clean(input.businessInfo),
+    info ? buildStudyBlock(input.study, today) : homefeed && buildHookBlock(input.study),
     clean(input.searchBrief),
     input.publicInfo && COMPACT_PUBLIC_INFO_RULE,
     shopping && input.specOnly && COMPACT_SPEC_ONLY_RULE,
     policy.recent,
     batchTitlesBlock(input.previousTitles, policy.recent),
     structureBlock(input.structureGuideBlock),
-    buildShapeBlock(input.mode, seed, summaryTable),
-    !shopping && !clean(input.confirmedTitle) && buildTitleShapeBlock(seed, String(input.rawText || ''), policy.recent, input.previousTitles),
-    !shopping && buildUsedAnglesBlock(input.rawText),
+    !ownRules && buildShapeBlock(input.mode, seed, summaryTable),
+    homefeed && !clean(input.confirmedTitle) && buildTitleShapeBlock(seed, String(input.rawText || ''), policy.recent, input.previousTitles),
+    // A searched-for post sees the result page in its study block; without one, the collected titles have to do.
+    (homefeed || (info && !input.study?.screen)) && buildUsedAnglesBlock(input.rawText, screenTitles(input.study)),
     policy.rest,
     `[자료 — 표시(✔ ⚠)와 번호(S01)는 읽을 때만 참고하고 글에 옮기지 않는다. ⚠ 는 한 곳만 말한 값이다]\n${compactMaterial(input)}\n[자료 끝]`,
     closingBlock(input),

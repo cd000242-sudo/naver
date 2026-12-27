@@ -27,10 +27,29 @@ export const COMPACT_GPT_HOMEFEED_NOTE = `[이번 글을 쓰는 순서 — JSON 
 - 짧게 간추리기. 소제목 네다섯 개, 소제목마다 사실이 대여섯 개. 한 문장은 스무 자에서 쉰 자.`;
 
 /**
- * Homefeed only. Shopping notes of the same kind were tried four times (three products, 2026-12-26): the article sounded a little less like a
+ * Posts people search for (2026-12-27): on the same material Claude wrote 4,900 characters with worked sums and exceptions, Codex 1,750 that
+ * stated each rule once and sent the reader to a phone number. Same cure as above: it lays the pieces out first, then has to use them.
+ */
+export const COMPACT_GPT_INFO_NOTE = `[이번 글을 쓰는 순서 — JSON 맨 앞에 열쇠 세 개를 더 두고 차례로 채운다]
+"facts": 자료에서 고른 사실 스물다섯 개(자료가 짧으면 있는 만큼). 값, 조건, 예외, 날짜, 누르는 자리, 전화번호, 하는 차례. 한 줄에 하나씩 자료의 말 그대로 짧게. 찾아온 사람이 할 일을 바꾸는 것만 고른다.
+"stuck": 이 일을 하다가 걸리는 사람 다섯. "전입신고를 늦게 한 사람"처럼 처지를 적고, 그 사람이 무엇을 하면 되는지 자료로 답한다. 답이 자료에 없는 처지는 고르지 않는다.
+"sums": 읽는 사람 처지로 해 본 셈 두세 개를 식까지. 다르게 했을 때의 값도 나란히 셈해서 얼마가 벌어지는지 적는다. 셈한 값에 따라 읽는 사람이 다르게 정하게 되는 것만 셈이다. 단위만 바꾸거나(두 시간은 백이십 분) 두 숫자를 빼 보기만 한 것은 셈이 아니다. 그런 셈이 없는 글이면 빈 배열로 둔다.
+셋 다 편집자가 읽고 고르는 원고다. facts 와 stuck 은 비워 두지 않는다. 그다음 본문을 쓴다.
+
+[본문은 재료를 다 쓴다]
+- facts 의 다섯에 넷 이상, stuck 의 다섯 사람, sums 가 모두 글 안에 들어간다. 규칙을 한 번 말하고 지나가지 않고, 그 규칙에 걸리는 사람을 데려와 값으로 보여 주고 어떻게 하면 되는지까지 간다.
+- 소제목 하나에 문장이 여덟에서 열다섯 개. 제일 긴 대목은 스무 문장쯤. 규칙만 적은 두세 문장짜리 대목은 다른 대목에 합친다.
+- "함께 살펴보세요", "확인해 보세요", "챙겨 두세요", "물어보는 편이 낫겠어요"로 떠넘기지 않는다. 자료에 답이 있으면 답을 말한다. 물어볼 곳은 글 전체에 한두 번만, 무엇을 말하면 되는지까지.
+- "~해야 해요", "~할 수 있어요"가 줄줄이 이어지면 안내문이 된다. 어떻게 돌아가는 일인지, 왜 거기서 갈리는지를 이야기하듯 잇고, 고르라면 어느 쪽인지 말한다.
+- 하는 차례가 있으면 1. 2. 3.으로 적고, 요약표 칸을 비우지 않는다.`;
+
+/**
+ * Not for shopping. Shopping notes of the same kind were tried four times (three products, 2026-12-26): the article sounded a little less like a
  * machine but came out a third shorter and made people want the thing less (buy 2.8 against 3.2, trust 2.8 against 4.2), so GPT
  * shopping articles stay on the long instruction.
  */
 export function gptEngineNote(mode: string, provider: unknown): string {
-  return mode === 'homefeed' && GPT_ENGINES.has(String(provider ?? '')) ? COMPACT_GPT_HOMEFEED_NOTE : '';
+  if (!GPT_ENGINES.has(String(provider ?? ''))) return '';
+  if (mode === 'homefeed') return COMPACT_GPT_HOMEFEED_NOTE;
+  return mode === 'affiliate' ? '' : COMPACT_GPT_INFO_NOTE;
 }

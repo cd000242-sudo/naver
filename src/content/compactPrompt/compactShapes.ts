@@ -7,9 +7,10 @@
  * fixed list. So the list itself is dealt differently for each article, and the writer keeps the choice: the shape that fits the
  * material, or its own when none does.
  */
-import type { CompactMode } from './compactOutput.js';
+import { INFO_DECK } from './compactInfoShapes.js';
+import { isInfoMode, type CompactMode } from './compactOutput.js';
 
-interface ShapeDeck {
+export interface ShapeDeck {
   readonly shapes: readonly string[]; readonly openings: readonly string[]; readonly endings: readonly string[];
   /** How the length is shared out, and how much of the writer shows. One card each: read side by side, eight posts had the same beat. */
   readonly flows: readonly string[]; readonly voices: readonly string[];
@@ -21,6 +22,8 @@ interface ShapeDeck {
   /** One person, one way of ending a sentence (deskHabits.ts has the counts). A different person for every article. */
   readonly tails: readonly string[];
   readonly picks?: readonly string[]; readonly prices?: readonly string[];
+  /** Searched-for posts only: what stands behind the searched words. Homefeed titles have their own cards (compactTitleShape.ts). */
+  readonly titles?: readonly string[];
 }
 
 const LINES: readonly string[] = [
@@ -52,7 +55,7 @@ const HOMEFEED: ShapeDeck = {
   ],
   voices: [
     '앞뒤가 안 맞는 데를 보면 그냥 못 지나간다', '좋아서 보는 사람이다. 한쪽 편이고 그걸 숨기지 않는다', '심드렁하다. 다들 놀라는 데서는 안 놀라고 엉뚱한 데서 꽂힌다',
-    '말이 많다. 옆길로 잠깐 샜다가 돌아온다', '나라면 어땠을까를 자꾸 떠올린다', '한 사람을 오래 본다. 그 사람 편에서 앞뒤를 헤아린다',
+    '말이 많다. 옆길로 잠깐 샜다가 돌아온다', '그 순간 옆에 있던 사람들 얼굴을 자꾸 떠올린다', '한 사람을 오래 본다. 그 사람 편에서 앞뒤를 헤아린다',
   ],
   laughs: [
     'ㅋㅋㅋ 를 쓴다. 한두 번이면 된다', 'ㅎㅎ 를 쓰는 사람이다. ㅋㅋ 는 안 쓴다', '제일 어이없는 한 군데서 ㅋㅋㅋㅋㅋㅋ 터지고, 다른 데서는 안 웃는다',
@@ -124,14 +127,15 @@ function deal(cards: readonly string[], seed: string): string[] {
 const numbered = (cards: readonly string[]): string => cards.map((card, index) => `${'①②③'[index]} ${card}`).join('\n');
 
 export function buildShapeBlock(mode: CompactMode, seed: string, priceInTable = false): string {
-  const deck = mode === 'affiliate' ? SHOPPING : HOMEFEED;
-  const calm = mode === 'affiliate' ? '' : ' 사고, 사건, 죽음 이야기면 이 짜임 대신 위의 차분한 순서를 따른다.';
-  const price = priceInTable ? PRICE_IN_TABLE : deck.prices && `값을 말하는 결: ${deal(deck.prices, `${seed}|c`)[0]}`;
+  const deck = mode === 'affiliate' ? SHOPPING : isInfoMode(mode) ? INFO_DECK : HOMEFEED;
+  // A business post closes on its contact lines and does not laugh at its own customers.
+  const business = mode === 'business';
+  const calm = mode !== 'homefeed' ? '' : ' 사고, 사건, 죽음 이야기면 이 짜임 대신 위의 차분한 순서를 따른다.';
+  const price = mode !== 'affiliate' ? '' : priceInTable ? PRICE_IN_TABLE : deck.prices && `값을 말하는 결: ${deal(deck.prices, `${seed}|c`)[0]}`;
   return `[이번 글의 짜임 — 재료에 제일 잘 맞는 것으로 하나씩 고른다]
 셋 다 안 맞으면 네가 짠다. 고른 이름은 글에 쓰지 않는다. 길이 나누기부터 아래는 적힌 대로 한다.${calm}
 ${numbered(deal(deck.shapes, `${seed}|s`))}
-여는 법: ${deal(deck.openings, `${seed}|o`).join(' / ')}
-맺는 법: ${deal(deck.endings, `${seed}|e`).join(' / ')}
+여는 법: ${deal(deck.openings, `${seed}|o`).join(' / ')}${business ? '' : `\n맺는 법: ${deal(deck.endings, `${seed}|e`).join(' / ')}`}
 길이 나누기: ${deal(deck.flows, `${seed}|f`)[0]}
-${mode === 'affiliate' ? '글쓴이가 보이는 만큼' : '글쓴이의 결(글에는 적지 않는다)'}: ${deal(deck.voices, `${seed}|v`)[0]}${deck.laughs ? `\n웃는 법: ${deal(deck.laughs, `${seed}|l`)[0]}` : ''}${deck.heads ? `\n소제목 결: ${deal(deck.heads, `${seed}|h`)[0]}` : ''}\n줄 모양: ${deal(deck.lines, `${seed}|n`)[0]}\n말끝: ${deal(deck.tails, `${seed}|t`)[0]}${deck.picks ? `\n골라 주는 말: ${deal(deck.picks, `${seed}|p`).join(' / ')}` : ''}${price ? `\n${price}` : ''}`;
+${mode === 'affiliate' ? '글쓴이가 보이는 만큼' : '글쓴이의 결(글에는 적지 않는다)'}: ${deal(deck.voices, `${seed}|v`)[0]}${deck.laughs && !business ? `\n웃는 법: ${deal(deck.laughs, `${seed}|l`)[0]}` : ''}${deck.heads ? `\n소제목 결: ${deal(deck.heads, `${seed}|h`)[0]}` : ''}\n줄 모양: ${deal(deck.lines, `${seed}|n`)[0]}\n말끝: ${deal(business ? deck.tails.filter((tail) => !tail.includes('반말')) : deck.tails, `${seed}|t`)[0]}${deck.picks ? `\n골라 주는 말: ${deal(deck.picks, `${seed}|p`).join(' / ')}` : ''}${deck.titles ? `\n제목 후보 셋(하나에 하나씩): ${deal(deck.titles, `${seed}|t2`).join(' / ')}` : ''}${price ? `\n${price}` : ''}`;
 }

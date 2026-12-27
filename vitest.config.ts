@@ -6,6 +6,8 @@ export default defineConfig({
     include: ['src/__tests__/**/*.test.ts'],
     environment: 'node',
     globals: false,
+    // Unit tests never open the result page or ask an engine about it.
+    env: { BLN_SEARCH_STUDY: '0' },
     // The runtime-closure and attestation suites traverse the complete
     // production source graph. They finish well below this limit in isolation
     // but can exceed 10s under the full parallel release gate on Windows.

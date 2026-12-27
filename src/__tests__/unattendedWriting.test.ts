@@ -7,10 +7,14 @@ import { writesLikeTheButton } from '../content/compactPrompt/unattendedWriting'
 const source = (contentMode: string) => ({ contentMode, rawText: '자료 문장이 이어집니다. '.repeat(30) });
 
 describe('writesLikeTheButton', () => {
-  it('is on for homefeed and shopping posts of the measured engines only', () => {
+  it('is on for every text mode of the engines it was measured on only', () => {
     expect(writesLikeTheButton(source('homefeed'), 'agent-claude', {}, {})).toBe(true);
     expect(writesLikeTheButton(source('affiliate'), 'claude', {}, {})).toBe(true);
-    expect(writesLikeTheButton(source('seo'), 'agent-claude', {}, {})).toBe(false);
+    for (const mode of ['seo', 'mate', 'business', 'custom']) {
+      expect(writesLikeTheButton(source(mode), 'agent-claude', {}, {})).toBe(true);
+      expect(writesLikeTheButton({ ...source(mode), rawText: '' }, 'agent-codex', {}, {})).toBe(true);
+      expect(writesLikeTheButton(source(mode), 'openai', {}, {})).toBe(false);
+    }
     expect(writesLikeTheButton(source('homefeed'), 'agent-gemini', {}, {})).toBe(true);
     expect(writesLikeTheButton(source('homefeed'), 'agent-codex', {}, {})).toBe(true);
     expect(writesLikeTheButton(source('homefeed'), 'openai', {}, {})).toBe(true);

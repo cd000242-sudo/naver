@@ -22,7 +22,7 @@ const HABITS: readonly Habit[] = [
   // Allowing an open question made "I am not sure" the new closing line: five times in the first two articles (2026-12-26).
   { name: '"잘 모르겠다"', pattern: /모르겠(?:습니다|어요|네요|다|음|고|는데)/u, kept: 1, advice: '나머지는 그 말을 빼고 앞줄에서 그냥 다음 이야기로 간다(말맛)' },
   // Thinking in front of the fact has its own shortcut: four "if it were me" lines in one article (2026-12-26).
-  { name: '"나라면", "나였으면"', pattern: /(?<![가-힣])(?:나|저)(?:라면|였으면|였다면|\s같으면)(?=[\s,])/u, kept: 2, advice: '나머지는 그 말을 떼고 느낀 것을 바로 말한다(말맛)' },
+  { name: '"나라면", "나 같으면", "나라도"', pattern: /(?<![가-힣])(?:나|저)(?:라면|라도|였으면|였다면|\s같으면)(?=[\s,])/u, kept: 1, advice: '나머지는 그 말을 떼고 느낀 것을 바로 말한다(말맛)' },
   { name: '"~하면 됩니다"', pattern: /면\s*(?:됩니다|돼요|되죠|되고요)/u, kept: 2, advice: '설명서 말투다. 나머지는 그냥 그렇게 한다고 말한다(말맛)' },
   // Shopping: a flaw, then straight back to the sale, 2.6 times an article; real product posts and 212 homefeed posts have none.
   { name: '"저라면", "골라 드리면", "권해요", "그래도 저는"', pattern: /골라\s*드(?:리면|려요|릴게요)|저라면|권(?:해요|합니다)|그래도\s*저는|이쪽(?:이에요|입니다)/u, kept: 2, advice: '흠은 흠으로 두고, 나머지는 물건 이야기로 바로 말한다(말맛)' },

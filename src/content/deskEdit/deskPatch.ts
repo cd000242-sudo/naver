@@ -56,6 +56,8 @@ const HOMEWORK = /확인(?:하|해|해\s*보)세요|(?:확인해|비교해|살�
 /** What keeps a buyer from getting hurt or ruining the thing. The desk once softened it to "nothing to worry about". */
 const CAUTION = /뜨거|뜨겁|화상|장갑|맨손|식혔|식히|식혀|식힌|손세탁|다칠|다치|위험/g;
 /** The ad notice, the sponsorship line and every address belong to the app and the law, not to the desk. */
+/** A phone number: in a business post the lines a customer calls by never go. */
+const PHONE = /\b0\d{1,2}[-.)\s]{1,2}\d{3,4}[-.\s]\d{4}\b|\b1[568]\d{2}[-.]\d{4}\b/gu;
 const PROTECTED = /https?:\/\/|파트너스\s*활동|(?:수수료|원고료|대가|제품|협찬|소정의)[^\n]{0,14}(?:제공|지급|받)|유료\s*광고|광고(?:입니다|를?\s*포함|\s*표시)|협찬/;
 const countOf = (text: string, re: RegExp): number => (text.match(re) ?? []).length;
 const LAUGHS = /[ㅋㅎㅠㅜ]{2,}/;
@@ -101,6 +103,7 @@ export function rejectReason(edit: DeskEdit, ctx: DeskGuardContext): string {
   if (squash(find).length < 4) return '찾을 줄이 짧음';
   if (replace === find) return '바뀐 것 없음';
   if (PROTECTED.test(find)) return '광고 고지나 주소 줄';
+  if (ctx.mode === 'business' && (find.match(PHONE) ?? []).some((phone) => !replace.includes(phone) && ctx.material.includes(squash(phone)))) return '연락처 줄을 뺌';
   if (ctx.mode === 'affiliate' && countOf(replace, CAUTION) < countOf(find, CAUTION)) return '조심할 말을 뺌';
   // Taking lines out is for wrong facts, a repeated ending and lines the app or the article itself proves are filler.
   //   As "taste" it only ever removed the writer's own reactions.

@@ -21,7 +21,19 @@ describe('resolveCompactMode', () => {
     expect(pick({})).toBe('homefeed');
     expect(pick({ mode: 'affiliate' })).toBe('affiliate');
     expect(pick({ mode: 'affiliate', source: { ...source, articleType: 'shopping_expert_review' } })).toBeNull();
-    expect(pick({ mode: 'seo' })).toBeNull();
+  });
+
+  // [2026-12-27 owner] "Every mode the same way": posts people search for, business posts and the custom mode as well.
+  it('is used for every text mode, but not for photo posts', () => {
+    for (const mode of ['seo', 'mate', 'business', 'custom']) {
+      expect(pick({ mode })).toBe(mode);
+      expect(pick({ mode, env: {} })).toBe(mode);
+      expect(pick({ mode, env: {}, provider: 'agent-codex' })).toBe(mode);
+      for (const notRun of ['gemini', 'openai', 'agent-gemini']) expect(pick({ mode, env: {}, provider: notRun })).toBeNull();
+      expect(pick({ mode, env: {}, config: { compactPromptMode: false } })).toBeNull();
+    }
+    expect(pick({ mode: 'image-narrative' })).toBeNull();
+    expect(pick({ mode: 'traffic-hunter' })).toBeNull();
   });
 
   // [2026-12-25] The owner was promised that nothing switches before it was compared side by side. GPT: homefeed only (2026-12-26).
@@ -46,6 +58,12 @@ describe('resolveCompactMode', () => {
   });
 
   // [2026-12-27] main.ts attaches the brief to every article made from an address, so the owner's posts never got the new way.
+  it('is asked before the search with thin material as well: that is what the search is for', () => {
+    const args = { harmony: { mode: 'seo' }, provider: 'agent-claude', mode: 'seo', source: { rawText: '짧다' }, config: null, env: {} } as const;
+    expect(resolveCompactMode(args)).toBeNull();
+    expect(resolveCompactMode({ ...args, beforeStudy: true })).toBe('seo');
+  });
+
   it('is used for an article made from an address too (the source analysis is attached to all of them)', () => {
     const fromUrl = { ...source, paraphraseUpgradeBrief: '원본 노출 분석 ...' };
     expect(pick({ env: {}, source: fromUrl })).toBe('homefeed');

@@ -34,8 +34,9 @@ describe('한 글에 박힌 말버릇 세기', () => {
     expect(findHabitHints(lines.join('\n'))[0]).toContain('5번 나온다');
   });
 
-  it('"나라면"을 되풀이하면 짚고, "하나라면"과 남의 말은 세지 않는다', () => {
-    expect(findHabitHints('나라면 갔다\n나였으면 숨었다\n하나라면 산다\n"나라면 안 가"라고 했다')).toEqual([]);
+  it('"나라면"은 한 번까지 두고 두 번부터 짚으며, "하나라면"과 남의 말은 세지 않는다', () => {
+    expect(findHabitHints('나라면 갔다\n하나라면 산다\n"나라면 안 가"라고 했다')).toEqual([]);
+    expect(findHabitHints('나라면 갔다\n나였으면 숨었다').join('')).toContain('2번 나온다');
     expect(findHabitHints('나라면 갔다\n나 같으면 숨었다\n저라면 안 간다').join('')).toContain('3번 나온다');
   });
 

@@ -16,5 +16,6 @@ export function writesLikeTheButton(
 ): boolean {
   const mode = String(source.contentMode || '');
   const harmony = resolveAgentHarmonyRequest({ flag: resolveAgentHarmonyFlag(config, env), provider, isV3Prompt: false, mode, compact: true });
-  return resolveCompactMode({ harmony, provider, mode, source, config, env }) !== null;
+  // Thin material is searched for first (searchStudy), as with the button.
+  return resolveCompactMode({ harmony, provider, mode, source, config, env, beforeStudy: true }) !== null;
 }

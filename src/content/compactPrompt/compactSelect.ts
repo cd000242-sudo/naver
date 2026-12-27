@@ -1,9 +1,9 @@
 /**
  * When the one-page instruction is used, and how the generator's source becomes its input (2026-12-25).
  *
- * Used for homefeed posts written by Claude Code, the Claude API, the Gemini subscription, Codex or the OpenAI API, and for shopping
- * reviews by the first three, as a harmony session, because the packet they return is what keeps the outer rewriting passes from
- * undoing the voice. Everything else (the Gemini / Perplexity APIs, other modes, expert shopping analysis) keeps the long instruction.
+ * Used in every text mode as a harmony session, because the packet the writer returns is what keeps the outer rewriting passes from
+ * undoing the voice. Which engine writes which mode this way is MEASURED_PROVIDERS; the Gemini / Perplexity APIs and the expert
+ * shopping analysis keep the long instruction.
  * [2026-12-27] An article made from an address uses it too: main.ts attaches a source analysis (paraphraseUpgradeBrief) to every one of
  * them, and turning the new way off for that brief had kept the owner's own posts on the long instruction. The analysis still picks the
  * main keyword; its "keep the original's outline" order is not passed on, the angle rules do that job (compactAngleRules.ts).
@@ -19,6 +19,9 @@ import { gptEngineNote } from './compactGptNote.js';
 import { hookBlock } from './compactPersonChoices.js';
 import { buildCompactPrompt, compactMaterial } from './buildCompactPrompt.js';
 import type { CompactMode } from './compactOutput.js';
+import { buildBusinessInfoBlock, type BusinessInfoPromptInput } from '../businessInfoPromptBlock.js';
+import { businessFacts } from './compactBusinessFacts.js';
+import type { SearchStudy } from '../searchStudy/studyTypes.js';
 
 /** The part of ContentSource this module reads. Loose on purpose: contentGenerator.ts owns the real type. */
 export interface CompactSource {
@@ -40,20 +43,29 @@ export interface CompactSource {
   readonly hookHint?: string;
   readonly structureGuideBlock?: string;
   readonly previousTitles?: readonly string[];
+  readonly businessInfo?: BusinessInfoPromptInput | null;
+  /** Read before writing (content/searchStudy/studySource.ts). */
+  readonly searchStudy?: SearchStudy | null;
 }
 
 const MIN_MATERIAL_CHARS = 200;
+const OTHER_MODES: ReadonlySet<string> = new Set(['homefeed', 'seo', 'mate', 'business', 'custom']);
 
-export const COMPACT_DEFAULTS: Readonly<Record<CompactMode, boolean>> = { homefeed: true, affiliate: true };
+export const COMPACT_DEFAULTS: Readonly<Record<CompactMode, boolean>> = { homefeed: true, affiliate: true, seo: true, mate: true, business: true, custom: true };
 
 /**
  * Engines whose articles were judged side by side with names hidden: Claude on 13 topics (2026-12-25), the Gemini subscription on three
  * (2026-12-26, its quota ended there), Codex and the OpenAI API on four homefeed topics each (2026-12-26): the new way was the less
  * machine-like one in every pair, with both judges. Both still read more like a machine than Claude does (86 against 73 of 100).
+ *
+ * Posts people search for, read blind in both orders on 2026-12-27: Claude on six topics (12 of 12 for the new way, usefulness 9.1 against
+ * 7.3), Codex on four (8 of 8 with its own note, compactGptNote.ts). The OpenAI API and the Gemini subscription were not run on them.
  */
+const SEARCHED_FOR: ReadonlySet<string> = new Set(['agent-claude', 'claude', 'agent-codex']);
 const MEASURED_PROVIDERS: Readonly<Record<CompactMode, ReadonlySet<string>>> = {
   homefeed: new Set(['agent-claude', 'claude', 'agent-gemini', 'openai', 'agent-codex']),
   affiliate: new Set(['agent-claude', 'claude', 'agent-gemini']),
+  seo: SEARCHED_FOR, mate: SEARCHED_FOR, business: SEARCHED_FOR, custom: SEARCHED_FOR,
 };
 
 export function compactPromptEnabled(mode: CompactMode, provider: string, config: { readonly compactPromptMode?: unknown } | null | undefined, env: NodeJS.ProcessEnv = process.env): boolean {
@@ -70,13 +82,16 @@ export function resolveCompactMode(args: {
   readonly source: CompactSource;
   readonly config?: { readonly compactPromptMode?: unknown } | null;
   readonly env?: NodeJS.ProcessEnv;
+  /** Asked before the study (searchStudy/studySource.ts) looks for more: thin material is then a reason to search, not to give up. */
+  readonly beforeStudy?: boolean;
 }): CompactMode | null {
   const { mode, source } = args;
-  const target: CompactMode | null = mode === 'homefeed' ? 'homefeed'
-    : mode === 'affiliate' && (source.articleType || 'shopping_review') === 'shopping_review' ? 'affiliate' : null;
+  const target: CompactMode | null = mode === 'affiliate'
+    ? ((source.articleType || 'shopping_review') === 'shopping_review' ? 'affiliate' : null)
+    : OTHER_MODES.has(mode) ? mode as CompactMode : null;
   if (!target || !args.harmony || !compactPromptEnabled(target, args.provider, args.config, args.env)) return null;
   // Without material there is nothing to choose facts from; the long instruction has its own guard for that case.
-  if (String(source.rawText || '').trim().length < MIN_MATERIAL_CHARS) return null;
+  if (!args.beforeStudy && String(source.rawText || '').trim().length < MIN_MATERIAL_CHARS) return null;
   return target;
 }
 
@@ -86,7 +101,7 @@ const productOf = (source: CompactSource, mode: CompactMode, price?: string) => 
 /** What the desk edit checks the finished article against: the same material, the writer's memo and the person's own request. */
 export function deskContextFromSource(source: CompactSource, mode: CompactMode, price?: string): { readonly material: string; readonly memo: string; readonly request: string } {
   return {
-    material: compactMaterial({ rawText: String(source.rawText || ''), product: productOf(source, mode, price) }),
+    material: [mode === 'business' ? businessFacts(source.businessInfo) : '', compactMaterial({ rawText: String(source.rawText || ''), product: productOf(source, mode, price) })].filter(Boolean).join('\n\n'),
     memo: String(source.personalExperience ?? '').trim().slice(0, 4000),
     request: [userAuthoredPrompt(String(source.customPrompt ?? '').trim()).slice(0, 2000), hookBlock(source.hookHint)].filter(Boolean).join('\n\n'),
   };
@@ -121,5 +136,7 @@ export function buildCompactPromptFromSource(source: CompactSource, mode: Compac
     publicInfo: shouldRequireFactTable({ ...source } as never),
     extraInstruction: extra.retryInstruction,
     engineNote: gptEngineNote(mode, extra.provider),
+    study: source.searchStudy,
+    businessInfo: mode === 'business' ? buildBusinessInfoBlock(source.businessInfo ?? undefined, { title: source.title, primaryKeyword: extra.keyword }) : '',
   });
 }

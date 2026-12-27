@@ -38,10 +38,22 @@ function readAngleNotes(answer: unknown): AngleNote[] {
     .slice(0, 8);
 }
 
+/** The same for posts people search for: which gap is filled where (compactInfoRules.GAP_FIELD). */
+function readGapNotes(answer: unknown): string[] {
+  const list = (answer as { readonly gaps?: unknown } | null | undefined)?.gaps;
+  const text = (value: unknown, max: number): string => (typeof value === 'string' ? value.replace(/\s+/g, ' ').trim().slice(0, max) : '');
+  return (Array.isArray(list) ? list : [])
+    .map((entry) => ({ question: text(entry?.question, 80), answer: text(entry?.answer, 100) }))
+    .filter((note) => note.question && note.answer)
+    .slice(0, 5)
+    .map((note) => `${note.question} → ${note.answer}`);
+}
+
 /** Notes are not part of the article: they go to the log and leave the object the publisher reads. */
 export function takeAngleNotes<T>(article: T): { readonly article: T; readonly notes: readonly string[] } {
-  const notes = readAngleNotes(article).map((note) => `${note.from} — ${note.fact}${note.used ? ` (${note.used})` : ''}`);
-  if (!article || typeof article !== 'object' || !('angles' in article)) return { article, notes };
-  const { angles: _notes, ...rest } = article as T & { readonly angles?: unknown };
+  const angles = readAngleNotes(article).map((note) => `${note.from} — ${note.fact}${note.used ? ` (${note.used})` : ''}`);
+  const notes = [...angles, ...readGapNotes(article)];
+  if (!article || typeof article !== 'object' || !('angles' in article || 'gaps' in article)) return { article, notes };
+  const { angles: _angles, gaps: _gaps, ...rest } = article as T & { readonly angles?: unknown; readonly gaps?: unknown };
   return { article: rest as T, notes };
 }

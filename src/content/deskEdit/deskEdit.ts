@@ -35,6 +35,8 @@ export interface DeskEditInput {
   /** What the article is found by. With `searched` (the person ticked search exposure) a new title may not lose its subject. */
   readonly keyword?: string;
   readonly searched?: boolean;
+  /** Titles standing on the result page (homefeed). */
+  readonly rivals?: readonly string[];
   /** The title is the person's own choice and stays. */
   readonly titleLocked: boolean;
   readonly resolveCall: () => Promise<((prompt: string) => Promise<string>) | null>;
@@ -103,7 +105,7 @@ export async function runDeskEdit(input: DeskEditInput): Promise<DeskEditResult>
     if (!call) return keep('skipped', '고른 엔진으로 부를 수 없음');
 
     const article = renderVisibleArticle({ ...model, sections: model.sections.filter((s) => s.kind !== 'cta'), hashtags: [] });
-    const prompt = buildDeskPrompt({ mode: input.mode, article, material, today: input.today, titleLocked: input.titleLocked, memo, request, keyword: input.keyword, searched: input.searched });
+    const prompt = buildDeskPrompt({ mode: input.mode, article, material, today: input.today, titleLocked: input.titleLocked, memo, request, keyword: input.keyword, searched: input.searched, rivals: input.rivals });
     log('다 쓴 글을 자료와 맞춰 보는 중');
     const startedAt = Date.now();
     const reply = await withTimeout(Promise.resolve().then(() => call(prompt)), input.timeoutMs ?? DESK_EDIT_TIMEOUT_MS);

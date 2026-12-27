@@ -16,7 +16,7 @@ const ENDING_LIMITS: ReadonlyArray<readonly [name: string, ending: RegExp, limit
 ];
 /** "They say …": what someone else told, read out. A shopping article sells with it once or twice, not more. */
 export const RELAY_LINE = /(?:대요|래요|답니다|다네요|다고\s*(?:해요|하네요|합니다|하더라고요)|(?:다|라)는\s*(?:분|말|평|후기)[^\n]*|분(?:이|도)\s*(?:있|계)[^\n]*)$/;
-const RELAY_LIMIT: Readonly<Record<DeskMode, number>> = { affiliate: 2, homefeed: 4 };
+const RELAY_LIMIT: Readonly<Record<DeskMode, number>> = { affiliate: 2, homefeed: 4, seo: 2, mate: 2, business: 1, custom: 3 };
 /**
  * Lines one article can carry and a blog cannot: written side by side, six of eight homefeed posts announced their opinion with the
  * same line, five named "a blog" as the source, and all five shopping posts closed on "just right for you" (blind judges, 2026-12-26).
@@ -30,6 +30,7 @@ const TICS: ReadonlyArray<readonly [pattern: RegExp, advice: string, mode?: Desk
 const ONE_PERSON: Readonly<Record<DeskMode, string>> = {
   affiliate: '한 사람만 말한 것은 빼지 말고 물건을 주어로 낮춰 말한다("약해 보일 수 있어요")',
   homefeed: '한 사람만 말했거나 걸리는 점을 알리는 줄은 둔다',
+  ...Object.fromEntries((['seo', 'mate', 'business', 'custom'] as const).map((mode) => [mode, '한 사람만 말한 값이면 어림한 값이라고 밝힌다'])) as Record<'seo' | 'mate' | 'business' | 'custom', string>,
 };
 const NAME_LIMIT = 5;
 const MAX_LISTED = 6;

@@ -8,6 +8,7 @@
 import { stripMaterialRules } from './compactMaterial.js';
 
 const MAX_TITLES = 16;
+const MAX_TITLES_WITH_SCREEN = 22;
 const MAX_TITLE_CHARS = 60;
 const MIN_TITLE_CHARS = 8;
 /** One title is not a pattern. */
@@ -44,10 +45,14 @@ export function collectedTitles(rawText: unknown): string[] {
     .slice(0, MAX_TITLES);
 }
 
-export function buildUsedAnglesBlock(rawText: unknown): string {
-  const titles = collectedTitles(rawText);
+/** `onScreen`: what really stands on the result page right now (content/searchStudy); it goes first, the collected ones fill up. */
+export function buildUsedAnglesBlock(rawText: unknown, onScreen: readonly string[] = []): string {
+  const titles = [...onScreen.map((title) => title.replace(OUTLET_TAIL, '').replace(/\s+/g, ' ').trim().slice(0, MAX_TITLE_CHARS)), ...collectedTitles(rawText)]
+    .filter((title) => letters(title).length >= MIN_TITLE_CHARS)
+    .reduce<string[]>((kept, title) => (kept.some((other) => sameHeadline(other, title)) ? kept : [...kept, title]), [])
+    .slice(0, onScreen.length > 0 ? MAX_TITLES_WITH_SCREEN : MAX_TITLES);
   if (titles.length < MIN_TITLES) return '';
   return `[남들이 이미 쓴 제목 — 여기 나온 이야기는 읽는 사람이 벌써 봤다]
 ${titles.map((title) => `- ${title}`).join('\n')}
-이 가운데 어느 것과도 겹치지 않는 자리를 잡는다. 이 제목들의 낱말과 꼴도 따라 하지 않는다. 다른 이야기의 제목이 섞여 있으면 넘긴다.`;
+이 가운데 어느 것과도 겹치지 않는 자리를 잡는다. 이 제목들의 낱말과 꼴도 따라 하지 않는다. 누구의 무슨 일인지 알려 주는 이름과 제일 큰 사실 하나는 같아도 되고, 그걸 보여 주는 말이나 장면이 달라야 한다. 다른 이야기의 제목이 섞여 있으면 넘긴다.`;
 }

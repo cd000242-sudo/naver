@@ -4,7 +4,7 @@ import type { StructuredContent } from '../contentGenerator';
 import { createGuardContext, rejectReason, type DeskEdit } from '../content/deskEdit/deskPatch';
 import { buildDeskPrompt } from '../content/deskEdit/deskPrompt';
 import { runDeskEdit } from '../content/deskEdit/deskEdit';
-import { describeDeskTitles, otherDeskTitles, parseDeskTitles, pickDeskTitle } from '../content/deskEdit/deskTitles';
+import { describeDeskTitles, otherDeskTitles, parseDeskTitles, pickDeskTitle, rivalTitlesRule } from '../content/deskEdit/deskTitles';
 
 const NOW_TITLE = '허경환 자필 편지로 전한 결혼 소식';
 const MATERIAL = `허경환은 12월 21일 인스타그램에 자필 편지로 결혼 소식을 알렸다. "늦은 만큼 더욱 성숙하고 예쁘게 잘 살겠다"고 했다. 조회수 800만 회를 넘었다. ${'자료 문장이 이어진다. '.repeat(30)}`;
@@ -23,6 +23,7 @@ const holds = (edit: DeskEdit): boolean => !rejectReason(edit, ctx);
 describe('다 쓴 글을 보고 다시 지은 제목', () => {
   it('번호 줄과 고른 순서를 읽는다', () => {
     expect(parseDeskTitles(answer(['가', '나'], '2, 0, 1'))).toEqual({ titles: ['가', '나'], order: [2, 0, 1], proof: '늦은 만큼 더욱 성숙하고 예쁘게 잘 살겠다' });
+    expect(parseDeskTitles(answer(['가', '나'], '2, 0, 1').replace('[새 제목]\n', '[새 제목]\n- 내 처지: 45세에 첫 아이\n- 큰일: 3. 결혼 발표\n'))?.titles).toEqual(['가', '나']);
     expect(parseDeskTitles('고칠 곳 없음')).toBeNull();
     expect(parseDeskTitles('[새 제목]\n1. 제목만 있고 순서가 없다')).toBeNull();
   });
@@ -75,6 +76,15 @@ describe('다 쓴 글을 보고 다시 지은 제목', () => {
     expect(prompt(true)).toContain('빠지면 앱이 버린다');
     expect(prompt(false)).toContain('이 글은 "허경환 결혼" 이야기다');
     expect(prompt(false)).not.toContain('빠지면 앱이 버린다');
+  });
+
+  it('지금 떠 있는 제목이 셋 이상이면 그 사이에서 고르게 하고, 적으면 말하지 않는다', () => {
+    const rivals = ['허경환 결혼 발표', '허경환 예비신부 누구', '허경환 자필 편지 전문'];
+    expect(rivalTitlesRule(rivals.slice(0, 2))).toBe('');
+    expect(rivalTitlesRule(rivals)).toContain('- 허경환 예비신부 누구');
+    const prompt = (extra: { rivals?: string[] }): string => buildDeskPrompt({ mode: 'homefeed', article: BODY, material: MATERIAL, today: '2026년 12월 26일', ...extra });
+    expect(prompt({ rivals })).toContain('지금 이 소식으로 떠 있는 제목들이다');
+    expect(prompt({})).not.toContain('지금 이 소식으로 떠 있는 제목들이다');
   });
 
   const run = (titleLocked: boolean) => runDeskEdit({ ...INPUT, titleLocked, resolveCall: async () => async () => answer([GOOD], '1, 0') });

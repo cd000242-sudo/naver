@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildCompactPrompt } from '../content/compactPrompt/buildCompactPrompt';
-import { COMPACT_GPT_HOMEFEED_NOTE, gptEngineNote } from '../content/compactPrompt/compactGptNote';
+import { COMPACT_GPT_HOMEFEED_NOTE, COMPACT_GPT_INFO_NOTE, gptEngineNote } from '../content/compactPrompt/compactGptNote';
 import { buildShapeBlock } from '../content/compactPrompt/compactShapes';
 import { COMPACT_HOMEFEED_RULES, COMPACT_SHOPPING_RULES } from '../content/compactPrompt/compactVoiceRules';
 import { findHabitHints } from '../content/deskEdit/deskHabits';
@@ -76,6 +76,7 @@ describe('GPT 는 생각부터 적고 쓴다 (홈판만)', () => {
     for (const engine of ['openai', 'agent-codex']) {
       expect(gptEngineNote('homefeed', engine)).toBe(COMPACT_GPT_HOMEFEED_NOTE);
       expect(gptEngineNote('affiliate', engine)).toBe('');
+      for (const mode of ['seo', 'mate', 'business', 'custom']) expect(gptEngineNote(mode, engine)).toBe(COMPACT_GPT_INFO_NOTE);
     }
     for (const engine of ['agent-claude', 'claude', 'agent-gemini', undefined]) expect(gptEngineNote('homefeed', engine)).toBe('');
   });

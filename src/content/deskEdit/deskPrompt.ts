@@ -8,10 +8,12 @@
  */
 import { COMPACT_FACT_RULES, COMPACT_SHOPPING_LAW_RULES } from '../compactPrompt/compactFactRules.js';
 import { COMPACT_MEMO_RULE } from '../compactPrompt/compactVoiceRules.js';
+import { isInfoMode, type CompactMode } from '../compactPrompt/compactOutput.js';
 import { findDeskHints } from './deskHints.js';
-import { DESK_TITLE_OUTPUT, DESK_TITLE_RULES, titleSubjectRule } from './deskTitles.js';
+import { BUSINESS_FINDINGS, INFO_FINDINGS, INFO_VOICE } from './deskInfoVoice.js';
+import { DESK_TITLE_OUTPUT, DESK_TITLE_RULES, rivalTitlesRule, titleSubjectRule } from './deskTitles.js';
 
-export type DeskMode = 'homefeed' | 'affiliate';
+export type DeskMode = CompactMode;
 
 /** More than this and the desk is rewriting the article instead of editing it. */
 export const MAX_DESK_EDITS = 24;
@@ -69,13 +71,18 @@ export function buildDeskPrompt(input: {
   readonly keyword?: string;
   /** The person wants the article found by search too: a title without the subject of the keyword is thrown away. */
   readonly searched?: boolean;
+  /** Titles on the result page right now (content/searchStudy); the new title is chosen among them. */
+  readonly rivals?: readonly string[];
   /** The writer's own experience and the person's own request: the desk must not edit either of them away. */
   readonly memo?: string;
   readonly request?: string;
 }): string {
   const shopping = input.mode === 'affiliate';
   const hints = findDeskHints(input.article, input.mode);
-  const retitle = !shopping && !input.titleLocked;
+  const info = isInfoMode(input.mode);
+  const retitle = input.mode === 'homefeed' && !input.titleLocked;
+  const voice = shopping ? SHOPPING_VOICE : info ? INFO_VOICE : HOMEFEED_VOICE;
+  const findings = shopping ? SHOPPING_FINDINGS : input.mode === 'business' ? BUSINESS_FINDINGS : info ? INFO_FINDINGS : HOMEFEED_FINDINGS;
   return `너는 네이버 블로그 글을 내보내기 전에 마지막으로 보는 편집장이다. 아래 글을 자료 옆에 놓고 읽고, 흠이 있는 줄만 고친다. 글쓴이의 말투와 줄 모양은 그대로 살린다. 좋은 줄은 한 글자도 건드리지 않는다. 오늘은 ${input.today}이다.
 
 [차례로 본다]
@@ -88,8 +95,8 @@ export function buildDeskPrompt(input: {
 - 다른 때, 다른 사람, 다른 제품의 이야기가 붙어서 하나처럼 읽히면 떼어 놓는다. 검토 중인 일이 정해진 일처럼 적혀 있으면 자료대로 낮춘다.
 2. 알맹이. 앞에서 한 이야기를 낱말만 바꿔 다시 하는 줄, 없어도 되는 뻔한 설명 줄을 찾아 자료에 있는데 글에 안 나온 센 사실로 바꿔 넣는다. 바꿔 넣을 사실이 없으면 되풀이하는 줄은 뺀다(군더더기). 먼저 찾아 적은 것 가운데 글에 없는 것부터 넣되, 글의 이야기와 이어지지 않는 사실은 넣지 않는다. 글쓴이의 생각이 든 줄("이건 좀 의외다", "~였나 싶다")을 지우고 그 자리에 사실을 넣지 않는다. 그 줄은 두고 바로 앞에 붙인다.
 3. 말맛. 소리 내어 읽으면 걸리는 줄, 한 번에 뜻이 안 들어오는 줄, 번역투와 보도자료 말투를 글쓴이가 말하듯 고친다. 멀쩡한 줄을 취향대로 다듬지 않는다.
-${shopping ? SHOPPING_VOICE : HOMEFEED_VOICE}
-4. 처음과 끝. 첫 덩어리가 밋밋하면 글 안의 제일 센 장면으로 바꾼다. 마지막 덩어리가 앞말을 되풀이하거나, 첫머리나 앞 대목에 나온 것을 다시 불러 딱 맞추면 그 앞에서 끝낸다. 말이 꼬이면 짧게 고친다. 싱거운 끝은 그대로 둔다. 여운을 만들려고 줄을 보태지 않는다.
+${voice}
+4. 처음과 끝. ${info ? '첫 덩어리에 찾아온 물음의 답이 조건과 값까지 없으면 넣는다.' : '첫 덩어리가 밋밋하면 글 안의 제일 센 장면으로 바꾼다.'} 마지막 덩어리가 앞말을 되풀이하거나, 첫머리나 앞 대목에 나온 것을 다시 불러 딱 맞추면 그 앞에서 끝낸다. 말이 꼬이면 짧게 고친다. 싱거운 끝은 그대로 둔다. 여운을 만들려고 줄을 보태지 않는다.
 5. 소제목. 바로 아래 첫 줄이 소제목의 말을 그대로 되풀이하면 첫 줄을 고친다. 아래 내용과 어긋나거나 어느 글에나 붙일 수 있는 소제목만 고친다.${input.titleLocked ? ' 제목은 고치지 않는다.' : ' 제목은 사실이 틀렸거나, 글이 지키지 못할 말을 하거나, 쉰 자를 넘거나, 앱이 기계가 쓴 꼴이라고 짚었을 때만 고친다.'}${hints.length ? `
 
 [앱이 세어 본 것 — 하나도 빠뜨리지 않고 고친다. 뜻과 사실은 그대로 둔다. 빼라고 한 줄은 군더더기로 뺀다]
@@ -99,15 +106,16 @@ ${COMPACT_FACT_RULES}
 ${shopping ? `\n${COMPACT_SHOPPING_LAW_RULES}\n` : ''}
 [고치는 법]
 - 고칠 곳만 많아야 ${MAX_DESK_EDITS}곳. 글 전체를 다시 쓰지 않는다. 고칠 데가 없으면 "고칠 곳 없음"이라고만 쓴다.
-- 고친 줄은 원래 글의 줄 길이에 맞춘다. 줄 끝 마침표는 찍지 않는다.
+- 고친 줄은 원래 글의 줄 길이에 맞춘다. ${info ? '문장 끝 마침표는 원래 글을 따른다.' : '줄 끝 마침표는 찍지 않는다.'}
 - 줄을 그냥 빼는 것은 사실이 틀렸을 때와 군더더기일 때뿐이다. 군더더기는 앱이 짚은 줄이거나, 앞에서 한 말을 되풀이하는 줄이다. 되풀이하는 줄이면 근거 자리에 앞에서 그 말을 한 줄을 글에서 그대로 옮긴다.
 - 사실을 고치거나 새로 넣으면 자료에서 그대로 옮긴 구절을 근거로 붙인다. 근거가 자료에 없으면 앱이 그 고침을 버린다.
 - 숫자 하나 때문에 줄을 통째로 빼지 않는다. 고칠 수 있으면 고친다.
-- 고친 줄이 원래 줄의 두 배보다 훨씬 길면 앱이 버린다. 넣을 사실이 여럿이면 자리를 나눠 짧게 넣는다.${shopping ? `
+- 고친 줄이 원래 줄의 두 배보다 훨씬 길면 앱이 버린다. 넣을 사실이 여럿이면 자리를 나눠 짧게 넣는다.
+- 날짜가 다른 일을 끼우면 바로 앞뒤 줄의 "한 달 전", "그날", "이때", "그다음"이 가리키는 일이 바뀐다. 끼운 뒤 앞뒤를 이어 읽어 보고, 어긋나면 그 말도 날짜로 고치거나 다른 자리에 넣는다.${shopping ? `
 - "~다는 분", "~대요", "후기"처럼 남의 말을 옮기는 줄이 글 전체에 ${MAX_RELAYS}개를 넘으면 앱이 그 고침을 버린다. 새 사실은 바로 말하는 줄로 쓰고("호스는 따로 사야 할 수 있어요"), 한 사람 말이라 옮겨야 하면 덜 중요한 옮기는 줄과 바꿔 넣는다.` : ''}
 ${retitle ? `
 
-${DESK_TITLE_RULES}${titleSubjectRule(input.keyword, input.searched)}
+${DESK_TITLE_RULES}${titleSubjectRule(input.keyword, input.searched)}${rivalTitlesRule(input.rivals)}
 ` : ''}${input.request ? `
 [사용자가 글쓴이에게 한 부탁 — 여기에 맞게 쓴 줄은 고치지 않는다]
 ${input.request}
@@ -126,7 +134,7 @@ ${input.article}
 [답 쓰는 법 — 아래 꼴만 쓴다. 설명은 붙이지 않는다]
 먼저 자료를 다시 훑어 찾은 것을 한 줄씩 적는다. 자료에 있는 구절을 그대로 짧게 옮기고, 글에 있으면 "있음", 돌려 말해 약하면 "약함", 안 나오면 "없음"을 붙인다. 자료에 그런 말이 없으면 "해당 없음"이라고만 적는다.
 [찾은 것]
-${shopping ? SHOPPING_FINDINGS : HOMEFEED_FINDINGS}
+${findings}
 
 그다음 "약함"과 "없음"부터 빠짐없이 고치고, 나머지 흠을 고친다. 고칠 곳마다 한 덩어리씩:
 @@ 사실
