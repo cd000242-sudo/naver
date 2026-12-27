@@ -3,8 +3,10 @@
  *
  * Used for homefeed posts written by Claude Code, the Claude API, the Gemini subscription, Codex or the OpenAI API, and for shopping
  * reviews by the first three, as a harmony session, because the packet they return is what keeps the outer rewriting passes from
- * undoing the voice. Everything else (the Gemini / Perplexity APIs, other modes, expert shopping analysis, top-post upgrade) keeps
- * the long instruction.
+ * undoing the voice. Everything else (the Gemini / Perplexity APIs, other modes, expert shopping analysis) keeps the long instruction.
+ * [2026-12-27] An article made from an address uses it too: main.ts attaches a source analysis (paraphraseUpgradeBrief) to every one of
+ * them, and turning the new way off for that brief had kept the owner's own posts on the long instruction. The analysis still picks the
+ * main keyword; its "keep the original's outline" order is not passed on, the angle rules do that job (compactAngleRules.ts).
  * A mode and an engine are switched over only after a side-by-side run showed the new way is not behind the long instruction
  * (COMPACT_DEFAULTS, MEASURED_PROVIDERS).
  * config.compactPromptMode true / false overrides both; env COMPACT_PROMPT=1 / 0 wins over everything.
@@ -27,7 +29,6 @@ export interface CompactSource {
   readonly personalExperience?: string;
   readonly articleType?: string;
   readonly homefeedSeo?: boolean;
-  readonly paraphraseUpgradeBrief?: unknown;
   readonly productInfo?: { readonly name?: string; readonly price?: unknown } | null;
   readonly productSpec?: string;
   readonly productReviews?: readonly string[];
@@ -75,7 +76,7 @@ export function resolveCompactMode(args: {
     : mode === 'affiliate' && (source.articleType || 'shopping_review') === 'shopping_review' ? 'affiliate' : null;
   if (!target || !args.harmony || !compactPromptEnabled(target, args.provider, args.config, args.env)) return null;
   // Without material there is nothing to choose facts from; the long instruction has its own guard for that case.
-  if (String(source.rawText || '').trim().length < MIN_MATERIAL_CHARS || source.paraphraseUpgradeBrief) return null;
+  if (String(source.rawText || '').trim().length < MIN_MATERIAL_CHARS) return null;
   return target;
 }
 

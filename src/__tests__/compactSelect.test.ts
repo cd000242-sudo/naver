@@ -39,11 +39,17 @@ describe('resolveCompactMode', () => {
     expect(pick({ env: {}, config: { compactPromptMode: false } })).toBeNull();
   });
 
-  it('keeps the long instruction without a harmony session, material, or for a top-post upgrade', () => {
+  it('keeps the long instruction without a harmony session or material', () => {
     expect(pick({ harmony: null })).toBeNull();
     expect(pick({ source: { ...source, rawText: '짧다' } })).toBeNull();
-    expect(pick({ source: { ...source, paraphraseUpgradeBrief: {} } })).toBeNull();
     expect(pick({ env: off })).toBeNull();
+  });
+
+  // [2026-12-27] main.ts attaches the brief to every article made from an address, so the owner's posts never got the new way.
+  it('is used for an article made from an address too (the source analysis is attached to all of them)', () => {
+    const fromUrl = { ...source, paraphraseUpgradeBrief: '원본 노출 분석 ...' };
+    expect(pick({ env: {}, source: fromUrl })).toBe('homefeed');
+    expect(pick({ env: {}, mode: 'affiliate', source: fromUrl })).toBe('affiliate');
   });
 });
 
