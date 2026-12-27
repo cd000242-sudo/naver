@@ -10,6 +10,7 @@ import { COMPACT_FACT_RULES, COMPACT_SHOPPING_LAW_RULES } from '../compactPrompt
 import { COMPACT_MEMO_RULE } from '../compactPrompt/compactVoiceRules.js';
 import { isInfoMode, type CompactMode } from '../compactPrompt/compactOutput.js';
 import type { SentenceEnding } from '../sentenceEnding.js';
+import { CLASH_FINDING, CLASH_PROOF, CLASH_RULE } from './deskClash.js';
 import { deskEndingRule, findEndingHints } from './deskEndings.js';
 import { findDeskHints } from './deskHints.js';
 import { BUSINESS_FINDINGS, INFO_FINDINGS, INFO_VOICE } from './deskInfoVoice.js';
@@ -96,6 +97,7 @@ export function buildDeskPrompt(input: {
 - "처음", "먼저", "다시", "늘", "몇 년 만에"가 붙은 줄은 자료 전체에 그보다 앞선 일이나 어긋나는 일이 없는지 본다. 있으면 자료대로 고친다.
 - 따옴표 안의 말은 어느 날 어느 자리에서 나온 말인지까지 맞춘다. 다른 날 영상의 말이 앞줄의 날에 한 말처럼 읽히면 날짜를 붙인다.
 - 다른 때, 다른 사람, 다른 제품의 이야기가 붙어서 하나처럼 읽히면 떼어 놓는다. 검토 중인 일이 정해진 일처럼 적혀 있으면 자료대로 낮춘다.
+${CLASH_RULE}
 2. 알맹이. 앞에서 한 이야기를 낱말만 바꿔 다시 하는 줄, 없어도 되는 뻔한 설명 줄을 찾아 자료에 있는데 글에 안 나온 센 사실로 바꿔 넣는다. 바꿔 넣을 사실이 없으면 되풀이하는 줄은 뺀다(군더더기). 먼저 찾아 적은 것 가운데 글에 없는 것부터 넣되, 글의 이야기와 이어지지 않는 사실은 넣지 않는다. 글쓴이의 생각이 든 줄("이건 좀 의외다", "~였나 싶다")을 지우고 그 자리에 사실을 넣지 않는다. 그 줄은 두고 바로 앞에 붙인다.
 3. 말맛. 소리 내어 읽으면 걸리는 줄, 한 번에 뜻이 안 들어오는 줄, 번역투와 보도자료 말투를 글쓴이가 말하듯 고친다. 멀쩡한 줄을 취향대로 다듬지 않는다.
 ${voice}
@@ -112,6 +114,7 @@ ${shopping ? `\n${COMPACT_SHOPPING_LAW_RULES}\n` : ''}
 - 고친 줄은 원래 글의 줄 길이에 맞춘다. ${info ? '문장 끝 마침표는 원래 글을 따른다.' : '줄 끝 마침표는 찍지 않는다.'}${input.ending ? ` ${deskEndingRule(input.ending)}` : ''}
 - 줄을 그냥 빼는 것은 사실이 틀렸을 때와 군더더기일 때뿐이다. 군더더기는 앱이 짚은 줄이거나, 앞에서 한 말을 되풀이하는 줄이다. 되풀이하는 줄이면 근거 자리에 앞에서 그 말을 한 줄을 글에서 그대로 옮긴다.
 - 사실을 고치거나 새로 넣으면 자료에서 그대로 옮긴 구절을 근거로 붙인다. 근거가 자료에 없으면 앱이 그 고침을 버린다.
+${CLASH_PROOF}
 - 숫자 하나 때문에 줄을 통째로 빼지 않는다. 고칠 수 있으면 고친다.
 - 고친 줄이 원래 줄의 두 배보다 훨씬 길면 앱이 버린다. 넣을 사실이 여럿이면 자리를 나눠 짧게 넣는다.
 - 날짜가 다른 일을 끼우면 바로 앞뒤 줄의 "한 달 전", "그날", "이때", "그다음"이 가리키는 일이 바뀐다. 끼운 뒤 앞뒤를 이어 읽어 보고, 어긋나면 그 말도 날짜로 고치거나 다른 자리에 넣는다.${shopping ? `
@@ -137,9 +140,10 @@ ${input.article}
 [답 쓰는 법 — 아래 꼴만 쓴다. 설명은 붙이지 않는다]
 먼저 자료를 다시 훑어 찾은 것을 한 줄씩 적는다. 자료에 있는 구절을 그대로 짧게 옮기고, 글에 있으면 "있음", 돌려 말해 약하면 "약함", 안 나오면 "없음"을 붙인다. 자료에 그런 말이 없으면 "해당 없음"이라고만 적는다.
 [찾은 것]
+${CLASH_FINDING}
 ${findings}
 
-그다음 "약함"과 "없음"부터 빠짐없이 고치고, 나머지 흠을 고친다. 고칠 곳마다 한 덩어리씩:
+그다음 "어긋남", "약함", "없음"부터 빠짐없이 고치고, 나머지 흠을 고친다. 고칠 곳마다 한 덩어리씩:
 @@ 사실
 <<<
 글에서 그대로 옮긴 줄(여러 줄이면 줄 바꿈까지 그대로, 소제목은 ## 없이)
@@ -147,5 +151,5 @@ ${findings}
 고친 줄(빼려면 비워 둔다)
 >>>
 근거: 자료에서 그대로 옮긴 짧은 구절
-@@ 뒤에는 사실, 알맹이, 군더더기, 말맛, 처음끝, 소제목, 제목 가운데 하나를 쓴다. 근거 줄은 사실, 알맹이, 되풀이하는 군더더기에만 붙인다.${retitle ? `\n${DESK_TITLE_OUTPUT}` : ''}`;
+@@ 뒤에는 사실, 앞뒤, 알맹이, 군더더기, 말맛, 처음끝, 소제목, 제목 가운데 하나를 쓴다. 근거 줄은 사실, 앞뒤, 알맹이, 되풀이하는 군더더기에만 붙인다.${retitle ? `\n${DESK_TITLE_OUTPUT}` : ''}`;
 }

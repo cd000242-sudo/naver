@@ -253,6 +253,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/content/credentialClearIntent.ts',
   'src/content/crossSectionRepetition.ts',
   'src/content/ctrCombat.ts',
+  'src/content/deskEdit/deskClash.ts',
   'src/content/deskEdit/deskEdit.ts',
   'src/content/deskEdit/deskEndings.ts',
   'src/content/deskEdit/deskHabits.ts',

@@ -5,13 +5,14 @@
  * change and the others still apply. The draft is always a valid fallback.
  */
 import { findOwnUseClaims } from '../affiliatePickerVoice.js';
+import { clashProblem, leavesOpenClause } from './deskClash.js';
 import { countRelayEnds } from './deskHabits.js';
 import { countedKeys, numberProblem, numbersOf } from './deskNumbers.js';
 import { MAX_DESK_EDITS, MAX_RELAYS, type DeskMode } from './deskPrompt.js';
 import { findMachineTells } from './deskTells.js';
 
-export type DeskReason = '사실' | '알맹이' | '군더더기' | '말맛' | '처음끝' | '소제목' | '제목';
-const REASONS: readonly string[] = ['사실', '알맹이', '군더더기', '말맛', '처음끝', '소제목', '제목'];
+export type DeskReason = '사실' | '앞뒤' | '알맹이' | '군더더기' | '말맛' | '처음끝' | '소제목' | '제목';
+const REASONS: readonly string[] = ['사실', '앞뒤', '알맹이', '군더더기', '말맛', '처음끝', '소제목', '제목'];
 
 export interface DeskEdit {
   readonly why: DeskReason;
@@ -39,7 +40,7 @@ export function parseDeskReply(reply: string): DeskEdit[] | null {
 /** What the desk wrote down before editing ("불만: … 없음"). Only for the log: it shows what was missing and whether it was mended. */
 export function readFindings(reply: string): string[] {
   const [, rest = ''] = String(reply || '').replace(/\r\n/g, '\n').split('[찾은 것]');
-  return rest.split('@@')[0].split('\n').map((line) => line.trim()).filter((line) => /^[^:：]{1,8}[:：]\s*\S/.test(line)).slice(0, 8);
+  return rest.split('@@')[0].split('\n').map((line) => line.trim()).filter((line) => /^[^:：]{1,8}[:：]\s*\S/.test(line)).slice(0, 12);
 }
 
 /** Spacing, quotation marks and sentence marks differ between a source and a post; letters and digits must not. */
@@ -105,9 +106,11 @@ export function rejectReason(edit: DeskEdit, ctx: DeskGuardContext): string {
   if (PROTECTED.test(find)) return '광고 고지나 주소 줄';
   if (ctx.mode === 'business' && (find.match(PHONE) ?? []).some((phone) => !replace.includes(phone) && ctx.material.includes(squash(phone)))) return '연락처 줄을 뺌';
   if (ctx.mode === 'affiliate' && countOf(replace, CAUTION) < countOf(find, CAUTION)) return '조심할 말을 뺌';
-  // Taking lines out is for wrong facts, a repeated ending and lines the app or the article itself proves are filler.
+  const clash = edit.why === '앞뒤' ? clashProblem(edit, ctx.article, squash) : '';
+  if (clash) return clash;
+  // Taking lines out is for wrong facts, a clash inside the article, a repeated ending and lines the app or the article itself proves are filler.
   //   As "taste" it only ever removed the writer's own reactions.
-  if (!replace) return edit.why === '사실' || edit.why === '처음끝' || (edit.why === '군더더기' && isFiller(edit, ctx)) ? '' : '빼기만 함';
+  if (!replace) return edit.why === '사실' || edit.why === '앞뒤' || edit.why === '처음끝' || (edit.why === '군더더기' && isFiller(edit, ctx)) ? '' : '빼기만 함';
   if (/https?:\/\/|<<<|>>>|@@/.test(replace)) return '본문에 쓸 수 없는 글자';
   if (squash(replace).length > squash(find).length * 2 + 60) return '너무 길어짐';
   const had = new Set(numbersOf(ctx.article));
@@ -198,6 +201,7 @@ export function applyDeskEdits(
     const spots = editable.map((s) => ({ id: s.id, text: texts.get(s.id) ?? '', spot: locate(texts.get(s.id) ?? '', edit.find) })).filter((s) => s.spot);
     const [place] = spots;
     if (spots.length !== 1 || !place?.spot) { skip(`찾을 줄 ${spots.length}곳`); continue; }
+    if (edit.why === '앞뒤' && !edit.replace && leavesOpenClause(place.text.slice(0, place.spot.at))) { skip('앞줄의 문장이 끊김'); continue; }
     const next = tidy(place.text.slice(0, place.spot.at) + edit.replace + place.text.slice(place.spot.at + place.spot.length));
     if (squash(next).length < squash(original.get(place.id) ?? '').length * MIN_SECTION_RATIO) { skip('대목이 너무 줄어듦'); continue; }
     texts = new Map([...texts, [place.id, next]]);
