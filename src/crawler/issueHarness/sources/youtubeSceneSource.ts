@@ -10,14 +10,14 @@ import { defaultMomentPickDeps, pickSceneMoments, type SceneHeading } from './yo
 import { timedSceneWindow } from './youtubeSceneDeadline.js';
 import { createEpisodeSearch } from './youtubeSceneEpisode.js';
 import { buildSceneCredit } from './youtubeSceneOfficial.js';
+import { ownClipQuery } from './youtubeSceneOwnClip.js';
 import { pickSceneVideos } from './youtubeScenePick.js';
-import { createShotPlanner, type PlannedShot } from './youtubeScenePlan.js';
+import { createShotPlanner, shotAllowance, type PlannedShot } from './youtubeScenePlan.js';
 import { searchYoutubeVideos, type YoutubeSearchVideo } from './youtubeSceneSearch.js';
 import type { SceneBrowser } from './youtubeSceneCapture.js';
 
 const LOG = '[IssueSource:youtube-scene]';
-/** Whole post: at most 12 capture attempts and 3 minutes of capturing. */
-const DEFAULT_MAX_SHOTS = 12;
+/** Whole post: at most 3 minutes of capturing (and shotAllowance attempts). */
 const DEFAULT_MAX_MS = 180_000;
 const VIDEOS_PER_HEADING = 2;
 const SAME_SCENE_BITS = 8;
@@ -39,7 +39,7 @@ export interface SceneSourceDeps {
 
 export interface SceneSourceOptions {
   mainSubject?: string; programName?: string; entitySubject?: boolean; // [2026-12-17] entitySubject: the subject is not a person (stricter clip choice)
-  allowTopical?: boolean; topicWords?: readonly string[]; // [2026-12-16] other channels' recent, widely watched clips matching the post (never for a private person)
+  allowTopical?: boolean; topicWords?: readonly string[]; postText?: string; // [2026-12-16] other channels' recent, widely watched clips matching the post (never for a private person)
   /** Every heading of the post with its search query: lets one storyboard check serve all headings. */
   headings?: readonly SceneHeading[];
   /** The owner's picture-check route. The storyboard check runs only on a subscription route (no API charge). */
@@ -95,7 +95,9 @@ export function createYoutubeSceneSourceSession(): YoutubeSceneSourceSession {
 
 export function createYoutubeSceneSource(options: SceneSourceOptions = {}): YoutubeSceneSource {
   const deps: SceneSourceDeps = { ...defaultDeps(options), ...(options.deps || {}) };
-  const maxShots = Math.max(0, Math.min(options.maxShots ?? DEFAULT_MAX_SHOTS, DEFAULT_MAX_SHOTS));
+  const episode = createEpisodeSearch(options);
+  const allowance = shotAllowance(episode.cohort ? 0 : options.headings?.length ?? 0); // a cohort programme already shares its 12 evenly
+  const maxShots = Math.max(0, Math.min(options.maxShots ?? allowance, allowance));
   const maxMs = Math.max(0, Math.min(options.maxMs ?? DEFAULT_MAX_MS, DEFAULT_MAX_MS));
   let headings: SceneHeading[] = [];
   const headingsByQuery = new Map<string, Set<number>>();
@@ -107,7 +109,6 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
   let disposed = false;
   let searchQueue = Promise.resolve();
   const planner = createShotPlanner();
-  const episode = createEpisodeSearch(options);
   const picks = new Map<string, Promise<number[][] | null>>();
   const keptHashes: bigint[] = [];
   let shotsTaken = 0;
@@ -150,19 +151,18 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
     if (open) await open.close();
   }
 
-  /** Share one broader programme search across all headings. */
+  /** Searches shared by all headings: the subject's own channel when the post tells of it, and the broader programme. */
   async function searchProgramClips(): Promise<YoutubeSearchVideo[]> {
     if (programClips) return programClips;
     const subject = String(options.mainSubject || '').trim();
     const program = String(options.programName || '').trim();
-    if (!subject || !program) return (programClips = []);
-    try {
-      if (aborted() || !budgetLeft()) return [];
-      programClips = await searchVideos(episode.query(`${subject} ${program}`));
-    } catch (error) {
-      deps.log(`${LOG} 프로그램 검색 실패 "${subject} ${program}": ${(error as Error).message}`);
-      programClips = [];
-    }
+    const queries = [ownClipQuery(subject, options.postText), subject && program ? episode.query(`${subject} ${program}`) : ''].filter(Boolean);
+    if (queries.length > 0 && (aborted() || !budgetLeft())) return [];
+    const found = await Promise.all(queries.map((query) => searchVideos(query).catch((error) => {
+      deps.log(`${LOG} 프로그램 검색 실패 "${query}": ${(error as Error).message}`);
+      return [];
+    })));
+    programClips = [...new Map(found.flat().map((video) => [video.videoId, video])).values()];
     return programClips;
   }
 
@@ -255,7 +255,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
       const shared = (await searchProgramClips()).filter((video) => !seen.has(video.videoId));
       const own = episode.pool(direct);
       const extra = episode.cohort ? episode.pool(shared).filter(v => !own.includes(v)) : shared;
-      videos = pickSceneVideos([...own, ...extra], { subject: headings[headingIndex]?.subject || options.mainSubject, query: trimmed, limit: episode.cohort ? 12 : VIDEOS_PER_HEADING, allowTopical: options.allowTopical === true, topicWords: options.topicWords, entitySubject: options.entitySubject === true });
+      videos = pickSceneVideos([...own, ...extra], { subject: headings[headingIndex]?.subject || options.mainSubject, query: trimmed, limit: episode.cohort ? 12 : VIDEOS_PER_HEADING, allowTopical: options.allowTopical === true, topicWords: options.topicWords, postText: options.postText, entitySubject: options.entitySubject === true });
     } catch (error) {
       deps.log(`${LOG} 검색 실패 "${trimmed}": ${(error as Error).message}`);
       return [];

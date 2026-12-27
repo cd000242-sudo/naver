@@ -3,6 +3,7 @@
 
 import { isOfficialBroadcastVideo } from './youtubeSceneOfficial.js';
 import { cohortCaptionRank, requestedCohort } from '../programCohort.js';
+import { ownClipRank } from './youtubeSceneOwnClip.js';
 import type { YoutubeSearchVideo } from './youtubeSceneSearch.js';
 import { isRecentUpload, isTopicalSceneVideo, matchWords, normalize, parseAgeDays, queryWords, subjectWords, titleHoldsSubject } from './youtubeSceneTopical.js';
 
@@ -31,6 +32,8 @@ export interface ScenePickOptions {
    * of another subsidy and a clip about an airport. Off by default — nothing changes for a person or a team.
    */
   readonly entitySubject?: boolean;
+  /** [2026-12-27] What the post says: finds the very clip it tells about (youtubeSceneOwnClip). Used with allowTopical only. */
+  readonly postText?: string;
 }
 
 const DEFAULT_MIN_DURATION_SEC = 30;
@@ -69,8 +72,10 @@ export function pickSceneVideos(videos: readonly YoutubeSearchVideo[], options: 
       const wordHits = words.filter((word) => title.includes(word)).length;
       const subjectHits = subjectParts.filter((word) => title.includes(word)).length;
       const official = isOfficialBroadcastVideo(video);
-      const topical = !official && options.allowTopical === true
-        && isTopicalSceneVideo(video, { subject: options.subject, query: options.query, topicWords });
+      // The clip the post tells about goes first, however new or little watched it is.
+      const own = options.allowTopical === true ? ownClipRank(video, options.subject, options.postText) : 0;
+      const topical = own > 0 || (!official && options.allowTopical === true
+        && isTopicalSceneVideo(video, { subject: options.subject, query: options.query, topicWords }));
       const aboutSubject = topical || (!subjectKey ? wordHits > 0 : titleHoldsSubject(title, options.subject || ''));
       // [2026-12-16] On an equal match a recent clip goes first (measured: a 7-year-old broadcast clip took the slot of
       // the episode the post is about). Only with topical clips on, so the default order is unchanged.
@@ -79,14 +84,14 @@ export function pickSceneVideos(videos: readonly YoutubeSearchVideo[], options: 
       const onEvent = options.entitySubject !== true || !official
         || (eventWords.some((word) => title.includes(word)) && (parseAgeDays(video.publishedText) === null || isRecentUpload(video)));
       const episode = cohort ? cohortCaptionRank(cohort, video.title, options.subject || '') : 0;
-      return { video, index, wordHits, episode, aboutSubject: aboutSubject && onEvent && episode >= 0, recent, allowed: official || topical,
+      return { video, index, own, wordHits, episode, aboutSubject: aboutSubject && onEvent && episode >= 0, recent, allowed: official || topical,
         subjectHits: topical || title.includes(subjectKey) ? subjectParts.length : subjectHits };
     })
     .filter(({ video, aboutSubject, allowed }) => aboutSubject
       && video.durationSec !== null && video.durationSec >= minDuration
       && allowed);
   return scored
-    .sort((a, b) => b.episode - a.episode || b.subjectHits - a.subjectHits || b.wordHits - a.wordHits || Number(b.recent) - Number(a.recent) || a.index - b.index)
+    .sort((a, b) => b.episode - a.episode || b.own - a.own || b.subjectHits - a.subjectHits || b.wordHits - a.wordHits || Number(b.recent) - Number(a.recent) || a.index - b.index)
     .slice(0, Math.max(0, options.limit))
     .map(({ video }) => video);
 }

@@ -105,6 +105,28 @@ describe('post-wide YouTube capture session', () => {
     expect(await first.search('백골 다음', 1)).toEqual([]);
   });
 
+  // [2026-12-27] A cover and five headings: three shots each used up 12 after the fourth, so the last two never saw the clip.
+  it('leaves shots for the last headings of a long post, up to 18', async () => {
+    const run = async (count: number, want: number) => {
+      const f = fake(); const session = createYoutubeSceneSourceSession();
+      f.deps.measure = vi.fn(async (buffer: Buffer) => ({ width: 1100, height: 700, mean: 100, stdev: 50, dhash: 0x3fffn << BigInt(Number(buffer.toString()) * 14) }));
+      f.deps.search = vi.fn(async () => ['episode0001', 'episode0002'].map(videoId => ({ videoId, title: '백골 발견 감식 공식 자료', channelName: 'SBS 공식', verified: true, durationSec: 4000 })));
+      const headings = Array.from({ length: count }, (_, i) => ({ heading: `소제목${i}`, query: `백골 자료${i}` }));
+      const source = session.get({ mainSubject: '백골', deps: f.deps, headings });
+      const perHeading: number[] = [];
+      for (const { heading, query } of headings) {
+        const before = f.capture.mock.calls.length;
+        await source.search(query, want, { heading });
+        perHeading.push(f.capture.mock.calls.length - before);
+      }
+      await session.dispose();
+      return perHeading;
+    };
+    expect(await run(6, 3)).toEqual([3, 3, 3, 3, 3, 3]);
+    expect((await run(9, 3)).reduce((sum, shots) => sum + shots, 0)).toBe(18);
+    expect((await run(2, 9)).reduce((sum, shots) => sum + shots, 0)).toBe(12);
+  });
+
   it('does not recapture an identical normalized heading query', async () => {
     const f = fake(); const session = createYoutubeSceneSourceSession();
     const source = session.get({ mainSubject: '백골', deps: f.deps });
