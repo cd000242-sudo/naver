@@ -99,8 +99,8 @@ function ensureStyles(doc: Document): void {
 
 const CATEGORY_ANCHOR_ID = 'publish-flow-category-anchor';
 const SUMMARY: Record<PublishFlow, string> = {
-  app: '⚙️ 고급 설정 — 글 톤 · 개인 프롬프트 (기본값으로 두어도 됩니다)',
-  import: '⚙️ 고급 설정 — 카테고리·콘텐츠 모드 · 글 톤 · 개인 프롬프트 (가져온 원고에는 거의 영향 없음)',
+  app: '⚙️ 고급 설정 — 글 톤 · 말끝 · 개인 프롬프트 (기본값으로 두어도 됩니다)',
+  import: '⚙️ 고급 설정 — 카테고리·콘텐츠 모드 · 글 톤 · 말끝 · 개인 프롬프트 (가져온 원고에는 거의 영향 없음)',
 };
 
 /** Moves the tone block and the personal-prompt section into one collapsed "고급 설정" details (listeners survive). */

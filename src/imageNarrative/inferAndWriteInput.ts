@@ -1,6 +1,7 @@
 import { normalizeImageNarrativeContext } from './context.js';
 import type { ImageNarrativeContext, InferenceMode, NarrativePlan } from './types.js';
 import type { NarrativeReviewEditsById } from './reviewEdits.js';
+import { splitToneStyle, type SentenceEnding } from '../content/sentenceEnding.js';
 
 export type SupportedVisionProvider = 'gemini' | 'openai';
 
@@ -20,6 +21,8 @@ export interface NormalizedInferAndWritePayload {
   readonly mode: InferenceMode;
   readonly targetChars?: number;
   readonly toneStyle?: 'friendly' | 'formal' | 'casual';
+  /** Arrives inside toneStyle ("friendly+da"). */
+  readonly sentenceEnding?: SentenceEnding;
   readonly context?: ImageNarrativeContext;
   readonly plan?: NarrativePlan;
   readonly reviewEdits?: NarrativeReviewEditsById;
@@ -64,13 +67,15 @@ export function normalizeInferAndWritePayload(
   }
 
   const images = rawImages.map((image, index) => normalizeImagePayload(image, index));
+  const { toneStyle, sentenceEnding } = splitToneStyle(payload['toneStyle']);
 
   return {
     images,
     provider: normalizeVisionProvider(payload['provider']),
     mode: normalizeMode(payload['mode']),
     targetChars: normalizeTargetChars(payload['targetChars']),
-    toneStyle: normalizeToneStyle(payload['toneStyle']),
+    toneStyle: normalizeToneStyle(toneStyle),
+    ...(sentenceEnding ? { sentenceEnding } : {}),
     context: normalizeImageNarrativeContext(payload['context']),
     plan: normalizePlan(payload['plan']),
     reviewEdits: normalizeReviewEdits(payload['reviewEdits']),

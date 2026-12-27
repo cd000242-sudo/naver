@@ -21,9 +21,9 @@ const RIDDLE = /왜\s+.{2,40}(?:을까|ㄹ까|일까|할까|했을까|갔을까|
 
 /**
  * What makes a hand stop, looked for before any title is written (2026-12-27). Titles built from the loudest quotation told the whole story
- * inside the quotation marks, or showed a scene only a fan could place. Among the titles really on the result page (four stories, 24 blind
- * readings) the picked title came 5.7th on average without this step and 4.0th with it; in the first three 4 times against 13, called bait
- * 7 times against 3.
+ * inside the quotation marks, or showed a scene only a fan could place. An early count that this step moved the title from 5.7th to 4.0th
+ * is not evidence: the reader used for it could not tell risen titles from the others. Measured later on fifty stories with readers that
+ * can, the title chosen here came 5.1 to 5.6, and the contest that follows on the measured engines 3.3 to 3.7 (titleContest/).
  */
 const HOOKS = `먼저 이 소식에서 손가락이 멈출 고리를 찾아 "${HEAD}" 바로 아래에 "- "로 적는다. 자료나 글에 그대로 있는 것만, 없는 고리는 건너뛴다.
 - 내 처지: 보는 사람은 마흔에서 예순이 많다. 제 일처럼 겹쳐 볼 것. 주인공의 나이, 몸과 체력, 버는 돈과 나갈 돈, 부부, 부모와 자식, 언제까지 일하나.

@@ -37,6 +37,7 @@ import { multiAccountStopResumeClear, multiAccountStopResumeContext, multiAccoun
 import { describeFullAutoImageReview } from '../../image/fullAuto/fullAutoPublishDecision.js';
 import { recheckFullAutoDecisionBeforePublish, runFullAutoImages } from '../../image/fullAuto/fullAutoImageRunner.js';
 import { escapeHtml } from '../utils/htmlUtils.js';
+import { splitToneAndEnding } from './sentenceEndingControl.js';
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.initMultiAccountManager = initMultiAccountManager;
 exports.generateImagesForAutomation = generateImagesForAutomation;
@@ -1604,7 +1605,7 @@ async function initMultiAccountPublishModal() {
             noQueueMsg.style.display = 'none';
         container.innerHTML = publishQueue.map((item, index) => {
             const sourceDisplay = item.sourceUrl ? `🔗 ${item.sourceUrl.substring(0, 30)}...` : `🔑 ${item.sourceKeyword}`;
-            const toneEmoji = { friendly: '😊', professional: '💼', casual: '🎒', formal: '🎩', humorous: '😄', community_fan: '🔥', mom_cafe: '👩‍👧', storyteller: '📖', expert_review: '🔬', calm_info: '🍃', text_hip: '🖤', sincere_exposure: '🔍', data_verified: '📊', mentor: '🧑‍🏫', self_interview: '💬' }[item.toneStyle] || '😊';
+            const toneEmoji = { friendly: '😊', professional: '💼', casual: '🎒', formal: '🎩', humorous: '😄', community_fan: '🔥', mom_cafe: '👩‍👧', storyteller: '📖', expert_review: '🔬', calm_info: '🍃', text_hip: '🖤', sincere_exposure: '🔍', data_verified: '📊', mentor: '🧑‍🏫', self_interview: '💬' }[splitToneAndEnding(item.toneStyle).tone] || '😊';
             const ctaBadge = item.ctaType === 'previous-post' ? '<span style="background: #3b82f6; color: white; padding: 0.1rem 0.3rem; border-radius: 3px; font-size: 0.65rem; margin-left: 0.25rem;">🔗이전글</span>' :
                 item.ctaType === 'custom' ? '<span style="background: #8b5cf6; color: white; padding: 0.1rem 0.3rem; border-radius: 3px; font-size: 0.65rem; margin-left: 0.25rem;">✏️CTA</span>' : '';
             const scheduleBadge = item.publishMode === 'schedule' && item.scheduleDate

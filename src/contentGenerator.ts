@@ -488,6 +488,7 @@ import { prepareSourceMaterial, formatResearchStatsLine } from './content/source
 import { PartialResponseError } from './jsonParser.js';
 import { STRUCTURED_CONTENT_SCHEMA, assertResponseComplete, describeCompleteness } from './content/structuredResponseContract.js';
 import { describeIntegrity, evaluatePipelineIntegrity } from './content/pipelineIntegrityGate.js';
+import { buildEndingFinalBlock, resolveSentenceEnding, withSentenceEnding, type SentenceEnding } from './content/sentenceEnding.js';
 import { maybeRunQualityLoop } from './quality/critique/generatorHook.js';
 import {
   buildRegenerationFallbackMetadata,
@@ -1452,6 +1453,7 @@ function resolvePromptCategoryHint(source: ContentSource, mode: string | undefin
 }
 
 function isPlainRegisterPost(source: ContentSource, mode: string | undefined): boolean {
+  if (source.sentenceEnding) return source.sentenceEnding === 'da';
   return resolveHomefeedPlainRegister(mode, resolvePromptCategoryHint(source, mode)) !== null;
 }
 
@@ -2462,6 +2464,8 @@ export interface ContentSource {
   targetAge?: '20s' | '30s' | '40s' | '50s' | 'all';
   toneStyle?: 'friendly' | 'professional' | 'casual' | 'formal' | 'humorous' | 'community_fan' | 'mom_cafe' | 'storyteller' | 'expert_review' | 'calm_info'
     | 'sincere_exposure' | 'data_verified' | 'text_hip' | 'mentor' | 'self_interview'; // ✅ [작업 14] 12개 활성 + 3개 deprecated(casual/formal/humorous, UI 미노출)
+  /** How sentences end, when the person picked it (content/sentenceEnding.ts). Empty = the field decides. */
+  sentenceEnding?: SentenceEnding;
   contentMode?: 'seo' | 'homefeed' | 'traffic-hunter' | 'affiliate' | 'custom' | 'business' | 'mate' | 'image-narrative'; // ✅ [v1.4.20] business 추가, [Phase 2] image-narrative 추가
   // ✅ [SPEC-IMAGE-NARRATIVE-2026 Phase 2] 이미지 내러티브 모드 옵션
   imageNarrative?: {
@@ -3342,7 +3346,7 @@ export function buildModeBasedPrompt(
     metrics,
     minChars,
     // Same variable the system prompt is built with (contentMode), so both halves agree.
-    plainRegister: resolveHomefeedPlainRegister(contentMode, categoryHint) !== null,
+    plainRegister: source.sentenceEnding === 'da' || resolveHomefeedPlainRegister(contentMode, categoryHint) !== null,
   });
 
   let finalContract = '';
@@ -3422,8 +3426,10 @@ export function buildModeBasedPrompt(
     usesIssueStoryTitle && resolveCategory(categoryHint) === 'entertainment' && useFullScenes(rawText, source.customPrompt)
       ? SCENE_REVIEW : '',
   ].filter(Boolean).join('\n\n');
+  // The ending the person picked says nothing about facts, so it may follow the contract; it has to beat every older ending rule.
+  const endingBlock = buildEndingFinalBlock(source.sentenceEnding);
   // This contract must be last so category and JSON-output rules cannot override evidence safety.
-  return `${systemPrompt}\n\n${jsonOutputFormat}\n\n${situationDepth}${situationTitle ? `\n\n${situationTitle}` : ''}${requestChecklist ? `\n\n${requestChecklist}` : ''}${customPromptReminder ? `\n\n${customPromptReminder}` : ''}${finalContract ? `\n\n${finalContract}` : ''}`.trim();
+  return `${systemPrompt}\n\n${jsonOutputFormat}\n\n${situationDepth}${situationTitle ? `\n\n${situationTitle}` : ''}${requestChecklist ? `\n\n${requestChecklist}` : ''}${customPromptReminder ? `\n\n${customPromptReminder}` : ''}${finalContract ? `\n\n${finalContract}` : ''}${endingBlock ? `\n\n${endingBlock}` : ''}`.trim();
 }
 
 // ✅ [2026-02-11] 데드코드 제거 완료
@@ -6501,6 +6507,7 @@ async function generateStructuredContentInternal(
     const narrativeContent = await buildNarrativeContent(plan, {
       provider: narrativeTextProvider as any,
       textModel: narrativeTextModel,
+      sentenceEnding: source.sentenceEnding,
       context: imgOpts.context,
       agentProductPolicyContext: options.agentProductPolicyContext,
     });
@@ -9586,7 +9593,9 @@ export async function generateStructuredContent(
   source: ContentSource,
   options: GenerateOptions = {},
 ): Promise<StructuredContent> {
-  return museGenerationSignal.run(options.signal, () => generateStructuredContentWithRun(source, options));
+  // The chosen sentence ending arrives inside toneStyle ("friendly+da"); from here on it is a field of its own.
+  const prepared = withSentenceEnding(source);
+  return museGenerationSignal.run(options.signal, () => generateStructuredContentWithRun(prepared, options));
 }
 
 async function loadCompactConfig(): Promise<Record<string, unknown> | null> {
@@ -9817,6 +9826,7 @@ async function generateStructuredContentWithRun(
         keyword: getPrimaryKeywordFromSource(source) || '',
         searched: deskMode === 'homefeed' && source.homefeedSeo === true,
         rivals: screenTitles(source.searchStudy),
+        ending: resolveSentenceEnding({ chosen: source.sentenceEnding, toneStyle: source.toneStyle, category: source.categoryHint }),
         titleLocked: Boolean(resolveKeywordAsTitleValue(source) || normalizeManualTitleOverride((source as any).manualTitleOverride)),
         timeoutMs: deskTimeoutMs,
         resolveCall: async () => {
@@ -9827,6 +9837,31 @@ async function generateStructuredContentWithRun(
       throwIfContentGenerationAborted(options.signal);
       reviewed = desk.content;
       if (desk.changed > 0) updateAgentHarmonyPacket(reviewed, run, (packet) => followDeskEdits(packet, draftTitle, String(reviewed.selectedTitle || ''), desk.edits));
+    }
+    // [2026-12-27 owner] The homefeed title is settled on the finished article: several directions, three blind readers, one check
+    //   against the text (titleContest/). It decides for itself which engines it runs on; any failure keeps the desk's title.
+    if (deskMode === 'homefeed') {
+      const { runTitleContest, TITLE_CONTEST_TIMEOUT_MS } = await import('./content/titleContest/runTitleContest.js');
+      const { followContestTitle } = await import('./content/titleContest/contestGround.js');
+      const deskTitle = String(reviewed.selectedTitle || '');
+      const { content: contested, ground } = await runTitleContest({
+        content: reviewed,
+        mode: deskMode,
+        provider: selectedProvider,
+        material: deskContextFromSource(source, deskMode).material,
+        keyword: getPrimaryKeywordFromSource(source) || '',
+        searched: source.homefeedSeo === true,
+        rivals: screenTitles(source.searchStudy),
+        titleLocked: Boolean(resolveKeywordAsTitleValue(source) || normalizeManualTitleOverride((source as any).manualTitleOverride)),
+        timeoutMs: passTimeoutMs({ provider: selectedProvider, startedAt, wantedMs: TITLE_CONTEST_TIMEOUT_MS }),
+        resolveCall: async () => {
+          const route = await resolveSideTaskRoute(source, 'title-contest', 'quality');
+          return route ? (prompt: string, timeoutMs: number) => route.callModel(prompt, { timeoutMs, signal: options.signal }) : null;
+        },
+      });
+      throwIfContentGenerationAborted(options.signal);
+      reviewed = contested;
+      if (ground) updateAgentHarmonyPacket(reviewed, run, (packet) => followContestTitle(packet, deskTitle, String(reviewed.selectedTitle || ''), ground));
     }
     const { runSeoSkillReview, SEO_REVIEW_TIMEOUT_MS } = await import('./content/seoSkill/seoSkillReview.js');
     const seoTimeoutMs = passTimeoutMs({ provider: selectedProvider, startedAt, wantedMs: SEO_REVIEW_TIMEOUT_MS });

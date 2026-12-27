@@ -33,7 +33,7 @@ describe('mode coverage completeness (품질 레이어 전 모드 도달)', () =
     const pass = read('imageNarrative/narrativeBuilder/humanizePass.ts');
     expect(pass).toMatch(/humanizeContent\(content\.bodyPlain, intensity/);
     const builder = read('imageNarrative/narrativeBuilder/builder.ts');
-    expect(builder).toContain('buildVoiceProfileBlock(sampleVoiceProfile())');
+    expect(builder).toContain('${buildVoiceProfileBlock(sampleVoiceProfile(), {');
     expect(builder).toContain('[어미 팔레트]');
   });
 

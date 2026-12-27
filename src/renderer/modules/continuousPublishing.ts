@@ -28,6 +28,7 @@ import { describeFullAutoImageReview } from '../../image/fullAuto/fullAutoPublis
 import { recheckFullAutoDecisionBeforePublish, runFullAutoImages } from '../../image/fullAuto/fullAutoImageRunner.js';
 import { describeFullAutoQueueItem } from '../../image/fullAuto/fullAutoQueueStatus.js';
 import { mergeCustomPrompt } from '../../contentRequestSections.js';
+import { toneAndEndingLabel } from './sentenceEndingControl.js';
 // ✅ [v2.10.288] subImageMode import 제거 — line 10-12에 명시된 패턴 적용.
 //   렌더러 빌드 스크립트가 require()를 정규식 삭제 → subImageMode_1 is not defined 회귀 차단.
 type SubImageMode = 'ai' | 'collected';
@@ -3505,7 +3506,7 @@ function renderQueueListV2(): void {
            <span style="color: #3b82f6; font-weight: 700; background: rgba(59, 130, 246, 0.1); padding: 1px 4px; border-radius: 4px;">📂 ${categoryNames[item.category || 'general'] || item.category || '일반'}</span>
            ${item.realCategoryName ? `<span style="color: #10b981; font-weight: 600; font-size: 0.7rem; border-left: 1px solid var(--border-light); padding-left: 4px;">🏷️ ${item.realCategoryName}</span>` : ''}
            <span style="color: #8b5cf6;">🎯 ${contentModeNames[item.contentMode || 'seo'] || '🔍 SEO'}</span>
-           <span style="color: #f59e0b;">✍️ ${toneStyleNames[item.toneStyle || 'professional'] || '전문적'}</span>
+           <span style="color: #f59e0b;">✍️ ${toneAndEndingLabel(toneStyleNames, item.toneStyle || 'professional', '전문적')}</span>
         </div>
         ${item.ctaType && item.ctaType !== 'none' ? `
           <div style="color: #60a5fa;">📢 CTA: ${item.ctaType === 'previous-post' ? '이전글' : '커스텀'}</div>
@@ -4216,7 +4217,7 @@ function showQueueFullViewModal(): void {
               <span style="background: rgba(59, 130, 246, 0.15); color: #60a5fa; padding: 0.15rem 0.5rem; border-radius: 6px; font-size: 0.75rem; font-weight: 600;">📂 ${(window as any).categoryNames?.[item.category || 'general'] || item.category || '일반'}</span>
               ${item.realCategoryName ? `<span style="background: rgba(16, 185, 129, 0.1); color: #10b981; padding: 0.15rem 0.5rem; border-radius: 6px; font-size: 0.75rem; font-weight: 600;">🏷️ ${item.realCategoryName}</span>` : ''}
               <span style="background: rgba(245, 158, 11, 0.15); color: #f59e0b; padding: 0.15rem 0.5rem; border-radius: 6px; font-size: 0.75rem; font-weight: 600;">🎯 ${contentModeNames[item.contentMode || 'homefeed'] || '홈판'}</span>
-              <span style="background: rgba(139, 92, 246, 0.1); color: #a78bfa; padding: 0.15rem 0.5rem; border-radius: 6px; font-size: 0.75rem; font-weight: 600;">✍️ ${toneStyleNames[item.toneStyle || 'professional'] || '전문적'}</span>
+              <span style="background: rgba(139, 92, 246, 0.1); color: #a78bfa; padding: 0.15rem 0.5rem; border-radius: 6px; font-size: 0.75rem; font-weight: 600;">✍️ ${toneAndEndingLabel(toneStyleNames, item.toneStyle || 'professional', '전문적')}</span>
               <span>•</span>
               <span>⏱️ ${intervalText}</span>
               <span>•</span>

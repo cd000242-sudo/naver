@@ -24,6 +24,7 @@ import type {
 import type { StructuredContent } from '../../contentGenerator.js';
 import type { AgentProductPolicyContext } from '../../agentCli/productPolicy.js';
 import { buildVoiceProfileBlock, sampleVoiceProfile } from '../../contentVoiceProfile.js';
+import { buildEndingFinalBlock, type SentenceEnding } from '../../content/sentenceEnding.js';
 import { describeParagraphPairing, orderParagraphsByImageRefs } from './paragraphOrdering.js';
 
 // Resolved at runtime relative to this file: ../../prompts/imageNarrative/
@@ -50,6 +51,8 @@ export interface BuilderOptions {
   readonly targetChars?: number;
   /** Speech style: formal / casual / friendly. Defaults to 'friendly'. */
   readonly toneStyle?: 'friendly' | 'formal' | 'casual';
+  /** The ending the person picked; it wins over the ending palette below. */
+  readonly sentenceEnding?: SentenceEnding;
   /** User-entered hints used to shape the final article. */
   readonly context?: ImageNarrativeContext;
   /** AbortSignal to cancel a long-running generation. */
@@ -132,6 +135,7 @@ function buildUserPrompt(plan: NarrativePlan, options: BuilderOptions): string {
   const targetChars = options.targetChars ?? 2500;
   const tone = options.toneStyle ?? 'friendly';
   const contextBlock = formatImageNarrativeContext(options.context);
+  const endingBlock = buildEndingFinalBlock(options.sentenceEnding);
 
   const sectionsText = plan.sections
     .map((section, i) => {
@@ -202,7 +206,8 @@ function buildUserPrompt(plan: NarrativePlan, options: BuilderOptions): string {
     `  · 끝맺음만 명사로 통일하고, 여는 말은 장소·행동·숫자로 섞을 것 (짜임을 찍어내지 말 것)\n` +
     `  · 명사 라벨("근포땅굴 도착"), 번역투, 광고 문구, 정보성 상투구는 금지. 어색하면 다시 쓸 것\n\n` +
     // [2026-07-30] 사진 모드에도 글 단위 보이스 프로필 주입 (품질 레이어 공백 봉인)
-    `${buildVoiceProfileBlock(sampleVoiceProfile())}\n\n` +
+    `${buildVoiceProfileBlock(sampleVoiceProfile(), { plainRegister: options.sentenceEnding === 'da' })}\n\n` +
+    (endingBlock ? `${endingBlock}\n\n` : '') +
     `- 반드시 JSON 형식으로만 응답 (마크다운 코드 블록 없이)`
   );
 }

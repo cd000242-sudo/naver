@@ -7,6 +7,8 @@
  * fixed list. So the list itself is dealt differently for each article, and the writer keeps the choice: the shape that fits the
  * material, or its own when none does.
  */
+import type { SentenceEnding } from '../sentenceEnding.js';
+import { endingCards, endingLine } from './compactEndings.js';
 import { INFO_DECK } from './compactInfoShapes.js';
 import { isInfoMode, type CompactMode } from './compactOutput.js';
 
@@ -19,8 +21,6 @@ export interface ShapeDeck {
   readonly laughs?: readonly string[]; readonly heads?: readonly string[];
   /** Where the lines break. All eight of ours broke at 15-19 letters; ranked posts range from 15 to a whole sentence per line. */
   readonly lines: readonly string[];
-  /** One person, one way of ending a sentence (deskHabits.ts has the counts). A different person for every article. */
-  readonly tails: readonly string[];
   readonly picks?: readonly string[]; readonly prices?: readonly string[];
   /** Searched-for posts only: what stands behind the searched words. Homefeed titles have their own cards (compactTitleShape.ts). */
   readonly titles?: readonly string[];
@@ -62,10 +62,6 @@ const HOMEFEED: ShapeDeck = {
     'ㅋㅋ 를 문장 가운데나 끝에 가볍게 붙인다', 'ㅠㅠ, ㅎㄷㄷ, ;; 가 ㅋㅋ 보다 많다', 'ㅋ큐ㅠ, ㅋㅋㅋ, ㅎ 처럼 그때그때 손 가는 대로다',
     '웃음 표시를 안 쓴다. 웃긴 말은 그대로 들려주기만 한다', '글 끝까지 덤덤하다가 딱 한 줄에서만 ㅋㅋ',
   ],
-  tails: [
-    '~습니다 로 말하는데 말이 풀리면 ~는데, ~긴 한데 로 길어진다', '~어요, ~해요 로 말하는 사람. ~습니다 는 거의 안 쓴다', '~어요 로 말하고 혼잣말만 반말로 툭 나온다', '~습니다 로 말하는데 ~죠 가 서너 번 섞인다',
-    '~다 로 혼자 적듯이 쓴다(민망했다, 없는 것 같다, 모르겠다). ~요 는 안 쓴다', '~다 로 쓰다가 웃긴 데서만 ~음, ~함 으로 짧아진다', '~습니다 로 가다가 꽂힌 대목에서만 말이 짧아진다(~했음, ~인 듯, ~인데..)',
-  ],
   heads: [
     '그 사람이 한 말을 그대로 딴 것이 많다', '무슨 이야기인지 바로 아는 짧은 문장', '이름과 무슨 일인지를 그대로 적는다(찾는 사람이 칠 만한 말)',
     '읽는 사람이 속으로 물을 말 한두 개를 섞는다', '저마다 꼴이 다르다. 긴 것도 있고 한 낱말도 있다',
@@ -96,9 +92,6 @@ const SHOPPING: ShapeDeck = {
   voices: [
     '고르는 사람의 깐깐함이 한 대목에 몰려 있다', '물건 이야기만 담백하게 하고 내 말은 두세 줄뿐이다', '짧은 혼잣말이 두어 번 끼어든다', '하나를 대놓고 편든다. 다른 옵션을 왜 걸렀는지까지 말한다',
   ],
-  tails: [
-    '~어요, ~해요 로 말하는 사람', '~습니다 로 말하고 권할 때만 ~요 가 나온다', '~어요 로 말하는데 ~죠, ~잖아요 가 서너 번 섞인다', '~습니다 로 말하고 반가운 데서만 ~네요 가 두세 번 나온다', '~어요 로 말하고 혼잣말만 반말로 툭 나온다',
-  ],
   // None of these may read as "I bought it".
   picks: ['골라 드리면', '하나만 고르라면', '고민되면 이쪽', '저라면 이걸 권해요', '딱 하나만 담는다면', '망설이는 분은 이걸로'],
   // The legal meaning (a listed price that may differ by option) stays; ten posts must not carry the same two sentences.
@@ -126,7 +119,7 @@ function deal(cards: readonly string[], seed: string): string[] {
 
 const numbered = (cards: readonly string[]): string => cards.map((card, index) => `${'①②③'[index]} ${card}`).join('\n');
 
-export function buildShapeBlock(mode: CompactMode, seed: string, priceInTable = false): string {
+export function buildShapeBlock(mode: CompactMode, seed: string, priceInTable = false, ending: SentenceEnding = 'haeyo'): string {
   const deck = mode === 'affiliate' ? SHOPPING : isInfoMode(mode) ? INFO_DECK : HOMEFEED;
   // A business post closes on its contact lines and does not laugh at its own customers.
   const business = mode === 'business';
@@ -137,5 +130,5 @@ export function buildShapeBlock(mode: CompactMode, seed: string, priceInTable = 
 ${numbered(deal(deck.shapes, `${seed}|s`))}
 여는 법: ${deal(deck.openings, `${seed}|o`).join(' / ')}${business ? '' : `\n맺는 법: ${deal(deck.endings, `${seed}|e`).join(' / ')}`}
 길이 나누기: ${deal(deck.flows, `${seed}|f`)[0]}
-${mode === 'affiliate' ? '글쓴이가 보이는 만큼' : '글쓴이의 결(글에는 적지 않는다)'}: ${deal(deck.voices, `${seed}|v`)[0]}${deck.laughs && !business ? `\n웃는 법: ${deal(deck.laughs, `${seed}|l`)[0]}` : ''}${deck.heads ? `\n소제목 결: ${deal(deck.heads, `${seed}|h`)[0]}` : ''}\n줄 모양: ${deal(deck.lines, `${seed}|n`)[0]}\n말끝: ${deal(business ? deck.tails.filter((tail) => !tail.includes('반말')) : deck.tails, `${seed}|t`)[0]}${deck.picks ? `\n골라 주는 말: ${deal(deck.picks, `${seed}|p`).join(' / ')}` : ''}${deck.titles ? `\n제목 후보 셋(하나에 하나씩): ${deal(deck.titles, `${seed}|t2`).join(' / ')}` : ''}${price ? `\n${price}` : ''}`;
+${mode === 'affiliate' ? '글쓴이가 보이는 만큼' : '글쓴이의 결(글에는 적지 않는다)'}: ${deal(deck.voices, `${seed}|v`)[0]}${deck.laughs && !business ? `\n웃는 법: ${deal(deck.laughs, `${seed}|l`)[0]}` : ''}${deck.heads ? `\n소제목 결: ${deal(deck.heads, `${seed}|h`)[0]}` : ''}\n줄 모양: ${deal(deck.lines, `${seed}|n`)[0]}\n${endingLine(ending, deal(endingCards(ending, mode), `${seed}|t`)[0])}${deck.picks ? `\n골라 주는 말: ${deal(deck.picks, `${seed}|p`).join(' / ')}` : ''}${deck.titles ? `\n제목 후보 셋(하나에 하나씩): ${deal(deck.titles, `${seed}|t2`).join(' / ')}` : ''}${price ? `\n${price}` : ''}`;
 }

@@ -365,6 +365,7 @@ import { initImageNarrativeMode } from './modules/imageNarrativeMode.js';
 import { initPlacePicker, readPickedPlace, readPickedPlaces } from './modules/placePicker.js';
 import { initLewordBoardPicker } from './modules/lewordBoardPicker.js';
 import { applyEditedHeadingsToPreview, initHeadingControlPanel, renderHeadingList } from './modules/headingControlPanel.js';
+import { initSentenceEndingControl } from './modules/sentenceEndingControl.js';
 import { initPublishFlowChooser } from './modules/publishFlowChooser.js';
 import { initBodyEmphasisControl } from './modules/bodyEmphasisControl.js';
 import { initImageTabTitleMirror } from './modules/contentGeneration.js';
@@ -960,6 +961,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initQuickAgentSelector();
   // [2026-09-09] 소제목 직접 지정 패널 — 모든 모드 공용(반자동 편집 영역)
   initHeadingControlPanel();
+  // [2026-12-27] 말투 칸마다 「말끝」(~해요 / ~습니다 / ~다) 고르기.
+  try { initSentenceEndingControl(); } catch (e) { console.warn('[renderer] 말끝 고르기 준비 실패(말투는 그대로 동작):', e); }
   // [2026-10-13] 글 발행하기 탭을 "원고 가져오기(기본) / 앱에서 생성" 두 흐름으로 — 기존 칸 재배치만.
   try { initPublishFlowChooser(); } catch (e) { console.warn('[renderer] 흐름 선택 초기화 실패(화면은 그대로):', e); }
   initBodyEmphasisControl();

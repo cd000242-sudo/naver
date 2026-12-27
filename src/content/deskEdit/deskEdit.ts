@@ -8,6 +8,7 @@ import type { StructuredContent } from '../../contentGenerator';
 import { applySectionEdits, buildArticleModel, renderVisibleArticle } from '../../quality/critique/sectionModel.js';
 import { findHeadingTitle } from '../headingLine.js';
 import { namesKeywordSubject } from '../keywordTitlePrefixPolicy.js';
+import type { SentenceEnding } from '../sentenceEnding.js';
 import { buildDeskPrompt, type DeskMode } from './deskPrompt.js';
 import { failureReason } from './passTime.js';
 import { applyDeskEdits, createGuardContext, parseDeskReply, readFindings, rejectReason, squash, type DeskEdit, type DeskOutcome } from './deskPatch.js';
@@ -35,6 +36,8 @@ export interface DeskEditInput {
   /** What the article is found by. With `searched` (the person ticked search exposure) a new title may not lose its subject. */
   readonly keyword?: string;
   readonly searched?: boolean;
+  /** How this article's sentences end. */
+  readonly ending?: SentenceEnding;
   /** Titles standing on the result page (homefeed). */
   readonly rivals?: readonly string[];
   /** The title is the person's own choice and stays. */
@@ -105,7 +108,7 @@ export async function runDeskEdit(input: DeskEditInput): Promise<DeskEditResult>
     if (!call) return keep('skipped', '고른 엔진으로 부를 수 없음');
 
     const article = renderVisibleArticle({ ...model, sections: model.sections.filter((s) => s.kind !== 'cta'), hashtags: [] });
-    const prompt = buildDeskPrompt({ mode: input.mode, article, material, today: input.today, titleLocked: input.titleLocked, memo, request, keyword: input.keyword, searched: input.searched, rivals: input.rivals });
+    const prompt = buildDeskPrompt({ mode: input.mode, article, material, today: input.today, titleLocked: input.titleLocked, memo, request, keyword: input.keyword, searched: input.searched, rivals: input.rivals, ending: input.ending });
     log('다 쓴 글을 자료와 맞춰 보는 중');
     const startedAt = Date.now();
     const reply = await withTimeout(Promise.resolve().then(() => call(prompt)), input.timeoutMs ?? DESK_EDIT_TIMEOUT_MS);

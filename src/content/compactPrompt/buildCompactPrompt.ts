@@ -16,8 +16,10 @@ import { COMPACT_CUSTOM_NOTE, COMPACT_INFO_RULES } from './compactInfoRules.js';
 import { buildCompactOutputContract, isInfoMode, type CompactMode } from './compactOutput.js';
 import { batchTitlesBlock, hookBlock, structureBlock } from './compactPersonChoices.js';
 import { compactPolicyContext } from './compactRecentPosts.js';
+import { resolveSentenceEnding, type SentenceEnding } from '../sentenceEnding.js';
 import { buildHookBlock, buildStudyBlock, screenTitles } from '../searchStudy/studyBlock.js';
 import type { SearchStudy } from '../searchStudy/studyTypes.js';
+import { endingCards, endingLine } from './compactEndings.js';
 import { buildShapeBlock } from './compactShapes.js';
 import { COMPACT_ANGLE_RULES } from './compactAngleRules.js';
 import { buildTitleShapeBlock } from './compactTitleShape.js';
@@ -50,6 +52,8 @@ export interface CompactPromptInput {
   /** Shopping: not one buyer review was collected. */
   readonly specOnly?: boolean;
   readonly toneStyle?: string;
+  /** The person's own choice; empty = the field decides (sentenceEnding.ts). */
+  readonly sentenceEnding?: SentenceEnding;
   readonly product?: { readonly name?: string; readonly price?: string; readonly spec?: string; readonly reviews?: readonly string[] };
   readonly policyPrompt?: string;
   readonly searchBrief?: string;
@@ -148,6 +152,7 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
   const policy = compactPolicyContext(input.policyPrompt);
   const memo = clean(input.memo).slice(0, MEMO_LIMIT);
   const summaryTable = !homefeed && input.summaryTable !== false;
+  const ending = resolveSentenceEnding({ chosen: input.sentenceEnding, toneStyle: input.toneStyle, category: input.category });
   const seed = [clean(input.keyword), clean(input.originalTitle), today, policy.recent].join('|');
   const system = [
     shopping ? COMPACT_SHOPPING_RULES : info ? COMPACT_INFO_RULES : `${COMPACT_HOMEFEED_RULES}\n\n${COMPACT_ANGLE_RULES}`,
@@ -176,7 +181,7 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
     policy.recent,
     batchTitlesBlock(input.previousTitles, policy.recent),
     structureBlock(input.structureGuideBlock),
-    !ownRules && buildShapeBlock(input.mode, seed, summaryTable),
+    ownRules ? input.sentenceEnding && endingLine(ending, endingCards(ending, input.mode)[0]) : buildShapeBlock(input.mode, seed, summaryTable, ending),
     homefeed && !clean(input.confirmedTitle) && buildTitleShapeBlock(seed, String(input.rawText || ''), policy.recent, input.previousTitles),
     // A searched-for post sees the result page in its study block; without one, the collected titles have to do.
     (homefeed || (info && !input.study?.screen)) && buildUsedAnglesBlock(input.rawText, screenTitles(input.study)),

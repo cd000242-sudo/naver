@@ -1,5 +1,6 @@
 import { clampHashtags } from '../content/hashtagCountPolicy.js';
 import { describeGenerationModeMismatch, readGenerationMode } from '../content/generationModeStamp.js';
+import { splitToneStyle } from '../content/sentenceEnding.js';
 import {
   removeOrdinalHeadingLabelsFromBody,
   stripAllFormatting,
@@ -204,7 +205,7 @@ export function resolveNaverRunOptions(input: ResolveNaverRunOptionsInput): Reco
     skipImages: runOptions.skipImages || runOptions.imageMode === 'skip' || false,
     imageMode: runOptions.imageMode,
     collectedImages: runOptions.collectedImages,
-    toneStyle: runOptions.toneStyle ?? 'professional',
+    toneStyle: splitToneStyle(runOptions.toneStyle).toneStyle ?? 'professional',
     categoryName: runOptions.categoryName,
     useIntelligentImagePlacement: runOptions.useIntelligentImagePlacement,
     onlyImagePlacement: runOptions.onlyImagePlacement,

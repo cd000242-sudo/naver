@@ -22,12 +22,15 @@ import type { CompactMode } from './compactOutput.js';
 import { buildBusinessInfoBlock, type BusinessInfoPromptInput } from '../businessInfoPromptBlock.js';
 import { businessFacts } from './compactBusinessFacts.js';
 import type { SearchStudy } from '../searchStudy/studyTypes.js';
+import { isSentenceEnding } from '../sentenceEnding.js';
 
 /** The part of ContentSource this module reads. Loose on purpose: contentGenerator.ts owns the real type. */
 export interface CompactSource {
   readonly rawText?: string;
   readonly title?: string;
   readonly toneStyle?: string;
+  /** haeyo | hamnida | da; anything else means automatic. */
+  readonly sentenceEnding?: unknown;
   readonly customPrompt?: string;
   readonly personalExperience?: string;
   readonly articleType?: string;
@@ -130,6 +133,7 @@ export function buildCompactPromptFromSource(source: CompactSource, mode: Compac
     previousTitles: source.previousTitles,
     specOnly: mode === 'affiliate' && classifyAffiliateEvidence({ productReviews: source.productReviews }).reviewCount === 0 && !/실제 구매자 리뷰/.test(String(source.rawText || '')),
     toneStyle: source.toneStyle,
+    sentenceEnding: isSentenceEnding(source.sentenceEnding) ? source.sentenceEnding : undefined,
     product: productOf(source, mode, extra.price),
     policyPrompt: source.contentPolicyPrompt,
     searchBrief: homefeedSearchBrief(mode, source.homefeedSeo),

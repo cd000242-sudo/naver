@@ -11164,6 +11164,7 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
       textModel: narrativeTextModel,
       targetChars: normalized.targetChars,
       toneStyle: normalized.toneStyle,
+      sentenceEnding: normalized.sentenceEnding,
       context: normalized.context,
       agentProductPolicyContext: productPolicyContext,
       signal: inferSignal,

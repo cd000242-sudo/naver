@@ -9,6 +9,8 @@
 import { COMPACT_FACT_RULES, COMPACT_SHOPPING_LAW_RULES } from '../compactPrompt/compactFactRules.js';
 import { COMPACT_MEMO_RULE } from '../compactPrompt/compactVoiceRules.js';
 import { isInfoMode, type CompactMode } from '../compactPrompt/compactOutput.js';
+import type { SentenceEnding } from '../sentenceEnding.js';
+import { deskEndingRule, findEndingHints } from './deskEndings.js';
 import { findDeskHints } from './deskHints.js';
 import { BUSINESS_FINDINGS, INFO_FINDINGS, INFO_VOICE } from './deskInfoVoice.js';
 import { DESK_TITLE_OUTPUT, DESK_TITLE_RULES, rivalTitlesRule, titleSubjectRule } from './deskTitles.js';
@@ -71,6 +73,7 @@ export function buildDeskPrompt(input: {
   readonly keyword?: string;
   /** The person wants the article found by search too: a title without the subject of the keyword is thrown away. */
   readonly searched?: boolean;
+  readonly ending?: SentenceEnding;
   /** Titles on the result page right now (content/searchStudy); the new title is chosen among them. */
   readonly rivals?: readonly string[];
   /** The writer's own experience and the person's own request: the desk must not edit either of them away. */
@@ -78,7 +81,7 @@ export function buildDeskPrompt(input: {
   readonly request?: string;
 }): string {
   const shopping = input.mode === 'affiliate';
-  const hints = findDeskHints(input.article, input.mode);
+  const hints = [...(input.ending ? findEndingHints(input.article, input.ending) : []), ...findDeskHints(input.article, input.mode)];
   const info = isInfoMode(input.mode);
   const retitle = input.mode === 'homefeed' && !input.titleLocked;
   const voice = shopping ? SHOPPING_VOICE : info ? INFO_VOICE : HOMEFEED_VOICE;
@@ -106,7 +109,7 @@ ${COMPACT_FACT_RULES}
 ${shopping ? `\n${COMPACT_SHOPPING_LAW_RULES}\n` : ''}
 [고치는 법]
 - 고칠 곳만 많아야 ${MAX_DESK_EDITS}곳. 글 전체를 다시 쓰지 않는다. 고칠 데가 없으면 "고칠 곳 없음"이라고만 쓴다.
-- 고친 줄은 원래 글의 줄 길이에 맞춘다. ${info ? '문장 끝 마침표는 원래 글을 따른다.' : '줄 끝 마침표는 찍지 않는다.'}
+- 고친 줄은 원래 글의 줄 길이에 맞춘다. ${info ? '문장 끝 마침표는 원래 글을 따른다.' : '줄 끝 마침표는 찍지 않는다.'}${input.ending ? ` ${deskEndingRule(input.ending)}` : ''}
 - 줄을 그냥 빼는 것은 사실이 틀렸을 때와 군더더기일 때뿐이다. 군더더기는 앱이 짚은 줄이거나, 앞에서 한 말을 되풀이하는 줄이다. 되풀이하는 줄이면 근거 자리에 앞에서 그 말을 한 줄을 글에서 그대로 옮긴다.
 - 사실을 고치거나 새로 넣으면 자료에서 그대로 옮긴 구절을 근거로 붙인다. 근거가 자료에 없으면 앱이 그 고침을 버린다.
 - 숫자 하나 때문에 줄을 통째로 빼지 않는다. 고칠 수 있으면 고친다.
