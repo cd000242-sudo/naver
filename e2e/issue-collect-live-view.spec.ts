@@ -96,10 +96,16 @@ test('진행 창에 가져온 사진과 참고한 표지가 뜨고, 취소가 �
     box.innerHTML = ['소제목 가', '소제목 나']
       .map(title => `<div class="prompt-item" data-heading-title="${title}"><div class="prompt-text">${title} 장면</div></div>`).join('');
     (document.getElementById('image-title') as HTMLInputElement).value = '확인용 주제';
-    (document.getElementById('ai-auto-collect-save-btn') as HTMLButtonElement).click();
   });
 
-  await mainWindow.locator('[data-issue-vision-pick="caption"]').click();
+  // The button is wired several start-up steps after the readiness mark in beforeAll, so on a busy machine a first press can
+  // come too early. Press until the question appears; the button is disabled while a collection is running.
+  const caption = mainWindow.locator('[data-issue-vision-pick="caption"]');
+  await expect(async () => {
+    await mainWindow.evaluate(() => (document.getElementById('ai-auto-collect-save-btn') as HTMLButtonElement).click());
+    await expect(caption).toBeVisible({ timeout: 5_000 });
+  }).toPass({ timeout: 45_000 });
+  await caption.click();
 
   const gallery = mainWindow.locator('#ai-progress-photos');
   await expect(gallery).toContainText('가져온 사진 2장', { timeout: 20_000 });

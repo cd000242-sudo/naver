@@ -229,23 +229,24 @@ function getUrlsAsString(): string {
 // 로그 DOM 배치 업데이트 시스템
 // ============================================
 let _logUpdatePending = false;
-const _logPendingEntries: { message: string; timestamp: string }[] = [];
+// Each line remembers its own boxes: lines of different boxes can wait for the same frame.
+const _logPendingEntries: { message: string; timestamp: string; outputs: HTMLElement[] }[] = [];
 
-function _flushLogEntries(logOutputs: HTMLElement[]): void {
+function _flushLogEntries(): void {
   const entries = _logPendingEntries.splice(0);
   _logUpdatePending = false;
 
   if (entries.length === 0) return;
 
   // DocumentFragment로 DOM 조작 최소화
-  logOutputs.forEach(currentLogOutput => {
+  new Set(entries.flatMap(entry => entry.outputs)).forEach(currentLogOutput => {
     // 기존 로그 지우기 (너무 많이 쌓이지 않도록, 200개까지 유지)
     while (currentLogOutput.children.length > 200) {
       currentLogOutput.removeChild(currentLogOutput.firstChild!);
     }
 
     const fragment = document.createDocumentFragment();
-    entries.forEach(({ message, timestamp }) => {
+    entries.filter(entry => entry.outputs.includes(currentLogOutput)).forEach(({ message, timestamp }) => {
       const logEntry = document.createElement('div');
       logEntry.className = 'log-entry';
       logEntry.style.cssText = `
@@ -336,14 +337,10 @@ function appendLog(message: string, logOutputId?: string): void {
   });
 
   // ✅ [2026-02-08 FIX] requestAnimationFrame으로 DOM 업데이트 배치 — UI 깜빡거림 방지
+  _logPendingEntries.push({ message, timestamp, outputs: logOutputs });
   if (!_logUpdatePending) {
     _logUpdatePending = true;
-    _logPendingEntries.push({ message, timestamp });
-    requestAnimationFrame(() => {
-      _flushLogEntries(logOutputs);
-    });
-  } else {
-    _logPendingEntries.push({ message, timestamp });
+    requestAnimationFrame(_flushLogEntries);
   }
 }
 
