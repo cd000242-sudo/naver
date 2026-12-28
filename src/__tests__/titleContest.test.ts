@@ -1,11 +1,11 @@
-// A finished homefeed article gets its title from a contest: two writers, three readers, one check against the article (2026-12-27).
+// A finished homefeed article gets its title from a contest: two writers, three readers, two checks against the article: the facts and the order of events (2026-12-27).
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { StructuredContent } from '../contentGenerator';
 import type { HarmonyPacket } from '../content/agentHarmony/harmonyPacketTypes';
 import { CONTEST_EXAMPLES, ROSE_TITLES } from '../content/titleContest/contestExamples';
 import { followContestTitle, groundTitle } from '../content/titleContest/contestGround';
-import { DIRECTION_COUNT, buildCheckPrompt, buildTitleWriterPrompt, buildVotePrompt, parseCheck, parseVote, parseWrittenTitles, shuffled } from '../content/titleContest/contestPrompts';
+import { DIRECTION_COUNT, buildCheckPrompt, buildOrderPrompt, buildTitleWriterPrompt, buildVotePrompt, parseCheck, parseOrderCheck, parseVote, parseWrittenTitles, shuffled } from '../content/titleContest/contestPrompts';
 import { runTitleContest, type TitleContestInput } from '../content/titleContest/runTitleContest';
 
 const CURRENT = '개그맨 김두팔이 산 주식이 많이 오른 이야기';
@@ -28,18 +28,21 @@ const reader = (prompt: string, wanted: readonly string[]): string => {
   const place = (text: string): number => { const at = wanted.findIndex((title) => title.startsWith(text)); return at < 0 ? 99 : at; };
   return [...list].sort((a, b) => place(a.text) - place(b.text)).map(({ n }) => n).join(', ');
 };
-const verdicts = (prompt: string, bad: readonly string[]): string => [...(prompt.split('[자료 끝]').at(-1) ?? '').matchAll(/^(\d+)\. (.+)$/gmu)]
+const verdicts = (prompt: string, bad: readonly string[]): string => [...(prompt.split(/\[(?:자료|글) 끝\]/u).at(-1) ?? '').matchAll(/^(\d+)\. (.+)$/gmu)]
   .map((m) => (bad.includes(m[2]) ? `${m[1]}: X 글에 없는 일` : `${m[1]}: O`)).join('\n');
 
-interface Script { readonly lists?: readonly (readonly string[])[]; readonly wanted?: readonly string[]; readonly bad?: readonly string[]; readonly vote?: (prompt: string) => string; readonly check?: (prompt: string) => string }
+const orders = (prompt: string, bad: readonly string[]): string => `차례: 2009년 주식을 삼 → 지금 900만원\n${verdicts(prompt, bad).replace(/: (O|X).*$/gmu, '. (알게 되는 일) → $1 때')}`;
+
+interface Script { readonly lists?: readonly (readonly string[])[]; readonly wanted?: readonly string[]; readonly bad?: readonly string[]; readonly vote?: (prompt: string) => string; readonly check?: (prompt: string) => string; readonly events?: (prompt: string) => string }
 function play(script: Script = {}, extra: Partial<TitleContestInput> = {}) {
   const asked: string[] = []; const logs: string[] = [];
   const lists = script.lists ?? [[WRONG, GOOD, SECOND], [THIRD, FOURTH]];
   const call = async (prompt: string): Promise<string> => {
-    const kind = prompt.startsWith('네이버 블로그 글의 제목을 짓는다') ? 'write' : prompt.includes('[묶음 1]') ? 'vote' : 'check';
+    const kind = prompt.startsWith('네이버 블로그 글의 제목을 짓는다') ? 'write' : prompt.includes('[묶음 1]') ? 'vote' : prompt.includes('[글 끝]') ? 'order' : 'check';
     asked.push(kind);
     if (kind === 'write') return written(lists[asked.filter((k) => k === 'write').length - 1] ?? []);
     if (kind === 'vote') return script.vote ? script.vote(prompt) : reader(prompt, script.wanted ?? [WRONG, GOOD, SECOND, THIRD, FOURTH, CURRENT]);
+    if (kind === 'order') return script.events ? script.events(prompt) : orders(prompt, []);
     return script.check ? script.check(prompt) : verdicts(prompt, script.bad ?? [WRONG]);
   };
   const input: TitleContestInput = { content, mode: 'homefeed', provider: 'agent-claude', material: BODY, keyword: '김두팔 주식', titleLocked: false, resolveCall: async () => call, env: {}, onLog: (line) => logs.push(line), ...extra };
@@ -52,12 +55,19 @@ describe('제목 겨루기', () => {
     const { status, content: next, ground } = await result;
     expect(status).toBe('changed');
     expect(next.selectedTitle).toBe(GOOD);
-    expect(asked).toEqual(['write', 'write', 'vote', 'vote', 'vote', 'check']);
+    expect(asked).toEqual(['write', 'write', 'vote', 'vote', 'vote', 'check', 'order']);
     expect(next.titleCandidates?.[0]?.text).toBe(GOOD);
     expect(next.titleAlternatives).toEqual([SECOND, THIRD, FOURTH, CURRENT, '예전 후보 제목은 그대로 남아야 한다']);
     expect(ground?.body.join(' ')).toContain('900만원');
     expect(logs.join('\n')).toContain('글과 맞지 않아 뺌');
     expect(content.selectedTitle).toBe(CURRENT);
+  });
+
+  it('사실은 맞아도 때나 앞뒤가 어긋나면 빼고, 그 답을 못 받으면 지금 제목을 지킨다', async () => {
+    const { logs, result } = play({ events: (prompt) => orders(prompt, [GOOD]) });
+    await expect(result).resolves.toMatchObject({ status: 'changed', content: { selectedTitle: SECOND } });
+    expect(logs.join('\n')).toContain(`때나 앞뒤가 맞지 않아 뺌 — "${GOOD}"`);
+    await expect(play({ events: () => '' }).result).resolves.toMatchObject({ status: 'kept', content: { selectedTitle: CURRENT } });
   });
 
   it('지금 제목이 맨 앞이면 그대로 둔다', async () => {
@@ -120,12 +130,15 @@ describe('제목 겨루기의 물음과 답 읽기', () => {
   it('두 방향이 서로 다르고, 글과 이미 뜬 제목을 함께 보여 준다', () => {
     const prompts = Array.from({ length: DIRECTION_COUNT }, (_v, direction) => buildTitleWriterPrompt({ direction, article: BODY, keyword: '김두팔 주식', rivals: ['가나다라 제목', '마바사아 제목', '자차카타 제목'] }));
     expect(new Set(prompts).size).toBe(2);
+    for (const prompt of prompts) expect(prompt).toContain('2. 때와 앞뒤가 맞는다.');
     for (const prompt of prompts) { expect(prompt).toContain('그냥 잊고 살았어요'); expect(prompt).toContain('- 자차카타 제목'); }
     expect(buildTitleWriterPrompt({ direction: 0, article: BODY, keyword: '', rivals: ['하나뿐'] })).not.toContain('하나뿐');
   });
 
   it('찾은 사실은 제목으로 읽지 않고, 겹화살괄호나 굵은 글씨는 벗긴다', () => {
     expect(parseWrittenTitles(`1. 사실 하나를 적어 둔 줄은 제목이 아니다\n[제목]\n1. **${GOOD}**\n2) 「${SECOND}」\n3. 짧다`)).toEqual([GOOD, SECOND]);
+    // 2026-12-28: one writer noted the direction after its title.
+    expect(parseWrittenTitles(`[제목]\n1. ${GOOD} *(처지)*\n2. ${THIRD} (진짜 말)\n3. ${FOURTH} (후배도 웃었다)`)).toEqual([GOOD, THIRD, `${FOURTH} (후배도 웃었다)`]);
   });
 
   it('차례는 절반도 못 매기면 버린다', () => {
@@ -140,6 +153,13 @@ describe('제목 겨루기의 물음과 답 읽기', () => {
     expect(read.get(2)?.why).toBe('다른 사람의 일로 읽힘');
     expect(parseCheck('모두 괜찮습니다').size).toBe(0);
     expect(buildCheckPrompt(BODY, [GOOD])).toContain(`1. ${GOOD}`);
+    expect(buildOrderPrompt(BODY, [GOOD])).toMatch(/^때: [\s\S]*^까닭: [\s\S]*^임자: [\s\S]*^소식: /mu);
+  });
+
+  it('앞뒤를 본 답은 줄 끝에서 읽고, 차례를 적은 줄은 답으로 읽지 않는다', () => {
+    const read = parseOrderCheck('차례: 2009년 삼 → 오름\n1. (40만원이 900만원이 됐다) → O\n2. (지금 막 샀다) → **X** 때\n3) (누구 말인지 모르겠다) → X 임자\n4. 답을 못 함');
+    expect([0, 1, 2, 3].map((i) => read.get(i)?.ok)).toEqual([true, false, false, undefined]);
+    expect(read.get(1)?.why).toBe('때 (지금 막 샀다)');
   });
 
   it('보기는 지어낸 것이고, 묶음마다 뜬 것 하나에 안 뜬 것 넷이다', () => {

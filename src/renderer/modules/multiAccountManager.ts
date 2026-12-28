@@ -13,6 +13,7 @@ else installAccountSafetyControls();
 import { applyPendingArticleTablesToGeneratedContent } from './articleTableComposer.js';
 import { readSummaryTableOptionFromUi } from './contentGeneration.js';
 import { mergeCustomPrompt } from '../../contentRequestSections.js';
+import { decideKeywordPrefix } from '../../content/keywordTitlePrefixPolicy.js';
 import { buildRendererContentPolicyContext } from '../utils/contentPolicyContext.js';
 import {
     createShoppingAiBatchPlan,
@@ -3626,7 +3627,7 @@ async function initMultiAccountPublishModal() {
                         else if (keywordTitleOpts.useKeywordTitlePrefix) {
                             const keyword = String(keywordTitleOpts.keyword || '').trim();
                             const currentTitle = String(structuredContent.selectedTitle || '').trim();
-                            if (keyword && currentTitle && !currentTitle.startsWith(keyword)) {
+                            if (decideKeywordPrefix(keyword, currentTitle, queueItem.contentMode).shouldPrefix) {
                                 const cleaned = cleanKeywordFromTitle(keyword, currentTitle);
                                 const newTitle = cleaned ? `${keyword} ${cleaned}` : keyword;
                                 structuredContent.selectedTitle = newTitle;

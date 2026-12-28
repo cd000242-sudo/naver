@@ -17,7 +17,7 @@
 
 export interface KeywordPrefixDecision {
   readonly shouldPrefix: boolean;
-  readonly reason: 'absent' | 'already-covered' | 'starts-with-keyword' | 'empty';
+  readonly reason: 'absent' | 'already-covered' | 'names-subject' | 'starts-with-keyword' | 'empty';
   /** 제목에 이미 들어 있는 키워드 토큰 수 / 전체 토큰 수. */
   readonly coveredTokens: number;
   readonly totalTokens: number;
@@ -86,7 +86,11 @@ export function coversAirportLook(keyword: string, title: string): boolean {
     && /재킷|자켓|치마|스커트|바지|팬츠|니트|코트|패딩|원피스|가방|부츠|블라우스|셔츠|드레스|데님|스니커즈|트렌치/.test(title);
 }
 
-export function decideKeywordPrefix(keyword: string, title: string): KeywordPrefixDecision {
+/**
+ * A homefeed title is one sentence somebody has to press. With its subject already in it, the search words glued in front only break it
+ * (2026-12-28: "이강인 최고의 영입상 후보 선정 확고한 주전으로는 …"). applyKeywordPrefixToTitle() has held to this since the homefeed prefix began.
+ */
+export function decideKeywordPrefix(keyword: string, title: string, mode?: string): KeywordPrefixDecision {
   const kw = String(keyword || '').trim();
   const t = String(title || '').trim();
   if (!kw || !t) {
@@ -112,6 +116,9 @@ export function decideKeywordPrefix(keyword: string, title: string): KeywordPref
   const titleNorm = normalize(t);
   const covered = tokens.filter((token) => titleNorm.includes(normalize(token))).length;
   const enough = covered * 3 >= tokens.length * 2 || coversAirportLook(kw,t); // 2/3 이상
+  if (!enough && mode === 'homefeed' && namesKeywordSubject(kw, t)) {
+    return { shouldPrefix: false, reason: 'names-subject', coveredTokens: covered, totalTokens: tokens.length };
+  }
 
   return {
     shouldPrefix: !enough,

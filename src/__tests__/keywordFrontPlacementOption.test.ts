@@ -37,7 +37,7 @@ describe('키워드 앞 배치 — 사용자 옵션 경로가 살아 있다', ()
     //   흩어진 토큰까지 본다). 계약은 그대로이고 위치만 바뀌었으므로 여기서는 호출을
     //   확인하고, 판정 자체는 keywordTitlePrefixPolicy.test.ts 가 직접 실행해 검증한다.
     const idx = src.indexOf('keywordTitleOpts.useKeywordTitlePrefix');
-    expect(src.slice(idx, idx + 900)).toMatch(/decideKeywordPrefix\(keyword, currentTitle\)/);
+    expect(src.slice(idx, idx + 900)).toMatch(/decideKeywordPrefix\(keyword, currentTitle, contentMode\)/);
     expect(src.slice(idx, idx + 900)).toMatch(/if \(!prefixDecision\.shouldPrefix\)/);
   });
 

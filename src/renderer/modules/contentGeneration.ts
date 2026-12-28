@@ -1615,10 +1615,11 @@ export async function generateContentFromKeywords(
           //   실측: 100점 제목에 "전현무 즉흥여행 논란"을 앞에 붙여 3점이 됐고,
           //   중복 제거로 73점까지만 회복했다. 기존 중복 제거는 연속 일치만 봐서
           //   토큰이 흩어져 있으면 못 잡는다.
-          const prefixDecision = decideKeywordPrefix(keyword, currentTitle);
+          const prefixDecision = decideKeywordPrefix(keyword, currentTitle, contentMode);
           if (!prefixDecision.shouldPrefix) {
-            appendLog(
-              `🔝 키워드 앞배치 건너뜀 (${prefixDecision.reason}`
+            appendLog(prefixDecision.reason === 'names-subject'
+              ? '🔝 키워드 앞배치 건너뜀 (홈판 제목에 주인공 이름이 이미 있어요)'
+              : `🔝 키워드 앞배치 건너뜀 (${prefixDecision.reason}`
               + `${prefixDecision.totalTokens > 0 ? `, ${prefixDecision.coveredTokens}/${prefixDecision.totalTokens} 토큰 이미 포함` : ''})`,
             );
           } else {

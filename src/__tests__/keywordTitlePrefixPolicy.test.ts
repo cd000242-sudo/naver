@@ -64,6 +64,25 @@ describe('판정 경계', () => {
   });
 });
 
+describe('홈판 제목', () => {
+  const 제목 = 'PSG에서 끝내 주전 못 잡았던 이강인, 옮긴 첫해에 최고의 선수 열 명';
+
+  it('주인공 이름이 있으면 검색어를 앞에 붙이지 않는다', () => {
+    const d = decideKeywordPrefix('이강인 최고의 영입상 후보 선정', 제목, 'homefeed');
+    expect(d.shouldPrefix).toBe(false);
+    expect(d.reason).toBe('names-subject');
+  });
+
+  it('주인공이 빠진 제목에는 붙인다', () => {
+    expect(decideKeywordPrefix('이강인 최고의 영입상 후보 선정', '옮긴 첫해에 상을 받을지도 모르는 그 선수', 'homefeed').shouldPrefix).toBe(true);
+  });
+
+  it('다른 모드의 판정은 그대로다', () => {
+    expect(decideKeywordPrefix('이강인 최고의 영입상 후보 선정', 제목).shouldPrefix).toBe(true);
+    expect(decideKeywordPrefix('이강인 최고의 영입상 후보 선정', 제목, 'seo').shouldPrefix).toBe(true);
+  });
+});
+
 describe('배선', () => {
   const src = readFileSync(new URL('../renderer/modules/contentGeneration.ts', import.meta.url), 'utf8');
 
@@ -73,6 +92,11 @@ describe('배선', () => {
     const prefixAt = src.indexOf('structuredContent.selectedTitle = `${keyword} ${cleaned}`');
     expect(decisionAt).toBeGreaterThan(-1);
     expect(decisionAt).toBeLessThan(prefixAt);
+  });
+
+  it('다중계정도 같은 판정을 쓴다', () => {
+    const multi = readFileSync(new URL('../renderer/modules/multiAccountManager.ts', import.meta.url), 'utf8');
+    expect(multi).toContain('decideKeywordPrefix(keyword, currentTitle, queueItem.contentMode).shouldPrefix');
   });
 
   it('건너뛴 이유를 로그로 남긴다', () => {

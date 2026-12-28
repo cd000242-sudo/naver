@@ -2,8 +2,9 @@
  * A finished homefeed article gets its title from a contest (2026-12-27, owner: "make it the best there is").
  *
  * Two writers look for titles in two directions, three readers trained on what rose and what did not put them in order without knowing
- * which one the article already has, and the front ones are checked against the article. The order the calls stand in is the one that was
- * measured (contestPrompts.ts). Same engine as the article, never another one. Any failure keeps the title the article has.
+ * which one the article already has, and the front ones are checked against the article: the facts, and apart from them the order of
+ * events (2026-12-28). The order the calls stand in is the one that was measured (contestPrompts.ts). Same engine as the article, never
+ * another one. Any failure keeps the title the article has.
  */
 import type { StructuredContent } from '../../contentGenerator';
 import { buildArticleModel, renderVisibleArticle } from '../../quality/critique/sectionModel.js';
@@ -12,13 +13,13 @@ import { createGuardContext, rejectReason, squash } from '../deskEdit/deskPatch.
 import { failureReason } from '../deskEdit/passTime.js';
 import { namesKeywordSubject } from '../keywordTitlePrefixPolicy.js';
 import { groundTitle, type TitleGround } from './contestGround.js';
-import { DIRECTION_COUNT, buildCheckPrompt, buildTitleWriterPrompt, buildVotePrompt, parseCheck, parseVote, parseWrittenTitles, shuffled } from './contestPrompts.js';
+import { DIRECTION_COUNT, buildCheckPrompt, buildOrderPrompt, buildTitleWriterPrompt, buildVotePrompt, parseCheck, parseOrderCheck, parseVote, parseWrittenTitles, shuffled } from './contestPrompts.js';
 
 /** "0" skips the step. */
 export const TITLE_CONTEST_ENV = 'BLN_TITLE_CONTEST';
 export const TITLE_CONTEST_TIMEOUT_MS = 5 * 60 * 1000;
 /**
- * Six calls: only where they come out of a monthly subscription, and only the engines that beat the title they had.
+ * Seven calls: only where they come out of a monthly subscription, and only the engines that beat the title they had.
  * Unseen stories, places of 8 (lower is better): Claude 5.4 -> 3.4 (50 stories, won 38 lost 11), Codex 4.1 -> 3.2 (25 stories, won 16 lost 4).
  */
 const MEASURED: ReadonlySet<string> = new Set(['agent-claude', 'agent-codex']);
@@ -26,7 +27,7 @@ const TAG = '[제목 겨루기]';
 const VOTES = 3;
 const MIN_VOTES = 2;
 const MIN_CANDIDATES = 4;
-const CHECKED = 6;
+const CHECKED = 8;
 const OTHERS_SHOWN = 3;
 const MIN_ARTICLE_CHARS = 150;
 
@@ -122,9 +123,12 @@ export async function runTitleContest(input: TitleContestInput): Promise<TitleCo
     if (ballots.length < MIN_VOTES) return keep('failed', '제목 차례를 매기지 못함');
     const ranked = order(titles, ballots);
     const front = ranked.slice(0, CHECKED);
-    const checks = parseCheck(await ask(buildCheckPrompt(article, front)));
-    const passed = front.filter((title, i) => checks.get(i)?.ok === true);
-    front.forEach((title, i) => { const check = checks.get(i); if (check && !check.ok) log(`글과 맞지 않아 뺌 — "${title}"${check.why ? ` (${check.why.slice(0, 80)})` : ''}`); });
+    const [facts, events] = await Promise.all([ask(buildCheckPrompt(article, front)).then(parseCheck), ask(buildOrderPrompt(article, front)).then(parseOrderCheck)]);
+    const passed = front.filter((_title, i) => facts.get(i)?.ok === true && events.get(i)?.ok === true);
+    front.forEach((title, i) => {
+      const [check, why] = facts.get(i)?.ok === false ? [facts.get(i), '글과'] : [events.get(i), '때나 앞뒤가'];
+      if (check && !check.ok) log(`${why} 맞지 않아 뺌 — "${title}"${check.why ? ` (${check.why.slice(0, 80)})` : ''}`);
+    });
     const seconds = Math.round((Date.now() - startedAt) / 1000);
     log(`새 제목 ${grounds.size}개, 차례를 매긴 눈 ${ballots.length}번 · ${seconds}초 — ${front.slice(0, 3).map((title, i) => `${i + 1}. ${title}`).join(' / ')}`);
     const [best] = passed;
