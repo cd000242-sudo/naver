@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T16:57:01.614Z",
+ "builtAt": "2026-12-28T17:07:05.276Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,15 +11,46 @@
  "measured": 25,
  "candidates": [
   {
+   "keyword": "경북대 학생총회 탄핵 규탄",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-28T15:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경북대 학생총회 5,746명 '전국 최대'...어둠 밝힌 청년들 \"권력, 역사 두...",
+     "press": "pn.or.kr",
+     "publishedAt": "2026-12-28T17:04:00.000Z",
+     "link": "https://www.pn.or.kr/news/articleView.html?idxno=34574"
+    },
+    {
+     "title": "대구·경북 대학생 1만여명 '대법원장 탄핵소추 규탄' 결의",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-28T17:02:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=566188"
+    },
+    {
+     "title": "경북대 학생총회 12년 만에 성사…재석 2103명, 2개 안건 상정",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-28T16:58:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634011"
+    }
+   ]
+  },
+  {
    "keyword": "삼성",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T15:30:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T15:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -42,75 +73,11 @@
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437238"
     }
    ]
-  },
-  {
-   "keyword": "경북대 총회, 거수 표결",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T15:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경북대 '대법원장 탄핵 규탄' 학생총회 12년 만에 성사…5700여명 참석(종...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T16:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014411031?sid=102"
-    },
-    {
-     "title": "경북대, 12년 만의 학생총회서 '曺탄핵 규탄안' 99.8% 찬성 가결…5700여...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T16:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625697?sid=102"
-    },
-    {
-     "title": "경북대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결…찬성 99.4%",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T16:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014411030?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "헌재 조희대 탄핵심판 진행",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T15:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵심판, 대법관 증인 채택 놓고 법리 공방",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-28T16:12:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125079"
-    },
-    {
-     "title": "'재판관 회피' 없이 조희대 탄핵심판...오늘 첫 변론준비기일",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T16:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453160?sid=102"
-    },
-    {
-     "title": "헌재, 오늘 조희대 대법원장 탄핵심판 첫 변론준비기일",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-28T16:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321802?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 503,
+  "flagged": 504,
   "matched": 224,
   "avgLeadMin": 1771,
   "recent": [
