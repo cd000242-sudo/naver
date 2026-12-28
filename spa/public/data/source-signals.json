@@ -8,32 +8,53 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "트럼프 쿠바 공습",
-          "title": "트럼프 쿠바 공습",
-          "rawKeyword": "트럼프 쿠바 공습",
+          "keyword": "트럼프 쿠바 군사행동",
+          "title": "트럼프 쿠바 군사행동",
+          "rawKeyword": "트럼프 쿠바 군사행동",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "쿠바 공습",
             "트럼프 임기",
             "트럼프 나무위키",
             "트럼프 이재명",
             "트럼프 탄핵",
             "트럼프 이란",
             "트럼프카드",
-            "트럼프 김정은"
+            "트럼프 김정은",
+            "트럼프 서명"
           ],
           "expansionSeed": "트럼프"
         },
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "경북대 총회 정족수 5746명",
-          "title": "경북대 총회 정족수 5746명",
-          "rawKeyword": "경북대 총회 정족수 5746명",
+          "keyword": "김민석 징계 기각",
+          "title": "김민석 징계 기각",
+          "rawKeyword": "김민석 징계 기각",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "멜로망스 김민석",
+            "김민석 국무총리",
+            "김민석 동생",
+            "김민석 사퇴",
+            "김민석 가수",
+            "김민석 태극기",
+            "김민석형",
+            "김민석 배우"
+          ],
+          "expansionSeed": "김민석"
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "경북대 총회 정족수 4000명 넘어",
+          "title": "경북대 총회 정족수 4000명 넘어",
+          "rawKeyword": "경북대 총회 정족수 4000명 넘어",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
           "source": "naver",
           "expansions": [
             "학생총회 정족수",
@@ -48,55 +69,13 @@
           "expansionSeed": "정족수"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "고려아연 가처분 기각",
-          "title": "고려아연 가처분 기각",
-          "rawKeyword": "고려아연 가처분 기각",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "고려아연 주가",
-            "고려아연 연봉",
-            "고려아연 채용",
-            "울산 고려아연",
-            "고려아연 배당금",
-            "고려아연 성과급",
-            "고려아연 영풍",
-            "고려아연 최윤범"
-          ],
-          "expansionSeed": "고려아연"
-        },
-        {
           "id": "naver-4",
           "rank": 4,
-          "keyword": "대한항공 단체전 2연패",
-          "title": "대한항공 단체전 2연패",
-          "rawKeyword": "대한항공 단체전 2연패",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "대한항공 마일리지",
-            "대한항공 고객센터",
-            "대한항공 주가",
-            "대한항공 채용",
-            "대한항공 예약",
-            "대한항공 스카이샵",
-            "대한항공 배구단",
-            "대한항공 유니폼"
-          ],
-          "expansionSeed": "대한항공"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
           "keyword": "전라남도",
           "title": "전라남도",
           "rawKeyword": "전라남도",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 97,
           "source": "naver",
           "expansions": [
             "전라남도 지도",
@@ -111,55 +90,55 @@
           "expansionSeed": "전라남도"
         },
         {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "공정위 쿠팡 현장조사",
+          "title": "공정위 쿠팡 현장조사",
+          "rawKeyword": "공정위 쿠팡 현장조사",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "쿠팡 공정위",
+            "공정위 현장조사",
+            "공정위 신고",
+            "두나무 공정위",
+            "공정위원장",
+            "공정위 문구",
+            "네이버 공정위",
+            "블로그 공정위 문구"
+          ],
+          "expansionSeed": "공정위"
+        },
+        {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "이랜드몰 챗봇 해킹",
-          "title": "이랜드몰 챗봇 해킹",
-          "rawKeyword": "이랜드몰 챗봇 해킹",
+          "keyword": "신유빈 대한항공 2연패",
+          "title": "신유빈 대한항공 2연패",
+          "rawKeyword": "신유빈 대한항공 2연패",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "이랜드몰 스파오",
-            "송도 이랜드몰",
-            "모던하우스 이랜드몰",
-            "이랜드몰 키즈",
-            "이랜드몰 상품권",
-            "이랜드몰 아울렛",
-            "이랜드몰 쿠폰",
-            "이랜드몰 할인"
+            "탁구 신유빈",
+            "신유빈쌀",
+            "신유빈 세제",
+            "신유빈 고향",
+            "신유빈 나무위키",
+            "신유빈 광고",
+            "탁구선수 신유빈",
+            "신유빈 당진"
           ],
-          "expansionSeed": "이랜드몰"
+          "expansionSeed": "신유빈"
         },
         {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "헌재 재판관 참여 유지",
-          "title": "헌재 재판관 참여 유지",
-          "rawKeyword": "헌재 재판관 참여 유지",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "헌재 재판관",
-            "헌재 재판관 수",
-            "헌재소장",
-            "헌재 탄핵",
-            "헌재 뜻",
-            "이종석 헌재소장",
-            "김상환 헌재소장",
-            "헌재판결"
-          ],
-          "expansionSeed": "헌재"
-        },
-        {
-          "id": "naver-8",
-          "rank": 8,
           "keyword": "롯데그룹",
           "title": "롯데그룹",
           "rawKeyword": "롯데그룹",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 94,
           "source": "naver",
           "expansions": [
             "롯데그룹 채용",
@@ -174,13 +153,13 @@
           "expansionSeed": "롯데그룹"
         },
         {
-          "id": "naver-9",
-          "rank": 9,
+          "id": "naver-8",
+          "rank": 8,
           "keyword": "손범수 부친상 진양혜 시부상",
           "title": "손범수 부친상 진양혜 시부상",
           "rawKeyword": "손범수 부친상 진양혜 시부상",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
+          "priority": 93,
           "source": "naver",
           "expansions": [
             "손범수달빛의원",
@@ -195,13 +174,13 @@
           "expansionSeed": "손범수"
         },
         {
-          "id": "naver-10",
-          "rank": 10,
+          "id": "naver-9",
+          "rank": 9,
           "keyword": "삼성전자",
           "title": "삼성",
           "rawKeyword": "삼성",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 91,
+          "priority": 92,
           "source": "naver",
           "expansions": [
             "삼성전자",
@@ -214,6 +193,27 @@
             "삼성닷컴"
           ],
           "expansionSeed": "삼성"
+        },
+        {
+          "id": "naver-10",
+          "rank": 10,
+          "keyword": "이랜드몰 챗봇 해킹",
+          "title": "이랜드몰 챗봇 해킹",
+          "rawKeyword": "이랜드몰 챗봇 해킹",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 91,
+          "source": "naver",
+          "expansions": [
+            "이랜드몰 스파오",
+            "송도 이랜드몰",
+            "모던하우스 이랜드몰",
+            "이랜드몰 키즈",
+            "이랜드몰 상품권",
+            "이랜드몰 아울렛",
+            "이랜드몰 쿠폰",
+            "이랜드몰 할인"
+          ],
+          "expansionSeed": "이랜드몰"
         }
       ]
     },
@@ -440,107 +440,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "트럼프 쿠바 공습",
-          "title": "트럼프 쿠바 공습",
-          "rawKeyword": "트럼프 쿠바 공습",
+          "keyword": "여자농구 하나은행 삼성생명",
+          "title": "여자농구 하나은행 삼성생명",
+          "rawKeyword": "여자농구 하나은행 삼성생명",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "쿠바 공습",
-            "트럼프 임기",
-            "트럼프 나무위키",
-            "트럼프 이재명",
-            "트럼프 탄핵",
-            "트럼프 이란",
-            "트럼프카드",
-            "트럼프 김정은"
+            "여자농구 순위",
+            "여자농구 일정",
+            "여자농구 갤러리",
+            "여자농구 올스타전",
+            "여자농구 예매",
+            "여자농구 중계",
+            "여자농구갤",
+            "신한은행 여자농구"
           ],
-          "expansionSeed": "트럼프"
+          "expansionSeed": "여자농구"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "경북대 학생총회 정족수",
-          "title": "경북대 학생총회 정족수",
-          "rawKeyword": "경북대 학생총회 정족수",
+          "keyword": "클라라 父 이승규",
+          "title": "클라라 父 이승규",
+          "rawKeyword": "클라라 父 이승규",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "학생총회 정족수",
-            "경북대 학생총회",
-            "정족수 뜻",
-            "정족수 기준",
-            "고려대 정족수",
-            "개의정족수",
-            "의결정족수",
-            "부산대 정족수"
+            "이승규 교수",
+            "코리아나 이승규",
+            "이승규 배우",
+            "이승규내과",
+            "이승규안과병원",
+            "클라라 자녀",
+            "클라라 나무위키",
+            "클라라 근황"
           ],
-          "expansionSeed": "정족수"
+          "expansionSeed": "이승규"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "하나은행 삼성생명 2연승",
-          "title": "하나은행 삼성생명 2연승",
-          "rawKeyword": "하나은행 삼성생명 2연승",
+          "keyword": "화사 대만 4억",
+          "title": "화사 대만 4억",
+          "rawKeyword": "화사 대만 4억",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "하나은행 고객센터",
-            "하나은행 atm",
-            "하나은행 영업시간",
-            "하나은행 농구단",
-            "하나은행 지점",
-            "하나은행 트래블카드",
-            "하나은행 환전",
-            "하나은행 인사"
+            "화사 굿굿바이",
+            "화사 치킨",
+            "화사 숏컷",
+            "화사 다이어트",
+            "화사랑",
+            "4억달러",
+            "4억페소",
+            "4억 대출 이자"
           ],
-          "expansionSeed": "하나은행"
+          "expansionSeed": "화사"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "손범수 부친상 진양혜",
-          "title": "손범수 부친상 진양혜",
-          "rawKeyword": "손범수 부친상 진양혜",
+          "keyword": "알아듣는다 감독이 중국",
+          "title": "알아듣는다 감독이 중국",
+          "rawKeyword": "알아듣는다 감독이 중국",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "손범수달빛의원",
-            "손범수 아나운서",
-            "청주 손범수내과",
-            "손범수내과",
-            "청주 손범수",
-            "운천동 손범수",
-            "손범수내과 약국",
-            "진양혜아나운서"
+            "중국 환율",
+            "중국집",
+            "중국 여행",
+            "중국 입국신고서",
+            "중국 이심",
+            "중국 무비자",
+            "중국 지도",
+            "중국 숫자 암호"
           ],
-          "expansionSeed": "손범수"
+          "expansionSeed": "중국"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "헌재 재판관 회피",
-          "title": "헌재 재판관 회피",
-          "rawKeyword": "헌재 재판관 회피",
+          "keyword": "현봉식 이준혁 70대",
+          "title": "현봉식 이준혁 70대",
+          "rawKeyword": "현봉식 이준혁 70대",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "헌재 재판관",
-            "헌재 재판관 수",
-            "헌재소장",
-            "헌재 탄핵",
-            "헌재 뜻",
-            "이종석 헌재소장",
-            "김상환 헌재소장",
-            "헌재판결"
+            "이준혁 배우",
+            "이준혁 나무위키",
+            "이준혁 드라마",
+            "시그널 이준혁",
+            "배우 이준혁",
+            "이준혁 더쿠",
+            "이준혁 각성",
+            "이준혁 공승연"
           ],
-          "expansionSeed": "헌재"
+          "expansionSeed": "이준혁"
         }
       ]
     },
@@ -1646,8 +1646,8 @@
             "최태원 재산"
           ],
           "expansionSeed": "신동엽",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-28T15:37:55.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122900061570693_1.jpg",
           "insight": {
@@ -1679,7 +1679,7 @@
               "신동엽, 재산 500억설에 능청..\"방송으로 번 게 아냐, 대대로 잘살아\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-28T17:09:53.055Z"
+            "collectedAt": "2026-12-28T19:09:32.780Z"
           }
         },
         {
@@ -1704,8 +1704,8 @@
             "조윤희 집"
           ],
           "expansionSeed": "조윤희",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-28T15:23:15.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122823002136864_1.jpg",
           "insight": {
@@ -1737,7 +1737,7 @@
               "'이동건과 이혼' 조윤희, 딸 로아에 입단속..\"밖에서 아빠 이름 부르지 마\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-28T17:09:53.055Z"
+            "collectedAt": "2026-12-28T19:09:32.780Z"
           }
         },
         {
@@ -1762,8 +1762,8 @@
             "김수용 심정지"
           ],
           "expansionSeed": "김수용",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-28T15:01:14.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122822280120213_1.jpg",
           "insight": {
@@ -1795,7 +1795,7 @@
               "김수용, 450억 주식 부자설 해명..\"수익률 -99%·상장폐지만 3번\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-28T17:09:53.055Z"
+            "collectedAt": "2026-12-28T19:09:32.780Z"
           }
         },
         {
@@ -1820,8 +1820,8 @@
             "31기 경수"
           ],
           "expansionSeed": "31기",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-28T15:00:21.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122823502793279_1.jpg",
           "insight": {
@@ -1853,7 +1853,7 @@
               "31기 옥순, '위장 결별' 작심 폭로에 영호도 입열었다..\"물어?\" 의미심장"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-28T17:09:53.055Z"
+            "collectedAt": "2026-12-28T19:09:32.780Z"
           }
         },
         {
@@ -1910,7 +1910,7 @@
               "김영희, 母 축의금 차별에 눈물..\"내가 버는 돈은 종이냐\" 울분"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-28T17:09:53.055Z"
+            "collectedAt": "2026-12-28T19:09:32.780Z"
           }
         },
         {
@@ -1967,7 +1967,7 @@
               "'18kg 감량' 황재균, '추노' 비주얼→건강이상설까지 돌더니..장발 정리하고 훈남 변신"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-28T17:09:53.055Z"
+            "collectedAt": "2026-12-28T19:09:32.780Z"
           }
         },
         {
@@ -2024,7 +2024,7 @@
               "'은퇴' 조진웅, 마지막 작품서 살아 돌아왔다..김혜수·이제훈과 해피엔딩"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-28T17:09:53.055Z"
+            "collectedAt": "2026-12-28T19:09:32.780Z"
           }
         },
         {
@@ -2081,7 +2081,7 @@
               "김수용, 심정지 후 맞은 환갑 \"남은 인생은 보너스..하루하루 소중해\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-28T17:09:53.055Z"
+            "collectedAt": "2026-12-28T19:09:32.780Z"
           }
         },
         {
@@ -2138,7 +2138,7 @@
               "수지, 쏟아지는 꽃다발에 파묻혔다..이진욱은 빈손 '미소만'"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-28T17:09:53.055Z"
+            "collectedAt": "2026-12-28T19:09:32.780Z"
           }
         },
         {
@@ -2195,11 +2195,11 @@
               "안재홍, 조우진 단죄 위해 목숨 내놨다..백골 사체로 발견"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-28T17:09:53.055Z"
+            "collectedAt": "2026-12-28T19:09:32.780Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-28T18:11:36.937Z"
+  "updatedAt": "2026-12-28T19:11:41.792Z"
 }
