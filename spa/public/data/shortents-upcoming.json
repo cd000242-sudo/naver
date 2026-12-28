@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T11:14:43.185Z",
+ "builtAt": "2026-12-28T11:24:47.346Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "헌재 조희대 탄핵 진행",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 52,
-   "recent20": 6,
-   "press": 42,
-   "firstArticleAt": "2026-12-28T09:45:00.000Z",
+   "articles90": 48,
+   "recent20": 1,
+   "press": 39,
+   "firstArticleAt": "2026-12-28T09:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,10 +29,10 @@
      "link": "https://n.news.naver.com/mnews/article/081/0003712918?sid=102"
     },
     {
-     "title": "조희대 탄핵심판 첫 준비기일 D-1…헌재 \"현 재판부 그대로 진행\"",
-     "press": "obsnews.co.kr",
+     "title": "헌재 조희대 탄핵심판 현 재판부 구성대로 진행, 김상환·오영준 회피 안...",
+     "press": "businesspost.co.kr",
      "publishedAt": "2026-12-28T11:04:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548576"
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455470"
     },
     {
      "title": "헌재 “조희대 대법원장 탄핵심판, 재판관 회피 없이 현재 구성대로 진...",
@@ -43,14 +43,14 @@
    ]
   },
   {
-   "keyword": "노사 잠정합의 쟁의 중단",
+   "keyword": "삼성바이오 노사 합의 쟁의 중단",
    "sources": [
     "nate"
    ],
-   "articles90": 21,
+   "articles90": 10,
    "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-28T09:46:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-28T09:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -61,48 +61,16 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003171434?sid=101"
     },
     {
-     "title": "삼성바이오 노사, 교섭 1년 만에 임단협 잠정합의",
-     "press": "segye.com",
-     "publishedAt": "2026-12-28T10:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186419?sid=101"
-    },
-    {
      "title": "삼성바이오로직스 오는 31일 노사갈등 마무리할까…1년만의 합의안",
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-28T10:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001277768?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 쿠바 추가 공격 없다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-28T09:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "쿠바, 美 타격에 \"정당화할 수 없는 침략…국제법 위반\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-28T11:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005370670?sid=104"
     },
     {
-     "title": "트럼프, 결국 쿠바 공습…1961년 피그스만 이래 첫 직접 충돌[트럼프 2기...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-28T11:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002472367?sid=104"
-    },
-    {
-     "title": "쿠바 정부, 美 공습 규탄…\"정당화할 수 없는 침략 행위\"(종합)",
+     "title": "삼성바이오로직스 노사, 임단협 잠정합의…29~30일 찬반 투표",
      "press": "news1.kr",
-     "publishedAt": "2026-12-28T10:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368810?sid=104"
+     "publishedAt": "2026-12-28T10:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368798?sid=105"
     }
    ]
   },
@@ -112,24 +80,24 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-28T09:47:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T09:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "iM금융지주 황병우 연임 사실상 확정, 내년 3월 주총 거쳐 두 번째 임기...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-28T11:10:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455471"
-    },
     {
      "title": "황병우 iM금융 회장 연임⋯차기 회장 최종 후보 추천",
      "press": "inews24.com",
      "publishedAt": "2026-12-28T11:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/031/0001087628?sid=101"
+    },
+    {
+     "title": "iM금융지주 황병우 연임 사실상 확정, 내년 3월 주총 거쳐 두 번째 임기...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-28T11:10:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455471"
     },
     {
      "title": "황병우 iM금융 회장 연임…\"시중금융그룹 안착 적임자\"",
@@ -145,7 +113,7 @@
     "google"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-12-28T10:02:00.000Z",
    "exclusive": false,
@@ -164,7 +132,7 @@
      "link": "http://www.weeklytoday.com/news/articleView.html?idxno=807095"
     },
     {
-     "title": "신당 창당 선 그은 한동훈 “복당할 것”…도보행진 마친 장동혁 “들불...",
+     "title": "신당 창당 선 그은 한동훈…도보행진 마친 장동혁",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-28T10:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002838924?sid=100"
@@ -176,13 +144,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T09:46:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-28T09:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "검찰총장 후보 4명 압축...박철우·성창익·여운국·이정현",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-28T11:20:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/329346/?sc=Naver"
+    },
     {
      "title": "검찰총장 후보에 박철우·성창익·여운국·이정현…판사 출신도(종합2보...",
      "press": "yna.co.kr",
@@ -194,12 +168,6 @@
      "press": "lec.co.kr",
      "publishedAt": "2026-12-28T10:58:00.000Z",
      "link": "http://www.lec.co.kr/news/articleView.html?idxno=753266"
-    },
-    {
-     "title": "이정현·박철우·여운국·성창익…檢총장 후보 압축",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T10:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783847?sid=102"
     }
    ]
   },
@@ -209,12 +177,18 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-28T09:45:00.000Z",
+   "firstArticleAt": "2026-12-28T09:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "카카오클라우드도 뚫렸다…개인정보·인증정보 유출 정황",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-28T11:14:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725836"
+    },
     {
      "title": "카카오클라우드 뚫렸다…NHN·네이버 이어 클라우드 해킹 확산",
      "press": "sedaily.com",
@@ -226,12 +200,6 @@
      "press": "dealsite.co.kr",
      "publishedAt": "2026-12-28T10:42:00.000Z",
      "link": "https://dealsite.co.kr/articles/175438"
-    },
-    {
-     "title": "카카오클라우드도 뚫렸다…개인정보 접근 인증키도 유출",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-28T10:26:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612280178"
     }
    ]
   },
@@ -268,66 +236,34 @@
    ]
   },
   {
-   "keyword": "관세사 수석",
+   "keyword": "가족관계증명서",
    "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T10:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, '관세사 수석' 남편도 수사…화공기술사 AI커닝 의혹",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T11:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014410887?sid=102"
-    },
-    {
-     "title": "‘AI 부정' 의혹 관세사 수석 합격자 남편도 입건…기술사 시험서 부정...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-28T11:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838926?sid=102"
-    },
-    {
-     "title": "경찰, 화공안전사 'AI 부정행위' 수사…관세사 수석 합격자의 남편",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T10:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524263?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "아티스트컴퍼니 손배소 승소",
-   "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-28T09:48:00.000Z",
+   "firstArticleAt": "2026-12-28T10:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이정재·아티스트컴퍼니, 前래몽래인 대표 상대 손배소 최종 승소",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T10:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575695?sid=102"
+     "title": "'가족관계증명서' 박세영-박솔라, 몸싸움 도중 계단서 동반 추락 \"태어...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-28T11:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332704"
     },
     {
-     "title": "이정재 측, 래몽래인 전 대표 상대 손배소 최종 승소",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-28T09:56:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312026"
+     "title": "박솔라, 박세영 향한 분노 폭발…계단서 동반 추락('가족관계증명서')[...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-28T10:46:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1798454523533395006"
     },
     {
-     "title": "이정재 손 들어줬다…아티스트컴퍼니, 래몽래인 前 대표 상대 최종 승소",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-28T09:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000502478"
+     "title": "'가족관계증명서' 박세영, 얼굴 공개하고 박솔라 악행 폭로",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-28T10:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794589"
     }
    ]
   },
@@ -359,12 +295,12 @@
      "title": "경북대 학생총회, 입장과 동시에 '운동장 둘러싼 학생들'",
      "press": "news1.kr",
      "publishedAt": "2026-12-28T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368757?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009368759?sid=102"
     }
    ]
   },
   {
-   "keyword": "르세라핌 딥페이크 4만건 삭제",
+   "keyword": "르세라핌 4만 딥페이크 삭제",
    "sources": [
     "nate"
    ],
@@ -398,9 +334,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 505,
-  "matched": 207,
-  "avgLeadMin": 1787,
+  "flagged": 504,
+  "matched": 206,
+  "avgLeadMin": 1749,
   "recent": [
    {
     "keyword": "시장",
