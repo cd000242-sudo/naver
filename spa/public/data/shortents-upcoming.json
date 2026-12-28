@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T22:39:10.333Z",
+ "builtAt": "2026-12-28T22:49:14.228Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "반도체",
@@ -17,62 +17,61 @@
     "google"
    ],
    "articles90": 22,
-   "recent20": 7,
-   "press": 21,
-   "firstArticleAt": "2026-12-28T22:01:00.000Z",
+   "recent20": 9,
+   "press": 20,
+   "firstArticleAt": "2026-12-28T22:02:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "호남 반도체 산업은 속도 내는데…전남공고 마이스터고 전환 ‘표류’",
-     "press": "geconomy.co.kr",
-     "publishedAt": "2026-12-28T22:36:00.000Z",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=327218"
+     "title": "뉴욕증시, 쿠바 공습·반도체 수출 규제에 일제히 하락...국제유가도 약...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-28T22:46:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74888"
     },
     {
-     "title": "뉴욕증시, 美쿠바 기습 공습·반도체 규제 강화에 하락…나스닥 0.4%↓",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-28T22:34:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892267"
+     "title": "\"서진시스템, ESS 정상화·반도체 호조에 내년 고성장 기대\"-SK",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-28T22:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005370741?sid=101"
     },
     {
-     "title": "美증시 나스닥100 '하락'..반도체장비주 '급등', 테슬라·마이크론 '뚝'",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-12-28T22:34:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174387"
+     "title": "뉴욕증시, 美 쿠바 공습·반도체 수출 규제에 하락···국제유가도 약...",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-28T22:44:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163681"
     }
    ]
   },
   {
    "keyword": "조희대 탄핵 반대",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 11,
+   "articles90": 24,
+   "recent20": 9,
    "press": 19,
-   "firstArticleAt": "2026-12-28T21:12:00.000Z",
+   "firstArticleAt": "2026-12-28T21:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵심판 첫 공방…'소추 적법성' 놓고 충돌",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-28T22:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124636?sid=102"
+     "title": "'밤샘 학생총회' 강원권 대학 3곳 '대법원장 탄핵 규탄' 결의",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T22:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224696?sid=102"
     },
     {
-     "title": "금오공대 학생총회서 대법원장 탄핵 규탄안 가결…99.2% 찬성",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-28T22:36:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439472"
+     "title": "음흉한 조희대, 직진하는 이재명... '어떡할래, 민주당?'",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-28T22:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540976?sid=100"
     },
     {
-     "title": "한동훈 “탄핵반대 배후? 알려주겠다···대한민국 헌법”",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-28T22:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054418?sid=100"
+     "title": "오늘 '조희대 탄핵심판' 첫 변론준비기일...핵심 쟁점은? [뉴스타트]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T22:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453213?sid=100"
     }
    ]
   },
@@ -82,10 +81,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 16,
-   "recent20": 8,
-   "press": 13,
-   "firstArticleAt": "2026-12-28T21:13:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-28T21:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -102,74 +101,107 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009369191?sid=104"
     },
     {
-     "title": "아파트·상가 사이 보행로 누구나 이용…도시계획부터 관리",
-     "press": "dailian.co.kr",
+     "title": "[포토] 독일 아파트 붕괴 현장 투입된 구조대",
+     "press": "news1.kr",
      "publishedAt": "2026-12-28T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171494?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/421/0009369176?sid=104"
     }
    ]
   },
   {
-   "keyword": "김민석 징계 기각",
+   "keyword": "솔로라서2 한보름",
    "sources": [
     "daum"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T21:18:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T21:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석 징계 기각에 친청계 일제히 반발...\"아니면 말고 식\"",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-28T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984611?sid=100"
+     "title": "한보름에겐 결혼 권한 조윤희·클라라…‘또’ 한 글자에 대답 갈렸다",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T22:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001151666"
     },
     {
-     "title": "김민석 \"조희대 탄핵, 거취 연결 사안 아냐\" 선 긋기…'대선 때 파기환...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-28T22:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984608?sid=100"
+     "title": "솔로라서2 4회 한보름 결혼 고민 새 집 공개… 클라라 레깅스 시구 해명",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-28T22:10:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088904"
     },
     {
-     "title": "조선 \"김민석 탄핵 책임 회피, 선거 통해 유권자들이 책임 물을 것\"",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-28T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139492?sid=102"
+     "title": "'솔로라서2' 한보름 원형탈모 고백-이중 샴푸+결혼 고민",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-28T21:40:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97588"
     }
    ]
   },
   {
-   "keyword": "아내가 결혼지옥 동거",
+   "keyword": "한화오션",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T21:18:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-28T22:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"이혼 전, 전 남편·현 남편 함께 살았다\"… '결혼지옥' 씹어 먹은 재혼...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-28T22:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004136708"
+     "title": "[코스피·코스닥,현대로템 한화오션 브이엠 SNT에너지 IPARK현대산업개발...",
+     "press": "public25.com",
+     "publishedAt": "2026-12-28T22:44:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=61151"
     },
     {
-     "title": "'결혼지옥' 역대급 쓰리샷...전남편·현남편과 함께 여행 간 아내 [전일...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-28T22:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094033"
+     "title": "한화오션, 거제사업장 중대재해로 생산중단..29일 작업 재개 예정",
+     "press": "kpenews.com",
+     "publishedAt": "2026-12-28T22:24:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4377625"
     },
     {
-     "title": "유부녀인데 다른 남자 만나 3년간 동거..아내 \"여자로서 살고 싶었다\" [...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-28T21:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498553"
+     "title": "글로벌 오일메이저 투자 방향 바뀌나…한화오션·성광벤드 수주 기대",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-28T22:24:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518567"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 징계 기각 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T21:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "與심판원, '신천지 의혹' 金징계청원 기각…鄭 \"신뢰 무너져\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-28T22:00:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793209"
+    },
+    {
+     "title": "최민희 '2년 정지' 일주일 만에 김민석은 '기각'…與 징계 형평성 논란",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-28T21:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171477?sid=100"
+    },
+    {
+     "title": "김민석 징계 청원 기각…정청래 \"민주당 공정한가\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T21:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413774?sid=102"
     }
    ]
   },
@@ -179,7 +211,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-28T22:00:00.000Z",
    "exclusive": true,
@@ -204,75 +236,11 @@
      "link": "https://www.g-enews.com/view.php?ud=202612290649544592bd56fbc3c_1"
     }
    ]
-  },
-  {
-   "keyword": "폭설",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T21:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "폭설·추위에 결항까지…연말 일본 삿포로 여행 괜찮을까?",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-28T22:34:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666095"
-    },
-    {
-     "title": "우박에 상품성 잃고 폭설에 냉해 위기…제주 감귤농가 시름",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171485?sid=101"
-    },
-    {
-     "title": "폭설 뒤 29일 맑음… 31일 연말 전국 다시 눈 수도권 1~5㎝",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-28T21:48:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088896"
-    }
-   ]
-  },
-  {
-   "keyword": "솔로라서2 한보름",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T21:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "솔로라서2 4회 한보름 결혼 고민 새 집 공개… 클라라 레깅스 시구 해명",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-28T22:10:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088904"
-    },
-    {
-     "title": "'솔로라서2' 한보름 원형탈모 고백-이중 샴푸+결혼 고민",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-28T21:40:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97588"
-    },
-    {
-     "title": "'솔로라서2' 한보름, '돌싱' 조윤희·클라라 결혼 추천과 고민",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-28T21:32:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97587"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 492,
+  "flagged": 491,
   "matched": 222,
   "avgLeadMin": 1584,
   "recent": [
