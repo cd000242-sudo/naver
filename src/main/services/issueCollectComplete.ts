@@ -1,19 +1,22 @@
 // src/main/services/issueCollectComplete.ts
 // [2026-12-25 사장님 "10분 동안 실컷 찾으면서 결과는 하나도 없어"] The whole "AI 자동 수집" as one bounded job:
 //   1) one plan, 2) a post about a service / scheme / place takes its public pages' own screens first,
-//   3) photo search only for the headings that are still empty, 4) whatever is still empty takes the closest material seen.
+//   3) photo search only for the headings that are still empty, 4) whatever is still empty takes the closest material seen,
+//   5) a cover that is only a portrait takes the story's scene when a heading found it (issueStoryCover).
 // Every step has a time limit, so the owner gets a filled post in minutes. The photo search itself (issueCollectWiden)
 // keeps its rules; nothing here loosens which photo counts as a good one.
 
 import { createCreditedFallbackSink } from '../../crawler/issueHarness/creditedFallback.js';
 import { isEntitySubject } from '../../crawler/issueHarness/entitySubject.js';
 import { seasonTopic } from '../../crawler/issueHarness/storyQuery.js';
+import type { FetchedCandidate } from '../../crawler/issueHarness/candidateFetcher.js';
 import type { PhashRegistry } from '../../crawler/issueHarness/funnel.js';
 import type { IssueCandidateImage, IssueCollectPayload, IssueHarnessOptions, IssueHarnessResult, IssueQueryPlan } from '../../crawler/issueHarness/types.js';
 import { isVisionEngineUnavailableError } from '../../crawler/issueHarness/visionEngineError.js';
 import { TIME_UP, type IssueCollectResult, type IssueWidenDeps } from './issueCollectWiden.js';
 import { fillLastResort } from './issueLastResort.js';
 import { collectOfficialScreens, emptyStats, type OfficialPassDeps } from './issueOfficialPass.js';
+import { storyCover } from './issueStoryCover.js';
 
 /** Photo search time: no new repair round after `soft`; the search is stopped at `hard`. Counted from the first photo search. */
 export const COLLECT_TIME = {
@@ -91,9 +94,14 @@ async function timedSearch(payload: IssueCollectPayload, options: IssueHarnessOp
 
 export async function collectComplete(article: IssueCollectPayload, given: IssueHarnessOptions, deps: CompleteDeps): Promise<IssueCollectResult> {
   const payload = seasonTopic(article);
+  const seen = new Map<string, FetchedCandidate>();
   const options: IssueHarnessOptions = {
     ...given, phashRegistry: given.phashRegistry ?? deps.newRegistry(), creditedFallbackSink: given.creditedFallbackSink ?? createCreditedFallbackSink(),
     visionBudget: given.visionBudget ?? { maxImages: 120, inspected: 0 },
+    onPhotosPlaced: (heading, photos) => {
+      photos.forEach(photo => seen.set(photo.candidate.url, photo));
+      given.onPhotosPlaced?.(heading, photos);
+    },
   };
   const registry = options.phashRegistry as PhashRegistry;
   const sink = options.creditedFallbackSink ?? createCreditedFallbackSink();
@@ -115,5 +123,5 @@ export async function collectComplete(article: IssueCollectPayload, given: Issue
     }
   })();
   const merged = mergeOfficial(official, found);
-  return given.signal?.aborted ? merged : fillLastResort(payload, plan, merged, sink, registry, options);
+  return given.signal?.aborted ? merged : storyCover(await fillLastResort(payload, plan, merged, sink, registry, options), seen, payload, plan, options);
 }
