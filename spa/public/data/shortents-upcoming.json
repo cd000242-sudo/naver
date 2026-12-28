@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T12:05:05.639Z",
+ "builtAt": "2026-12-28T12:15:09.139Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,34 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 규탄",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 55,
-   "recent20": 18,
-   "press": 35,
-   "firstArticleAt": "2026-12-28T10:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "숙명여대 재학·졸업생들 ‘曺 탄핵 규탄’ 시국선언…“정당성 입증해...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T12:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783859?sid=102"
-    },
-    {
-     "title": "전국 대학서 탄핵소추 논의…전북대 학생총회 소집",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T12:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940588?sid=161"
-    },
-    {
-     "title": "카이스트, 15년 만의 학생총회…'조희대 탄핵소추 규탄' 가결(상보)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368889?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "트럼프 쿠바 군사행동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
-   "recent20": 8,
-   "press": 31,
-   "firstArticleAt": "2026-12-28T10:39:00.000Z",
+   "articles90": 47,
+   "recent20": 13,
+   "press": 32,
+   "firstArticleAt": "2026-12-28T10:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "세계 공산당·좌파 정당 “美 쿠바 공습, 제국주의 침략... 트럼프는 민...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-28T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004017955?sid=104"
+     "title": "‘벼랑끝’ 트럼프, 쿠바 때렸다… 스텔스機 동원 폭탄 32발 투하",
+     "press": "segye.com",
+     "publishedAt": "2026-12-28T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186446?sid=104"
     },
     {
-     "title": "美, 쿠바 군사시설 때리고 협상 압박… 쿠바는 항전 선언",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-28T12:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461379"
+     "title": "서반구 반미 정권 제거… 트럼프 ‘돈로주의’ 극대화 [美, 쿠바 공습]",
+     "press": "segye.com",
+     "publishedAt": "2026-12-28T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186448?sid=104"
     },
     {
-     "title": "中, 미국의 쿠바 공습에 강력 반발…“군사행동 즉각 중단하라”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-28T11:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006431906?sid=104"
+     "title": "쿠바 공습 여파에 엔/달러 162엔 후반…\"본격 군사 행동 땐 엔저 더 심화...",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-28T12:10:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70383"
     }
    ]
   },
@@ -80,29 +48,29 @@
     "nate"
    ],
    "articles90": 31,
-   "recent20": 2,
-   "press": 25,
-   "firstArticleAt": "2026-12-28T10:36:00.000Z",
+   "recent20": 3,
+   "press": 26,
+   "firstArticleAt": "2026-12-28T10:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "영풍·MBK “1심서 인정한 권리남용…기각 납득 어려워” [시그널]",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T11:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697327?sid=101"
+     "title": "고려아연 이사 직무정지 가처분 기각…최윤범 측 이사회 우위 유지",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-28T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165158?sid=101"
     },
     {
-     "title": "\"본안 1심과 다른 결론\"…고려아연, 이사 6명 직무정지 면해",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-28T11:48:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908349"
+     "title": "법원, 영풍·MBK 제기한 이사 6명 직무정지 가처분 모두 기각…고려아연...",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-28T12:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002253559?sid=101"
     },
     {
-     "title": "고려아연 이사 6명 직무정지 신청 기각…최윤범, 이사회 주도권 지켜",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T11:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697324?sid=101"
+     "title": "법원, MBK·영풍 제기한 이사 직무 정지 가처분 기각…고려아연 \"작년 3...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T12:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014410915?sid=101"
     }
    ]
   },
@@ -111,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-28T10:43:00.000Z",
+   "articles90": 19,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-28T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "헌재, 김상환·오영준 회피 없이…9인 체제로 曺 탄핵 심리",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-28T12:06:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036041"
+    },
     {
      "title": "조희대 탄핵소추단, 헌재 재판부 유지에 \"당연하고 상식적\"",
      "press": "daejonilbo.com",
@@ -129,12 +103,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-28T11:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002453073?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "여운국",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T10:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李정부 첫 검찰총장 후보, 이정현-박철우-성창익-여운국 압축",
+     "press": "donga.com",
+     "publishedAt": "2026-12-28T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003772957?sid=102"
     },
     {
-     "title": "헌재 ‘재판부 유지’ 결정에 국회 탄핵소추단 “상식적…曺, 미련 버려...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-28T11:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742521?sid=100"
+     "title": "이재명 정부 첫 검찰총장 윤곽…박철우·성창익·여운국·이정현",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-28T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940591?sid=161"
+    },
+    {
+     "title": "이재명 정부 첫 검찰청장 후보에 이정현·박철우·여운국·성창익",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-28T12:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003491803?sid=100"
     }
    ]
   },
@@ -143,10 +143,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T10:39:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-28T10:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,66 +171,34 @@
    ]
   },
   {
-   "keyword": "여운국",
+   "keyword": "남겨서 뭐하게 김인권",
    "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T10:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 정부 첫 검찰총장 후보 4명 압축...박철우·성창익·여운국·이정...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T11:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453074?sid=102"
-    },
-    {
-     "title": "검찰총장 후보 4명 압축...박철우·성창익·여운국·이정현",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-28T11:20:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329346/?sc=Naver"
-    },
-    {
-     "title": "검찰총장 후보에 박철우·성창익·여운국·이정현…판사 출신도(종합2보...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T11:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524270?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "에이티즈 우영 많이 벌어서",
-   "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-28T10:46:00.000Z",
+   "firstArticleAt": "2026-12-28T11:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "에이티즈, ‘전세기 재벌설’ 해명…“일반 항공권보다 싸다” (짠한형...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-28T11:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003548683"
+     "title": "김인권, 이영자 미담 전하다 돌연 폭로..\"촬영 중 쫓겨나듯이 나가\" [남...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-28T11:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498513"
     },
     {
-     "title": "에이티즈 우영 \"돈 많이 벌어서 전세기? 전세기 대여가 더 싸다\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-28T11:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332709"
+     "title": "남겨서 뭐하게, 부산 대구뽈찜→한우 풀코스 맛집",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-28T11:08:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612280246"
     },
     {
-     "title": "에이티즈 전세기=재력 과시? 돈 얼마나 벌길래 “사실은‥” 반전 (짠한...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-28T10:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001200938"
+     "title": "'남겨서 뭐하게' 부산 대구뽈찜→한우 풀코스 한상으로 전하는 위로 밥...",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-28T11:02:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/307292"
     }
    ]
   },
@@ -265,20 +233,46 @@
      "link": "https://m.entertain.naver.com/article/108/0003498502"
     }
    ]
+  },
+  {
+   "keyword": "에이티즈 우영 많이 벌어서",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T10:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "에이티즈, ‘전세기 재벌설’ 해명…“일반 항공권보다 싸다” (짠한형...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-28T11:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003548683"
+    },
+    {
+     "title": "에이티즈 우영 \"돈 많이 벌어서 전세기? 전세기 대여가 더 싸다\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-28T11:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332709"
+    },
+    {
+     "title": "에이티즈 전세기=재력 과시? 돈 얼마나 벌길래 “사실은‥” 반전 (짠한...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-28T10:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001200938"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 508,
-  "matched": 226,
-  "avgLeadMin": 2273,
+  "flagged": 507,
+  "matched": 224,
+  "avgLeadMin": 2245,
   "recent": [
-   {
-    "keyword": "학생총회",
-    "hitKeyword": "경북대 학생총회 개회",
-    "hitAt": "2026-12-28T21:00:00+09:00",
-    "leadMin": 10068
-   },
    {
     "keyword": "모교 중앙대 학생총회",
     "hitKeyword": "경북대 학생총회 개회",
@@ -332,6 +326,12 @@
     "hitKeyword": "경북대 학생총회 개회",
     "hitAt": "2026-12-28T21:00:00+09:00",
     "leadMin": 9444
+   },
+   {
+    "keyword": "연세대 규탄안 가결",
+    "hitKeyword": "영남대 탄핵 규탄안 가결",
+    "hitAt": "2026-12-28T21:00:00+09:00",
+    "leadMin": 9323
    }
   ]
  }
