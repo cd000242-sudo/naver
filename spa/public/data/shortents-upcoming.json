@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T23:29:29.609Z",
+ "builtAt": "2026-12-28T23:39:33.145Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,165 +8,168 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "쿠바 공습과 반도체 규제",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 52,
-   "recent20": 16,
+   "articles90": 49,
+   "recent20": 10,
    "press": 44,
-   "firstArticleAt": "2026-12-28T22:01:00.000Z",
+   "firstArticleAt": "2026-12-28T22:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[서학개미 레이더] 마이크론 주가 2.25% 털렸다…AI 칩 규제 우려",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-28T23:28:00.000Z",
-     "link": "http://coinreaders.com/281714"
+     "title": "美 쿠바 공습에 꺾인 산타랠리...비트코인 4만 8000달러대로[디센터 시황...",
+     "press": "decenter.kr",
+     "publishedAt": "2026-12-28T23:32:00.000Z",
+     "link": "https://www.decenter.kr/article/20131910?ref=naverdc"
     },
     {
-     "title": "반도체 지수 회복에...SK하이닉스 프리마켓서 2% 가량 상승",
+     "title": "美 쿠바공습에도…프리마켓 SK하닉 2% 강세·삼전 강보합",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-28T23:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003066714?sid=101"
+    },
+    {
+     "title": "美 쿠바 공습에도 반발 매수세…삼전·하닉·희토류주 상승 [마켓시그널...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-28T23:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697406?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "쿠바 국민 안전 확인",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 31,
+   "recent20": 3,
+   "press": 29,
+   "firstArticleAt": "2026-12-28T22:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[미국 쿠바 공습] 외교부 \"현지 교민 20여명 안전 확인\"",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-28T23:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124639?sid=104"
+    },
+    {
+     "title": "쿠바 체류 20여명 韓국민 전원 무사..주쿠바대사 \"안전 모두 확인\"",
      "press": "fnnews.com",
-     "publishedAt": "2026-12-28T23:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625754?sid=101"
+     "publishedAt": "2026-12-28T23:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625759?sid=100"
     },
     {
-     "title": "비트코인, 美 쿠바 공습·반도체 규제 여파에 6500만원대 등락",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T23:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014411223?sid=101"
+     "title": "외교부 \"쿠바 현지 교민 20여명 모두 안전 확인\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-28T23:26:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036080"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 공공기관 이전",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 22,
+   "recent20": 5,
+   "press": 20,
+   "firstArticleAt": "2026-12-28T22:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 \"서울 사무실·주택 비라고 공공기관 이전…막아도 할 일 한다...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-28T23:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461206?sid=100"
+    },
+    {
+     "title": "이 대통령 “공공기관 지방 이전, 국민이 맡겨주신 힘으로 머뭇거림 없...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-28T23:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838963?sid=100"
+    },
+    {
+     "title": "김민석 \"한은 이전 문제 삼는 野, 논리적 근거 상실\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-28T23:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432013?sid=100"
     }
    ]
   },
   {
    "keyword": "황희찬 이달의 골",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-28T22:08:00.000Z",
+   "articles90": 20,
+   "recent20": 7,
+   "press": 19,
+   "firstArticleAt": "2026-12-28T22:27:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "황희찬, 샬케 데뷔골로 분데스리가 ‘12월 이달의 골’까지 수상",
+     "title": "친정 함부르크 상대로 쏜 한 방! 황희찬 '이달의 골' 선정",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-28T23:36:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011187"
+    },
+    {
+     "title": "샬케 황희찬 함부르크 이적 첫 골, 독일 분데스리가 12월 '이달의 골' 선...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-28T23:34:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065569135931339"
+    },
+    {
+     "title": "‘강렬했던 샬케 데뷔골’ 황희찬, 분데스리가 12월 이달의 골 수상",
      "press": "sportsseoul.com",
-     "publishedAt": "2026-12-28T23:22:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/468/0001290451"
-    },
-    {
-     "title": "황희찬, 샬케 데뷔골로 분데스리가 '12월 이달의 골' 수상",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-28T23:22:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97601"
-    },
-    {
-     "title": "황희찬, 샬케 첫 골로 분데스리가 12월 최고의 골 주인공",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-28T23:20:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634048"
+     "publishedAt": "2026-12-28T23:34:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/468/0001290455"
     }
    ]
   },
   {
-   "keyword": "아파트",
+   "keyword": "이동건",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T22:10:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T22:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "IPARK현대산업개발, 용산 이촌동 강변강서아파트 공공재건축 수주",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-28T23:20:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70374"
+     "title": "조윤희, 이동건과 이혼했어도 결혼 추천…정작 재혼은 “한 번으로 족해...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-28T23:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001312946"
     },
     {
-     "title": "새해 아파트 달라진다…리모델링 동의율 70%로 완화·종이팩 분리배출",
-     "press": "gpkorea.com",
-     "publishedAt": "2026-12-28T23:16:00.000Z",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=150050"
-    },
-    {
-     "title": "올해 가장 많이 찾아본 아파트는 '헬리오시티'…실거주 불만은 층간소음",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-28T23:12:00.000Z",
-     "link": "https://www.ajunews.com/view/20261229080910374"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 규탄결의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T22:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "밤사이 대학 학생총회 잇따라…대법원장 탄핵 규탄 결의",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-28T23:24:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100059"
-    },
-    {
-     "title": "인천대, 조희대 탄핵+유담 교수 임용 논란에 '부글부글'…규탄 결의",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-28T23:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224701?sid=102"
-    },
-    {
-     "title": "영남대·경북대 학생들 12년 만에 학생총회…조희대 탄핵소추 규탄",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-28T23:10:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369602"
-    }
-   ]
-  },
-  {
-   "keyword": "쿠바 교민 안전 확인",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-28T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "외교부 \"쿠바 현지 교민 20여명 모두 안전 확인\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-28T23:26:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036080"
-    },
-    {
-     "title": "외교부, 미국 쿠바 공습에 현지 교민 20여명 안전 확인…여행경보 3단계...",
+     "title": "'솔로라서2' 조윤희, 딸이 '윤희야'-이동건은 이동차로 불러",
      "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-28T23:16:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97600"
+     "publishedAt": "2026-12-28T23:02:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97597"
     },
     {
-     "title": "외교부, 쿠바 여행경보 3단계 상향...\"교민 20여명 안전 확인\"",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-28T23:10:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/50019"
+     "title": "‘이혼’ 조윤희, 결국 이동건과 결혼생활 입 열었다 “재혼 안해…한 ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-28T22:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659148"
     }
    ]
   },
@@ -175,10 +178,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 7,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-28T22:00:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-28T22:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -199,38 +202,6 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-28T22:50:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451596"
-    }
-   ]
-  },
-  {
-   "keyword": "이동건",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T22:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'솔로라서2' 조윤희, 딸이 '윤희야'-이동건은 이동차로 불러",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-28T23:02:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97597"
-    },
-    {
-     "title": "‘이혼’ 조윤희, 결국 이동건과 결혼생활 입 열었다 “재혼 안해…한 ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-28T22:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659148"
-    },
-    {
-     "title": "'이동건과 이혼' 조윤희 \"결혼 추천하지만…재혼? 한 번으로 족해\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T22:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009369205"
     }
    ]
   },
@@ -269,6 +240,7 @@
   {
    "keyword": "이수근 첫째 아들 졸업",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -297,46 +269,20 @@
      "link": "https://m.entertain.naver.com/article/440/0000058049"
     }
    ]
-  },
-  {
-   "keyword": "옥순, 영호 공개 폭로 시작",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T22:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[전문]31기 옥순, 영호에 재반격 “풀대출 개원 빚쟁이 우울증 멘헤라 ...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-28T23:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004479157"
-    },
-    {
-     "title": "31기 영호 폭로 \"옥순, 여친 생긴 다음날 병원 찾아와..부탁과 협박 구분...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-28T22:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004479152"
-    },
-    {
-     "title": "\"안쓰러울 지경\" 31기 옥순 폭로에 결국 입 열었다…영호, 늦은 밤 의미...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-28T22:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790832"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 492,
-  "matched": 215,
-  "avgLeadMin": 1584,
+  "flagged": 491,
+  "matched": 214,
+  "avgLeadMin": 1591,
   "recent": [
+   {
+    "keyword": "기업 체감경기 하락",
+    "hitKeyword": "기업 체감경기 하락",
+    "hitAt": "2026-12-29T08:30:00+09:00",
+    "leadMin": 111
+   },
    {
     "keyword": "재건축",
     "hitKeyword": "재건축 환수 재검토",
@@ -390,12 +336,6 @@
     "hitKeyword": "AI 대부 재앙 경고",
     "hitAt": "2026-12-29T06:00:00+09:00",
     "leadMin": 988
-   },
-   {
-    "keyword": "한은 세종 이전",
-    "hitKeyword": "한은 세종 이전 해명",
-    "hitAt": "2026-12-29T06:00:00+09:00",
-    "leadMin": 746
    }
   ]
  }
