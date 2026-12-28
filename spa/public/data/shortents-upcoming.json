@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T21:28:43.172Z",
+ "builtAt": "2026-12-28T21:38:46.613Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,50 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "삼성",
+   "keyword": "기업 체감경기 하락",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
-   "articles90": 19,
-   "recent20": 6,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T20:42:00.000Z",
+   "articles90": 21,
+   "recent20": 0,
+   "press": 21,
+   "firstArticleAt": "2026-12-28T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성중공업 4%대 낙폭…조선주 대체로 약세, HD한국조선해양은 1%대",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-28T21:20:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639681"
+     "title": "기업심리 두 달 연속 ‘뒷걸음’…제조업·비제조업 동반 하락",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-28T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171473?sid=101"
     },
     {
-     "title": "\"삼성전자 100주 있으면 53만원?\"…오늘 샀다면 한푼도 못 받는다, 왜?",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-28T21:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048293?sid=101"
+     "title": "12월 기업 체감경기 2년 만에 최대 하락...1월 전망 '뚝'",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453194?sid=101"
     },
     {
-     "title": "'꼴찌의 반란, WKBL 코트 강타' 하나은행, 삼성생명에 79-63 승리...최근...",
-     "press": "thesportstimes.co.kr",
-     "publishedAt": "2026-12-28T21:15:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/472/0000043025"
+     "title": "12월 기업 체감 경기, 2년 만에 최대폭 하락… “경쟁 심화 영향”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-28T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214478?sid=101"
     }
    ]
   },
   {
-   "keyword": "김민석 징계 기각",
+   "keyword": "아프리카 3대 거점",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T20:01:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남아공은 화장품, 케냐는 진단키트…무협, 아프리카 '거점별 맞춤 수출...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625711?sid=101"
+    },
+    {
+     "title": "“남아공·나이지리아·케냐 3대 거점 삼아 아프리카 판로 넓혀야”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-28T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697365?sid=101"
+    },
+    {
+     "title": "한국 수출서 아프리카 비중 1%대…\"남아공 등 3대거점 공략해야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524475?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 징계청원 기각",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -110,10 +142,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 500,
-  "matched": 229,
-  "avgLeadMin": 1587,
+  "flagged": 499,
+  "matched": 231,
+  "avgLeadMin": 1618,
   "recent": [
+   {
+    "keyword": "연세대 규탄 결의안 통과",
+    "hitKeyword": "부산 대학 결의안 채택",
+    "hitAt": "2026-12-29T06:30:00+09:00",
+    "leadMin": 10024
+   },
+   {
+    "keyword": "삼성",
+    "hitKeyword": "삼성 하이닉스 주가 전망",
+    "hitAt": "2026-12-29T06:30:00+09:00",
+    "leadMin": 333
+   },
+   {
+    "keyword": "트럼프 쿠바 공격",
+    "hitKeyword": "쿠바 공격 환율 상승",
+    "hitAt": "2026-12-29T06:30:00+09:00",
+    "leadMin": 21
+   },
    {
     "keyword": "힌턴 AI 체르노빌 경고",
     "hitKeyword": "AI 대부 재앙 경고",
@@ -155,24 +205,6 @@
     "hitKeyword": "경북대 탄핵 규탄 가결",
     "hitAt": "2026-12-29T06:00:00+09:00",
     "leadMin": 324
-   },
-   {
-    "keyword": "경북대 총회 거수 표결",
-    "hitKeyword": "경북대 탄핵 규탄 가결",
-    "hitAt": "2026-12-29T06:00:00+09:00",
-    "leadMin": 283
-   },
-   {
-    "keyword": "경북대 총회, 거수 표결",
-    "hitKeyword": "경북대 탄핵 규탄 가결",
-    "hitAt": "2026-12-29T06:00:00+09:00",
-    "leadMin": 263
-   },
-   {
-    "keyword": "경북대 학생총회 탄핵 규탄",
-    "hitKeyword": "경북대 탄핵 규탄 가결",
-    "hitAt": "2026-12-29T06:00:00+09:00",
-    "leadMin": 233
    }
   ]
  }
