@@ -2,6 +2,7 @@ import { kitFor, TITLE_FACTS, type HomeKit } from './homeKits';
 import { readDirection, type Direction } from './homeDirection';
 import { flowOf, frontLine } from './homeFront';
 import { angleOf, type AnglePack, type PackAngle } from './anglePack';
+import { BODY_BOUNDS, BOUND_CHECKS, LEFTOVER_FORM } from './writingBounds';
 
 /*
  * The home-feed writing guide (2026-12-24 owner: "writing by this guide alone should suit the home feed").
@@ -168,6 +169,7 @@ export function homeInstruction(w: WritingInput): string {
             '모르는 것은 본문에서 빼고 [확인할 것]에 적습니다. 읽는 사람이 꼭 알아야 하는 빈칸만 어디에 물어보면 되는지까지 적어 본문에 둡니다.',
             '한 문단에 숫자는 둘까지만 넣습니다. 센 숫자 하나만 남기고 나머지는 말로 풉니다.',
             '사람의 마음과 까닭을 짐작하지 않습니다. 본인이 한 말과 눈에 보이는 것만 씁니다.',
+            ...BODY_BOUNDS,
             '한 문단은 1~3문장으로 짧게 끊습니다.',
             '도입에서 꺼낸 장면을 가운데서 한 번 다시 불러 글을 한 줄로 잇습니다.',
             grave ? '사람이 다치거나 숨진 일, 수사와 재판이 걸린 일이므로 의견을 넣지 않고 확인된 사실만 차분하게 씁니다.' : '보는 눈이 갈리는 지점이 있으면 글쓴이의 생각을 한 문단만 넣습니다. "저는"으로 시작해 무엇이 왜 눈에 남았는지를 바로 말합니다. "저는 이렇게 봅니다" 같은 예고는 쓰지 않습니다.',
@@ -187,7 +189,7 @@ export function homeInstruction(w: WritingInput): string {
         ])),
         block('내보낼 모양', ['제목 1줄', '본문 (소제목은 앞뒤로 한 줄씩 비우기, 굵은 글씨 표시와 특수 기호 없이)',
             `해시태그 7~10개 (사람 이름, 작품이나 사건 이름, 분야 순서${w.terms?.length ? `. 사람들이 찾는 말: ${w.terms.join(', ')}` : ''})`,
-            '[확인할 것] 확인하지 못한 내용이 있을 때만'].join('\n')),
+            LEFTOVER_FORM].join('\n')),
         block('내보내기 전에 스스로 고치기', bullets([
             '제목이 약속한 답이 본문에 있는가',
             '제목과 상관없는 이야기가 섞이지 않았는가. 있으면 아까워도 지운다',
@@ -195,6 +197,7 @@ export function homeInstruction(w: WritingInput): string {
             '같은 사실을 두 번 쓴 곳이 없는가. 있으면 한쪽을 지운다',
             '날짜, 숫자, 따옴표 안의 말이 모두 자료에 있는가. 없으면 지운다',
             '본문에 "제목"이나 "이 글"이라는 말이 남아 있는가. 있으면 그 문장을 고친다',
+            ...BOUND_CHECKS,
         ])),
     ].filter(Boolean).join('\n\n');
 }

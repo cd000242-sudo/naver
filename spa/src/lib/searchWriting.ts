@@ -3,6 +3,8 @@
  * holds something back; a searcher wants the answer first. Used where a topic comes with a word people type or ask.
  * No line promises a rank.
  */
+import { BODY_BOUNDS, BOUND_CHECKS, LEFTOVER_FORM } from './writingBounds';
+
 export interface SearchInput {
     /** What people type, or the question they asked. */
     keyword: string;
@@ -43,6 +45,7 @@ export function searchInstruction({ keyword, asked = false, source, next = [], c
                 '소제목마다 답을 먼저 쓰고 까닭을 뒤에 붙입니다. 앞에서 한 말을 되풀이하지 않습니다.',
                 '세 가지 넘게 견줄 때만 표를 하나 넣습니다. 해야 할 일이 차례대로면 번호를 붙입니다.',
                 '한 문단은 1~3문장으로 짧게 끊습니다.',
+                ...BODY_BOUNDS,
                 ...care,
             ]),
         ].join('\n')),
@@ -52,11 +55,12 @@ export function searchInstruction({ keyword, asked = false, source, next = [], c
             '직접 겪지 않은 일을 겪은 것처럼 쓰지 않습니다.',
             '사진이 들어갈 자리에 [사진: 어떤 장면인지, 어디서 구하는지]를 적어 주세요. 캡처는 출처를 함께 적습니다.',
         ])),
-        block('내보낼 모양', '제목 1줄\n본문 (소제목은 앞뒤로 한 줄씩 비우기, 굵은 글씨 표시와 특수 기호 없이)\n해시태그 5~8개\n[확인할 것] 확인하지 못한 내용이 있을 때만'),
+        block('내보낼 모양', '제목 1줄\n본문 (소제목은 앞뒤로 한 줄씩 비우기, 굵은 글씨 표시와 특수 기호 없이)\n해시태그 5~8개\n' + LEFTOVER_FORM),
         block('내보내기 전에 스스로 고치기', bullets([
             '첫 문단만 읽어도 답을 알 수 있는가',
             '날짜, 숫자, 조건이 모두 자료에 있는가. 없으면 지운다',
             '빼도 뜻이 통하는 문장이 있는가. 있으면 뺀다',
+            ...BOUND_CHECKS,
         ])),
     ].join('\n\n');
 }
