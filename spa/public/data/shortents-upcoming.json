@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T07:33:18.999Z",
+ "builtAt": "2026-12-28T07:43:22.141Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,34 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "청년행진 발언 장동혁",
+   "keyword": "발언하는 장동혁 대표",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 38,
+   "articles90": 37,
    "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-28T06:12:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-28T06:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "장동혁 도보행진 마무리… 한동훈 \"히틀러·스탈린\"에 헌재 재판관회의",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-28T07:28:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088855"
-    },
-    {
-     "title": "대국민 보고대회 발언하는 장동혁 대표",
+     "title": "장동혁, 조 대법원장 탄핵 기각 촉구 발언",
      "press": "gukjenews.com",
-     "publishedAt": "2026-12-28T07:24:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794552"
+     "publishedAt": "2026-12-28T07:42:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794556"
     },
     {
-     "title": "[오마이포토] 도보행진 마침표 찍은 장동혁 대표",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-28T07:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540923?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "가습기살균제 위자료 4억원 배상",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T06:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "가습기살균제 사망자 위자료 기준 4억… 피해자들 \"국가·기업 책임 축소...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-28T07:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974049?sid=102"
+     "title": "발언 듣는 장동혁 대표",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T07:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016523972?sid=100"
     },
     {
-     "title": "가습기살균제 손해배상 기준 확정…사망 피해자 위자료 기준액 4억 원",
-     "press": "idomin.com",
-     "publishedAt": "2026-12-28T07:16:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2023264"
-    },
-    {
-     "title": "사망자 위자료 1인당 4억…가습기살균제 배상 기준 공개",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-28T07:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984518?sid=102"
+     "title": "\"한동훈 XX\" 외침에 장동혁 반응이?…한 \"테러 조장하나\" [포크뉴스]",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-28T07:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984526?sid=100"
     }
    ]
   },
@@ -81,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 14,
-   "recent20": 3,
+   "recent20": 2,
    "press": 14,
-   "firstArticleAt": "2026-12-28T06:08:00.000Z",
+   "firstArticleAt": "2026-12-28T06:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "공정위, 쿠팡 본사 현장조사…김범석 총수 지정 관련",
+     "press": "socialvalue.kr",
+     "publishedAt": "2026-12-28T07:40:00.000Z",
+     "link": "https://www.socialvalue.kr/news/view/1065598711202278"
+    },
     {
      "title": "공정위, 쿠팡 본사 현장조사…법인 동일인 지정 여부 주목",
      "press": "etnews.com",
@@ -98,12 +71,70 @@
      "press": "jasm.co.kr",
      "publishedAt": "2026-12-28T07:20:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/329330/?sc=Naver"
+    }
+   ]
+  },
+  {
+   "keyword": "공공기관 이전 반발 확산",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 6,
+   "press": 10,
+   "firstArticleAt": "2026-12-28T06:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경남혁신도시 있는 진주, 2차 공공기관 이전 계획 반발 확산",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016523978?sid=102"
     },
     {
-     "title": "공정위, 쿠팡 동일인 지정 관련 현장조사 착수",
+     "title": "세종시 공공기관 27곳 추가배정 후폭풍…행정수도 완성 연대 흔들",
+     "press": "cctoday.co.kr",
+     "publishedAt": "2026-12-28T07:40:00.000Z",
+     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242905"
+    },
+    {
+     "title": "[공공기관 15곳 전북행 의미와 과제] 대한민국 경제의 ‘결정권’도 옮...",
      "press": "viva100.com",
-     "publishedAt": "2026-12-28T07:20:00.000Z",
-     "link": "https://www.viva100.com/article/20261228500895"
+     "publishedAt": "2026-12-28T07:38:00.000Z",
+     "link": "https://www.viva100.com/article/20261228500979"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈 의원 외신기자 간담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T06:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "도보투쟁 끝 장동혁 눈물 글썽…외신간담회 한동훈 “국힘 복귀”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T07:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575658?sid=100"
+    },
+    {
+     "title": "장동혁 도보행진 마무리… 한동훈 \"히틀러·스탈린\"에 헌재 재판관회의",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-28T07:28:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088855"
+    },
+    {
+     "title": "한동훈, 외신 간담회서 국힘 복당 의지 강조…헌재에 曺탄핵 각하 촉구",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T07:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014410549?sid=100"
     }
    ]
   },
@@ -113,13 +144,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T06:28:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T06:36:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "전쟁이 끝난 지 반세기... 동남아가 찾는 불발탄 해법",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-28T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540928?sid=104"
+    },
     {
      "title": "트럼프 또 전쟁...\"쿠바 군시설 정밀타격\"",
      "press": "4th.kr",
@@ -131,53 +168,47 @@
      "press": "newsway.co.kr",
      "publishedAt": "2026-12-28T07:14:00.000Z",
      "link": "https://www.newsway.co.kr/news/view?ud=2026122813483978003"
-    },
-    {
-     "title": "‘폴더블 전쟁’ 호기롭게 참전했지만…끝내 갤럭시 못 넘은 아이폰 [20...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T07:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783624?sid=101"
     }
    ]
   },
   {
-   "keyword": "국가교육발전계획 발표하는 차정인",
+   "keyword": "이해민 AI미래기획수석",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T06:05:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-28T06:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김희정 교육위원장, 국가교육발전계획 시안 비판…\"대입 개편 빠진 반쪽...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-28T07:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794549"
+     "title": "이해민 AI수석 \"'모두의 AI' 피드백에 보상…'데이터 배당' 등 5~6가지 검...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-28T07:41:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261228001018"
     },
     {
-     "title": "수능 개편 빠진 ‘10년 교육계획’…국교위 ‘중장기 국가교육발전계획...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-28T07:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165094?sid=102"
+     "title": "이해민 \"2027년 AI정책, 성장·안전·기본사회 3대 축 추진\"",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-28T07:30:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760974"
     },
     {
-     "title": "국교위, 중장기 국가교육발전계획 시안 발표… 직업·연구·재정 등 고등...",
-     "press": "news.unn.net",
-     "publishedAt": "2026-12-28T06:32:00.000Z",
-     "link": "https://news.unn.net/news/articleView.html?idxno=603358"
+     "title": "이해민 AI수석 \"내년 AI 정책 3대 축은 성장·안전·기본사회\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-28T07:26:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174735"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 504,
-  "matched": 209,
-  "avgLeadMin": 1711,
+  "flagged": 502,
+  "matched": 207,
+  "avgLeadMin": 1680,
   "recent": [
    {
     "keyword": "공무원 시험 부정행위 방지",
