@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T08:43:46.255Z",
+ "builtAt": "2026-12-28T08:53:50.405Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "쿠바 군사시설 정밀 타격",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 96,
+   "recent20": 23,
+   "press": 77,
+   "firstArticleAt": "2026-12-28T07:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"미군·남부사령부, 쿠바 정밀 타격\"…드론·미사일 프로그램 제...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-28T08:52:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794690"
+    },
+    {
+     "title": "이란전 늪에서 허우적 트럼프, 쿠바에도 전쟁 도발",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T08:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224620?sid=104"
+    },
+    {
+     "title": "트럼프 쿠바 공습에 나스닥 선물 1%↓...“증시 크리스마스 평화 깨졌다...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T08:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575680?sid=101"
+    }
+   ]
+  },
   {
    "keyword": "미국 쿠바",
    "sources": [
     "google"
    ],
    "articles90": 92,
-   "recent20": 38,
-   "press": 70,
-   "firstArticleAt": "2026-12-28T07:58:00.000Z",
+   "recent20": 42,
+   "press": 66,
+   "firstArticleAt": "2026-12-28T08:09:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "베네수·이란 이어 쿠바까지 … 트럼프 폭주에 국제사회 '발칵'",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783783?sid=104"
+     "title": "트럼프 쿠바 공습 소식에 달러 강세 지속·가상화폐 가격 하락",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-28T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001544877?sid=104"
     },
     {
-     "title": "[환율마감] 원·달러 소폭 하락, 마감후 쿠바 이슈에 1340원 돌파",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-28T08:42:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666022"
+     "title": "쿠바 67년 쥐락펴락한 카스트로 일가…95세 라울이 여전히 실세",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-28T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005370558?sid=104"
     },
     {
-     "title": "美의 쿠바 공습 여파...비트코인·美선물지수↓·달러화↑",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-28T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000551720?sid=104"
+     "title": "美트럼프 '쿠바 공습'에 달러 강세...가상화폐 가격 하락",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-28T08:52:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793166"
     }
    ]
   },
@@ -48,29 +80,61 @@
     "nate"
    ],
    "articles90": 51,
-   "recent20": 10,
-   "press": 27,
-   "firstArticleAt": "2026-12-28T07:35:00.000Z",
+   "recent20": 6,
+   "press": 29,
+   "firstArticleAt": "2026-12-28T07:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'張외투쟁' 마치고 복귀한 장동혁 …\"이젠 어른들이 결과 만들때\"",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T08:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783808?sid=100"
+    },
+    {
+     "title": "194㎞ 도보행진 끝낸 장동혁… \"법치수호·대여투쟁 동력 될 것\"",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-28T08:48:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011113"
+    },
     {
      "title": "194㎞ 걸어서 국회 온 장동혁…한동훈, 외신에 “국힘 복귀할 것”",
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-28T08:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003712895?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이정현 올스타 투표 1위",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 21,
+   "recent20": 5,
+   "press": 20,
+   "firstArticleAt": "2026-12-28T07:25:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "프로농구 소노 이정현, 데뷔 첫 올스타 투표 1위",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T08:51:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/052/0002453001"
     },
     {
-     "title": "[현장] 국힘 장동혁 190km ‘탄핵 반대 청년행진’ 완주 : 막상 청년은 ...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-28T08:40:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/263306"
+     "title": "소노 이정현, 데뷔 첫 올스타 투표 1위 등극",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T08:48:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/410/0001151604"
     },
     {
-     "title": "장동혁 \"대한민국 망가뜨리지 못하도록\"…국민의힘 대국민 보고대회",
-     "press": "ilyosisa.co.kr",
-     "publishedAt": "2026-12-28T08:34:00.000Z",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259840"
+     "title": "프로농구 소노 이정현, '올스타 투표' 1위...LG 유기상 2위",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-28T08:48:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793165"
     }
    ]
   },
@@ -79,24 +143,24 @@
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 5,
+   "articles90": 24,
+   "recent20": 1,
    "press": 19,
    "firstArticleAt": "2026-12-28T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[종합] \"우직한 진심\"…류승룡x박해준 살린 형제애 '정가네'",
+     "press": "maxmovie.com",
+     "publishedAt": "2026-12-28T08:46:00.000Z",
+     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503673"
+    },
+    {
      "title": "“소고기 회식 금지령”..’30년 앙숙’ 류승룡→박해준, 송아지와 동고...",
      "press": "osen.co.kr",
      "publishedAt": "2026-12-28T08:33:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005658948"
-    },
-    {
-     "title": "'정가네' 류승룡X박해준, '연기 천재' 송아지와 특급 케미...\"한 편의 동...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-28T08:28:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62684"
     },
     {
      "title": "“가슴을 울리는”...류승룡 박해준의 가족애 ‘정가네’ [현장 LIVE]",
@@ -111,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-28T07:18:00.000Z",
+   "articles90": 19,
+   "recent20": 0,
+   "press": 17,
+   "firstArticleAt": "2026-12-28T07:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,44 +203,12 @@
    ]
   },
   {
-   "keyword": "이해욱",
-   "sources": [
-    "google"
-   ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-28T07:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "DL이앤씨노조, 이해욱 회장 직접 고발…\"사과 없었어\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-28T08:42:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451534"
-    },
-    {
-     "title": "DL이앤씨 노조, 이해욱 회장 고소…경영 퇴진 요구",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-28T08:36:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125044"
-    },
-    {
-     "title": "진정성 논란 넘지 못한 DL 이해욱…뿔난 노조는 고소 등 '전면전'",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-28T08:30:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104000"
-    }
-   ]
-  },
-  {
    "keyword": "이재명 임명장 수여",
    "sources": [
     "daum"
    ],
    "articles90": 13,
-   "recent20": 2,
+   "recent20": 0,
    "press": 13,
    "firstArticleAt": "2026-12-28T07:24:00.000Z",
    "exclusive": false,
@@ -203,17 +235,55 @@
    ]
   },
   {
+   "keyword": "이해욱",
+   "sources": [
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-28T07:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "DL이앤씨 노조, 이해욱 회장 고소…'갑질 논란' 사과 요구",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T08:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413679?sid=102"
+    },
+    {
+     "title": "DL이앤씨노조, 이해욱 회장 직접 고발…\"사과 없었어\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-28T08:42:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451534"
+    },
+    {
+     "title": "DL이앤씨 노조, 이해욱 회장 고소…경영 퇴진 요구",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-28T08:36:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125044"
+    }
+   ]
+  },
+  {
    "keyword": "양자내성암호 전환 간담회",
    "sources": [
     "nate"
    ],
    "articles90": 12,
-   "recent20": 1,
+   "recent20": 2,
    "press": 12,
-   "firstArticleAt": "2026-12-28T07:18:00.000Z",
+   "firstArticleAt": "2026-12-28T07:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이러다 다 털린다..금융권 양자내성암호 전환 추진",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-28T08:44:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125058"
+    },
     {
      "title": "금융권 '양자내성암호' 체계 구축 서두른다",
      "press": "fnnews.com",
@@ -225,12 +295,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-28T08:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003171399?sid=101"
-    },
-    {
-     "title": "정부, '금융권·가상자산 PQC 전환' 공식화…'수주·상용화 레퍼런스' 보...",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-28T08:14:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760988"
     }
    ]
   },
@@ -239,30 +303,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-12-28T07:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "靑이해민 \"'모두의 AI'로 격차 방지…성능 개선 로드맵 있어\"",
+     "press": "goodkyung.com",
+     "publishedAt": "2026-12-28T08:48:00.000Z",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294913"
+    },
+    {
+     "title": "이해민 AI수석 \"모두의 AI, 고난도 추론 격차 인정\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T08:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625560?sid=100"
+    },
+    {
      "title": "'모두의 AI' 성능 논란에 이해민 \"해외 AI와 직접 비교 어려워\"",
      "press": "digitaltoday.co.kr",
      "publishedAt": "2026-12-28T08:30:00.000Z",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725777"
+    }
+   ]
+  },
+  {
+   "keyword": "권력 분립",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T07:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'曺 탄핵반대 행진' 마친 대구 기초의원들…\"삼권분립 수호\"",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-28T08:36:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439443"
     },
     {
-     "title": "이해민 靑 AI수석 “초지능 사회의 초입”…“단기적 기술경쟁에 매몰되...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-28T08:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003066629?sid=100"
+     "title": "강릉 보궐선거 오세인 예비후보 \"학생들이 외친 삼권분립… 기성 정치권...",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-28T08:24:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1326782"
     },
     {
-     "title": "이해민 \"'모두의 AI'로 격차 방지…풀스택 수출로 해외까지\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T07:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016523996?sid=100"
+     "title": "충북고 학생일동 \"법치주의 망각한 권력 거부\" 시국선언문 발표",
+     "press": "inews365.com",
+     "publishedAt": "2026-12-28T08:12:00.000Z",
+     "link": "https://www.inews365.com/news/article.html?no=949763"
     }
    ]
   },
@@ -274,10 +370,16 @@
    "articles90": 3,
    "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-28T07:21:00.000Z",
+   "firstArticleAt": "2026-12-28T08:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "어르신도 전화·문자로 쓰는 '모두아이'… \"해외 AI 경쟁·대체용 아니다...",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-28T08:50:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458466"
+    },
     {
      "title": "청 \"모두아이, 해외 AI 대체아냐…초지능 사회 대비\"",
      "press": "newstomato.com",
@@ -289,76 +391,38 @@
      "press": "digitaltoday.co.kr",
      "publishedAt": "2026-12-28T08:30:00.000Z",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725777"
-    },
-    {
-     "title": "靑 \"내년 'AI 풀스택' 수출 본격화…사우디는 이미 진행 중\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-28T07:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005861644?sid=100"
     }
    ]
   },
   {
-   "keyword": "31기 옥순",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T07:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"아파트 해오라고\"…31기 옥순, '전연인' 영호 공개 저격 시작 [MHN:피드...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-28T08:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000502462"
-    },
-    {
-     "title": "31기 옥순, 영호 향한 작심 폭로…“울산에 아파트 하나만 해오라더니”...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T08:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001151601"
-    },
-    {
-     "title": "‘영호 여친 생겨’ DM에 31기 옥순 폭주…“기괴해서 소름 돋아”",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-28T07:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003548648"
-    }
-   ]
-  },
-  {
-   "keyword": "정백연 화보 촬영차 입국",
+   "keyword": "악뮤 이수현 인스타 삭제 예고",
    "sources": [
     "daum"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-28T07:42:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-28T07:28:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'조춘청랑' 정백연 첫 공식 내한…김포공항에 팬 500여명 몰려",
+     "title": "악뮤 이수현, 300만 팔로워 인스타그램 삭제 예고…\"몇 달 동안 고민\"",
      "press": "newspim.com",
-     "publishedAt": "2026-12-28T08:36:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261228001074"
+     "publishedAt": "2026-12-28T08:47:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261228001081"
     },
     {
-     "title": "'조춘청랑' 정백연, 화보 촬영차 내한…'현실 롼녠'에 팬심 들썩",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T07:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014410646"
+     "title": "악뮤 이수현, 인스타 폭파 예고…“SNS 없어도 잘 살 수 있어”",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-28T08:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000764975"
     },
     {
-     "title": "정백연 화보 촬영차 입국-유덕화와 어깨 나란히 한 톱스타",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-28T07:42:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97580"
+     "title": "이수현, 인스타 폭파 선언…“뒤꽁무니 쫓는 인생 건강하지 않다”",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-28T07:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001290374"
     }
    ]
   },
@@ -367,18 +431,18 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 3,
+   "articles90": 7,
+   "recent20": 1,
    "press": 2,
    "firstArticleAt": "2026-12-28T07:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "EE. UU. ya había comenzado a tomar el control de la economía de Cuba an...",
-     "press": "nytimes.com",
-     "publishedAt": "2026-12-28T08:30:00.000Z",
-     "link": "https://www.nytimes.com/live/2026/12/28/espanol/cuba-ataque-estados-unidos/cuba-economia-bloqueo-trump?partner=naver"
+     "title": "U.S. Oil Sanctions Add Pressure to Cuba as Earlier Tariffs End",
+     "press": "econotimes.com",
+     "publishedAt": "2026-12-28T08:52:00.000Z",
+     "link": "https://econotimes.com/U-S-Oil-Sanctions-Add-Pressure-to-Cuba-as-Earlier-Tariffs-End-1790101"
     },
     {
      "title": "Trump Says U.S. Struck Cuba After Diaz-Canel Warned Against Invasion",
@@ -387,19 +451,19 @@
      "link": "https://econotimes.com/Trump-Says-U-S-Struck-Cuba-After-Diaz-Canel-Warned-Against-Invasion-1790099"
     },
     {
-     "title": "Key Moments in Trump’s Pressure Campaign Against Cuba",
+     "title": "EE. UU. ya había comenzado a tomar el control de la economía de Cuba an...",
      "press": "nytimes.com",
-     "publishedAt": "2026-12-28T08:24:00.000Z",
-     "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html?partner=naver"
+     "publishedAt": "2026-12-28T08:30:00.000Z",
+     "link": "https://www.nytimes.com/live/2026/12/28/espanol/cuba-ataque-estados-unidos/cuba-economia-bloqueo-trump?partner=naver"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 504,
-  "matched": 201,
-  "avgLeadMin": 1715,
+  "flagged": 503,
+  "matched": 199,
+  "avgLeadMin": 1731,
   "recent": [
    {
     "keyword": "래퍼 BJ 71명 검거",
