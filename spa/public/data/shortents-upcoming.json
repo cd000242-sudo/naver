@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T06:53:05.004Z",
+ "builtAt": "2026-12-28T07:03:07.855Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,177 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "금융권 양자내성암호 전환",
+   "keyword": "공공기관 이전 논란",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 35,
-   "recent20": 3,
-   "press": 31,
-   "firstArticleAt": "2026-12-28T06:00:00.000Z",
+   "articles90": 20,
+   "recent20": 6,
+   "press": 19,
+   "firstArticleAt": "2026-12-28T05:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "금융위, 인터넷뱅킹·카드결제 암호체계 전환",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-28T06:48:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612280148"
+     "title": "김성주 국민연금 이사장, 금융기관 지방이전 논란에 소신… \"서울 집중...",
+     "press": "biztribune.co.kr",
+     "publishedAt": "2026-12-28T06:58:00.000Z",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365175"
     },
     {
-     "title": "금융권 PQC 전환 로드맵 마련…인터넷뱅킹·카드결제 암호체계 바꾼다",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-28T06:46:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793153"
+     "title": "李 \"한은도 국민 세금으로 운영\" 발언 논란에…靑 \"포괄적 표현\" 해명",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T06:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048200?sid=100"
     },
     {
-     "title": "금융위, 금융권 양자내성암호 전환 추진…인터넷뱅킹·카드결제부터 적...",
-     "press": "popcornnews.net",
-     "publishedAt": "2026-12-28T06:40:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145665"
+     "title": "[미디어 이슈] ‘한국은행 세금 운영’ 李 발언 논란… 청와대 해명에도...",
+     "press": "mediawatch.kr",
+     "publishedAt": "2026-12-28T06:56:00.000Z",
+     "link": "https://www.mediawatch.kr/news/article.html?no=262271"
     }
    ]
   },
   {
-   "keyword": "한국은행 이전 반대",
+   "keyword": "발언하는 장동혁 대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 31,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-28T05:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "4박 5일 행진 종착점 국회로 온 장동혁 \"대한민국 덮을 거대한 들불 만...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-28T06:56:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333440"
+    },
+    {
+     "title": "4박5일 도보투쟁 마친 장동혁 \"작은 불씨가 큰 불로…거대한 들불 만들...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-28T06:56:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451518"
+    },
+    {
+     "title": "발언하는 장동혁 국민의힘 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T06:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368378?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "검찰총장 후보추천위 회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 32,
+   "articles90": 34,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-28T05:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 정부 첫 검찰총장 후보 추천위 시작",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-28T07:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001544850?sid=102"
+    },
+    {
+     "title": "이재명 정부 첫 검찰총장 후보군 압축",
+     "press": "kado.net",
+     "publishedAt": "2026-12-28T06:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219394?sid=102"
+    },
+    {
+     "title": "李정부 첫 검찰총장 후보군 가린다…추천위 회의 시작",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-28T06:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006431735?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "공정위 쿠팡 현장조사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-28T05:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공정위, 쿠팡 현장조사… 내년 ‘총수 재지정’ 관련",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-28T06:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214404?sid=101"
+    },
+    {
+     "title": "내년 쿠팡 총수를 누구로…공정위 현장조사",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-28T06:50:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368138"
+    },
+    {
+     "title": "법원도 제동 건 '김범석 총수 지정'…쿠팡이 법인 동일인을 다시 요구한...",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-28T06:46:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158724"
+    }
+   ]
+  },
+  {
+   "keyword": "가습기살균제 위자료 4억 확정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
    "recent20": 3,
-   "press": 31,
-   "firstArticleAt": "2026-12-28T05:28:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-28T05:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "가습기살균제 사망자 위자료 4억원…'가족 정신적 고통도 배상'",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-28T06:52:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890767"
+    },
+    {
+     "title": "가습기살균제 사망자 위자료 4억…피해단체 “날강도 셈법“ 반발",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T06:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575643?sid=102"
+    },
+    {
+     "title": "가습기살균제 사망자 위자료 기준 4억원…배상 신청기한 연장",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-28T06:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171339?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "지방 이전 반대 투쟁",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-28T05:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,50 +203,23 @@
    ]
   },
   {
-   "keyword": "시장",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 9,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T06:48:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "새해 첫 달 아파트 1만5878가구 쏟아진다···과천·서울 강북 청약시장...",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-28T06:52:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163658"
-    },
-    {
-     "title": "영주시, 전통시장 활성화 공모사업 선정…국비 최대 12억3000만원 확보",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-28T06:52:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100047"
-    },
-    {
-     "title": "CJ대한통운, 장애인스포츠선수단 10개 종목 21명 고용…서울특별시장 표...",
-     "press": "sisacast.kr",
-     "publishedAt": "2026-12-28T06:52:00.000Z",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103705"
-    }
-   ]
-  },
-  {
-   "keyword": "공유, 소아암 1억 기부",
+   "keyword": "공유, 소아암 어린이 1억 기부",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-12-28T05:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "배우 공유 백혈병어린이재단에 1억원 기부",
+     "press": "donga.com",
+     "publishedAt": "2026-12-28T06:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003772891?sid=102"
+    },
     {
      "title": "배우 공유, 소아암 치료비 1억원 기부",
      "press": "kdpress.co.kr",
@@ -130,25 +231,50 @@
      "press": "tvdaily.co.kr",
      "publishedAt": "2026-12-28T06:14:00.000Z",
      "link": "https://m.entertain.naver.com/article/440/0000057946"
+    }
+   ]
+  },
+  {
+   "keyword": "CPTPP 통상협정 추진체계 개편",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-28T06:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정관, CPTPP 어민 우려에 \"통상협정 추진 체계 전면 개편 검토\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T06:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224530?sid=103"
     },
     {
-     "title": "공유, 소아암 환아 돕기 1억원 기부…누적 후원 2억원",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-28T06:04:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855753"
+     "title": "김정관 \"통상협정 추진체계 전면 개편 검토\"…CPTPP 어업인 우려 청취",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T06:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625450?sid=101"
+    },
+    {
+     "title": "日 방어 밀려올라…김정관 “통상협정 추진 체계 개편 검토”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-28T06:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697181?sid=102"
     }
    ]
   },
   {
    "keyword": "IFRS17 도입 점검회의",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 27,
+   "articles90": 16,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T05:24:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-28T05:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -165,52 +291,147 @@
      "link": "https://www.newsway.co.kr/news/view?ud=2026122814540791357"
     },
     {
-     "title": "새 회계제도(IFRS17) 도입 점검회의",
+     "title": "이억원 금융위원장, IFRS17 도입 점검회의",
      "press": "news1.kr",
      "publishedAt": "2026-12-28T06:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368281?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/421/0009368280?sid=101"
     }
    ]
   },
   {
-   "keyword": "힌턴 AI 체르노빌 경고",
+   "keyword": "국가교육발전계획 차정인 국가교육위원장",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 9,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T05:26:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-28T05:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘AI 대부’ 힌턴 “내년에 ‘체르노빌’ 같은 AI 대재앙 가능성”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-28T05:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321312?sid=104"
+     "title": "국교위, 중장기 국가교육발전계획 시안 발표… 직업·연구·재정 등 고등...",
+     "press": "news.unn.net",
+     "publishedAt": "2026-12-28T06:32:00.000Z",
+     "link": "https://news.unn.net/news/articleView.html?idxno=603358"
     },
     {
-     "title": "‘AI 대부’ 힌턴 “내년 체르노빌 사고 버금가는 AI 대재앙 올 수 있다...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-28T05:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838819?sid=104"
+     "title": "국가교육발전계획 시안 발표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T06:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368229?sid=102"
     },
     {
-     "title": "‘AI 대부’ 힌턴의 섬뜩한 경고…“2027년 체르노빌급 사고 날 수도”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-28T05:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000372109?sid=104"
+     "title": "국가교육발전계획 시안 발표하는 차정인 국가교육위원장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368222?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "기술",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T07:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[ET시론] 빠른 기술 발전 속도가 이끄는 패러다임 변화와 우리의 마인드",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-28T07:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003501481?sid=110"
+    },
+    {
+     "title": "퀀텀테크엔시큐, 씨앤케어 홈캠 '프라이버시 모드' 기술 특허 취득…보...",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-28T07:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005370438?sid=101"
+    },
+    {
+     "title": "현대트랜시스, 기아와 손잡고 인도 안드라프라데시에 '인재 요람' 기술...",
+     "press": "theguru.co.kr",
+     "publishedAt": "2026-12-28T07:00:00.000Z",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111584"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈 외신기자 간담회 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T05:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"복당이 어려워졌다고요?\"…기자 질문에 응수한 한동훈 / 외신기자클럽...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-28T06:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984516?sid=100"
+    },
+    {
+     "title": "외신기자 간담회 참석하는 한동훈 의원",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T06:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368172?sid=100"
+    },
+    {
+     "title": "외신기자들 만난 한동훈 의원",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T06:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368150?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 502,
-  "matched": 208,
-  "avgLeadMin": 1571,
+  "flagged": 511,
+  "matched": 212,
+  "avgLeadMin": 1737,
   "recent": [
+   {
+    "keyword": "서울행정법원 탄핵 반대",
+    "hitKeyword": "고려대 교수 탄핵 반대 지지",
+    "hitAt": "2026-12-28T16:00:00+09:00",
+    "leadMin": 9778
+   },
+   {
+    "keyword": "고려대 총장 유병현 선임",
+    "hitKeyword": "고려대 교수 탄핵 반대 지지",
+    "hitAt": "2026-12-28T16:00:00+09:00",
+    "leadMin": 8071
+   },
+   {
+    "keyword": "고려대 총장 유병현",
+    "hitKeyword": "고려대 교수 탄핵 반대 지지",
+    "hitAt": "2026-12-28T16:00:00+09:00",
+    "leadMin": 8021
+   },
+   {
+    "keyword": "대법원장 탄핵 반대",
+    "hitKeyword": "고려대 교수 탄핵 반대 지지",
+    "hitAt": "2026-12-28T16:00:00+09:00",
+    "leadMin": 7850
+   },
+   {
+    "keyword": "대법원장 탄핵 반대 결의",
+    "hitKeyword": "고려대 교수 탄핵 반대 지지",
+    "hitAt": "2026-12-28T16:00:00+09:00",
+    "leadMin": 7770
+   },
    {
     "keyword": "한은 노조 지방 이전 반대",
     "hitKeyword": "한은 이전 보복설 부인",
@@ -240,36 +461,6 @@
     "hitKeyword": "강남 이태원 마약 검거",
     "hitAt": "2026-12-28T14:00:00+09:00",
     "leadMin": 78
-   },
-   {
-    "keyword": "마약 71명 검거",
-    "hitKeyword": "강남 이태원 마약 검거",
-    "hitAt": "2026-12-28T14:00:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "트럼프 아이젠코트 회담",
-    "hitKeyword": "트럼프 칩 통제법 서명 거부",
-    "hitAt": "2026-12-28T12:30:00+09:00",
-    "leadMin": 7308
-   },
-   {
-    "keyword": "숙박 예약 취소 2배 배상",
-    "hitKeyword": "공연 숙박 취소 배상",
-    "hitAt": "2026-12-28T12:30:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "법사위 조희대 고발 의결",
-    "hitKeyword": "조희대 탄핵 규탄 총회",
-    "hitAt": "2026-12-28T12:00:00+09:00",
-    "leadMin": 9830
-   },
-   {
-    "keyword": "헌재 조희대 탄핵심판 논의",
-    "hitKeyword": "조희대 탄핵 규탄 총회",
-    "hitAt": "2026-12-28T12:00:00+09:00",
-    "leadMin": 9800
    }
   ]
  }
