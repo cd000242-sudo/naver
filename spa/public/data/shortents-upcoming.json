@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T11:34:51.768Z",
+ "builtAt": "2026-12-28T11:44:57.117Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,126 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
-   "recent20": 10,
-   "press": 32,
-   "firstArticleAt": "2026-12-28T10:05:00.000Z",
+   "articles90": 42,
+   "recent20": 15,
+   "press": 33,
+   "firstArticleAt": "2026-12-28T10:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "쿠바 대통령, \"미국 공격 이유 모조리 거짓\"…미국내 비판과 상통",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014410900?sid=104"
+     "title": "트럼프, 쿠바 공습 '의회 패싱'했나…민주 '격분'·공화 '당혹'",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-28T11:42:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793192"
     },
     {
-     "title": "[뉴스프라임] 트럼프 \"공습 성공\" vs 쿠바 \"국제법 위반\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940577?sid=104"
+     "title": "기어코 당긴 세 번째 방아쇠…트럼프 쿠바 공습에 美의회 충격",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T11:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224654?sid=104"
     },
     {
-     "title": "쿠바 대통령 \"혁명군, 전투태세…어떤 침략도 격퇴할 것\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-28T11:31:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261228001141"
+     "title": "쿠바 대통령 “완전한 전투 대비 태세… 어떠한 침략에도 강력 대응”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-28T11:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004017952?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "헌재 재판관 회피 없이 심판 진행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 26,
+   "recent20": 6,
+   "press": 24,
+   "firstArticleAt": "2026-12-28T10:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재, 曺 탄핵심판 재판관 회피 없이 진행",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-28T11:44:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569681"
+    },
+    {
+     "title": "국회 탄핵소추단 “헌재 ‘재판부 유지’ 판단 환영…당연하고 상식적...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-28T11:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012321604?sid=100"
+    },
+    {
+     "title": "조희대 탄핵 헌재 재판부 유지… 검찰총장 후보 4인 추천에 노종면 '고...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-28T11:34:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088880"
+    }
+   ]
+  },
+  {
+   "keyword": "학생총회 운동장 학생들",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 40,
+   "recent20": 9,
+   "press": 18,
+   "firstArticleAt": "2026-12-28T10:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토뉴스] 경북대 대운동장 메운 학생들",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T11:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048272?sid=102"
+    },
+    {
+     "title": "[포토뉴스] 경북대 대운동장 메운 학생들…12년 만에 학생총회 성사",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T11:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048271?sid=102"
+    },
+    {
+     "title": "경북대 학생총회 정족수 2000명 넘어 4128명…아직 늘어선 입장 행렬",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T11:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368871?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "고려아연 경영권 분쟁",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-28T10:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고려아연 이사 6명 직무정지 신청 기각…최윤범, 이사회 주도권 지켜",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-28T11:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697324?sid=101"
+    },
+    {
+     "title": "고려아연 '이사 6명 직무정지' 가처분 기각…최윤범 회장 웃었다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-28T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461086?sid=101"
+    },
+    {
+     "title": "최윤범, 고려아연 이사회 과반 지켰다...영풍·MBK 가처분 기각",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-28T11:30:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/329347/?sc=Naver"
     }
    ]
   },
@@ -47,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 2,
+   "articles90": 15,
+   "recent20": 1,
    "press": 15,
-   "firstArticleAt": "2026-12-28T10:05:00.000Z",
+   "firstArticleAt": "2026-12-28T10:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,67 +171,34 @@
    ]
   },
   {
-   "keyword": "고려아연 경영권 분쟁",
+   "keyword": "황병우 회장 연임 확정",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 6,
-   "press": 13,
-   "firstArticleAt": "2026-12-28T10:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최윤범, 고려아연 이사회 과반 지켰다...영풍·MBK 가처분 기각",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-28T11:30:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329347/?sc=Naver"
-    },
-    {
-     "title": "최윤범 고려아연 이사회 과반 지켜, 영풍·MBK 직무정지 가처분 기각에...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-28T11:26:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455472"
-    },
-    {
-     "title": "고려아연 이사 6명 직무정지 가처분 기각…최윤범 과반 구도 유지",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-28T11:26:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125070"
-    }
-   ]
-  },
-  {
-   "keyword": "황병우 회장 연임 확정",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 5,
    "press": 10,
-   "firstArticleAt": "2026-12-28T10:09:00.000Z",
+   "firstArticleAt": "2026-12-28T10:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "황병우 회장 2기 과제는 수익성 및 건전성 개선",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-12-28T11:36:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261228026129438"
+    },
+    {
+     "title": "황병우 iM금융 회장 연임 확정",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-28T11:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214451?sid=101"
+    },
     {
      "title": "iM금융 황병우 2기 체제로..시중은행 전환 이어 전국화 과제",
      "press": "peoplewatch.co.kr",
      "publishedAt": "2026-12-28T11:28:00.000Z",
      "link": "https://www.peoplewatch.co.kr/article/view/ppw202612280024"
-    },
-    {
-     "title": "황병우 iM금융 現 회장 연임 확정",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-28T11:26:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261228501208"
-    },
-    {
-     "title": "iM금융 회추위, 황병우 현 회장 연임 추천",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-28T11:26:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1147598"
     }
    ]
   },
@@ -145,12 +208,18 @@
     "google"
    ],
    "articles90": 10,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T10:07:00.000Z",
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T10:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[이슈] 장동혁, 청년행진 닷새간 대여 공세 강화…\"재판 재개\"→\"끌어내...",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-28T11:42:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369590"
+    },
     {
      "title": "장동혁, 李 겨냥 “의사 반해 국민 강제하는 건 권한 아닌 폭력이자 독...",
      "press": "munhwa.com",
@@ -162,27 +231,27 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-28T11:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002843059?sid=100"
-    },
-    {
-     "title": "[위클리오늘] 장동혁, 5일간 194㎞ 대구⇒여의도 국회 도보행진 마무리...",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-28T11:04:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=807095"
     }
    ]
   },
   {
-   "keyword": "삼성바이오 노사 합의 쟁의 중단",
+   "keyword": "삼성바이오 임단협 합의",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T10:10:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T10:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성바이오로직스 노사, 교섭 1년 만에 임단협 잠정합의",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-28T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001087631?sid=101"
+    },
     {
      "title": "삼성바이오로직스 노사, 임단협 잠정합의…30일 찬반투표",
      "press": "dailian.co.kr",
@@ -190,16 +259,42 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003171434?sid=101"
     },
     {
-     "title": "삼성바이오로직스 오는 31일 노사갈등 마무리할까…1년만의 합의안",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-28T10:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001277768?sid=101"
+     "title": "삼성바이오 노사, 교섭 1년 만에 임단협 잠정합의",
+     "press": "segye.com",
+     "publishedAt": "2026-12-28T10:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186419?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "관세사 수석",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-28T10:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "관세사 수석 아내 이어 남편도 ‘AI 커닝’ 혐의…기술사 시험장서 적발",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T11:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575697?sid=102"
     },
     {
-     "title": "삼성바이오로직스 노사, 임단협 잠정합의…29~30일 찬반 투표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T10:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368798?sid=105"
+     "title": "화공안전사 'AI 부정행위' 적발…관세사 수석 합격자의 남편",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T11:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413715?sid=102"
+    },
+    {
+     "title": "경찰, '관세사 수석' 남편도 수사…화공기술사 AI커닝 의혹",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T11:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014410887?sid=102"
     }
    ]
   },
@@ -209,10 +304,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T10:05:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-28T10:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -237,105 +332,41 @@
    ]
   },
   {
-   "keyword": "관세사 수석",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T10:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, '관세사 수석' 남편도 수사…화공기술사 AI커닝 의혹",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T11:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014410887?sid=102"
-    },
-    {
-     "title": "‘AI 부정' 의혹 관세사 수석 합격자 남편도 입건…기술사 시험서 부정...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-28T11:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838926?sid=102"
-    },
-    {
-     "title": "경찰, 화공안전사 'AI 부정행위' 수사…관세사 수석 합격자의 남편",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T10:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524263?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "us cuba",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T10:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "USA CUBA CONFLICT",
-     "press": null,
-     "publishedAt": "2026-12-28T11:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/091/0010402665?sid=104"
-    },
-    {
-     "title": "epaselect USA CUBA CONFLICT",
-     "press": null,
-     "publishedAt": "2026-12-28T11:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/091/0010402663?sid=104"
-    },
-    {
-     "title": "Cuba US",
-     "press": null,
-     "publishedAt": "2026-12-28T11:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/077/0007278822?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "학생총회 운동장 둘러싼 학생들",
+   "keyword": "설현 모티브 혜은이 집 한 채",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
+   "articles90": 3,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-28T10:11:00.000Z",
+   "firstArticleAt": "2026-12-28T10:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'대법원장 탄핵 규탄' 강원 대학들, 학생총회 소집…정족수 확보 관건",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-28T11:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224651?sid=102"
+     "title": "'설현 실제모델' 혜은이 \"밤무대 하룻밤이면 압구정 집 한 채 샀다\"",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-28T10:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005658992"
     },
     {
-     "title": "강원 대학가도 '조희대 탄핵 규탄' 동참…학생총회 소집",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524234?sid=102"
+     "title": "'천강' 설현 모티브 된 혜은이, 제인킴급 가수 수입 공개..\"하룻밤에 집...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-28T10:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498502"
     },
     {
-     "title": "경북대 학생총회, 순식간에 운동장 둘러싼 학생들",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368754?sid=102"
+     "title": "'설현 모티브' 혜은이 \"'천강' 속 제인킴 日 출연료=집 한 채\" [RE:뷰]",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-28T10:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413216"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 507,
+  "flagged": 508,
   "matched": 210,
   "avgLeadMin": 1858,
   "recent": [
