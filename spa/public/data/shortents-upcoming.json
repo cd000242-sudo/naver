@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T20:48:29.210Z",
+ "builtAt": "2026-12-28T21:08:35.378Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,114 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "삼성",
+   "keyword": "트럼프 쿠바 공격",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T19:34:00.000Z",
+   "articles90": 46,
+   "recent20": 19,
+   "press": 27,
+   "firstArticleAt": "2026-12-28T19:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "연말연시 덮친 美 ‘이중 시한’…삼성ㆍSK 中 공장 긴장",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-28T20:42:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281324261750998"
+     "title": "베네수엘라·이란 찍고 쿠바…트럼프의 ‘폭격 순례’ [글로벌 모닝 브...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-28T21:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697367?sid=104"
     },
     {
-     "title": "[핌 포커스] '308억' 구자욱 없어도…삼성, 'PS 득점권 타율 6할' 박승규...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-28T20:26:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261227000191"
+     "title": "쿠바, 美공습에 유엔 안보리 긴급회의 요청…구테흐스 “국제법 위반”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-28T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006431965?sid=104"
     },
     {
-     "title": "삼성전자 ‘새해 세일 페스타’… 갤럭시폰 포함",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T20:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003713033?sid=101"
+     "title": "[美 쿠바 공격] 마크롱 \"국제법 위반\" 지적에…트럼프 \"프랑스 일이나 ...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-28T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124633?sid=104"
     }
    ]
   },
   {
-   "keyword": "헌재 회피 없이 탄핵심판",
+   "keyword": "삼성",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 10,
+   "press": 12,
+   "firstArticleAt": "2026-12-28T20:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[CES 2027 프리뷰 上] 손·발 얻은 AI⋯ 삼성·LG의 로봇 대격돌",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-28T21:06:00.000Z",
+     "link": "https://www.viva100.com/article/20261228500642"
+    },
+    {
+     "title": "존 림 삼성바이오로직스 대표, 생산능력·포트폴리오·글로벌 거점 확장...",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-28T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000115028?sid=101"
+    },
+    {
+     "title": "삼성전자부터 서울대 랩 출신 스타트업까지…35조 국민성장펀드 어디로...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625715?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 징계 기각",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T20:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석, 징계 부담 털었지만… 탄핵 역풍·친청 반발 사면초가",
+     "press": "segye.com",
+     "publishedAt": "2026-12-28T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186494?sid=100"
+    },
+    {
+     "title": "김민석, 징계 면했지만…탄핵 책임론까지 맞물린 민주당 내홍",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-28T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000565902?sid=100"
+    },
+    {
+     "title": "김민석 ‘신천지 징계’ 기각…정청래 “민주당, 공정한가”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712959?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "탄핵심판 재판관 회피 없이 진행",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T19:34:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-28T20:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,104 +140,103 @@
    ]
   },
   {
-   "keyword": "김민석 징계 기각",
+   "keyword": "독일 레버쿠젠 아파트 붕괴",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T19:31:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-28T19:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석 ‘신천지 징계’ 기각…정청래 “민주당, 공정한가”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712959?sid=100"
+     "title": "독일서 4층 아파트 붕괴…6명 사상·10여 명 매몰",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-28T20:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940669?sid=104"
     },
     {
-     "title": "“탄핵 철회 주장하면 징계” … 위기감에 강공 나선 당청",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712949?sid=100"
+     "title": "독일 레버쿠젠서 4층 아파트 붕괴…6명 사상·10여명 매몰",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-28T20:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984599?sid=104"
     },
     {
-     "title": "커지는 '曺탄핵 책임론'에…유보 접고 선 그은 김민석",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-28T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224672?sid=100"
+     "title": "독일 레버쿠젠 아파트 폭발·붕괴…최소 2명 숨지고 10명 실종 추정",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-28T19:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855874"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 504,
-  "matched": 222,
-  "avgLeadMin": 1700,
+  "flagged": 505,
+  "matched": 233,
+  "avgLeadMin": 1641,
   "recent": [
    {
-    "keyword": "트럼프 쿠바 추가 공격 없다",
-    "hitKeyword": "트럼프 칩통제법 서명 거부",
-    "hitAt": "2026-12-29T00:00:00+09:00",
-    "leadMin": 235
+    "keyword": "힌턴 AI 체르노빌 경고",
+    "hitKeyword": "AI 대부 재앙 경고",
+    "hitAt": "2026-12-29T06:00:00+09:00",
+    "leadMin": 988
    },
    {
-    "keyword": "트럼프 쿠바 군사행동",
-    "hitKeyword": "트럼프 칩통제법 서명 거부",
-    "hitAt": "2026-12-29T00:00:00+09:00",
-    "leadMin": 205
+    "keyword": "한은 세종 이전",
+    "hitKeyword": "한은 세종 이전 해명",
+    "hitAt": "2026-12-29T06:00:00+09:00",
+    "leadMin": 746
    },
    {
-    "keyword": "트럼프 반도체 수출통제법",
-    "hitKeyword": "트럼프 칩통제법 서명 거부",
-    "hitAt": "2026-12-29T00:00:00+09:00",
-    "leadMin": 145
+    "keyword": "황병우 회장 연임 확정",
+    "hitKeyword": "iM금융 회장 연임",
+    "hitAt": "2026-12-29T06:00:00+09:00",
+    "leadMin": 656
    },
    {
-    "keyword": "관세사 수석",
-    "hitKeyword": "관세사 부부 AI 커닝 의혹",
-    "hitAt": "2026-12-28T23:30:00+09:00",
-    "leadMin": 195
+    "keyword": "고려아연 가처분 기각",
+    "hitKeyword": "고려아연 직무정지 기각",
+    "hitAt": "2026-12-29T06:00:00+09:00",
+    "leadMin": 444
    },
    {
-    "keyword": "하나은행 삼성생명 꺾고 연승",
-    "hitKeyword": "하나은행 삼성생명 완파",
-    "hitAt": "2026-12-28T23:30:00+09:00",
-    "leadMin": 85
+    "keyword": "경북대 학생총회 표결",
+    "hitKeyword": "경북대 탄핵 규탄 가결",
+    "hitAt": "2026-12-29T06:00:00+09:00",
+    "leadMin": 354
    },
    {
-    "keyword": "하나은행 삼성생명 꺾고 2연승",
-    "hitKeyword": "하나은행 삼성생명 완파",
-    "hitAt": "2026-12-28T23:30:00+09:00",
-    "leadMin": 64
+    "keyword": "경북대 총회 정족수 충족",
+    "hitKeyword": "경북대 탄핵 규탄 가결",
+    "hitAt": "2026-12-29T06:00:00+09:00",
+    "leadMin": 344
    },
    {
-    "keyword": "관세사",
-    "hitKeyword": "관세사 부부 AI 커닝 의혹",
-    "hitAt": "2026-12-28T23:30:00+09:00",
-    "leadMin": 44
+    "keyword": "경북대 학생총회 거수표결",
+    "hitKeyword": "경북대 탄핵 규탄 가결",
+    "hitAt": "2026-12-29T06:00:00+09:00",
+    "leadMin": 324
    },
    {
-    "keyword": "설현 모티브 혜은이 집 한 채",
-    "hitKeyword": "혜은이 출연료 회상",
-    "hitAt": "2026-12-28T22:30:00+09:00",
-    "leadMin": 105
+    "keyword": "경북대 총회 거수 표결",
+    "hitKeyword": "경북대 탄핵 규탄 가결",
+    "hitAt": "2026-12-29T06:00:00+09:00",
+    "leadMin": 283
    },
    {
-    "keyword": "조희대 탄핵 규탄",
-    "hitKeyword": "영남대 탄핵 규탄 가결",
-    "hitAt": "2026-12-28T22:30:00+09:00",
-    "leadMin": 85
+    "keyword": "경북대 총회, 거수 표결",
+    "hitKeyword": "경북대 탄핵 규탄 가결",
+    "hitAt": "2026-12-29T06:00:00+09:00",
+    "leadMin": 263
    },
    {
-    "keyword": "혜은이 하룻밤 집 한 채",
-    "hitKeyword": "혜은이 출연료 회상",
-    "hitAt": "2026-12-28T22:30:00+09:00",
-    "leadMin": 85
+    "keyword": "경북대 학생총회 탄핵 규탄",
+    "hitKeyword": "경북대 탄핵 규탄 가결",
+    "hitAt": "2026-12-29T06:00:00+09:00",
+    "leadMin": 233
    }
   ]
  }
