@@ -9898,6 +9898,10 @@ async function generateStructuredContentWithRun(
           const route = await resolveSideTaskRoute(source, 'title-contest', 'quality');
           return route ? (prompt: string, timeoutMs: number) => route.callModel(prompt, { timeoutMs, signal: options.signal }) : null;
         },
+        resolveReader: async () => {
+          const route = await resolveSideTaskRoute(source, 'title-reader', 'utility');
+          return route ? (prompt: string, timeoutMs: number) => route.callModel(prompt, { timeoutMs, signal: options.signal }) : null;
+        },
       });
       throwIfContentGenerationAborted(options.signal);
       reviewed = contested;

@@ -1,53 +1,11 @@
 // A finished homefeed article gets its title from a contest: two writers, three readers, two checks against the article: the facts and the order of events (2026-12-27).
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import type { StructuredContent } from '../contentGenerator';
 import type { HarmonyPacket } from '../content/agentHarmony/harmonyPacketTypes';
 import { CONTEST_EXAMPLES, ROSE_TITLES } from '../content/titleContest/contestExamples';
 import { followContestTitle, groundTitle } from '../content/titleContest/contestGround';
 import { DIRECTION_COUNT, buildCheckPrompt, buildOrderPrompt, buildTitleWriterPrompt, buildVotePrompt, parseCheck, parseOrderCheck, parseVote, parseWrittenTitles, shuffled } from '../content/titleContest/contestPrompts';
-import { runTitleContest, type TitleContestInput } from '../content/titleContest/runTitleContest';
-
-const CURRENT = '개그맨 김두팔이 산 주식이 많이 오른 이야기';
-const BODY = `개그맨 김두팔은 2009년에 이 주식을 40만원어치 샀다고 했어요.
-그는 방송에서 "그냥 잊고 살았어요"라고 말했어요. 지금 그 주식은 900만원이 됐대요.
-아내 이름으로 만든 계좌라 본인은 비밀번호도 몰랐다고 하네요. 78세가 된 지금도 계좌를 안 연다고 했어요.
-옆에 앉은 후배가 왜 안 파느냐고 묻자 한참 웃기만 했어요. 저라면 하루도 못 참았을 것 같아요.
-방송이 끝날 무렵에는 다음 달에 손주 돌잔치가 있다는 이야기도 꺼냈어요. 그때도 이 돈은 안 건드리겠다고 했고요.`;
-const content = { selectedTitle: CURRENT, introduction: BODY, bodyPlain: BODY, headings: [], conclusion: '', titleCandidates: [{ text: CURRENT }], titleAlternatives: ['예전 후보 제목은 그대로 남아야 한다'] } as unknown as StructuredContent;
-const GOOD = '40만원에 산 주식이 지금 900만원.. 78세 김두팔이 계좌를 안 여는';
-const SECOND = '"그냥 잊고 살았어요" 40만원어치 주식을 묻어 둔 개그맨 김두팔';
-const THIRD = '비밀번호도 모르는 계좌에 900만원이 들어 있던 김두팔';
-const FOURTH = '왜 안 파느냐고 묻자 웃기만 한 78세 개그맨 김두팔';
-const WRONG = '김두팔이 40만원에 산 주식을 아내 몰래 팔아 버린 날';
-const written = (titles: readonly string[]): string => `- 찾은 사실\n[제목]\n${titles.map((title, i) => `${i + 1}. ${title}`).join('\n')}`;
-
-/** Ranks the titles it is shown by the given order, whatever numbers they carry this time. */
-const reader = (prompt: string, wanted: readonly string[]): string => {
-  const list = [...(prompt.split('[묶음 1]').at(-1) ?? '').matchAll(/^(\d+)\. (.+)$/gmu)].map((m) => ({ n: m[1], text: m[2].replace(/…$/u, '') }));
-  const place = (text: string): number => { const at = wanted.findIndex((title) => title.startsWith(text)); return at < 0 ? 99 : at; };
-  return [...list].sort((a, b) => place(a.text) - place(b.text)).map(({ n }) => n).join(', ');
-};
-const verdicts = (prompt: string, bad: readonly string[]): string => [...(prompt.split(/\[(?:자료|글) 끝\]/u).at(-1) ?? '').matchAll(/^(\d+)\. (.+)$/gmu)]
-  .map((m) => (bad.includes(m[2]) ? `${m[1]}: X 글에 없는 일` : `${m[1]}: O`)).join('\n');
-
-const orders = (prompt: string, bad: readonly string[]): string => `차례: 2009년 주식을 삼 → 지금 900만원\n${verdicts(prompt, bad).replace(/: (O|X).*$/gmu, '. (알게 되는 일) → $1 때')}`;
-
-interface Script { readonly lists?: readonly (readonly string[])[]; readonly wanted?: readonly string[]; readonly bad?: readonly string[]; readonly vote?: (prompt: string) => string; readonly check?: (prompt: string) => string; readonly events?: (prompt: string) => string }
-function play(script: Script = {}, extra: Partial<TitleContestInput> = {}) {
-  const asked: string[] = []; const logs: string[] = [];
-  const lists = script.lists ?? [[WRONG, GOOD, SECOND], [THIRD, FOURTH]];
-  const call = async (prompt: string): Promise<string> => {
-    const kind = prompt.startsWith('네이버 블로그 글의 제목을 짓는다') ? 'write' : prompt.includes('[묶음 1]') ? 'vote' : prompt.includes('[글 끝]') ? 'order' : 'check';
-    asked.push(kind);
-    if (kind === 'write') return written(lists[asked.filter((k) => k === 'write').length - 1] ?? []);
-    if (kind === 'vote') return script.vote ? script.vote(prompt) : reader(prompt, script.wanted ?? [WRONG, GOOD, SECOND, THIRD, FOURTH, CURRENT]);
-    if (kind === 'order') return script.events ? script.events(prompt) : orders(prompt, []);
-    return script.check ? script.check(prompt) : verdicts(prompt, script.bad ?? [WRONG]);
-  };
-  const input: TitleContestInput = { content, mode: 'homefeed', provider: 'agent-claude', material: BODY, keyword: '김두팔 주식', titleLocked: false, resolveCall: async () => call, env: {}, onLog: (line) => logs.push(line), ...extra };
-  return { asked, logs, result: runTitleContest(input) };
-}
+import { BODY, content, CURRENT, FOURTH, GOOD, orders, play, reader, SECOND, THIRD, WRONG, type Script } from './helpers/titleContestPlay';
 
 describe('제목 겨루기', () => {
   it('맨 앞에 선 제목이라도 글과 어긋나면 빼고, 다음 제목을 쓴다', async () => {
@@ -55,7 +13,7 @@ describe('제목 겨루기', () => {
     const { status, content: next, ground } = await result;
     expect(status).toBe('changed');
     expect(next.selectedTitle).toBe(GOOD);
-    expect(asked).toEqual(['write', 'write', 'vote', 'vote', 'vote', 'check', 'order']);
+    expect(asked).toEqual(['write', 'write', 'vote', 'vote', 'vote', 'check', 'order', 'blind', 'blind', 'blind', 'compare']);
     expect(next.titleCandidates?.[0]?.text).toBe(GOOD);
     expect(next.titleAlternatives).toEqual([SECOND, THIRD, FOURTH, CURRENT, '예전 후보 제목은 그대로 남아야 한다']);
     expect(ground?.body.join(' ')).toContain('900만원');
