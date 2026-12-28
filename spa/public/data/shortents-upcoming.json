@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T06:12:51.554Z",
+ "builtAt": "2026-12-28T06:22:55.099Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 7,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "지방 이전 반대 집회",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 41,
-   "recent20": 9,
-   "press": 24,
-   "firstArticleAt": "2026-12-28T04:43:00.000Z",
+   "articles90": 29,
+   "recent20": 5,
+   "press": 23,
+   "firstArticleAt": "2026-12-28T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한은·예보 등 6개 기관 노조, 31일 지방 이전 반대 대규모 집회",
+     "press": "kmaeil.com",
+     "publishedAt": "2026-12-28T06:18:00.000Z",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663578"
+    },
+    {
+     "title": "한은·예보 등 6개 기관 노조, 지방 이전 반대 공동 대응",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-28T06:16:00.000Z",
+     "link": "https://www.viva100.com/article/20261228500808"
+    },
     {
      "title": "교직원공제회 노조·임직원, 지방이전 반대 야외 시위 돌입",
      "press": "news.bbsi.co.kr",
      "publishedAt": "2026-12-28T06:06:00.000Z",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127469"
-    },
-    {
-     "title": "상호금융 이어 예보도 세종 이전 반발…'금융위기 대응 약화' 우려",
-     "press": "bloter.net",
-     "publishedAt": "2026-12-28T06:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/293/0000095480?sid=101"
-    },
-    {
-     "title": "한은·예보 등 6개 기관 노조, 지방 이전 반대 공동 대응…31일 결의대회",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-28T06:04:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=411971"
     }
    ]
   },
@@ -49,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 25,
-   "recent20": 2,
+   "recent20": 1,
    "press": 23,
    "firstArticleAt": "2026-12-28T05:00:00.000Z",
    "exclusive": false,
@@ -76,17 +75,23 @@
    ]
   },
   {
-   "keyword": "공유, 소아암 환아에 1억 기부",
+   "keyword": "공유, 소아암 1억 기부",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 6,
+   "articles90": 13,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T04:47:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-28T04:53:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "공유, '강렬하게' 기부…소아암 치료비 1억원 쾌척",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-28T06:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000057946"
+    },
     {
      "title": "공유, 소아암 환아 돕기 1억원 기부…누적 후원 2억원",
      "press": "jemin.com",
@@ -94,16 +99,42 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=855753"
     },
     {
-     "title": "공유, 소아암 어린이 위해 1억원 쾌척…누적 기부액 2억원",
-     "press": "segye.com",
-     "publishedAt": "2026-12-28T05:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004186319"
+     "title": "공유, 소아암 어린이들 위해 1억 쾌척 [투데이픽]",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-28T06:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332664"
+    }
+   ]
+  },
+  {
+   "keyword": "공무원 시험 부정행위 방지",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T04:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인사처 \"AI 부정행위 적발 땐 최대 10년 응시 제한\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-28T06:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196792?sid=102"
     },
     {
-     "title": "공유, 소아암 어린이 치료비 1억 원 기부...누적 2억 원",
-     "press": "hg-times.com",
-     "publishedAt": "2026-12-28T05:34:00.000Z",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=308198"
+     "title": "공무원 시험장에 '금속탐지기' 도입…AI 커닝 땐 최대 10년 응시 제한",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-28T06:12:00.000Z",
+     "link": "https://www.ajunews.com/view/20261228150844182"
+    },
+    {
+     "title": "공무원 시험 응시자 전원 금속탐지…성적 사후 분석도",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-28T05:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838823?sid=102"
     }
    ]
   },
@@ -129,7 +160,7 @@
      "title": "조선 M.AX 기술명장 간담회",
      "press": "newsis.com",
      "publishedAt": "2026-12-28T05:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014409979?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014409976?sid=100"
     },
     {
      "title": "정부, 중소조선사 선수금보증 1조 확대… 美 함정 MRO 지원",
@@ -142,9 +173,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 515,
-  "matched": 217,
-  "avgLeadMin": 1526,
+  "flagged": 513,
+  "matched": 216,
+  "avgLeadMin": 1533,
   "recent": [
    {
     "keyword": "리트 만점자 AI 수사",
