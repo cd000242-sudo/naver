@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T22:59:18.178Z",
+ "builtAt": "2026-12-28T23:09:21.415Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "반도체",
@@ -16,95 +16,318 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 25,
-   "recent20": 10,
-   "press": 23,
-   "firstArticleAt": "2026-12-28T22:05:00.000Z",
+   "articles90": 27,
+   "recent20": 18,
+   "press": 22,
+   "firstArticleAt": "2026-12-28T22:32:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "뉴욕증시, 美 쿠바 공습·中 반도체 규제에 일제히 하락…나스닥 0.4%↓",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-28T22:58:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612290010?mtm_campaign=naver"
+     "title": "[동북아 정세 브리핑·12.29] 트럼프 대만 발언 파장·美 반도체 규제 법...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-28T23:08:00.000Z",
+     "link": "http://kor.theasian.asia/archives/427698"
     },
     {
-     "title": "비트코인 4만8666달러…쿠바 공습·中 반도체 규제에 약세",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-28T22:56:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725846"
+     "title": "브로드컴, 404달러 돌파하며 1.44% 상승…연말 AI 반도체주 반등",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-28T23:06:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855921"
     },
     {
-     "title": "엔비디아·마이크론 거래대금 370억달러… AI 반도체에 뭉칫돈 몰렸다",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-28T22:54:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518580"
+     "title": "AI 반도체부터 차세대 원자로까지…중견기업 도약 이끌 10대 기술 선정",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-28T23:04:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247306"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 반대",
+   "keyword": "황희찬 이달의 골 수상",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 26,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-28T21:31:00.000Z",
+   "articles90": 16,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-28T21:54:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘샬케04 이적 후 첫 득점’ 황희찬, 분데스리가 12월 ‘이달의 골’ 선...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-28T23:05:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/382/0001312929"
+    },
+    {
+     "title": "황희찬, 샬케 데뷔골로 분데스리가 '12월 이달의 골' 수상",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T23:05:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/421/0009369221"
+    },
+    {
+     "title": "황희찬 샬케 데뷔골, 분데스리가 12월 이달의 골 선정",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-28T23:04:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261229000042"
+    }
+   ]
+  },
+  {
+   "keyword": "중 러 안보리 긴급회의 소집",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-28T21:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[이슈 직썰] 헌재 \"재판관 회피 없이 조희대 탄핵심판\"…오늘 첫 준비기...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-28T22:58:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=158723"
+     "title": "중·러, 29일 안보리 긴급회의 소집…\"미 불법공격\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-28T23:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219560?sid=104"
     },
     {
-     "title": "[집중분석]조희대 탄핵이어, 최민희 징계 후폭풍까지… 휘청이는 '김민...",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-28T22:58:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333465"
+     "title": "미 쿠바 공격에 유엔 안보리, 29일 긴급회의 소집…중·러 주도",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-28T22:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838960?sid=104"
     },
     {
-     "title": "총신대 총학생회도 대법원장 탄핵 규탄 결의안 ‘97.4%’ 찬성으로 가결",
-     "press": "christiantoday.co.kr",
-     "publishedAt": "2026-12-28T22:56:00.000Z",
-     "link": "https://www.christiantoday.co.kr/news/379614"
+     "title": "중·러, 29일 안보리 긴급회의 소집···“미국 불법공격”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-28T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003491843?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 징계 기각된 민주당",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-12-28T21:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석이 되면 더 크게 망한다던 예언, 그대로 됐나: 슬로우레터 12월29...",
+     "press": "slownews.kr",
+     "publishedAt": "2026-12-28T23:06:00.000Z",
+     "link": "https://slownews.kr/171894"
+    },
+    {
+     "title": "김민석 징계 기각에 '석청대전' 재점화…민주당 내홍 격화",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-28T23:06:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726326"
+    },
+    {
+     "title": "박지원 “곽상언·이언주, 탄핵 앞두고 꼭 징계까지 할 필요 있나” [김...",
+     "press": "sisain.co.kr",
+     "publishedAt": "2026-12-28T23:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/308/0000039153?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 규탄결의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-28T21:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 신문] 미국 쿠바 공습·대법원장 탄핵 규탄 대학 42곳(KAIST 94.2% ...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-28T23:06:00.000Z",
+     "link": "http://kor.theasian.asia/archives/427700"
+    },
+    {
+     "title": "박지원 “곽상언·이언주, 탄핵 앞두고 꼭 징계까지 할 필요 있나” [김...",
+     "press": "sisain.co.kr",
+     "publishedAt": "2026-12-28T23:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/308/0000039153?sid=100"
+    },
+    {
+     "title": "강원대 춘천·삼척·도계, 한림대도 '대법원장 탄핵 규탄' 의결",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T22:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009369213?sid=102"
     }
    ]
   },
   {
    "keyword": "아파트",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 15,
-   "recent20": 2,
+   "articles90": 16,
+   "recent20": 4,
    "press": 12,
-   "firstArticleAt": "2026-12-28T21:34:00.000Z",
+   "firstArticleAt": "2026-12-28T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "새벽 아파트 ‘와르르’…화재 후 폭발 6명사상·10여명 매몰, 독일 발칵",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783899?sid=104"
+    },
+    {
+     "title": "\"덕분에 잘 마무리\"…아파트 엘베에 붙은 '작별 편지'",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T22:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413808?sid=102"
+    },
     {
      "title": "배달기사들 전국 '갑질 아파트' 겨냥…실태조사 결과 공개",
      "press": "mbn.co.kr",
      "publishedAt": "2026-12-28T22:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001984616?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "CXMT 군사기업 제외",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-28T22:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 국방부, 中 CXMT 블랙리스트서 제외⋯D램 경쟁 격화 우려",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-28T23:08:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666110"
     },
     {
-     "title": "우유팩 분리수거 의무화… 내년부터 아파트 종이팩 분리배출",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-28T22:54:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088918"
+     "title": "\"美, '中 D램 최대업체' CXMT 군사기업 명단서 제외\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-28T23:00:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036066"
     },
     {
-     "title": "\"나도 당했다\" 강남권에 쏠려…'천룡인 아파트' 지도",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-28T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413793?sid=102"
+     "title": "美 국방부, 中 군사기업 명단서 CXMT 제외",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-28T22:50:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451596"
+    }
+   ]
+  },
+  {
+   "keyword": "자동차",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T22:00:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[자동차 인사이드] 中, 車표준 1000건 넘게 제·개정 추진…현대차·기아...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-28T23:06:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026122907484438592bd56fbc3c_1"
+    },
+    {
+     "title": "다시 뛰는 전기차, 넓어진 선택지…2026 자동차업계 결산",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-28T23:06:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733535"
+    },
+    {
+     "title": "개인회생 신청해도 자동차 계속 탈 수 있을까",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-28T23:02:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=20261228102326428937600e7ec7_12"
+    }
+   ]
+  },
+  {
+   "keyword": "옥순, 영호 공개 폭로 시작",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T21:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "31기 옥순, 영호에 재반격 “풀대출 개원 빚쟁이 우울증 멘헤라 남친이...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-28T23:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004479157"
+    },
+    {
+     "title": "31기 영호 폭로 \"옥순, 여친 생긴 다음날 병원 찾아와..부탁과 협박 구분...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-28T22:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004479152"
+    },
+    {
+     "title": "\"안쓰러울 지경\" 31기 옥순 폭로에 결국 입 열었다…영호, 늦은 밤 의미...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-28T22:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000790832"
+    }
+   ]
+  },
+  {
+   "keyword": "한화오션",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T22:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[개장 전 주요 공시] 유한양행·CJ·CJ ENM·한화오션·앱클론 등",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-28T23:06:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612290758278427923c501012_1"
+    },
+    {
+     "title": "한화오션, 브라질서 FPSO 후속 일감 잡나…기존 설비 증산 검토에 신규...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-28T23:04:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518408"
+    },
+    {
+     "title": "[코스피·코스닥,현대로템 한화오션 브이엠 SNT에너지 IPARK현대산업개발...",
+     "press": "public25.com",
+     "publishedAt": "2026-12-28T22:44:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=61151"
     }
    ]
   },
@@ -113,10 +336,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 3,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-28T21:32:00.000Z",
+   "firstArticleAt": "2026-12-28T21:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,79 +362,20 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97588"
     }
    ]
-  },
-  {
-   "keyword": "한화오션",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T22:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[코스피·코스닥,현대로템 한화오션 브이엠 SNT에너지 IPARK현대산업개발...",
-     "press": "public25.com",
-     "publishedAt": "2026-12-28T22:44:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=61151"
-    },
-    {
-     "title": "글로벌 오일메이저 투자 방향 바뀌나…한화오션·성광벤드 수주 기대",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-28T22:24:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518567"
-    },
-    {
-     "title": "한화오션, 거제사업장 중대재해로 생산중단..29일 작업 재개 예정",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-28T22:24:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4377625"
-    }
-   ]
-  },
-  {
-   "keyword": "자동차",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T22:00:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“도심 운전도 이젠 자동차가 맡는다”..BYD, ‘신의 눈 C’ 무료 업데이...",
-     "press": "dailycar.co.kr",
-     "publishedAt": "2026-12-28T22:20:00.000Z",
-     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63575"
-    },
-    {
-     "title": "[단독] 현대제철, '차체·샤시' 간판 뗀다⋯R&D 4곳 재편해 비자동차 영...",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-28T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001087663?sid=101"
-    },
-    {
-     "title": "［자동차 인사이드］현대차 체코 공장, 순이익 60% 급감…전기차 3종 생...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-28T22:00:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612290649544592bd56fbc3c_1"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 491,
-  "matched": 222,
-  "avgLeadMin": 1584,
+  "flagged": 493,
+  "matched": 219,
+  "avgLeadMin": 1597,
   "recent": [
+   {
+    "keyword": "재건축",
+    "hitKeyword": "재건축 환수 재검토",
+    "hitAt": "2026-12-29T08:00:00+09:00",
+    "leadMin": 8528
+   },
    {
     "keyword": "중국 SK하이닉스 협력",
     "hitKeyword": "SK하이닉스 목표가 전망",
@@ -265,12 +429,6 @@
     "hitKeyword": "한은 세종 이전 해명",
     "hitAt": "2026-12-29T06:00:00+09:00",
     "leadMin": 746
-   },
-   {
-    "keyword": "황병우 회장 연임 확정",
-    "hitKeyword": "iM금융 회장 연임",
-    "hitAt": "2026-12-29T06:00:00+09:00",
-    "leadMin": 656
    }
   ]
  }
