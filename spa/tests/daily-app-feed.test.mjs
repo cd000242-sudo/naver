@@ -43,6 +43,15 @@ test('각도가 없는 카드, 이틀 지난 글, 죽음과 범죄를 다룬 글
     assert.deepEqual(stories.map((story) => story.id), ['a']);
 });
 
+test('한 번에 발행되는 제목이라, 겪은 척하거나 한 사람의 눈대중 숫자에 기댄 제목은 싣지 않는다', () => {
+    const facts = [{ text: '일요일 저녁 관객은 글쓴이까지 15명이 안 되는 듯했다', url: BLOG }, { text: '하루 33만 명대가 봤다', url: BLOG }, { text: '요금은 7,000원이다', url: NEWS }];
+    const titlesOf = (titles) => feedOf([card('a')], [row('a', packOf({ angles: [angle('옆 사람', titles, { facts, keyword: '서천 극장' })] }))]).stories[0]?.angles[0].titles;
+    assert.deepEqual([...titlesOf(['관객 15명도 안 됐다.. 서천 극장', '하루 33만 명이 본 영화, 서천에선 7,000원'])], ['하루 33만 명이 본 영화, 서천에선 7,000원']);
+    assert.equal(titlesOf(['하루 33만 명이 본 어벤져스, 나는 한적한 서천 극장에서 봤다', '코스트코 키레토 레몬 빈속에 마셨더니']), undefined);
+    // Someone else's words and a look at a photo are not a claim of one's own.
+    for (const kept of ['“나는 결혼도 관심이 없고” 했던 가비가 샀다는 집', '혜리 갈색 가디건 사진 다시 보니', '이예담, 팀 끝나고 어디로 갔나 봤더니']) assert.deepEqual([...titlesOf([kept])], [kept]);
+});
+
 test('같은 제목이 두 번 나오지 않고, 많이 잡힌 새 글이 앞에 선다', () => {
     const other = (title) => packOf({ angles: [angle('돈과 값', [title], { keyword: '허경환 결혼' })] });
     const { stories } = feedOf([

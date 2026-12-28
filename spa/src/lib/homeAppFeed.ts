@@ -1,5 +1,6 @@
 import { attachPacks, type AnglePack, type PackAngle } from './anglePack';
 import { keywordFromPack } from './homeAppKeyword';
+import { publishableTitles } from './homeAppTitles';
 import { benchmarkView, normalizeBenchmarkBoard, type BenchmarkCandidate } from './homefeedBenchmarkModel.mjs';
 import { flowOf } from './homeFront';
 import { kitFor } from './homeKits';
@@ -89,9 +90,9 @@ function storyOf(card: BenchmarkCandidate, now: number): AppStory | null {
     // One click publishes, so a death, a crime or a trial is left to someone who reads the sources first.
     if (isGrave({ headline: `${card.title} ${card.keyword}`, title: card.homeTitles.join(' '), summary: `${card.summary} ${pack.seen}` })) return null;
     const angles = pack.angles.map((angle) => ({
-        kind: angle.kind, why: angle.why, titles: angle.titles, photo: angle.photo,
+        kind: angle.kind, why: angle.why, titles: publishableTitles(angle), photo: angle.photo,
         keyword: angle.keyword || angle.search || keywordFromPack(pack, angle), guide: appGuide(card.category, pack, angle),
-    })).filter((angle) => angle.keyword);
+    })).filter((angle) => angle.keyword && angle.titles.length > 0);
     if (!angles.length) return null;
     return {
         id: card.id, group: groupOf(card.category), field: fieldOf(card.category, pack),
