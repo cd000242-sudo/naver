@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T15:36:25.756Z",
+ "builtAt": "2026-12-28T15:46:29.469Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "헌재 탄핵심판 재판관 회피 없이 진행",
+   "keyword": "헌재 조희대 탄핵심판 진행",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T14:07:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T14:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵심판 첫 준비기일...주요 쟁점·증인채택 등 논의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T15:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453156?sid=102"
+    },
+    {
+     "title": "오늘 첫 준비기일‥재판부 회피 없이 진행",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-28T15:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001544947?sid=102"
+    },
     {
      "title": "조희대측, 김상환·오영준 회피 요구…헌재 “그대로 간다”",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-28T15:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003575774?sid=102"
-    },
-    {
-     "title": "헌재 \"재판관 회피 없이 전원 재판 참여\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-28T15:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413754?sid=102"
-    },
-    {
-     "title": "조희대 탄핵심판 본격화…국회·조희대 측 첫 법정 격돌",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-28T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000565892?sid=102"
     }
    ]
   },
@@ -48,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-28T14:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "독일 레버쿠젠서 4층 아파트 붕괴…5명 사상·10여 명 매몰",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T15:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413760?sid=104"
+    },
     {
      "title": "독일서 4층 아파트 붕괴...5명 사상·10여 명 매몰",
      "press": "ytn.co.kr",
@@ -66,12 +71,6 @@
      "press": "m-economynews.com",
      "publishedAt": "2026-12-28T15:06:00.000Z",
      "link": "https://www.m-economynews.com/news/article.html?no=74886"
-    },
-    {
-     "title": "독일 레버쿠젠서 4층 아파트 건물 붕괴…최소 2명 사망",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T15:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368977?sid=104"
     }
    ]
   },
@@ -113,7 +112,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-28T14:54:00.000Z",
    "exclusive": false,
@@ -174,8 +173,7 @@
   {
    "keyword": "경북대 학생총회 거수표결",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
    "recent20": 0,
@@ -194,22 +192,22 @@
      "title": "경북대 학생총회, 정족수 약 3배...5746명 거수 표결",
      "press": "news1.kr",
      "publishedAt": "2026-12-28T14:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368955?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009368957?sid=102"
     },
     {
-     "title": "경북대 학생총회, 거수 표결",
+     "title": "'정족수 약 3배' 경북대 학생총회, 거수 표결",
      "press": "news1.kr",
      "publishedAt": "2026-12-28T14:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368953?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009368959?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 508,
-  "matched": 231,
-  "avgLeadMin": 1935,
+  "flagged": 506,
+  "matched": 230,
+  "avgLeadMin": 1903,
   "recent": [
    {
     "keyword": "트럼프 쿠바 추가 공격 없다",
