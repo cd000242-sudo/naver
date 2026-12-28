@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T15:16:17.349Z",
+ "builtAt": "2026-12-28T15:26:22.017Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "김민석 징계 기각",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 6,
-   "press": 23,
-   "firstArticleAt": "2026-12-28T13:47:00.000Z",
+   "articles90": 19,
+   "recent20": 5,
+   "press": 17,
+   "firstArticleAt": "2026-12-28T14:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "민주, 김민석 '징계 청원' 기각…친청계 \"불공정\" 반발",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-28T15:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940630?sid=100"
+    },
+    {
+     "title": "김민석 징계 청원 '기각'...친청계 \"납득 불가\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T15:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453149?sid=100"
+    },
     {
      "title": "[사설] 탄핵 기각돼도 물러나지 않겠다는 여당 대표의 무책임",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-28T15:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000974130?sid=110"
-    },
-    {
-     "title": "민주당 김민석·한병도, 청년 일자리·법안 처리·탄핵심판 입장 밝혀",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-28T15:08:00.000Z",
-     "link": "http://www.breaknews.com/1264767"
-    },
-    {
-     "title": "정면돌파 나선 김민석…'청년 일자리'로 전환 시도",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-28T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413751?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "신천지 징계청원 기각",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-28T13:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민석 '징계 청원 기각'에 친청계 '부글'…與 계파 갈등 '빨간불'",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-28T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000565888?sid=100"
-    },
-    {
-     "title": "김민석 징계 기각에 정청래 “납득할 수 없어…갈수록 태산”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-28T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186467?sid=100"
-    },
-    {
-     "title": "與 윤리심판원, 김민석 대표 징계청원 기각…당내 일부 형평성 제기",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-28T15:00:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261228235413b3f9"
-    }
-   ]
-  },
-  {
-   "keyword": "유담",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T13:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인천대, 7년 만의 학생총회서 '曺탄핵·유담 임용' 규탄안 가결…총장 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T14:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625689?sid=102"
-    },
-    {
-     "title": "인천대 학생총회, 대법원장 탄핵 반대 이어 '유담 임용 부실'도 직격",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-28T14:34:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247296"
-    },
-    {
-     "title": "인천대생들, '유담 교수 임용' 규탄 결의... \"공정한 기회 빼앗아\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-28T14:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540972?sid=102"
     }
    ]
   },
@@ -111,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-28T13:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "헌재 \"재판관 회피 없이 전원 재판 참여\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T15:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413754?sid=102"
+    },
     {
      "title": "조희대 탄핵심판 본격화…국회·조희대 측 첫 법정 격돌",
      "press": "news.tf.co.kr",
@@ -129,12 +71,6 @@
      "press": "news-s.kr",
      "publishedAt": "2026-12-28T14:48:00.000Z",
      "link": "https://news-s.kr/view.html?id=L261228234316a8da"
-    },
-    {
-     "title": "조희대 탄핵심판 첫 준비기일 D-1…“재판관 회피 없이 진행”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-28T14:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321781?sid=102"
     }
    ]
   },
@@ -143,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 2,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-28T14:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[르포] \"대학생이 아닌 한 나라의 주인으로\" 경북대 학생 '5589명' 대운동...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-28T15:16:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=735768"
+    },
     {
      "title": "‘대법원장 탄핵 규탄’ 경북대 학생총회 5746명 운집…전국 최대 규모",
      "press": "seoul.co.kr",
@@ -161,44 +103,6 @@
      "press": "kbmaeil.com",
      "publishedAt": "2026-12-28T15:00:00.000Z",
      "link": "https://www.kbmaeil.com/article/20261228500762"
-    },
-    {
-     "title": "경북대 학생 5천명 모인 그 무렵…李대통령은 SNS서 \"#마약제로\"",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-28T14:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048279?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "대한항공 단체전 2연패",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T13:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신유빈 앞세운 대한항공 여자 단체전 2연패 달성",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T14:25:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/052/0002453142"
-    },
-    {
-     "title": "‘어깨 투혼’ 신유빈 홀로 2승… 대한항공, 종합탁구선수권 여자 단체...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-28T14:20:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/144/0001157148"
-    },
-    {
-     "title": "대한항공, 3시간 45분 혈전 끝 삼성생명에 역전승…종합탁구선수권 여자...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-28T13:52:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/241/0003548691"
     }
    ]
   },
@@ -209,7 +113,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-28T14:42:00.000Z",
    "exclusive": false,
@@ -236,12 +140,44 @@
    ]
   },
   {
-   "keyword": "카카오",
+   "keyword": "2028",
    "sources": [
     "google"
    ],
    "articles90": 3,
    "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T14:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "XRP 4달러 외친 암호화폐 분석가…8개월 만에 '2028년도 어렵다'",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-28T15:20:00.000Z",
+     "link": "http://coinreaders.com/281672"
+    },
+    {
+     "title": "박종하 울산대병원장 연임…임기 2028년까지",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-28T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076278"
+    },
+    {
+     "title": "전남광주시교육청, 2027년 통합 지침 우선 시행…2028년 출범 대비",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-28T14:54:00.000Z",
+     "link": "http://www.breaknews.com/1264765"
+    }
+   ]
+  },
+  {
+   "keyword": "카카오",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-28T14:00:00.000Z",
    "exclusive": false,
@@ -271,8 +207,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 505,
-  "matched": 233,
-  "avgLeadMin": 1964,
+  "matched": 232,
+  "avgLeadMin": 1930,
   "recent": [
    {
     "keyword": "트럼프 쿠바 추가 공격 없다",
