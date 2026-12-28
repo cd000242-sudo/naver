@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T04:22:13.144Z",
+ "builtAt": "2026-12-28T04:32:16.229Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,162 +11,133 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "이재명 대통령 임명장 수여",
+   "keyword": "이재명 대통령 임명장",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-28T02:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "출구는 “한준호 사퇴”라는데…보란 듯 임명장 수여한 대통령",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T04:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575611?sid=100"
-    },
-    {
-     "title": "이재명 대통령, 한준호·강금실 등 장차관급 9명 임명 강행..마이웨이 결...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-28T04:10:00.000Z",
-     "link": "http://www.breaknews.com/1264446"
-    },
-    {
-     "title": "李 대통령, 신임 장관 5명 등 임명장 수여…2기 내각 정비",
-     "press": "newscammp.co.kr",
-     "publishedAt": "2026-12-28T04:06:00.000Z",
-     "link": "https://www.newscammp.co.kr/news/articleView.html?idxno=7513"
-    }
-   ]
-  },
-  {
-   "keyword": "리트 만점자 AI 수사",
-   "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 19,
-   "recent20": 3,
+   "recent20": 4,
    "press": 19,
-   "firstArticleAt": "2026-12-28T03:00:00.000Z",
+   "firstArticleAt": "2026-12-28T03:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, 리트 만점자 수사…구글·오픈AI에 자료 요청",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-28T04:14:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97562"
+     "title": "李대통령, 한준호 등 9명 임명장 수여…인사 논란 '정면돌파'",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-28T04:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005460840?sid=100"
     },
     {
-     "title": "리트 만점자 의혹 수사 확대…경찰 \"생성형 AI 업체에 공조 요청\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-28T04:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169390?sid=102"
+     "title": "李대통령, 한준호·강금실 등 9명 임명장 수여… 연말 정국 혼란 속 내각...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-28T04:30:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612281328278264b3279dfb36_12"
     },
     {
-     "title": "경찰, '리트 만점' 故 이진우씨 의혹 수사 관련 생성형 AI 업체에 공조 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T04:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171257?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "강남 이태원 마약사범 검거",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-28T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“마약 하고 놀면 팁 100만원”…강남·이태원 클럽 마약 71명 무더기 검...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T04:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783512?sid=102"
-    },
-    {
-     "title": "서울경찰청, 유흥가 마약사범 71명 검거…유통사범 19명",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-28T04:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794280"
-    },
-    {
-     "title": "“마약하고 놀면 팁 100만원”…‘쇼미’ 래퍼·BJ 등 71명 검거",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T03:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575603?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "2027 소상공인 정책자금",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "내년 소상공인 지원예산 8.6조원…중기부, 정책자금·사회안전망 강화",
-     "press": "news.mtn.co.kr",
-     "publishedAt": "2026-12-28T03:38:00.000Z",
-     "link": "https://news.mtn.co.kr/article/2026122812362560120"
-    },
-    {
-     "title": "정부, 내년 소상공인 지원에 8조5871억원 투입…융자 공급 35% 확대",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-28T03:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2665634"
-    },
-    {
-     "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697116?sid=101"
+     "title": "이 대통령, 한준호 행안장관에 임명장 수여…임명 14일 만",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-28T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001893798?sid=100"
     }
    ]
   },
   {
    "keyword": "실조찬 수지 노력",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-12-28T03:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'실조찬' 이진욱 \"난 T 성향, 영화 속 지훈과 달라\" [K인터뷰②]",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-28T04:30:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62659"
+    },
+    {
+     "title": "‘실조찬’ 이진욱 “이별도 경험해 본 나이…지금 이 작품 만나 다행”...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-28T04:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001157059"
+    },
+    {
      "title": "수지 \"'실조찬'에서 파란 목도리 한 이유는…\" [인터뷰]",
      "press": "hankyung.com",
      "publishedAt": "2026-12-28T04:07:00.000Z",
      "link": "https://m.entertain.naver.com/article/015/0005370349"
+    }
+   ]
+  },
+  {
+   "keyword": "이해욱 회장 사과 촉구",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T03:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "건설노동자들, DL 본사 앞 집회…\"이해욱, 직원에 직접 사과해라\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014409700?sid=102"
     },
     {
-     "title": "‘실조찬’, 유지태·배종옥 특별출연..수지와 얽힌 파일럿·약사 엄마...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-28T04:02:00.000Z",
-     "link": "http://www.breaknews.com/1264435"
+     "title": "[AT 포토] 건설노조 DL 본사앞 시위…\"이해욱 회장, 직접 사과하라\"",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-28T03:56:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261228500211"
     },
     {
-     "title": "'실조찬' 수지 \"화장 거의 안 하고 촬영…많이 울고 시작했죠\" [영화人]",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-28T04:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332644"
+     "title": "\"숨지 말고 앞에 나와 사과하라\"…거리로 나선 DL이앤씨 노조",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-28T03:38:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099639"
+    }
+   ]
+  },
+  {
+   "keyword": "힌턴 AI 체르노빌 경고",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T03:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“내년 ‘체르노빌’급 대재앙 가능성”…AI 대부의 경고",
+     "press": "segye.com",
+     "publishedAt": "2026-12-28T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186303?sid=104"
+    },
+    {
+     "title": "'AI 대부' 힌턴 교수 \"내년 체르노빌 같은 AI 대재앙 올 수도\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-28T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001169383?sid=104"
+    },
+    {
+     "title": "\"체르노빌급 대재앙\" AI 대부 경고…억만장자는 '생존 벙커' 구축",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009367739?sid=104"
     }
    ]
   },
@@ -176,10 +147,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T02:59:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-28T03:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -202,13 +173,45 @@
      "link": "https://n.news.naver.com/mnews/article/055/0001413606?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "중국 SK하이닉스 협력",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T04:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "中관영지, SK하이닉스 차세대 메모리 양산에 한중 협력 요구",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-28T04:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940423?sid=104"
+    },
+    {
+     "title": "\"좌시하지 않겠다\" 美 때리더니…'SK하닉' 띄운 중국의 속내",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-28T04:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005370350?sid=104"
+    },
+    {
+     "title": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625327?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 548,
-  "matched": 234,
-  "avgLeadMin": 1498,
+  "flagged": 546,
+  "matched": 233,
+  "avgLeadMin": 1492,
   "recent": [
    {
     "keyword": "트럼프 아이젠코트 회담",
