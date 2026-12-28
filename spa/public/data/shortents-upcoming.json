@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T23:19:25.390Z",
+ "builtAt": "2026-12-28T23:29:29.609Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "반도체",
+   "keyword": "쿠바 공습과 반도체 규제",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 32,
-   "recent20": 22,
-   "press": 27,
-   "firstArticleAt": "2026-12-28T22:44:00.000Z",
+   "articles90": 52,
+   "recent20": 16,
+   "press": 44,
+   "firstArticleAt": "2026-12-28T22:01:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "[아주경제 코이너스 브리핑] 쿠바 공습·中 반도체 규제에…비트코인 4...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-28T23:18:00.000Z",
-     "link": "https://www.ajunews.com/view/20261229075938316"
+     "title": "[서학개미 레이더] 마이크론 주가 2.25% 털렸다…AI 칩 규제 우려",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-28T23:28:00.000Z",
+     "link": "http://coinreaders.com/281714"
     },
     {
-     "title": "[박정식의 국내 주식시황] 美 첨단 AI 반도체 수출통제 법안 발표 소식...",
-     "press": "newsquest.co.kr",
-     "publishedAt": "2026-12-28T23:18:00.000Z",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307860"
+     "title": "반도체 지수 회복에...SK하이닉스 프리마켓서 2% 가량 상승",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T23:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625754?sid=101"
     },
     {
-     "title": "[굿모닝! 글로벌 뉴욕증시] 대중국 반도체 수출통제법 자동 발효 소식에...",
-     "press": "newsquest.co.kr",
-     "publishedAt": "2026-12-28T23:18:00.000Z",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307859"
+     "title": "비트코인, 美 쿠바 공습·반도체 규제 여파에 6500만원대 등락",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T23:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014411223?sid=101"
     }
    ]
   },
   {
-   "keyword": "황희찬 이달의 골 수상",
+   "keyword": "황희찬 이달의 골",
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 7,
-   "press": 18,
-   "firstArticleAt": "2026-12-28T21:54:00.000Z",
+   "articles90": 17,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-28T22:08:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "황희찬, 샬케 데뷔골로 분데스리가 '이달의 골' 수상",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-28T23:15:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/214/0001545008"
+     "title": "황희찬, 샬케 데뷔골로 분데스리가 ‘12월 이달의 골’까지 수상",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-28T23:22:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/468/0001290451"
     },
     {
-     "title": "‘부활 신호탄’ 황희찬, 샬케 데뷔골로 분데스리가 ‘이달의 골’···...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-28T23:14:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/144/0001157183"
+     "title": "황희찬, 샬케 데뷔골로 분데스리가 '12월 이달의 골' 수상",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-28T23:22:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97601"
     },
     {
-     "title": "황희찬 샬케 데뷔골, 독일 분데스리가 12월 이달의 골 선정",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-28T23:13:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/396/0000765005"
+     "title": "황희찬, 샬케 첫 골로 분데스리가 12월 최고의 골 주인공",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-28T23:20:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634048"
     }
    ]
   },
@@ -83,10 +82,16 @@
    "articles90": 18,
    "recent20": 4,
    "press": 15,
-   "firstArticleAt": "2026-12-28T21:50:00.000Z",
+   "firstArticleAt": "2026-12-28T22:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "IPARK현대산업개발, 용산 이촌동 강변강서아파트 공공재건축 수주",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-28T23:20:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70374"
+    },
     {
      "title": "새해 아파트 달라진다…리모델링 동의율 70%로 완화·종이팩 분리배출",
      "press": "gpkorea.com",
@@ -98,12 +103,6 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-28T23:12:00.000Z",
      "link": "https://www.ajunews.com/view/20261229080910374"
-    },
-    {
-     "title": "\"입주민 아니면 통행 금지\" 제동…아파트 공공보행로 '상시 개방' 의무...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-28T23:10:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518587"
     }
    ]
   },
@@ -112,62 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
+   "articles90": 18,
    "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-28T21:54:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-28T22:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "밤사이 대학 학생총회 잇따라…대법원장 탄핵 규탄 결의",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-28T23:24:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100059"
+    },
+    {
+     "title": "인천대, 조희대 탄핵+유담 교수 임용 논란에 '부글부글'…규탄 결의",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T23:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224701?sid=102"
+    },
     {
      "title": "영남대·경북대 학생들 12년 만에 학생총회…조희대 탄핵소추 규탄",
      "press": "sisafocus.co.kr",
      "publishedAt": "2026-12-28T23:10:00.000Z",
      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369602"
-    },
-    {
-     "title": "[오늘의 신문] 미국 쿠바 공습·대법원장 탄핵 규탄 대학 42곳(KAIST 94.2% ...",
-     "press": "kor.theasian.asia",
-     "publishedAt": "2026-12-28T23:06:00.000Z",
-     "link": "http://kor.theasian.asia/archives/427700"
-    },
-    {
-     "title": "박지원 “곽상언·이언주, 탄핵 앞두고 꼭 징계까지 할 필요 있나” [김...",
-     "press": "sisain.co.kr",
-     "publishedAt": "2026-12-28T23:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/308/0000039153?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 징계 기각된 민주당",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T22:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민석 징계 기각에 '석청대전' 재점화…민주당 내홍 격화",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-28T23:06:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726326"
-    },
-    {
-     "title": "김민석이 되면 더 크게 망한다던 예언, 그대로 됐나: 슬로우레터 12월29...",
-     "press": "slownews.kr",
-     "publishedAt": "2026-12-28T23:06:00.000Z",
-     "link": "https://slownews.kr/171894"
-    },
-    {
-     "title": "박지원 “곽상언·이언주, 탄핵 앞두고 꼭 징계까지 할 필요 있나” [김...",
-     "press": "sisain.co.kr",
-     "publishedAt": "2026-12-28T23:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/308/0000039153?sid=100"
     }
    ]
   },
@@ -177,12 +144,18 @@
     "daum"
    ],
    "articles90": 11,
-   "recent20": 4,
+   "recent20": 3,
    "press": 11,
    "firstArticleAt": "2026-12-28T22:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "외교부 \"쿠바 현지 교민 20여명 모두 안전 확인\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-28T23:26:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036080"
+    },
     {
      "title": "외교부, 미국 쿠바 공습에 현지 교민 20여명 안전 확인…여행경보 3단계...",
      "press": "mediafine.co.kr",
@@ -194,12 +167,6 @@
      "press": "newstopkorea.com",
      "publishedAt": "2026-12-28T23:10:00.000Z",
      "link": "https://www.newstopkorea.com/ko-kr/articles/50019"
-    },
-    {
-     "title": "외교부 \"쿠바 현지 교민 20여명 모두 안전 확인\"…여행경보 3단계 상향",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-28T23:00:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793242"
     }
    ]
   },
@@ -209,7 +176,7 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 2,
+   "recent20": 0,
    "press": 10,
    "firstArticleAt": "2026-12-28T22:00:00.000Z",
    "exclusive": false,
@@ -236,34 +203,34 @@
    ]
   },
   {
-   "keyword": "자동차",
+   "keyword": "이동건",
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T22:00:00.000Z",
-   "exclusive": true,
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T22:07:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "다시 뛰는 전기차, 넓어진 선택지…2026 자동차업계 결산",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-28T23:06:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733535"
-    },
-    {
-     "title": "[자동차 인사이드] 中, 車표준 1000건 넘게 제·개정 추진…현대차·기아...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-28T23:06:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026122907484438592bd56fbc3c_1"
-    },
-    {
-     "title": "개인회생 신청해도 자동차 계속 탈 수 있을까",
-     "press": "lawissue.co.kr",
+     "title": "'솔로라서2' 조윤희, 딸이 '윤희야'-이동건은 이동차로 불러",
+     "press": "mediafine.co.kr",
      "publishedAt": "2026-12-28T23:02:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=20261228102326428937600e7ec7_12"
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97597"
+    },
+    {
+     "title": "‘이혼’ 조윤희, 결국 이동건과 결혼생활 입 열었다 “재혼 안해…한 ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-28T22:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659148"
+    },
+    {
+     "title": "'이동건과 이혼' 조윤희 \"결혼 추천하지만…재혼? 한 번으로 족해\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T22:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009369205"
     }
    ]
   },
@@ -272,13 +239,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-28T22:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한화오션, 근로자 사망사고에 거제조선소 일시 생산중단",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-28T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000565911?sid=101"
+    },
     {
      "title": "[개장 전 주요 공시] 유한양행·CJ·CJ ENM·한화오션·앱클론 등",
      "press": "g-enews.com",
@@ -290,12 +263,38 @@
      "press": "pinpointnews.co.kr",
      "publishedAt": "2026-12-28T23:04:00.000Z",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518408"
+    }
+   ]
+  },
+  {
+   "keyword": "이수근 첫째 아들 졸업",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T22:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이수근 아들, 한림예고 졸업한다…\"일박이가 어느덧\"",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-28T23:22:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110581250431"
     },
     {
-     "title": "[코스피·코스닥,현대로템 한화오션 브이엠 SNT에너지 IPARK현대산업개발...",
-     "press": "public25.com",
-     "publishedAt": "2026-12-28T22:44:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=61151"
+     "title": "'아이돌 연습생 출신' 이수근 아들, 벌써 교복 벗는다…'일박이' 폭풍성...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-28T22:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004136713"
+    },
+    {
+     "title": "이수근 아들, 고등학교 졸업한다 \"일박이가 어느덧…\" [★한컷]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-28T22:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058049"
     }
    ]
   },
@@ -304,10 +303,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
+   "articles90": 4,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-28T21:52:00.000Z",
+   "firstArticleAt": "2026-12-28T22:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -334,9 +333,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 494,
-  "matched": 219,
-  "avgLeadMin": 1597,
+  "flagged": 492,
+  "matched": 215,
+  "avgLeadMin": 1584,
   "recent": [
    {
     "keyword": "재건축",
