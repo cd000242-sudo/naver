@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T03:31:54.062Z",
+ "builtAt": "2026-12-28T03:41:57.203Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "이재명 대통령 임명장 수여",
+   "keyword": "이재명 대통령 임명장",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 76,
-   "recent20": 4,
-   "press": 38,
+   "articles90": 77,
+   "recent20": 2,
+   "press": 39,
    "firstArticleAt": "2026-12-28T02:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 한준호에 임명장 수여. '절대 신임' 천명",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-28T03:32:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240649"
+    },
     {
      "title": "한준호에 임명장 준 李대통령…인사 논란 정면돌파(종합)",
      "press": "news1.kr",
@@ -33,38 +39,129 @@
      "press": "iminju.net",
      "publishedAt": "2026-12-28T03:20:00.000Z",
      "link": "http://www.iminju.net/news/articleView.html?idxno=174705"
-    },
-    {
-     "title": "李, 한준호 등 장차관급 9명 임명장 수여",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-28T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001087413?sid=100"
     }
    ]
   },
   {
-   "keyword": "청년 일자리 정책 회의",
+   "keyword": "중소기업 자금사정 악화",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 45,
-   "recent20": 1,
-   "press": 27,
-   "firstArticleAt": "2026-12-28T02:09:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-28T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "중소기업 10곳 중 7곳 \"올해 자금 사정 어려웠다\"",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-28T03:36:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045371"
+    },
+    {
+     "title": "중소기업 10곳 중 7곳 \"올해 자금 사정 악화\"…내년엔 돈 빌리기 더 어려...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T03:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048123?sid=101"
+    },
+    {
+     "title": "\"내년엔 더욱 힘들 것\" 중소기업 10곳 중 7곳 자금난 호소",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625320?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "강남 이태원 마약사범 검거",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-28T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강남·이태원 유흥가 중심 마약 범죄 집중 수사…래퍼 등 71명 검거",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413604?sid=102"
+    },
+    {
+     "title": "래퍼·BJ까지…강남·이태원 유흥가 마약사범 71명 검거",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-28T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001240906?sid=102"
+    },
+    {
+     "title": "래퍼·BJ에 10대 청소년까지…마약사범 71명 무더기 적발",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-28T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277699?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "2027 소상공인 정책자금",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-28T02:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내년 소상공인 지원예산 8.6조원…중기부, 정책자금·사회안전망 강화",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-28T03:38:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026122812362560120"
+    },
+    {
+     "title": "정부, 내년 소상공인 지원에 8조5871억원 투입…융자 공급 35% 확대",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-28T03:02:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2665634"
+    },
+    {
+     "title": "중기부, 내년 소상공인 정책자금 4.5조 공급…대출이자도 지원",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-28T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214330?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "청년 일자리 논의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-28T02:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제주 4대 과기원 연합캠퍼스·그린 AI 데이터센터 구축 본격 논의",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T03:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009367747?sid=102"
+    },
     {
      "title": "청년 취업난에 '당·정·청년 연석회의'..\"청년 소득세 공제 확대\" 요구",
      "press": "fnnews.com",
      "publishedAt": "2026-12-28T03:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005625316?sid=100"
-    },
-    {
-     "title": "‘청년 일자리 마련’ 연석회의 연 민주… 내부서도 “허울뿐인 구호 불...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-28T03:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002842979?sid=100"
     },
     {
      "title": "당정, 청년 일자리 확대 총력전…청년들 “고용·창업 보호책 마련해야...",
@@ -75,141 +172,57 @@
    ]
   },
   {
-   "keyword": "에이전틱 AI 개인정보 안내서",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-28T02:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[일문일답] 개보위 \"피클·메타에도 안내서 적용⋯필요시 실태점검\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-28T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001087415?sid=105"
-    },
-    {
-     "title": "개인정보위, '에이전틱 AI' 맞춤형 개인정보 처리 기준 마련",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T03:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002452800?sid=102"
-    },
-    {
-     "title": "에이전틱 AI 개인정보 안내서 발간…챗GPT·클로드·구글 AI 비서, 어디까...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-28T03:16:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311777"
-    }
-   ]
-  },
-  {
-   "keyword": "숙박 예약 취소 2배 배상",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-28T02:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"대규모 공연 전 숙박 일방 취소‥요금 두 배 배상\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-28T03:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001544798?sid=101"
-    },
-    {
-     "title": "대규모 공연 앞두고 숙박 예약 취소하면 요금 2배 배상…열차 2시간 지...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575596?sid=101"
-    },
-    {
-     "title": "숙박 예약 취소 배상 200%…BTS 부산 공연 논란에 31일부터 새 기준",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-28T02:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311753"
-    }
-   ]
-  },
-  {
-   "keyword": "특검 출석하는 노태악",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T02:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "특검, '활동비 부당지급 의혹' 노태악 2차 소환",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-28T03:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001544800?sid=102"
-    },
-    {
-     "title": "선관위 특검, 노태악 재소환…'활동비 6.8억 부당 지급' 의혹",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-28T03:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145182?sid=102"
-    },
-    {
-     "title": "노태악 ‘외유’ 이어 ‘공추비’ 조사… “지시·관여” 질문엔 고개 ...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-28T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002842983?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "피겨 대모 타라소바 별세",
+   "keyword": "제프리 힌턴",
    "sources": [
     "signal.bz",
-    "nate"
+    "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T02:03:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-28T02:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "아사다 마오의 스승…‘러 피겨 대모’ 타라소바 별세[부고]",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-28T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002842925?sid=102"
+     "title": "'AI 대부' 힌턴의 섬뜩한 경고…\"내년 '체르노빌' 같은 대재앙 가능성\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-28T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000551625?sid=101"
     },
     {
-     "title": "'러시아 피겨 대모' 타라소바 별세… 밴쿠버·소치 올림픽까지 김연아와...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-28T02:42:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461106"
+     "title": "AI 대부' 힌턴 \"내년엔 체르노빌급 사고 날 수도\"…7월 해킹은 '초기 경...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014409596?sid=104"
     },
     {
-     "title": "'김연아 라이벌 스승' 타라소바, 조카 품에서 별세…\"혼수상태 아니었다...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-28T02:06:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/109/0005658853"
+     "title": "AI대부 힌턴 “내년 체르노빌 같은 재앙 겪을 가능성 높아”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-28T02:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003772843?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 555,
-  "matched": 241,
-  "avgLeadMin": 1435,
+  "flagged": 554,
+  "matched": 239,
+  "avgLeadMin": 1468,
   "recent": [
+   {
+    "keyword": "트럼프 아이젠코트 회담",
+    "hitKeyword": "트럼프 칩 통제법 서명 거부",
+    "hitAt": "2026-12-28T12:30:00+09:00",
+    "leadMin": 7308
+   },
+   {
+    "keyword": "숙박 예약 취소 2배 배상",
+    "hitKeyword": "공연 숙박 취소 배상",
+    "hitAt": "2026-12-28T12:30:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "조희대 답변서 제출",
     "hitKeyword": "조희대 탄핵 규탄 총회",
@@ -257,18 +270,6 @@
     "hitKeyword": "조희대 탄핵 규탄 총회",
     "hitAt": "2026-12-28T12:00:00+09:00",
     "leadMin": 8974
-   },
-   {
-    "keyword": "연세대 대법원장 탄핵 규탄",
-    "hitKeyword": "조희대 탄핵 규탄 총회",
-    "hitAt": "2026-12-28T12:00:00+09:00",
-    "leadMin": 8873
-   },
-   {
-    "keyword": "연세대 탄핵 규탄 가결",
-    "hitKeyword": "조희대 탄핵 규탄 총회",
-    "hitAt": "2026-12-28T12:00:00+09:00",
-    "leadMin": 8853
    }
   ]
  }
