@@ -1,7 +1,7 @@
 // Course order controls both the public curriculum and the next-lesson button.
 // Only published YouTube videos belong in lessons. Future episodes have no player.
 export const courses=[
- {id:'basic',title:'블로그 기초',planned:5,lessons:[
+ {id:'basic',title:'블로그 기초',lessons:[
   {id:'_ypOrZk97Y8',seconds:1359,title:'블로그로 돈이 들어오는 5가지 경로',
    cover:['블로그로 돈이 들어오는','5가지 경로'],goal:'방문자가 생겼다면, 이제 내 글에 맞는 첫 수익원을 골라보세요.',
    practice:'다섯 가지 수익 경로 중 내 블로그에 가장 잘 맞는 한 가지를 고르고, 그 이유를 한 줄로 적어 보세요.'},
@@ -11,6 +11,12 @@ export const courses=[
   {id:'pS6nxY-vTuk',seconds:697,title:'글을 100개 써도 조회수가 한 자릿수인 이유',
    cover:['글을 100개 써도','조회수가 한 자릿수인 이유'],goal:'검색량과 경쟁 글을 함께 보고 다음 글의 키워드를 고릅니다.',
    practice:'후보 키워드 세 개의 검색량과 문서 수를 나란히 적어 보세요. 직접 검색해 첫 화면에 어떤 글이 있는지 비교하세요.'},
+  {id:'ga0478iPlok',seconds:663,title:'5초만 보고 내 블로그가 무슨 블로그인지 알까?',
+   cover:['5초만 보고 내 블로그가','무슨 블로그인지 알까?'],goal:'이름, 소개글, 프로필 사진, 카테고리, 휴대폰 첫 화면. 다섯 군데를 고쳐봅니다.',
+   practice:'다섯 군데를 고친 뒤 가족이나 친구에게 5초만 보여 주고 무슨 블로그 같은지 물어보세요. 들은 답을 그대로 적어 보세요.'},
+  {id:'imyuEQOa7rI',seconds:673,title:'같은 블로그인데 하나는 2등, 하나는 120등 밖인 이유',
+   cover:['같은 블로그인데 하나는 2등,','하나는 120등 밖인 이유'],goal:'자리 확인부터 올린 뒤 순위 재기까지, 글 한 편을 올리는 다섯 순서를 따라 해봅니다.',
+   practice:'내 키워드를 휴대폰에서 검색하고 끝까지 내리면서 블로그 글이 몇 개인지 세어 보세요. 키워드와 글 수를 나란히 적어 보세요.'},
  ]},
  {id:'briefing',title:'AI 브리핑 인용',lessons:[
   {id:'kXiJZCSxbo8',seconds:503,title:'네이버 AI 브리핑에 인용되는 글의 4가지 차이',

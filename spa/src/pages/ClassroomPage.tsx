@@ -168,7 +168,6 @@ function Catalog({selection,done,pick,playing,filter,choose}:ListProps & {playin
                 </button>;
             }))}
         </div>
-        {groups.some(c=>c.planned===5)&&<p className="cr-soon">블로그 기초 과정은 총 5화 구성입니다. <b>4·5화 공개 예정</b></p>}
     </section>;
 }
 

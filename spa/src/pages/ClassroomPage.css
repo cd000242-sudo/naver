@@ -79,8 +79,6 @@
     .cr-episode:hover .cr-thumb img {transform:scale(1.045)}
     .cr-episode:hover strong {color:var(--cr-green)}
 }
-.cr-soon {color:var(--cr-dim);margin-top:24px;font-size:14px}
-.cr-soon b {font-weight:660}
 .cr-exercise {margin-top:35px;border-top:1px solid var(--cr-line);padding-top:24px;justify-content:space-between;gap:12px 30px;flex-wrap:wrap}
 .cr-exercise p {font-size:16px;margin-top:5px;line-height:1.6}
 .cr-watch {display:grid;grid-template-columns:minmax(0,2.13fr) minmax(330px,1fr);align-items:start;border-radius:22px;background:white;overflow:hidden;box-shadow:0 4px 24px #1023190d}
@@ -230,7 +228,6 @@
     .cr-thumb small {bottom:5px;right:5px}
     .cr-done {left:5px;top:5px}
     .cr-caption {font-size:13px;margin:10px 0 5px;gap:6px}
-    .cr-soon {font-size:13px;line-height:1.6}
     .cr-watch {border-radius:16px}
     .cr-study {padding:13px 17px 19px}
     .cr-study h2 {margin-top:4px;font-size:21px}

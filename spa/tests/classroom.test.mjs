@@ -6,10 +6,10 @@ import {renderToStaticMarkup} from 'react-dom/server';
 import {StaticRouter} from 'react-router-dom/server.js';
 import {courses,lessons,locate,readProgress,timeLabel,videoSource} from '../src/lib/classroom.mjs';
 
-const ids=["_ypOrZk97Y8","QphqRYJMjag","pS6nxY-vTuk","kXiJZCSxbo8","2B05Tl9kXSU","r3d28xK1GEA","JUpbRmpFUWA","4gv7wSL9Utw","Th7vBIzIUes","U-NvkWUtlMY","0KjfTQwWXKg","nZdXspkAnXo"];
-test('4개 과정 · 공개 12편과 기초 후속 2편을 구별한다',()=>{
+const ids=["_ypOrZk97Y8","QphqRYJMjag","pS6nxY-vTuk","ga0478iPlok","imyuEQOa7rI","kXiJZCSxbo8","2B05Tl9kXSU","r3d28xK1GEA","JUpbRmpFUWA","4gv7wSL9Utw","Th7vBIzIUes","U-NvkWUtlMY","0KjfTQwWXKg","nZdXspkAnXo"];
+test('4개 과정에 공개된 14편이 순서대로 있다',()=>{
  assert.deepEqual(courses.map(c=>[c.id,c.lessons.length,c.planned??c.lessons.length]),[
-  ['basic',3,5],['briefing',2,2],['prompt',3,3],['homefeed',4,4]]);
+  ['basic',5,5],['briefing',2,2],['prompt',3,3],['homefeed',4,4]]);
  assert.deepEqual(lessons.map(l=>l.id),ids);
  for(const [index,id] of ids.entries()){
   const state=locate('?lesson='+id);
@@ -22,7 +22,7 @@ test('4개 과정 · 공개 12편과 기초 후속 2편을 구별한다',()=>{
  }
  assert.equal(timeLabel(1359),'22:39');
  assert.equal(timeLabel(304),'5:04');
- assert.equal(locate('?course=prompt').lesson.id,ids[5]);
+ assert.equal(locate('?course=prompt').lesson.id,ids[7]);
  assert.equal(locate('?course=basic&lesson=JUpbRmpFUWA').number,2);
  assert.equal(locate('?lesson=4gv7wSL9Utw').number,3);
 });
@@ -50,15 +50,15 @@ test('무료 강의는 재생 전 플레이어를 불러오지 않고 회차 선
   assert.match(html,/수강 완료/);
   assert.doesNotMatch(html,/Google Flow|flow-trigger|flow\.google\.com/);
  }
- assert.match(page('/classroom'),/4·5화 공개 예정/);
+ assert.doesNotMatch(page('/classroom'),/공개 예정/);
  const layout=readFileSync(new URL('../src/components/Layout.tsx',import.meta.url),'utf8');
  assert.match(layout,/musicOff[^;]*classroom/);
 });
-test('첫 화면에서 12편을 탐색하며 각 과정의 모션 표지와 강의별 학습 목표를 제공한다',()=>{
+test('첫 화면에서 14편을 탐색하며 각 과정의 모션 표지와 강의별 학습 목표를 제공한다',()=>{
  const seen=new Set();
  for(const course of courses){
   const html=page('/classroom?lesson='+course.lessons[0].id);
-  assert.equal((html.match(/class="cr-episode"/g)||[]).length,12);
+  assert.equal((html.match(/class="cr-episode"/g)||[]).length,14);
   assert.equal((html.match(/class="cr-episode" aria-current="true"/g)||[]).length,1);
   assert.ok(html.includes('data-art="'+course.id+'"'));
   assert.match(html,/<svg class="cr-illustration" aria-hidden="true"/);
@@ -72,10 +72,10 @@ test('첫 화면에서 12편을 탐색하며 각 과정의 모션 표지와 강�
   }
  }
  const html=page('/classroom?lesson=JUpbRmpFUWA');
- assert.ok(html.includes(lessons[6].goal));
- assert.ok(html.includes(lessons[6].practice));
+ assert.ok(html.includes(lessons[8].goal));
+ assert.ok(html.includes(lessons[8].practice));
  assert.match(html,/프롬프트 2화 재생/);
- assert.ok(html.includes(timeLabel(lessons[6].seconds)));
+ assert.ok(html.includes(timeLabel(lessons[8].seconds)));
  const motion=readFileSync(new URL('../src/pages/ClassroomMotion.css',import.meta.url),'utf8');
  assert.match(motion,/@keyframes cr-/);
  assert.match(motion,/prefers-reduced-motion:\s*reduce/);
@@ -87,7 +87,7 @@ test('강의실 재방문 시 미수강 강의를 추천하고 직접 선택한 
   globalThis.localStorage={getItem:key=>key==='leaderspro.classroom.done.v1'?JSON.stringify(ids.slice(0,3)):null};
   assert.ok(page('/classroom').includes(lessons[3].goal));
   assert.ok(page('/classroom?lesson='+ids[1]).includes(lessons[1].goal));
-  assert.ok(page('/classroom?course=homefeed').includes(lessons[8].goal));
+  assert.ok(page('/classroom?course=homefeed').includes(lessons[10].goal));
   globalThis.localStorage={getItem:()=>JSON.stringify(ids)};
   assert.ok(page('/classroom').includes('다시 보기'));
  }finally{
