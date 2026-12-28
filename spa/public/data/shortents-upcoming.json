@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T18:27:38.377Z",
+ "builtAt": "2026-12-28T18:37:41.718Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,41 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
- "candidates": [],
+ "measured": 26,
+ "candidates": [
+  {
+   "keyword": "독일 레버쿠젠 아파트 붕괴",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T17:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "독일서 4층 아파트 붕괴...6명 사상·10여 명 매몰",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T18:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453183?sid=104"
+    },
+    {
+     "title": "독 레버쿠젠 아파트 붕괴로 최소 2명 사망",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T18:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625700?sid=104"
+    },
+    {
+     "title": "독일 레버쿠젠서 4층 아파트 붕괴…6명 사상·10여명 매몰(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T17:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524430?sid=104"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
   "flagged": 506,
