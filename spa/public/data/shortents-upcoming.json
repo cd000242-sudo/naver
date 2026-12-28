@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T14:25:58.787Z",
+ "builtAt": "2026-12-28T14:36:02.417Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,50 +8,18 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "김민석 징계청원 기각",
    "sources": [
-    "nate",
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 65,
-   "recent20": 4,
-   "press": 47,
-   "firstArticleAt": "2026-12-28T12:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민석 '신천지 발언' 징계 청원 기각… 정청래 \"갈수록 태산\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-28T14:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540971?sid=100"
-    },
-    {
-     "title": "김민석 징계 기각에 정청래 반발…최민희 중징계와 형평성 논란",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-28T14:16:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312234"
-    },
-    {
-     "title": "김민석 징계 기각…“납득 못해” “정의·민주 위험” 친청계 반발",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-28T14:12:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261228500754"
-    }
-   ]
-  },
-  {
-   "keyword": "신천지 의혹 기각",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 58,
-   "recent20": 4,
-   "press": 43,
-   "firstArticleAt": "2026-12-28T12:56:00.000Z",
+   "articles90": 48,
+   "recent20": 1,
+   "press": 38,
+   "firstArticleAt": "2026-12-28T13:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,45 +48,52 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
-   "recent20": 5,
-   "press": 27,
-   "firstArticleAt": "2026-12-28T12:59:00.000Z",
+   "articles90": 37,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-12-28T13:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "확전 차단 안간힘…주요국, 美 쿠바 공습에 규탄·자제 촉구",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-28T14:22:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451563"
+     "title": "[사설]美, 쿠바 공습… ‘트럼프 남은 2년’ 이런 장면 몇 번 더 보게 될...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-28T14:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003772982?sid=110"
     },
     {
-     "title": "인권단체 \"쿠바를 정치 위기 탈출구로 삼지 마라\"…미국 군사행동 규탄",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-28T14:18:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247294"
+     "title": "힐러리 경고 닷새 만에 현실로…슈머 \"쿠바공습 협의 없었다\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T14:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368948?sid=104"
     },
     {
-     "title": "[美 쿠바 공격] 공습 후 다음 스텝은…美 타깃은 누구인가",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T14:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524392?sid=104"
+     "title": "멕시코·브라질, 美 쿠바 공습 규탄…親트럼프 아르헨은 \"환영\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T14:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014410976?sid=104"
     }
    ]
   },
   {
    "keyword": "유담",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 16,
-   "recent20": 2,
+   "articles90": 14,
+   "recent20": 3,
    "press": 12,
-   "firstArticleAt": "2026-12-28T13:00:00.000Z",
+   "firstArticleAt": "2026-12-28T13:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인천대 학생총회, 대법원장 탄핵 반대 이어 '유담 임용 부실'도 직격",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-28T14:34:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247296"
+    },
     {
      "title": "인천대생들, '유담 교수 임용' 규탄 결의... \"공정한 기회 빼앗아\"",
      "press": "ohmynews.com",
@@ -130,12 +105,38 @@
      "press": "kyeonggi.com",
      "publishedAt": "2026-12-28T14:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/666/0000138565?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "수입",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T13:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고종도 커피+와플 즐겼다? 덕수궁서 발굴된 와플틀 1900년대 초반 수입...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-28T14:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001200949"
     },
     {
-     "title": "'유담 교수 임용 관련 규탄 결의안' 표결",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T14:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524373?sid=102"
+     "title": "러 부총리 \"EU의 러시아산 가스 수입 금지는 '에너지 자살 행위'\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T14:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368945?sid=104"
+    },
+    {
+     "title": "“지금 수입이 없다” 86세 사미자, 건보료만 월 120만원…평균의 10배 ...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-28T13:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742530?sid=102"
     }
    ]
   },
@@ -144,10 +145,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T13:02:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-28T13:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,44 +173,13 @@
    ]
   },
   {
-   "keyword": "헌재 탄핵심판 진행",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T13:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵심판 본격화에 靑 '거리두기'…'책임은 소추한 국회 몫' 기류",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T14:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171453?sid=100"
-    },
-    {
-     "title": "헌재 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T14:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453131?sid=102"
-    },
-    {
-     "title": "헌재, 조희대 측 '재판관 회피' 요구 거부…김상환·오영준 심리 참여",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-28T13:58:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12407"
-    }
-   ]
-  },
-  {
    "keyword": "재판관 회피없이 진행",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-28T13:21:00.000Z",
    "exclusive": false,
@@ -238,10 +208,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 504,
-  "matched": 229,
-  "avgLeadMin": 2046,
+  "flagged": 503,
+  "matched": 233,
+  "avgLeadMin": 2013,
   "recent": [
+   {
+    "keyword": "관세사 수석",
+    "hitKeyword": "관세사 부부 AI 커닝 의혹",
+    "hitAt": "2026-12-28T23:30:00+09:00",
+    "leadMin": 195
+   },
+   {
+    "keyword": "하나은행 삼성생명 꺾고 연승",
+    "hitKeyword": "하나은행 삼성생명 완파",
+    "hitAt": "2026-12-28T23:30:00+09:00",
+    "leadMin": 85
+   },
+   {
+    "keyword": "하나은행 삼성생명 꺾고 2연승",
+    "hitKeyword": "하나은행 삼성생명 완파",
+    "hitAt": "2026-12-28T23:30:00+09:00",
+    "leadMin": 64
+   },
+   {
+    "keyword": "관세사",
+    "hitKeyword": "관세사 부부 AI 커닝 의혹",
+    "hitAt": "2026-12-28T23:30:00+09:00",
+    "leadMin": 44
+   },
    {
     "keyword": "대법원장 규탄 결의안 가결",
     "hitKeyword": "영남대 탄핵 규탄 가결",
@@ -277,30 +271,6 @@
     "hitKeyword": "영남대 탄핵 규탄 가결",
     "hitAt": "2026-12-28T22:30:00+09:00",
     "leadMin": 35
-   },
-   {
-    "keyword": "교수",
-    "hitKeyword": "고려대 노교수 대자보",
-    "hitAt": "2026-12-28T22:30:00+09:00",
-    "leadMin": 4
-   },
-   {
-    "keyword": "공공기관 이전 재검토 필요",
-    "hitKeyword": "공공기관 지방 이전 반발",
-    "hitAt": "2026-12-28T22:00:00+09:00",
-    "leadMin": 538
-   },
-   {
-    "keyword": "지방 이전 반대 노조 집회",
-    "hitKeyword": "공공기관 지방 이전 반발",
-    "hitAt": "2026-12-28T22:00:00+09:00",
-    "leadMin": 478
-   },
-   {
-    "keyword": "지방 이전 반대 집회",
-    "hitKeyword": "공공기관 지방 이전 반발",
-    "hitAt": "2026-12-28T22:00:00+09:00",
-    "leadMin": 447
    }
   ]
  }
