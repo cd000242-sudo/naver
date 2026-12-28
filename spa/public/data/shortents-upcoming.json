@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T21:08:35.378Z",
+ "builtAt": "2026-12-28T21:18:39.050Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "트럼프 쿠바 공격",
    "sources": [
     "nate"
    ],
-   "articles90": 46,
-   "recent20": 19,
-   "press": 27,
-   "firstArticleAt": "2026-12-28T19:44:00.000Z",
+   "articles90": 62,
+   "recent20": 30,
+   "press": 35,
+   "firstArticleAt": "2026-12-28T19:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "베네수엘라·이란 찍고 쿠바…트럼프의 ‘폭격 순례’ [글로벌 모닝 브...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697367?sid=104"
+     "title": "[종합] 트럼프 \"쿠바 보복하면 본 적 없는 무력 직면…이번 공습은 1단계...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-28T21:18:00.000Z",
+     "link": "https://www.ajunews.com/view/20261229061215223"
     },
     {
-     "title": "쿠바, 美공습에 유엔 안보리 긴급회의 요청…구테흐스 “국제법 위반”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-28T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006431965?sid=104"
+     "title": "해리스, 트럼프 쿠바 공습 규탄…\"무모하고 불법적\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T21:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014411131?sid=104"
     },
     {
-     "title": "[美 쿠바 공격] 마크롱 \"국제법 위반\" 지적에…트럼프 \"프랑스 일이나 ...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-28T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124633?sid=104"
+     "title": "美 쿠바 공습, 60년 악연 재점화···드론 제거 명분 뒤 '체제 전환 압...",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-28T21:16:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42519"
     }
    ]
   },
@@ -48,30 +48,62 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 14,
-   "recent20": 10,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T20:05:00.000Z",
+   "articles90": 19,
+   "recent20": 17,
+   "press": 15,
+   "firstArticleAt": "2026-12-28T20:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[CES 2027 프리뷰 上] 손·발 얻은 AI⋯ 삼성·LG의 로봇 대격돌",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-28T21:06:00.000Z",
-     "link": "https://www.viva100.com/article/20261228500642"
+     "title": "\"삼성전자 100주 있으면 53만원?\"…오늘 샀다면 한푼도 못 받는다, 왜?",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T21:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048293?sid=101"
     },
     {
-     "title": "존 림 삼성바이오로직스 대표, 생산능력·포트폴리오·글로벌 거점 확장...",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-28T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000115028?sid=101"
+     "title": "'꼴찌의 반란, WKBL 코트 강타' 하나은행, 삼성생명에 79-63 승리...최근...",
+     "press": "thesportstimes.co.kr",
+     "publishedAt": "2026-12-28T21:15:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/472/0000043025"
     },
     {
-     "title": "삼성전자부터 서울대 랩 출신 스타트업까지…35조 국민성장펀드 어디로...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625715?sid=101"
+     "title": "AI 태풍에 삼성·SK그룹 시총 올들어 740조 '쑥'…HD현대·한화그룹 두 ...",
+     "press": "consumernews.co.kr",
+     "publishedAt": "2026-12-28T21:10:00.000Z",
+     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771465"
+    }
+   ]
+  },
+  {
+   "keyword": "탄핵심판 재판관 회피 없이 진행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-28T20:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "막 오른 조희대 탄핵심판…여 '정당성 여론전'·야 '불공정 심판 부각'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009369107?sid=100"
+    },
+    {
+     "title": "오늘 첫 준비기일‥\"재판부 회피 없이 진행\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-28T21:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001544961?sid=102"
+    },
+    {
+     "title": "헌재, 조 대법원장 탄핵심판 첫 변론준비기일",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-28T20:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002397053?sid=100"
     }
    ]
   },
@@ -80,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 3,
+   "press": 5,
    "firstArticleAt": "2026-12-28T20:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김민석 징계청원 기각에 정청래 \"공정한가\"·친청계 \"당원들 오늘 기억...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-28T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000660239?sid=100"
+    },
     {
      "title": "김민석, 징계 부담 털었지만… 탄핵 역풍·친청 반발 사면초가",
      "press": "segye.com",
@@ -98,44 +136,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-28T21:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000565902?sid=100"
-    },
-    {
-     "title": "김민석 ‘신천지 징계’ 기각…정청래 “민주당, 공정한가”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712959?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "탄핵심판 재판관 회피 없이 진행",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T20:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헌재, 조 대법원장 탄핵심판 첫 변론준비기일",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-28T20:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002397053?sid=100"
-    },
-    {
-     "title": "헌재 “탄핵심판, 재판관 회피 없이 진행”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712950?sid=102"
-    },
-    {
-     "title": "[사설] 재판관 회피 거부한 헌재, 공정성 논란은 끝나지 않았다",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-28T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048286?sid=110"
     }
    ]
   },
@@ -174,9 +174,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 505,
-  "matched": 233,
-  "avgLeadMin": 1641,
+  "flagged": 504,
+  "matched": 232,
+  "avgLeadMin": 1607,
   "recent": [
    {
     "keyword": "힌턴 AI 체르노빌 경고",
