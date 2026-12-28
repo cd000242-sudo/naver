@@ -7,11 +7,12 @@
 
 import { createCreditedFallbackSink } from '../../crawler/issueHarness/creditedFallback.js';
 import { isEntitySubject } from '../../crawler/issueHarness/entitySubject.js';
+import { seasonTopic } from '../../crawler/issueHarness/storyQuery.js';
 import type { PhashRegistry } from '../../crawler/issueHarness/funnel.js';
 import type { IssueCandidateImage, IssueCollectPayload, IssueHarnessOptions, IssueHarnessResult, IssueQueryPlan } from '../../crawler/issueHarness/types.js';
 import { isVisionEngineUnavailableError } from '../../crawler/issueHarness/visionEngineError.js';
 import { TIME_UP, type IssueCollectResult, type IssueWidenDeps } from './issueCollectWiden.js';
-import { fillLastResort, type LastResortDeps } from './issueLastResort.js';
+import { fillLastResort } from './issueLastResort.js';
 import { collectOfficialScreens, emptyStats, type OfficialPassDeps } from './issueOfficialPass.js';
 
 /** Photo search time: no new repair round after `soft`; the search is stopped at `hard`. Counted from the first photo search. */
@@ -28,10 +29,8 @@ export interface CompleteDeps {
   /** The photo search for the headings that are still empty. */
   search(payload: IssueCollectPayload, options: IssueHarnessOptions, plan: IssueQueryPlan): Promise<IssueCollectResult>;
   official?: OfficialPassDeps;
-  lastResort?: LastResortDeps;
   time?: typeof COLLECT_TIME;
   graceMs?: number;
-  lastResortMs?: number;
 }
 
 const add = (a?: number, b?: number): number => (a ?? 0) + (b ?? 0);
@@ -90,7 +89,8 @@ async function timedSearch(payload: IssueCollectPayload, options: IssueHarnessOp
   }
 }
 
-export async function collectComplete(payload: IssueCollectPayload, given: IssueHarnessOptions, deps: CompleteDeps): Promise<IssueCollectResult> {
+export async function collectComplete(article: IssueCollectPayload, given: IssueHarnessOptions, deps: CompleteDeps): Promise<IssueCollectResult> {
+  const payload = seasonTopic(article);
   const options: IssueHarnessOptions = {
     ...given, phashRegistry: given.phashRegistry ?? deps.newRegistry(), creditedFallbackSink: given.creditedFallbackSink ?? createCreditedFallbackSink(),
     visionBudget: given.visionBudget ?? { maxImages: 120, inspected: 0 },
@@ -115,5 +115,5 @@ export async function collectComplete(payload: IssueCollectPayload, given: Issue
     }
   })();
   const merged = mergeOfficial(official, found);
-  return given.signal?.aborted ? merged : fillLastResort(payload, plan, merged, sink, registry, { ...options, timeLimitMs: deps.lastResortMs }, deps.lastResort);
+  return given.signal?.aborted ? merged : fillLastResort(payload, plan, merged, sink, registry, options);
 }

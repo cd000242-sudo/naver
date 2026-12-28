@@ -119,6 +119,8 @@ export interface GenerateImagesOptions {
   isFullAuto?: boolean; // ✅ 풀오토 모드 (100% 성공률 보장)
   referenceImagePath?: string; // ✅ 전역 참조 이미지 경로 (모든 이미지에 공통 적용)
   isShoppingConnect?: boolean; // ✅ 쇼핑커넥트 모드 여부
+  /** [2026-12-28] "관련 사진 찾기" only: every image slot of one article is in this request, so the full collection job runs. */
+  collectWholeArticle?: boolean;
   /**
    * [2026-11-15] "관련 사진 찾기" only: how the found photos are checked on a re-run the owner chose after the check
    * engine stopped. Absent = follow the text engine (unchanged). Other engines ignore it.

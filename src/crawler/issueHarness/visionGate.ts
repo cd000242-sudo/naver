@@ -61,6 +61,8 @@ export function createVisionBudget(maxImages = 120): VisionGateBudget {
 export interface VisionSubjectContext {
   /** Original topic, never a widened search query or a candidate's caption. */
   originalTopic?: string;
+  /** The event in a participant's life the post tells of (storyQuery.ts). */
+  storyEvent?: string;
   /** 글의 핵심 주체 (인물/팀). 예: "한다감" */
   mainSubject: string;
   /** 이 후보들이 들어갈 소제목 */
@@ -104,7 +106,7 @@ function episodeEvidenceRule(ctx: VisionSubjectContext): string {
   const cohort = requestedCohort(ctx.originalTopic || '');
   if (!cohort) return '';
   const section = ctx.headingBody?.trim() && !/썸네일|대표\s*(?:이미지|사진)|표지|thumbnail/i.test(ctx.heading);
-  return `- 나는 솔로 ${cohort}기 공개 방송 자료만 검토한다. 일반인 출연자의 사적 사진이나 동명이인 사진은 제외한다.
+  return `- 나는 솔로 ${cohort}기 공개 방송 자료와 출연자가 스스로 공개한 자료만 검토한다. 유출·도촬된 사진, 사적인 대화 화면, 동명이인 사진은 제외한다.
   출처에서 프로그램과 기수가 확인되고, 사진 설명이나 화면 자막 등으로 이 컷의 출연자 이름까지
   명확히 확인되어야 한다. 제목에 이름이 함께 언급된 것만으로는 부족하다. 다른 기수, 스핀오프,
   신원이 불명확하거나 자료가 서로 충돌하면 relevant=false. 얼굴만으로 인물을 판정하지 않는다.
@@ -115,6 +117,10 @@ function episodeEvidenceRule(ctx: VisionSubjectContext): string {
   찾는 장면을 최우선으로 하되 같은 문단의 다른 핵심 발언 또는 행동이 화면과 출처 양쪽에서 명확하면 그 문단의 context로 평가한다. 제목·얼굴만으로 화자를 추정하지 않는다.
   주체가 확인되는 방송 장면과 해당 방송의 사진 콜라주는 문맥에 맞으면 검토한다. 전체 출연자 소개 모음은 개별 대화나 선택의 증거가 아니다.
 ${section ? '  본문이 직접 다루는 상대 출연자 역시 같은 근거로 확인되면 이 문단에서만 관련 인물로 본다. 해당 발언·행동이 없는 상대 단독컷은 soloSubject=false, evidenceLevel=portrait.\n' : '  대표 사진에는 핵심 주체가 확인되어야 한다. 주인공이 작은 한 칸에만 나오는 전체 출연자 모음은 sectionRelevant=false.\n'}  발언이나 행동이 보이지 않으면 그 장면의 직접 근거로 판단하지 않는다.
+  프로그램·기수와 이 컷의 출연자(핵심 주체 또는 본문의 상대)가 위 기준으로 확인되고 인물이 크게 보이는 방송 장면은, 이 문단과 다른 순간이어도 버리지 않는다. relevant=true, sectionRelevant=false, clean=false, isPhoto=true, captionConflict=false로 두고 모든 항목을 적는다. 딱 맞는 사진이 끝내 없을 때만 쓰는 예비 자료다. 방송 자막은 lowQuality 사유가 아니다. 신원이 불명확한 컷과 유출·도촬된 사진은 예비 자료도 아니다.
+  글이 방송이 아니라 출연자가 직접 알린 소식(결혼·돌잔치·출산·근황)을 다루면, 출연자가 스스로 공개한 그 행사 사진도 쓸 수 있다. 세 가지가 모두 맞아야 한다. (1) 사진이 실린 글의 제목에 같은 기수와 그 이름과 그 행사가 함께 있다. (2) 이 컷에 그 행사의 장소·옷차림·소품·행동이 보인다. (3) 유출·도촬된 사진이나 사적인 대화 화면이 아니다. 이때는 컷마다 이름 설명이 없어도 신원이 확인된 것으로 보며, 이 문단의 장면이 보이면 direct, 같은 행사의 다른 장면이면 context다.
+  그 행사의 컷은 배우자나 가족이 함께 있어도 출연자 모음이나 portrait로 보지 않는다. 대표 사진이면 그 행사임이 한눈에 보이는 컷을 더 높게 평가한다.
+  아기나 어린이의 얼굴이 알아볼 수 있게 보이면 relevant=false다. 뒷모습이거나 얼굴이 가려지거나 화면 밖으로 잘린 컷은 괜찮다.
   모든 컷에 captionConflict를 true 또는 false로 반환한다. 자막이 해당 문단과 다른 화제(예: 첫인상 선택 문단에 수험 기간 자막)를 설명하면 같은 사람이라도 captionConflict=true, sectionRelevant=false.
   전체 출연자 소개 모음이나 다른 인물의 인터뷰가 섞인 편집 사진은 개별 사건에서 sectionRelevant=false. 출연자 한 사람만 같고 사건의 행동이나 장소가 없으면 evidenceLevel=portrait.
 `;

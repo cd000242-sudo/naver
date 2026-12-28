@@ -33,7 +33,7 @@ import {
 
 export interface FullAutoSlotResultEvent {
   readonly key: string;
-  readonly state: 'SUCCESS' | 'FAILED';
+  readonly state: 'SUCCESS' | 'FAILED' | 'NO_PHOTO';
   readonly reason?: string;
   readonly image?: {
     readonly provider?: string;
@@ -78,6 +78,7 @@ export interface FullAutoImageRunResult {
 
 function fullAutoSlotPatchFromEvent(event: FullAutoSlotResultEvent): Partial<FullAutoImageSlot> {
   if (event.state === 'FAILED') return { state: 'FAILED', reason: String(event.reason || '이미지 생성 실패') };
+  if (event.state === 'NO_PHOTO') return { state: 'NO_PHOTO', reason: String(event.reason || '맞는 사진 없음') };
   const image = event.image || {};
   return {
     state: 'SUCCESS',

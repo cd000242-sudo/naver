@@ -2,9 +2,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const browser = vi.hoisted(() => ({ layout: undefined as unknown, landed: '' as string, shots: [] as Array<{ clip: { y: number } }> }));
-const search = vi.hoisted(() => ({ items: [] as unknown[] }));
 
-vi.mock('../crawler/shared/naverApiCredentials', () => ({ fetchNaverSearch: async () => ({ items: search.items }) }));
 vi.mock('../crawler/issueHarness/pageCaptureFiles', async importOriginal => ({
   ...(await importOriginal<object>()),
   pruneOldPageCaptures: async () => undefined,
@@ -28,7 +26,7 @@ vi.mock('../automation/browserAdapter', () => ({
 }));
 
 import { collectComplete, type CompleteDeps } from '../main/services/issueCollectComplete';
-import { defaultLastResortDeps, fillLastResort, type LastResortDeps } from '../main/services/issueLastResort';
+import { fillLastResort } from '../main/services/issueLastResort';
 import { collectOfficialScreens, officialTargets, type OfficialPassDeps } from '../main/services/issueOfficialPass';
 import { capturePages } from '../crawler/pageCapture/capturePages';
 import { pageRefusal, type PageLayout } from '../crawler/pageCapture/clipPlan';
@@ -41,84 +39,29 @@ const set = (heading: string, koreanQuery: string, over = {}) => ({ heading, kor
 const plan = (subjectType: string, mainSubject: string, querySets: unknown[], over = {}) => ({ mainSubject, romanizedSubject: '', contextSummary: '', programName: '', subjectType, aiGenerated: true, querySets, ...over }) as unknown as IssueQueryPlan;
 const nothing = () => ({ images: {}, candidates: {}, stats: { totalCandidates: 0, afterFilter: 0, perSource: {}, aiPlanUsed: true } }) as unknown as IssueHarnessResult;
 const payload = (...titles: string[]) => ({ title: 't', headings: titles.map(title => ({ title, body: '' })) });
-const shots: LastResortDeps['capture'] = async targets => targets.map(t => ({ url: `shot-${t.url}`, sourceName: 'page-capture', query: t.headings?.[0] ?? '', pageUrl: t.url }) as IssueCandidateImage);
-const newsOf = (...titles: string[]): LastResortDeps => ({ news: async () => titles.map((title, i) => ({ title, url: `https://n.example.com/${i}` })), capture: shots });
-const fill = (p: IssueQueryPlan, titles: string[], deps: LastResortDeps, sink = createCreditedFallbackSink()) =>
-  fillLastResort(payload(...titles), p, nothing(), sink, { hashes: [] }, {}, deps);
+const fill = (p: IssueQueryPlan, titles: string[], sink = createCreditedFallbackSink()) =>
+  fillLastResort(payload(...titles), p, nothing(), sink, { hashes: [] }, {});
 
-beforeEach(() => { browser.layout = undefined; browser.landed = ''; browser.shots = []; search.items = []; });
+beforeEach(() => { browser.layout = undefined; browser.landed = ''; browser.shots = []; });
 
-describe('기사 첫 화면은 남의 것을 쓰지 않는다', () => {
-  it('일반인 글은 기사 단계를 건너뛴다', async () => {
-    const news = vi.fn(async () => [{ title: '골퍼 양수진, 재판 화보', url: 'https://n.example.com/g' }]);
-    const out = await fill(plan('private', '양수진', [set('사건의 시작', '이웃 갈등 재판')]), ['사건의 시작'], { news, capture: shots });
-    expect(out.images).toEqual({});
-    expect(news).not.toHaveBeenCalled();
-  });
-
-  it('주제어는 낱말 경계로 맞춘다', async () => {
-    const p = plan('celebrity', '수지', [set('새 드라마', '수지 새 드라마')]);
-    expect((await fill(p, ['새 드라마'], newsOf('용인 수지구 새 아파트 화재'))).images).toEqual({});
-    for (const title of ['수지가 고른 새 드라마', '수지, 드라마 복귀', '배우 수지 드라마'])
-      expect((await fill(p, ['새 드라마'], newsOf(title))).images['새 드라마'], title).toBeDefined();
-  });
-
-  it('주제어만 같고 소제목 낱말이 하나도 없는 기사는 쓰지 않는다', async () => {
-    const p = plan('celebrity', '양수진', [set('결혼 발표', '양수진 결혼')]);
-    expect((await fill(p, ['결혼 발표'], newsOf('골퍼 양수진 필드 복귀'))).images).toEqual({});
-  });
-
-  it('1년이 넘은 기사는 쓰지 않고, 날짜를 모르면 쓴다', async () => {
-    const p = plan('entity', '클로드', [set('해지 방법', '클로드 해지')]);
-    const dated = (pubDate?: string): LastResortDeps => ({ news: async () => [{ title: '클로드 해지 안내', url: 'https://n.example.com/y', pubDate }], capture: shots });
-    expect((await fill(p, ['해지 방법'], dated('Mon, 02 Mar 2020 09:00:00 +0900'))).images).toEqual({});
-    expect((await fill(p, ['해지 방법'], dated(new Date().toUTCString()))).images['해지 방법']).toBeDefined();
-    expect((await fill(p, ['해지 방법'], dated())).images['해지 방법']).toBeDefined();
-  });
-
-  it('뉴스 검색 결과의 pubDate 를 싣는다', async () => {
-    search.items = [{ title: '<b>클로드</b> 소식', link: 'https://n.news.naver.com/a/1', pubDate: 'Mon, 02 Mar 2020 09:00:00 +0900' }];
-    expect(await defaultLastResortDeps.news('클로드')).toEqual([{ title: '클로드 소식', url: 'https://n.news.naver.com/a/1', pubDate: 'Mon, 02 Mar 2020 09:00:00 +0900' }]);
-  });
-
-  it('기사 제목을 캡처에 넘긴다', async () => {
-    const capture = vi.fn(shots);
-    await fill(plan('entity', '클로드', [set('해지 방법', '클로드 해지')]), ['해지 방법'], { ...newsOf('클로드 해지 늘었다'), capture });
-    expect(capture.mock.calls[0][0][0]).toMatchObject({ mode: 'headline', title: '클로드 해지 늘었다' });
-  });
-
-  it('자기 주인공이 있는 소제목은 차점 자료를 빌리지도, 빌려주지도 않는다', async () => {
+describe('마지막 채우기는 남의 사진을 쓰지 않는다', () => {
+  it('자기 주인공이 있는 소제목은 차점 자료를 빌리지도, 빌려주지도 않는다', () => {
     const entry = (url: string) => ({ candidate: { url, sourceName: 'page-capture', query: '', pageUrl: 'https://claude.com/pricing' }, width: 900, height: 700, dhash: 0x0n, relevanceScore: 50, qualityScore: 60, evidenceLevel: 'context' }) as never;
     const p = plan('entity', '클로드', [set('챗GPT 요금', '챗GPT 요금', { sectionSubject: '챗GPT' }), set('클로드 요금', '클로드 요금')]);
     const main = createCreditedFallbackSink();
     addOverlayOnly(main, '공식 화면', entry('claude-screen'), true);
-    expect((await fill(p, ['챗GPT 요금'], newsOf(), main)).images).toEqual({});
+    expect(fill(p, ['챗GPT 요금'], main).images).toEqual({});
     const other = createCreditedFallbackSink();
     addOverlayOnly(other, '챗GPT 요금', entry('gpt-screen'), true);
-    expect((await fill(p, ['클로드 요금'], newsOf(), other)).images).toEqual({});
+    expect(fill(p, ['클로드 요금'], other).images).toEqual({});
   });
 });
 
 const layoutOf = (lines: PageLayout['lines'], title = '기사'): PageLayout => ({ title, height: 4000, anchors: [0], lines });
 
 describe('화면 캡처', () => {
-  const page = layoutOf([{ y: 10, text: 'OO일보' }, { y: 80, text: '광고 '.repeat(60) }, { y: 900, text: '[단독] 클로드 해지 늘었다, 석 달 새 두 배' }, { y: 960, text: '본문 '.repeat(100) }]);
-  const target = (title?: string) => [{ url: 'https://news.example.com/a', mode: 'headline' as const, title }];
-
-  it('기사 제목이 있는 줄에서 자른다', async () => {
-    browser.layout = page;
-    const out = await capturePages(target('클로드 해지 늘었다… 석 달 새 두 배'), [{ heading: '해지' }]);
-    expect(out).toHaveLength(1);
-    expect(browser.shots[0].clip.y).toBe(872);
-  });
-
-  it('화면에서 제목을 못 찾으면 버린다', async () => {
-    browser.layout = page;
-    expect(await capturePages(target('전혀 다른 기사의 긴 제목입니다'), [{ heading: '해지' }])).toEqual([]);
-  });
-
   it('이동한 곳이 내부 주소나 막는 주소면 버린다', async () => {
-    browser.layout = page;
+    browser.layout = layoutOf([{ y: 80, text: '본문 '.repeat(100) }]);
     for (const landed of ['http://127.0.0.1/admin', 'http://192.168.0.1/', 'http://router.lan/', 'http://[::1]/', 'https://www.instagram.com/p/a', 'https://a.com/login']) {
       browser.landed = landed;
       expect(await capturePages([{ url: 'https://news.example.com/a' }], [{ heading: '해지' }]), landed).toEqual([]);
@@ -175,24 +118,6 @@ describe('취소와 시간 상한', () => {
   const eight = Array.from({ length: 8 }, (_, i) => `소제목${i + 1}`);
   const crowd = plan('celebrity', '아이유', eight.map(h => set(h, `아이유 ${h}`)));
 
-  it('뉴스 검색은 3개씩 함께 돌린다', async () => {
-    let running = 0;
-    let peak = 0;
-    const news = async () => { running += 1; peak = Math.max(peak, running); await wait(20); running -= 1; return []; };
-    await collectComplete(payload(...eight), {}, complete({ lastResort: { news, capture: shots } }, crowd));
-    expect(peak).toBe(3);
-  });
-
-  it('마지막 채우기가 상한을 넘기면 그때까지 채운 것만 돌려준다', async () => {
-    const sink = createCreditedFallbackSink();
-    addOverlayOnly(sink, '소제목1', { candidate: { url: 'near', sourceName: 'naver', query: '', pageUrl: 'https://a.com/1' }, width: 900, height: 700, dhash: 0x0n, relevanceScore: 60, qualityScore: 60, evidenceLevel: 'context' } as never, true);
-    const started = Date.now();
-    const out = await collectComplete(payload('소제목1', '소제목2'), { creditedFallbackSink: sink },
-      complete({ lastResort: { news: () => new Promise(() => undefined), capture: shots }, lastResortMs: 50 }, crowd));
-    expect(out.images).toEqual({ '소제목1': ['near'] });
-    expect(Date.now() - started).toBeLessThan(2000);
-  });
-
   it('시간이 끝난 뒤의 진행 문구는 내보내지 않는다', async () => {
     const lines: string[] = [];
     const search: CompleteDeps['search'] = async (_p, options) => {
@@ -202,16 +127,16 @@ describe('취소와 시간 상한', () => {
       return nothing();
     };
     await collectComplete(payload('요금'), { onProgress: p => lines.push(p.message) },
-      complete({ search, time: { person: { softMs: 5, hardMs: 20 }, entity: { softMs: 5, hardMs: 20 } } as never, graceMs: 5, lastResort: newsOf() }, crowd));
+      complete({ search, time: { person: { softMs: 5, hardMs: 20 }, entity: { softMs: 5, hardMs: 20 } } as never, graceMs: 5 }, crowd));
     await wait(150);
     expect(lines).toEqual(['찾는 중']);
   });
 
-  it('한 번도 검색되지 못한 소제목도 마지막 채우기에 들어간다', async () => {
-    const out = await collectComplete(payload(...eight), {}, complete({
-      search: () => new Promise(() => undefined), time: { person: { softMs: 5, hardMs: 20 }, entity: { softMs: 5, hardMs: 20 } } as never, graceMs: 5,
-      lastResort: { news: async query => [{ title: `${query} 소식`, url: `https://n.example.com/${encodeURIComponent(query)}` }], capture: shots },
-    }, crowd));
-    expect(Object.keys(out.images)).toHaveLength(8);
+  it('한 번도 검색되지 못한 소제목도 본 사진이 있으면 채운다', async () => {
+    const sink = createCreditedFallbackSink();
+    addOverlayOnly(sink, '소제목1', { candidate: { url: 'near', sourceName: 'naver', query: '', pageUrl: 'https://a.com/1' }, width: 900, height: 700, dhash: 0x0n, relevanceScore: 60, qualityScore: 60, evidenceLevel: 'context' } as never, true);
+    const out = await collectComplete(payload('소제목1', '소제목2'), { creditedFallbackSink: sink }, complete({
+      search: () => new Promise(() => undefined), time: { person: { softMs: 5, hardMs: 20 }, entity: { softMs: 5, hardMs: 20 } } as never, graceMs: 5 }, crowd));
+    expect(out.images).toEqual({ '소제목1': ['near'] });
   });
 });

@@ -27,6 +27,7 @@ import { resolveSectionContentForImage } from '../../image/contextualImagePrompt
 import { FULL_AUTO_THUMBNAIL_SLOT_KEY, describeFullAutoImageStage, fullAutoItemsForScope, fullAutoSectionSlotKey } from '../../image/fullAuto/fullAutoImageSlots.js';
 import { buildFullAutoDirectorRequest, buildFullAutoImageCallOptions } from '../../image/fullAuto/fullAutoImageRequest.js';
 import { gsPrefetchBodyIndexes, gsPrefetchLabel, gsPrefetchMatchImages, gsPrefetchTimeoutMs } from '../../image/fullAuto/gensparkBodyPrefetch.js';
+import { COLLECT_JOB_TIMEOUT_MS, collectJobApplies, collectJobRun } from '../../image/fullAuto/collectPhotosJob.js';
 import { describeFullAutoImagePolicy } from '../../image/fullAuto/fullAutoImagePolicy.js';
 import { GstopHaltedError, gstopSlotKey } from '../../generationStop/stageGate.js';
 import { generationStopEndRun, generationStopRunStage } from './generationStopGate.js';
@@ -491,6 +492,8 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
         provider = fallbackProvider;
     }
     const isShoppingConnect = options.isShoppingConnect === true;
+    // [2026-12-28] 관련 사진 찾기 searches for the whole article at once (image/fullAuto/collectPhotosJob).
+    const collectsWholeArticle = collectJobApplies(provider, isShoppingConnect);
     const shoppingReference = isShoppingConnect
         ? resolveShoppingRepresentativeReference(options.collectedImages || [], options.referenceImagePath)
         : { representative: null, referenceUrl: '' };
@@ -592,7 +595,10 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
             maxChars: 900,
         });
         let rawPrompt;
-        if (isThumb) {
+        if (collectsWholeArticle) {
+            rawPrompt = title;
+        }
+        else if (isThumb) {
             try {
                 const globalImgSettings = typeof getGlobalImageSettings === 'function' ? getGlobalImageSettings() : {};
                 const thumbStyle = globalImgSettings.imageStyle || '';
@@ -628,6 +634,7 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
             // contextual brief rotates the camera line from (items are sent one per call).
             diversityIndex: headingIdx,
             sectionContent,
+            ...(collectsWholeArticle && h.photoHint ? { photoHint: String(h.photoHint) } : {}),
             articleContext: introContext || undefined,
             allowText: isThumb ? includeThumbnailText : false,
             referenceImagePath: isShoppingConnect
@@ -688,7 +695,7 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
         ? shoppingBatchPlan.bodyItems.length + 1
         : itemsForGeneration.length;
     onProgress?.(`🚀 이미지 생성 시작: ${_displayCount}개 (Provider: ${provider}, run #${runId})`);
-    onProgress?.('🧵 안정성을 위해 이미지를 1개씩 순차 생성합니다.');
+    if (!collectsWholeArticle) onProgress?.('🧵 안정성을 위해 이미지를 1개씩 순차 생성합니다.');
     if (_displayCount === 0) {
         console.log(`[generateImagesForAutomation] headingImageMode="${_headingImageMode}" → 생성 대상 없음`);
         return [];
@@ -778,6 +785,35 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
         }
         onProgress?.(`✅ [run #${runId}] 대표 원본 1장 + AI 소제목 ${actualBodyCount}장 확인 완료`);
         return safeBatch.images;
+    }
+    if (collectsWholeArticle) {
+        const collected = await collectJobRun({
+            items: itemsForGeneration,
+            ledger: options.imageLedger,
+            ledgerKey: gstopSlotKey,
+            stopCheck,
+            onProgress,
+            onSlot: reportSlot,
+            request: (slots) => generateImagesWithCostSafety({
+                provider,
+                items: slots,
+                postTitle,
+                articleContext: introContext || undefined,
+                keywords: options.keywords || undefined,
+                collectWholeArticle: true,
+                regenerate: false,
+                thumbnailTextInclude: false,
+                headingImageMode: 'all',
+                imageFallbackPolicy: 'engine-only',
+                isMultiAccount: true,
+                longRunImageGeneration: true,
+                imageGenerationTimeoutMs: COLLECT_JOB_TIMEOUT_MS,
+            }),
+        });
+        // With slots, the empty cover holds the post for review; a caller without them has to hear it.
+        if (collected.length === 0 && !continueOnImageFailure && !(stopCheck && stopCheck()))
+            throw new Error('이 글에 맞는 사진을 한 장도 찾지 못했습니다. 다른 이미지 엔진을 고르거나 사진을 직접 넣어 주세요.');
+        return collected;
     }
     // [2026-10-10] 젠스파크·Codex 구독 이미지(2026-11-04): 본문 소제목 이미지를 먼저 한 번에 요청한다(4장씩 동시 생성). 받은 칸은 아래 루프에서
     //   그대로 쓰고, 못 받은 칸만 지금처럼 1장씩 다시 만든다. 썸네일은 연출(director) 때문에 루프에서 따로 만든다.

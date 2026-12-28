@@ -91,6 +91,8 @@ export function creditableEntry(entry: OverlayOnlyEntry): boolean {
   return /^https?:\/\//i.test(pageUrl ?? '') && !isRiskyPressUrl(url) && !isRiskyPressUrl(pageUrl);
 }
 
+const isCoverSlot = (title: string): boolean => /썸네일|대표\s*이미지/.test(title);
+
 function scenePriority(entry: OverlayOnlyEntry): number {
   return entry.evidenceLevel === 'direct' ? 2 : entry.evidenceLevel === 'context' ? 1 : 0;
 }
@@ -99,7 +101,7 @@ function pickCreditedPhoto(
   entries: readonly OverlayOnlyEntry[], placedUrls: ReadonlySet<string>, placedHashes: readonly bigint[],
   title: string, frames: readonly Composition[], panels: readonly PanelPrint[],
 ): OverlayOnlyEntry | undefined {
-  const cover = /썸네일|대표\s*이미지/.test(title);
+  const cover = isCoverSlot(title);
   const ranked = [...entries].sort((a, b) => scenePriority(b) - scenePriority(a)
     || (cover ? Number(b.soloSubject === true) - Number(a.soloSubject === true) : 0)
     || score(b.relevanceScore) - score(a.relevanceScore) || score(b.qualityScore) - score(a.qualityScore));
@@ -137,8 +139,12 @@ export function applyCreditedFallback(
   const frames: Composition[] = [...placedFrames];
   const panels = [...placedPanels];
   const filled: string[] = [];
-  const priority = (title: string) => Math.max(0, ...(sink.get(title.trim()) ?? []).filter(entry => !entry.near && creditableEntry(entry)).map(scenePriority));
-  for (const title of [...headings].sort((a, b) => priority(b) - priority(a))) {
+  const usable = (title: string) => (sink.get(title.trim()) ?? []).filter(entry => !entry.near && creditableEntry(entry));
+  const priority = (title: string) => Math.max(0, ...usable(title).map(scenePriority));
+  // Among equal scenes the cover chooses first (it decides whether the post is opened); then, as one photo often suits
+  // two paragraphs, the one it was scored highest for.
+  const fit = (title: string) => Math.max(-1, ...usable(title).filter(entry => scenePriority(entry) === priority(title)).map(entry => score(entry.relevanceScore)));
+  for (const title of [...headings].sort((a, b) => priority(b) - priority(a) || Number(isCoverSlot(b)) - Number(isCoverSlot(a)) || fit(b) - fit(a))) {
     if ((images[title]?.length ?? 0) > 0) continue;
     const picked = pickCreditedPhoto(sink.get(title.trim()) ?? [], usedUrls, usedHashes, title, frames, panels);
     if (!picked) continue;

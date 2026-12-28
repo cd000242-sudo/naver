@@ -5,7 +5,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { collectComplete, type CompleteDeps } from '../main/services/issueCollectComplete';
 import { officialTargets, type OfficialPassDeps } from '../main/services/issueOfficialPass';
-import { fillFromSeen, fillLastResort, type LastResortDeps } from '../main/services/issueLastResort';
+import { fillFromSeen, fillLastResort } from '../main/services/issueLastResort';
 import { collectWithAutoWiden, TIME_UP, TIME_UP_LINE } from '../main/services/issueCollectWiden';
 import { addOverlayOnly, applyCreditedFallback, createCreditedFallbackSink } from '../crawler/issueHarness/creditedFallback';
 import { parseVerdicts } from '../crawler/issueHarness/visionGate';
@@ -21,8 +21,7 @@ const headings = [{ title: '요금 비교', body: '월 20달러' }, { title: '�
 const plan = (subjectType: IssueQueryPlan['subjectType'], over: Partial<IssueQueryPlan> = {}): IssueQueryPlan => ({ mainSubject: '클로드', romanizedSubject: '', contextSummary: '', programName: '', subjectType, aiGenerated: true,
   querySets: headings.map(h => ({ heading: h.title, koreanQuery: `클로드 ${h.title}`, englishQuery: '', fandomQuery: '', eventQuery: '', broaderQuery: '클로드', recommendedImages: 1 })), ...over });
 const found = (images: Record<string, string[]>): IssueHarnessResult => ({ images, candidates: Object.fromEntries(Object.entries(images).map(([k, v]) => [k, v.map(url => photo(url))])), stats });
-const noNews: LastResortDeps = { news: async () => [], capture: async () => [] };
-const deps = (over: Partial<CompleteDeps>, p = plan('celebrity')): CompleteDeps => ({ plan: async () => p, newRegistry: () => ({ hashes: [] }), search: async () => found({}), lastResort: noNews, ...over });
+const deps = (over: Partial<CompleteDeps>, p = plan('celebrity')): CompleteDeps => ({ plan: async () => p, newRegistry: () => ({ hashes: [] }), search: async () => found({}), ...over });
 const payload = { title: '클로드 요금제', headings };
 
 const official = (over: Partial<OfficialPassDeps> = {}): OfficialPassDeps => ({
@@ -79,21 +78,18 @@ describe('빈칸을 남기지 않는다', () => {
     expect(fillFromSeen(['해지 방법'], sinkWith(['요금 비교', photo('n1'), HASH.a]), new Set(), [], false)).toEqual([]);
   });
 
-  it('쓸 사진이 전혀 없으면 제목에 주제가 있는 기사 첫 화면을 쓴다', async () => {
-    const capture = vi.fn(async (targets: ReadonlyArray<{ url: string; headings?: readonly string[] }>) => targets.map(t => photo(`shot-${t.url}`, { query: t.headings?.[0] ?? '', pageUrl: t.url })));
+  it('본 사진이 하나도 없는 칸은 비워 둔다', () => {
     const lines: string[] = [];
-    const result = await fillLastResort(payload, plan('entity'), found({ '요금 비교': ['p1'] }), createCreditedFallbackSink(), { hashes: [] }, { log: m => lines.push(m) },
-      { news: async () => [{ title: '챗GPT 소식', url: 'https://n.example.com/x' }, { title: '클로드 해지 늘었다', url: 'https://n.example.com/y' }], capture: capture as never });
-    expect(result.images['해지 방법']).toEqual(['shot-https://n.example.com/y']);
-    expect(result.images['요금 비교']).toEqual(['p1']);
-    expect(lines.join()).toContain('해지 방법');
+    const placed = found({ '요금 비교': ['p1'] });
+    expect(fillLastResort(payload, plan('entity'), placed, createCreditedFallbackSink(), { hashes: [] }, { log: m => lines.push(m) })).toBe(placed);
+    expect(lines).toEqual([]);
   });
 
   it('사장님이 취소하면 아무것도 더하지 않는다', async () => {
     const stop = new AbortController();
-    const news = vi.fn(async () => []);
-    await collectComplete(payload, { signal: stop.signal }, deps({ search: async () => { stop.abort(); return found({}); }, lastResort: { news, capture: async () => [] } }));
-    expect(news).not.toHaveBeenCalled();
+    const result = await collectComplete(payload, { signal: stop.signal, creditedFallbackSink: sinkWith(['요금 비교', photo('near1'), HASH.a]) },
+      deps({ search: async () => { stop.abort(); return found({}); } }));
+    expect(result.images).toEqual({});
   });
 });
 

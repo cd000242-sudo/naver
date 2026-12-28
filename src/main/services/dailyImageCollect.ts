@@ -33,6 +33,8 @@ export interface DailyCollectInput {
   title: string; headings: readonly string[]; intro?: string; mainKeyword?: string; slots: readonly DailyRefillItem[]; scope?: DailyCollectScope;
   /** Each heading's own paragraph (heading to text) so the search plan reads the body, not just the heading text. */
   headingBodies?: Readonly<Record<string, string>>;
+  /** What the collector calls the cover slot; the title when omitted. */
+  coverHeading?: string;
 }
 
 /** Near-identical photos (resized or re-encoded copies) differ by only a few dHash bits. */
@@ -70,6 +72,8 @@ export function createDailyCollectDeps(context: {
   /** [2026-11-15] Set only by a re-run the owner chose ("관련 사진 찾기"); the daily post never sets it. */
   photoCheckMode?: PhotoCheckMode;
   paidClaudePhotoRetry?: boolean;
+  /** [2026-12-28] The request holds every slot of one article: run the same job as the "AI 자동 수집" button (issueCollectHandlers). */
+  wholeArticle?: boolean;
 }): DailyCollectDeps {
   return {
     log: context.log, signal: context.signal,
@@ -88,14 +92,17 @@ export function createDailyCollectDeps(context: {
         youtubeSceneCapture: config.youtubeSceneCapture !== false, instagramPhotoCapture: config.instagramPhotoCapture !== false, signal: context.signal };
       // Unattended subscriptions use the same checked section repairs. Keep a caller's
       // explicit source restriction and do not opt a paid or caption pass into extra calls.
-      const single = !visionRoute?.free || paidRetry || Boolean(context.scope) || !payload.headings.some(h => h.body?.trim());
+      const whole = context.wholeArticle === true && !paidRetry;
+      const single = !whole && (!visionRoute?.free || paidRetry || Boolean(context.scope) || !payload.headings.some(h => h.body?.trim()));
+      const ownBlogId = String(config.savedNaverId || '').trim() || undefined;
       const { collectWithAutoWiden } = await import('./issueCollectWiden.js');
       const { collectComplete } = await import('./issueCollectComplete.js');
       const { runPlanStage } = await import('../../crawler/issueHarness/planStage.js');
       const { createPhashRegistry } = await import('../../crawler/issueHarness/funnel.js');
       // [2026-12-25] Either way a post gets its public pages first and no heading is left empty while something was seen.
-      return collectComplete(payload, { ...options, ...(single ? {} : { pursueSectionPhotos: true }) }, {
-        plan: runPlanStage, newRegistry: createPhashRegistry,
+      return collectComplete(payload, { ...options, ...(single ? {} : { pursueSectionPhotos: !whole || Boolean(visionRoute) }),
+        ...(whole ? { sceneResearch: visionRoute ? (await import('../../crawler/issueHarness/sceneResearch.js')).publicSceneResearch(ownBlogId) : undefined } : {}) }, {
+        plan: whole ? (await import('./issueCoverStage.js')).createCoverBriefPlan(runPlanStage, { ownBlogId }) : runPlanStage, newRegistry: createPhashRegistry,
         search: (open, limits, plan) => single ? collectIssueImages(open, { ...limits, plan })
           : collectWithAutoWiden(open, limits, { collect: collectIssueImages, plan: async () => plan, newRegistry: createPhashRegistry }),
       });
@@ -119,7 +126,8 @@ export async function collectDailyImages(input: DailyCollectInput, deps: DailyCo
   // 2026-10-29 실측: the collector keeps about one clean photo per heading, so a post of N headings came back
   //   with N photos for N+1 slots and the thumbnail stayed empty. The title gets its own search.
   const wantsThumbnail = input.slots.some(slot => slot.isThumbnail) && !input.headings.includes(input.title);
-  const searched = wantsThumbnail ? [input.title, ...input.headings] : [...input.headings];
+  const cover = input.coverHeading || input.title;
+  const searched = wantsThumbnail ? [cover, ...input.headings] : [...input.headings];
   const result = await deps.collect({
     title: input.title, headings: searched.map(title => ({ title, ...(input.headingBodies?.[title] ? { body: input.headingBodies[title] } : {}) })),
     ...(input.intro ? { intro: input.intro } : {}), ...(input.mainKeyword ? { mainKeyword: input.mainKeyword } : {}),
@@ -136,7 +144,7 @@ export async function collectDailyImages(input: DailyCollectInput, deps: DailyCo
   for (const slot of input.slots) {
     if (deps.signal?.aborted) throw new Error('PUBLISH_CANCELLED');
     const filledBefore = filled.length;
-    const own = byHeading.get(slot.isThumbnail ? input.title : slot.heading) || [];
+    const own = byHeading.get(slot.isThumbnail ? (wantsThumbnail ? cover : input.title) : slot.heading) || [];
     let tries = 0;
     for (const candidate of own) {
       if (tries >= TRIES_PER_SLOT) break;

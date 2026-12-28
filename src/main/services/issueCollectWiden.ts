@@ -1,7 +1,9 @@
 import { redistribute } from './issueRedistribute.js';
 import type { FetchedCandidate } from '../../crawler/issueHarness/candidateFetcher.js';
 import { improvePortraits } from './issuePortraitReview.js';
+import { firstPass, replaceStandIns, searchOrder, STAND_IN_NOTICE, standIns } from './issueStandIns.js';
 import { focusConcertSearch } from '../../crawler/issueHarness/concertSearch.js';
+import { isParticipantStory, researchStory } from '../../crawler/issueHarness/storyQuery.js';
 import type {
   IssueCandidateImage,
   IssueCollectPayload,
@@ -101,25 +103,6 @@ function mergeStats(a: IssueHarnessStats, b: IssueHarnessStats): IssueHarnessSta
   };
 }
 
-// A portrait from a different event says little about the outfit. Use an
-// existing repair pass, with the cover last so empty sections retain priority.
-function fashionPortrait(payload:IssueCollectPayload, current:IssueHarnessResult) {
-  if (!/패션|착장|공항룩|출국룩|출근룩/.test([payload.title,payload.mainKeyword].join(' '))) return;
-  const key = payload.headings.find(h=>/^(?:🖼️?\s*)?(?:썸네일|대표\s*이미지)$/u.test(h.title.trim()))?.title;
-  if (!key || current.images[key]?.length!==1) return;
-  if (current.candidates[key]?.some(c=>c.url===current.images[key][0] && c.evidenceLevel==='portrait')) return key;
-}
-
-function replacePortraitCover(merged:IssueHarnessResult, next:IssueHarnessResult, cover?:string) {
-  if (!cover) return merged;
-  const used = new Set(Object.values(merged.images).flat());
-  const direct = next.candidates[cover]?.find(c=>c.evidenceLevel==='direct' &&
-    next.images[cover]?.includes(c.url) && !used.has(c.url));
-  if (!direct) return merged;
-  return {...merged,images:{...merged.images,[cover]:[direct.url]},
-    candidates:{...merged.candidates,[cover]:[direct,...(merged.candidates[cover] || [])]}};
-}
-
 /** Only the empty headings take the widened run's photos; a photo the first run placed is never added again. */
 export function mergeWidenedResult(first: IssueHarnessResult, second: IssueHarnessResult, emptyTitles: readonly string[], recheckReserves = false): IssueHarnessResult {
   const known = knownUrls(first, recheckReserves);
@@ -165,7 +148,7 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
   const strategies = [...REPAIR_STRATEGIES, ...FOLLOWUP_STEPS];
   const verified = (value: IssueHarnessResult) => pursue ? scoredSections(value) : value;
   const spare = new Map<string, readonly FetchedCandidate[]>();
-  const initial = verified(await deps.collect(payload, { ...options, ...shared, plan, quickSourcePass: pursue, visionInspectionLimit: 60,
+  const initial = verified(await deps.collect(payload, { ...options, ...shared, plan, ...firstPass(payload, plan, options, pursue),
     onPhotosPlaced: (heading, photos) => {
       if (pursue && photos.length > 1) spare.set(heading, photos.slice(1));
       options.onPhotosPlaced?.(heading, photos);
@@ -187,9 +170,9 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
   const gapTitles = new Set(gaps.map(gap => gap.heading));
   const titles = new Set([...empty.map(heading => heading.title), ...gapTitles]);
   const upgrade = (value:IssueCollectResult) => improvePortraits(payload,{...options,...shared},plan,value,deps.collect);
-  if (titles.size === 0) return upgrade({ ...first, ...(coverage ? { coverage } : {}) });
+  if (titles.size === 0 && !standIns(payload, plan, first, 0, false).length) return upgrade({ ...first, ...(coverage ? { coverage } : {}) });
 
-  const notice = gaps.length ? `🔎 빈 소제목 ${empty.length}개 · 필수 자료 부족 ${gaps.length}칸 — 검색 전략을 바꿔 추적합니다` : widenNoticeLine(empty.length);
+  const notice = gaps.length ? `🔎 빈 소제목 ${empty.length}개 · 필수 자료 부족 ${gaps.length}칸 — 검색 전략을 바꿔 추적합니다` : empty.length ? widenNoticeLine(empty.length) : STAND_IN_NOTICE;
   emit(WIDEN_BAND_LOW, notice);
   const finish = (value: IssueHarnessResult, filledCount: number, lines: string[]): IssueCollectResult => {
     // Last step, after every repair round: a heading no search could fill gets one credited (watermarked) photo, not a blank.
@@ -221,7 +204,8 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
     const currentEmpty = pickEmptyHeadings(payload.headings, current.images);
     const currentGaps = requiredCoverage(plan, current)?.missing || [];
     const pending = new Set([...currentEmpty.map(heading => heading.title), ...currentGaps.map(gap => gap.heading)].filter(title => !givenUp.has(title)));
-    if (!pending.size) break;
+    const weak = standIns(payload, plan, current, round, pending.size > 0).filter(title => !pending.has(title));
+    if (!pending.size && !weak.length) break;
     if (options.signal?.aborted || (options.visionRoute && shared.visionBudget.inspected >= shared.visionBudget.maxImages)) {
       const stopped = widenStoppedLine(options.signal?.aborted ? (options.signal.reason === TIME_UP ? '정한 시간이 되었습니다' : '사용자가 취소했습니다') : '이번 수집의 이미지 검사 한도를 모두 사용했습니다');
       emit(WIDEN_BAND_HIGH, stopped); lines.push(stopped); stoppedEarly = true; break;
@@ -229,16 +213,15 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
     // Preview the final deduplication and credit checks without placing anything.
     // Spend limited visual inspections on real blanks before looking for cleaner
     // alternatives. A mandatory role must still be repaired even with a fallback.
-    const reserved = options.sceneResearch && options.visionRoute && payload.mainKeyword
+    const reserved = options.sceneResearch && options.visionRoute
       ? applyCreditedFallback(current, shared.creditedFallbackSink, payload.headings.map(h => h.title), registry.hashes, registry.frames, registry.panels).headings
       : [];
     const uncovered = new Set([...pending].filter(title => !reserved.includes(title) || currentGaps.some(g => g.heading === title)));
     const targets = uncovered.size ? uncovered : pending;
-    const portrait = round===0 ? fashionPortrait(payload,current) : undefined;
-    const cover = portrait && !targets.has(portrait) ? portrait : undefined;
-    const orderedPlan = cover ? {...plan,querySets:[...plan.querySets].sort((a,b)=>Number(a.heading===cover)-Number(b.heading===cover))} : plan;
+    const extra = weak.filter(title => !targets.has(title));
+    const orderedPlan = searchOrder(plan, payload, extra);
     const repairPlan = round < REPAIR_PHASE_LIMITS.length
-      ? buildRepairPlan(orderedPlan, cover ? new Set([...targets,cover]) : targets, round, history)
+      ? buildRepairPlan(orderedPlan, new Set([...targets,...extra]), round, history)
       : followupPlan(orderedPlan, payload, targets, history);
     if (!repairPlan.querySets.length) continue;
     const selected = new Set(repairPlan.querySets.map(set => set.heading));
@@ -250,10 +233,8 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
     const attemptsBefore = attemptedCount(shared.attemptedUrlsByHeading);
     try {
       const known = knownUrls(current,pursue);
-      const researchPhotos = options.visionRoute && options.sceneResearch && payload.mainKeyword
-        ? await options.sceneResearch(payload.mainKeyword,(round < REPAIR_PHASE_LIMITS.length ? plan : repairPlan).querySets.filter(q => selected.has(q.heading))
-          .map(q => ({...q,headingBody:payload.headings.find(h=>h.title.trim() === q.heading.trim())?.body})),round,options.signal)
-        : [];
+      const researchPhotos = await researchStory(options, plan, payload,
+        (round < REPAIR_PHASE_LIMITS.length ? plan : repairPlan).querySets.filter(q => selected.has(q.heading)), round);
       const scenePhotos = pursue ? [...researchPhotos,...sparePhotoSources(current,known)] : researchPhotos;
       if (researchPhotos.length) emit(phaseLow, '🔎 소제목별 검색으로 찾은 본문 사진 ' + researchPhotos.length + '장을 장면별로 비교합니다.');
       if (options.signal?.aborted) break;
@@ -271,7 +252,7 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
       const fresh = [...returned].some(url => !seenCandidates.has(url)) || attemptedCount(shared.attemptedUrlsByHeading) > attemptsBefore;
       returned.forEach(url => seenCandidates.add(url));
       current = mergeRequiredRepairs(current, second, mergeWidenedResult(current, second, currentEmpty.map(heading => heading.title), pursue), plan, currentGaps);
-      current = replacePortraitCover(current,second,cover);
+      current = replaceStandIns(current, second, extra, isParticipantStory(plan, payload));
       for (const title of pursue ? [] : headingsToGiveUp(plan, round, selected, second)) {
         const line = repairGiveUpLine(title);
         givenUp.add(title); lines.push(line); emit(phaseHigh, line);
@@ -291,7 +272,8 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
   const filled = empty.filter((heading) => (current.images[heading.title]?.length ?? 0) > 0).length;
   const remaining = requiredCoverage(plan, current)?.missing.length || 0;
   const resultLine = gaps.length ? `🔎 보강 결과: 빈 소제목 ${filled}/${empty.length}개 · 필수 자료 ${gaps.length - remaining}/${gaps.length}칸 확보` : widenResultLine(filled, empty.length);
-  if (!stoppedEarly) emit(95, resultLine);
-  const final = finish(current, filled, stoppedEarly ? lines : [...lines, resultLine]);
+  const told = !stoppedEarly && titles.size > 0;
+  if (told) emit(95, resultLine);
+  const final = finish(current, filled, !told ? lines : [...lines, resultLine]);
   return stoppedEarly ? final : upgrade(final);
 }

@@ -28,7 +28,7 @@ function fullAutoSlotProblem(slot: FullAutoImageSlot): string | null {
     // Spec §15: no silent provider change. The image exists, but the owner decides whether to use it.
     return `${label} 이미지는 선택한 엔진이 아닌 ${slot.actualProvider || '다른 모델'}(으)로 만들어졌습니다`;
   }
-  if (slot.state === 'SUCCESS' || slot.state === 'SKIPPED_BY_SETTING') return null;
+  if (slot.state === 'SUCCESS' || slot.state === 'SKIPPED_BY_SETTING' || slot.state === 'NO_PHOTO') return null;
   if (slot.state === 'PENDING') return `${label} 이미지가 아직 만들어지지 않았습니다`;
   const reason = String(slot.reason || '').trim();
   return `${label} 이미지 생성 실패${reason ? ` — ${reason.slice(0, 120)}` : ''}`;
@@ -88,8 +88,8 @@ export function verifyFullAutoHeadingMapping(
     reasons.push(`이미지를 만든 뒤 소제목 수가 바뀌었습니다 (${sections.length} → ${finals.length})`);
   }
   for (const slot of sections) {
-    // A heading left out by the scope has no image to misplace; the count check above still guards numbering.
-    if (slot.state === 'SKIPPED_BY_SETTING') continue;
+    // A heading without an image has none to misplace; the count check above still guards numbering.
+    if (slot.state === 'SKIPPED_BY_SETTING' || slot.state === 'NO_PHOTO') continue;
     const final = finals[slot.number - 1];
     if (final !== undefined && final !== clean(slot.heading)) {
       reasons.push(`소제목 ${slot.number}이 이미지 생성 뒤 바뀌었습니다 ("${clean(slot.heading).slice(0, 20)}" → "${final.slice(0, 20)}")`);

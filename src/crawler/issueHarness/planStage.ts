@@ -22,7 +22,7 @@ export async function runPlanStage(
   emit: (percent: number, message: string) => void,
 ): Promise<IssueQueryPlan> {
   emit(3, '🧠 AI가 제목·서론·본문 전체와 소제목을 읽고 사건 맥락을 파악하는 중...');
-  const plan = await buildIssueQueryPlan(payload.title, payload.headings, options.planCaller, payload.intro, payload.articleBody);
+  const plan = await buildIssueQueryPlan(payload.title, payload.headings, options.planCaller, payload.intro, payload.articleBody, payload.mainKeyword || payload.title);
   if (plan.aiGenerated) {
     emit(8, `🧠 사건 파악: ${plan.mainSubject}${plan.programName ? ` · ${plan.programName}` : ''}${plan.contextSummary ? ` — ${plan.contextSummary.slice(0, 60)}` : ''}`);
     // [2026-12-16] Show the owner which scene is being looked for under each heading (only where the model named one).

@@ -6,10 +6,11 @@ import { fetchAndValidateCandidate } from './candidateFetcher.js';
 import { runPlanStage } from './planStage.js';
 import { createLookahead, runTier, type SourceStep } from './photoPipeline.js';
 import { filterIssueCandidates } from './urlPolicy.js';
-import { admitSourceDiverseCandidates, prioritizeEpisodePhotos } from './candidateAdmission.js';
+import { admitSourceDiverseCandidates, prioritizeEpisodePhotos, withSameSeason } from './candidateAdmission.js';
 import { readResearchPhotos } from './researchPhotos.js';
 import { prepareBodyPhotos } from './orderedWindow.js';
 import { orderSectionPhotos } from './sceneResearch.js';
+import { participantEvent, tellsThisEvent } from './storyQuery.js';
 import { reviewSections, reviewedPhoto, serializeSources } from './sectionReviewWindow.js';
 import { isPerceptualDuplicate, createPhashRegistry, passesScope, rankDistinctCandidates, refineHeadingCandidates, registerPlacedPhotos, scopeSteps, type FunnelOptions } from './funnel.js';
 import type { FetchedCandidate } from './candidateFetcher.js';
@@ -103,7 +104,7 @@ async function collectCleanForHeading(
     pool.push(...incoming);
     const eligible = pool.filter((c) => !attempted.has(c.url) && !funnelOptions.tooSmall?.has(c.url) && passesScope(c, scope));
     const prioritized = prioritizeEpisodePhotos(eligible, topic, funnelOptions.subjectContext.mainSubject);
-    const byScene = orderSectionPhotos(prioritized, funnelOptions.subjectContext.sceneNeed || qs.heading, funnelOptions.inspectedSceneUrls ?? new Set(), funnelOptions.subjectContext.headingBody, topic);
+    const byScene = orderSectionPhotos(prioritized, funnelOptions.subjectContext.sceneNeed || qs.heading, funnelOptions.inspectedSceneUrls ?? new Set(), funnelOptions.subjectContext.headingBody, topic, photo => tellsThisEvent(photo, funnelOptions.subjectContext));
     const fresh = admitSourceDiverseCandidates(byScene, cap, Boolean(funnelOptions.visionRoute));
     console.log(`${LOG} "${qs.heading}" ${tier.label}: 신규 후보 ${fresh.length}장 → 깔때기 투입`);
     if (fresh.length > 0 && !signal?.aborted) {
@@ -132,7 +133,8 @@ async function collectCleanForHeading(
   if (!signal?.aborted && (clean.length === 0 || missingRequiredRoles(clean, requiredRoles).length > 0) && qs.broaderQuery && (!funnelOptions.visionRoute || funnelOptions.visionBudget.inspected < inspectionCeiling)) {
     const found = filterIssueCandidates((await naverApiSource.search(qs.broaderQuery, 30))
       .filter((c) => !attempted.has(c.url) && !funnelOptions.tooSmall?.has(c.url) && passesScope(c, scope)), cap);
-    const wide = filterByCaptionEvidence(found, funnelOptions.subjectContext, funnelOptions.sceneTerms);
+    const evident = filterByCaptionEvidence(found, funnelOptions.subjectContext, funnelOptions.sceneTerms);
+    const wide = funnelOptions.visionRoute ? withSameSeason(evident, found, topic, funnelOptions.subjectContext.mainSubject) : evident;
     if (wide.length > 0) {
       const refined = await refineHeadingCandidates(wide, { ...funnelOptions, attemptedUrls: attempted, headingPhashRegistry,
         subjectContext: { ...funnelOptions.subjectContext, requiredRoles: missingRequiredRoles(clean, requiredRoles) },
@@ -255,8 +257,7 @@ export async function collectIssueImages(
         // 판정한다. 주체가 비면 게이트가 전량 미배치(빈 슬롯)로 막는다.
         subjectContext: {
           originalTopic: payload.mainKeyword || payload.title,
-          mainSubject: plan.mainSubject,
-          heading: qs.heading,
+          mainSubject: plan.mainSubject, ...participantEvent(plan, payload), heading: qs.heading,
           compareShortlist: options.pursueSectionPhotos || options.quickSourcePass,
           contextSummary: plan.contextSummary,
           programName: plan.programName,

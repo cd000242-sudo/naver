@@ -9,6 +9,8 @@ import { collectDailyImages, createDailyCollectDeps, type DailyCollectDeps, type
 import type { DailyRefillItem } from './dailyImageRefill.js';
 import { createSiteNameResolver } from './collectPhotosSiteName.js';
 import { withPhotoHint } from '../../content/photoNotes.js';
+import { trackCollectPhotos } from './collectPhotosAbort.js';
+import { untilAborted } from './untilAborted.js';
 
 /**
  * The "관련 사진 찾기" image engine: instead of drawing an image it collects a real news/article photo per heading
@@ -30,7 +32,7 @@ export const COLLECT_PHOTOS_SCOPE: IssueHarnessScope = { allowedSources: COLLECT
 
 export interface CollectPhotosRuntime {
   loadConsent(): Promise<unknown>;
-  buildDeps(context: { title: string; postId?: string; log: (message: string) => void; signal: AbortSignal; photoCheckMode?: PhotoCheckMode; paidClaudePhotoRetry?: boolean }): DailyCollectDeps;
+  buildDeps(context: { title: string; postId?: string; log: (message: string) => void; signal: AbortSignal; photoCheckMode?: PhotoCheckMode; paidClaudePhotoRetry?: boolean; wholeArticle?: boolean }): DailyCollectDeps;
   collect(input: DailyCollectInput, deps: DailyCollectDeps): Promise<DailyCollectedImage[]>;
   readPreview(filePath: string): Promise<string>;
   log(message: string): void;
@@ -57,6 +59,16 @@ function defaultRuntime(): CollectPhotosRuntime {
     },
     log: emitCollectPhotosLog,
   };
+}
+
+/** The cover's name in the image tab: the search plan and the picture check treat this slot as the cover, not as a paragraph. */
+const COVER_HEADING = '🖼️ 썸네일';
+
+/** The first keyword. The renderer sends the title when the article has none, and a title is not a keyword. */
+function firstKeyword(options: GenerateImagesOptions, title: string): string {
+  const subject = String(options.globalSubject || '').trim();
+  // Compared before the split: a title may hold a comma, and its first words are no keyword either.
+  return subject === title ? '' : subject.split(',')[0].trim().slice(0, 200);
 }
 
 function toSlot(item: ImageRequestItem): DailyRefillItem {
@@ -92,22 +104,28 @@ export async function generateCollectedPhotos(
   const headingBodies = Object.fromEntries(options.items
     .filter(item => !item.isThumbnail && (String(item.sectionContent || '').trim() || item.photoHint))
     .map(item => [item.heading, withPhotoHint(item.sectionContent, item.photoHint)]));
+  // [2026-12-28] The renderer says when a request holds the whole article; a one-slot retry keeps the quick search.
+  const wholeArticle = options.collectWholeArticle === true;
+  const mainKeyword = wholeArticle ? firstKeyword(options, title) : '';
   const abort = new AbortController();
+  const untrack = trackCollectPhotos(abort);
   const watcher = setInterval(() => { if (options.stopCheck?.()) abort.abort(); }, 1000);
   try {
     // [2026-11-15] Only a mode the owner picked is passed on; without one the deps behave exactly as before.
     const deps = runtime.buildDeps({
-      title, postId: options.postId, log: runtime.log, signal: abort.signal,
+      title, postId: options.postId, log: runtime.log, signal: abort.signal, ...(wholeArticle ? { wholeArticle } : {}),
       ...(options.photoCheckMode === 'api-claude' && options.paidClaudePhotoRetry === true ? { paidClaudePhotoRetry: true } : {}),
       ...(isPhotoCheckMode(options.photoCheckMode) ? { photoCheckMode: options.photoCheckMode } : {}),
     });
     let photos: DailyCollectedImage[];
     try {
-      photos = await runtime.collect({
-        title, headings, slots, scope: { ownHeadingOnly: true },
+      // A picture check that is already running cannot be interrupted, so a stop does not wait for it.
+      photos = await untilAborted(runtime.collect({
+        title, headings, slots, scope: { ownHeadingOnly: true }, ...(wholeArticle ? { coverHeading: COVER_HEADING } : {}), ...(mainKeyword ? { mainKeyword } : {}),
         ...(options.articleContext ? { intro: options.articleContext.slice(0, 1200) } : {}),
         ...(Object.keys(headingBodies).length ? { headingBodies } : {}),
-      }, deps);
+      }, deps), abort.signal, []);
+      if (abort.signal.aborted) throw new Error('PUBLISH_CANCELLED');
     } catch (error) {
       // [2026-11-15] The picture check could not run (usage limit / login). That is a failure, not "no matching photo":
       //   say so in the progress log and let the error reach the caller. No other way of judging is tried.
@@ -125,5 +143,6 @@ export async function generateCollectedPhotos(
     return images;
   } finally {
     clearInterval(watcher);
+    untrack();
   }
 }

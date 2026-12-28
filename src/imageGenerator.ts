@@ -73,6 +73,7 @@ import { drawsKoreanTextItself, resolveHeadingImageText } from './image/director
 // [2026-11-07] GPT Image 2.6 animated GIF: which items become GIFs (or the short "2.6 only" notice) + never overlay a GIF
 import { planAnimatedGifForCall } from './image/animatedGifRequest.js';
 import { isAnimatedGifImage } from './image/animatedGifPolicy.js';
+import { abortCollectedPhotos } from './main/services/collectPhotosAbort.js';
 
 
 // Re-export types for backward compatibility
@@ -88,6 +89,8 @@ export async function abortImageGeneration(): Promise<void> {
   abortDropshotGenerations();
   // [2026-10-10] 젠스파크도 같은 이유로 먼저 epoch 를 무효화한다(닫힌 창으로 재시도가 되살아나지 않게).
   abortGensparkGenerations();
+  // [2026-12-28] A whole-article photo search runs for minutes and has to end here as well.
+  abortCollectedPhotos();
   const cleanupTasks = [
     {
       label: 'Nano Banana',

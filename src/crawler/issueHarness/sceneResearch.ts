@@ -14,6 +14,9 @@ const sceneTerms = (text: string) => [...new Set((text.toLowerCase().match(/[가
   .map(word => word.replace(/(?<=.{2})(?:에게서|에게|에서|으로|이랑|하는|하며|라는|하고|와|과|을|를|가|이|는|은|의|에|도)$/, ''))
   .filter(word => !/^(?:장면|사진|모습|위한|있는|하는|하고|해당|남긴|밝힌|전하는|말하는|나누는|방송|통해|함께|그대로|실제|알아보고|싶다고|전한|대해|가진|담긴|했던)$/.test(word)))];
 
+/** Posts about the event that make a shorter search unnecessary. */
+const STORY_POSTS_ENOUGH = 3;
+
 type Section = HeadingQuerySet & { headingBody?: string };
 export function sceneLookup(topic: string, set: Section, round: number): string {
   if (round >= 3 && set.koreanQuery.trim()) return set.koreanQuery.trim();
@@ -41,8 +44,12 @@ export function sceneLookup(topic: string, set: Section, round: number): string 
   return [base, ...sceneTerms(set.heading).filter(w => !base.includes(w)).slice(0, 2), episode ? '방송' : '사진'].join(' ');
 }
 
+/** More than all caption words together, less than the programme's own scene. */
+const SAME_EVENT = 100;
+
 // A known name alone should not outrank a photo described by the action and location.
-export function orderSectionPhotos(pool: IssueCandidateImage[], scene: string, inspected: ReadonlySet<string>, body = '', topic = ''): IssueCandidateImage[] {
+export function orderSectionPhotos(pool: IssueCandidateImage[], scene: string, inspected: ReadonlySet<string>, body = '', topic = '',
+  sameEvent: (photo: IssueCandidateImage) => boolean = () => false): IssueCandidateImage[] {
   const terms = sceneTerms(scene);
   const schedule = /공연 일정표|투어 포스터/.test(scene);
   const outfit = outfitCaptionScore(topic,scene);
@@ -69,7 +76,7 @@ export function orderSectionPhotos(pool: IssueCandidateImage[], scene: string, i
       const part = text.slice(i,i+4);
       if (phrases.has(part)) overlap.add(part);
     }
-    return (outfit?.(c.caption || '',near) ?? 0) + hint + matches + Math.min(20,overlap.size*2) - noise - (inspected.has(normalizeIssueUrl(c.url)) ? 3 : 0);
+    return (sameEvent(c) ? SAME_EVENT : 0) + (outfit?.(c.caption || '',near) ?? 0) + hint + matches + Math.min(20,overlap.size*2) - noise - (inspected.has(normalizeIssueUrl(c.url)) ? 3 : 0);
   };
   return pool.map(c => ({ c, value: score(c) })).sort((a,b) => b.value - a.value).map(x => x.c);
 }
@@ -92,20 +99,22 @@ export function createSceneResearch(deps: Deps) {
   const pages = new Set<string>();
   const searched = new Set<string>();
   const photos = new Map<string, IssueCandidateImage>();
-  return async (topic: string, sets: Section[], round: number, signal?: AbortSignal) => {
+  /** `stories`: the event's own words, searched once by themselves before any scene words narrow the result (storyQuery.ts).
+   * The next, shorter one is asked only while few posts were found. */
+  return async (topic: string, sets: Section[], round: number, signal?: AbortSignal, stories: readonly string[] = []) => {
     if (!topic.trim() || signal?.aborted) return [];
     const episode = requestedCohort(topic);
     const timeout = AbortSignal.timeout(24_000);
     const active = signal ? AbortSignal.any([timeout,signal]) : timeout;
-    for (const set of sets) {
-      const q = sceneLookup(topic,set,round);
+    for (const q of [...stories, ...sets.map(set => sceneLookup(topic,set,round))]) {
       if (active.aborted || pages.size >= 36 || searched.size >= 16) break;
-      if (searched.has(q)) continue;
+      const story = stories.includes(q);
+      if (searched.has(q) || (story && q !== stories[0] && pages.size >= STORY_POSTS_ENOUGH)) continue;
       searched.add(q);
       const items = await bounded(() => deps.search(q,active),active);
       const posts = parseBlogPosts(items,deps.ownBlogId)
         .filter(p => !pages.has(p.postUrl) && (!episode || cohortCaptionRank(episode,p.title,'') === 1))
-        .slice(0,Math.min(round === 0 ? 4 : 2,36-pages.size));
+        .slice(0,Math.min(story ? 6 : round === 0 ? 4 : 2,36-pages.size));
       const incoming = await Promise.all(posts.map(async p => {
         pages.add(p.postUrl);
         const body = await bounded(() => deps.read(p.blogId,p.logNo),active);

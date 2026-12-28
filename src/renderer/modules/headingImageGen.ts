@@ -13,6 +13,7 @@ import { hideAppProgressModal, showAppProgressModal } from '../utils/appProgress
 import { extractSemiAutoDocumentFromBody } from '../utils/semiAutoHeadingExtractor.js';
 import { attachImagePickerPreview } from './imagePickerPreview.js';
 import { gsPrefetchBatchProvider, gsPrefetchBodyIndexes, gsPrefetchLabel, gsPrefetchMatchImages } from '../../image/fullAuto/gensparkBodyPrefetch.js';
+import { COLLECT_JOB_TIMEOUT_MS } from '../../image/fullAuto/collectPhotosJob.js';
 import { codexUserReferenceOptions, describeCodexReferenceReflectionNow } from '../utils/codexReferenceImageList.js';
 import { refreshCodexReferenceImages, reportCodexReferenceFailure } from './codexReferenceImages.js';
 import { photoCheckRetryLoop } from './photoCheckChoice.js';
@@ -1723,6 +1724,8 @@ export function initHeadingImageGeneration(): void {
             items: collectRequestItems,
             postTitle: blogTitle,
             isFullAuto: true,
+            collectWholeArticle: true,
+            imageGenerationTimeoutMs: COLLECT_JOB_TIMEOUT_MS,
           };
           // [2026-11-15] The photo-check engine could not run (limit / login): ask how to go on, then search again from the start.
           //   "직접 고를게요" hands the failure back unchanged, so it stops right below as before.

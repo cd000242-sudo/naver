@@ -10,6 +10,13 @@ export function requestedCohort(topic: string): string | undefined {
   return found.length === 1 ? found[0] : undefined;
 }
 
+/** Every season has a "영숙": a search for the bare name brings the other seasons. Programme and season go in front of it. */
+export function namedWithCohort(subject: string, topic: string): string {
+  const cohort = requestedCohort(topic);
+  if (!cohort || !subject || cohorts(subject).length) return subject;
+  return `나는 솔로 ${cohort}기 ${subject}`;
+}
+
 /** Negative = contradictory source. Unknown remains eligible for visual inspection. */
 export function cohortCaptionRank(cohort: string, sourceText: string, subject: string): number {
   const found = cohorts(sourceText);

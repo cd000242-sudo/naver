@@ -553,6 +553,11 @@ try {
       filePath: path.join(projectRoot, 'dist', 'image', 'fullAuto', 'gensparkBodyPrefetch.js'),
     },
     {
+      // [2026-12-28] The whole-article photo request (pure file): multiAccountManager and headingImageGen import it by value.
+      label: 'image/fullAuto/collectPhotosJob.js',
+      filePath: path.join(projectRoot, 'dist', 'image', 'fullAuto', 'collectPhotosJob.js'),
+    },
+    {
       label: 'image/fullAuto/fullAutoImageRunner.js',
       filePath: path.join(projectRoot, 'dist', 'image', 'fullAuto', 'fullAutoImageRunner.js'),
     },

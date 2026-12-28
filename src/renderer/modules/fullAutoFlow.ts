@@ -29,6 +29,7 @@ import {
 import { reconcileOpenaiImageModelSelection } from '../../image/openaiImageModelReconcile.js';
 import { noteAccountPauseDispatch, showAccountPauseModal } from './accountPauseModal.js';
 import { gsPrefetchBatchProvider, gsPrefetchLabel, gsPrefetchMatchImages } from '../../image/fullAuto/gensparkBodyPrefetch.js';
+import { collectJobApplies, collectJobSlots } from '../../image/fullAuto/collectPhotosJob.js';
 import { mergeCustomPrompt } from '../../contentRequestSections.js';
 import { gstopFillShoppingSlots } from '../../generationStop/shoppingSlots.js';
 import { generationStopIsEngineLevelError } from './generationStopImages.js';
@@ -92,7 +93,7 @@ function isFlowImageSource(provider) {
     return String(provider || '').trim() === 'flow';
 }
 function getFullAutoImageMaxAttempts(provider) {
-    if (provider === 'muse-web-image') return 1;
+    if (provider === 'muse-web-image' || provider === 'collect-photos') return 1;
     return isFlowImageSource(provider) ? FLOW_FULL_AUTO_IMAGE_MAX_ATTEMPTS : FULL_AUTO_IMAGE_MAX_ATTEMPTS;
 }
 function getFullAutoTotalImageBudgetMs(provider) {
@@ -1084,6 +1085,21 @@ async function executeFullAutoFlow(formData) {
                     // accessor fallback covers callers that do not populate it
                     // (image-narrative paths) — behavior unchanged.
                     const _headingImageModeForThumb = formData.headingImageMode;
+                    if (collectJobApplies(currentProvider, isShoppingAiMode)) {
+                        const found = await collectPhotosForWholeArticle(currentProvider, structuredContent, headings, formData, fullAutoTitle, imageStopCtx);
+                        checkShouldStop();
+                        finalImages = found.map((img) => (img.isThumbnail === true
+                            ? registerFullAutoThumbnailImage(img, currentProvider, formData, fullAutoTitle || '블로그 썸네일')
+                            : normalizeFullAutoImageForPipeline(img, { isThumbnail: false })));
+                        resolveImageManagerKeys(finalImages.filter((img) => img.isThumbnail !== true), headings).forEach(({ img, headingKey }) => {
+                            ImageManager.addImage(headingKey, { ...img, provider: img.provider || currentProvider });
+                        });
+                        ImageManager.syncGeneratedImagesArray?.();
+                        syncImageTabFromFullAuto(structuredContent);
+                        modal?.addLog(`✅ 사진 ${finalImages.length}장을 넣었습니다`);
+                        imageGenSuccess = true;
+                        break;
+                    }
                     let dedicatedThumbnailImage = null;
                     if (_headingImageModeForThumb === 'none') {
                         console.log('[FullAuto] 🚫 headingImageMode=none: 전용 썸네일 생성도 건너뜁니다.');
@@ -1335,6 +1351,8 @@ async function executeFullAutoFlow(formData) {
                     }
                 }
                 catch (imgError) {
+                    // The owner already answered the stop window (or nobody can): asking again would show it twice.
+                    if (imgError?.name === 'GstopHaltedError') throw imgError;
                     console.warn(`[FullAuto] 이미지 생성 오류 (시도 ${imageAttempt}/${IMAGE_GEN_MAX_RETRIES}, 엔진: ${currentProvider}):`, imgError.message || imgError);
                     if (isImageBudgetError(imgError)) {
                         appendLog('⏱️ 이미지 생성 제한 시간이 지나 발행을 중단합니다.');
@@ -2915,6 +2933,20 @@ async function generateLibraryImagesForHeadings(headings, formData) {
     }
     return images;
 }
+// [2026-12-28] 관련 사진 찾기: one search for the whole article, cover included — the same function as the unattended flows.
+async function collectPhotosForWholeArticle(provider, content, headings, formData, title, stopContext) {
+    const intro = String(content.introduction || content.summary || content.description || '').trim();
+    return await generateImagesForAutomation(provider, collectJobSlots(title, intro, headings), title, {
+        stopCheck: () => isFullAutoStopRequested(),
+        onProgress: (message) => appendLog(message),
+        headingImageMode: formData.headingImageMode || 'all',
+        thumbnailOnly: formData.thumbnailOnly === true,
+        articleContext: intro,
+        bodyPlain: content.bodyPlain,
+        keywords: formData.keywords || content.keywords,
+        stopContext,
+    });
+}
 async function generateAIImagesForHeadings(headings, formData, structuredContentSnapshot) {
     formData = captureRendererPublicationScope(createPipelineFormDataSnapshot('full-auto', formData || {}));
     if (!headings || !Array.isArray(headings)) {
@@ -3005,6 +3037,10 @@ async function generateAIImagesForHeadings(headings, formData, structuredContent
     const imageContextHeadings = Array.isArray(imageContent.headings)
         ? imageContent.headings
         : headings;
+    if (collectJobApplies(imageSource, isShoppingConnect)) {
+        return await collectPhotosForWholeArticle(imageSource, imageContent, headings, formData, imageArticleTitle,
+            fullAutoStopResumeContext(imageArticleTitle.slice(0, 40), { shopping: false, article: () => structuredContentSnapshot }));
+    }
     const resolveImageSectionContent = (heading) => resolveSectionContentForImage({
         heading,
         headings: imageContextHeadings,

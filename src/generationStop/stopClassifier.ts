@@ -26,7 +26,7 @@ const GSTOP_ENGINE_LABELS: Readonly<Record<string, string>> = Object.freeze({
   gemini: 'Gemini', openai: 'OpenAI', claude: 'Claude', perplexity: 'Perplexity',
   'codex-image': '코덱스', 'gemini-cli-image': '제미나이 구독', 'nano-banana-2': '나노바나나3',
   'openai-image': 'GPT 이미지', flow: 'Flow', dropshot: '드롭샷', genspark: '젠스파크', imagefx: 'ImageFX',
-  pollinations: 'Pollinations',
+  pollinations: 'Pollinations', 'collect-photos': '관련 사진 찾기',
 });
 const GSTOP_CAUSE_LABELS: Readonly<Record<GstopCause, string>> = Object.freeze({
   limit: '한도 초과', login: '로그인 만료', model: '모델 오류', image: '생성 실패', other: '오류',
@@ -35,7 +35,7 @@ const GSTOP_STAGE_LABELS: Readonly<Record<GstopStage, string>> = Object.freeze({
 
 /** Failures a different or the same model cannot help: the user's stop, our own guards, input problems, Naver account stops. */
 const GSTOP_NOT_A_STOP = [
-  /취소했습니다|취소됨|UserCancelled|AbortError/i,
+  /취소했습니다|취소됨|UserCancelled|AbortError|PUBLISH_CANCELLED/i,
   /IMAGE_DUPLICATE_RUN/,
   /\[(?:LOGIN_REQUIRED|LOGIN_CHALLENGE|ACCOUNT_PROTECTED|NETWORK_WAIT|ACCOUNT_MISMATCH|PUBLISH_OUTCOME_UNKNOWN)\]/,
   /CONTENT_POLICY_BLOCKED|BLOCK_[A-Z_]{4,}/,

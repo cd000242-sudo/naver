@@ -10,6 +10,8 @@ import type { HeadingQuerySet, IssueHeadingInput, IssueQueryPlan,
 import type { IssuePlanCaller } from './textRoute.js';
 import { buildAnalysisBlocks } from './analysisInput.js';
 import { shortenIssueQuery } from './queryLength.js';
+import { STORY_QUERY_PLAN_RULE, storyQueryField } from './storyQuery.js';
+import { namedWithCohort, requestedCohort } from './programCohort.js';
 import { parseEditorialRoles, requiredEditorialRoles } from './editorialRoles.js';
 import { SCENE_NEED_PLAN_RULE, sceneNeedField, writerSceneRule } from './sceneNeed.js';
 import { OFFICIAL_PAGES_PLAN_RULE, officialPageFields } from './officialPages.js';
@@ -110,7 +112,7 @@ ${articleBlock ? `\n# 본문 전체(발췌)\n${articleBlock}\n` : ''}
 - contextSummary: 무슨 일인지 1~2문장으로. 반드시 본문에 나온 구체 사실만
   (예: "배우 한다감이 시험관 시술로 임신에 성공했고, 미운 우리 새끼 방송에서 남편이
   눈물을 보인 장면이 화제가 됐다")
-
+${STORY_QUERY_PLAN_RULE}
 - subjectType: 주체가 누구인가. "celebrity"(연예인·아이돌·방송인·운동선수 등 얼굴이 알려진 공인),
   "public-figure"(정치인·기업인 등 공적 인물), "private"(사건 당사자·일반인 — 얼굴이 공개적으로
   알려지지 않음). 직업 소개가 생략돼도 공항패션·출국룩 등 공개 일정과 소속·활동 맥락에서 연예인임이 분명하면 celebrity다. 일반인 사건, 동명이인, 신원이 불분명한 경우는 private다. 이름만 보고 연예인으로 추정하지 않는다.
@@ -160,6 +162,7 @@ ${SECTION_SUBJECT_PLAN_RULE}
   "romanizedSubject": "...",
   "programName": "...",
   "contextSummary": "...",
+  "storyQuery": "...",
   "subjectType": "celebrity|public-figure|private|${ENTITY_SUBJECT_TYPE}",
   "officialPages": [],
   "officialQueries": [],
@@ -179,6 +182,7 @@ export async function buildIssueQueryPlan(
   planCaller?: IssuePlanCaller,
   intro?: string,
   articleBody?: string,
+  topic: string = title,
 ): Promise<IssueQueryPlan> {
   const fallback = buildFallbackQueryPlan(title, headings);
   if (!planCaller) {
@@ -197,6 +201,7 @@ export async function buildIssueQueryPlan(
       romanizedSubject?: string;
       programName?: string;
       contextSummary?: string;
+      storyQuery?: unknown;
       subjectType?: string;
       sets?: Array<{ index: number; koreanQuery?: string; englishQuery?: string; fandomQuery?: string; eventQuery?: string; imageCount?: number; preferredRoles?: unknown; requiredRoles?: unknown; focusedQuery?: unknown }>;
     };
@@ -217,6 +222,9 @@ export async function buildIssueQueryPlan(
       : 'unknown';
     // 일반인(private)은 직찍 검색을 끈다 — 이름만 같은 연예인·치어리더가 온다(양수진 실측).
     const allowFandom = subjectType !== 'private';
+    // [2026-12-28] "영숙" alone found the 영숙 of other seasons: the season goes into every query of such a topic.
+    const cohort = requestedCohort(topic);
+    const searchName = cohort && namedWithCohort(subject, topic) !== subject ? `${cohort}기 ${subject}` : subject;
     const querySets: HeadingQuerySet[] = headings.map((h, i) => {
       const match = (parsed.sets || []).find((s) => s.index === i + 1);
       const fb = fallback.querySets[i];
@@ -231,12 +239,12 @@ export async function buildIssueQueryPlan(
       const anchor = (q: string): string => {
         const query = stripMetaWords(q);
         if (!query) return '';
-        return section.sectionSubject ? anchorSectionQuery(query, section.sectionSubject, subject) : shortenIssueQuery(query, subject);
+        return section.sectionSubject ? anchorSectionQuery(query, section.sectionSubject, subject) : shortenIssueQuery(query, searchName);
       };
       // Preserve a meaningful model cover query (for example "가인 셀카"); strip slot
       // labels and keep the same subject/length guards as every other query.
       const meta = isMetaHeading(h.title);
-      const metaKorean = [subject, programName].filter(Boolean).join(' ').trim() || subject;
+      const metaKorean = [searchName, programName].filter(Boolean).join(' ').trim() || subject;
       const rawKorean = stripMetaWords(String(match?.koreanQuery || '').trim());
       // Preserve the existing exact subject + program-name exception so a proper title is not cut in half.
       const modelKorean = meta && rawKorean === metaKorean ? metaKorean : anchor(rawKorean);
@@ -246,7 +254,7 @@ export async function buildIssueQueryPlan(
         englishQuery: String(match?.englishQuery || '').trim(),
         fandomQuery: anchor(allowFandom ? (String(match?.fandomQuery || '').trim() || fb.fandomQuery) : ''),
         eventQuery: anchor(String(match?.eventQuery || '').trim()),
-        broaderQuery: subject,
+        broaderQuery: namedWithCohort(subject, topic),
         // 기본 1장 — AI가 명시적으로 2~3을 권한 경우만 반영 (범위 밖은 1로 클램프)
         recommendedImages: Number.isInteger(countRaw) && countRaw >= 1 && countRaw <= 3 ? countRaw : 1,
         preferredRoles: parseEditorialRoles(match?.preferredRoles),
@@ -270,6 +278,7 @@ export async function buildIssueQueryPlan(
       subjectType,
       querySets,
       aiGenerated: true,
+      ...storyQueryField(parsed),
       ...officialPageFields(parsed, subjectType === ENTITY_SUBJECT_TYPE),
     };
   } catch (error) {

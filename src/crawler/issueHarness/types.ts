@@ -66,6 +66,8 @@ export interface IssueQueryPlan {
   /** [2026-12-25] Entity subject only: public pages that explain the post, captured before any photo search (officialPages.ts). */
   officialPages?: string[];
   officialQueries?: string[];
+  /** [2026-12-28] The short words that find other posts about this very story (storyQuery.ts); left out when the model gave none. */
+  storyQuery?: string;
 }
 
 /** One candidate image found by any source adapter. */

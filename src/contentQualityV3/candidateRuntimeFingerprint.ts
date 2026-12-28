@@ -632,6 +632,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/image/director/thumbnailHook.ts',
   'src/image/director/thumbnailText.ts',
   'src/image/director/thumbnailTextState.ts',
+  'src/image/fullAuto/collectPhotosJob.ts',
   'src/image/fullAuto/fullAutoImageAsset.ts',
   'src/image/fullAuto/fullAutoImagePolicy.ts',
   'src/image/fullAuto/fullAutoImageRequest.ts',

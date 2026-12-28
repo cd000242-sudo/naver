@@ -15,6 +15,7 @@ import { prioritizeEpisodePhotos, reserveArticleBodyCandidates } from './candida
 import { orderResearchScenes } from './researchPhotos.js';
 import { orderedWindow } from './orderedWindow.js';
 import { orderSectionPhotos } from './sceneResearch.js';
+import { tellsThisEvent } from './storyQuery.js';
 import { overlayOnlyCollector, type CreditedFallbackSink } from './creditedFallback.js';
 import { detectWatermark } from './watermarkCheck.js';
 import { isPressAgencyHost } from './pressHosts.js';
@@ -211,7 +212,7 @@ export async function refineHeadingCandidates(
     options.subjectContext?.originalTopic || '', options.subjectContext?.mainSubject || '');
   const ordered = options.visionRoute
     ? reserveArticleBodyCandidates(options.inspectedSceneUrls
-        ? orderSectionPhotos(legacyOrder, options.subjectContext.sceneNeed || options.subjectContext.heading, options.inspectedSceneUrls, options.subjectContext.headingBody, options.subjectContext.originalTopic)
+        ? orderSectionPhotos(legacyOrder, options.subjectContext.sceneNeed || options.subjectContext.heading, options.inspectedSceneUrls, options.subjectContext.headingBody, options.subjectContext.originalTopic, photo => tellsThisEvent(photo, options.subjectContext))
         : orderResearchScenes(legacyOrder, options.subjectContext.sceneNeed || ''), Math.min(maxValidated, VISION_BATCH_SIZE))
     : legacyOrder;
   let fetched = 0;

@@ -14,7 +14,7 @@ import type { CaptureTarget } from '../../crawler/pageCapture/capturePages.js';
 import type { ClipSection } from '../../crawler/pageCapture/clipPlan.js';
 import type { CaptureMatches, CaptureShot } from '../../crawler/pageCapture/matchCaptures.js';
 import { fetchNaverSearch } from '../../crawler/shared/naverApiCredentials.js';
-import { untilAborted } from './issueHeadlines.js';
+import { untilAborted } from './untilAborted.js';
 
 const MAX_TARGETS = 6;
 /** Where unused screens wait for the last resort: they belong to no heading. */

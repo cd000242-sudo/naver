@@ -8,6 +8,7 @@ import type { EditorialEvidenceLevel, EditorialImageRole, IssueCandidateImage } 
 import { isSceneCaptureUrl, readSceneCapture } from './sceneCaptureFiles.js';
 import { isInstagramPhotoUrl, readInstagramPhoto } from './instagramPhotoFiles.js';
 import { isPageCaptureUrl, readPageCapture } from './pageCaptureFiles.js';
+import { greyPrint, isCroppedCopy, type GreyPrint } from './croppedCopy.js';
 
 const LOG = '[IssueFetcher]';
 const FETCH_TIMEOUT_MS = 8000;
@@ -58,7 +59,7 @@ async function fetchBuffer(url: string): Promise<Buffer | null> {
 
 // One 18x16 RGB thumbnail yields a 9x8 whole-image sample and four half-image samples.
 // Compare only full vs half, never two halves: repeated backdrops are not duplicate photos.
-export type PanelPrint = { ratio: number; full: Buffer; horizontal: Buffer[]; vertical: Buffer[] };
+export type PanelPrint = { ratio: number; full: Buffer; horizontal: Buffer[]; vertical: Buffer[]; grey?: GreyPrint };
 
 export function makePanelPrint(rgb: Buffer, ratio: number): PanelPrint {
   const sample = (x: number, y: number, dx: number, dy: number) => {
@@ -87,8 +88,10 @@ function nearCopy(full: Buffer, part: Buffer): boolean {
   return contrast >= 9 * (full.length - 27) && distance <= 8 * full.length && 2 * distance < contrast;
 }
 
+/** The same photo again: as one half of a collage, or re-posted with its edges cut off. */
 export function sharesPanel(a?: PanelPrint, b?: PanelPrint): boolean {
   if (!a || !b) return false;
+  if (isCroppedCopy(a.grey, b.grey)) return true;
   const [wide,tall] = a.ratio >= b.ratio ? [a,b] : [b,a];
   if (Math.abs(wide.ratio / tall.ratio - 2) > 0.12) return false;
   return wide.horizontal.some(part => nearCopy(tall.full,part))
@@ -156,7 +159,7 @@ export async function fetchAndValidateCandidate(
         return null;
       }
       const pixels = await sharp(buffer).removeAlpha().toColourspace('srgb').resize(18, 16, { fit: 'fill' }).raw().toBuffer();
-      const panelPrint = makePanelPrint(pixels, width / height);
+      const panelPrint = { ...makePanelPrint(pixels, width / height), grey: await greyPrint(buffer, width, height) };
       return {
         candidate: url === candidate.url ? candidate : { ...candidate, url },
         buffer,

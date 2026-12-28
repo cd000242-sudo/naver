@@ -95,16 +95,6 @@ export function planClips(layout: PageLayout, sections: readonly ClipSection[], 
   });
 }
 
-/** A top large enough to tell the headline from the publisher's name and menus. */
-const HEADLINE_MATCH_CHARS = 12;
-const letters = (text: string): string => text.toLowerCase().replace(/[^가-힣a-z0-9]/g, '');
-
-/** The line that carries the article's title; undefined when the screen does not show it. */
-export function findTitleLine(layout: PageLayout, title: string): PageLine | undefined {
-  const head = letters(title).slice(0, HEADLINE_MATCH_CHARS);
-  return head ? layout.lines.find(line => letters(line.text).includes(head)) : undefined;
-}
-
 /** Words that may mean an error page: enough on their own only when the page has little to read. */
 const BLOCKED_TITLE_RE = /just a moment|attention required|access denied|forbidden|not found|error|로그인|sign in|log in|captcha|robot|차단|접근이? ?제한|찾을 수 없|오류|점검 ?중/i;
 /** A title part (the site's name aside) that is nothing but an error or block notice. */

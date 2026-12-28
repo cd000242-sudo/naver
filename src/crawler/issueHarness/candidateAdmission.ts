@@ -15,6 +15,18 @@ export function prioritizeEpisodePhotos(pool: IssueCandidateImage[], topic: stri
   ).map(entry => entry.candidate);
 }
 
+/** Photos whose own source text names this season and this person. They go to the picture check even without the scene's words. */
+export function sameSeasonPhotos(pool: IssueCandidateImage[], topic: string, subject: string): IssueCandidateImage[] {
+  const cohort = requestedCohort(topic);
+  if (!cohort || !subject) return [];
+  return pool.filter(candidate => cohortCaptionRank(cohort, [candidate.caption, candidate.photoCaption].filter(Boolean).join(' '), subject) === 2);
+}
+
+/** Season topics only: the picture check may keep a verified broadcast still as the spare for an empty slot. */
+export function withSameSeason(evident: IssueCandidateImage[], found: IssueCandidateImage[], topic: string, subject: string): IssueCandidateImage[] {
+  return [...evident, ...sameSeasonPhotos(found, topic, subject).filter(photo => !evident.includes(photo))];
+}
+
 function articleBodyPhotos(pool: IssueCandidateImage[]): IssueCandidateImage[] {
   return pool.filter(candidate => candidate.sourceName === 'news-og' && candidate.articlePhotoKind === 'body'
     && typeof candidate.photoCaption === 'string' && candidate.photoCaption.trim());

@@ -3,13 +3,14 @@
  *
  * Slots are keyed by the user-visible 1-based heading number, so a failed H2 3 stays empty and H2 4's
  * image can never slide into it. States: PENDING → SUCCESS | FAILED, or SKIPPED_BY_SETTING when the
- * heading scope (odd / even / none) leaves that heading without an image on purpose.
+ * heading scope (odd / even / none) leaves that heading without an image on purpose. NO_PHOTO: the photo
+ * search looked and nothing fits this heading, so it stays empty and the post may still go out.
  *
  * Pure and immutable; inlined into the renderer bundle, so names carry a fullAuto prefix.
  */
 import type { FullAutoHeadingScope, FullAutoImagePolicy } from './fullAutoImagePolicy.js';
 
-export type FullAutoImageSlotState = 'PENDING' | 'SUCCESS' | 'FAILED' | 'SKIPPED_BY_SETTING';
+export type FullAutoImageSlotState = 'PENDING' | 'SUCCESS' | 'FAILED' | 'NO_PHOTO' | 'SKIPPED_BY_SETTING';
 export type FullAutoImageSlotKind = 'thumbnail' | 'section';
 
 export interface FullAutoImageSlot {

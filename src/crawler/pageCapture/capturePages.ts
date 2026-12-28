@@ -7,7 +7,7 @@ import { launchAdaptedBrowser } from '../../automation/browserAdapter.js';
 import { publicPageUrl } from '../issueHarness/officialPages.js';
 import { PAGE_CAPTURE_SOURCE, pruneOldPageCaptures, savePageCapture } from '../issueHarness/pageCaptureFiles.js';
 import type { IssueCandidateImage } from '../issueHarness/types.js';
-import { CLIP_WIDTH, CLIP_HEIGHT, clipSpan, findTitleLine, pageRefusal, planClips, type ClipSection, type PageClip, type PageLayout } from './clipPlan.js';
+import { CLIP_WIDTH, CLIP_HEIGHT, clipSpan, pageRefusal, planClips, type ClipSection, type PageClip, type PageLayout } from './clipPlan.js';
 import { readLayoutInPage } from './readLayout.js';
 
 const LOG = '[PageCapture]';
@@ -20,10 +20,6 @@ export interface CaptureTarget {
   readonly url: string;
   /** Sections this page may serve; every section when left out. */
   readonly headings?: readonly string[];
-  /** 'headline' takes only the top of the article (title + lead photo), not the best matching part. */
-  readonly mode?: 'sections' | 'headline';
-  /** The article's title: a headline clip starts at it, and a screen that does not show it is dropped. */
-  readonly title?: string;
 }
 
 export interface CaptureOptions {
@@ -35,15 +31,6 @@ export interface CaptureOptions {
 
 function hostOf(url: string): string {
   try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return ''; }
-}
-
-/** The article's own headline sits at the first large heading; the clip starts just above it. */
-export function headlineClip(layout: PageLayout, heading: string, title?: string): PageClip | undefined {
-  const found = title ? findTitleLine(layout, title) : undefined;
-  if (title && !found) return undefined;
-  const y = Math.max(0, Math.min(Math.round((found?.y ?? layout.anchors[0] ?? 0) - 28), Math.max(0, layout.height - CLIP_HEIGHT)));
-  const text = layout.lines.filter(line => line.y >= y && line.y < y + CLIP_HEIGHT).map(line => line.text).join(' ').slice(0, 600);
-  return { y, height: Math.min(CLIP_HEIGHT, Math.max(1, layout.height - y)), text, heading, score: 1 };
 }
 
 const sizeOf = (layout: PageLayout, clip: PageClip): { width: number; height: number } =>
@@ -60,9 +47,7 @@ async function shootPage(page: Page, target: CaptureTarget, sections: readonly C
   const refusal = pageRefusal(response?.status() ?? 0, layout);
   if (refusal) throw new Error(refusal);
   const mine = target.headings ? sections.filter(section => target.headings?.includes(section.heading)) : sections;
-  const clips = target.mode === 'headline'
-    ? mine.slice(0, 1).flatMap(section => headlineClip(layout, section.heading, target.title) ?? [])
-    : planClips(layout, mine, perSection);
+  const clips = planClips(layout, mine, perSection);
   const shots = new Map<number, string>();
   const pageUrl = page.url().split('#')[0];
   for (const clip of clips) {
@@ -70,11 +55,7 @@ async function shootPage(page: Page, target: CaptureTarget, sections: readonly C
     const buffer = await page.screenshot({ type: 'jpeg', quality: JPEG_QUALITY, fullPage: true, clip: { ...clipSpan(layout.lines, clip.y, clip.y + clip.height), y: clip.y, height: clip.height } });
     shots.set(clip.y, await savePageCapture(buffer, pageUrl, shots.size));
   }
-  // The portal's copy of an article names the publisher here; its site name would only say "Naver News".
-  const press = target.mode === 'headline' && /(?:^|\.)news\.naver\.com$/.test(new URL(pageUrl).hostname)
-    ? String(await page.evaluate('document.querySelector(\'meta[name="twitter:creator"]\')?.content || ""')).trim().slice(0, 20) : '';
   return clips.map(clip => ({
-    ...(press ? { credit: `출처: ${press}` } : {}),
     url: shots.get(clip.y) as string, sourceName: PAGE_CAPTURE_SOURCE, query: clip.heading, ...sizeOf(layout, clip),
     caption: layout.title.slice(0, 120), photoCaption: `화면 글자: ${clip.text.slice(0, 500)}`, pageUrl,
   }));
