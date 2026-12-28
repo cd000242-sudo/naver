@@ -6,4 +6,5 @@ export function benchmarkCategories(counts:ReadonlyMap<string,number>,selected:s
 export function recentSoloReference(card:SoloReference,now:number):boolean;
 export function currentSoloFirst<T extends SoloReference>(cards:readonly T[],season:number):T[];
 export function soloSeasonLabel(card:SoloReference,season:number):string;
+export function namedTopic(name: string | undefined, current?: string): string;
 export function benchmarkTopic(candidate: { title?: string; keyword?: string; summary?: string; category?: string; sources?: unknown[] }): string;

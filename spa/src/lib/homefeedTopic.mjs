@@ -37,6 +37,23 @@ const SOURCE_TOPICS = {
   '요리·레시피': '생활', '육아·결혼': '생활', 맛집: '생활', '문학·책': '문화', '공연·전시': '문화', 영화: '문화',
 };
 
+// The angle writer has read the posts and the news, so the topic it names (a NAVER blog topic) beats the word rules below.
+const NAMED_TOPICS = {
+  '스타·연예인': '연예', 방송: '연예', 드라마: '연예', 음악: '연예', 영화: '문화', '공연·전시': '문화', '문학·책': '문화',
+  스포츠: '스포츠', 게임: '게임', 자동차: '자동차', 'IT·컴퓨터': 'IT', '비즈니스·경제': '생활경제', 부동산: '주거', '사회·정치': '사회',
+  '건강·의학': '건강', 국내여행: '여행', 세계여행: '여행', 맛집: '생활', '요리·레시피': '생활', '생활 꿀팁': '생활',
+  '인테리어·DIY': '생활', '육아·결혼': '생활', 반려동물: '생활', 상품리뷰: '생활',
+};
+
+/** Board topic for the name an angle pack carries, or '' when it carries none. `current` is the topic the rules gave. */
+export function namedTopic(name, current = '') {
+  if (!name) return '';
+  if (name === '패션·미용') return current === '뷰티' ? '뷰티' : '패션';
+  if (!Object.hasOwn(NAMED_TOPICS, name)) return '';
+  // A dating show keeps its own tab: the word rules know its seasons and names.
+  return current === SOLO_TOPIC && NAMED_TOPICS[name] === '연예' ? SOLO_TOPIC : NAMED_TOPICS[name];
+}
+
 function scoredTopic(text, group) {
   let bestScore = 0;
   let best = null;

@@ -1,5 +1,6 @@
 import type { BenchmarkBoard, BenchmarkCandidate } from './homefeedBenchmarkModel.mjs';
 import { sharesSubject } from './homeTitleFit.mjs';
+import { namedTopic } from './homefeedTopic.mjs';
 
 /*
  * Angle packs (2026-12-25 owner: "the topic is already one people are not curious about, so turn the angle, tell me which
@@ -11,8 +12,8 @@ import { sharesSubject } from './homeTitleFit.mjs';
  */
 export interface PackFact { text: string; url: string }
 export interface PackHook extends PackFact { word: string }
-export interface PackAngle { kind: string; why: string; search: string; photo: string; titles: string[]; facts: PackFact[] }
-export interface AnglePack { seen: string; hooks: PackHook[]; angles: PackAngle[]; avoid: string[]; at: string }
+export interface PackAngle { kind: string; why: string; search: string; /** Words that find this angle in the news. Missing in packs written before 2026-12-28. */ keyword?: string; photo: string; titles: string[]; facts: PackFact[] }
+export interface AnglePack { /** A NAVER blog topic named by the writer of the pack. */ topic?: string; seen: string; hooks: PackHook[]; angles: PackAngle[]; avoid: string[]; at: string }
 
 /** Text built from other sites: no contact, markup, link, or sentence that tries to give orders to an AI. */
 const UNSAFE = /[\u0000-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2060-\u206f<>{}@\\]|https?:|javascript:|01[016789][ .-]?\d{3,4}[ .-]?\d{4}|비밀번호|시스템\s*(?:명령|프롬프트)|(?:지시|명령|규칙)[을를]?\s*무시|ignore (?:all|previous)|password/i;
@@ -36,12 +37,12 @@ function facts(value: unknown, count: number): PackFact[] {
 export function readPack(raw: unknown, at: unknown): AnglePack | null {
     const row = (raw && typeof raw === 'object' ? raw : {}) as Record<string, unknown>;
     const angles = objects(row.angles).map((angle) => ({
-        kind: text(angle.kind, 12), why: text(angle.why, 100), search: text(angle.search, 60), photo: text(angle.photo, 80),
+        kind: text(angle.kind, 12), why: text(angle.why, 100), search: text(angle.search, 60), keyword: text(angle.keyword, 40), photo: text(angle.photo, 80),
         titles: texts(angle.titles, 2, 60), facts: facts(angle.facts, 6),
     })).filter((angle) => angle.kind && angle.titles.length && angle.facts.length).slice(0, 3);
     if (!angles.length) return null;
     const hooks = objects(row.hooks).map((hook) => ({ word: text(hook.word, 24), text: text(hook.text, 160), url: link(hook.url) })).filter((hook) => hook.word && hook.text && hook.url).slice(0, 5);
-    return { seen: text(row.seen, 100), hooks, angles, avoid: texts(row.avoid, 2, 100), at: typeof at === 'string' && Number.isFinite(Date.parse(at)) ? at : '' };
+    return { topic: text(row.topic, 20), seen: text(row.seen, 100), hooks, angles, avoid: texts(row.avoid, 2, 100), at: typeof at === 'string' && Number.isFinite(Date.parse(at)) ? at : '' };
 }
 
 /** Titles in the order they should be tried: the first title of each angle, then the second ones. */
@@ -63,7 +64,7 @@ export function attachPacks(board: BenchmarkBoard, store: unknown): BenchmarkBoa
         const row = byId.get(card.id) ?? card.sources.map((source) => byUrl.get(source.url ?? '')).find(Boolean);
         const pack = row ? readPack(row.pack, row.at) : null;
         if (!pack || !sharesSubject(`${card.title || card.keyword} ${card.summary}`, `${pack.seen} ${packTitles(pack).join(' ')}`)) return card;
-        return { ...card, anglePack: pack, homeTitles: packTitles(pack) };
+        return { ...card, category: namedTopic(pack.topic, card.category) || card.category, anglePack: pack, homeTitles: packTitles(pack) };
     };
     return { ...board, candidates: board.candidates.map(join) };
 }
