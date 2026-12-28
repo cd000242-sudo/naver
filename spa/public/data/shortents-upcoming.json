@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T07:03:07.855Z",
+ "builtAt": "2026-12-28T07:13:11.760Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "공공기관 이전 논란",
    "sources": [
     "nate"
    ],
-   "articles90": 20,
+   "articles90": 21,
    "recent20": 6,
-   "press": 19,
-   "firstArticleAt": "2026-12-28T05:38:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-28T05:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李, 한은 노조에 연일 반박…‘세종 이전’ 추진 방식 놓고 與에서도 이...",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-28T07:06:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261228500841"
+    },
+    {
+     "title": "정부 “보복성 한은 이전 사실 아냐”…노조 “이전 타당성부터 검증하...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T07:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575646?sid=101"
+    },
     {
      "title": "김성주 국민연금 이사장, 금융기관 지방이전 논란에 소신… \"서울 집중...",
      "press": "biztribune.co.kr",
      "publishedAt": "2026-12-28T06:58:00.000Z",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365175"
+    }
+   ]
+  },
+  {
+   "keyword": "검찰총장 후보추천위 회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 36,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-28T06:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 정부 첫 검찰총장 후보군 압축…추천위, 회의 시작",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T07:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413654?sid=102"
     },
     {
-     "title": "李 \"한은도 국민 세금으로 운영\" 발언 논란에…靑 \"포괄적 표현\" 해명",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-28T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048200?sid=100"
+     "title": "첫 검찰총장 후보군 압축…후보추천위 회의 시작",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-28T07:06:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548526"
     },
     {
-     "title": "[미디어 이슈] ‘한국은행 세금 운영’ 李 발언 논란… 청와대 해명에도...",
-     "press": "mediawatch.kr",
-     "publishedAt": "2026-12-28T06:56:00.000Z",
-     "link": "https://www.mediawatch.kr/news/article.html?no=262271"
+     "title": "李정부 첫 공소청 초대 수장 인선 본격화…검찰총장 후보추천위 심사 돌...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-28T07:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261228154514359"
     }
    ]
   },
@@ -47,24 +79,24 @@
    "sources": [
     "nate"
    ],
-   "articles90": 31,
+   "articles90": 30,
    "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T05:34:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-28T05:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "4박 5일 행진 종착점 국회로 온 장동혁 \"대한민국 덮을 거대한 들불 만...",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-28T06:56:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333440"
-    },
     {
      "title": "4박5일 도보투쟁 마친 장동혁 \"작은 불씨가 큰 불로…거대한 들불 만들...",
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-28T06:56:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451518"
+    },
+    {
+     "title": "4박 5일 행진 종착점 국회로 온 장동혁 \"대한민국 덮을 거대한 들불 만...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-28T06:56:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333440"
     },
     {
      "title": "발언하는 장동혁 국민의힘 대표",
@@ -75,66 +107,34 @@
    ]
   },
   {
-   "keyword": "검찰총장 후보추천위 회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 34,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T05:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 정부 첫 검찰총장 후보 추천위 시작",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-28T07:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001544850?sid=102"
-    },
-    {
-     "title": "이재명 정부 첫 검찰총장 후보군 압축",
-     "press": "kado.net",
-     "publishedAt": "2026-12-28T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219394?sid=102"
-    },
-    {
-     "title": "李정부 첫 검찰총장 후보군 가린다…추천위 회의 시작",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-28T06:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006431735?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "공정위 쿠팡 현장조사",
    "sources": [
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T05:37:00.000Z",
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-28T05:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공정위, 쿠팡 현장조사… 내년 ‘총수 재지정’ 관련",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-28T06:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214404?sid=101"
+     "title": "공정위, 쿠팡 현장조사…총수 지정 예외요건 따진다",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T07:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224560?sid=101"
+    },
+    {
+     "title": "공정위, 쿠팡 본사 현장조사 실시…동일인 지정 관련 자료 확보",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-12-28T07:06:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=210171"
     },
     {
      "title": "내년 쿠팡 총수를 누구로…공정위 현장조사",
      "press": "smedaily.co.kr",
      "publishedAt": "2026-12-28T06:50:00.000Z",
      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368138"
-    },
-    {
-     "title": "법원도 제동 건 '김범석 총수 지정'…쿠팡이 법인 동일인을 다시 요구한...",
-     "press": "techm.kr",
-     "publishedAt": "2026-12-28T06:46:00.000Z",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158724"
     }
    ]
   },
@@ -144,29 +144,61 @@
     "nate"
    ],
    "articles90": 13,
-   "recent20": 3,
+   "recent20": 2,
    "press": 12,
-   "firstArticleAt": "2026-12-28T05:36:00.000Z",
+   "firstArticleAt": "2026-12-28T05:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "가습제 살균제 사망자 위자료 4억 원…가족 정신적 고통도 배상",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T07:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413656?sid=102"
+    },
+    {
+     "title": "가습기살균제 피해 배상기준 공개…사망자 위자료 4억원으로 상향",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-28T07:06:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247260"
+    },
     {
      "title": "가습기살균제 사망자 위자료 4억원…'가족 정신적 고통도 배상'",
      "press": "gokorea.kr",
      "publishedAt": "2026-12-28T06:52:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=890767"
+    }
+   ]
+  },
+  {
+   "keyword": "시장",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 10,
+   "press": 10,
+   "firstArticleAt": "2026-12-28T07:08:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "함께 기술 개발하고, 시장 개척하고 … 사우디 기업들이 원하는 건 파트...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T07:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783635?sid=105"
     },
     {
-     "title": "가습기살균제 사망자 위자료 4억…피해단체 “날강도 셈법“ 반발",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575643?sid=102"
+     "title": "대구시, 전통시장·골목상권 소비 활성화에 100억 원 투입…지원 규모 ...",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-28T07:12:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100724"
     },
     {
-     "title": "가습기살균제 사망자 위자료 기준 4억원…배상 신청기한 연장",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T06:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171339?sid=101"
+     "title": "\"새해 자본시장 이렇게 바뀐다\"...전자주총 의무화·상장폐지 기준 강화",
+     "press": "betanews.net",
+     "publishedAt": "2026-12-28T07:12:00.000Z",
+     "link": "https://www.betanews.net/article/view/beta202612280117"
     }
    ]
   },
@@ -176,29 +208,29 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 1,
+   "recent20": 2,
    "press": 10,
-   "firstArticleAt": "2026-12-28T05:35:00.000Z",
+   "firstArticleAt": "2026-12-28T05:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'200만 회원' 노후자금 걸린 지방이전…공제회 국회 앞 집회, 與서도 신...",
+     "title": "정부 “보복성 한은 이전 사실 아냐”…노조 “이전 타당성부터 검증하...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T07:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575646?sid=101"
+    },
+    {
+     "title": "한은, 지방이전 TF 가동...예보 등 6개 노조 \"철회까지 투쟁\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T06:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002452931?sid=101"
+    },
+    {
+     "title": "200만 회원 자산 걸린 공제회 지방이전…與서도 신중론",
      "press": "hankyung.com",
      "publishedAt": "2026-12-28T06:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005370430?sid=101"
-    },
-    {
-     "title": "한은·예보 등 6개 기관 노조, 31일 지방 이전 반대 공동집회(종합2보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T06:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016523780?sid=101"
-    },
-    {
-     "title": "\"졸속 이전\" vs \"근거 없는 의혹\"…공공기관 2차 이전 갈등 '폭발'",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-28T06:36:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=593423"
     }
    ]
   },
@@ -207,10 +239,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T05:34:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T05:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,22 +299,55 @@
    ]
   },
   {
+   "keyword": "기술",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T07:10:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "함께 기술 개발하고, 시장 개척하고 … 사우디 기업들이 원하는 건 파트...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T07:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783635?sid=105"
+    },
+    {
+     "title": "청송군 농업인 249명, 새해 농사 앞두고 영농기술 익혀",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-28T07:10:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095771"
+    },
+    {
+     "title": "인하대 최지원 학생, 로봇 위치 추정 AI 기술로 퀄컴 펠로우십 선정",
+     "press": "smarttimes.co.kr",
+     "publishedAt": "2026-12-28T07:10:00.000Z",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51781"
+    }
+   ]
+  },
+  {
    "keyword": "IFRS17 도입 점검회의",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 0,
+   "articles90": 17,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-28T05:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이억원 금융위원장 \"보험사 장기적 건전성 확보…IFRS17 도입 근본 목적...",
+     "title": "이억원 \"IFRS17 도입 취지 퇴색…보험사 단기 이익 경쟁 우려\"",
      "press": "newsway.co.kr",
-     "publishedAt": "2026-12-28T06:30:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122814500074588"
+     "publishedAt": "2026-12-28T07:08:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026122812271189984"
     },
     {
      "title": "'IFRS17 도입 점검회의'에 모인 금융위·보험업계[한 컷]",
@@ -291,10 +356,10 @@
      "link": "https://www.newsway.co.kr/news/view?ud=2026122814540791357"
     },
     {
-     "title": "이억원 금융위원장, IFRS17 도입 점검회의",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T06:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368280?sid=101"
+     "title": "이억원 금융위원장 \"보험사 장기적 건전성 확보…IFRS17 도입 근본 목적...",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-28T06:30:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026122814500074588"
     }
    ]
   },
@@ -331,35 +396,34 @@
    ]
   },
   {
-   "keyword": "기술",
+   "keyword": "조국혁신당",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 4,
-   "recent20": 4,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-28T07:00:00.000Z",
+   "firstArticleAt": "2026-12-28T06:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[ET시론] 빠른 기술 발전 속도가 이끄는 패러다임 변화와 우리의 마인드",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-28T07:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003501481?sid=110"
+     "title": "조국혁신당 경남도당 \"BNK금융지주 경남·부산은행 합병 반대\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T06:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016523846?sid=101"
     },
     {
-     "title": "퀀텀테크엔시큐, 씨앤케어 홈캠 '프라이버시 모드' 기술 특허 취득…보...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-28T07:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005370438?sid=101"
+     "title": "조국혁신당, 연말연시 호남민심대장정…전남광주 민생행보 박차",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-28T06:56:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=933318"
     },
     {
-     "title": "현대트랜시스, 기아와 손잡고 인도 안드라프라데시에 '인재 요람' 기술...",
-     "press": "theguru.co.kr",
-     "publishedAt": "2026-12-28T07:00:00.000Z",
-     "link": "https://www.theguru.co.kr/news/article.html?no=111584"
+     "title": "조국혁신당·진보당 경남도당, 경남은행 합병 철회 촉구",
+     "press": "knnews.co.kr",
+     "publishedAt": "2026-12-28T06:44:00.000Z",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558483"
     }
    ]
   },
@@ -398,9 +462,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 511,
-  "matched": 212,
-  "avgLeadMin": 1737,
+  "flagged": 505,
+  "matched": 211,
+  "avgLeadMin": 1699,
   "recent": [
    {
     "keyword": "서울행정법원 탄핵 반대",
