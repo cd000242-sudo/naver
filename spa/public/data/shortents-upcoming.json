@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T10:44:31.701Z",
+ "builtAt": "2026-12-28T10:54:35.918Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "헌재 탄핵심판 진행",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 69,
-   "recent20": 3,
-   "press": 48,
-   "firstArticleAt": "2026-12-28T09:15:00.000Z",
+   "articles90": 55,
+   "recent20": 5,
+   "press": 44,
+   "firstArticleAt": "2026-12-28T09:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 김상환·오영준 회피 없이 曺 탄핵심판 진행",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T10:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783846?sid=102"
+     "title": "헌재 \"재판관 회피 없이 탄핵심판 진행\"…기피신청 땐 심리 중단",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-28T10:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000565879?sid=102"
     },
     {
-     "title": "조희대 측 회피 요구에도 헌재 \"현 구성 유지\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-28T10:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461377"
+     "title": "현재, 조희대 탄핵심판 '재판관 회피' 없이 현 구성대로 진행한다",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-28T10:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001087619?sid=102"
     },
     {
-     "title": "[조희대 탄핵] 헌법재판소, 김상환·오영준 회피 없이 曺탄핵심판 진행...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-28T10:25:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751822"
+     "title": "초유의 대법원장 탄핵심판 “직접 보겠다”…방청 신청 196명 몰려 [세상...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-28T10:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742507?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 쿠바 공습",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 94,
+   "recent20": 18,
+   "press": 42,
+   "firstArticleAt": "2026-12-28T09:30:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "러시아·이란 “美 쿠바 공습, 국제법 위반 침략 행위”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-28T10:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004017949?sid=104"
+    },
+    {
+     "title": "쿠바 정부, 美 공습 규탄…\"정당화할 수 없는 침략 행위\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T10:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368810?sid=104"
+    },
+    {
+     "title": "[美 쿠바 공격] 트럼프 '의회 패스'했나…민주 '격분'·공화 '당혹'",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T10:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524260?sid=104"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 31,
+   "articles90": 19,
    "recent20": 2,
-   "press": 30,
-   "firstArticleAt": "2026-12-28T09:16:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-28T09:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,10 +111,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 20,
-   "firstArticleAt": "2026-12-28T09:15:00.000Z",
+   "articles90": 19,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-28T09:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,10 +143,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-12-28T09:16:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T09:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,13 +175,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-28T09:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "광주 군 공항 이전 주변지역 '무안군' 결정…군 공항 이전 속도(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T10:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368804?sid=102"
+    },
     {
      "title": "광주 軍공항 ‘이전 주변지역’에 무안군",
      "press": "jndn.com",
@@ -161,44 +199,6 @@
      "press": "jndn.com",
      "publishedAt": "2026-12-28T10:24:00.000Z",
      "link": "http://www.jndn.com/article.php?aid=1798453277445739001"
-    },
-    {
-     "title": "[제주항공 참사 2주기]'올스톱' 무안공항…내년 하늘길 열리나",
-     "press": "namdonews.com",
-     "publishedAt": "2026-12-28T10:22:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=933374"
-    }
-   ]
-  },
-  {
-   "keyword": "국민의힘 필리버스터",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T09:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공공기관 청년 의무고용제 사라지나…국힘, 필리버스터 강행",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-28T09:32:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=761001"
-    },
-    {
-     "title": "국민의힘 \"파병동의안 제외 본회의 상정 법안 전체 필리버스터\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-28T09:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001544891?sid=100"
-    },
-    {
-     "title": "국힘, 8개 일몰법안 “필리버스터 진행”…파병 연장안 처리 방침",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-28T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838902?sid=100"
     }
    ]
   },
@@ -207,10 +207,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T09:23:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-28T09:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -256,13 +256,45 @@
      "title": "경북대, 12년 만의 학생총회 '운동장 둘러싼 학생들'",
      "press": "news1.kr",
      "publishedAt": "2026-12-28T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368756?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009368755?sid=102"
     },
     {
-     "title": "경북대 학생총회, 입장과 동시에 '운동장 둘러싼 학생들'",
+     "title": "경북대 학생총회, 순식간에 운동장 둘러싼 학생들",
      "press": "news1.kr",
      "publishedAt": "2026-12-28T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368757?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009368752?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "국민의힘 필리버스터",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T09:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공공기관 청년 의무고용제 사라지나…국힘, 필리버스터 강행",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-28T09:32:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=761001"
+    },
+    {
+     "title": "국민의힘 \"파병동의안 제외 본회의 상정 법안 전체 필리버스터\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-28T09:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001544891?sid=100"
+    },
+    {
+     "title": "국힘, 8개 일몰법안 “필리버스터 진행”…파병 연장안 처리 방침",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-28T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838902?sid=100"
     }
    ]
   },
@@ -301,7 +333,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 502,
+  "flagged": 503,
   "matched": 202,
   "avgLeadMin": 1780,
   "recent": [
