@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T10:24:25.110Z",
+ "builtAt": "2026-12-28T10:34:28.429Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 19,
  "candidates": [
   {
    "keyword": "헌재 탄핵심판 진행",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 73,
-   "recent20": 19,
-   "press": 49,
+   "articles90": 75,
+   "recent20": 12,
+   "press": 51,
    "firstArticleAt": "2026-12-28T09:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재 “재판관 회피 없이 탄핵심판 진행”…조희대 측 ‘기피’할까",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T10:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575692?sid=102"
+     "title": "조희대 측 회피 요구에도 헌재 \"현 구성 유지\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-28T10:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461377"
+    },
+    {
+     "title": "[조희대 탄핵] 헌법재판소, 김상환·오영준 회피 없이 曺탄핵심판 진행...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-28T10:25:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751822"
     },
     {
      "title": "헌재 \"재판관 회피 없어…현 구성대로 심판 진행\"",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-28T10:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000940563?sid=102"
-    },
-    {
-     "title": "헌재 \"조희대 탄핵심판, 김상환·오영준 회피 없이 진행\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368769?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 쿠바 정밀 타격 성공",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 52,
-   "recent20": 9,
-   "press": 36,
-   "firstArticleAt": "2026-12-28T08:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "쿠바 정부, 美 군사 공격 규탄…“국제법 위반·주권 존중하라”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-28T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006431879?sid=104"
-    },
-    {
-     "title": "기어이 ‘세 번째 방아쇠’ 당긴 트럼프…베네수·이란 이어 쿠바 때렸...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575691?sid=104"
-    },
-    {
-     "title": "[영상] 美, 새벽 쿠바 군시설 정밀타격…\"F-35 투입, 폭탄 32발 투하\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524220?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "경주시 공무원 구금 사태",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-28T09:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "캄보디아 계절근로자 데리러 간 경주시 공무원, 현지서 구금·재판 중",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-28T10:21:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261228001127"
-    },
-    {
-     "title": "캄보디아에 구금된 경주시 공무원, 23일 기소…경주시, 사고대책본부 구...",
-     "press": "kpinews.kr",
-     "publishedAt": "2026-12-28T10:05:00.000Z",
-     "link": "https://www.kpinews.kr/newsView/1065607313673336"
-    },
-    {
-     "title": "캄보디아에 보름 넘게 구금된 경주 공무원…경주시, 대책 본부 가동",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-28T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000660202?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁",
-   "sources": [
-    "google"
-   ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-28T08:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁 도보투쟁 마무리…194km ‘4박5일’",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-28T10:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000372148?sid=115"
-    },
-    {
-     "title": "김무성 “국힘 대안정당 아냐” 일침… 장동혁은 ‘마이웨이’",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-28T10:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001893887?sid=100"
-    },
-    {
-     "title": "장동혁, 4박 5일 194km 도보 투쟁 마무리…\"걸음 보태주신 시민들 덕분에...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-28T09:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984550?sid=100"
     }
    ]
   },
@@ -171,66 +76,34 @@
    ]
   },
   {
-   "keyword": "정가네 류승룡 박해준은 가족 같은 영화",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T08:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[현장] 30년간 등 돌린 형제를 이어준 송아지 한 마리…류승룡·박해준...",
-     "press": "withinnews.co.kr",
-     "publishedAt": "2026-12-28T10:16:00.000Z",
-     "link": "https://www.withinnews.co.kr/news/view.html?section=169&category=173&item=&no=41414"
-    },
-    {
-     "title": "'정가네' 류승룡·박해준, 30년 등 돌린 형제가 송아지 '장수' 지키러 뭉...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-28T10:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855822"
-    },
-    {
-     "title": "류승룡·박해준 '정가네' 비장의 무기는 천사 송아지 장수(종합)",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-28T09:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000527714"
-    }
-   ]
-  },
-  {
    "keyword": "광주 군 공항 이전",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
+   "articles90": 12,
+   "recent20": 3,
    "press": 8,
-   "firstArticleAt": "2026-12-28T09:00:00.000Z",
+   "firstArticleAt": "2026-12-28T09:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "광주 軍공항 ‘이전 주변지역’에 무안군",
+     "press": "jndn.com",
+     "publishedAt": "2026-12-28T10:26:00.000Z",
+     "link": "http://www.jndn.com/article.php?aid=1798453368445753001"
+    },
+    {
+     "title": "“광주 군공항 이전 무안 주민투표 2~3월 예상”",
+     "press": "jndn.com",
+     "publishedAt": "2026-12-28T10:24:00.000Z",
+     "link": "http://www.jndn.com/article.php?aid=1798453277445739001"
+    },
     {
      "title": "[제주항공 참사 2주기]'올스톱' 무안공항…내년 하늘길 열리나",
      "press": "namdonews.com",
      "publishedAt": "2026-12-28T10:22:00.000Z",
      "link": "https://www.namdonews.com/news/articleView.html?idxno=933374"
-    },
-    {
-     "title": "민형배 “군 공항 이전 주민투표 내년 2~3월 전망”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-28T10:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321480?sid=100"
-    },
-    {
-     "title": "민형배 전남광주특별시장 “통합 성과, 시민 삶의 변화로 만들겠다”",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-28T10:00:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1186963"
     }
    ]
   },
@@ -239,10 +112,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T09:01:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-28T09:06:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -267,46 +140,14 @@
    ]
   },
   {
-   "keyword": "성남시의회 예산안 부결",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T08:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "성남시 내년 예산안 재의요구안 시의회 부결…'준예산' 위기",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368742?sid=102"
-    },
-    {
-     "title": "성남시의회, 내년 예산 재의요구안 부결…4년 만에 준예산 위기(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524212?sid=100"
-    },
-    {
-     "title": "[성남시 정책 브리핑] 성남시, 2027년 예산안 재편성해 시의회 제출…“...",
-     "press": "nspna.com",
-     "publishedAt": "2026-12-28T09:30:00.000Z",
-     "link": "https://www.nspna.com/news/?mode=view&newsid=842592"
-    }
-   ]
-  },
-  {
    "keyword": "아티스트컴퍼니 최종 승소",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T09:02:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-28T09:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -331,66 +172,34 @@
    ]
   },
   {
-   "keyword": "임웅순 스틸 접견 JFS 이행",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T09:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임웅순, 취임 후 스틸 美대사 첫 접견…JFS 신속 이행 논의",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-28T09:18:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612280173?mtm_campaign=naver"
-    },
-    {
-     "title": "임웅순 외교, 스틸 미 대사 만나 “한미 정상합의 신속 이행 논의”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-28T09:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838899?sid=100"
-    },
-    {
-     "title": "루비오 통화 발표엔 없던 ‘JFS’…스틸 대사, 임웅순 접견 후 “이행 기...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-28T09:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742473?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "권력 분립",
+   "keyword": "방탄소년단",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 2,
    "press": 2,
-   "firstArticleAt": "2026-12-28T08:56:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-28T10:13:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "경북대 학생총회 입장 대기 줄 운동장 한 바퀴…곳곳서 \"삼권분립 수호...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T10:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368745?sid=102"
+     "title": "방탄소년단 뷔, 고교 시절 1년간 짝사랑 고백..\"그 친구 결혼했어\"",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-28T10:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498501"
     },
     {
-     "title": "'삼권분립'부터 '학내 이견 존중'까지…전남광주 학생총회 자유발언",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T09:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368654?sid=102"
+     "title": "방탄소년단, 악플러 벌금형→월드투어 스토킹도 대응",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-28T10:16:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312008"
     },
     {
-     "title": "시험지엔 '정답', 국회선 '오답' 된 삼권분립 … 중·고교생들 \"교과서가...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-28T08:56:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850177.html"
+     "title": "방탄소년단, 해외 투어 중 스토킹 피해..빅히트 \"합의·선처 없다\" [공식...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-28T10:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498498"
     }
    ]
   }
@@ -398,9 +207,33 @@
  "hitRate": {
   "days": 7,
   "flagged": 500,
-  "matched": 198,
-  "avgLeadMin": 1815,
+  "matched": 202,
+  "avgLeadMin": 1780,
   "recent": [
+   {
+    "keyword": "정백연 화보 촬영차 입국",
+    "hitKeyword": "조춘청랑 정백연 내한",
+    "hitAt": "2026-12-28T19:30:00+09:00",
+    "leadMin": 106
+   },
+   {
+    "keyword": "트럼프 쿠바 정밀 타격 성공",
+    "hitKeyword": "트럼프 쿠바 반격 경고",
+    "hitAt": "2026-12-28T19:30:00+09:00",
+    "leadMin": 46
+   },
+   {
+    "keyword": "경주시 공무원 캄보디아 구금",
+    "hitKeyword": "경주시 공무원 구금",
+    "hitAt": "2026-12-28T19:30:00+09:00",
+    "leadMin": 26
+   },
+   {
+    "keyword": "경주시 공무원 구금 사태",
+    "hitKeyword": "경주시 공무원 구금",
+    "hitAt": "2026-12-28T19:30:00+09:00",
+    "leadMin": 6
+   },
    {
     "keyword": "검찰총장 후보추천위 회의",
     "hitKeyword": "검찰총장 후보 추천",
@@ -436,30 +269,6 @@
     "hitKeyword": "이수현 인스타 삭제 예고",
     "hitAt": "2026-12-28T18:30:00+09:00",
     "leadMin": 36
-   },
-   {
-    "keyword": "여운국 검찰총장 후보 압축",
-    "hitKeyword": "공소청 총장 후보 압축",
-    "hitAt": "2026-12-28T18:30:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "조희대 탄핵심판",
-    "hitKeyword": "조희대 탄핵 규탄 총회",
-    "hitAt": "2026-12-28T18:30:00+09:00",
-    "leadMin": 16
-   },
-   {
-    "keyword": "사쿠라 투표 1위",
-    "hitKeyword": "이정현 올스타 투표 1위",
-    "hitAt": "2026-12-28T18:00:00+09:00",
-    "leadMin": 8856
-   },
-   {
-    "keyword": "철도",
-    "hitKeyword": "인천계양 홍대 철도 추진",
-    "hitAt": "2026-12-28T18:00:00+09:00",
-    "leadMin": 8774
    }
   ]
  }
