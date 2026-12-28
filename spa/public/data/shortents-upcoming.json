@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T16:26:49.717Z",
+ "builtAt": "2026-12-28T16:36:53.331Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,11 +16,11 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 14,
+   "articles90": 9,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-28T15:00:00.000Z",
-   "exclusive": true,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T15:08:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -49,10 +49,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T15:01:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T15:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,17 +77,24 @@
    ]
   },
   {
-   "keyword": "경북대 총회 거수 표결",
+   "keyword": "경북대 총회, 거수 표결",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 6,
    "recent20": 2,
-   "press": 4,
+   "press": 6,
    "firstArticleAt": "2026-12-28T15:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경북대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결…찬성 99.4%",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T16:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014411030?sid=102"
+    },
     {
      "title": "경북대·영남대 등 TK대학 4곳 학생총회, 탄핵 규탄 결의안 가결(종합)",
      "press": "yna.co.kr",
@@ -99,115 +106,13 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-28T16:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009368998?sid=102"
-    },
-    {
-     "title": "끓어넘치는 대학가 분노...경북대, 정족수 3배 달해 인터넷접속 먹통",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-28T15:48:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135472"
-    }
-   ]
-  },
-  {
-   "keyword": "독일 레버쿠젠 아파트 붕괴",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T15:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "독일 레버쿠젠서 4층 아파트 붕괴…5명 사상·10여 명 매몰",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-28T15:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413760?sid=104"
-    },
-    {
-     "title": "독일서 4층 아파트 붕괴...5명 사상·10여 명 매몰",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T15:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453150?sid=104"
-    },
-    {
-     "title": "독일 레버쿠젠서 4층 아파트 붕괴… 1명 사망·10여 명 매몰 추정",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-28T15:06:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74886"
-    }
-   ]
-  },
-  {
-   "keyword": "금감원 4대 금융지주 은행장 점검",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T15:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘낙하산’ 농협만 빼고… 빅4 은행장 선임 과정 조사",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-28T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004017994?sid=101"
-    },
-    {
-     "title": "금감원, 4대 금융지주 은행장 인선 들여다본다",
-     "press": "donga.com",
-     "publishedAt": "2026-12-28T15:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773005?sid=101"
-    },
-    {
-     "title": "‘금감원 출신’ NH농협 빼고…4대 금융 은행장 선임 공정성 점검",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575747?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "소비",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T15:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중고 쇼핑이 일상으로… 글로벌 소비자 47% “매달 구매”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-28T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001893949?sid=101"
-    },
-    {
-     "title": "소비심리 7개월만에 반등…내수 한파 여전",
-     "press": "kado.net",
-     "publishedAt": "2026-12-28T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219516?sid=101"
-    },
-    {
-     "title": "강원 소비심리 7개월 만에 반등⋯살림살이는 여전히 팍팍",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-28T15:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001241089?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 502,
+  "flagged": 503,
   "matched": 224,
   "avgLeadMin": 1771,
   "recent": [
