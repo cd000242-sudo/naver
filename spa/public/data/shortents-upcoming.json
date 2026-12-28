@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T19:38:01.746Z",
+ "builtAt": "2026-12-28T19:48:05.281Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "김민석 징계 기각",
@@ -30,16 +30,48 @@
      "link": "https://n.news.naver.com/mnews/article/020/0003773021?sid=100"
     },
     {
-     "title": "김민석 징계청원 기각에 정청래 \"공정한가\"… 탄핵 역풍 속 계파 갈등 불...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-28T19:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974148?sid=100"
-    },
-    {
      "title": "탄핵 철회도 안 하고, 퇴진도 안 하겠다는 김민석... 강공에 與 내부서...",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-28T19:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000974150?sid=100"
+    },
+    {
+     "title": "김민석 징계청원 기각에 정청래 \"공정한가\"… 탄핵 역풍 속 계파 갈등 불...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-28T19:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974148?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "푸틴 핀란드 미사일",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T19:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "푸틴, 러 미사일 핀란드 침범 '책임' 인정…\"기술적 오작동\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T19:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009369016?sid=104"
+    },
+    {
+     "title": "푸틴 \"핀란드 격추 미사일 우리 것\"…스투브 대통령에 직접 전화해 유감...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-28T19:24:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855886"
+    },
+    {
+     "title": "푸틴, 미사일 핀란드 영공 침범 인정…\"기술적 오작동\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T19:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014411045?sid=104"
     }
    ]
   }
