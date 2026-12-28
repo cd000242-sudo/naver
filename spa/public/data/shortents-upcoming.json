@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T05:02:26.987Z",
+ "builtAt": "2026-12-28T05:12:30.312Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,273 +8,155 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 6,
  "candidates": [
   {
    "keyword": "이재명 대통령 임명장",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 5,
-   "press": 21,
+   "articles90": 31,
+   "recent20": 10,
+   "press": 27,
    "firstArticleAt": "2026-12-28T03:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 한준호·강금실 등 신임 장관급 인사에 임명장 수여",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-28T04:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006431646?sid=100"
+     "title": "李대통령, 한준호·강금실 등 9명에 임명장 수여",
+     "press": "kmaeil.com",
+     "publishedAt": "2026-12-28T05:10:00.000Z",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663562"
     },
     {
-     "title": "[포토타임] 이 대통령, 청와대서 한준호 행안부 장관 등 9명에 임명장 수...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T04:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575616?sid=100"
+     "title": "이 대통령, 한준호 행안부 장관 등에 임명장 수여…임명 14일 만",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-28T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000145191?sid=100"
     },
     {
-     "title": "李대통령, 한준호·강금실 등에 임명장 수여…일정 사전 공개 안 해",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-28T04:50:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035845"
+     "title": "李 대통령, 인사 논란 속 한준호 장관에게 임명장 수여",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-28T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697141?sid=100"
     }
    ]
   },
   {
-   "keyword": "공유, 소아암 1억 기부",
+   "keyword": "한은 노조 지방 이전 반대",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 19,
    "recent20": 4,
    "press": 16,
-   "firstArticleAt": "2026-12-28T03:37:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'천천히 강렬하게' 배우 공유, 소아암 치료비 1억원 기부",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T04:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940442?sid=102"
-    },
-    {
-     "title": "공유, 소아암 어린이들 위해 또 1억 기부…마음까지 따뜻한 남자 [공식...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-28T04:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332654"
-    },
-    {
-     "title": "공유, 소아암 어린이 위해 1억 원 기부… 8년 만에 다시 전한 따뜻한 마...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-28T04:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000973978"
-    }
-   ]
-  },
-  {
-   "keyword": "지방 이전 반대 노조 집회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 28,
-   "recent20": 12,
-   "press": 14,
-   "firstArticleAt": "2026-12-28T03:33:00.000Z",
+   "firstArticleAt": "2026-12-28T03:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한은 노조 \"세종 이전 강행 중단…막대한 비용·위험부터 국민에 알려야...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625374?sid=101"
+    },
+    {
+     "title": "한은·예보 등 6개 노조 공동전선…31일 지방 이전 규탄 집회",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-28T05:02:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103956"
+    },
     {
      "title": "금융기관 6곳 노조, 31일 지방 이전 반대 결의대회…주최 측 5000명 추산",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-28T05:00:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794351"
-    },
-    {
-     "title": "한은 노조, '지방이전 추진 과정 규명' 요구⋯오늘부터 국회 찾는다",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-28T05:00:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2665831"
-    },
-    {
-     "title": "한은·예보·코트라·서울보증·KIC·교원공제회 노조, 지방이전 반대 3...",
-     "press": "hbnpress.com",
-     "publishedAt": "2026-12-28T04:52:00.000Z",
-     "link": "https://hbnpress.com/news/view/1065588071537039"
     }
    ]
   },
   {
-   "keyword": "실조찬 수지 노력",
+   "keyword": "리트 만점자 AI 수사",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T03:35:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-28T03:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'실조찬' 이진욱 \"난 T 성향, 영화 속 지훈과 달라\" [K인터뷰②]",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-28T04:30:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62659"
+     "title": "리트 만점자 의혹…경찰, 해외 AI 업체에 기록 요청",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-28T04:58:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252385"
     },
     {
-     "title": "‘실조찬’ 이진욱 “이별도 경험해 본 나이…지금 이 작품 만나 다행”...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-28T04:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001157059"
+     "title": "경찰, 리트만점자 의혹 관련 구글 등 AI 업체들에 공조 요청",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-28T04:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001544813?sid=102"
     },
     {
-     "title": "수지 \"'실조찬'에서 파란 목도리 한 이유는…\" [인터뷰]",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-28T04:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/015/0005370349"
+     "title": "경찰, ‘리트 만점자 의혹’ AI업체에 자료 요청… ‘세무냥이’ 수법 ...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-28T04:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697133?sid=102"
     }
    ]
   },
   {
-   "keyword": "중국 SK하이닉스 협력",
+   "keyword": "과학영재학교 지정",
    "sources": [
     "signal.bz"
    ],
    "articles90": 5,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-28T04:00:00.000Z",
+   "firstArticleAt": "2026-12-28T04:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "中, SK하이닉스 HBM4E 기술력 주목…美 반도체 규제 속 한국에 협력 손짓",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-28T04:58:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573786"
+     "title": "경남·경산·전북·충남과학고, 과기원 부설 과학영재학교 지정",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-28T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171279?sid=105"
     },
     {
-     "title": "SK하이닉스 HBM4E 세계 최초 양산…중국 관영매체도 한국 반도체 기술 주...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-28T04:56:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099638"
+     "title": "경남·경산·전북·충남과학고, 과학영재학교로 전환",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016523358?sid=102"
     },
     {
-     "title": "中관영지, SK하이닉스 차세대 메모리 양산에 한중 협력 요구",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940423?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이해욱 회장 사과 촉구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T03:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'갑질 논란' 회장에 경고 \"31일까지 사과 없으면 셧다운\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-28T04:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540892?sid=102"
-    },
-    {
-     "title": "건설노동자들, DL 본사 앞 집회…\"이해욱, 직원에 직접 사과해라\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014409700?sid=102"
-    },
-    {
-     "title": "[AT 포토] 건설노조 DL 본사앞 시위…\"이해욱 회장, 직접 사과하라\"",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-28T03:56:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261228500211"
-    }
-   ]
-  },
-  {
-   "keyword": "오세훈 시장 간담회 발언",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T03:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"참 나쁜 대통령\"… 오세훈, 李 '서울 인허가 급감' 발언 작심 비판",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-28T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005460823?sid=101"
-    },
-    {
-     "title": "[현장] 오세훈 서울시장 \"재초환은 분명한 이중과세\"…서울시·전재연,...",
-     "press": "news.ifm.kr",
-     "publishedAt": "2026-12-28T03:48:00.000Z",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=488496"
-    },
-    {
-     "title": "오세훈 \"재초환 손봐야…부동산 문제 서울시 핑계대는 정부 한심\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-28T03:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413606?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "과천선",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T04:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "의왕시 2026년 10대 뉴스 1위 '위례~과천선 의왕 연장'",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-28T04:38:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088774"
-    },
-    {
-     "title": "의왕시 올해 10대 뉴스 발표...1위 위례~과천선 연장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-28T04:36:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261228000666"
-    },
-    {
-     "title": "의왕시, 올해 10대 뉴스 1위에 ‘위례~과천선 의왕 연장 국가철도망 구...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-28T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000138425?sid=102"
+     "title": "충남과학고, KAIST 부설 과학영재학교 된다…2029년 개교",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-28T04:48:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107724"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 538,
-  "matched": 229,
-  "avgLeadMin": 1515,
+  "flagged": 534,
+  "matched": 230,
+  "avgLeadMin": 1504,
   "recent": [
+   {
+    "keyword": "강남 이태원 마약사범 검거",
+    "hitKeyword": "강남 이태원 마약 검거",
+    "hitAt": "2026-12-28T14:00:00+09:00",
+    "leadMin": 78
+   },
+   {
+    "keyword": "마약 71명 검거",
+    "hitKeyword": "강남 이태원 마약 검거",
+    "hitAt": "2026-12-28T14:00:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "트럼프 아이젠코트 회담",
     "hitKeyword": "트럼프 칩 통제법 서명 거부",
@@ -322,18 +204,6 @@
     "hitKeyword": "조희대 탄핵 규탄 총회",
     "hitAt": "2026-12-28T12:00:00+09:00",
     "leadMin": 9316
-   },
-   {
-    "keyword": "조희대 탄핵 반대 움직임",
-    "hitKeyword": "조희대 탄핵 규탄 총회",
-    "hitAt": "2026-12-28T12:00:00+09:00",
-    "leadMin": 9296
-   },
-   {
-    "keyword": "대법원장 탄핵 규탄 결의안",
-    "hitKeyword": "조희대 탄핵 규탄 총회",
-    "hitAt": "2026-12-28T12:00:00+09:00",
-    "leadMin": 8974
    }
   ]
  }
