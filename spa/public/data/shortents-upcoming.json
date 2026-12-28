@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T04:12:08.213Z",
+ "builtAt": "2026-12-28T04:22:13.144Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "이재명 대통령 임명장 수여",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
+   "articles90": 23,
    "recent20": 4,
-   "press": 29,
-   "firstArticleAt": "2026-12-28T02:43:00.000Z",
+   "press": 23,
+   "firstArticleAt": "2026-12-28T02:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "출구는 “한준호 사퇴”라는데…보란 듯 임명장 수여한 대통령",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T04:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575611?sid=100"
+    },
     {
      "title": "이재명 대통령, 한준호·강금실 등 장차관급 9명 임명 강행..마이웨이 결...",
      "press": "breaknews.com",
@@ -33,12 +39,38 @@
      "press": "newscammp.co.kr",
      "publishedAt": "2026-12-28T04:06:00.000Z",
      "link": "https://www.newscammp.co.kr/news/articleView.html?idxno=7513"
+    }
+   ]
+  },
+  {
+   "keyword": "리트 만점자 AI 수사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 19,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-28T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경찰, 리트 만점자 수사…구글·오픈AI에 자료 요청",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-28T04:14:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97562"
     },
     {
-     "title": "李대통령, 한준호 등 신임 장관 5명에 임명장 수여",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-28T04:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005861518?sid=100"
+     "title": "리트 만점자 의혹 수사 확대…경찰 \"생성형 AI 업체에 공조 요청\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-28T04:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001169390?sid=102"
+    },
+    {
+     "title": "경찰, '리트 만점' 故 이진우씨 의혹 수사 관련 생성형 AI 업체에 공조 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-28T04:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171257?sid=102"
     }
    ]
   },
@@ -75,38 +107,6 @@
    ]
   },
   {
-   "keyword": "리트 만점자 AI 수사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-28T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "리트 만점자 의혹 수사 확대…경찰 \"생성형 AI 업체에 공조 요청\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-28T04:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169390?sid=102"
-    },
-    {
-     "title": "경찰, '리트 만점' 故 이진우씨 의혹 수사 관련 생성형 AI 업체에 공조 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T04:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171257?sid=102"
-    },
-    {
-     "title": "경찰, '리트 만점자' AI 이용기록 해외 유명업체에 요청",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-28T04:02:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099843"
-    }
-   ]
-  },
-  {
    "keyword": "2027 소상공인 정책자금",
    "sources": [
     "signal.bz"
@@ -131,10 +131,42 @@
      "link": "https://www.etoday.co.kr/news/view/2665634"
     },
     {
-     "title": "중기부, 내년 소상공인 정책자금 4.5조 공급…대출이자도 지원",
-     "press": "biz.chosun.com",
+     "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
+     "press": "sedaily.com",
      "publishedAt": "2026-12-28T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214330?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/011/0004697116?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "실조찬 수지 노력",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T03:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수지 \"'실조찬'에서 파란 목도리 한 이유는…\" [인터뷰]",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-28T04:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/015/0005370349"
+    },
+    {
+     "title": "‘실조찬’, 유지태·배종옥 특별출연..수지와 얽힌 파일럿·약사 엄마...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-28T04:02:00.000Z",
+     "link": "http://www.breaknews.com/1264435"
+    },
+    {
+     "title": "'실조찬' 수지 \"화장 거의 안 하고 촬영…많이 울고 시작했죠\" [영화人]",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-28T04:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332644"
     }
    ]
   },
@@ -144,10 +176,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T02:45:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-28T02:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -170,44 +202,11 @@
      "link": "https://n.news.naver.com/mnews/article/055/0001413606?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "이기인",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T02:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이기인 \"이 대통령, 靑 밖으로 나와 학생들 목소리 직접 들으라\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-28T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145178?sid=100"
-    },
-    {
-     "title": "이기인 \"李대통령, 靑 밖으로 나와 학생들 목소리 직접 들으라\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T02:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014409583?sid=100"
-    },
-    {
-     "title": "이기인 \"李, 학생 목소리 직접 들으라\"…천하람 \"12일간 순천 도보 대장...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-28T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000660103?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 549,
+  "flagged": 548,
   "matched": 234,
   "avgLeadMin": 1498,
   "recent": [
