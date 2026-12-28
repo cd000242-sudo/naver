@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T12:45:19.592Z",
+ "builtAt": "2026-12-28T12:55:23.752Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "고려아연 가처분 기각",
@@ -16,62 +16,94 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-28T11:16:00.000Z",
+   "articles90": 27,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-28T11:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "고려아연 이사 직무정지 가처분 기각…영풍·MBK 즉시항고\"",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-28T12:52:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899066"
+    },
+    {
+     "title": "법원, 박기덕 고려아연 대표 등 직무집행정지 가처분 기각",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-28T12:52:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231764"
+    },
     {
      "title": "법원, 고려아연 손 들어줬다…MBK·영풍 '상호주 제동' 불발",
      "press": "bloter.net",
      "publishedAt": "2026-12-28T12:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/293/0000095511?sid=101"
-    },
-    {
-     "title": "최윤범, 이사회 우위 유지...법원, 고려아연 이사 직무정지 가처분 기각",
-     "press": "fntimes.com",
-     "publishedAt": "2026-12-28T12:38:00.000Z",
-     "link": "https://www.fntimes.com/html/view.php?ud=2026122821351480077de3572ddd_18"
-    },
-    {
-     "title": "법원, MBK·영풍이 제기한 이사 직무집행정지 등 가처분 전부 기각",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-28T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003501547?sid=101"
     }
    ]
   },
   {
-   "keyword": "카이스트 탄핵 규탄",
+   "keyword": "쿠바 대통령 침략 격퇴",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-28T11:42:00.000Z",
+   "articles90": 28,
+   "recent20": 3,
+   "press": 24,
+   "firstArticleAt": "2026-12-28T11:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "카이스트, 15년 만에 학생총회 … 대법원장 탄핵소추 규탄 가결",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T12:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783864?sid=102"
+     "title": "미국, 쿠바 전격 공습...쿠바 \"확전 피할 것\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T12:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453094?sid=104"
     },
     {
-     "title": "카이스트, 15년 만의 총회…'대법원장 탄핵소추 규탄' 가결",
+     "title": "美, 쿠바 기습공격…위험회피 심리 작동에 금융시장 출렁",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-28T12:40:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065616610805117"
+    },
+    {
+     "title": "쿠바 대통령 \"제한적인 타격…확전 피하되 침략은 격퇴\"",
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-28T12:38:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548598"
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548599"
+    }
+   ]
+  },
+  {
+   "keyword": "KAIST 조희대 탄핵 규탄",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 24,
+   "recent20": 6,
+   "press": 19,
+   "firstArticleAt": "2026-12-28T11:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "94% 찬성… KAIST 학생들, 조희대 탄핵 규탄 결의안 가결",
+     "press": "chungnamilbo.co.kr",
+     "publishedAt": "2026-12-28T12:48:00.000Z",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929325"
     },
     {
-     "title": "곳곳 탄핵 규탄 학생총회…이 시각 카이스트",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-28T12:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321634?sid=102"
+     "title": "KAIST 비상학생총회 규탄 결의안 가결…충남대·한밭대 등 충청권 대학...",
+     "press": "joongdo.co.kr",
+     "publishedAt": "2026-12-28T12:46:00.000Z",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261228010009462"
+    },
+    {
+     "title": "카이스트, 대법원장 탄핵소추 규탄 결의안 채택…찬성률 94.2%",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-28T12:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006431914?sid=102"
     }
    ]
   },
@@ -80,10 +112,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T11:20:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-28T11:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,46 +140,14 @@
    ]
   },
   {
-   "keyword": "솔로라서2 클라라",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 13,
-   "recent20": 6,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T11:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "클라라, 휠체어 신세 어쩌나..쉴 새 없이 바쁘다더니 부상 “허리 못 숙...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-28T12:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659074"
-    },
-    {
-     "title": "'이혼' 클라라, 母 재혼 권유에 \"어떤 사람이 좋은지 모르겠어\" [솔로라...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-28T12:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498520"
-    },
-    {
-     "title": "클라라 \"물의를 일으켜 죄송합니다\"…과거 시구 의상 논란 해명 ('솔로라...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-28T12:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001413226"
-    }
-   ]
-  },
-  {
    "keyword": "트럼프 반도체 수출통제법",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T11:24:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-28T11:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -202,13 +202,45 @@
      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369590"
     }
    ]
+  },
+  {
+   "keyword": "노종면",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T11:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "노종면 '고법 판사 탄핵' 발언 파장…주진우 \"이재명 죄 지우기 목적 자...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-28T12:48:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908344"
+    },
+    {
+     "title": "한동훈, 노종면 ‘고법 판사 탄핵 검토’ 발언에 “與 내란예비음모죄...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-28T12:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843068?sid=100"
+    },
+    {
+     "title": "조희대 탄핵 헌재 재판부 유지… 검찰총장 후보 4인 추천에 노종면 '고...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-28T11:34:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088880"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 506,
-  "matched": 226,
-  "avgLeadMin": 2296,
+  "flagged": 508,
+  "matched": 225,
+  "avgLeadMin": 2306,
   "recent": [
    {
     "keyword": "이강인 올해의 선수 수상",
