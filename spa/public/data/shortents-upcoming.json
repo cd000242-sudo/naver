@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T06:43:01.162Z",
+ "builtAt": "2026-12-28T06:53:05.004Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,99 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "한국은행 이전 반대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 32,
-   "recent20": 6,
-   "press": 31,
-   "firstArticleAt": "2026-12-28T05:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"졸속 이전\" vs \"근거 없는 의혹\"…공공기관 2차 이전 갈등 '폭발'",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-28T06:36:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=593423"
-    },
-    {
-     "title": "춘천은 되고 세종은 안 된다? ‘한국은행 이전 반대’ 맞서는 이 대통령",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-28T06:32:00.000Z",
-     "link": "https://vop.co.kr/A00001698348.html"
-    },
-    {
-     "title": "한은·예보 등 금융기관 노조 뭉쳤다…지방 이전 반대 집회",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-28T06:32:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127366"
-    }
-   ]
-  },
-  {
    "keyword": "금융권 양자내성암호 전환",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 8,
-   "press": 29,
+   "articles90": 35,
+   "recent20": 3,
+   "press": 31,
    "firstArticleAt": "2026-12-28T06:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "금융위, 인터넷뱅킹·카드결제 암호체계 전환",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-28T06:48:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612280148"
+    },
+    {
+     "title": "금융권 PQC 전환 로드맵 마련…인터넷뱅킹·카드결제 암호체계 바꾼다",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-28T06:46:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793153"
+    },
+    {
      "title": "금융위, 금융권 양자내성암호 전환 추진…인터넷뱅킹·카드결제부터 적...",
      "press": "popcornnews.net",
      "publishedAt": "2026-12-28T06:40:00.000Z",
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=145665"
+    }
+   ]
+  },
+  {
+   "keyword": "한국은행 이전 반대",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 32,
+   "recent20": 3,
+   "press": 31,
+   "firstArticleAt": "2026-12-28T05:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'200만 회원' 노후자금 걸린 지방이전…공제회 국회 앞 집회, 與서도 신...",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-28T06:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005370430?sid=101"
     },
     {
-     "title": "내 통장부터 비트코인까지…'양자 해킹' 대비 나선 금융권",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T06:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625455?sid=101"
+     "title": "한은·예보 등 6개 기관 노조, 31일 지방 이전 반대 공동집회(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T06:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016523780?sid=101"
     },
     {
-     "title": "금융당국, 양자컴퓨터 시대 대비...금융시스템 보안체계 대전환",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-28T06:30:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74872"
+     "title": "\"졸속 이전\" vs \"근거 없는 의혹\"…공공기관 2차 이전 갈등 '폭발'",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-28T06:36:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=593423"
+    }
+   ]
+  },
+  {
+   "keyword": "시장",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 9,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T06:48:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "새해 첫 달 아파트 1만5878가구 쏟아진다···과천·서울 강북 청약시장...",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-28T06:52:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163658"
+    },
+    {
+     "title": "영주시, 전통시장 활성화 공모사업 선정…국비 최대 12억3000만원 확보",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-28T06:52:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100047"
+    },
+    {
+     "title": "CJ대한통운, 장애인스포츠선수단 10개 종목 21명 고용…서울특별시장 표...",
+     "press": "sisacast.kr",
+     "publishedAt": "2026-12-28T06:52:00.000Z",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103705"
     }
    ]
   },
@@ -79,15 +112,21 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T05:16:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T05:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공유, '강렬하게' 기부…소아암 치료비 1억원 쾌척",
+     "title": "배우 공유, 소아암 치료비 1억원 기부",
+     "press": "kdpress.co.kr",
+     "publishedAt": "2026-12-28T06:46:00.000Z",
+     "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210528"
+    },
+    {
+     "title": "공유, 기부도 '강렬하게'…소아암 치료비 1억원 쾌척",
      "press": "tvdaily.co.kr",
      "publishedAt": "2026-12-28T06:14:00.000Z",
      "link": "https://m.entertain.naver.com/article/440/0000057946"
@@ -97,12 +136,6 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-28T06:04:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=855753"
-    },
-    {
-     "title": "공유, 소아암 어린이들 위해 1억 쾌척 [투데이픽]",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-28T06:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332664"
     }
    ]
   },
@@ -113,7 +146,7 @@
     "nate"
    ],
    "articles90": 27,
-   "recent20": 6,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-28T05:24:00.000Z",
    "exclusive": false,
@@ -136,71 +169,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-28T06:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009368281?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "시장",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 6,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T06:37:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "흥행 공식 대신 새로운 도전…글로벌 시장 사로잡은 ‘붉은사막’",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-28T06:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214402?sid=105"
-    },
-    {
-     "title": "안도걸 \"남광주해뜨는시장·예술의거리, 문화관광형시장 동시 선정\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-28T06:41:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099744"
-    },
-    {
-     "title": "내년 디스플레이 시장 0.1% 성장…IT·로봇이 돌파구",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-28T06:40:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035956"
-    }
-   ]
-  },
-  {
-   "keyword": "발언하는 한동훈 의원",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T05:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "발언하는 한동훈 의원",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T06:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368176?sid=100"
-    },
-    {
-     "title": "외신기자들과 간담회 하는 한동훈 의원",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T06:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368173?sid=100"
-    },
-    {
-     "title": "한동훈 의원, 외신기자클럽 초청 간담회",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T06:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368171?sid=100"
     }
    ]
   },
@@ -239,9 +207,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 508,
-  "matched": 211,
-  "avgLeadMin": 1550,
+  "flagged": 502,
+  "matched": 208,
+  "avgLeadMin": 1571,
   "recent": [
    {
     "keyword": "한은 노조 지방 이전 반대",
