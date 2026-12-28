@@ -734,6 +734,16 @@ try {
     'placePicker.js',
     'lewordPickApply.js',
     'lewordBoardPicker.js',
+    // [2026-12-28] 첫 화면 「오늘의 홈판」. 식별자 todayHome / TODAY_HOME_ 접두사. 자료 → 모양 → 채우기 → 창 → 화면 순서
+    'todayHomeData.js',
+    'todayHomeView.js',
+    'todayHomeBlogCategories.js',
+    'todayHomeImages.js',
+    'todayHomeRun.js',
+    'todayHomeApply.js',
+    'todayHomeSheetView.js',
+    'todayHomeSheet.js',
+    'todayHomeBoard.js',
     'agentModelSelect.js',
     // [2026-11-04] 에이전트 글 검수 방식 선택 (priceInfoModal 이 import)
     'agentHarmonyChoice.js',

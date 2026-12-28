@@ -1,0 +1,88 @@
+/* ============================================================================
+   today-home.css (2026-12-28)
+   1. First tab 「오늘의 홈판」 (#today-home, src/renderer/modules/todayHomeBoard.ts).
+   2. Publish window (#today-home-sheet, src/renderer/modules/todayHomeSheet.ts).
+   Colours come from the theme tokens only (theme-naver*.css), so all seven screens stay readable.
+   ========================================================================== */
+
+/* 1. Board --------------------------------------------------------------- */
+/* The tools on the right and the Leadernam AI button float over the page: the board ends before them, so no button is covered. */
+.today-home { max-width: min(1120px, calc(100vw - 292px)); color: var(--nv-ink, inherit); }
+.today-home[hidden], .today-home [hidden], .today-home-sheet [hidden], #today-home-calendar[hidden] { display: none !important; }
+.today-home-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 20px; }
+.today-home-head h2 { margin: 0; font-size: 26px; line-height: 1.3; color: var(--nv-ink, inherit); }
+.today-home-head p { margin: 6px 0 0; font-size: 14px; color: var(--nv-ink-3, inherit); }
+.today-home-tools { display: flex; gap: 8px; }
+.today-home-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 8px; scroll-margin-top: 124px; }
+.today-home-tab { min-height: 44px; padding: 0 16px; border: 1px solid var(--nv-line-strong, #62646b); border-radius: 999px; background: var(--nv-card, transparent); color: var(--nv-ink, inherit); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.today-home-tab span { margin-left: 4px; font-weight: 500; color: var(--nv-ink-3, inherit); }
+.today-home-tab:hover { border-color: var(--nv-line-hover, #888); background: var(--nv-hover-bg, transparent); }
+.today-home-tab[aria-selected="true"] { border-color: var(--nv-fill, #00873C); background: var(--nv-fill, #00873C); color: #fff; }
+.today-home-tab[aria-selected="true"] span { color: #fff; }
+.today-home-group { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+.today-home-group h3 { display: flex; align-items: center; justify-content: space-between; margin: 0; font-size: 19px; color: var(--nv-ink, inherit); }
+.today-home-open { min-height: 40px; padding: 0 12px; border: 0; background: none; color: var(--nv-ink-3, inherit); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.today-home-open:hover { color: var(--nv-green-text, inherit); text-decoration: underline; }
+.today-home-card { padding: 18px 20px 6px; border: 1px solid var(--nv-line, #62646b); border-radius: 12px; background: var(--nv-card, transparent); }
+.today-home-card header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; padding: 0 0 12px; }
+.today-home-card h4 { flex: 1 1 20rem; margin: 0; font-size: 15px; font-weight: 600; line-height: 1.5; color: var(--nv-ink-2, inherit); word-break: keep-all; }
+.today-home-card-label { font-size: 13px; font-weight: 700; color: var(--nv-ink-3, inherit); }
+.today-home-card header p { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0; font-size: 13px; color: var(--nv-ink-3, inherit); }
+.today-home-card ul { margin: 0; padding: 0; list-style: none; }
+.today-home-angle { display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; align-items: center; gap: 6px 16px; padding: 14px 0; border-top: 1px solid var(--nv-line-soft, var(--nv-line, #62646b)); }
+.today-home-kind { justify-self: start; padding: 5px 10px; border-radius: 6px; background: var(--nv-green-soft, transparent); color: var(--nv-green-text, inherit); font-size: 13px; font-weight: 700; white-space: nowrap; }
+.today-home-angle-text strong { display: block; font-size: 17px; line-height: 1.45; color: var(--nv-ink, inherit); word-break: keep-all; overflow-wrap: anywhere; }
+.today-home-angle-text p { margin: 3px 0 0; font-size: 14px; line-height: 1.5; color: var(--nv-ink-3, inherit); word-break: keep-all; }
+.today-home-angle[data-done="true"] strong { color: var(--nv-ink-3, inherit); }
+.today-home-go, .today-home-publish { min-height: 46px; padding: 0 20px; border: 1px solid var(--nv-fill, #00873C); border-radius: 10px; background: var(--nv-fill, #00873C); color: #fff; font: inherit; font-size: 15px; font-weight: 700; white-space: nowrap; cursor: pointer; }
+.today-home-go:hover, .today-home-publish:hover { border-color: var(--nv-fill-hover, #00702F); background: var(--nv-fill-hover, #00702F); }
+.today-home-plain, .today-home-more { min-height: 42px; padding: 0 16px; border: 1px solid var(--nv-line-strong, #62646b); border-radius: 10px; background: var(--nv-card, transparent); color: var(--nv-ink, inherit); font: inherit; font-size: 14px; font-weight: 700; white-space: nowrap; cursor: pointer; }
+.today-home-plain:hover:not(:disabled), .today-home-more:hover { border-color: var(--nv-line-hover, #888); background: var(--nv-hover-bg, transparent); }
+.today-home-plain:disabled { opacity: 0.5; cursor: default; }
+.today-home-more { display: block; width: 100%; margin-top: 12px; }
+.today-home-empty { padding: 40px 0; text-align: center; font-size: 15px; color: var(--nv-ink-3, inherit); }
+.today-home :focus-visible, .today-home-sheet :focus-visible { outline: 2px solid var(--nv-fill, #00873C); outline-offset: 2px; }
+
+/* 2. Publish window ------------------------------------------------------ */
+.today-home-sheet { margin: auto; width: min(620px, calc(100vw - 32px)); max-height: min(860px, calc(100vh - 32px)); padding: 0; overflow: hidden; border: 1px solid var(--nv-line, #62646b); border-radius: 14px; background: var(--nv-card, #fff); color: var(--nv-ink, #1e1e23); box-shadow: var(--shadow-xl, none); }
+.today-home-sheet[open] { display: flex; flex-direction: column; }
+.today-home-sheet::backdrop { background: var(--nv-scrim, rgba(30, 30, 35, 0.42)); }
+.today-home-sheet-head { display: flex; align-items: center; justify-content: space-between; padding: 18px 22px 10px; }
+.today-home-sheet-head h3 { margin: 0; font-size: 20px; color: var(--nv-ink, inherit); }
+.today-home-close { width: 40px; height: 40px; border: 0; border-radius: 8px; background: none; color: var(--nv-ink-3, inherit); font-size: 18px; cursor: pointer; }
+.today-home-close:hover { background: var(--nv-hover-bg, transparent); }
+.today-home-sheet-body { flex: 1 1 auto; min-height: 0; padding: 0 22px 12px; overflow-y: auto; }
+.today-home-sheet fieldset { margin: 0 0 18px; padding: 0; border: 0; min-width: 0; }
+.today-home-sheet legend { margin-bottom: 8px; padding: 0; font-size: 15px; font-weight: 700; color: var(--nv-ink, inherit); }
+.today-home-choice { display: flex; align-items: flex-start; gap: 10px; padding: 11px 14px; border: 1px solid var(--nv-line, #62646b); border-radius: 10px; font-size: 15px; line-height: 1.45; color: var(--nv-ink, inherit); cursor: pointer; word-break: keep-all; }
+.today-home-choice + .today-home-choice { margin-top: 8px; }
+.today-home-choice:hover { border-color: var(--nv-line-hover, #888); }
+.today-home-choice:has(input:checked) { border-color: var(--nv-fill, #00873C); background: var(--nv-green-soft, transparent); }
+.today-home-choice input { flex: none; width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--nv-fill, #00873C); }
+.today-home-choice small { display: block; margin-top: 2px; font-size: 13px; color: var(--nv-ink-3, inherit); }
+.today-home-two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.today-home-two .today-home-choice { margin: 0; }
+.today-home-inline { display: flex; gap: 8px; margin-top: 8px; }
+.today-home-inline:first-of-type { margin-top: 0; }
+#today-home-engine-row { margin-top: 8px; }
+.today-home-inline select { flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 0 12px; border: 1px solid var(--nv-line-strong, #62646b); border-radius: 10px; background: var(--nv-card, #fff); color: var(--nv-ink, #1e1e23); font: inherit; font-size: 15px; }
+.today-home-note { margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: var(--nv-ink-3, inherit); }
+.today-home-link { padding: 0; border: 0; background: none; color: var(--nv-green-text, inherit); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+.today-home-auto { padding: 10px 14px; border: 1px solid var(--nv-line-soft, #62646b); border-radius: 10px; background: var(--nv-sunken, transparent); }
+.today-home-auto summary { font-size: 14px; font-weight: 700; color: var(--nv-ink-2, inherit); cursor: pointer; }
+.today-home-auto dl { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 6px 12px; margin: 10px 0 0; font-size: 14px; }
+.today-home-auto dt { color: var(--nv-ink-3, inherit); }
+.today-home-auto dd { margin: 0; color: var(--nv-ink, inherit); }
+.today-home-auto pre { max-height: 220px; margin: 0; overflow-y: auto; font: inherit; line-height: 1.6; white-space: pre-wrap; word-break: keep-all; }
+.today-home-sheet-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; padding: 14px 22px 18px; border-top: 1px solid var(--nv-line-soft, #62646b); }
+.today-home-sheet-foot p { flex: 1 1 100%; margin: 0; font-size: 14px; font-weight: 600; color: var(--nv-red, #d92d20); }
+.today-home-sheet-foot p:empty { display: none; }
+
+@media (max-width: 1120px) {
+  .today-home-angle { grid-template-columns: minmax(0, 1fr) auto; }
+  .today-home-angle .today-home-kind { grid-column: 1 / -1; }
+}
+@media (max-width: 760px) {
+  .today-home-angle { grid-template-columns: minmax(0, 1fr); }
+  .today-home-two { grid-template-columns: 1fr; }
+}

@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { test, expect, _electron as electron, type ElectronApplication, type Page } from '@playwright/test';
-import { closeElectronTestSession, createElectronTestProfile, waitForMainWindow, type ElectronTestProfile } from './electronTestUtils';
+import { closeElectronTestSession, createElectronTestProfile, openPublishTab, waitForMainWindow, type ElectronTestProfile } from './electronTestUtils';
 
 let app: ElectronApplication;
 let page: Page;
@@ -106,6 +106,7 @@ test('manual edits and paste control readiness and the visible button dispatches
   const title = page.locator('#unified-generated-title');
   const body = page.locator('#unified-generated-content');
   const publish = page.locator('#unified-publish-btn');
+  await openPublishTab(page);
   await title.fill('');
   await expect(publish).toBeDisabled();
   await title.fill('사용자가 최종 수정한 제목');
@@ -131,10 +132,13 @@ test('manual edits and paste control readiness and the visible button dispatches
     // Deliberately stale cache proves that visible edits win at the actual handler.
     (window as any).currentStructuredContent = { selectedTitle: '오래된 제목', bodyPlain: '오래된 본문', headings: [], hashtags: [] };
   });
+  // 「오늘의 홈판」 marks a topic as used, and gives the picture settings back, when this notice comes.
+  await page.evaluate(() => window.addEventListener('bln:post-published', () => { (window as any).__postPublished = true; }));
   await publish.click();
   await expect.poll(async () => (await fs.readFile(capture, 'utf8').catch(() => '')).trim(), { timeout: 45_000 }).not.toBe('');
   const records = (await fs.readFile(capture, 'utf8')).trim().split(/\r?\n/).map(line => JSON.parse(line));
   expect(records).toHaveLength(1);
+  await expect.poll(() => page.evaluate(() => (window as any).__postPublished === true)).toBe(true);
   expect(records[0].payload).toMatchObject({
     _publishFlow: 'semi_auto', publishMode: 'draft',
     title: '사용자가 최종 수정한 제목', content: '마지막에 붙여넣은 본문입니다.',

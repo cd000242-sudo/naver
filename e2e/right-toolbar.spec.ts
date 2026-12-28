@@ -1,6 +1,6 @@
 import path from 'node:path';
 import { test, expect, _electron as electron, type ElectronApplication, type Page } from '@playwright/test';
-import { closeElectronTestSession, createElectronTestProfile, waitForMainWindow, type ElectronTestProfile } from './electronTestUtils';
+import { closeElectronTestSession, createElectronTestProfile, openPublishTab, waitForMainWindow, type ElectronTestProfile } from './electronTestUtils';
 
 // [2026-10-11 사장님] "환경 설정 버튼이 찌그러졌다 — 안쪽 스크롤 없이 스크롤 따라다니게, 조화롭게 정리."
 let app: ElectronApplication;
@@ -90,6 +90,8 @@ test('toolbar and bottom tools collapse with keyboard and remember their state a
   const toolbar = page.locator('#right-floating-buttons');
   const imageSettings = page.locator('#heading-image-setting-btn');
   const aiButton = page.locator('#ai-assistant-btn');
+  // The picture settings button belongs to the publish and image tabs; the app opens on another one.
+  await openPublishTab(page);
   await expect(imageSettings).toBeVisible();
   await expect(aiButton).toBeVisible();
   await expect(toggle).toHaveAttribute('aria-expanded', 'true');
@@ -121,6 +123,8 @@ test('toolbar and bottom tools collapse with keyboard and remember their state a
   await expect(imageSettings).toBeAttached();
   await expect(imageSettings).toBeHidden();
   await expect(aiButton).toBeHidden();
+  await openPublishTab(page);
+  await expect(imageSettings).toBeHidden();
   await page.screenshot({ path: path.join(__dirname, '../tmp/right-toolbar-collapsed.png') });
   await toggle.focus();
   await page.keyboard.press('Space');

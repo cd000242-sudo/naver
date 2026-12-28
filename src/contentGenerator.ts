@@ -486,7 +486,7 @@ import { contentTextOf, recordPostProcessStep } from './content/postProcessTrace
 import { buildAttributionEvidence } from './content/attributionEvidence.js';
 import { prepareSourceMaterial, formatResearchStatsLine } from './content/sourcePipeline.js';
 import { PartialResponseError } from './jsonParser.js';
-import { STRUCTURED_CONTENT_SCHEMA, assertResponseComplete, describeCompleteness } from './content/structuredResponseContract.js';
+import { STRUCTURED_CONTENT_SCHEMA, assertResponseComplete, describeCompleteness, writerStopReason } from './content/structuredResponseContract.js';
 import { describeIntegrity, evaluatePipelineIntegrity } from './content/pipelineIntegrityGate.js';
 import { buildEndingFinalBlock, resolveSentenceEnding, withSentenceEnding, type SentenceEnding } from './content/sentenceEnding.js';
 import { withInstructionTitle } from './content/instructionTitle.js';
@@ -7422,7 +7422,7 @@ async function generateStructuredContentInternal(
           withActiveRun((run) => run.updateMeta({ jsonComplete: completeness.complete }));
           if (!completeness.complete) {
             const fatal = completeness.missing.some((m) => m === 'selectedTitle' || m === 'introduction|bodyPlain');
-            const detail = describeCompleteness(parsed, STRUCTURED_CONTENT_SCHEMA);
+            const detail = describeCompleteness(parsed, STRUCTURED_CONTENT_SCHEMA) + writerStopReason(parsed);
             if (fatal) {
               throw new PartialResponseError(`PARTIAL_RESPONSE: ${detail}`, 'body', parsed as unknown as Record<string, unknown>);
             }

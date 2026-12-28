@@ -1,12 +1,13 @@
 import { test, expect, _electron as electron, type ElectronApplication, type Page } from '@playwright/test';
 import path from 'node:path';
-import { createElectronTestProfile, closeElectronApp, closeElectronTestSession, waitForMainWindow, type ElectronTestProfile } from './electronTestUtils';
+import { createElectronTestProfile, closeElectronApp, closeElectronTestSession, openPublishTab, waitForMainWindow, type ElectronTestProfile } from './electronTestUtils';
 
 let profile: ElectronTestProfile, app: ElectronApplication, page: Page;
 async function launch() {
   app = await electron.launch({ args: [path.join(__dirname, '..', 'dist/main.js')], cwd: path.join(__dirname, '..'), env: { ...process.env, ...profile.env } });
   page = await waitForMainWindow(app);
   await expect(page.locator('#body-emphasis-select')).toBeEnabled({ timeout: 30000 });
+  await openPublishTab(page);
 }
 test.beforeAll(async () => { profile = await createElectronTestProfile('bln-body-emphasis-'); await launch(); });
 test.afterAll(async () => { await closeElectronTestSession(app, profile); });

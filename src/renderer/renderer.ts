@@ -364,6 +364,7 @@ import { initImageNarrativeMode } from './modules/imageNarrativeMode.js';
 // [v2.11.206] 장소(지도) 미리 확정 UI
 import { initPlacePicker, readPickedPlace, readPickedPlaces } from './modules/placePicker.js';
 import { initLewordBoardPicker } from './modules/lewordBoardPicker.js';
+import { initTodayHomeBoard } from './modules/todayHomeBoard.js';
 import { applyEditedHeadingsToPreview, initHeadingControlPanel, renderHeadingList } from './modules/headingControlPanel.js';
 import { initSentenceEndingControl } from './modules/sentenceEndingControl.js';
 import { initPublishFlowChooser } from './modules/publishFlowChooser.js';
@@ -3315,6 +3316,9 @@ function initPublishModeSubtabs(): void {
 
     // 5. 인라인 패널 내부 기능 배선(상세설정·큐추가 등) 1회 트리거 — opener가 "열 때" 배선하므로.
     //    __showPublishMode 설정 후 실행 → 트리거가 잠시 continuous/ma로 갔다가 single로 복귀.
+    // [2026-12-28] Both triggers also press the publish tab. The tab that was open before them comes back afterwards,
+    //   otherwise the app never starts on its first tab (오늘의 홈판).
+    const tabBeforeWiring = document.querySelector<HTMLButtonElement>('.tab-button.active');
     try { (window as any).toggleContinuousModeModal?.(); } catch { /* ignore */ }
     // [2026-08-05] 배선 트리거임을 표시한 뒤 클릭한다.
     //   이 click은 UI 배선용이지 사용자의 기능 사용이 아니다. 표시가 없으면
@@ -3326,6 +3330,7 @@ function initPublishModeSubtabs(): void {
       maBtn.click();
       delete maBtn.dataset.wiringTrigger;
     }
+    if (tabBeforeWiring && !tabBeforeWiring.classList.contains('active')) tabBeforeWiring.click();
     // ✅ [2026-06-30] 초기 발행 모드를 항상 "단일 발행"으로 확정.
     //   multi-account-btn 클릭 핸들러가 async(await checkFeatureLockAndShow 뒤 __showPublishMode('ma'))라
     //   setTimeout(0)의 showMode('single')이 그 await보다 먼저 실행돼 결국 'ma'로 끝나던 레이스 버그.
@@ -9706,6 +9711,8 @@ async function executeUnifiedAutomation(formData: any): Promise<any> {
   // ✅ [2026-04-18 FIX] 결과 반환 (호출자 await 가능하도록)
   //    handleSemiAutoPublish → executeUnifiedAutomation → executeSemiAutoFlow 체인의 automationResult
   //    배치 multi-account publish가 status event 리스너/타임아웃 없이 직접 결과 받도록
+    // [2026-12-28] 「오늘의 홈판」 (todayHomeRun.ts) learns here that the article is up. A listener must never fail a publish.
+    if (result?.success) { try { window.dispatchEvent(new CustomEvent('bln:post-published', { detail: { keywords: formData?.keywords } })); } catch { /* notice only */ } }
     return result;
   } finally {
     progressContainer.remove();
@@ -10995,6 +11002,7 @@ initImageNarrativeMode();
 initPlacePicker();
 // [2026-09-10] leword 오늘의 글감 — 앱이 랜덤 시드로 키워드를 뽑던 것을 대체한다.
 initLewordBoardPicker();
+initTodayHomeBoard();
 (window as any).readPickedPlace = readPickedPlace;
 (window as any).readPickedPlaces = readPickedPlaces;
 // [2026-09-09] publishingHandlers 의 풀오토 발행 경로에서도 발행 후 초기화를 부를 수 있게 연다.

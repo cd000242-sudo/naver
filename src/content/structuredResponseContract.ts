@@ -113,3 +113,16 @@ export function describeCompleteness(obj: unknown, schema: RequiredSchema): stri
   if (result.complete) return `${schema.name}: complete`;
   return `${schema.name}: incomplete (missing: ${result.missing.join(', ')})`;
 }
+
+/**
+ * Why the writer left the article empty, for the person on the screen ('' = it was cut off, not stopped). When the material
+ * does not carry the article, the writer answers with an empty draft and the reason in its verdict (2026-12-28: a title
+ * that rested on one blogger's guess); the screen then showed only the names of the missing fields.
+ */
+export function writerStopReason(obj: unknown): string {
+  const draft = (obj ?? {}) as { introduction?: unknown; bodyPlain?: unknown; headings?: unknown; finalVerdict?: unknown };
+  const written = [draft.introduction, draft.bodyPlain].some((part) => typeof part === 'string' && part.trim() !== '')
+    || (Array.isArray(draft.headings) && draft.headings.length > 0);
+  const why = typeof draft.finalVerdict === 'string' ? draft.finalVerdict.replace(/\s+/g, ' ').trim() : '';
+  return written || !why ? '' : ` — 자료가 모자라 AI가 글을 쓰지 않았습니다. AI의 설명: ${why.slice(0, 140)}`;
+}

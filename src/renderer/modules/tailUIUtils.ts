@@ -349,6 +349,8 @@ export function initContentModeHelpAndSmartPublish() {
         categorySelect.appendChild(opt.cloneNode(true));
       });
       // 이전 선택 값 복원
+      // [2026-12-28] The line that does it was missing: changing the writing mode silently cleared the chosen category.
+      if (originalCategoryOptions.length > 0) categorySelect.value = currentValue;
       // ✅ 라벨 원복: 일반 모드
       if (aiLabel) aiLabel.textContent = '🤖 AI 이미지 생성 사용';
       if (aiHint) aiHint.textContent = '나노바나나 등 AI 엔진을 활용해 이미지를 생성합니다.';

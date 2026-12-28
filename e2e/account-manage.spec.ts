@@ -8,7 +8,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { test, expect, _electron as electron, type ElectronApplication, type Page } from '@playwright/test';
-import { closeElectronTestSession, createElectronTestProfile, waitForMainWindow, type ElectronTestProfile } from './electronTestUtils';
+import { closeElectronTestSession, createElectronTestProfile, openPublishTab, waitForMainWindow, type ElectronTestProfile } from './electronTestUtils';
 
 let app: ElectronApplication; let page: Page; let profile: ElectronTestProfile; let accountId: string;
 const apiAccount = (id: string) => page.evaluate(async (wanted) => {
@@ -28,6 +28,7 @@ test.beforeAll(async () => {
     await (window as any).loadMainAccountList();
     return result.account.id as string;
   });
+  await openPublishTab(page);
 });
 test.afterAll(async () => { await closeElectronTestSession(app, profile); });
 

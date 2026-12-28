@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import {
   assertResponseComplete,
   BLUEPRINT_SCHEMA,
-  describeCompleteness,
+  describeCompleteness, writerStopReason,
   STRUCTURED_CONTENT_SCHEMA,
   TITLE_RESULT_SCHEMA,
 } from '../content/structuredResponseContract';
@@ -140,6 +140,18 @@ describe('structuredResponseContract', () => {
       expect(description).toContain('Blueprint: incomplete');
       expect(description).toContain('angle');
       expect(description).toContain('skeleton');
+    });
+  });
+
+  describe('writerStopReason', () => {
+    it('자료가 모자라 빈 글로 답하면 AI가 적은 까닭을 전한다', () => {
+      const stopped = { introduction: '', headings: [], selectedTitle: '', finalVerdict: '관객이 적었다는 관찰은 추정이어서 확정된 인원처럼 쓰기 어려워요' };
+      expect(writerStopReason(stopped)).toContain('관객이 적었다는 관찰은 추정이어서');
+    });
+    it('글이 조금이라도 있거나 까닭이 없으면 아무 말도 붙이지 않는다', () => {
+      expect(writerStopReason({ introduction: '도입', headings: [], finalVerdict: '좋은 글입니다' })).toBe('');
+      expect(writerStopReason({ headings: [{ title: 'a' }], finalVerdict: '좋은 글입니다' })).toBe('');
+      expect([writerStopReason({}), writerStopReason(null)]).toEqual(['', '']);
     });
   });
 });

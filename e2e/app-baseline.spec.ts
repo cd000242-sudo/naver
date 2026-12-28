@@ -17,6 +17,7 @@ import path from 'path';
 import {
   closeElectronTestSession,
   createElectronTestProfile,
+  openPublishTab,
   type ElectronTestProfile,
   waitForMainWindow,
 } from './electronTestUtils';
@@ -69,6 +70,7 @@ test('fresh app defaults to semi-auto and keeps an explicit mode through stop/re
   const bottom = mainWindow.locator('#publish-mode-select');
   const publish = mainWindow.locator('#unified-publish-btn');
   await mainWindow.waitForFunction(() => typeof (window as any).syncPublishMode === 'function');
+  await openPublishTab(mainWindow);
   // Startup deliberately synchronizes after 1s; verify the settled state too.
   await mainWindow.waitForTimeout(1200);
   await expect(top).toHaveValue('semi-auto');

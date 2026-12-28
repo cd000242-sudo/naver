@@ -342,6 +342,18 @@ async function terminateOwnedProcessTree(rootPid: number): Promise<void> {
   }
 }
 
+/** The app opens on 「오늘의 홈판」 (2.11.453); a spec that uses the publish screen opens it first, as a person would. */
+export async function openPublishTab(page: Page, timeoutMs = 30_000): Promise<void> {
+  const deadline = Date.now() + timeoutMs;
+  // The click is repeated because a click before the tabs are wired does nothing.
+  while (Date.now() < deadline) {
+    await page.locator('.tab-button[data-tab="unified"]').click({ timeout: timeoutMs });
+    if (await page.locator('#tab-unified').isVisible()) return;
+    await delay(200);
+  }
+  throw new Error(`The publish tab did not open within ${timeoutMs}ms`);
+}
+
 export async function closeElectronApp(app: ElectronApplication | undefined): Promise<void> {
   if (!app) return;
 

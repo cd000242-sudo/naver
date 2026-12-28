@@ -20,6 +20,8 @@
     <!-- [2026-12-01] "로그인 관리" window + folded agent cards in the settings (theme tokens only). -->
     <link rel="stylesheet" href="login-manage.css">
     <link rel="stylesheet" href="quick-agent-selector.css">
+    <!-- [2026-12-28] First tab 「오늘의 홈판」 and its publish window (theme tokens only). -->
+    <link rel="stylesheet" href="today-home.css">
     <!-- [2026-11-03] White page + NAVER green. Keep these LAST: they override the sheets above. -->
     <link rel="stylesheet" href="theme-naver.css">
     <link rel="stylesheet" href="theme-naver-components.css">
@@ -37,6 +39,8 @@
     <dialog id="daily-publishing-dialog" aria-label="매일 예약발행"></dialog>
     <!-- [2026-12-01] 로그인 관리 창 (src/renderer/modules/loginManageDialog.ts). -->
     <dialog id="login-manage-dialog" aria-label="로그인 관리"></dialog>
+    <!-- [2026-12-28] 「오늘의 홈판」 바로 발행하기 창 (src/renderer/modules/todayHomeSheet.ts). -->
+    <dialog id="today-home-sheet" class="today-home-sheet" aria-label="바로 발행하기"></dialog>
     <!-- [2026-12-01] [매일 예약발행] 바로 왼쪽, 같은 모양(floating-buttons.css). -->
     <button type="button" id="open-login-manage">로그인 관리</button>
     <!-- [2026-11-03] 오른쪽 위 "도구 접기" 토글 바로 왼쪽(floating-buttons.css). 헤더의 필터 안에서는 fixed 가 화면이 아니라 헤더에 붙어서 body 바로 아래에 둔다. -->
@@ -306,7 +310,7 @@
 
         <!-- 탭 버튼 -->
         <div class="tabs-header" role="tablist">
-            <button type="button" class="tab-button active" role="tab" aria-selected="true" data-tab="main">📅 시간/달력·메모장</button>
+            <button type="button" class="tab-button active" role="tab" aria-selected="true" data-tab="main">🏠 오늘의 홈판</button>
             <button type="button" class="tab-button" role="tab" aria-selected="false" data-tab="unified">📝 글 발행하기</button>
             <button type="button" class="tab-button" role="tab" aria-selected="false" data-tab="post-list">📋 생성된 글 목록</button>
             <button type="button" class="tab-button" role="tab" aria-selected="false" data-tab="images">🖼️ 이미지 생성·관리</button>
@@ -332,16 +336,24 @@
 
         <!-- 메인 대시보드 탭 -->
         <div id="tab-main" class="tab-panel active" role="tabpanel">
-            <section class="dashboard-section">
-                <div class="dashboard-header">
-                    <h2
-                        style="display: flex; align-items: center; gap: 1rem; background: linear-gradient(135deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 2rem;">
-                        <span style="font-size: 2rem;">📅</span>
-                        <span>시간 · 달력 · 메모장</span>
-                    </h2>
-                    <p style="color: var(--text-muted); font-size: 1rem; margin-bottom: 2rem;">현재 시각과 달력을 확인하고, 날짜별 메모를 남겨보세요</p>
+            <!-- [2026-12-28] 첫 화면은 오늘의 홈판 글감이다. 시계 · 달력 · 메모는 지우지 않고 「달력 · 메모」 버튼 뒤로 옮겼다. -->
+            <section class="today-home" id="today-home">
+                <header class="today-home-head">
+                    <div>
+                        <h2>오늘의 홈판 글감</h2>
+                        <p id="today-home-when" role="status"></p>
+                    </div>
+                    <div class="today-home-tools">
+                        <button type="button" class="today-home-plain" id="today-home-reload">다시 불러오기</button>
+                        <button type="button" class="today-home-plain" id="today-home-calendar-btn" aria-controls="today-home-calendar" aria-expanded="false">달력 · 메모</button>
+                    </div>
+                </header>
+                <div id="today-home-board">
+                    <div class="today-home-tabs" id="today-home-tabs" role="tablist" aria-label="분야"></div>
+                    <div id="today-home-list"></div>
                 </div>
-
+            </section>
+            <section class="dashboard-section" id="today-home-calendar" hidden>
                 <!-- 대시보드 그리드 (시계와 달력만) -->
                 <div class="dashboard-grid"
                     style="display: grid; grid-template-columns: 1fr; gap: 2rem; max-width: 800px; margin: 0 auto;">

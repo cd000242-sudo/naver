@@ -7,7 +7,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { test, expect, _electron as electron, type ElectronApplication, type Page } from '@playwright/test';
-import { closeElectronTestSession, createElectronTestProfile, waitForMainWindow, closeElectronApp, type ElectronTestProfile } from './electronTestUtils';
+import { closeElectronTestSession, createElectronTestProfile, openPublishTab, waitForMainWindow, closeElectronApp, type ElectronTestProfile } from './electronTestUtils';
 
 let app: ElectronApplication; let page: Page; let profile: ElectronTestProfile;
 let carId: string; let issueId: string;
@@ -16,6 +16,7 @@ const launch = async () => {
   app = await electron.launch({ args: [path.join(__dirname, '..', 'dist', 'main.js')], cwd: path.join(__dirname, '..'), timeout: 60_000, env: { ...process.env, ...profile.env } });
   page = await waitForMainWindow(app);
   await page.waitForFunction(() => typeof (window as any).api?.getBlogProfile === 'function' && typeof (window as any).loadMainAccountList === 'function');
+  await openPublishTab(page);
 };
 const apiProfile = (id: string) => page.evaluate(async (wanted) => (window as any).api.getBlogProfile(wanted), id);
 const openSettings = async (id: string) => {

@@ -8,7 +8,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { test, expect, _electron as electron, type ElectronApplication, type Page } from '@playwright/test';
-import { closeElectronTestSession, createElectronTestProfile, waitForMainWindow, type ElectronTestProfile } from './electronTestUtils';
+import { closeElectronTestSession, createElectronTestProfile, openPublishTab, waitForMainWindow, type ElectronTestProfile } from './electronTestUtils';
 
 let app: ElectronApplication;
 let page: Page;
@@ -40,6 +40,7 @@ test.beforeAll(async () => {
   page = await waitForMainWindow(app);
   page.on('dialog', (dialog) => { void dialog.dismiss(); });
   await page.waitForFunction(() => typeof (window as any).updatePublishButtonVisibility === 'function');
+  await openPublishTab(page);
 });
 
 test.afterAll(async () => { await closeElectronTestSession(app, profile); });
