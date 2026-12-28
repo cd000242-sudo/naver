@@ -246,6 +246,7 @@ export interface ArticleImageContextSource {
     text?: string;
     content?: string;
     summary?: string;
+    photoHint?: string;
   }>;
 }
 
@@ -255,6 +256,7 @@ type ImageItemWithContext = {
   globalSubject?: string;
   articleContext?: string;
   sectionContent?: string;
+  photoHint?: string;
   originalIndex?: number;
   sectionIndex?: number;
 };
@@ -265,6 +267,7 @@ type SectionLike = {
   text?: string;
   content?: string;
   summary?: string;
+  photoHint?: string;
   originalIndex?: number;
   sectionIndex?: number;
 };
@@ -541,9 +544,11 @@ export function enrichImageItemsWithArticleContext<T extends ImageItemWithContex
       item.sectionContent || matchedSection?.content || matchedSection?.summary,
       900,
     );
+    const photoHint = item.photoHint || matchedSection?.photoHint;
 
     return {
       ...item,
+      ...(photoHint ? { photoHint } : {}),
       articleTitle: articleTitle || undefined,
       globalSubject: globalSubject || undefined,
       articleContext: articleContext || undefined,

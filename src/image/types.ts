@@ -28,6 +28,8 @@ export interface ImageRequestItem {
   globalSubject?: string;
   articleContext?: string;
   sectionContent?: string;
+  /** The scene the writer marked for this heading (content/photoNotes.ts). Only the real-photo search reads it. */
+  photoHint?: string;
   englishPrompt?: string; // 영어 프롬프트 (선택사항)
   /** Shared context wrapping 이전의 영어 장면 힌트. 영어 전용 엔진에서 문맥을 보존한다. */
   sourceEnglishPrompt?: string;

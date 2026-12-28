@@ -32,7 +32,7 @@ describe('말투 값 속의 말끝', () => {
 
   it('글쓰기 입구가 실제로 나눈다', () => {
     const code = readFileSync(new URL('../contentGenerator.ts', import.meta.url), 'utf8');
-    expect(code).toMatch(/const prepared = withSentenceEnding\(source\);\s+return museGenerationSignal\.run\(options\.signal, \(\) => generateStructuredContentWithRun\(prepared, options\)\)/u);
+    expect(code).toMatch(/const prepared = withInstructionTitle\(withSentenceEnding\(source\)\);\s+return museGenerationSignal\.run\(options\.signal, \(\) => generateStructuredContentWithRun\(prepared, options\)\)/u);
     expect(code).toMatch(/finalContract \? `\\n\\n\$\{finalContract\}` : ''\}\$\{endingBlock/u);
   });
 

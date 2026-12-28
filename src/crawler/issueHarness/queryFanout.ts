@@ -11,7 +11,7 @@ import type { IssuePlanCaller } from './textRoute.js';
 import { buildAnalysisBlocks } from './analysisInput.js';
 import { shortenIssueQuery } from './queryLength.js';
 import { parseEditorialRoles, requiredEditorialRoles } from './editorialRoles.js';
-import { SCENE_NEED_PLAN_RULE, sceneNeedField } from './sceneNeed.js';
+import { SCENE_NEED_PLAN_RULE, sceneNeedField, writerSceneRule } from './sceneNeed.js';
 import { OFFICIAL_PAGES_PLAN_RULE, officialPageFields } from './officialPages.js';
 import { anchorSectionQuery, ENTITY_SUBJECT_PLAN_RULE, ENTITY_SUBJECT_TYPE, SECTION_SUBJECT_PLAN_RULE, sectionSubjectField } from './entitySubject.js';
 
@@ -151,7 +151,7 @@ mainSubject 뒤에는 그 소제목에서 가장 눈에 보이는 핵심어 한�
 - eventQuery: 해당 문단에 관련된 실제 영상·행사 검색어. 본문에 근거가 없으면 빈 문자열.
 - imageCount: 이 소제목에 필요한 이미지 수 (기본 1). 본문이 여러 장면·단계·비교를
   다뤄 1장으로 부족할 때만 2~3. 확신 없으면 1.
-${SCENE_NEED_PLAN_RULE}
+${SCENE_NEED_PLAN_RULE}${writerSceneRule([intro, ...headings.map((h) => h.body)])}
 ${SECTION_SUBJECT_PLAN_RULE}
 
 # 응답 형식 (JSON만 출력, 설명 금지)

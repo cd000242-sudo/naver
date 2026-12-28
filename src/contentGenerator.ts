@@ -489,6 +489,8 @@ import { PartialResponseError } from './jsonParser.js';
 import { STRUCTURED_CONTENT_SCHEMA, assertResponseComplete, describeCompleteness } from './content/structuredResponseContract.js';
 import { describeIntegrity, evaluatePipelineIntegrity } from './content/pipelineIntegrityGate.js';
 import { buildEndingFinalBlock, resolveSentenceEnding, withSentenceEnding, type SentenceEnding } from './content/sentenceEnding.js';
+import { withInstructionTitle } from './content/instructionTitle.js';
+import { takePhotoNotes } from './content/photoNotes.js';
 import { maybeRunQualityLoop } from './quality/critique/generatorHook.js';
 import {
   buildRegenerationFallbackMetadata,
@@ -2527,6 +2529,8 @@ export interface HeadingPlan {
   summary: string;
   keywords: string[];
   imagePrompt: string;
+  /** The scene the writer marked for this heading (content/photoNotes.ts); read by the real-photo search only. */
+  photoHint?: string;
 }
 
 export type RiskLevel = 'low' | 'medium' | 'high';
@@ -7388,7 +7392,9 @@ async function generateStructuredContentInternal(
           : safeParseJson<StructuredContent>(raw);
         // [2026-12-26] Which angles the writer weighed, and which were already taken: shown in the log, never published.
         const angled = takeAngleNotes(parsed);
-        parsed = angled.article;
+        // [2026-12-28] "[사진: …]" marks leave the text before anything reads it; the scene stays on its heading for the photo search.
+        parsed = takePhotoNotes(angled.article);
+        if (parsed !== angled.article) console.log('[사진 표시] 본문의 [사진: …] 줄을 빼고 사진 찾는 말로 옮겼습니다.');
         for (const note of angled.notes) console.log(`[각도 찾기] ${note}`);
         console.log(`[ContentGenerator] 시도 ${attempt + 1}/${MAX_ATTEMPTS + 1}: JSON 파싱 성공`);
         // [2026-11-04 Release C1] Harmony session: strip harmonyPacket/complementReport from the article FIRST (they must never
@@ -9594,7 +9600,8 @@ export async function generateStructuredContent(
   options: GenerateOptions = {},
 ): Promise<StructuredContent> {
   // The chosen sentence ending arrives inside toneStyle ("friendly+da"); from here on it is a field of its own.
-  const prepared = withSentenceEnding(source);
+  // [2026-12-28] So does the title of a pasted LEWORD guide: it becomes this post's fixed title.
+  const prepared = withInstructionTitle(withSentenceEnding(source));
   return museGenerationSignal.run(options.signal, () => generateStructuredContentWithRun(prepared, options));
 }
 

@@ -29,7 +29,7 @@ function issueCollectNormalizeTitle(s: string): string {
 function issueCollectBuildHeadingInputs(headingTitles: string[]): Array<{ title: string; body?: string }> {
     const sc = (window as any).currentStructuredContent;
     const scHeadings: any[] = Array.isArray(sc?.headings) ? sc.headings : [];
-    const bodyOf = (h: any): string => String(h?.content || h?.body || h?.summary || '').trim();
+    const bodyOf = (h: any): string => `${h?.photoHint ? `[넣을 사진: ${h.photoHint}]\n` : ''}${String(h?.content || h?.body || h?.summary || '')}`.trim(); // same line as content/photoNotes
 
     return headingTitles.map((title) => {
         const norm = issueCollectNormalizeTitle(title);

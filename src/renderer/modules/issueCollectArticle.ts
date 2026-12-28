@@ -17,7 +17,8 @@ function issueCollectUnifiedText(): string {
 export function issueCollectReadIntro(): string | undefined {
     const sc = (window as any).currentStructuredContent;
     const intro = String(sc?.introduction || sc?.intro || '').trim();
-    if (intro) return intro.slice(0, ISSUE_COLLECT_INTRO_MAX);
+    const cover = String(sc?.coverPhotoHint || '').trim();
+    if (intro) return `${cover ? `[넣을 사진: ${cover}]\n` : ''}${intro.slice(0, ISSUE_COLLECT_INTRO_MAX)}`;
     // 서론이 비면 반자동 편집 본문 앞부분으로 대체 (사용자가 수정한 최신 텍스트)
     const text = issueCollectUnifiedText();
     return text ? text.slice(0, ISSUE_COLLECT_INTRO_MAX) : undefined;

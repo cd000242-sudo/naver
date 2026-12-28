@@ -7,6 +7,7 @@
 
 import type { FetchedCandidate } from './candidateFetcher.js';
 import type { EditorialEvidenceLevel } from './types.js';
+import { PHOTO_HINT_LABEL } from '../../content/photoNotes.js';
 
 export const SCENE_NEED_MAX_CHARS = 60;
 export const PORTRAIT_SUBSTITUTE_TAIL = '(장면 대신 인물 사진)';
@@ -16,6 +17,14 @@ export const SCENE_NEED_PLAN_RULE = `- sceneNeed: 이 문단에 사진으로 보
   "누가 · 무엇을 하는 · 어디/어느 자리의 장면" 형태로 쓴다 (예: "한다감 남편이 미운 우리 새끼 스튜디오에서 눈물을 닦는 장면").
   반드시 그 소제목 본문에 나온 사실만 쓴다. 본문에 없는 행동 · 장소 · 표정을 추정하거나 꾸미지 않는다.
   본문에 장면으로 옮길 사실이 없으면 빈 문자열. "🖼️ 썸네일" · "📝 마무리" 같은 이미지 자리 소제목도 빈 문자열.`;
+
+/** [2026-12-28] The writer named the photo ("[사진: …]", content/photoNotes.ts). Said only when a paragraph really carries one. */
+export function writerSceneRule(texts: ReadonlyArray<string | undefined>): string {
+  return texts.some((text) => text?.includes(`[${PHOTO_HINT_LABEL}`))
+    ? `\n  본문 앞에 「[${PHOTO_HINT_LABEL} …]」 이 있으면 글쓴이가 정해 둔 장면이다. sceneNeed 와 koreanQuery · focusedQuery 는 그 장면부터 찾게 쓰고,
+  방송 · 인스타그램 · 공식 홈페이지처럼 어디서 구하는지 적혀 있으면 그 말도 검색어에 쓴다. 서론에 있으면 대표 사진의 장면이다.`
+    : '';
+}
 
 /** The model's sentence, whitespace collapsed and cut to the limit; undefined for anything that is not a sentence. */
 export function parseSceneNeed(value: unknown): string | undefined {

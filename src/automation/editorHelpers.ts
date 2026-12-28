@@ -34,6 +34,7 @@ import {
   stripBodyHashtagBlocks,
   stripBodyHashtagsFromStructuredContent,
 } from './bodyHashtagCleanup.js';
+import { stripPhotoNotes, takePhotoNotes } from '../content/photoNotes.js';
 import {
   enforceOrdinalLineBreaks,
   stripRepeatedHookBlocks,
@@ -771,6 +772,15 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
       self.log('🧹 본문 내부 해시태그 문단 제거 완료 — 해시태그는 마지막 tail 영역에서만 입력합니다.');
     }
 
+    // [2026-12-28] A post pasted from another AI can still carry "[사진: …]" marks: they are notes for the writer, never text to publish.
+    const structuredWithoutPhotoNotes = takePhotoNotes(structured);
+    if (structuredWithoutPhotoNotes !== structured) {
+      structured = structuredWithoutPhotoNotes;
+      resolved.structuredContent = structured;
+      if (structured.bodyPlain) resolved.content = structured.bodyPlain;
+      self.log('🧹 본문의 [사진: …] 표시를 뺐습니다.');
+    }
+
     // ✅ 본문에서 중복된 CTA 텍스트 제거 (🔗 더 알아보기 등)
     if (structured.bodyPlain) {
       // Strip AI-echoed CTA artifacts only — standalone section dividers must
@@ -807,7 +817,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
 
         // ✅ 수정된 본문에서도 중복된 CTA 텍스트 제거
         let cleanedContent = stripCtaArtifactsFromBody(currentContent.content);
-        cleanedContent = stripBodyHashtagBlocks(cleanedContent);
+        cleanedContent = stripPhotoNotes(stripBodyHashtagBlocks(cleanedContent));
 
         cleanedContent = stripRepeatedHookBlocks(cleanedContent);
         cleanedContent = enforceOrdinalLineBreaks(cleanedContent);

@@ -3,6 +3,7 @@ import { hammingDistance } from '../../crawler/issueHarness/candidateFetcher.js'
 import { fullAutoHeadingTitle } from '../../image/fullAuto/fullAutoImageRequest.js';
 import type { DailyRefillItem } from './dailyImageRefill.js';
 import type { PhotoCheckMode } from '../../crawler/issueHarness/photoCheckMode.js';
+import { withPhotoHint } from '../../content/photoNotes.js';
 
 /**
  * Real-photo slots for a daily post (2026-10-29 사장님 "수집이 실패하지 않게 — 면책 동의했으면 그 사람 책임").
@@ -51,7 +52,8 @@ export function dailyCollectHeadingBodies(headings: unknown): Readonly<Record<st
     const title = fullAutoHeadingTitle(heading);
     const content = typeof heading.content === 'string' ? heading.content.trim() : '';
     const body = content || (typeof heading.body === 'string' ? heading.body.trim() : '');
-    return title && body ? [[title, body]] : [];
+    const read = withPhotoHint(body, (heading as { photoHint?: unknown }).photoHint);
+    return title && read ? [[title, read]] : [];
   }));
 }
 function hostOf(url: string | undefined): string {

@@ -8,6 +8,7 @@ import { isInstagramCandidate } from '../../crawler/issueHarness/instagramPhotoF
 import { collectDailyImages, createDailyCollectDeps, type DailyCollectDeps, type DailyCollectInput, type DailyCollectedImage } from './dailyImageCollect.js';
 import type { DailyRefillItem } from './dailyImageRefill.js';
 import { createSiteNameResolver } from './collectPhotosSiteName.js';
+import { withPhotoHint } from '../../content/photoNotes.js';
 
 /**
  * The "관련 사진 찾기" image engine: instead of drawing an image it collects a real news/article photo per heading
@@ -89,8 +90,8 @@ export async function generateCollectedPhotos(
   if (!title) throw new Error('글 제목이 없어 관련 사진을 찾을 수 없어요.');
   // Each section image item carries its paragraph (sectionContent); the search plan reads it with the title and intro.
   const headingBodies = Object.fromEntries(options.items
-    .filter(item => !item.isThumbnail && String(item.sectionContent || '').trim())
-    .map(item => [item.heading, String(item.sectionContent).trim()]));
+    .filter(item => !item.isThumbnail && (String(item.sectionContent || '').trim() || item.photoHint))
+    .map(item => [item.heading, withPhotoHint(item.sectionContent, item.photoHint)]));
   const abort = new AbortController();
   const watcher = setInterval(() => { if (options.stopCheck?.()) abort.abort(); }, 1000);
   try {

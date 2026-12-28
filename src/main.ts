@@ -4953,6 +4953,7 @@ import { createPublishLane, dailyLeaseOwner } from './main/services/publishLane.
 import { createNoticeFlag, createTrayResidency, parseQuitChoice } from './main/dailyTrayResidency.js';
 import { completeDailyImages } from './main/services/dailyImageRefill.js';
 import { collectDailyImages, createDailyCollectDeps, dailyCollectHeadingBodies } from './main/services/dailyImageCollect.js';
+import { withPhotoHint } from './content/photoNotes.js';
 import { setCollectPhotosLogSink } from './main/services/collectPhotosEngine.js';
 import { dailyRealPhotoLine, generateImagesRealPhotoFirst, rememberPostRealPhotoField, resolveDailyRealPhotoMode } from './main/services/realPhotoFirstMain.js';
 import type { RealPhotoField } from './image/realPhotoFirst/realPhotoField.js';
@@ -6373,7 +6374,7 @@ const handleMultiAccountPublish = async (_event: Electron.IpcMainInvokeEvent, ac
               collect: missing => collectDailyImages({
                 title: dailyTitle, headings: dailyHeadings, slots: missing,
                 headingBodies: dailyCollectHeadingBodies(structuredContent?.headings),
-                intro: String(structuredContent?.introduction || '').slice(0, 1200) || undefined,
+                intro: withPhotoHint(String(structuredContent?.introduction || '').slice(0, 1200), structuredContent?.coverPhotoHint) || undefined,
                 mainKeyword: dailyContext.source.type === 'keyword' ? dailyContext.source.value : undefined,
               }, createDailyCollectDeps({ title: dailyTitle, postId: String(options?.postId || ''), log: sendLog, signal: abortController.signal })) as Promise<any[]>,
             });
