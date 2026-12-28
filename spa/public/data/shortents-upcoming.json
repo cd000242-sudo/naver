@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T03:41:57.203Z",
+ "builtAt": "2026-12-28T03:52:01.060Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,61 +17,28 @@
    ],
    "articles90": 77,
    "recent20": 2,
-   "press": 39,
-   "firstArticleAt": "2026-12-28T02:22:00.000Z",
+   "press": 41,
+   "firstArticleAt": "2026-12-28T02:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 한준호·강금실 등 임명장 수여…직접 격려도",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-28T03:48:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325493&inflow=N"
+    },
+    {
+     "title": "李대통령, 한준호·강유정에 임명장 수여…분위기 일신 모습",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-28T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124576?sid=100"
+    },
     {
      "title": "李대통령, 한준호에 임명장 수여. '절대 신임' 천명",
      "press": "viewsnnews.com",
      "publishedAt": "2026-12-28T03:32:00.000Z",
      "link": "https://www.viewsnnews.com/article?q=240649"
-    },
-    {
-     "title": "한준호에 임명장 준 李대통령…인사 논란 정면돌파(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T03:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009367748?sid=100"
-    },
-    {
-     "title": "李 대통령, 한준호·강유정 등 기관장 9명에 임명장 수여",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-28T03:20:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174705"
-    }
-   ]
-  },
-  {
-   "keyword": "중소기업 자금사정 악화",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-28T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중소기업 10곳 중 7곳 \"올해 자금 사정 어려웠다\"",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-28T03:36:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045371"
-    },
-    {
-     "title": "중소기업 10곳 중 7곳 \"올해 자금 사정 악화\"…내년엔 돈 빌리기 더 어려...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-28T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048123?sid=101"
-    },
-    {
-     "title": "\"내년엔 더욱 힘들 것\" 중소기업 10곳 중 7곳 자금난 호소",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625320?sid=101"
     }
    ]
   },
@@ -80,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 14,
+   "articles90": 18,
+   "recent20": 3,
+   "press": 17,
    "firstArticleAt": "2026-12-28T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강남·이태원 유흥가 중심 마약 범죄 집중 수사…래퍼 등 71명 검거",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-28T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413604?sid=102"
+     "title": "‘쇼미더머니’ 단골 래퍼도 걸렸다…강남·이태원 마약사범 71명 검거",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T03:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575603?sid=102"
     },
     {
-     "title": "래퍼·BJ까지…강남·이태원 유흥가 마약사범 71명 검거",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-28T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001240906?sid=102"
+     "title": "강남·이태원 유흥가 마약사범 71명 검거 … 래퍼·BJ도 무더기 적발",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-28T03:44:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850181.html"
     },
     {
-     "title": "래퍼·BJ에 10대 청소년까지…마약사범 71명 무더기 적발",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-28T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001277699?sid=102"
+     "title": "래퍼·BJ·유튜버 등 71명 검거…강남·이태원 유흥가 마약 적발",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-28T03:42:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793117"
     }
    ]
   },
@@ -132,10 +99,10 @@
      "link": "https://www.etoday.co.kr/news/view/2665634"
     },
     {
-     "title": "중기부, 내년 소상공인 정책자금 4.5조 공급…대출이자도 지원",
-     "press": "biz.chosun.com",
+     "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
+     "press": "sedaily.com",
      "publishedAt": "2026-12-28T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214330?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/011/0004697116?sid=101"
     }
    ]
   },
@@ -144,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T02:21:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-28T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "당정, 공공기관 청년 채용 늘린다…“경력직만 찾으면 어디서 경력 쌓나...",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-28T03:48:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=925358"
+    },
     {
      "title": "제주 4대 과기원 연합캠퍼스·그린 AI 데이터센터 구축 본격 논의",
      "press": "news1.kr",
@@ -162,12 +135,38 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-28T03:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005625316?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "오세훈 시장 간담회 발언",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T02:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[현장] 오세훈 서울시장 \"재초환은 분명한 이중과세\"…서울시·전재연,...",
+     "press": "news.ifm.kr",
+     "publishedAt": "2026-12-28T03:48:00.000Z",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=488496"
     },
     {
-     "title": "당정, 청년 일자리 확대 총력전…청년들 “고용·창업 보호책 마련해야...",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-28T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003501329?sid=100"
+     "title": "오세훈 \"재초환 손봐야…부동산 문제 서울시 핑계대는 정부 한심\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T03:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413606?sid=102"
+    },
+    {
+     "title": "오세훈, 재건축조합 간담회서 정부 직격…“나쁘고 비겁한 대통령”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-28T03:24:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612280071?mtm_campaign=naver"
     }
    ]
   },
@@ -178,12 +177,18 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-28T02:16:00.000Z",
+   "firstArticleAt": "2026-12-28T02:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'AI 대부' 힌턴 교수 \"내년 체르노빌 같은 AI 대재앙 올 수도\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-28T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001169383?sid=104"
+    },
     {
      "title": "'AI 대부' 힌턴의 섬뜩한 경고…\"내년 '체르노빌' 같은 대재앙 가능성\"",
      "press": "biz.sbs.co.kr",
@@ -195,21 +200,15 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-28T02:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014409596?sid=104"
-    },
-    {
-     "title": "AI대부 힌턴 “내년 체르노빌 같은 재앙 겪을 가능성 높아”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-28T02:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003772843?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 554,
-  "matched": 239,
-  "avgLeadMin": 1468,
+  "flagged": 548,
+  "matched": 236,
+  "avgLeadMin": 1486,
   "recent": [
    {
     "keyword": "트럼프 아이젠코트 회담",
