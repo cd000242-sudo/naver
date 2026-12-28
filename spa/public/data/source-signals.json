@@ -8,15 +8,15 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "이재명 대통령 임명장 수여",
-          "title": "이재명 대통령 임명장 수여",
-          "rawKeyword": "이재명 대통령 임명장 수여",
+          "keyword": "이재명 대통령 임명장",
+          "title": "이재명 대통령 임명장",
+          "rawKeyword": "이재명 대통령 임명장",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
             "이재명 대통령",
-            "임명장 수여식",
+            "이재명 대통령 임기",
             "이재명 지지율",
             "이재명 탄핵",
             "이재명 임기",
@@ -29,11 +29,32 @@
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "오세훈 시장 간담회 발언",
-          "title": "오세훈 시장 간담회 발언",
-          "rawKeyword": "오세훈 시장 간담회 발언",
+          "keyword": "한은 노조 지방 이전 반대",
+          "title": "한은 노조 지방 이전 반대",
+          "rawKeyword": "한은 노조 지방 이전 반대",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "한은노조",
+            "지방이전",
+            "노조 뜻",
+            "노조미",
+            "현대차 노조",
+            "항운노조",
+            "금융노조",
+            "사사키 노조미"
+          ],
+          "expansionSeed": "노조"
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "오세훈 시장 간담회 인사말",
+          "title": "오세훈 시장 간담회 인사말",
+          "rawKeyword": "오세훈 시장 간담회 인사말",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
           "source": "naver",
           "expansions": [
             "오세훈시장",
@@ -42,40 +63,40 @@
             "오세훈 관련주",
             "오세훈 엑소",
             "오세훈 학력",
-            "발언 뜻",
-            "소신발언"
+            "연말 인사말",
+            "새해 인사말"
           ],
           "expansionSeed": "오세훈"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "리트 만점자 AI 수사",
-          "title": "리트 만점자 AI 수사",
-          "rawKeyword": "리트 만점자 AI 수사",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "리트냥이",
-            "리트 시험",
-            "리트 이진우",
-            "리트 뜻",
-            "리트 기출",
-            "수사 뜻",
-            "옥중 수사 ~죽은 자의 마지막 순간을 보는 남자~",
-            "수사반장"
-          ],
-          "expansionSeed": "리트"
-        },
-        {
           "id": "naver-4",
           "rank": 4,
+          "keyword": "과학영재학교 지정",
+          "title": "과학영재학교 지정",
+          "rawKeyword": "과학영재학교 지정",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "세종과학영재학교",
+            "한국과학영재학교",
+            "인천과학영재학교",
+            "서울과학영재학교",
+            "부산과학영재학교",
+            "과학영재학교 몇개",
+            "과학영재학교 뜻",
+            "과학영재학교1등"
+          ],
+          "expansionSeed": "과학영재학교"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
           "keyword": "수지 다양한 노력",
           "title": "수지 다양한 노력",
           "rawKeyword": "수지 다양한 노력",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 96,
           "source": "naver",
           "expansions": [
             "수지 나무위키",
@@ -90,88 +111,34 @@
           "expansionSeed": "수지"
         },
         {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "이기인",
-          "title": "이기인",
-          "rawKeyword": "이기인",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "개혁신당 이기인",
-            "이기인 단식",
-            "이기인의원",
-            "이기인학력",
-            "이기인프로필",
-            "이기인개혁신당",
-            "이기인다식장소"
-          ],
-          "expansionSeed": "이기인"
-        },
-        {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "2027 소상공인 정책자금",
-          "title": "2027 소상공인 정책자금",
-          "rawKeyword": "2027 소상공인 정책자금",
+          "keyword": "리트 만점자 AI 수사",
+          "title": "리트 만점자 AI 수사",
+          "rawKeyword": "리트 만점자 AI 수사",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "2027 소상공인 정책자금 언제",
-            "2027 소상공인 정책자금 신청 방법",
-            "2027 소상공인 정책자금 매출",
-            "2027소상공인 정책자금 대출언제쯤",
-            "2027소상공인 정책자금대출한도"
+            "리트냥이",
+            "리트 시험",
+            "리트 이진우",
+            "리트 뜻",
+            "리트 기출",
+            "수사 뜻",
+            "옥중 수사 ~죽은 자의 마지막 순간을 보는 남자~",
+            "수사반장"
           ],
-          "expansionSeed": "2027 소상공인 정책자금"
+          "expansionSeed": "리트"
         },
         {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "하이닉스 주가 다운사이클 유지",
-          "title": "하이닉스 주가 다운사이클 유지",
-          "rawKeyword": "하이닉스 주가 다운사이클 유지",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "하이닉스 주가",
-            "SK하이닉스 주가",
-            "sk하이닉스",
-            "하이닉스 배당금",
-            "하이닉스 adr",
-            "sk하이닉스 채용",
-            "하이닉스 성과급",
-            "에스케이하이닉스"
-          ],
-          "expansionSeed": "하이닉스"
-        },
-        {
-          "id": "naver-8",
-          "rank": 8,
-          "keyword": "한국고속철도",
-          "title": "한국고속철도",
-          "rawKeyword": "한국고속철도",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "naver",
-          "expansions": [
-            "한국 고속철도 역사",
-            "한국 고속철도 속도",
-            "한국고속철도 최고속도"
-          ],
-          "expansionSeed": "한국고속철도"
-        },
-        {
-          "id": "naver-9",
-          "rank": 9,
           "keyword": "강남 이태원 마약사범 검거",
           "title": "강남 이태원 마약사범 검거",
           "rawKeyword": "강남 이태원 마약사범 검거",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
+          "priority": 94,
           "source": "naver",
           "expansions": [
             "이태원 클라쓰",
@@ -186,25 +153,67 @@
           "expansionSeed": "이태원"
         },
         {
+          "id": "naver-8",
+          "rank": 8,
+          "keyword": "이해욱 회장 사과 촉구",
+          "title": "이해욱 회장 사과 촉구",
+          "rawKeyword": "이해욱 회장 사과 촉구",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "naver",
+          "expansions": [
+            "이해욱회장",
+            "이해욱 김선혜",
+            "dl그룹 이해욱",
+            "이해욱 자녀",
+            "dl 이해욱",
+            "dl이앤씨 이해욱",
+            "대림 이해욱",
+            "대림건설 이해욱"
+          ],
+          "expansionSeed": "이해욱"
+        },
+        {
+          "id": "naver-9",
+          "rank": 9,
+          "keyword": "과천선",
+          "title": "과천선",
+          "rawKeyword": "과천선",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "naver",
+          "expansions": [
+            "위례과천선 노선도",
+            "위례과천선",
+            "과천 선바위 맛집",
+            "과천 선바위 카페",
+            "위례과천선 우면역",
+            "위례과천선 자곡역",
+            "의왕 위례과천선",
+            "위례과천선 착공"
+          ],
+          "expansionSeed": "과천선"
+        },
+        {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "타라소바 별세 79세",
-          "title": "타라소바 별세 79세",
-          "rawKeyword": "타라소바 별세 79세",
+          "keyword": "NC 2027시즌 코치진 확정",
+          "title": "NC 2027시즌 코치진 확정",
+          "rawKeyword": "NC 2027시즌 코치진 확정",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "79세 띠",
-            "79세 몇년생",
-            "79세 간병인보험",
-            "79세 띠 무슨 띠",
-            "별세 뜻",
-            "배우 김혜숙 별세",
-            "나문희 별세",
-            "이순재 별세"
+            "NC 김주원",
+            "원더독스 코치진",
+            "삼성 코치진",
+            "SOOP 수퍼스 코치진",
+            "기아 코치진",
+            "롯데 코치진",
+            "한화이글스 코치진",
+            "삼성 코치진 명단"
           ],
-          "expansionSeed": "79세"
+          "expansionSeed": "NC"
         }
       ]
     },
@@ -215,11 +224,32 @@
         {
           "id": "daum-1",
           "rank": 1,
+          "keyword": "권영선 향년 37세 별세",
+          "title": "권영선 향년 37세 별세",
+          "rawKeyword": "권영선 향년 37세 별세",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "daum",
+          "expansions": [
+            "권영선 피아니스트",
+            "피아니스트 권영선",
+            "권영선 피아노",
+            "피아노 권영선",
+            "별세 뜻",
+            "배우 김혜숙 별세",
+            "나문희 별세",
+            "이순재 별세"
+          ],
+          "expansionSeed": "권영선"
+        },
+        {
+          "id": "daum-2",
+          "rank": 2,
           "keyword": "고현준 SBS 하차 통보",
           "title": "고현준 SBS 하차 통보",
           "rawKeyword": "고현준 SBS 하차 통보",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 99,
           "source": "daum",
           "expansions": [
             "고현준의 뉴스 브리핑",
@@ -234,76 +264,90 @@
           "expansionSeed": "고현준"
         },
         {
-          "id": "daum-2",
-          "rank": 2,
-          "keyword": "권영선 향년 37세",
-          "title": "권영선 향년 37세",
-          "rawKeyword": "권영선 향년 37세",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "daum",
-          "expansions": [
-            "권영선 피아니스트",
-            "피아니스트 권영선",
-            "권영선 피아노",
-            "피아노 권영선",
-            "37세 띠",
-            "김전일 37세",
-            "37세 몇년생",
-            "향년 뜻"
-          ],
-          "expansionSeed": "권영선"
-        },
-        {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "리트 만점자 수사",
-          "title": "리트 만점자 수사",
-          "rawKeyword": "리트 만점자 수사",
+          "keyword": "신인감독 김연경 시즌2",
+          "title": "신인감독 김연경 시즌2",
+          "rawKeyword": "신인감독 김연경 시즌2",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "daum",
           "expansions": [
-            "리트냥이",
-            "리트 시험",
-            "리트 이진우",
-            "리트 뜻",
-            "리트 기출",
-            "수사 뜻",
-            "옥중 수사 ~죽은 자의 마지막 순간을 보는 남자~",
-            "수사반장"
+            "신인감독 김연경2"
           ],
-          "expansionSeed": "리트"
+          "expansionSeed": "신인감독 김연경 시즌2"
         },
         {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "중소기업 자금사정 악화",
-          "title": "중소기업 자금사정 악화",
-          "rawKeyword": "중소기업 자금사정 악화",
+          "keyword": "한국은행 세종 이전",
+          "title": "한국은행 세종 이전",
+          "rawKeyword": "한국은행 세종 이전",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "daum",
           "expansions": [
-            "중소기업 소득세 감면",
-            "중소기업 청년 지원금",
-            "중소기업중앙회",
-            "중소기업진흥공단",
-            "중소기업 기준",
-            "중소기업현황시스템",
-            "중소기업 전세대출",
-            "중소기업 지원금"
+            "한국은행 세종 이전 이유",
+            "한국은행 세종 이전 확정",
+            "한국은행 세종 이전 부지",
+            "한국은행 세종 이전 시기",
+            "한국은행 세종 이전 위치",
+            "한국은행 세종 이전 발표",
+            "한국은행 세종 이전 언제",
+            "한국은행 세종 이전 비용"
           ],
-          "expansionSeed": "중소기업"
+          "expansionSeed": "한국은행 세종 이전"
         },
         {
           "id": "daum-5",
           "rank": 5,
+          "keyword": "노령연금 수급자격",
+          "title": "노령연금 수급자격",
+          "rawKeyword": "노령연금 수급자격",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "daum",
+          "expansions": [
+            "기초노령연금 수급자격",
+            "노령연금 수급자격 재산",
+            "노령연금 수급자격 나이",
+            "노령연금 수급자격 소득",
+            "노령연금 수급자격 자동차",
+            "노령연금 수급자격 조회",
+            "노령연금 수급자격 재산금액",
+            "노령연금 수급자격 금융재산"
+          ],
+          "expansionSeed": "노령연금 수급자격"
+        },
+        {
+          "id": "daum-6",
+          "rank": 6,
+          "keyword": "조희대 측 의견서 제출",
+          "title": "조희대 측 의견서 제출",
+          "rawKeyword": "조희대 측 의견서 제출",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "daum",
+          "expansions": [
+            "조희대 탄핵 이유",
+            "조희대 탄핵",
+            "조희대 대법원장",
+            "조희대 윤석열",
+            "조희대 나무위키",
+            "조희대 탄핵 반대",
+            "조희대 임기",
+            "조희대프로필"
+          ],
+          "expansionSeed": "조희대"
+        },
+        {
+          "id": "daum-7",
+          "rank": 7,
           "keyword": "허경환 예비신부",
           "title": "허경환 예비신부",
           "rawKeyword": "허경환 예비신부",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 94,
           "source": "daum",
           "expansions": [
             "허경환 예비신부 직업",
@@ -312,13 +356,55 @@
           "expansionSeed": "허경환 예비신부"
         },
         {
-          "id": "daum-6",
-          "rank": 6,
-          "keyword": "리사 올해 아시아 최고 승자",
-          "title": "리사 올해 아시아 최고 승자",
-          "rawKeyword": "리사 올해 아시아 최고 승자",
+          "id": "daum-8",
+          "rank": 8,
+          "keyword": "이진욱 실조찬 인터뷰",
+          "title": "이진욱 실조찬 인터뷰",
+          "rawKeyword": "이진욱 실조찬 인터뷰",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
+          "priority": 93,
+          "source": "daum",
+          "expansions": [
+            "이진욱 나무위키",
+            "이진욱 수지",
+            "수지 이진욱",
+            "이진욱 판결문",
+            "이진욱 리즈",
+            "수지 이진욱 영화",
+            "실조찬무대인사",
+            "실조찬 시사회"
+          ],
+          "expansionSeed": "이진욱"
+        },
+        {
+          "id": "daum-9",
+          "rank": 9,
+          "keyword": "한식당 폐업",
+          "title": "한식당 폐업",
+          "rawKeyword": "한식당 폐업",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "daum",
+          "expansions": [
+            "근처 한식당",
+            "다낭 한식당",
+            "지강한식당",
+            "미래로한식당",
+            "나트랑 한식당",
+            "도현한식당",
+            "괌 한식당",
+            "폐업지원금"
+          ],
+          "expansionSeed": "한식당"
+        },
+        {
+          "id": "daum-10",
+          "rank": 10,
+          "keyword": "리사 아시아 올해 최고 인물 선정",
+          "title": "리사 아시아 올해 최고 인물 선정",
+          "rawKeyword": "리사 아시아 올해 최고 인물 선정",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 91,
           "source": "daum",
           "expansions": [
             "블랙핑크 리사",
@@ -331,83 +417,6 @@
             "리사수"
           ],
           "expansionSeed": "리사"
-        },
-        {
-          "id": "daum-7",
-          "rank": 7,
-          "keyword": "래퍼 BJ 마약 유통 투약",
-          "title": "래퍼 BJ 마약 유통 투약",
-          "rawKeyword": "래퍼 BJ 마약 유통 투약",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "daum",
-          "expansions": [
-            "래퍼런스",
-            "래퍼 원",
-            "래퍼여친구함",
-            "행주 래퍼",
-            "칸 래퍼",
-            "루피 래퍼",
-            "고등래퍼",
-            "고등래퍼2"
-          ],
-          "expansionSeed": "래퍼"
-        },
-        {
-          "id": "daum-8",
-          "rank": 8,
-          "keyword": "곽상언 국회의원",
-          "title": "곽상언 국회의원",
-          "rawKeyword": "곽상언 국회의원",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "daum",
-          "expansions": [
-            "곽상언의원",
-            "곽상언 나무위키",
-            "국회의원 선거",
-            "국회의원 월급",
-            "국회의원 25시",
-            "다음 국회의원 선거일",
-            "국회의원 의석수",
-            "국회의원 임기"
-          ],
-          "expansionSeed": "곽상언"
-        },
-        {
-          "id": "daum-9",
-          "rank": 9,
-          "keyword": "교차로 횡단보도 이격",
-          "title": "교차로 횡단보도 이격",
-          "rawKeyword": "교차로 횡단보도 이격",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "daum",
-          "expansions": [
-            "교차로구인구직",
-            "교차로부동산",
-            "순천교차로",
-            "교차로 뜻",
-            "울산교차로",
-            "대전교차로",
-            "청주교차로",
-            "순광교차로"
-          ],
-          "expansionSeed": "교차로"
-        },
-        {
-          "id": "daum-10",
-          "rank": 10,
-          "keyword": "신인감독 김연경 시즌2",
-          "title": "신인감독 김연경 시즌2",
-          "rawKeyword": "신인감독 김연경 시즌2",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 91,
-          "source": "daum",
-          "expansions": [
-            "신인감독 김연경2"
-          ],
-          "expansionSeed": "신인감독 김연경 시즌2"
         }
       ]
     },
@@ -418,100 +427,102 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "이재명 대통령 수여",
-          "title": "이재명 대통령 수여",
-          "rawKeyword": "이재명 대통령 수여",
+          "keyword": "지방 이전 반대",
+          "title": "지방 이전 반대",
+          "rawKeyword": "지방 이전 반대",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "이재명 대통령",
-            "이재명 대통령 임기",
-            "이재명 지지율",
-            "이재명 탄핵",
-            "이재명 임기",
-            "이재명 재판",
-            "이재명 탄핵 집회",
-            "이재명 계엄"
+            "지방 이전 반대 시위",
+            "한국은행 지방이전 반대",
+            "공공기관 지방이전 반대"
           ],
-          "expansionSeed": "이재명"
+          "expansionSeed": "지방 이전 반대"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "오세훈 시장",
-          "title": "오세훈 시장",
-          "rawKeyword": "오세훈 시장",
+          "keyword": "공유 소아암 기부",
+          "title": "공유 소아암 기부",
+          "rawKeyword": "공유 소아암 기부",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "오세훈시장"
+            "공유 송혜교",
+            "공유 나무위키",
+            "송혜교 공유",
+            "공유 프로필",
+            "공유 장도연",
+            "공유 아역",
+            "공유기",
+            "공유 임수정"
           ],
-          "expansionSeed": "오세훈 시장"
+          "expansionSeed": "공유"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "실조찬 수지 노력",
-          "title": "실조찬 수지 노력",
-          "rawKeyword": "실조찬 수지 노력",
+          "keyword": "김정관 장관 조선",
+          "title": "김정관 장관 조선",
+          "rawKeyword": "김정관 장관 조선",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "수지 실조찬",
-            "실조찬무대인사",
-            "실조찬 시사회",
-            "실조찬 영화",
-            "실조찬 예매",
-            "실조찬 후기",
-            "실조찬 책",
-            "실조찬 쿠키"
+            "조선힙합",
+            "조선대학교",
+            "TV조선 뉴스9",
+            "조선일보",
+            "조선 왕 계보",
+            "조선호텔",
+            "조선대",
+            "조선델리"
           ],
-          "expansionSeed": "실조찬"
+          "expansionSeed": "조선"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "하이닉스 주가",
-          "title": "하이닉스 주가",
-          "rawKeyword": "하이닉스 주가",
+          "keyword": "NC 2027시즌 코칭스태프",
+          "title": "NC 2027시즌 코칭스태프",
+          "rawKeyword": "NC 2027시즌 코칭스태프",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "SK하이닉스 주가",
-            "삼성전자 하이닉스 주가",
-            "SK하이닉스 주가 전망",
-            "하이닉스 주가전망",
-            "에스케이하이닉스 주가",
-            "삼성전자 sk하이닉스 주가",
-            "오늘 sk하이닉스 주가",
-            "sl하이닉스 주가"
+            "NC 김주원",
+            "한화이글스 코칭스태프",
+            "코칭스태프 뜻",
+            "2027시즌 야구개막",
+            "2027시즌 k리그",
+            "2027시즌 개막일",
+            "2027시즌 개막",
+            "nc다이노스"
           ],
-          "expansionSeed": "하이닉스 주가"
+          "expansionSeed": "NC"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "이해욱 회장 촉구",
-          "title": "이해욱 회장 촉구",
-          "rawKeyword": "이해욱 회장 촉구",
+          "keyword": "마약 71명 검거",
+          "title": "마약 71명 검거",
+          "rawKeyword": "마약 71명 검거",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "이해욱회장",
-            "이해욱 김선혜",
-            "dl그룹 이해욱",
-            "이해욱 자녀",
-            "dl 이해욱",
-            "dl이앤씨 이해욱",
-            "대림 이해욱",
-            "대림건설 이해욱"
+            "마약계란장",
+            "마약왕",
+            "마약검사",
+            "마약 증상",
+            "부산마약변호사",
+            "한외마약",
+            "인천마약변호사",
+            "검거 뜻"
           ],
-          "expansionSeed": "이해욱"
+          "expansionSeed": "마약"
         }
       ]
     },
@@ -1598,11 +1609,301 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "화사 공연료 4억원설..젠슨 황이 좋아해서? 대만 기업 섭외 배경 관심",
+          "title": "화사 공연료 4억원설..젠슨 황이 좋아해서? 대만 기업 섭외 배경 관심",
+          "rawKeyword": "화사 공연료 4억원설..젠슨 황이 좋아해서? 대만 기업 섭외 배경 관심",
+          "description": "스타뉴스 최신 기사 · 화사 공연료 4억원설..젠슨 황이 좋아해서? 대만 기업 섭외 배경 관심",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/28/2026122813461961519",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "화사 굿굿바이",
+            "화사 치킨",
+            "화사 숏컷",
+            "화사 다이어트",
+            "화사랑",
+            "관심법",
+            "관심 뜻",
+            "관심 영어로"
+          ],
+          "expansionSeed": "화사",
+          "ago": "4분 전",
+          "agoMinutes": 4,
+          "publishedLabel": "2026-12-28T05:04:24.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122813461961519_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "화사 공연료 4억원설..젠슨 황이 좋아해서? 대만 기업 섭외 배경 관심 최신 이슈와 핵심 내용 정리",
+              "home": "화사 공연료 4억원설..젠슨 황이 좋아해서? 대만 기업 섭외 배경 관심, 화사 공연료 4억원설..젠슨 황이 좋아해서? 대만 기업 섭외 배경 관심 관련 확인할 점",
+              "topic": "화사 공연료 4억원설..젠슨 황이 좋아해서? 대만 기업 섭외 배경 관심",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 화사 공연료 4억원설..젠슨 황이 좋아해서? 대만 기업 섭외 배경 관심",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/28/2026122813461961519",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122813461961519_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "화사 공연료 4억원설..젠슨 황이 좋아해서? 대만 기업 섭외 배경 관심"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-28T05:09:41.600Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "아이유 깜짝 등장..크러쉬, 연말콘 'CRUSH H♥UR' 성료",
+          "title": "아이유 깜짝 등장..크러쉬, 연말콘 'CRUSH H♥UR' 성료",
+          "rawKeyword": "아이유 깜짝 등장..크러쉬, 연말콘 'CRUSH H♥UR' 성료",
+          "description": "스타뉴스 최신 기사 · 아이유 깜짝 등장..크러쉬, 연말콘 'CRUSH H♥UR' 성료",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/28/2026122813500272123",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "아이유 나무위키",
+            "아이유베개",
+            "아이유 이종석",
+            "아이유 콘서트",
+            "아이유 드라마",
+            "아이유 인스타",
+            "아이유 변우석",
+            "아이유 노래"
+          ],
+          "expansionSeed": "아이유",
+          "ago": "10분 전",
+          "agoMinutes": 10,
+          "publishedLabel": "2026-12-28T04:58:31.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122813500272123_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "아이유 깜짝 등장..크러쉬, 연말콘 'CRUSH H♥UR' 성료 최신 이슈와 핵심 내용 정리",
+              "home": "아이유 깜짝 등장..크러쉬, 연말콘 'CRUSH H♥UR' 성료, 아이유 깜짝 등장..크러쉬, 연말콘 'CRUSH H♥UR' 성료 관련 확인할 점",
+              "topic": "아이유 깜짝 등장..크러쉬, 연말콘 'CRUSH H♥UR' 성료",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 아이유 깜짝 등장..크러쉬, 연말콘 'CRUSH H♥UR' 성료",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/28/2026122813500272123",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122813500272123_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "아이유 깜짝 등장..크러쉬, 연말콘 'CRUSH H♥UR' 성료"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-28T05:09:41.600Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "이병헌, 손석우 대표와 손잡고 '20년만 퇴사설'..BH 측 \"아직 정리된 바 없어\"",
+          "title": "이병헌, 손석우 대표와 손잡고 '20년만 퇴사설'..BH 측 \"아직 정리된 바 없어\"",
+          "rawKeyword": "이병헌, 손석우 대표와 손잡고 '20년만 퇴사설'..BH 측 \"아직 정리된 바 없어\"",
+          "description": "스타뉴스 최신 기사 · 이병헌, 손석우 대표와 손잡고 '20년만 퇴사설'..BH 측 \"아직 정리된 바 없어\"",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/28/2026122813370754741",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "정리된꿈",
+            "정리된밭꿈",
+            "정리된집안꿈",
+            "정리된 영어 뜻",
+            "정리된우산꿈",
+            "정리된그릇꿈",
+            "이병헌 영화",
+            "이병헌 나무위키"
+          ],
+          "expansionSeed": "이병헌",
+          "ago": "12분 전",
+          "agoMinutes": 12,
+          "publishedLabel": "2026-12-28T04:56:13.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122813370754741_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "이병헌, 손석우 대표와 손잡고 '20년만 퇴사설'..BH 측 \"아직 정리된 바 없어\" 최신 이슈와 핵심 내용 정리",
+              "home": "이병헌, 손석우 대표와 손잡고 '20년만 퇴사설'..BH 측 \"아직 정리된 바 없어\", 이병헌, 손석우 대표와 손잡고 '20년만 퇴사설'..BH 측 \"아직 정리된 바 없어\" 관련 확인할 점",
+              "topic": "이병헌, 손석우 대표와 손잡고 '20년만 퇴사설'..BH 측 \"아직 정리된 바 없어\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 이병헌, 손석우 대표와 손잡고 '20년만 퇴사설'..BH 측 \"아직 정리된 바 없어\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/28/2026122813370754741",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122813370754741_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "이병헌, 손석우 대표와 손잡고 '20년만 퇴사설'..BH 측 \"아직 정리된 바 없어\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-28T05:09:41.600Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
+          "keyword": "'31기 순자♥' 경수, 사장의 막중한 임무..쏟아지는 눈에 \"제설 작전\"",
+          "title": "'31기 순자♥' 경수, 사장의 막중한 임무..쏟아지는 눈에 \"제설 작전\"",
+          "rawKeyword": "'31기 순자♥' 경수, 사장의 막중한 임무..쏟아지는 눈에 \"제설 작전\"",
+          "description": "스타뉴스 최신 기사 · '31기 순자♥' 경수, 사장의 막중한 임무..쏟아지는 눈에 \"제설 작전\"",
+          "priority": 97,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/28/2026122813344585550",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "31기 옥순",
+            "31기 영자",
+            "31기 순자",
+            "31기 정희",
+            "나는솔로 31기",
+            "31기 상철",
+            "31기 영숙",
+            "31기 경수"
+          ],
+          "expansionSeed": "31기",
+          "ago": "22분 전",
+          "agoMinutes": 22,
+          "publishedLabel": "2026-12-28T04:46:03.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122813344585550_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'31기 순자♥' 경수, 사장의 막중한 임무..쏟아지는 눈에 \"제설 작전\" 최신 이슈와 핵심 내용 정리",
+              "home": "'31기 순자♥' 경수, 사장의 막중한 임무..쏟아지는 눈에 \"제설 작전\", '31기 순자♥' 경수, 사장의 막중한 임무..쏟아지는 눈에 \"제설 작전\" 관련 확인할 점",
+              "topic": "'31기 순자♥' 경수, 사장의 막중한 임무..쏟아지는 눈에 \"제설 작전\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '31기 순자♥' 경수, 사장의 막중한 임무..쏟아지는 눈에 \"제설 작전\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/28/2026122813344585550",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122813344585550_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'31기 순자♥' 경수, 사장의 막중한 임무..쏟아지는 눈에 \"제설 작전\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-28T05:09:41.600Z"
+          }
+        },
+        {
+          "id": "issue-5",
+          "rank": 5,
+          "keyword": "홍이삭, 9회 전석 매진 소극장 콘서트 '결' 성료..\"새로운 테가 생겼다",
+          "title": "홍이삭, 9회 전석 매진 소극장 콘서트 '결' 성료..\"새로운 테가 생겼다",
+          "rawKeyword": "홍이삭, 9회 전석 매진 소극장 콘서트 '결' 성료..\"새로운 테가 생겼다",
+          "description": "스타뉴스 최신 기사 · 홍이삭, 9회 전석 매진 소극장 콘서트 '결' 성료..\"새로운 테가 생겼다",
+          "priority": 96,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/28/2026122813105948851",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "홍이삭 콘서트",
+            "콘서트 일정",
+            "콘서트 예매",
+            "성시경 콘서트",
+            "개그콘서트",
+            "쌈디 콘서트",
+            "롯데콘서트홀",
+            "부산 콘서트"
+          ],
+          "expansionSeed": "홍이삭",
+          "ago": "52분 전",
+          "agoMinutes": 52,
+          "publishedLabel": "2026-12-28T04:16:33.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122813105948851_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "홍이삭, 9회 전석 매진 소극장 콘서트 '결' 성료..\"새로운 테가 생겼다 최신 이슈와 핵심 내용 정리",
+              "home": "홍이삭, 9회 전석 매진 소극장 콘서트 '결' 성료..\"새로운 테가 생겼다, 홍이삭, 9회 전석 매진 소극장 콘서트 '결' 성료..\"새로운 테가 생겼다 관련 확인할 점",
+              "topic": "홍이삭, 9회 전석 매진 소극장 콘서트 '결' 성료..\"새로운 테가 생겼다",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 홍이삭, 9회 전석 매진 소극장 콘서트 '결' 성료..\"새로운 테가 생겼다",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/28/2026122813105948851",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122813105948851_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "홍이삭, 9회 전석 매진 소극장 콘서트 '결' 성료..\"새로운 테가 생겼다"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-28T05:09:41.600Z"
+          }
+        },
+        {
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "리센느, 흥도 상복도 터졌다…이틀 연속 수상 담은 리액션캠 공개",
           "title": "리센느, 흥도 상복도 터졌다…이틀 연속 수상 담은 리액션캠 공개",
           "rawKeyword": "리센느, 흥도 상복도 터졌다…이틀 연속 수상 담은 리액션캠 공개",
           "description": "스타뉴스 최신 기사 · 리센느, 흥도 상복도 터졌다…이틀 연속 수상 담은 리액션캠 공개",
-          "priority": 100,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/28/2026122812202576622",
           "sourceLabel": "스타뉴스",
@@ -1617,8 +1918,8 @@
             "리센느 제나"
           ],
           "expansionSeed": "리센느",
-          "ago": "8분 전",
-          "agoMinutes": 8,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-28T04:02:39.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122812202576622_1.jpg",
           "insight": {
@@ -1654,13 +1955,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "김혜윤, 팬 사랑도 리액션도 '인기상'",
           "title": "김혜윤, 팬 사랑도 리액션도 '인기상'",
           "rawKeyword": "김혜윤, 팬 사랑도 리액션도 '인기상'",
           "description": "스타뉴스 최신 기사 · 김혜윤, 팬 사랑도 리액션도 '인기상'",
-          "priority": 99,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/28/2026122812200856563",
           "sourceLabel": "스타뉴스",
@@ -1675,8 +1976,8 @@
             "김혜윤 떡볶이"
           ],
           "expansionSeed": "김혜윤",
-          "ago": "29분 전",
-          "agoMinutes": 29,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-28T03:42:11.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122812200856563_1.jpg",
           "insight": {
@@ -1712,13 +2013,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "코르티스, 객석도 무대로 만들었다…대상 2관왕 순간까지 담은 리액션캠",
           "title": "코르티스, 객석도 무대로 만들었다…대상 2관왕 순간까지 담은 리액션캠",
           "rawKeyword": "코르티스, 객석도 무대로 만들었다…대상 2관왕 순간까지 담은 리액션캠",
           "description": "스타뉴스 최신 기사 · 코르티스, 객석도 무대로 만들었다…대상 2관왕 순간까지 담은 리액션캠",
-          "priority": 98,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/28/2026122812155030593",
           "sourceLabel": "스타뉴스",
@@ -1733,8 +2034,8 @@
             "코르티스 redred"
           ],
           "expansionSeed": "코르티스",
-          "ago": "52분 전",
-          "agoMinutes": 52,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-28T03:19:13.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122812155030593_1.jpg",
           "insight": {
@@ -1770,13 +2071,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
-          "keyword": "8세 사진이 졸지에 범죄자로..'그알', 마크툽 어린시절 사진 오용 사과",
-          "title": "8세 사진이 졸지에 범죄자로..'그알', 마크툽 어린시절 사진 오용 사과",
-          "rawKeyword": "8세 사진이 졸지에 범죄자로..'그알', 마크툽 어린시절 사진 오용 사과",
-          "description": "스타뉴스 최신 기사 · 8세 사진이 졸지에 범죄자로..'그알', 마크툽 어린시절 사진 오용 사과",
-          "priority": 97,
+          "id": "issue-9",
+          "rank": 9,
+          "keyword": "8세 사진이 졸지에 가해자로..'그알', 마크툽 어린시절 사진 오용 사과",
+          "title": "8세 사진이 졸지에 가해자로..'그알', 마크툽 어린시절 사진 오용 사과",
+          "rawKeyword": "8세 사진이 졸지에 가해자로..'그알', 마크툽 어린시절 사진 오용 사과",
+          "description": "스타뉴스 최신 기사 · 8세 사진이 졸지에 가해자로..'그알', 마크툽 어린시절 사진 오용 사과",
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/28/2026122811581543566",
           "sourceLabel": "스타뉴스",
@@ -1791,20 +2092,20 @@
             "꿀사과"
           ],
           "expansionSeed": "8세",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-28T03:06:50.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811581543566_1.jpg",
           "insight": {
             "titles": {
-              "seo": "8세 사진이 졸지에 범죄자로..'그알', 마크툽 어린시절 사진 오용 사과 최신 이슈와 핵심 내용 정리",
-              "home": "8세 사진이 졸지에 범죄자로..'그알', 마크툽 어린시절 사진 오용 사과, 8세 사진이 졸지에 범죄자로..'그알', 마크툽 어린시절 사진 오용 사과 관련 확인할 점",
-              "topic": "8세 사진이 졸지에 범죄자로..'그알', 마크툽 어린시절 사진 오용 사과",
+              "seo": "8세 사진이 졸지에 가해자로..'그알', 마크툽 어린시절 사진 오용 사과 최신 이슈와 핵심 내용 정리",
+              "home": "8세 사진이 졸지에 가해자로..'그알', 마크툽 어린시절 사진 오용 사과, 8세 사진이 졸지에 가해자로..'그알', 마크툽 어린시절 사진 오용 사과 관련 확인할 점",
+              "topic": "8세 사진이 졸지에 가해자로..'그알', 마크툽 어린시절 사진 오용 사과",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 8세 사진이 졸지에 범죄자로..'그알', 마크툽 어린시절 사진 오용 사과",
+                "text": "스타뉴스 최신 기사 · 8세 사진이 졸지에 가해자로..'그알', 마크툽 어린시절 사진 오용 사과",
                 "sourceIndex": 0
               }
             ],
@@ -1821,20 +2122,20 @@
               "스타뉴스"
             ],
             "headlines": [
-              "8세 사진이 졸지에 범죄자로..'그알', 마크툽 어린시절 사진 오용 사과"
+              "8세 사진이 졸지에 가해자로..'그알', 마크툽 어린시절 사진 오용 사과"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-28T04:12:03.591Z"
+            "collectedAt": "2026-12-28T05:09:41.600Z"
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "'아린 소속사' 첫 걸그룹 핍, 데뷔 프로모션 새 문법 썼다..신곡에 게임 접목",
           "title": "'아린 소속사' 첫 걸그룹 핍, 데뷔 프로모션 새 문법 썼다..신곡에 게임 접목",
           "rawKeyword": "'아린 소속사' 첫 걸그룹 핍, 데뷔 프로모션 새 문법 썼다..신곡에 게임 접목",
           "description": "스타뉴스 최신 기사 · '아린 소속사' 첫 걸그룹 핍, 데뷔 프로모션 새 문법 썼다..신곡에 게임 접목",
-          "priority": 96,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/music/2026/12/28/2026122811491091042",
           "sourceLabel": "스타뉴스",
@@ -1849,8 +2150,8 @@
             "접목칼"
           ],
           "expansionSeed": "아린",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-28T02:59:57.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811491091042_1.jpg",
           "insight": {
@@ -1884,299 +2185,9 @@
             "extraction": "playwright",
             "collectedAt": "2026-12-28T04:12:03.591Z"
           }
-        },
-        {
-          "id": "issue-6",
-          "rank": 6,
-          "keyword": "'천천히 강렬하게' 공유, 소아암 치료비 1억 기부",
-          "title": "'천천히 강렬하게' 공유, 소아암 치료비 1억 기부",
-          "rawKeyword": "'천천히 강렬하게' 공유, 소아암 치료비 1억 기부",
-          "description": "스타뉴스 최신 기사 · '천천히 강렬하게' 공유, 소아암 치료비 1억 기부",
-          "priority": 95,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/28/2026122811511089545",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "연예인기부",
-            "기부단체",
-            "기부팔찌",
-            "기부금영수증발급명세서",
-            "기부영어로",
-            "물품기부",
-            "소액기부",
-            "천천히 강렬하게"
-          ],
-          "expansionSeed": "천천히",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-28T02:54:37.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811511089545_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'천천히 강렬하게' 공유, 소아암 치료비 1억 기부 최신 이슈와 핵심 내용 정리",
-              "home": "'천천히 강렬하게' 공유, 소아암 치료비 1억 기부, '천천히 강렬하게' 공유, 소아암 치료비 1억 기부 관련 확인할 점",
-              "topic": "'천천히 강렬하게' 공유, 소아암 치료비 1억 기부",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '천천히 강렬하게' 공유, 소아암 치료비 1억 기부",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/28/2026122811511089545",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811511089545_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'천천히 강렬하게' 공유, 소아암 치료비 1억 기부"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-28T04:12:03.591Z"
-          }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "나윤권, 명불허전 명품 보컬..단독 콘서트 성료",
-          "title": "나윤권, 명불허전 명품 보컬..단독 콘서트 성료",
-          "rawKeyword": "나윤권, 명불허전 명품 보컬..단독 콘서트 성료",
-          "description": "스타뉴스 최신 기사 · 나윤권, 명불허전 명품 보컬..단독 콘서트 성료",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/28/2026122811350310272",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "나윤권 콘서트",
-            "성료 뜻",
-            "명불허전 뜻",
-            "명불허전원조골뱅이",
-            "명불허전하하주",
-            "쌍촌동 명불허전",
-            "드라마 명불허전",
-            "명불허전 골뱅이"
-          ],
-          "expansionSeed": "나윤권",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-28T02:51:25.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811350310272_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "나윤권, 명불허전 명품 보컬..단독 콘서트 성료 최신 이슈와 핵심 내용 정리",
-              "home": "나윤권, 명불허전 명품 보컬..단독 콘서트 성료, 나윤권, 명불허전 명품 보컬..단독 콘서트 성료 관련 확인할 점",
-              "topic": "나윤권, 명불허전 명품 보컬..단독 콘서트 성료",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 나윤권, 명불허전 명품 보컬..단독 콘서트 성료",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/28/2026122811350310272",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811350310272_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "나윤권, 명불허전 명품 보컬..단독 콘서트 성료"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-28T04:12:03.591Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "'계약결혼' 오열 황아름, ♥조성재와 '쌍따봉' 첫날..\"진짜 결혼한 기분\"",
-          "title": "'계약결혼' 오열 황아름, ♥조성재와 '쌍따봉' 첫날..\"진짜 결혼한 기분\"",
-          "rawKeyword": "'계약결혼' 오열 황아름, ♥조성재와 '쌍따봉' 첫날..\"진짜 결혼한 기분\"",
-          "description": "스타뉴스 최신 기사 · '계약결혼' 오열 황아름, ♥조성재와 '쌍따봉' 첫날..\"진짜 결혼한 기분\"",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/28/2026122811342551128",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "스트레인저 황아름",
-            "황아름 인스타",
-            "황아름 스트레인저",
-            "미스황 황아름",
-            "황아름 직업",
-            "톤즈의원 황아름",
-            "황아름 의사",
-            "황아름 미스황"
-          ],
-          "expansionSeed": "황아름",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-28T02:47:42.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811342551128_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'계약결혼' 오열 황아름, ♥조성재와 '쌍따봉' 첫날..\"진짜 결혼한 기분\" 최신 이슈와 핵심 내용 정리",
-              "home": "'계약결혼' 오열 황아름, ♥조성재와 '쌍따봉' 첫날..\"진짜 결혼한 기분\", '계약결혼' 오열 황아름, ♥조성재와 '쌍따봉' 첫날..\"진짜 결혼한 기분\" 관련 확인할 점",
-              "topic": "'계약결혼' 오열 황아름, ♥조성재와 '쌍따봉' 첫날..\"진짜 결혼한 기분\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '계약결혼' 오열 황아름, ♥조성재와 '쌍따봉' 첫날..\"진짜 결혼한 기분\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/28/2026122811342551128",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811342551128_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'계약결혼' 오열 황아름, ♥조성재와 '쌍따봉' 첫날..\"진짜 결혼한 기분\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-28T04:12:03.591Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "'천천히 강렬하게' 이하늬 \"출산 후 일 쉬란 말 들어, 이기심 아닐까 고민\"",
-          "title": "'천천히 강렬하게' 이하늬 \"출산 후 일 쉬란 말 들어, 이기심 아닐까 고민\"",
-          "rawKeyword": "'천천히 강렬하게' 이하늬 \"출산 후 일 쉬란 말 들어, 이기심 아닐까 고민\"",
-          "description": "스타뉴스 최신 기사 · '천천히 강렬하게' 이하늬 \"출산 후 일 쉬란 말 들어, 이기심 아닐까 고민\"",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/28/2026122811061789297",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "이하늬 나무위키",
-            "이하늬 윤계상",
-            "이하늬 둘째",
-            "이하늬 노래",
-            "이하늬 자녀",
-            "이하늬 삼촌",
-            "이하늬 드라마",
-            "이하늬 살"
-          ],
-          "expansionSeed": "이하늬",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-28T02:29:17.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811061789297_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'천천히 강렬하게' 이하늬 \"출산 후 일 쉬란 말 들어, 이기심 아닐까 고민\" 최신 이슈와 핵심 내용 정리",
-              "home": "'천천히 강렬하게' 이하늬 \"출산 후 일 쉬란 말 들어, 이기심 아닐까 고민\", '천천히 강렬하게' 이하늬 \"출산 후 일 쉬란 말 들어, 이기심 아닐까 고민\" 관련 확인할 점",
-              "topic": "'천천히 강렬하게' 이하늬 \"출산 후 일 쉬란 말 들어, 이기심 아닐까 고민\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '천천히 강렬하게' 이하늬 \"출산 후 일 쉬란 말 들어, 이기심 아닐까 고민\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/28/2026122811061789297",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811061789297_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'천천히 강렬하게' 이하늬 \"출산 후 일 쉬란 말 들어, 이기심 아닐까 고민\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-28T04:12:03.591Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "'3달러 피자'로 버텼던 추신수, ♥하원미와 한부모가정에 5000만원 기부",
-          "title": "'3달러 피자'로 버텼던 추신수, ♥하원미와 한부모가정에 5000만원 기부",
-          "rawKeyword": "'3달러 피자'로 버텼던 추신수, ♥하원미와 한부모가정에 5000만원 기부",
-          "description": "스타뉴스 최신 기사 · '3달러 피자'로 버텼던 추신수, ♥하원미와 한부모가정에 5000만원 기부",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/28/2026122811082629346",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "연예인기부",
-            "기부단체",
-            "기부팔찌",
-            "기부금영수증발급명세서",
-            "기부영어로",
-            "물품기부",
-            "소액기부",
-            "3달러 한국돈"
-          ],
-          "expansionSeed": "3달러",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-28T02:23:54.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811082629346_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'3달러 피자'로 버텼던 추신수, ♥하원미와 한부모가정에 5000만원 기부 최신 이슈와 핵심 내용 정리",
-              "home": "'3달러 피자'로 버텼던 추신수, ♥하원미와 한부모가정에 5000만원 기부, '3달러 피자'로 버텼던 추신수, ♥하원미와 한부모가정에 5000만원 기부 관련 확인할 점",
-              "topic": "'3달러 피자'로 버텼던 추신수, ♥하원미와 한부모가정에 5000만원 기부",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '3달러 피자'로 버텼던 추신수, ♥하원미와 한부모가정에 5000만원 기부",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/28/2026122811082629346",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122811082629346_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'3달러 피자'로 버텼던 추신수, ♥하원미와 한부모가정에 5000만원 기부"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-28T04:12:03.591Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-28T04:14:09.085Z"
+  "updatedAt": "2026-12-28T05:11:37.478Z"
 }
