@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T20:18:16.658Z",
+ "builtAt": "2026-12-28T20:28:20.764Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,48 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "김민석 징계 기각",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T19:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“탄핵 철회 주장하면 징계” … 위기감에 강공 나선 당청",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712949?sid=100"
+    },
+    {
+     "title": "김민석 ‘신천지 징계’ 기각…정청래 “민주당, 공정한가”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712959?sid=100"
+    },
+    {
+     "title": "커지는 '曺탄핵 책임론'에…유보 접고 선 그은 김민석",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224672?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "삼성",
    "sources": [
     "google"
    ],
    "articles90": 6,
-   "recent20": 5,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-28T19:34:00.000Z",
    "exclusive": false,
@@ -43,47 +76,14 @@
    ]
   },
   {
-   "keyword": "김민석 징계 기각",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T19:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민석 ‘신천지 징계’ 기각…정청래 “민주당, 공정한가”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712959?sid=100"
-    },
-    {
-     "title": "“탄핵 철회 주장하면 징계” … 위기감에 강공 나선 당청",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712949?sid=100"
-    },
-    {
-     "title": "커지는 '曺탄핵 책임론'에…유보 접고 선 그은 김민석",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-28T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224672?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "헌재 없이 탄핵심판 조희대 측",
+   "keyword": "헌재 탄핵심판 재판관 기피",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-28T19:02:00.000Z",
+   "firstArticleAt": "2026-12-28T19:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -94,16 +94,16 @@
      "link": "https://n.news.naver.com/mnews/article/081/0003712950?sid=102"
     },
     {
+     "title": "[사설] 재판관 회피 거부한 헌재, 공정성 논란은 끝나지 않았다",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048286?sid=110"
+    },
+    {
      "title": "조희대 탄핵심판 헌재서 양측 첫 공방…소추 적법성부터 쟁점",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-28T20:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016524442?sid=102"
-    },
-    {
-     "title": "헌재 “재판관 회피없이 曺탄핵심판”… 오늘 첫 변론준비기일",
-     "press": "donga.com",
-     "publishedAt": "2026-12-28T19:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773066?sid=102"
     }
    ]
   },
@@ -142,7 +142,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 506,
+  "flagged": 505,
   "matched": 223,
   "avgLeadMin": 1735,
   "recent": [
