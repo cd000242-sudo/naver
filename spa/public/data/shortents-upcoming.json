@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T16:06:37.509Z",
+ "builtAt": "2026-12-28T16:16:41.618Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -49,30 +49,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
+   "articles90": 11,
+   "recent20": 3,
+   "press": 10,
    "firstArticleAt": "2026-12-28T14:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "조희대 탄핵심판, 대법관 증인 채택 놓고 법리 공방",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-28T16:12:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125079"
+    },
+    {
+     "title": "'재판관 회피' 없이 조희대 탄핵심판...오늘 첫 변론준비기일",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T16:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453160?sid=102"
+    },
+    {
      "title": "헌재, 오늘 조희대 대법원장 탄핵심판 첫 변론준비기일",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-28T16:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012321802?sid=102"
-    },
-    {
-     "title": "헌재 “탄핵심판, 재판관 회피 없이 진행”… 曺 요구 거부",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-28T15:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018039?sid=102"
-    },
-    {
-     "title": "조희대 탄핵심판 첫 준비기일...주요 쟁점·증인채택 등 논의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T15:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453156?sid=102"
     }
    ]
   },
@@ -81,10 +81,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T14:45:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-28T15:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,34 +109,34 @@
    ]
   },
   {
-   "keyword": "소비",
+   "keyword": "경북대 총회 거수 표결",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T14:42:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-28T15:07:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "중고 쇼핑이 일상으로… 글로벌 소비자 47% “매달 구매”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-28T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001893949?sid=101"
+     "title": "'조희대 탄핵 규탄' 경북대 학생총회 99.8% 찬성…전국 최대 규모",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T16:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368998?sid=102"
     },
     {
-     "title": "소비심리 7개월만에 반등…내수 한파 여전",
-     "press": "kado.net",
-     "publishedAt": "2026-12-28T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219516?sid=101"
+     "title": "끓어넘치는 대학가 분노...경북대, 정족수 3배 달해 인터넷접속 먹통",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-28T15:48:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135472"
     },
     {
-     "title": "강원 소비심리 7개월 만에 반등⋯살림살이는 여전히 팍팍",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-28T15:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001241089?sid=101"
+     "title": "‘대법원장 탄핵 규탄’ 경북대 학생총회 5746명 운집…전국 최대 규모",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712940?sid=102"
     }
    ]
   },
@@ -210,7 +210,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-28T14:48:00.000Z",
    "exclusive": false,
@@ -239,7 +239,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 502,
+  "flagged": 503,
   "matched": 225,
   "avgLeadMin": 1772,
   "recent": [
