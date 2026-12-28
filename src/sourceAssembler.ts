@@ -1,5 +1,6 @@
 import { callNaverSearch, naverSearchAvailable, resolveAllNaverCredentials } from './naver/index.js';
 import { isEmptyProductCrawl } from './crawler/storeCrawlSanity.js';
+import { STORE_CRAWL_FAILED, StoreProductGoneError } from './crawler/storeProductGone.js';
 import { isSearchRedirectedToHome, looksLikeEmptySearchResult } from './content/searchRedirectedHome.js';
 import { narrowSearchQueries } from './content/searchQueryNarrowing.js';
 import { parseNaverMobileSearchSnippets } from './content/naverMobileSearchParse.js';
@@ -6736,6 +6737,7 @@ ${reviewSection}`;
           }
         } catch (apiError) {
           console.warn(`[fetchSingleSource] ⚠️ crawlFromAffiliateLink 실패: ${(apiError as Error).message}`);
+          if (apiError instanceof StoreProductGoneError) return { success: false, error: apiError.message };
         }
       }
 
@@ -6806,7 +6808,7 @@ ${ogDesc || `${ogTitle} 상품입니다.`}
       }
 
       console.warn(`[fetchSingleSource] ❌ 스마트스토어/브랜드스토어 모든 방법 실패`);
-      return { success: false, error: '스마트스토어 상품 정보 수집 실패 (OG 폴백 포함)' };
+      return { success: false, error: STORE_CRAWL_FAILED };
     }
 
     // 쇼핑커넥트 후기 모드에서는 도메인 허용목록에 없는 일반 쇼핑몰도
@@ -7296,10 +7298,12 @@ ${reviewSection}
               console.log(`   ⚠️ crawlFromAffiliateLink 재시도도 실패 - 폴백 진행`);
             }
           } catch (retryErr) {
+            if (retryErr instanceof StoreProductGoneError) throw retryErr;
             console.warn(`   ⚠️ crawlFromAffiliateLink 재시도 실패: ${(retryErr as Error).message}`);
           }
         }
       } catch (apiError) {
+        if (apiError instanceof StoreProductGoneError) throw apiError; // a second look shows the same page
         // ✅ [2026-03-15 FIX] 1회 재시도 - 간헐적 크롤링 실패 대응
         console.warn(`   ⚠️ crawlFromAffiliateLink 1차 실패: ${(apiError as Error).message} → 2초 후 재시도...`);
         await new Promise(r => setTimeout(r, 2000));

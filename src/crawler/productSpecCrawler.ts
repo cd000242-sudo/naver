@@ -6,6 +6,7 @@
 import { dropRegulatorySpecLines } from './specLineFilter.js';
 import { stripReviewOptionLabel } from '../content/reviewMaterialHygiene.js';
 import { looksLikeStoreErrorPage } from './storeCrawlSanity.js';
+import { StoreProductGoneError, waitForStoreProduct } from './storeProductGone.js';
 import puppeteer from 'puppeteer-extra';
 import StealthPlugin from 'puppeteer-extra-plugin-stealth';
 import axios from 'axios';
@@ -2609,9 +2610,9 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
           console.log(`[AffiliateCrawler] 📦 스토어 페이지에서 상품 정보 크롤링...`);
 
           // SPA 렌더링 대기
-          try {
-            await bcPage.waitForSelector(STORE_SELECTORS.waitFor, { timeout: 8000 });
-          } catch { console.log('[AffiliateCrawler] ⚠️ 상품명 셀렉터 대기 타임아웃, 계속 진행'); }
+          if (await waitForStoreProduct(bcPage, STORE_SELECTORS.waitFor, 8000) === 'timeout') {
+            console.log('[AffiliateCrawler] ⚠️ 상품명 셀렉터 대기 타임아웃, 계속 진행');
+          }
 
           // [2026-09-03 라이브] 스토어가 429 에러 페이지("[에러] 에러페이지 - 시스템오류")를 주는데도 계속 진행해
           //   스토어 제목을 상품명으로 알고 "성공"을 보고했다 — 재료 0으로 글이 생성됐다. 에러/차단 페이지면 실패다.
@@ -2893,6 +2894,7 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
       } catch (bcErr) {
         console.warn(`[AffiliateCrawler] ⚠️ brandconnect Playwright 실패: ${(bcErr as Error).message}`);
         if (bcPage) { try { const { releasePage: rp } = await import('./crawlerBrowser.js'); await rp(bcPage); } catch {} }
+        if (bcErr instanceof StoreProductGoneError) throw bcErr; // the same address would show the same page again
       }
     }
 
@@ -3146,10 +3148,9 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
 
                 // SPA 렌더링 대기 - 사용자 제공 셀렉터 사용
                 console.log('[AffiliateCrawler] ⏳ 상품 정보 렌더링 대기...');
-                try {
-                    await page.waitForSelector('h3.DCVBehA8ZB, .P2lBbUWPNi h3', { timeout: 10000 });
+                if (await waitForStoreProduct(page, 'h3.DCVBehA8ZB, .P2lBbUWPNi h3', 10000) === 'ready') {
                     console.log('[AffiliateCrawler] ✅ 상품명 셀렉터 발견!');
-                } catch {
+                } else {
                     console.log('[AffiliateCrawler] ⚠️ 상품명 셀렉터 타임아웃');
                 }
 
@@ -3343,6 +3344,7 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
                 if (page) {
                     try { const { releasePage: rp } = await import('./crawlerBrowser.js'); await rp(page); } catch { }
                 }
+                if (playwrightError instanceof StoreProductGoneError) throw playwrightError;
             }
         }
     }

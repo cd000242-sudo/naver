@@ -41,6 +41,7 @@ const GSTOP_NOT_A_STOP = [
   /CONTENT_POLICY_BLOCKED|BLOCK_[A-Z_]{4,}/,
   /키워드 또는 초안|본문 정보가 없습니다|콘텐츠를 추출할 수 없습니다|제목이 없습니다|본문 내용이 없습니다|API 키가 설정되지 않았습니다/,
   /라이선스|PAYWALL/,
+  /상품 페이지를 읽지 못했습니다|상품이 존재하지 않습니다/,
   /쇼핑커넥트 대표 상품 이미지가 없어|SHOPPING_COLLECTED_IMAGES_REQUIRED|OPENAI_ORG_VERIFY_REQUIRED/,
 ];
 const GSTOP_LIMIT = /rate_limited|usage limit|rate limit|too many requests|\b429\b|한도|할당량|quota|구독 사용 한도/i;

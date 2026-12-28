@@ -18,6 +18,7 @@ import os from 'os';
 import fs from 'fs';
 import { chromium } from 'playwright';
 import { AdvancedAutomator } from './advancedAutomator.js';
+import { onCrawlCancelled, throwIfCrawlCancelled } from './crawlCancel.js';
 import {
   checkAdsPowerStatus,
   openAdsPowerBrowser,
@@ -348,12 +349,14 @@ export async function getSharedContext(): Promise<BrowserContext> {
  * - 호출 간 쿨다운 자동 적용 (봇 감지 회피)
  */
 export async function createPage(): Promise<Page> {
+    throwIfCrawlCancelled();
     // 쿨다운 체크
     const elapsed = Date.now() - _lastUsed;
     if (_lastUsed > 0 && elapsed < COOLDOWN_MS) {
         const wait = COOLDOWN_MS - elapsed;
         console.log(`[CrawlerBrowser] ⏳ 쿨다운 ${wait}ms 대기 (봇 감지 회피)...`);
         await new Promise(r => setTimeout(r, wait));
+        throwIfCrawlCancelled();
     }
 
     let context = await getSharedContext();
@@ -394,6 +397,9 @@ export async function createPage(): Promise<Page> {
     _activePages.add(page);
     _lastUsed = Date.now();
     resetAutoCloseTimer();
+    // The stop button closes the page that is open, so nothing keeps waiting on it.
+    const forget = onCrawlCancelled(() => { void releasePage(page); });
+    page.once('close', forget);
 
     console.log(`[CrawlerBrowser] 📄 새 페이지 생성 (활성: ${_activePages.size}개)`);
     return page;
@@ -734,6 +740,7 @@ export async function navigateWithRetry(page: Page, url: string, maxRetries = 3)
     ];
 
     for (let r = 0; r < maxRetries; r++) {
+        throwIfCrawlCancelled();
         console.log(`[CrawlerBrowser] ⚠️ 자동 리트라이 ${r + 1}/${maxRetries}...`);
 
         // 워밍업 페이지 방문

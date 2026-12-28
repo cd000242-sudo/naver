@@ -717,6 +717,13 @@ export class ProgressModal {
             return detail;
         }
 
+        // [2026-12-28] A product page that is gone or unreadable is about the link, not about an engine or its limit.
+        if (/상품이 존재하지 않습니다|상품 페이지를 읽지 못했습니다/.test(message)) {
+            detail.errorType = '🛒 상품 링크 확인';
+            detail.suggestion = '상품 링크를 열어 확인한 뒤 다시 시작해 주세요.';
+            return detail;
+        }
+
         const msgLower = message.toLowerCase();
 
         // 할당량/Rate Limit 감지 (✅ [2026-02-13] 정밀 조건: 'exceeded' 단독은 오탐 유발하므로 제거)
