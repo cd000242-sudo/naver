@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T09:54:12.622Z",
+ "builtAt": "2026-12-28T10:04:16.242Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,15 +13,21 @@
   {
    "keyword": "트럼프 쿠바 정밀 타격 성공",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 77,
-   "recent20": 8,
-   "press": 60,
-   "firstArticleAt": "2026-12-28T08:25:00.000Z",
+   "articles90": 65,
+   "recent20": 3,
+   "press": 48,
+   "firstArticleAt": "2026-12-28T08:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'공격 성공적' 미국, 쿠바 전격 공습…쿠바는 반발",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T10:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048261?sid=104"
+    },
     {
      "title": "트럼프 미 대통령 “미군 쿠바에 대한 정밀 타격 단행”",
      "press": "kwnews.co.kr",
@@ -29,31 +35,95 @@
      "link": "https://n.news.naver.com/mnews/article/087/0001241049?sid=104"
     },
     {
-     "title": "달러-원, 美 쿠바 타격 소식에 런던장서 1,340원선 위협(상보)",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-28T09:42:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451551"
-    },
-    {
-     "title": "‘마가’ 반대에도 쿠바 공격한 트럼프…이란전 이은 장기전 되나",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-28T09:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838906?sid=104"
+     "title": "미군, 새벽에 쿠바 기습 공격 \"드론·미사일 정밀 타격\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453039?sid=104"
     }
    ]
   },
   {
-   "keyword": "검찰총장 후보 이정현 박철우 여운국",
+   "keyword": "황병우 회장 연임 확정",
    "sources": [
     "nate"
    ],
-   "articles90": 57,
-   "recent20": 6,
-   "press": 48,
-   "firstArticleAt": "2026-12-28T08:25:00.000Z",
+   "articles90": 38,
+   "recent20": 3,
+   "press": 33,
+   "firstArticleAt": "2026-12-28T08:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "황병우 iM금융 회장 연임···임기 3년 연장",
+     "press": "koreastocknews.com",
+     "publishedAt": "2026-12-28T09:58:00.000Z",
+     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=123107"
+    },
+    {
+     "title": "황병우 iM금융그룹 회장 연임 사실상 확정…시중 금융그룹 도약 이끈다",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-28T09:52:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=735740"
+    },
+    {
+     "title": "황병우 iM금융 회장 연인 성공...회추위, 차기 회장으로 추천",
+     "press": "seoultimes.news",
+     "publishedAt": "2026-12-28T09:47:00.000Z",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000104100"
+    }
+   ]
+  },
+  {
+   "keyword": "쿠바 외교차관 항전 의지",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 37,
+   "recent20": 6,
+   "press": 32,
+   "firstArticleAt": "2026-12-28T08:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'공격 성공적' 미국, 쿠바 전격 공습…쿠바는 반발",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T10:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048261?sid=104"
+    },
+    {
+     "title": "트럼프, 이란전 뺨맞고 쿠바 쳤다…새벽 '기습 폭격'",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-28T09:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000527715?sid=104"
+    },
+    {
+     "title": "트럼프, 쿠바 공습 이어 추가 공격 경고…중남미 긴장 확산",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-28T09:52:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99141"
+    }
+   ]
+  },
+  {
+   "keyword": "이정현 박철우 여운국",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 33,
+   "recent20": 3,
+   "press": 31,
+   "firstArticleAt": "2026-12-28T08:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차기 검찰총장 후보 4명 압축…박철우·성창익·여운국·이정현",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-28T09:58:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114951"
+    },
     {
      "title": "이정현·박철우·성창익·여운국, 李정부 첫 검찰총장 각축…\"非검사 금...",
      "press": "news1.kr",
@@ -65,12 +135,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-28T09:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002453033?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "경주시 공무원 캄보디아 구금",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 2,
+   "press": 24,
+   "firstArticleAt": "2026-12-28T08:36:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경주시 공무원 등 3명 캄보디아 구금…주낙영 시장 \"조속한 석방 총력\"",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-28T09:52:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369596"
     },
     {
-     "title": "새 공소청 수장 후보 4명으로 압축…검사·판사 출신 '2명씩'",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-28T09:46:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333492"
+     "title": "경주시, 캄보디아 정부 대신 민간업체와 거래하다 '사달'(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T09:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524204?sid=102"
+    },
+    {
+     "title": "공무원 캄보디아 구금 알고도 10여일 '쉬쉬'…경주시 사태 축소나 은폐...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T09:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048258?sid=102"
     }
    ]
   },
@@ -79,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 15,
    "recent20": 0,
-   "press": 16,
-   "firstArticleAt": "2026-12-28T08:27:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-28T08:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,10 +207,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T08:26:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-28T08:36:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -139,49 +235,55 @@
    ]
   },
   {
-   "keyword": "선관위 직원 2명 구속영장",
+   "keyword": "성남시의회 예산안 부결",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-28T08:30:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-28T08:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "선관위 특검, 노태악 두번째 소환… ‘공추비 지급 관여’ 의혹 집중 추...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-28T09:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186408?sid=102"
+     "title": "성남시 내년 예산안 재의요구안 부결…4년 만에 '준예산' 위기",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368742?sid=102"
     },
     {
-     "title": "'보안 부실 관리 은폐 의혹' 선관위 직원 2명 모레 구속심사",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-28T09:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000660200?sid=102"
+     "title": "성남시의회, 내년 예산 재의요구안 부결…4년 만에 준예산 위기(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524212?sid=100"
     },
     {
-     "title": "선관위 자체 보안점검 100점 '부실 관리 은폐' 의혹…특검, 직원 2명 영...",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-28T09:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984549?sid=102"
+     "title": "[성남시 정책 브리핑] 성남시, 2027년 예산안 재편성해 시의회 제출…“...",
+     "press": "nspna.com",
+     "publishedAt": "2026-12-28T09:30:00.000Z",
+     "link": "https://www.nspna.com/news/?mode=view&newsid=842592"
     }
    ]
   },
   {
    "keyword": "정가네 류승룡 박해준은 가족 같은 영화",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-28T08:28:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T08:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'정가네' 류승룡·박해준, 30년 등 돌린 형제가 송아지 '장수' 지키러 뭉...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-28T10:00:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855822"
+    },
     {
      "title": "류승룡·박해준 '정가네' 비장의 무기는 천사 송아지 장수(종합)",
      "press": "news.jtbc.co.kr",
@@ -193,32 +295,58 @@
      "press": "kukinews.com",
      "publishedAt": "2026-12-28T09:24:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612280175?mtm_campaign=naver"
-    },
-    {
-     "title": "영화 '정가네'",
-     "press": "thereport.co.kr",
-     "publishedAt": "2026-12-28T09:12:00.000Z",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94782"
     }
    ]
   },
   {
-   "keyword": "아티스트컴퍼니 최종 승소",
+   "keyword": "광주 군 공항 이전",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-28T08:26:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-28T08:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이정재 손 들어줬다…아티스트컴퍼니, 래몽래인 前 대표 상대 최종 승소",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-28T09:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000502478"
+     "title": "민형배 전남광주특별시장 “통합 성과, 시민 삶의 변화로 만들겠다”",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-28T10:00:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1186963"
+    },
+    {
+     "title": "광주 군공항 이전 주변지역에 무안군 결정…지원 계획 수립",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-28T09:36:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099877"
+    },
+    {
+     "title": "임기근 \"광주 군 공항 이전, 중대한 국가 과제\"…지원 대상 무안군 결정",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T09:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368697?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "아티스트컴퍼니, 김동래 상대 승소",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T08:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이정재 측, 래몽래인 전 대표 상대 손배소 최종 승소",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-28T09:56:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312026"
     },
     {
      "title": "이정재·아티스트컴퍼니, 前래몽래인 대표 상대 손배소 최종 승소",
@@ -235,46 +363,14 @@
    ]
   },
   {
-   "keyword": "광주 군 공항 이전",
+   "keyword": "임웅순 스틸 접견 JFS 이행",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T08:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "광주 군공항 이전 주변지역에 무안군 결정…지원 계획 수립",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-28T09:36:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099877"
-    },
-    {
-     "title": "임기근 \"광주 군 공항 이전, 중대한 국가 과제\"…지원 대상 무안군 결정",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T09:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368697?sid=100"
-    },
-    {
-     "title": "삼성·하닉 광주 공장 속도…군공항 후보지 무안엔 1조원대 지원",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-28T09:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000551750?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "임웅순 스틸 접견 JFS 이행",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T08:29:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-28T08:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -299,7 +395,7 @@
    ]
   },
   {
-   "keyword": "이하늘, 1800만원 떼였다",
+   "keyword": "이하늘 1800만원 떼였다",
    "sources": [
     "nate"
    ],
@@ -363,14 +459,46 @@
    ]
   },
   {
+   "keyword": "권력 분립",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T08:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경북대 학생총회 입장 대기 줄 운동장 한 바퀴…곳곳서 \"삼권분립 수호...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T10:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368745?sid=102"
+    },
+    {
+     "title": "'삼권분립'부터 '학내 이견 존중'까지…전남광주 학생총회 자유발언",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T09:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368654?sid=102"
+    },
+    {
+     "title": "시험지엔 '정답', 국회선 '오답' 된 삼권분립 … 중·고교생들 \"교과서가...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-28T08:56:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850177.html"
+    }
+   ]
+  },
+  {
    "keyword": "김정관 장관 통영 방문",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-28T08:34:00.000Z",
+   "firstArticleAt": "2026-12-28T08:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -393,46 +521,44 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016524103?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "권력 분립",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T08:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'삼권분립'부터 '학내 이견 존중'까지…전남광주 학생총회 자유발언",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T09:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368654?sid=102"
-    },
-    {
-     "title": "시험지엔 '정답', 국회선 '오답' 된 삼권분립 … 중·고교생들 \"교과서가...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-28T08:56:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850177.html"
-    },
-    {
-     "title": "'曺 탄핵반대 행진' 마친 대구 기초의원들…\"삼권분립 수호\"",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-28T08:36:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439443"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 503,
-  "matched": 198,
-  "avgLeadMin": 1819,
+  "flagged": 504,
+  "matched": 201,
+  "avgLeadMin": 1792,
   "recent": [
+   {
+    "keyword": "검찰총장 후보추천위 회의",
+    "hitKeyword": "검찰총장 후보 추천",
+    "hitAt": "2026-12-28T19:00:00+09:00",
+    "leadMin": 177
+   },
+   {
+    "keyword": "코스피 2% 하락 마감",
+    "hitKeyword": "코스피 2% 하락",
+    "hitAt": "2026-12-28T19:00:00+09:00",
+    "leadMin": 56
+   },
+   {
+    "keyword": "여운국 검찰총장 후보 추천",
+    "hitKeyword": "검찰총장 후보 추천",
+    "hitAt": "2026-12-28T19:00:00+09:00",
+    "leadMin": 26
+   },
+   {
+    "keyword": "트럼프 쿠바 공습 소식",
+    "hitKeyword": "미국 쿠바 공습",
+    "hitAt": "2026-12-28T19:00:00+09:00",
+    "leadMin": 26
+   },
+   {
+    "keyword": "검찰총장 후보 이정현 박철우 여운국",
+    "hitKeyword": "검찰총장 후보 추천",
+    "hitAt": "2026-12-28T19:00:00+09:00",
+    "leadMin": 16
+   },
    {
     "keyword": "악뮤 이수현 인스타 삭제 예고",
     "hitKeyword": "이수현 인스타 삭제 예고",
@@ -462,36 +588,6 @@
     "hitKeyword": "인천계양 홍대 철도 추진",
     "hitAt": "2026-12-28T18:00:00+09:00",
     "leadMin": 8774
-   },
-   {
-    "keyword": "이지영의 초강수 이투스",
-    "hitKeyword": "이투스 강의 패스 재개",
-    "hitAt": "2026-12-28T18:00:00+09:00",
-    "leadMin": 147
-   },
-   {
-    "keyword": "31기 옥순",
-    "hitKeyword": "31기 옥순 결별 폭로",
-    "hitAt": "2026-12-28T18:00:00+09:00",
-    "leadMin": 46
-   },
-   {
-    "keyword": "미국 쿠바",
-    "hitKeyword": "미국 쿠바 공습",
-    "hitAt": "2026-12-28T18:00:00+09:00",
-    "leadMin": 36
-   },
-   {
-    "keyword": "이정현 올스타 투표 1위",
-    "hitKeyword": "이정현 올스타 투표 1위",
-    "hitAt": "2026-12-28T18:00:00+09:00",
-    "leadMin": 6
-   },
-   {
-    "keyword": "래퍼 BJ 71명 검거",
-    "hitKeyword": "강남 이태원 마약 71명 검거",
-    "hitAt": "2026-12-28T17:30:00+09:00",
-    "leadMin": 187
    }
   ]
  }
