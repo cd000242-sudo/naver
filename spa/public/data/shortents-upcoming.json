@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T08:53:50.405Z",
+ "builtAt": "2026-12-28T09:03:54.066Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,165 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 22,
  "candidates": [
-  {
-   "keyword": "쿠바 군사시설 정밀 타격",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 96,
-   "recent20": 23,
-   "press": 77,
-   "firstArticleAt": "2026-12-28T07:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 \"미군·남부사령부, 쿠바 정밀 타격\"…드론·미사일 프로그램 제...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-28T08:52:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794690"
-    },
-    {
-     "title": "이란전 늪에서 허우적 트럼프, 쿠바에도 전쟁 도발",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-28T08:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224620?sid=104"
-    },
-    {
-     "title": "트럼프 쿠바 공습에 나스닥 선물 1%↓...“증시 크리스마스 평화 깨졌다...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575680?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 쿠바",
-   "sources": [
-    "google"
-   ],
-   "articles90": 92,
-   "recent20": 42,
-   "press": 66,
-   "firstArticleAt": "2026-12-28T08:09:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 쿠바 공습 소식에 달러 강세 지속·가상화폐 가격 하락",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-28T08:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001544877?sid=104"
-    },
-    {
-     "title": "쿠바 67년 쥐락펴락한 카스트로 일가…95세 라울이 여전히 실세",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-28T08:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005370558?sid=104"
-    },
-    {
-     "title": "美트럼프 '쿠바 공습'에 달러 강세...가상화폐 가격 하락",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-28T08:52:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793166"
-    }
-   ]
-  },
   {
    "keyword": "장동혁 국민의힘 대표",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 51,
-   "recent20": 6,
-   "press": 29,
+   "articles90": 52,
+   "recent20": 7,
+   "press": 34,
    "firstArticleAt": "2026-12-28T07:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'張외투쟁' 마치고 복귀한 장동혁 …\"이젠 어른들이 결과 만들때\"",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783808?sid=100"
+     "title": "장동혁, 4박 5일 도보 투쟁 마치고 국회 복귀…\"어른들이 결과 만들어야...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T09:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048251?sid=100"
     },
     {
-     "title": "194㎞ 도보행진 끝낸 장동혁… \"법치수호·대여투쟁 동력 될 것\"",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-28T08:48:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011113"
+     "title": "\"장동혁 조기 사퇴 가능성 낮아…한동훈과 주도권 다툼 계속\" [박영환의...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-28T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124599?sid=100"
     },
     {
-     "title": "194㎞ 걸어서 국회 온 장동혁…한동훈, 외신에 “국힘 복귀할 것”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T08:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712895?sid=100"
+     "title": "국민의힘 '정상화'하겠다는 한동훈, 신당 창당설 일축",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-28T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540949?sid=100"
     }
    ]
   },
   {
-   "keyword": "이정현 올스타 투표 1위",
+   "keyword": "여운국 검찰총장 후보 압축",
    "sources": [
     "daum"
    ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 20,
-   "firstArticleAt": "2026-12-28T07:25:00.000Z",
-   "exclusive": true,
+   "articles90": 38,
+   "recent20": 13,
+   "press": 32,
+   "firstArticleAt": "2026-12-28T08:15:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "프로농구 소노 이정현, 데뷔 첫 올스타 투표 1위",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T08:51:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/052/0002453001"
+     "title": "이재명 정부 첫 검찰총장 후보 이정현·박철우·여운국·성창익… 검사...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-28T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974093?sid=102"
     },
     {
-     "title": "소노 이정현, 데뷔 첫 올스타 투표 1위 등극",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T08:48:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/410/0001151604"
+     "title": "검찰총장 후보 4명 압축…박철우·성창익·여운국·이정현",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-28T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002397044?sid=100"
     },
     {
-     "title": "프로농구 소노 이정현, '올스타 투표' 1위...LG 유기상 2위",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-28T08:48:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793165"
+     "title": "이재명 정부 첫 검찰총장 후보 박철우·성창익·여운국·이정현 압축 [세...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-28T09:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742471?sid=102"
     }
    ]
   },
   {
    "keyword": "정가네 류승룡 박해준 가족 영화",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 1,
-   "press": 19,
-   "firstArticleAt": "2026-12-28T07:32:00.000Z",
+   "articles90": 27,
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-12-28T07:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[종합] \"우직한 진심\"…류승룡x박해준 살린 형제애 '정가네'",
-     "press": "maxmovie.com",
-     "publishedAt": "2026-12-28T08:46:00.000Z",
-     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503673"
+     "title": "6년 묵힌 '정가네' 드디어 빛 본다…류승룡·박해준, 파격 노출까지 감...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-28T09:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000790792"
     },
     {
-     "title": "“소고기 회식 금지령”..’30년 앙숙’ 류승룡→박해준, 송아지와 동고...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-28T08:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005658948"
+     "title": "\"따뜻함 넘어 뜨거움으로\"… '정가네', 웃음과 감동 그 이상의 이야기",
+     "press": "sisaweek.com",
+     "publishedAt": "2026-12-28T08:58:00.000Z",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239761"
     },
     {
-     "title": "“가슴을 울리는”...류승룡 박해준의 가족애 ‘정가네’ [현장 LIVE]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T08:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005783720"
+     "title": "[애프터스크리닝] '정가네' AI도 절대 흉내낼 수 없는 귀엽고 사랑스러...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-28T08:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332693"
     }
    ]
   },
@@ -175,62 +111,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 0,
-   "press": 17,
+   "articles90": 21,
+   "recent20": 2,
+   "press": 18,
    "firstArticleAt": "2026-12-28T07:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "안팎이 시끄러운 민주당…김민석 심의에 '탄핵 역풍'까지[CBS 뉴스룸]",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T08:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224622?sid=100"
+    },
+    {
+     "title": "TK 지방의원 등 '대법원장 탄핵 반대' 도보 행진, 국회 도착해 보고대회...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-28T08:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000565859?sid=102"
+    },
+    {
      "title": "[일요서울TV] 정점식 \"대법원장 탄핵 기각은 시작일 뿐!\"… 다음 목표는...",
      "press": "ilyoseoul.co.kr",
      "publishedAt": "2026-12-28T08:32:00.000Z",
      "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527132"
-    },
-    {
-     "title": "장동혁, 190여㎞ 도보투쟁 마치고 국회 복귀…탄핵 기각 촉구",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-28T08:30:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=328901"
-    },
-    {
-     "title": "정점식 \"대법원장 탄핵 기각보다 중요한 일 없어…똘똘 뭉쳐야\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-28T08:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413678?sid=100"
     }
    ]
   },
   {
-   "keyword": "이재명 임명장 수여",
+   "keyword": "광주 군 공항 이전",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-28T07:24:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-28T07:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 한준호 등 신임 장차관 임명장",
-     "press": "jeollailbo.com",
-     "publishedAt": "2026-12-28T08:30:00.000Z",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=821051"
+     "title": "광주 군공항 이전부지 주변지역으로 ‘무안군’ 결정…지원사업 적용",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-28T09:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838883?sid=100"
     },
     {
-     "title": "與 “한준호가 지지율 깎아 먹는다” 우려에도…李, 보란듯 임명장 수여",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-28T08:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843040?sid=100"
+     "title": "광주 군공항 이전 주변지역 '무안군' 결정…후속 절차 본격화",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-28T08:48:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=933355"
     },
     {
-     "title": "이재명 대통령, 한준호·강금실 등에 임명장 수여",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-28T08:22:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=925463"
+     "title": "광주 군 공항 이전주변지역 '무안군' 결정…지원계획 수립 시동",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-28T08:38:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325579&inflow=N"
     }
    ]
   },
@@ -239,13 +175,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T07:31:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-28T07:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "DL이앤씨 노조, 이해욱 회장 경찰 고발…직접 사과 요구",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-28T09:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000565861?sid=101"
+    },
     {
      "title": "DL이앤씨 노조, 이해욱 회장 고소…'갑질 논란' 사과 요구",
      "press": "news.sbs.co.kr",
@@ -257,123 +199,156 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-28T08:42:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451534"
-    },
-    {
-     "title": "DL이앤씨 노조, 이해욱 회장 고소…경영 퇴진 요구",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-28T08:36:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125044"
     }
    ]
   },
   {
-   "keyword": "양자내성암호 전환 간담회",
+   "keyword": "코스피 2% 하락 마감",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 10,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T07:24:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이러다 다 털린다..금융권 양자내성암호 전환 추진",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-28T08:44:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125058"
-    },
-    {
-     "title": "금융권 '양자내성암호' 체계 구축 서두른다",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625548?sid=101"
-    },
-    {
-     "title": "양자내성암호 전환 서두르는 금융권…'공통 표준'이 관건",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T08:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171399?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "이해민 AI미래기획수석",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T07:26:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-28T07:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "靑이해민 \"'모두의 AI'로 격차 방지…성능 개선 로드맵 있어\"",
-     "press": "goodkyung.com",
-     "publishedAt": "2026-12-28T08:48:00.000Z",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294913"
+     "title": "美·中 반도체 갈등에 코스피 2% '급락'…환율도 1천335원대로 '상승'",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-28T08:52:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231740"
     },
     {
-     "title": "이해민 AI수석 \"모두의 AI, 고난도 추론 격차 인정\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T08:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625560?sid=100"
+     "title": "미-중 반도체 분쟁 우려…개인 매도에 코스피 2% '뚝'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-28T08:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000551722?sid=101"
     },
     {
-     "title": "'모두의 AI' 성능 논란에 이해민 \"해외 AI와 직접 비교 어려워\"",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-28T08:30:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725777"
+     "title": "美中갈등에 양도세 회피 매물까지 … 코스피 반도체株 와르르",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T08:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783758?sid=101"
     }
    ]
   },
   {
    "keyword": "권력 분립",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T07:28:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T07:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'삼권분립'부터 '학내 이견 존중'까지…전남광주 학생총회 자유발언",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T09:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368654?sid=102"
+    },
+    {
+     "title": "시험지엔 '정답', 국회선 '오답' 된 삼권분립 … 중·고교생들 \"교과서가...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-28T08:56:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850177.html"
+    },
     {
      "title": "'曺 탄핵반대 행진' 마친 대구 기초의원들…\"삼권분립 수호\"",
      "press": "daily.hankooki.com",
      "publishedAt": "2026-12-28T08:36:00.000Z",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439443"
+    }
+   ]
+  },
+  {
+   "keyword": "이정재 아티스트컴퍼니 승소!",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T07:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이정재·아티스트컴퍼니, 58억 손배소 최종 승소…래몽래인 경영권 분쟁...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-28T09:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002093911"
     },
     {
-     "title": "강릉 보궐선거 오세인 예비후보 \"학생들이 외친 삼권분립… 기성 정치권...",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-28T08:24:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1326782"
+     "title": "이정재·아티스트컴퍼니, 전 래몽래인 대표 상대 손배소 최종 승소",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-28T08:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000974083"
     },
     {
-     "title": "충북고 학생일동 \"법치주의 망각한 권력 거부\" 시국선언문 발표",
-     "press": "inews365.com",
+     "title": "이정재·아티스트컴퍼니, 래몽래인 前대표 상대 58억 손배소 최종 승소",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-28T08:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000527697"
+    }
+   ]
+  },
+  {
+   "keyword": "한태준 대체 황승빈",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T07:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "우리카드 한태준, 오른 검지 골절로 V리그 올스타전 불참…현대캐피탈...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-28T08:49:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/382/0001312885"
+    },
+    {
+     "title": "현대캐피탈 세터 황승빈, ‘손가락 부상’ 한태준 대체 선수로 올스타행",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T08:17:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/410/0001151602"
+    },
+    {
+     "title": "우리카드 세터 한태준, 손가락 부상으로 올스타전 불참…황승빈 대체 출...",
+     "press": "stoo.com",
      "publishedAt": "2026-12-28T08:12:00.000Z",
-     "link": "https://www.inews365.com/news/article.html?no=949763"
+     "link": "http://www.stoo.com/article.php?aid=110578267474"
     }
    ]
   },
   {
    "keyword": "이해민의 모두의 AI 발언",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 2,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-28T08:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이해민 靑 AI미래기획수석 \"'모두의 AI', 피드백 있어야 더욱 발전\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-28T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219427?sid=100"
+    },
     {
      "title": "어르신도 전화·문자로 쓰는 '모두아이'… \"해외 AI 경쟁·대체용 아니다...",
      "press": "goodmorningcc.com",
@@ -385,44 +360,6 @@
      "press": "newstomato.com",
      "publishedAt": "2026-12-28T08:38:00.000Z",
      "link": "http://www.newstomato.com/ReadNews.aspx?no=1325572&inflow=N"
-    },
-    {
-     "title": "'모두의 AI' 성능 논란에 이해민 \"해외 AI와 직접 비교 어려워\"",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-28T08:30:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725777"
-    }
-   ]
-  },
-  {
-   "keyword": "악뮤 이수현 인스타 삭제 예고",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T07:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "악뮤 이수현, 300만 팔로워 인스타그램 삭제 예고…\"몇 달 동안 고민\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-28T08:47:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261228001081"
-    },
-    {
-     "title": "악뮤 이수현, 인스타 폭파 예고…“SNS 없어도 잘 살 수 있어”",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-28T08:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000764975"
-    },
-    {
-     "title": "이수현, 인스타 폭파 선언…“뒤꽁무니 쫓는 인생 건강하지 않다”",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-28T07:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001290374"
     }
    ]
   },
@@ -431,40 +368,76 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
+   "articles90": 8,
+   "recent20": 3,
    "press": 2,
-   "firstArticleAt": "2026-12-28T07:30:00.000Z",
+   "firstArticleAt": "2026-12-28T07:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "Cuba US",
+     "press": null,
+     "publishedAt": "2026-12-28T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/077/0007278782?sid=104"
+    },
+    {
+     "title": "Cuba U.S.",
+     "press": null,
+     "publishedAt": "2026-12-28T08:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/077/0007278781?sid=104"
+    },
     {
      "title": "U.S. Oil Sanctions Add Pressure to Cuba as Earlier Tariffs End",
      "press": "econotimes.com",
      "publishedAt": "2026-12-28T08:52:00.000Z",
      "link": "https://econotimes.com/U-S-Oil-Sanctions-Add-Pressure-to-Cuba-as-Earlier-Tariffs-End-1790101"
-    },
-    {
-     "title": "Trump Says U.S. Struck Cuba After Diaz-Canel Warned Against Invasion",
-     "press": "econotimes.com",
-     "publishedAt": "2026-12-28T08:30:00.000Z",
-     "link": "https://econotimes.com/Trump-Says-U-S-Struck-Cuba-After-Diaz-Canel-Warned-Against-Invasion-1790099"
-    },
-    {
-     "title": "EE. UU. ya había comenzado a tomar el control de la economía de Cuba an...",
-     "press": "nytimes.com",
-     "publishedAt": "2026-12-28T08:30:00.000Z",
-     "link": "https://www.nytimes.com/live/2026/12/28/espanol/cuba-ataque-estados-unidos/cuba-economia-bloqueo-trump?partner=naver"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 503,
-  "matched": 199,
-  "avgLeadMin": 1731,
+  "flagged": 507,
+  "matched": 204,
+  "avgLeadMin": 1776,
   "recent": [
+   {
+    "keyword": "사쿠라 투표 1위",
+    "hitKeyword": "이정현 올스타 투표 1위",
+    "hitAt": "2026-12-28T18:00:00+09:00",
+    "leadMin": 8856
+   },
+   {
+    "keyword": "철도",
+    "hitKeyword": "인천계양 홍대 철도 추진",
+    "hitAt": "2026-12-28T18:00:00+09:00",
+    "leadMin": 8774
+   },
+   {
+    "keyword": "이지영의 초강수 이투스",
+    "hitKeyword": "이투스 강의 패스 재개",
+    "hitAt": "2026-12-28T18:00:00+09:00",
+    "leadMin": 147
+   },
+   {
+    "keyword": "31기 옥순",
+    "hitKeyword": "31기 옥순 결별 폭로",
+    "hitAt": "2026-12-28T18:00:00+09:00",
+    "leadMin": 46
+   },
+   {
+    "keyword": "미국 쿠바",
+    "hitKeyword": "미국 쿠바 공습",
+    "hitAt": "2026-12-28T18:00:00+09:00",
+    "leadMin": 36
+   },
+   {
+    "keyword": "이정현 올스타 투표 1위",
+    "hitKeyword": "이정현 올스타 투표 1위",
+    "hitAt": "2026-12-28T18:00:00+09:00",
+    "leadMin": 6
+   },
    {
     "keyword": "래퍼 BJ 71명 검거",
     "hitKeyword": "강남 이태원 마약 71명 검거",
@@ -488,42 +461,6 @@
     "hitKeyword": "경주시 공무원 구금",
     "hitAt": "2026-12-28T16:30:00+09:00",
     "leadMin": 87
-   },
-   {
-    "keyword": "서울행정법원 탄핵 반대",
-    "hitKeyword": "고려대 교수 탄핵 반대 지지",
-    "hitAt": "2026-12-28T16:00:00+09:00",
-    "leadMin": 9778
-   },
-   {
-    "keyword": "고려대 총장 유병현 선임",
-    "hitKeyword": "고려대 교수 탄핵 반대 지지",
-    "hitAt": "2026-12-28T16:00:00+09:00",
-    "leadMin": 8071
-   },
-   {
-    "keyword": "고려대 총장 유병현",
-    "hitKeyword": "고려대 교수 탄핵 반대 지지",
-    "hitAt": "2026-12-28T16:00:00+09:00",
-    "leadMin": 8021
-   },
-   {
-    "keyword": "대법원장 탄핵 반대",
-    "hitKeyword": "고려대 교수 탄핵 반대 지지",
-    "hitAt": "2026-12-28T16:00:00+09:00",
-    "leadMin": 7850
-   },
-   {
-    "keyword": "대법원장 탄핵 반대 결의",
-    "hitKeyword": "고려대 교수 탄핵 반대 지지",
-    "hitAt": "2026-12-28T16:00:00+09:00",
-    "leadMin": 7770
-   },
-   {
-    "keyword": "한은 노조 지방 이전 반대",
-    "hitKeyword": "한은 이전 보복설 부인",
-    "hitAt": "2026-12-28T15:30:00+09:00",
-    "leadMin": 77
    }
   ]
  }
