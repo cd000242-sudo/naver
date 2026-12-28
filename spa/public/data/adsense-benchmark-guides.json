@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T12:51:57.803Z",
+  "generatedAt": "2026-12-28T13:22:46.141Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -1978,70 +1978,6 @@
       "at": "2026-12-26T22:53:14.096Z",
       "rules": "2026-10-20-solve",
       "provider": "claude"
-    },
-    {
-      "id": "6375b5c2b44e7e55",
-      "urls": [
-        "https://mway2.tistory.com/6611",
-        "https://mway2.tistory.com/6610",
-        "https://mway2.tistory.com/6608",
-        "https://car.homeostasises.com/entry/%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF4-%EC%8B%A0%EC%9A%B0%ED%98%81-%EA%B0%80%EC%88%98-%EB%82%98%EC%9D%B4%EF%BD%9C%EB%85%B8%EB%9E%98-%EB%AA%A8%EC%9D%8C-%ED%8C%AC%EC%B9%B4%ED%8E%98%EF%BD%9C%ED%94%84%EB%A1%9C%ED%95%84-%EA%B3%A0%ED%96%A5-%EA%B0%80%EC%A1%B1-%EA%B2%B0%ED%98%BC"
-      ],
-      "guide": {
-        "direction": "지식인에서 조회가 큰 질문은 '실종됐나', '근황', '좋은 노래'라서, 검색자는 프로필보다 활동이 끊긴 이유와 지금 모습을 잇지 못해 막혀 있다. 고수 제목은 '사라졌던 이유'를 내걸었으니, 당시 보도·본인 해명·가족 주장을 날짜순으로 갈라 보여주면 앞설 수 있다. 공백기 타임라인 표, 대표곡 목록, 미스터트롯4 결과를 한 글에 담아 '그때 그 가수'의 궁금증을 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "잠적설 타임라인: 보도 시점, 가족 주장, 본인 해명을 칸을 나눠 표로 (확인 필요: 당시 기사)",
-          "2005년 1월 스포츠한국의 일본어 공부 보도 등 공백 전후 행적 (확인 필요: 원문 기사)",
-          "2집 '슬픈 초대장' 등 대표곡을 앨범·발표연도별로 정리 (확인 필요: 음원 사이트)",
-          "미스터트롯4 참가 부문·부른 곡·최종 성적 (확인 필요: TV조선 공식 채널)",
-          "나이·본명·결혼 여부 한눈 표, 공개되지 않은 항목은 '비공개'로 표기 (확인 필요: 인터뷰·소속사)"
-        ],
-        "mustAvoid": [
-          "잠적 원인을 소속사 탓으로 단정하기. 본인이 아니라고 했다는 내용이 지식인에 함께 있다",
-          "결혼·가족 정보가 확인되지 않았는데 배우자나 자녀를 추측하기"
-        ],
-        "checkBefore": [
-          "잠적설의 시점과 본인 입장: 당시 연예 기사 원문과 이후 방송·인터뷰",
-          "미스터트롯4 최종 결과와 이후 활동: TV조선 공식 채널, 본인 SNS (12월 현재 기준으로 갱신)"
-        ],
-        "solves": [
-          "가수 한경일이 실종됐나 → 소문, 가족 주장, 본인 해명을 시간순으로 구분해 답하기",
-          "한경일 근황이 궁금하다 → 공백기 이후부터 미스터트롯4와 현재까지 연표로 정리",
-          "좋은 노래를 알려 달라 → 대표곡·듀엣곡·디지털 앨범 수록곡을 나눠 추천 목록 제공"
-        ],
-        "actionTitles": [
-          "가수 한경일 근황 확인, 잠적설 전말과 미스터트롯4 정리",
-          "한경일 노래 모음 확인, 슬픈 초대장부터 미스터트롯4까지",
-          "가수 한경일 프로필 확인, 나이·본명·결혼 사실만 정리"
-        ]
-      },
-      "at": "2026-12-26T23:10:52.744Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "가수 한경일이 실종됐나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=302140101&docId=54403759&answerNo=2&qb=6rCA7IiY7ZWc6rK97J28",
-          "views": 17107,
-          "answers": 5,
-          "askedAt": "2004.04.28"
-        },
-        {
-          "title": "가수 한경일 근황",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=302140101&docId=47614642&answerNo=1&qb=6rCA7IiY7ZWc6rK97J28",
-          "views": 14293,
-          "answers": 1,
-          "askedAt": "2005.04.04"
-        },
-        {
-          "title": "가수한경일의좋은노래 좀 알려주세요!!",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=302140101&docId=104802326&answerNo=1&qb=6rCA7IiY7ZWc6rK97J28",
-          "views": 3843,
-          "answers": 1,
-          "askedAt": "2010.02.13"
-        }
-      ]
     },
     {
       "id": "c1ebe8794e796809",
@@ -4636,73 +4572,6 @@
           "views": 245,
           "answers": 5,
           "askedAt": "2026.11.05"
-        }
-      ]
-    },
-    {
-      "id": "4442faeb154ab575",
-      "urls": [
-        "https://penstock100.co.kr/%ec%82%bc%ec%84%b1-%ec%84%b8%ed%83%81%ea%b8%b0-cl-%ed%91%9c%ec%8b%9c-%ec%9b%90%ec%9d%b8-%eb%b2%84%ed%8a%bc%ec%9d%b4-%ec%95%88-%eb%88%8c%eb%a6%b4-%eb%95%8c-%ed%95%b4%ea%b2%b0-%ec%88%9c%ec%84%9c/"
-      ],
-      "guide": {
-        "direction": "검색자는 CL이 떠서 버튼이 안 먹거나 문이 안 열리는 상태이며, 지식인에서도 해제 버튼과 잠긴 문을 묻는다. 고수 제목의 '해결 순서'에서 더 나아가려면 통돌이·드럼과 조작부 모양별 해제 버튼을 나눠 첫 화면에 보여줘야 한다. 모델 확인→해제→문 열림 점검→서비스 접수 순서표로 끝낸다.",
-        "searchTargets": [
-          "삼성세탁기 cl 해제방법",
-          "삼성세탁기 cl 푸는법",
-          "삼성세탁기 cl 조치방법",
-          "삼성 세탁기 서비스센터"
-        ],
-        "mustInclude": [
-          "CL은 어린이 보호(버튼 잠금) 표시라는 한 줄 답과 해제 버튼을 글 맨 위에 배치",
-          "통돌이 예시 '헹굼+탈수 3초 이상'과 적용 모델 (확인 필요: 삼성전자서비스)",
-          "드럼·다이얼형·터치형별 해제 버튼 표. 조작부의 자물쇠 표시 찾기 (확인 필요: 설명서)",
-          "해제 후에도 문이 안 열릴 때: 잔수·배수필터·내부 온도 점검 순서",
-          "모델명 라벨 위치와 서비스 접수 전에 적어둘 표시·증상 목록"
-        ],
-        "mustAvoid": [
-          "헹굼+탈수 조합이 모든 삼성 세탁기에 통한다고 단정하는 것",
-          "지식인 답변처럼 CL을 기판 통신 오류와 섞어 설명하는 것",
-          "잠긴 드럼 문을 힘으로 당기거나 물이 남은 상태에서 필터를 갑자기 여는 안내"
-        ],
-        "checkBefore": [
-          "모델별 CL 해제 버튼과 누르는 시간: 삼성전자서비스 홈페이지, 모델별 사용설명서",
-          "전원을 껐다 켜도 잠금이 유지되는지와 서비스 접수 경로: 삼성전자서비스 공식 안내"
-        ],
-        "solves": [
-          "CL이 떠서 버튼이 안 눌림 → 세탁기 형태별 해제 버튼 조합 표",
-          "드럼세탁기 문이 안 열리고 CL이 깜빡임 → 잠금 해제 후 배수 상태까지 점검하는 순서",
-          "해제해도 CL이 계속됨 → 모델명·증상을 정리해 서비스센터에 접수하는 기준"
-        ],
-        "actionTitles": [
-          "삼성세탁기 CL 해제방법, 통돌이·드럼 버튼 확인하고 바로 푸는 법",
-          "삼성세탁기 CL 푸는법: 버튼이 안 눌릴 때 순서대로 확인하기",
-          "삼성 세탁기 CL 뜨고 문 안 열릴 때 조치방법과 서비스 접수 확인"
-        ]
-      },
-      "at": "2026-12-27T06:59:53.454Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "삼성 통돌이 세탁기 cl",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=438145620&answerNo=1&qb=7IK87ISxIOyEuO2Dgeq4sCBjbCDtkZzsi5wg67KE7Yq8",
-          "views": 2842,
-          "answers": 2,
-          "askedAt": "2023.01.29"
-        },
-        {
-          "title": "드럼세탁기 문이 안열려요",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=50503&docId=450110530&answerNo=4&qb=7IK87ISxIOyEuO2Dgeq4sCBjbCDtkZzsi5wg67KE7Yq8",
-          "views": 1228,
-          "answers": 5,
-          "askedAt": "2023.07.14"
-        },
-        {
-          "title": "이렇게 생긴 삼성세탁기 돌리는법 좀 알려주....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=50104&docId=421912156&answerNo=2&qb=7IK87ISxIOyEuO2Dgeq4sCBjbCDtkZzsi5wg67KE7Yq8",
-          "views": 808,
-          "answers": 2,
-          "askedAt": "2024.05.05"
         }
       ]
     },
