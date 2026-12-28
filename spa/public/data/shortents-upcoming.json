@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T04:42:19.689Z",
+ "builtAt": "2026-12-28T04:52:23.418Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "이재명 대통령 임명장",
@@ -17,125 +17,29 @@
     "nate"
    ],
    "articles90": 22,
-   "recent20": 10,
+   "recent20": 7,
    "press": 22,
-   "firstArticleAt": "2026-12-28T03:15:00.000Z",
+   "firstArticleAt": "2026-12-28T03:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 한준호·강금실 등에 임명장 수여…일정 사전공개 안해",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-28T04:40:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793124"
+     "title": "李대통령, 한준호·강금실 등에 임명장 수여…일정 사전 공개 안 해",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-28T04:50:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035845"
     },
     {
-     "title": "李대통령, 한준호에 임명장…“권한은 강제를 할 수 있는 힘” 발언 후...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T04:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783524?sid=100"
+     "title": "이 대통령, 한준호·강금실 등 장관 임명장 수여…임명 14일 만",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-28T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012321280?sid=100"
     },
     {
-     "title": "이 대통령, 경남 출신 김종철 경찰청장에 임명장 수여",
-     "press": "idomin.com",
-     "publishedAt": "2026-12-28T04:36:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2023234"
-    }
-   ]
-  },
-  {
-   "keyword": "공유 소아암 1억 기부",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T03:14:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'천천히 강렬하게' 공유, 소아암 환아에 1억원 쾌척…누적 2억원",
-     "press": "kado.net",
-     "publishedAt": "2026-12-28T04:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219358?sid=103"
-    },
-    {
-     "title": "[공식] 공유, 팬들 선행 속 1억 원 쾌척…소아암 치료비 누적 2억 원 \"따...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-28T04:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002093858"
-    },
-    {
-     "title": "공유, 소아암 어린이 치료비 1억 원 기부…누적 후원액 2억 원",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-28T04:28:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2665845"
-    }
-   ]
-  },
-  {
-   "keyword": "마약 71명 검거",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-28T03:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강남·이태원 클럽·유흥주점서 마약 유통·투약 혐의 71명 검거…'힙합...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171265?sid=102"
-    },
-    {
-     "title": "“마약하고 놀면 팁 100만원”…래퍼·BJ·유튜버 등 71명 검거",
-     "press": "donga.com",
-     "publishedAt": "2026-12-28T04:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003772859?sid=102"
-    },
-    {
-     "title": "클럽 화장실서 집단 투약까지…래퍼·BJ 등 마약사범 71명 검거",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-28T04:28:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099886"
-    }
-   ]
-  },
-  {
-   "keyword": "예금보험공사 이전 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T03:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 예금보험공사 노조 \"이전 백지화하라\"",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-28T04:35:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509041"
-    },
-    {
-     "title": "한은 노조 \"정부 여당, 지방 이전 타당성 설명할 책임 있어\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002452830?sid=101"
-    },
-    {
-     "title": "지방 이전 반발…한은·예보 등 6개 기관 노조 공동 대응",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-28T04:16:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733520"
+     "title": "이 대통령, 한준호 등 임명장 수여…국정 성과로 '정면승부' 기조",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-28T04:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984498?sid=102"
     }
    ]
   },
@@ -144,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T03:16:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T03:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -177,13 +81,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-28T03:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'갑질 논란' 회장에 경고 \"31일까지 사과 없으면 셧다운\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-28T04:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540892?sid=102"
+    },
     {
      "title": "건설노동자들, DL 본사 앞 집회…\"이해욱, 직원에 직접 사과해라\"",
      "press": "newsis.com",
@@ -195,45 +105,6 @@
      "press": "asiatime.co.kr",
      "publishedAt": "2026-12-28T03:56:00.000Z",
      "link": "https://www.asiatime.co.kr/article/20261228500211"
-    },
-    {
-     "title": "\"숨지 말고 앞에 나와 사과하라\"…거리로 나선 DL이앤씨 노조",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-28T03:38:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099639"
-    }
-   ]
-  },
-  {
-   "keyword": "과천선",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T03:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "의왕시 2026년 10대 뉴스 1위 '위례~과천선 의왕 연장'",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-28T04:38:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088774"
-    },
-    {
-     "title": "의왕시 올해 10대 뉴스 발표...1위 위례~과천선 연장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-28T04:36:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261228000666"
-    },
-    {
-     "title": "의왕시, 올해 10대 뉴스 1위에 ‘위례~과천선 의왕 연장 국가철도망 구...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-28T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000138425?sid=102"
     }
    ]
   },
@@ -266,6 +137,39 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-28T03:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001413606?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "과천선",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T04:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "의왕시 2026년 10대 뉴스 1위 '위례~과천선 의왕 연장'",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-28T04:38:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088774"
+    },
+    {
+     "title": "의왕시 올해 10대 뉴스 발표...1위 위례~과천선 연장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-28T04:36:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261228000666"
+    },
+    {
+     "title": "의왕시, 올해 10대 뉴스 1위에 ‘위례~과천선 의왕 연장 국가철도망 구...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-28T04:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000138425?sid=102"
     }
    ]
   },
@@ -304,9 +208,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 545,
-  "matched": 232,
-  "avgLeadMin": 1498,
+  "flagged": 539,
+  "matched": 231,
+  "avgLeadMin": 1504,
   "recent": [
    {
     "keyword": "트럼프 아이젠코트 회담",
