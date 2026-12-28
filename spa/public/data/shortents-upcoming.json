@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T16:16:41.618Z",
+ "builtAt": "2026-12-28T16:26:49.717Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,10 +16,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T14:56:00.000Z",
+   "articles90": 14,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-28T15:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -49,10 +49,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-28T14:48:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T15:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -73,6 +73,38 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-28T16:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012321802?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "경북대 총회 거수 표결",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T15:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경북대·영남대 등 TK대학 4곳 학생총회, 탄핵 규탄 결의안 가결(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T16:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524414?sid=100"
+    },
+    {
+     "title": "'조희대 탄핵 규탄' 경북대 학생총회 99.8% 찬성…전국 최대 규모",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T16:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368998?sid=102"
+    },
+    {
+     "title": "끓어넘치는 대학가 분노...경북대, 정족수 3배 달해 인터넷접속 먹통",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-28T15:48:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135472"
     }
    ]
   },
@@ -109,38 +141,6 @@
    ]
   },
   {
-   "keyword": "경북대 총회 거수 표결",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T15:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'조희대 탄핵 규탄' 경북대 학생총회 99.8% 찬성…전국 최대 규모",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T16:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368998?sid=102"
-    },
-    {
-     "title": "끓어넘치는 대학가 분노...경북대, 정족수 3배 달해 인터넷접속 먹통",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-28T15:48:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135472"
-    },
-    {
-     "title": "‘대법원장 탄핵 규탄’ 경북대 학생총회 5746명 운집…전국 최대 규모",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712940?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "금감원 4대 금융지주 은행장 점검",
    "sources": [
     "signal.bz"
@@ -173,75 +173,43 @@
    ]
   },
   {
-   "keyword": "2028",
+   "keyword": "소비",
    "sources": [
     "google"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-28T14:54:00.000Z",
+   "firstArticleAt": "2026-12-28T15:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "XRP 4달러 외친 암호화폐 분석가…8개월 만에 '2028년도 어렵다'",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-28T15:20:00.000Z",
-     "link": "http://coinreaders.com/281672"
+     "title": "중고 쇼핑이 일상으로… 글로벌 소비자 47% “매달 구매”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-28T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001893949?sid=101"
     },
     {
-     "title": "박종하 울산대병원장 연임…임기 2028년까지",
-     "press": "ksilbo.co.kr",
-     "publishedAt": "2026-12-28T15:04:00.000Z",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076278"
+     "title": "소비심리 7개월만에 반등…내수 한파 여전",
+     "press": "kado.net",
+     "publishedAt": "2026-12-28T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219516?sid=101"
     },
     {
-     "title": "전남광주시교육청, 2027년 통합 지침 우선 시행…2028년 출범 대비",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-28T14:54:00.000Z",
-     "link": "http://www.breaknews.com/1264765"
-    }
-   ]
-  },
-  {
-   "keyword": "개인정보 유출 사고",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-28T14:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "위솝, CU스쿨 유출···점주·근무자 급여액·4대보험·비밀번호 포함",
-     "press": "nbntv.co.kr",
-     "publishedAt": "2026-12-28T15:54:00.000Z",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029837"
-    },
-    {
-     "title": "카카오클라우드도 해킹, 개인정보에 접속 인증키까지 유출 정황",
-     "press": "byline.network",
-     "publishedAt": "2026-12-28T15:46:00.000Z",
-     "link": "https://byline.network/?p=9004111222633657"
-    },
-    {
-     "title": "커넥트웨이브, 다나와·메이크샵 이어 싼도메인도 유출",
-     "press": "nbntv.co.kr",
-     "publishedAt": "2026-12-28T14:48:00.000Z",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029834"
+     "title": "강원 소비심리 7개월 만에 반등⋯살림살이는 여전히 팍팍",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-28T15:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001241089?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 503,
-  "matched": 225,
-  "avgLeadMin": 1772,
+  "flagged": 502,
+  "matched": 224,
+  "avgLeadMin": 1771,
   "recent": [
    {
     "keyword": "트럼프 쿠바 추가 공격 없다",
