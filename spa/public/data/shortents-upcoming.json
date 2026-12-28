@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T21:38:46.613Z",
+ "builtAt": "2026-12-28T21:48:50.076Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,87 +8,23 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
-  {
-   "keyword": "기업 체감경기 하락",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 21,
-   "recent20": 0,
-   "press": 21,
-   "firstArticleAt": "2026-12-28T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기업심리 두 달 연속 ‘뒷걸음’…제조업·비제조업 동반 하락",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171473?sid=101"
-    },
-    {
-     "title": "12월 기업 체감경기 2년 만에 최대 하락...1월 전망 '뚝'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453194?sid=101"
-    },
-    {
-     "title": "12월 기업 체감 경기, 2년 만에 최대폭 하락… “경쟁 심화 영향”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-28T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214478?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "아프리카 3대 거점",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "남아공은 화장품, 케냐는 진단키트…무협, 아프리카 '거점별 맞춤 수출...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625711?sid=101"
-    },
-    {
-     "title": "“남아공·나이지리아·케냐 3대 거점 삼아 아프리카 판로 넓혀야”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697365?sid=101"
-    },
-    {
-     "title": "한국 수출서 아프리카 비중 1%대…\"남아공 등 3대거점 공략해야\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524475?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "김민석 징계청원 기각",
    "sources": [
     "signal.bz",
-    "nate"
+    "daum"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-28T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석 '신천지 의혹' 징계청원 기각.. 정청래 \"'아니면 말고식' 던지고...",
+     "title": "김민석 '신천지 의혹' 징계 기각.. 정청래 \"'아니면 말고식' 던지고 퉁치...",
      "press": "jibs.co.kr",
      "publishedAt": "2026-12-28T21:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/661/0000088794?sid=100"
@@ -108,12 +44,76 @@
    ]
   },
   {
+   "keyword": "2026년 12월 29일 운세",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 운세] 29일 화요일 나의 운세는?",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-28T21:30:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201824"
+    },
+    {
+     "title": "[오늘의 운세] 2026년 12월 29일 (화) 띠별운세 '다시 찾기 쉬운 자리를...",
+     "press": "dailypop.kr",
+     "publishedAt": "2026-12-28T21:30:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105760"
+    },
+    {
+     "title": "[오늘의 운세] 2026년 12월 29일 띠별 운세",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-28T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006431963?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "솔로라서2 한보름 결혼 고민",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T21:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'솔로라서2' 한보름 원형탈모 고백-이중 샴푸+결혼 고민",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-28T21:40:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97588"
+    },
+    {
+     "title": "'이혼' 조윤희, 이동건과 결혼 후회 안 한다 \"좋은 점 많아, 한번쯤 추천...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-28T21:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004479145"
+    },
+    {
+     "title": "'솔로라서2' 한보름, '돌싱' 조윤희·클라라 결혼 추천과 고민",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-28T21:32:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97587"
+    }
+   ]
+  },
+  {
    "keyword": "독일 레버쿠젠 아파트 붕괴",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-28T20:37:00.000Z",
    "exclusive": false,
@@ -138,13 +138,45 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001984599?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "조석래 회장 사망 의혹",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T21:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조석래 공식 사인은 ‘바터팽대부암?’…조현문 “황망·참담”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-28T21:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012321814?sid=102"
+    },
+    {
+     "title": "[줌인] 故 조석래 효성그룹 회장 사망 수사…말기 환자 통증 치료와 살...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-28T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214475?sid=105"
+    },
+    {
+     "title": "효성 조석래 회장 '사망 의혹' 영장 반려 적정했나…오늘 영장심의위",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009369098?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 499,
-  "matched": 231,
-  "avgLeadMin": 1618,
+  "matched": 229,
+  "avgLeadMin": 1630,
   "recent": [
    {
     "keyword": "연세대 규탄 결의안 통과",
