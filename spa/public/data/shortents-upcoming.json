@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T23:49:37.008Z",
+ "builtAt": "2026-12-28T23:59:41.124Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "쿠바 공습과 반도체 규제",
@@ -16,62 +16,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 51,
-   "recent20": 10,
-   "press": 45,
-   "firstArticleAt": "2026-12-28T22:21:00.000Z",
+   "articles90": 55,
+   "recent20": 16,
+   "press": 48,
+   "firstArticleAt": "2026-12-28T22:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "쿠바 공습에 또 휘청…비트코인 4.8만달러대로 [코인 모닝콜]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-28T23:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432024?sid=101"
+     "title": "코스피, 미중 반도체 갈등·쿠바 공습 딛고 반등할까",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-28T23:54:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261229500045"
     },
     {
-     "title": "[증시전망대] \"미 쿠바 공습·대중 반도체 통제\" 겹악재…코스피, 진짜...",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-28T23:46:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70398"
+     "title": "뉴욕증시 3대 지수 동반 하락…美 쿠바 공습에도 충격 제한적[투자360]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-28T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742611?sid=101"
     },
     {
-     "title": "뉴욕증시 3대 지수 하락…쿠바 공습·대중 반도체 규제 영향",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-28T23:44:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612290010"
+     "title": "뉴욕증시, 쿠바 공격·대중국 반도체 수출통제에 하락 [글로벌마켓 모닝...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-28T23:52:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666147"
     }
    ]
   },
   {
-   "keyword": "이재명 공공기관 이전",
+   "keyword": "공공기관 이전",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 27,
-   "recent20": 7,
-   "press": 24,
+   "articles90": 56,
+   "recent20": 14,
+   "press": 46,
    "firstArticleAt": "2026-12-28T22:30:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "이 대통령 “공공기관 이전, 방해·장애물 많아···대통령 친구들 ‘돌...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-28T23:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054423?sid=100"
+     "title": "李 \"서울 사무실·주택 비라고 공공기관 이전하는 것\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-28T23:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001087677?sid=100"
     },
     {
-     "title": "李 \"서울 사무실·주택이 비라고 공공·행정기관 이전하는 것\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-28T23:44:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036091"
+     "title": "공공기관 174곳 지방으로…일자리·자본 분산해 지역경제 키워야",
+     "press": "ntoday.co.kr",
+     "publishedAt": "2026-12-28T23:56:00.000Z",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=132016"
     },
     {
-     "title": "이 대통령 \"방해·장애물 많지만 아무리 막아도 한다\"…지방이전 쐐기(...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369267?sid=100"
+     "title": "대구 북구, 2차 공공기관 지방이전 유치 본격화…후보지 3곳 선정",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-28T23:56:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100203"
     }
    ]
   },
@@ -80,30 +80,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
+   "articles90": 23,
    "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-28T22:27:00.000Z",
+   "press": 22,
+   "firstArticleAt": "2026-12-28T22:30:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "친정 함부르크 상대로 쏜 한 방! 황희찬 '이달의 골' 선정",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-28T23:36:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011187"
+     "title": "황희찬, 샬케 데뷔골로 분데스리가 ‘이달의 골’ 수상",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-28T23:56:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/021/0002843126"
     },
     {
-     "title": "‘강렬했던 샬케 데뷔골’ 황희찬, 분데스리가 12월 이달의 골 수상",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-28T23:34:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/468/0001290455"
+     "title": "12경기 만에 데뷔골… 샬케 황희찬, 분데스리가 이달의 골 선정",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-28T23:56:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899099"
     },
     {
-     "title": "샬케 황희찬 함부르크 이적 첫 골, 독일 분데스리가 12월 '이달의 골' 선...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-28T23:34:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065569135931339"
+     "title": "황희찬, 샬케 이적 후 첫 골로 분데스리가 '이달의 골' 수상",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-28T23:55:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100073"
+    }
+   ]
+  },
+  {
+   "keyword": "쿠바 교민 안전 확인",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-28T22:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "외교부 \"쿠바 교민 20여 명 모두 안전\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-28T23:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940713?sid=100"
+    },
+    {
+     "title": "쿠바 현지 교민 20여명 모두 안전 확인…외교부, 출국 권고",
+     "press": "kado.net",
+     "publishedAt": "2026-12-28T23:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219565?sid=100"
+    },
+    {
+     "title": "외교부, 美돌연 공습에 심야 회의…\"쿠바 교민 20여명 모두 안전\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-28T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005861804?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "CXMT 군사기업 제외",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T22:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "中 CXMT, 美 군사기업 명단서 제외…수출 규제와 별건",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-28T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002451186?sid=105"
+    },
+    {
+     "title": "美 국방부, 中 CXMT 블랙리스트서 제외⋯D램 경쟁 격화 우려",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-28T23:08:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666110"
+    },
+    {
+     "title": "\"美, '中 D램 최대업체' CXMT 군사기업 명단서 제외\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-28T23:00:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036066"
     }
    ]
   },
@@ -113,10 +177,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T22:20:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T22:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -137,70 +201,6 @@
      "press": "osen.co.kr",
      "publishedAt": "2026-12-28T22:51:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005659148"
-    }
-   ]
-  },
-  {
-   "keyword": "CXMT 군사기업 제외",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T22:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 국방부, 中 CXMT 블랙리스트서 제외⋯D램 경쟁 격화 우려",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-28T23:08:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666110"
-    },
-    {
-     "title": "\"美, '中 D램 최대업체' CXMT 군사기업 명단서 제외\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-28T23:00:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036066"
-    },
-    {
-     "title": "美 국방부, 中 군사기업 명단서 CXMT 제외",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-28T22:50:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451596"
-    }
-   ]
-  },
-  {
-   "keyword": "지드래곤 산타 변신",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T22:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지드래곤, 산타 변신..스태프 전원에 '명품' 선물 \"PPL 아냐\" 통큰 플렉...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-28T23:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659159"
-    },
-    {
-     "title": "지드래곤 '산타' 변신...스태프들에 '72만원' 이어폰 선물",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-28T23:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005461192"
-    },
-    {
-     "title": "지드래곤, 스태프 위해 통 큰 플렉스…명품 선물 건네며 \"PPL 아냐\"",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-28T22:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790831"
     }
    ]
   },
@@ -233,6 +233,38 @@
      "press": "tvdaily.co.kr",
      "publishedAt": "2026-12-28T22:46:00.000Z",
      "link": "https://m.entertain.naver.com/article/440/0000058049"
+    }
+   ]
+  },
+  {
+   "keyword": "지드래곤 산타 변신",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T22:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지드래곤, 산타 변신..스태프 전원에 '명품' 선물 \"PPL 아냐\" 통큰 플렉...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-28T23:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659159"
+    },
+    {
+     "title": "지드래곤 '산타' 변신...스태프들에 '72만원' 이어폰 선물",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-28T23:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005461192"
+    },
+    {
+     "title": "지드래곤, 스태프 위해 통 큰 플렉스…명품 선물 건네며 \"PPL 아냐\"",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-28T22:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000790831"
     }
    ]
   },
@@ -272,8 +304,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 488,
-  "matched": 210,
-  "avgLeadMin": 1579,
+  "matched": 209,
+  "avgLeadMin": 1584,
   "recent": [
    {
     "keyword": "기업 체감경기 하락",
