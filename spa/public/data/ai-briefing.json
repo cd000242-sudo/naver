@@ -1,6 +1,6 @@
 {
  "version": 1,
- "attemptedAt": "2026-12-28T21:43:38.197Z",
+ "attemptedAt": "2026-12-28T22:08:49.343Z",
  "topics": [
   "국내여행",
   "요리·레시피",
@@ -42,82 +42,8 @@
    "topic": "국내여행",
    "volume": 2420,
    "measuredAt": "2026-11-23T00:07:46.678Z",
-   "status": "sources",
    "checkedAt": "2026-12-28T21:43:55.470Z",
-   "sources": [
-    {
-     "url": "https://blog.naver.com/tta-bong/224519316713",
-     "title": "기차 지연 보상 기준, KTX 지연 시간별 배상 금액과 신청 방법",
-     "sections": [
-      "첫 답변",
-      "지연 시간별 배상 기준",
-      "배상 신청 방법",
-      "배상 제외 대상"
-     ],
-     "body": {
-      "paragraphs": 49,
-      "chars": 1970,
-      "tables": 0,
-      "images": 6,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "exception",
-       "cost"
-      ],
-      "measuredAt": "2026-12-24T03:09:56.767Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/delakoo/224513210820",
-     "title": "KTX 지연 보상 기준, 20분부터지만 재는 시각이 따로 있습니다",
-     "sections": [
-      "첫 답변",
-      "지연 시간별 배상 기준",
-      "배상 제외 대상"
-     ],
-     "body": {
-      "paragraphs": 27,
-      "chars": 1586,
-      "tables": 0,
-      "images": 1,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "exception",
-       "date",
-       "cost"
-      ],
-      "measuredAt": "2026-12-23T23:10:07.635Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/sorkrjsgh/224524892964",
-     "title": "KTX 지연 보상 몇 분부터 받을까? 지연 시간별 배상금과 카드·현금 환급 방법",
-     "sections": [
-      "배상 신청 방법"
-     ],
-     "body": {
-      "paragraphs": 87,
-      "chars": 3273,
-      "tables": 1,
-      "images": 1,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps",
-       "comparison",
-       "exception",
-       "official",
-       "date",
-       "example",
-       "faq"
-      ],
-      "measuredAt": "2026-12-23T23:10:07.635Z"
-     }
-    }
-   ],
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
@@ -191,6 +117,80 @@
      "count": 3,
      "blogs": 3
     }
+   ],
+   "sources": [
+    {
+     "url": "https://blog.naver.com/tta-bong/224519316713",
+     "title": "기차 지연 보상 기준, KTX 지연 시간별 배상 금액과 신청 방법",
+     "sections": [
+      "첫 답변",
+      "지연 시간별 배상 기준",
+      "배상 신청 방법",
+      "배상 제외 대상"
+     ],
+     "body": {
+      "paragraphs": 49,
+      "chars": 1970,
+      "tables": 0,
+      "images": 6,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "comparison",
+       "exception",
+       "cost"
+      ],
+      "measuredAt": "2026-12-24T03:09:56.767Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/delakoo/224513210820",
+     "title": "KTX 지연 보상 기준, 20분부터지만 재는 시각이 따로 있습니다",
+     "sections": [
+      "첫 답변",
+      "지연 시간별 배상 기준",
+      "배상 제외 대상"
+     ],
+     "body": {
+      "paragraphs": 27,
+      "chars": 1586,
+      "tables": 0,
+      "images": 1,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "exception",
+       "date",
+       "cost"
+      ],
+      "measuredAt": "2026-12-23T23:10:07.635Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/sorkrjsgh/224524892964",
+     "title": "KTX 지연 보상 몇 분부터 받을까? 지연 시간별 배상금과 카드·현금 환급 방법",
+     "sections": [
+      "배상 신청 방법"
+     ],
+     "body": {
+      "paragraphs": 87,
+      "chars": 3273,
+      "tables": 1,
+      "images": 1,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "steps",
+       "comparison",
+       "exception",
+       "official",
+       "date",
+       "example",
+       "faq"
+      ],
+      "measuredAt": "2026-12-23T23:10:07.635Z"
+     }
+    }
    ]
   },
   {
@@ -198,8 +198,82 @@
    "topic": "일상·생각",
    "volume": 1840,
    "measuredAt": "2026-10-12T00:33:42.684Z",
-   "status": "sources",
    "checkedAt": "2026-12-28T21:43:57.497Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/cmsyj/224516824680",
@@ -292,80 +366,6 @@
       "measuredAt": "2026-12-24T06:09:55.389Z"
      }
     }
-   ],
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    }
    ]
   },
   {
@@ -373,8 +373,82 @@
    "topic": "IT·컴퓨터",
    "volume": 2940,
    "measuredAt": "2026-11-11T02:09:52.559Z",
-   "status": "sources",
    "checkedAt": "2026-12-28T21:44:01.159Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/info2016han/224492098785",
@@ -441,80 +515,6 @@
       "measuredAt": "2026-12-25T12:09:34.039Z"
      }
     }
-   ],
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    }
    ]
   },
   {
@@ -522,8 +522,82 @@
    "topic": "사진",
    "volume": 630,
    "measuredAt": "2026-10-27T01:36:02.586Z",
-   "status": "sources",
    "checkedAt": "2026-12-28T21:44:03.271Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/qktkdu32/224519752066",
@@ -614,80 +688,6 @@
       "measuredAt": "2026-12-25T12:09:34.039Z"
      }
     }
-   ],
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    }
    ]
   },
   {
@@ -695,8 +695,82 @@
    "topic": "요리·레시피",
    "volume": 2780,
    "measuredAt": "2026-12-28T12:37:40.340Z",
-   "status": "sources",
    "checkedAt": "2026-12-28T21:44:05.148Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/kmj3246/224497341662",
@@ -721,80 +795,6 @@
       "measuredAt": "2026-12-25T12:09:34.039Z"
      }
     }
-   ],
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    }
    ]
   },
   {
@@ -802,8 +802,82 @@
    "topic": "사진",
    "volume": 700,
    "measuredAt": "2026-09-07T09:02:03.159Z",
-   "status": "sources",
    "checkedAt": "2026-12-28T21:44:09.014Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/jeremiece/224204634462",
@@ -845,7 +919,15 @@
       "measuredAt": "2026-12-28T21:44:38.057Z"
      }
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "카니발 풀체인지 시기",
+   "topic": "자동차",
+   "volume": 1600,
+   "measuredAt": "2026-09-08T12:24:58.001Z",
+   "checkedAt": "2026-12-28T21:44:14.690Z",
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
@@ -856,56 +938,56 @@
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 6,
-     "blogs": 6
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 6,
-     "blogs": 6
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 6,
-     "blogs": 6
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-28",
@@ -916,18 +998,10 @@
     {
      "day": "2026-12-29",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
     }
-   ]
-  },
-  {
-   "keyword": "카니발 풀체인지 시기",
-   "topic": "자동차",
-   "volume": 1600,
-   "measuredAt": "2026-09-08T12:24:58.001Z",
-   "status": "sources",
-   "checkedAt": "2026-12-28T21:44:14.690Z",
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/kh5601/224516303092",
@@ -1000,67 +1074,75 @@
       "measuredAt": "2026-12-28T10:09:29.650Z"
      }
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "티빙 cgv 쿠폰 사용법",
+   "topic": "영화",
+   "volume": 1050,
+   "measuredAt": "2026-10-26T01:08:28.389Z",
+   "checkedAt": "2026-12-28T21:44:16.543Z",
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 5,
-     "blogs": 5
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 5,
-     "blogs": 5
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 5,
-     "blogs": 5
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-28",
@@ -1074,15 +1156,7 @@
      "count": 3,
      "blogs": 3
     }
-   ]
-  },
-  {
-   "keyword": "티빙 cgv 쿠폰 사용법",
-   "topic": "영화",
-   "volume": 1050,
-   "measuredAt": "2026-10-26T01:08:28.389Z",
-   "status": "sources",
-   "checkedAt": "2026-12-28T21:44:16.543Z",
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/bluest01/224447502702",
@@ -1151,43 +1225,51 @@
       "measuredAt": "2026-12-25T01:03:49.689Z"
      }
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "금영노래방 노래검색",
+   "topic": "음악",
+   "volume": 7680,
+   "measuredAt": "2026-11-30T00:03:17.521Z",
+   "checkedAt": "2026-12-28T21:44:19.943Z",
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-24",
@@ -1225,15 +1307,7 @@
      "count": 3,
      "blogs": 3
     }
-   ]
-  },
-  {
-   "keyword": "금영노래방 노래검색",
-   "topic": "음악",
-   "volume": 7680,
-   "measuredAt": "2026-11-30T00:03:17.521Z",
-   "status": "sources",
-   "checkedAt": "2026-12-28T21:44:19.943Z",
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/present_plus/224520777622",
@@ -1298,19 +1372,27 @@
       "measuredAt": "2026-12-24T13:09:59.710Z"
      }
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "하이록스 크로스핏 차이",
+   "topic": "스포츠",
+   "volume": 570,
+   "measuredAt": "2026-10-09T00:53:18.902Z",
+   "checkedAt": "2026-12-28T21:44:27.410Z",
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-20",
@@ -1363,24 +1445,16 @@
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-29",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     }
-   ]
-  },
-  {
-   "keyword": "하이록스 크로스핏 차이",
-   "topic": "스포츠",
-   "volume": 570,
-   "measuredAt": "2026-10-09T00:53:18.902Z",
-   "status": "sources",
-   "checkedAt": "2026-12-28T21:44:27.410Z",
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/circle_gym/224528305167",
@@ -1431,67 +1505,75 @@
       "measuredAt": "2026-12-27T22:09:52.565Z"
      }
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "cgv 재고 조회",
+   "topic": "영화",
+   "volume": 2590,
+   "measuredAt": "2026-12-28T11:36:11.822Z",
+   "checkedAt": "2026-12-28T21:44:31.022Z",
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-28",
@@ -1505,15 +1587,7 @@
      "count": 2,
      "blogs": 2
     }
-   ]
-  },
-  {
-   "keyword": "cgv 재고 조회",
-   "topic": "영화",
-   "volume": 2590,
-   "measuredAt": "2026-12-28T11:36:11.822Z",
-   "status": "sources",
-   "checkedAt": "2026-12-28T21:44:31.022Z",
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/collectnews/224453126439",
@@ -1563,80 +1637,6 @@
       "measuredAt": "2026-12-24T04:10:04.168Z"
      }
     }
-   ],
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    }
    ]
   },
   {
@@ -1644,8 +1644,82 @@
    "topic": "사진",
    "volume": 690,
    "measuredAt": "2026-10-31T01:43:38.894Z",
-   "status": "sources",
    "checkedAt": "2026-12-28T21:44:34.584Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/junghoon7771/224356721066",
@@ -1728,7 +1802,15 @@
       "measuredAt": "2026-12-26T01:09:48.965Z"
      }
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "skt 확정기변 방법",
+   "topic": "IT·컴퓨터",
+   "volume": 820,
+   "measuredAt": "2026-11-09T02:38:31.503Z",
+   "checkedAt": "2026-12-28T21:44:36.382Z",
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
@@ -1763,54 +1845,46 @@
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 6,
+     "blogs": 6
     },
     {
      "day": "2026-12-29",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 6,
+     "blogs": 6
     }
-   ]
-  },
-  {
-   "keyword": "skt 확정기변 방법",
-   "topic": "IT·컴퓨터",
-   "volume": 820,
-   "measuredAt": "2026-11-09T02:38:31.503Z",
-   "status": "sources",
-   "checkedAt": "2026-12-28T21:44:36.382Z",
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/d1435401/224531414685",
@@ -1941,67 +2015,75 @@
       "measuredAt": "2026-12-27T22:09:52.565Z"
      }
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "sk 로밍 요금제",
+   "topic": "세계여행",
+   "volume": 3020,
+   "measuredAt": "2026-11-09T02:43:10.389Z",
+   "checkedAt": "2026-12-28T21:44:38.055Z",
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 6,
+     "blogs": 6
     },
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 6,
+     "blogs": 6
     },
     {
      "day": "2026-12-28",
@@ -2015,15 +2097,7 @@
      "count": 6,
      "blogs": 6
     }
-   ]
-  },
-  {
-   "keyword": "sk 로밍 요금제",
-   "topic": "세계여행",
-   "volume": 3020,
-   "measuredAt": "2026-11-09T02:43:10.389Z",
-   "status": "sources",
-   "checkedAt": "2026-12-28T21:44:38.055Z",
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/ggandanu/224525657526",
@@ -2162,80 +2236,6 @@
       "measuredAt": "2026-12-26T01:09:48.965Z"
      }
     }
-   ],
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    }
    ]
   },
   {
@@ -2243,76 +2243,8 @@
    "topic": "스포츠",
    "volume": 830,
    "measuredAt": "2026-12-22T11:41:39.225Z",
-   "checkedAt": "2026-12-28T11:09:18.252Z",
    "status": "sources",
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    }
-   ],
+   "checkedAt": "2026-12-28T22:08:52.493Z",
    "sources": [
     {
      "url": "https://blog.naver.com/oreoz312/224383101356",
@@ -2383,27 +2315,19 @@
       "measuredAt": "2026-12-24T06:09:55.389Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "롯데시네마 재고 조회",
-   "topic": "영화",
-   "volume": 1590,
-   "measuredAt": "2026-12-28T11:36:10.076Z",
-   "checkedAt": "2026-12-28T11:09:20.121Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-20",
@@ -2456,10 +2380,24 @@
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "롯데시네마 재고 조회",
+   "topic": "영화",
+   "volume": 1590,
+   "measuredAt": "2026-12-28T11:36:10.076Z",
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:08:54.378Z",
    "sources": [
     {
      "url": "https://blog.naver.com/today_hanip/224459565667",
@@ -2512,15 +2450,7 @@
       "measuredAt": "2026-12-24T03:09:56.767Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "볼트업 충전요금",
-   "topic": "자동차",
-   "volume": 890,
-   "measuredAt": "2026-11-27T00:05:57.320Z",
-   "checkedAt": "2026-12-28T11:09:21.969Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
@@ -2537,8 +2467,8 @@
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-21",
@@ -2561,34 +2491,48 @@
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "볼트업 충전요금",
+   "topic": "자동차",
+   "volume": 890,
+   "measuredAt": "2026-11-27T00:05:57.320Z",
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:08:56.189Z",
    "sources": [
     {
      "url": "https://blog.naver.com/zamppo73/224408786400",
@@ -2677,51 +2621,43 @@
       "measuredAt": "2026-12-24T13:09:59.710Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "나트랑 공항 혼잡도 조회",
-   "topic": "세계여행",
-   "volume": 820,
-   "measuredAt": "2026-12-28T13:22:58.530Z",
-   "checkedAt": "2026-12-28T11:09:25.668Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-24",
@@ -2752,8 +2688,22 @@
      "status": "sources",
      "count": 4,
      "blogs": 4
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "나트랑 공항 혼잡도 조회",
+   "topic": "세계여행",
+   "volume": 820,
+   "measuredAt": "2026-12-28T13:22:58.530Z",
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:08:59.958Z",
    "sources": [
     {
      "url": "https://blog.naver.com/i1214/224487017352",
@@ -2840,15 +2790,7 @@
       "measuredAt": "2026-12-27T01:09:49.645Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "프리젠테이션 폰트",
-   "topic": "미술·디자인",
-   "volume": 1080,
-   "measuredAt": "2026-11-09T02:36:02.740Z",
-   "checkedAt": "2026-12-28T11:09:27.596Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
@@ -2871,52 +2813,66 @@
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "프리젠테이션 폰트",
+   "topic": "미술·디자인",
+   "volume": 1080,
+   "measuredAt": "2026-11-09T02:36:02.740Z",
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:09:01.968Z",
    "sources": [
     {
      "url": "https://blog.naver.com/steadee88/224189206019",
@@ -2939,63 +2895,55 @@
       "measuredAt": "2026-12-24T06:09:55.389Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "localsend",
-   "topic": "IT·컴퓨터",
-   "volume": 880,
-   "measuredAt": "2026-10-20T16:09:09.577Z",
-   "checkedAt": "2026-12-28T11:09:31.013Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-26",
@@ -3014,8 +2962,22 @@
      "status": "sources",
      "count": 1,
      "blogs": 1
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "localsend",
+   "topic": "IT·컴퓨터",
+   "volume": 880,
+   "measuredAt": "2026-10-20T16:09:09.577Z",
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:09:05.474Z",
    "sources": [
     {
      "url": "https://blog.naver.com/dayverse/224386632497",
@@ -3034,15 +2996,7 @@
       "measuredAt": "2026-12-25T09:10:00.180Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "빼빼로 지함 차이",
-   "topic": "상품리뷰",
-   "volume": 1790,
-   "measuredAt": "2026-12-28T13:26:46.384Z",
-   "checkedAt": "2026-12-28T11:09:32.884Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
@@ -3065,32 +3019,32 @@
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-26",
@@ -3109,8 +3063,22 @@
      "status": "sources",
      "count": 1,
      "blogs": 1
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "빼빼로 지함 차이",
+   "topic": "상품리뷰",
+   "volume": 1790,
+   "measuredAt": "2026-12-28T13:26:46.384Z",
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:09:07.326Z",
    "sources": [
     {
      "url": "https://blog.naver.com/j-coy-/224244552854",
@@ -3133,6 +3101,80 @@
       "measuredAt": "2026-12-24T05:09:59.191Z"
      }
     }
+   ],
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    }
    ]
   },
   {
@@ -3140,76 +3182,8 @@
    "topic": "게임",
    "volume": 850,
    "measuredAt": "2026-12-26T02:24:37.971Z",
-   "checkedAt": "2026-12-28T11:09:34.845Z",
    "status": "sources",
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    }
-   ],
+   "checkedAt": "2026-12-28T22:09:09.177Z",
    "sources": [
     {
      "url": "https://blog.naver.com/onesojutwobeer/224440034144",
@@ -3291,51 +3265,43 @@
       "measuredAt": "2026-12-27T11:09:23.608Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "부가세 예정고지 분납 신청",
-   "topic": "비즈니스·경제",
-   "volume": 660,
-   "measuredAt": "2026-11-09T02:38:15.738Z",
-   "checkedAt": "2026-12-28T11:09:40.362Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-24",
@@ -3358,16 +3324,30 @@
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "부가세 예정고지 분납 신청",
+   "topic": "비즈니스·경제",
+   "volume": 660,
+   "measuredAt": "2026-11-09T02:38:15.738Z",
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:09:14.596Z",
    "sources": [
     {
      "url": "https://blog.naver.com/paradise012/224434585572",
@@ -3413,27 +3393,19 @@
       "measuredAt": "2026-12-24T05:09:59.191Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "메키 쿠폰 등록",
-   "topic": "게임",
-   "volume": 510,
-   "measuredAt": "2026-12-25T03:20:28.623Z",
-   "checkedAt": "2026-12-28T11:09:42.253Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-20",
@@ -3462,34 +3434,48 @@
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "메키 쿠폰 등록",
+   "topic": "게임",
+   "volume": 510,
+   "measuredAt": "2026-12-25T03:20:28.623Z",
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:09:16.501Z",
    "sources": [
     {
      "url": "https://blog.naver.com/ppej1234/224483210658",
@@ -3511,185 +3497,79 @@
       "measuredAt": "2026-12-24T03:09:56.767Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "씨드비 물염색 방법",
-   "topic": "패션·미용",
-   "volume": 3800,
-   "measuredAt": "2026-12-28T12:25:07.761Z",
-   "checkedAt": "2026-12-28T11:09:44.425Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 5,
-     "blogs": 5
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 5,
-     "blogs": 5
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 5,
-     "blogs": 5
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 5,
-     "blogs": 5
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 5,
-     "blogs": 5
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 5,
-     "blogs": 5
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 5,
-     "blogs": 5
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://blog.naver.com/mici19/224458164543",
-     "title": "씨드비 물염색 사용법 6단계, 물 50ml부터 30분 방치·샴푸 2회까지",
-     "sections": [
-      "첫 답변",
-      "사용 순서 및 방법",
-      "주의사항 및 팁"
-     ],
-     "body": {
-      "paragraphs": 27,
-      "chars": 2696,
-      "tables": 1,
-      "images": 9,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "exception",
-       "official",
-       "date"
-      ],
-      "measuredAt": "2026-12-24T03:09:56.767Z"
-     }
+     "count": 1,
+     "blogs": 1
     },
     {
-     "url": "https://blog.naver.com/345609a/224495119944",
-     "title": "씨드비 물염색 후기|성분부터 사용방법까지, 내추럴 블랙 새치 염색",
-     "sections": [
-      "첫 답변",
-      "사용 순서 및 방법"
-     ],
-     "body": {
-      "paragraphs": 49,
-      "chars": 1546,
-      "tables": 0,
-      "images": 3,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps"
-      ],
-      "measuredAt": "2026-12-26T01:09:48.965Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/purplelady88/224264898270",
-     "title": "[제품 사용 후기/ 염색약] &quot;씨드비 물염색&quot;",
-     "sections": [
-      "사용 순서 및 방법",
-      "주의사항 및 팁"
-     ],
-     "body": {
-      "paragraphs": 22,
-      "chars": 403,
-      "tables": 0,
-      "images": 16,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [],
-      "measuredAt": "2026-12-26T01:09:48.965Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/blogdanielland/224369457430",
-     "title": "씨드비 물염색 뭉침 적게 나만의 팁 1년사용 내돈내산 장단점 솔직후기",
-     "sections": [
-      "주의사항 및 팁"
-     ],
-     "body": {
-      "paragraphs": 20,
-      "chars": 1729,
-      "tables": 1,
-      "images": 22,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps"
-      ],
-      "measuredAt": "2026-12-27T23:20:34.470Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/heasu4410/224480355894",
-     "title": "씨드비 물염색 내추럴 블랙 12회분 후기, 새치 커버 사용법과 물빠짐·가격까지",
-     "sections": [
-      "주의사항 및 팁"
-     ],
-     "body": {
-      "paragraphs": 50,
-      "chars": 1830,
-      "tables": 0,
-      "images": 2,
-      "headings": 4,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "date",
-       "cost"
-      ],
-      "measuredAt": "2026-12-26T01:09:48.965Z"
-     }
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
     }
    ]
   },
@@ -3698,76 +3578,8 @@
    "topic": "좋은글·이미지",
    "volume": 3400,
    "measuredAt": "2026-12-28T12:17:22.684Z",
-   "checkedAt": "2026-12-28T11:09:46.286Z",
    "status": "sources",
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    }
-   ],
+   "checkedAt": "2026-12-28T22:09:20.538Z",
    "sources": [
     {
      "url": "https://blog.naver.com/agago2026/224487355665",
@@ -3885,150 +3697,79 @@
       "measuredAt": "2026-12-27T11:09:23.608Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "엽떡 창업 조건",
-   "topic": "비즈니스·경제",
-   "volume": 890,
-   "measuredAt": "2026-11-28T04:09:21.339Z",
-   "checkedAt": "2026-12-28T11:09:48.289Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 6,
+     "blogs": 6
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 6,
+     "blogs": 6
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 6,
+     "blogs": 6
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 6,
+     "blogs": 6
     },
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://blog.naver.com/moneylain/224369143774",
-     "title": "엽기떡볶이 창업, 성공 전략 및 가맹 비용, 수익 분석",
-     "sections": [
-      "첫 답변"
-     ],
-     "body": {
-      "paragraphs": 28,
-      "chars": 3114,
-      "tables": 1,
-      "images": 10,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "exception",
-       "date",
-       "cost"
-      ],
-      "measuredAt": "2026-12-26T15:09:42.455Z"
-     }
+     "count": 6,
+     "blogs": 6
     },
     {
-     "url": "https://blog.naver.com/rlasalang/224510130792",
-     "title": "동대문 엽기떡볶이 창업 비용과 가맹점 개설 조건, 신규 매장 내기 어려운 이유",
-     "sections": [
-      "창업 방식별 조건 및 특징"
-     ],
-     "body": {
-      "paragraphs": 187,
-      "chars": 6612,
-      "tables": 0,
-      "images": 5,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "exception",
-       "official",
-       "date",
-       "example",
-       "cost",
-       "faq"
-      ],
-      "measuredAt": "2026-12-24T06:09:55.389Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/start_with_me/224526545447",
-     "title": "엽떡 양도양수 총정리|본사 면접·교육비·재료비·인건비 10가지 Q&amp;A",
-     "sections": [
-      "창업 방식별 조건 및 특징",
-      "추가 고려 사항"
-     ],
-     "body": {
-      "paragraphs": 39,
-      "chars": 1595,
-      "tables": 0,
-      "images": 3,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "exception",
-       "cost"
-      ],
-      "measuredAt": "2026-12-26T13:10:00.054Z"
-     }
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
     }
    ]
   },
@@ -4037,76 +3778,8 @@
    "topic": "일상·생각",
    "volume": 580,
    "measuredAt": "2026-12-28T12:43:58.543Z",
-   "checkedAt": "2026-12-28T11:09:54.176Z",
    "status": "sources",
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    }
-   ],
+   "checkedAt": "2026-12-28T22:09:32.209Z",
    "sources": [
     {
      "url": "https://blog.naver.com/lifehint_lab/224490452551",
@@ -4129,6 +3802,80 @@
       "measuredAt": "2026-12-24T04:10:04.168Z"
      }
     }
+   ],
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    }
    ]
   },
   {
@@ -4136,8 +3883,81 @@
    "topic": "건강·의학",
    "volume": 790,
    "measuredAt": "2026-11-27T00:08:10.699Z",
-   "checkedAt": "2026-12-28T11:09:56.216Z",
    "status": "sources",
+   "checkedAt": "2026-12-28T22:09:35.200Z",
+   "sources": [
+    {
+     "url": "https://blog.naver.com/sealom2/224521795300",
+     "title": "치과 신경치료 비용, 크라운은 왜 따로 들까? 실비·치아보험 정리",
+     "sections": [
+      "첫 답변",
+      "실비보험 보장 여부",
+      "치아보험 활용",
+      "크라운 비용(비급여)"
+     ],
+     "body": {
+      "paragraphs": 22,
+      "chars": 2776,
+      "tables": 1,
+      "images": 8,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "steps",
+       "comparison",
+       "exception",
+       "date"
+      ],
+      "measuredAt": "2026-12-28T22:09:52.525Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/ctrlplusm/224513088070",
+     "title": "신경치료 비용, 크라운까지 하면 40만 원대? 실비·치아보험 범위 정리",
+     "sections": [
+      "첫 답변",
+      "실비보험 보장 여부"
+     ],
+     "body": {
+      "paragraphs": 34,
+      "chars": 2646,
+      "tables": 0,
+      "images": 5,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "comparison",
+       "date",
+       "example",
+       "cost"
+      ],
+      "measuredAt": "2026-12-28T22:09:52.525Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/goodrich_official/224469956149",
+     "title": "치과 실비보험 청구 방법 총정리! 충치·신경치료·스케일링 보장 범위와 필요 서류",
+     "sections": [
+      "실비보험 보장 여부"
+     ],
+     "body": {
+      "paragraphs": 110,
+      "chars": 4934,
+      "tables": 6,
+      "images": 11,
+      "headings": 8,
+      "introMatch": false,
+      "signals": [
+       "steps",
+       "comparison",
+       "exception",
+       "date",
+       "example"
+      ],
+      "measuredAt": "2026-12-28T22:09:52.525Z"
+     }
+    }
+   ],
    "history": [
     {
      "day": "2026-12-18",
@@ -4204,128 +4024,12 @@
      "status": "sources",
      "count": 5,
      "blogs": 5
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://blog.naver.com/banksalad/224526605853",
-     "title": "이빨 깨짐 | 어금니 깨짐, 신경치료 크라운 비용 실비 청구 알아보기",
-     "sections": [
-      "첫 답변",
-      "크라운 비용 및 대안"
-     ],
-     "body": {
-      "paragraphs": 70,
-      "chars": 4342,
-      "tables": 2,
-      "images": 6,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "exception",
-       "date",
-       "cost"
-      ],
-      "measuredAt": "2026-12-24T00:09:58.514Z"
-     }
     },
     {
-     "url": "https://blog.naver.com/wasset1ga/224524759516",
-     "title": "치과 실비보험 청구, 신경치료·스케일링도 된다고?",
-     "sections": [
-      "첫 답변",
-      "실비보험 보장 범위와 크라운",
-      "실비 청구 시 준비 서류"
-     ],
-     "body": {
-      "paragraphs": 53,
-      "chars": 2147,
-      "tables": 4,
-      "images": 6,
-      "headings": 5,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "exception",
-       "date",
-       "example",
-       "cost"
-      ],
-      "measuredAt": "2026-12-24T00:09:58.514Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/artjet111/224523642097",
-     "title": "치과 신경치료 비용 5만원인데 견적은 60만원, 실비 환급 갈리는 이유",
-     "sections": [
-      "첫 답변",
-      "실비보험 보장 범위와 크라운",
-      "크라운 비용 및 대안"
-     ],
-     "body": {
-      "paragraphs": 20,
-      "chars": 2193,
-      "tables": 0,
-      "images": 7,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "date",
-       "cost"
-      ],
-      "measuredAt": "2026-12-26T15:09:42.455Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/tuffy29/224487267454",
-     "title": "치과 실비 청구, 사랑니는 되고 크라운은 안 된다? 스케일링까지 총정리!",
-     "sections": [
-      "실비보험 보장 범위와 크라운"
-     ],
-     "body": {
-      "paragraphs": 121,
-      "chars": 3640,
-      "tables": 0,
-      "images": 7,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps",
-       "comparison",
-       "exception",
-       "date",
-       "example",
-       "cost"
-      ],
-      "measuredAt": "2026-12-24T00:09:58.514Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/dia2755/224491238743",
-     "title": "치과 크라운 인레이 레진 치료비 평균 가격 및 실비보험 청구 가능 항목 총정리 (2026년 기준)",
-     "sections": [
-      "실비 청구 시 준비 서류"
-     ],
-     "body": {
-      "paragraphs": 57,
-      "chars": 3897,
-      "tables": 0,
-      "images": 0,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps",
-       "comparison",
-       "exception",
-       "date",
-       "example",
-       "cost",
-       "faq"
-      ],
-      "measuredAt": "2026-12-24T00:09:58.514Z"
-     }
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
     }
    ]
   },
@@ -4334,76 +4038,8 @@
    "topic": "교육·학문",
    "volume": 4340,
    "measuredAt": "2026-12-28T13:40:39.794Z",
-   "checkedAt": "2026-12-28T11:09:58.149Z",
    "status": "sources",
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    }
-   ],
+   "checkedAt": "2026-12-28T22:09:38.888Z",
    "sources": [
     {
      "url": "https://blog.naver.com/babydreamer5/224426691636",
@@ -4471,6 +4107,80 @@
       "measuredAt": "2026-12-25T02:09:28.978Z"
      }
     }
+   ],
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    }
    ]
   },
   {
@@ -4478,76 +4188,8 @@
    "topic": "원예·재배",
    "volume": 2180,
    "measuredAt": "2026-12-22T12:34:02.169Z",
-   "checkedAt": "2026-12-28T11:10:04.026Z",
    "status": "sources",
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    }
-   ],
+   "checkedAt": "2026-12-28T22:09:46.787Z",
    "sources": [
     {
      "url": "https://blog.naver.com/farmercica/224492198619",
@@ -4571,51 +4213,43 @@
       "measuredAt": "2026-12-27T11:09:23.608Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "방문택배예약",
-   "topic": "일상·생각",
-   "volume": 1200,
-   "measuredAt": "2026-12-16T23:26:45.975Z",
-   "checkedAt": "2026-12-28T11:10:06.123Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-21",
      "status": "sources",
      "count": 3,
      "blogs": 3
     },
     {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 1,
-     "blogs": 1
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-24",
@@ -4632,22 +4266,36 @@
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "방문택배예약",
+   "topic": "일상·생각",
+   "volume": 1200,
+   "measuredAt": "2026-12-16T23:26:45.975Z",
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:09:48.855Z",
    "sources": [
     {
      "url": "https://blog.naver.com/happylog_178/224501246911",
@@ -4687,63 +4335,55 @@
       "measuredAt": "2026-12-26T13:10:00.054Z"
      }
     }
-   ]
-  },
-  {
-   "keyword": "성혼선언문 누가",
-   "topic": "좋은글·이미지",
-   "volume": 510,
-   "measuredAt": "2026-11-22T23:54:07.578Z",
-   "checkedAt": "2026-12-28T11:10:07.886Z",
-   "status": "sources",
+   ],
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 3,
+     "blogs": 3
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 6,
-     "blogs": 6
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 6,
-     "blogs": 6
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 6,
-     "blogs": 6
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 6,
-     "blogs": 6
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 1,
+     "blogs": 1
     },
     {
      "day": "2026-12-26",
@@ -4754,16 +4394,30 @@
     {
      "day": "2026-12-27",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
     },
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 3,
-     "blogs": 3
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "성혼선언문 누가",
+   "topic": "좋은글·이미지",
+   "volume": 510,
+   "measuredAt": "2026-11-22T23:54:07.578Z",
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:09:50.631Z",
    "sources": [
     {
      "url": "https://blog.naver.com/harununaya/224508989248",
@@ -4829,6 +4483,80 @@
       ],
       "measuredAt": "2026-12-27T11:09:23.608Z"
      }
+    }
+   ],
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
     }
    ]
   },
@@ -46980,8 +46708,82 @@
    "topic": "요리·레시피",
    "volume": null,
    "measuredAt": null,
-   "status": "sources",
    "checkedAt": "2026-12-28T21:43:48.252Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/hkj0819/223631043062",
@@ -47075,80 +46877,6 @@
       "measuredAt": "2026-12-25T09:10:00.180Z"
      }
     }
-   ],
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    }
    ]
   },
   {
@@ -47156,8 +46884,82 @@
    "topic": "자동차",
    "volume": null,
    "measuredAt": null,
-   "status": "sources",
    "checkedAt": "2026-12-28T21:43:53.724Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/my_room-/224497706487",
@@ -47246,80 +47048,6 @@
       ],
       "measuredAt": "2026-12-28T21:44:38.057Z"
      }
-    }
-   ],
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
     }
    ]
   },
@@ -47459,78 +47187,8 @@
    "topic": "스포츠",
    "volume": null,
    "measuredAt": null,
-   "status": "sources",
    "checkedAt": "2026-12-28T21:43:51.853Z",
-   "sources": [
-    {
-     "url": "https://blog.naver.com/tlwkr1234_/224466539032",
-     "title": "한국시리즈 연장전, 몇 회까지 할까? 한국시리즈 연장전의 충격적인 규칙",
-     "sections": [
-      "첫 답변",
-      "연장전 규정 비교",
-      "상세 내용"
-     ],
-     "body": {
-      "paragraphs": 63,
-      "chars": 2445,
-      "tables": 2,
-      "images": 0,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps",
-       "comparison",
-       "exception",
-       "example"
-      ],
-      "measuredAt": "2026-12-25T06:10:00.399Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/runningmeditator/224466562068",
-     "title": "야구 연장전은 몇 회까지? 정규시즌과 한국시리즈를 나눠야 합니다",
-     "sections": [
-      "상세 내용"
-     ],
-     "body": {
-      "paragraphs": 26,
-      "chars": 1274,
-      "tables": 0,
-      "images": 6,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "official",
-       "date",
-       "example"
-      ],
-      "measuredAt": "2026-12-25T08:09:55.906Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/vegayjh/224466531292",
-     "title": "한국시리즈 연장전 몇 회까지? 무승부부터 우천 취소 시 일정 연장 규정까지 총정리",
-     "sections": [
-      "상세 내용"
-     ],
-     "body": {
-      "paragraphs": 60,
-      "chars": 2381,
-      "tables": 0,
-      "images": 6,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps",
-       "comparison",
-       "exception",
-       "example"
-      ],
-      "measuredAt": "2026-12-25T09:10:00.180Z"
-     }
-    }
-   ],
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
@@ -47603,6 +47261,76 @@
      "status": "sources",
      "count": 3,
      "blogs": 3
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://blog.naver.com/tlwkr1234_/224466539032",
+     "title": "한국시리즈 연장전, 몇 회까지 할까? 한국시리즈 연장전의 충격적인 규칙",
+     "sections": [
+      "첫 답변",
+      "연장전 규정 비교",
+      "상세 내용"
+     ],
+     "body": {
+      "paragraphs": 63,
+      "chars": 2445,
+      "tables": 2,
+      "images": 0,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "steps",
+       "comparison",
+       "exception",
+       "example"
+      ],
+      "measuredAt": "2026-12-25T06:10:00.399Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/runningmeditator/224466562068",
+     "title": "야구 연장전은 몇 회까지? 정규시즌과 한국시리즈를 나눠야 합니다",
+     "sections": [
+      "상세 내용"
+     ],
+     "body": {
+      "paragraphs": 26,
+      "chars": 1274,
+      "tables": 0,
+      "images": 6,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "comparison",
+       "official",
+       "date",
+       "example"
+      ],
+      "measuredAt": "2026-12-25T08:09:55.906Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/vegayjh/224466531292",
+     "title": "한국시리즈 연장전 몇 회까지? 무승부부터 우천 취소 시 일정 연장 규정까지 총정리",
+     "sections": [
+      "상세 내용"
+     ],
+     "body": {
+      "paragraphs": 60,
+      "chars": 2381,
+      "tables": 0,
+      "images": 6,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "steps",
+       "comparison",
+       "exception",
+       "example"
+      ],
+      "measuredAt": "2026-12-25T09:10:00.180Z"
+     }
     }
    ]
   },
@@ -47711,57 +47439,8 @@
    "topic": "사회·정치",
    "volume": null,
    "measuredAt": null,
-   "status": "sources",
    "checkedAt": "2026-12-28T21:43:50.092Z",
-   "sources": [
-    {
-     "url": "https://blog.naver.com/firedog1/224531576449",
-     "title": "주민센터 업무시간 9시~18시, 점심시간과 12월 31일 확인할 점",
-     "sections": [
-      "첫 답변",
-      "점심시간 운영 방식",
-      "방문 전 확인 방법"
-     ],
-     "body": {
-      "paragraphs": 77,
-      "chars": 2648,
-      "tables": 0,
-      "images": 6,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps",
-       "exception",
-       "official",
-       "date",
-       "example"
-      ],
-      "measuredAt": "2026-12-28T10:09:29.650Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/workmento/224423350167",
-     "title": "주민센터 점심시간, 휴무제 들어간 곳이면 회사 휴게시간엔 헛걸음합니다",
-     "sections": [
-      "첫 답변",
-      "점심시간 운영 방식",
-      "방문 전 확인 방법"
-     ],
-     "body": {
-      "paragraphs": 40,
-      "chars": 1529,
-      "tables": 1,
-      "images": 4,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "official",
-       "date"
-      ],
-      "measuredAt": "2026-12-28T10:09:29.650Z"
-     }
-    }
-   ],
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
@@ -47834,6 +47513,55 @@
      "status": "sources",
      "count": 2,
      "blogs": 2
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://blog.naver.com/firedog1/224531576449",
+     "title": "주민센터 업무시간 9시~18시, 점심시간과 12월 31일 확인할 점",
+     "sections": [
+      "첫 답변",
+      "점심시간 운영 방식",
+      "방문 전 확인 방법"
+     ],
+     "body": {
+      "paragraphs": 77,
+      "chars": 2648,
+      "tables": 0,
+      "images": 6,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "steps",
+       "exception",
+       "official",
+       "date",
+       "example"
+      ],
+      "measuredAt": "2026-12-28T10:09:29.650Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/workmento/224423350167",
+     "title": "주민센터 점심시간, 휴무제 들어간 곳이면 회사 휴게시간엔 헛걸음합니다",
+     "sections": [
+      "첫 답변",
+      "점심시간 운영 방식",
+      "방문 전 확인 방법"
+     ],
+     "body": {
+      "paragraphs": 40,
+      "chars": 1529,
+      "tables": 1,
+      "images": 4,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "official",
+       "date"
+      ],
+      "measuredAt": "2026-12-28T10:09:29.650Z"
+     }
     }
    ]
   },
@@ -48037,53 +47765,8 @@
    "topic": "상품리뷰",
    "volume": null,
    "measuredAt": null,
-   "status": "sources",
    "checkedAt": "2026-12-28T21:43:41.075Z",
-   "sources": [
-    {
-     "url": "https://blog.naver.com/gyulab77/224495075384",
-     "title": "스타일러 vs 에어드레서, 차이와 고르는 기준 정리",
-     "sections": [
-      "첫 답변",
-      "핵심 차이점"
-     ],
-     "body": {
-      "paragraphs": 100,
-      "chars": 1735,
-      "tables": 0,
-      "images": 12,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "exception",
-       "official",
-       "date"
-      ],
-      "measuredAt": "2026-12-27T00:09:54.140Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/luffy1201/224523809517",
-     "title": "LG 스타일러 vs 삼성 비스포크 AI 에어드레서 비교, 설치 폭·스팀·용량까지 따져 보고 고르기",
-     "sections": [
-      "핵심 차이점"
-     ],
-     "body": {
-      "paragraphs": 21,
-      "chars": 1070,
-      "tables": 0,
-      "images": 2,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps",
-       "comparison"
-      ],
-      "measuredAt": "2026-12-27T00:09:54.140Z"
-     }
-    }
-   ],
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
@@ -48157,6 +47840,51 @@
      "count": 2,
      "blogs": 2
     }
+   ],
+   "sources": [
+    {
+     "url": "https://blog.naver.com/gyulab77/224495075384",
+     "title": "스타일러 vs 에어드레서, 차이와 고르는 기준 정리",
+     "sections": [
+      "첫 답변",
+      "핵심 차이점"
+     ],
+     "body": {
+      "paragraphs": 100,
+      "chars": 1735,
+      "tables": 0,
+      "images": 12,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "comparison",
+       "exception",
+       "official",
+       "date"
+      ],
+      "measuredAt": "2026-12-27T00:09:54.140Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/luffy1201/224523809517",
+     "title": "LG 스타일러 vs 삼성 비스포크 AI 에어드레서 비교, 설치 폭·스팀·용량까지 따져 보고 고르기",
+     "sections": [
+      "핵심 차이점"
+     ],
+     "body": {
+      "paragraphs": 21,
+      "chars": 1070,
+      "tables": 0,
+      "images": 2,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "steps",
+       "comparison"
+      ],
+      "measuredAt": "2026-12-27T00:09:54.140Z"
+     }
+    }
    ]
   },
   {
@@ -48164,8 +47892,82 @@
    "topic": "건강·의학",
    "volume": null,
    "measuredAt": null,
-   "status": "sources",
    "checkedAt": "2026-12-28T21:43:46.453Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/dahy_on/224529457441",
@@ -48214,61 +48016,69 @@
       "measuredAt": "2026-12-27T21:09:58.583Z"
      }
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "몬스테라 기근 자르기",
+   "topic": "원예·재배",
+   "volume": null,
+   "measuredAt": null,
+   "checkedAt": "2026-12-28T21:43:44.612Z",
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-18",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-19",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-20",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-21",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-22",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-23",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-24",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-25",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-26",
      "status": "sources",
-     "count": 4,
-     "blogs": 4
+     "count": 5,
+     "blogs": 5
     },
     {
      "day": "2026-12-27",
@@ -48279,24 +48089,16 @@
     {
      "day": "2026-12-28",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 4,
+     "blogs": 4
     },
     {
      "day": "2026-12-29",
      "status": "sources",
-     "count": 2,
-     "blogs": 2
+     "count": 4,
+     "blogs": 4
     }
-   ]
-  },
-  {
-   "keyword": "몬스테라 기근 자르기",
-   "topic": "원예·재배",
-   "volume": null,
-   "measuredAt": null,
-   "status": "sources",
-   "checkedAt": "2026-12-28T21:43:44.612Z",
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/9997716/224498728578",
@@ -48375,80 +48177,6 @@
       "measuredAt": "2026-12-27T10:09:44.016Z"
      }
     }
-   ],
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    }
    ]
   },
   {
@@ -48456,76 +48184,8 @@
    "topic": "국내여행",
    "volume": null,
    "measuredAt": null,
-   "checkedAt": "2026-12-28T11:09:29.436Z",
    "status": "sources",
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    }
-   ],
+   "checkedAt": "2026-12-28T22:09:03.796Z",
    "sources": [
     {
      "url": "https://blog.naver.com/begriff/224494736731",
@@ -48615,6 +48275,80 @@
       "measuredAt": "2026-12-25T09:10:00.180Z"
      }
     }
+   ],
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    }
    ]
   },
   {
@@ -48622,76 +48356,8 @@
    "topic": "육아·결혼",
    "volume": null,
    "measuredAt": null,
-   "checkedAt": "2026-12-28T11:09:52.172Z",
    "status": "sources",
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-19",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-20",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    }
-   ],
+   "checkedAt": "2026-12-28T22:09:28.273Z",
    "sources": [
     {
      "url": "https://blog.naver.com/hello_5drey/224501414927",
@@ -48773,6 +48439,80 @@
       ],
       "measuredAt": "2026-12-28T11:10:09.797Z"
      }
+    }
+   ],
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
     }
    ]
   },
@@ -49629,8 +49369,69 @@
    "topic": "스포츠",
    "volume": null,
    "measuredAt": null,
-   "checkedAt": "2026-12-28T11:09:38.465Z",
    "status": "sources",
+   "checkedAt": "2026-12-28T22:09:12.781Z",
+   "sources": [
+    {
+     "url": "https://blog.naver.com/jeojanggak/224481893479",
+     "title": "배구 규칙 쉽게 정리, 점수·로테이션·리베로 뜻 (초보 관전 가이드)",
+     "sections": [
+      "첫 답변",
+      "포지션 폴트(반칙)"
+     ],
+     "body": {
+      "paragraphs": 61,
+      "chars": 2602,
+      "tables": 10,
+      "images": 12,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [],
+      "measuredAt": "2026-12-25T13:09:49.179Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/blogger_too/224497570002",
+     "title": "배구 로테이션 규칙, 득점해도 자리를 바꾸지 않는 이유",
+     "sections": [
+      "로테이션 발생 조건"
+     ],
+     "body": {
+      "paragraphs": 38,
+      "chars": 1441,
+      "tables": 0,
+      "images": 4,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "example"
+      ],
+      "measuredAt": "2026-12-25T13:09:49.179Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/zzang77-/224501078069",
+     "title": "배구 로테이션이란? 자리 번호부터 포지션 폴트까지 정리",
+     "sections": [
+      "코트 자리와 이동 방식",
+      "포지션 폴트(반칙)"
+     ],
+     "body": {
+      "paragraphs": 64,
+      "chars": 2986,
+      "tables": 2,
+      "images": 7,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "comparison",
+       "date",
+       "example"
+      ],
+      "measuredAt": "2026-12-25T13:09:49.179Z"
+     }
+    }
+   ],
    "history": [
     {
      "day": "2026-12-19",
@@ -49691,67 +49492,12 @@
      "status": "sources",
      "count": 3,
      "blogs": 3
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://blog.naver.com/jeojanggak/224481893479",
-     "title": "배구 규칙 쉽게 정리, 점수·로테이션·리베로 뜻 (초보 관전 가이드)",
-     "sections": [
-      "첫 답변",
-      "포지션 폴트(반칙)"
-     ],
-     "body": {
-      "paragraphs": 61,
-      "chars": 2602,
-      "tables": 10,
-      "images": 12,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [],
-      "measuredAt": "2026-12-25T13:09:49.179Z"
-     }
     },
     {
-     "url": "https://blog.naver.com/blogger_too/224497570002",
-     "title": "배구 로테이션 규칙, 득점해도 자리를 바꾸지 않는 이유",
-     "sections": [
-      "로테이션 발생 조건"
-     ],
-     "body": {
-      "paragraphs": 38,
-      "chars": 1441,
-      "tables": 0,
-      "images": 4,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "example"
-      ],
-      "measuredAt": "2026-12-25T13:09:49.179Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/zzang77-/224501078069",
-     "title": "배구 로테이션이란? 자리 번호부터 포지션 폴트까지 정리",
-     "sections": [
-      "코트 자리와 이동 방식",
-      "포지션 폴트(반칙)"
-     ],
-     "body": {
-      "paragraphs": 64,
-      "chars": 2986,
-      "tables": 2,
-      "images": 7,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "date",
-       "example"
-      ],
-      "measuredAt": "2026-12-25T13:09:49.179Z"
-     }
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
     }
    ]
   },
@@ -50473,8 +50219,52 @@
    "topic": "만화·애니",
    "volume": null,
    "measuredAt": null,
-   "checkedAt": "2026-12-28T11:10:02.026Z",
    "status": "sources",
+   "checkedAt": "2026-12-28T22:09:44.781Z",
+   "sources": [
+    {
+     "url": "https://blog.naver.com/saontsdkss119/224382004717",
+     "title": "하이큐 순서 ott 애니 극장판 작은 거인 개봉일 2027년",
+     "sections": [
+      "첫 답변",
+      "극장판 및 후속작 순서",
+      "참고 사항"
+     ],
+     "body": {
+      "paragraphs": 28,
+      "chars": 1673,
+      "tables": 1,
+      "images": 15,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "steps",
+       "comparison"
+      ],
+      "measuredAt": "2026-12-26T15:09:42.455Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/chichi_ani/224519255495",
+     "title": "하이큐 극장판 2부 〈VS 작은 거인〉 2027년 개봉! 그 전에 정주행 순서·명경기 TOP3 총정리",
+     "sections": [
+      "참고 사항"
+     ],
+     "body": {
+      "paragraphs": 57,
+      "chars": 3383,
+      "tables": 0,
+      "images": 4,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "comparison",
+       "date"
+      ],
+      "measuredAt": "2026-12-27T00:09:54.140Z"
+     }
+    }
+   ],
    "history": [
     {
      "day": "2026-12-20",
@@ -50529,50 +50319,12 @@
      "status": "sources",
      "count": 2,
      "blogs": 2
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://blog.naver.com/saontsdkss119/224382004717",
-     "title": "하이큐 순서 ott 애니 극장판 작은 거인 개봉일 2027년",
-     "sections": [
-      "첫 답변",
-      "극장판 및 후속작 순서",
-      "참고 사항"
-     ],
-     "body": {
-      "paragraphs": 28,
-      "chars": 1673,
-      "tables": 1,
-      "images": 15,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps",
-       "comparison"
-      ],
-      "measuredAt": "2026-12-26T15:09:42.455Z"
-     }
     },
     {
-     "url": "https://blog.naver.com/chichi_ani/224519255495",
-     "title": "하이큐 극장판 2부 〈VS 작은 거인〉 2027년 개봉! 그 전에 정주행 순서·명경기 TOP3 총정리",
-     "sections": [
-      "참고 사항"
-     ],
-     "body": {
-      "paragraphs": 57,
-      "chars": 3383,
-      "tables": 0,
-      "images": 4,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "date"
-      ],
-      "measuredAt": "2026-12-27T00:09:54.140Z"
-     }
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
     }
    ]
   },
@@ -51510,8 +51262,64 @@
    "topic": "국내여행",
    "volume": null,
    "measuredAt": null,
-   "status": "sources",
    "checkedAt": "2026-12-28T21:44:32.926Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/austri_baldr/224509460020",
@@ -51638,62 +51446,6 @@
       ],
       "measuredAt": "2026-12-27T22:09:52.565Z"
      }
-    }
-   ],
-   "history": [
-    {
-     "day": "2026-12-21",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-22",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-23",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 5,
-     "blogs": 5
     }
    ]
   },
@@ -53714,8 +53466,46 @@
    "topic": "나는 솔로",
    "volume": null,
    "measuredAt": null,
-   "status": "sources",
    "checkedAt": "2026-12-28T21:43:42.904Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/haalo_1219/224522033374",
@@ -53736,7 +53526,15 @@
       "measuredAt": "2026-12-24T12:09:29.264Z"
      }
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "나는솔로 19기 촬영지",
+   "topic": "나는 솔로",
+   "volume": null,
+   "measuredAt": null,
+   "checkedAt": "2026-12-28T21:43:59.271Z",
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-24",
@@ -53774,15 +53572,7 @@
      "count": 1,
      "blogs": 1
     }
-   ]
-  },
-  {
-   "keyword": "나는솔로 19기 촬영지",
-   "topic": "나는 솔로",
-   "volume": null,
-   "measuredAt": null,
-   "status": "sources",
-   "checkedAt": "2026-12-28T21:43:59.271Z",
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/jmerry85/224439469862",
@@ -53802,44 +53592,6 @@
       "measuredAt": "2026-12-24T13:09:59.710Z"
      }
     }
-   ],
-   "history": [
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    }
    ]
   },
   {
@@ -53847,8 +53599,54 @@
    "topic": "방송",
    "volume": null,
    "measuredAt": null,
-   "checkedAt": "2026-12-28T11:09:50.120Z",
    "status": "sources",
+   "checkedAt": "2026-12-28T22:09:26.247Z",
+   "sources": [
+    {
+     "url": "https://blog.naver.com/lifeguidedesk/224487883567",
+     "title": "가요무대 방청신청, 신청 기간 6일과 시작 시각 확인",
+     "sections": [
+      "신청 및 당첨 절차"
+     ],
+     "body": {
+      "paragraphs": 83,
+      "chars": 1657,
+      "tables": 2,
+      "images": 7,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "steps",
+       "official",
+       "date",
+       "example"
+      ],
+      "measuredAt": "2026-12-24T14:09:57.112Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/nodjjj/224530204911",
+     "title": "KBS 가요무대·열린음악회 방청 신청 방법, 당첨되는 사연 요령과 당일 신분증 기준",
+     "sections": [
+      "당첨 후 입장 안내"
+     ],
+     "body": {
+      "paragraphs": 19,
+      "chars": 2107,
+      "tables": 0,
+      "images": 1,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "exception",
+       "official",
+       "date",
+       "example"
+      ],
+      "measuredAt": "2026-12-27T11:09:23.608Z"
+     }
+    }
+   ],
    "history": [
     {
      "day": "2026-12-18",
@@ -53903,52 +53701,12 @@
      "status": "sources",
      "count": 2,
      "blogs": 2
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://blog.naver.com/lifeguidedesk/224487883567",
-     "title": "가요무대 방청신청, 신청 기간 6일과 시작 시각 확인",
-     "sections": [
-      "신청 및 당첨 절차"
-     ],
-     "body": {
-      "paragraphs": 83,
-      "chars": 1657,
-      "tables": 2,
-      "images": 7,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps",
-       "official",
-       "date",
-       "example"
-      ],
-      "measuredAt": "2026-12-24T14:09:57.112Z"
-     }
     },
     {
-     "url": "https://blog.naver.com/nodjjj/224530204911",
-     "title": "KBS 가요무대·열린음악회 방청 신청 방법, 당첨되는 사연 요령과 당일 신분증 기준",
-     "sections": [
-      "당첨 후 입장 안내"
-     ],
-     "body": {
-      "paragraphs": 19,
-      "chars": 2107,
-      "tables": 0,
-      "images": 1,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "exception",
-       "official",
-       "date",
-       "example"
-      ],
-      "measuredAt": "2026-12-27T11:09:23.608Z"
-     }
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
     }
    ]
   },
@@ -53957,40 +53715,8 @@
    "topic": "IT·컴퓨터",
    "volume": null,
    "measuredAt": null,
-   "checkedAt": "2026-12-28T11:09:36.726Z",
    "status": "sources",
-   "history": [
-    {
-     "day": "2026-12-24",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 1,
-     "blogs": 1
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 2,
-     "blogs": 2
-    }
-   ],
+   "checkedAt": "2026-12-28T22:09:11.000Z",
    "sources": [
     {
      "url": "https://blog.naver.com/4268pms/224522842121",
@@ -54035,6 +53761,44 @@
       ],
       "measuredAt": "2026-12-28T11:10:09.797Z"
      }
+    }
+   ],
+   "history": [
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
     }
    ]
   },
@@ -54699,8 +54463,40 @@
    "topic": "맛집",
    "volume": null,
    "measuredAt": null,
-   "status": "sources",
    "checkedAt": "2026-12-28T21:44:10.769Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/jaehwan_insu/224450033168",
@@ -54762,7 +54558,15 @@
       "measuredAt": "2026-12-25T12:09:34.039Z"
      }
     }
-   ],
+   ]
+  },
+  {
+   "keyword": "아이폰 사진 위치정보 삭제",
+   "topic": "사진",
+   "volume": null,
+   "measuredAt": null,
+   "checkedAt": "2026-12-28T21:44:25.566Z",
+   "status": "sources",
    "history": [
     {
      "day": "2026-12-25",
@@ -54794,15 +54598,7 @@
      "count": 3,
      "blogs": 3
     }
-   ]
-  },
-  {
-   "keyword": "아이폰 사진 위치정보 삭제",
-   "topic": "사진",
-   "volume": null,
-   "measuredAt": null,
-   "status": "sources",
-   "checkedAt": "2026-12-28T21:44:25.566Z",
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/hwang3135/224510894955",
@@ -54870,38 +54666,6 @@
       "measuredAt": "2026-12-25T13:09:49.179Z"
      }
     }
-   ],
-   "history": [
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    },
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    }
    ]
   },
   {
@@ -54909,34 +54673,8 @@
    "topic": "IT·컴퓨터",
    "volume": null,
    "measuredAt": null,
-   "checkedAt": "2026-12-28T11:09:23.816Z",
    "status": "sources",
-   "history": [
-    {
-     "day": "2026-12-25",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-26",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-27",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    },
-    {
-     "day": "2026-12-28",
-     "status": "sources",
-     "count": 6,
-     "blogs": 6
-    }
-   ],
+   "checkedAt": "2026-12-28T22:08:58.062Z",
    "sources": [
     {
      "url": "https://blog.naver.com/13_11_16a/224519399585",
@@ -55049,6 +54787,38 @@
       ],
       "measuredAt": "2026-12-25T13:09:49.179Z"
      }
+    }
+   ],
+   "history": [
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 6,
+     "blogs": 6
     }
    ]
   },
@@ -56309,8 +56079,76 @@
    "topic": "어학·외국어",
    "volume": 580,
    "measuredAt": "2026-12-28T13:37:56.447Z",
-   "checkedAt": "2026-12-28T11:10:00.236Z",
    "status": "sources",
+   "checkedAt": "2026-12-28T22:09:40.891Z",
+   "sources": [
+    {
+     "url": "https://blog.naver.com/chongroblog/224398622790",
+     "title": "호주 어학연수 도시 추천 &amp; 기간별(4/8/12주) 총비용 완벽 정리",
+     "sections": [
+      "첫 답변",
+      "도시별 물가 및 특징"
+     ],
+     "body": {
+      "paragraphs": 21,
+      "chars": 1288,
+      "tables": 2,
+      "images": 6,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "comparison",
+       "faq"
+      ],
+      "measuredAt": "2026-12-27T23:20:34.470Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/edm_uhakcenter/224262365062",
+     "title": "호주 어학연수 비용 - 학비, 숙소, 생활비 현실 총정리",
+     "sections": [
+      "어학연수 예산 구성 항목"
+     ],
+     "body": {
+      "paragraphs": 63,
+      "chars": 3499,
+      "tables": 1,
+      "images": 7,
+      "headings": 0,
+      "introMatch": true,
+      "signals": [
+       "comparison",
+       "example",
+       "cost"
+      ],
+      "measuredAt": "2026-12-28T22:09:52.525Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/runeducation/224528352622",
+     "title": "호주 워홀 영어, 멜버른 어학연수 비용 4주, 8주, 12주 비교와 바리스타 과정",
+     "sections": [
+      "도시별 물가 및 특징"
+     ],
+     "body": {
+      "paragraphs": 127,
+      "chars": 7575,
+      "tables": 11,
+      "images": 13,
+      "headings": 15,
+      "introMatch": false,
+      "signals": [
+       "comparison",
+       "exception",
+       "date",
+       "example",
+       "cost",
+       "faq"
+      ],
+      "measuredAt": "2026-12-28T22:09:52.525Z"
+     }
+    }
+   ],
    "history": [
     {
      "day": "2026-12-18",
@@ -56371,125 +56209,12 @@
      "status": "sources",
      "count": 6,
      "blogs": 6
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://blog.naver.com/chongroblog/224398622790",
-     "title": "호주 어학연수 도시 추천 &amp; 기간별(4/8/12주) 총비용 완벽 정리",
-     "sections": [
-      "첫 답변",
-      "비용 구성 항목",
-      "도시별 물가·생활비 특징"
-     ],
-     "body": {
-      "paragraphs": 21,
-      "chars": 1288,
-      "tables": 2,
-      "images": 6,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "faq"
-      ],
-      "measuredAt": "2026-12-27T23:20:34.470Z"
-     }
     },
     {
-     "url": "https://blog.naver.com/shareeng/224511607468",
-     "title": "호주어학연수 비용 총정리! 3개월 학비, 12월 프로모션까지",
-     "sections": [
-      "첫 답변",
-      "비용 구성 항목"
-     ],
-     "body": {
-      "paragraphs": 141,
-      "chars": 3103,
-      "tables": 1,
-      "images": 19,
-      "headings": 0,
-      "introMatch": true,
-      "signals": [
-       "comparison",
-       "date",
-       "cost"
-      ],
-      "measuredAt": "2026-12-27T23:20:34.470Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/star5543/224519163533",
-     "title": "호주 어학연수 어디로 갈까? 시드니·멜번·브리즈번 장단점과 3·6개월 비용 비교",
-     "sections": [
-      "첫 답변",
-      "기간별 예상 총비용(참고용)",
-      "도시별 물가·생활비 특징"
-     ],
-     "bodyAttemptedAt": "2026-12-28T20:09:58.614Z"
-    },
-    {
-     "url": "https://blog.naver.com/edm_uhakcenter/224119938073",
-     "title": "2026 호주어학연수 비용: 1개월·3개월·6개월 예산표 &amp; 현지 케어 후기 (시드니/멜버른/브리즈번)",
-     "sections": [
-      "도시별 물가·생활비 특징"
-     ],
-     "body": {
-      "paragraphs": 76,
-      "chars": 3276,
-      "tables": 3,
-      "images": 13,
-      "headings": 0,
-      "introMatch": true,
-      "signals": [
-       "comparison",
-       "date",
-       "cost"
-      ],
-      "measuredAt": "2026-12-27T23:20:34.470Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/kokos_korea/224463716097",
-     "title": "호주 워홀·어학연수 비용 아끼는 방법 4가지! 입학금 면제부터 방학 활용까지",
-     "sections": [
-      "비용 절약 팁"
-     ],
-     "body": {
-      "paragraphs": 55,
-      "chars": 2419,
-      "tables": 1,
-      "images": 7,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "exception",
-       "example"
-      ],
-      "measuredAt": "2026-12-27T23:20:34.470Z"
-     }
-    },
-    {
-     "url": "https://blog.naver.com/rhdghfl/224526627676",
-     "title": "2027 호주어학연수 비용, 학비 할인만 보고 결정하면 안 되는 이유!",
-     "sections": [
-      "비용 절약 팁"
-     ],
-     "body": {
-      "paragraphs": 66,
-      "chars": 4626,
-      "tables": 0,
-      "images": 19,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "steps",
-       "comparison",
-       "example"
-      ],
-      "measuredAt": "2026-12-27T23:20:34.470Z"
-     }
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
     }
    ]
   },
@@ -56498,8 +56223,30 @@
    "topic": "드라마",
    "volume": null,
    "measuredAt": null,
-   "checkedAt": "2026-12-28T11:10:09.795Z",
    "status": "sources",
+   "checkedAt": "2026-12-28T22:09:52.524Z",
+   "sources": [
+    {
+     "url": "https://blog.naver.com/showpick_/224442693756",
+     "title": "미스터 션샤인 촬영지, 선샤인 스튜디오와 다른 촬영 장소는 어떻게 다를까?",
+     "sections": [
+      "촬영지 비교"
+     ],
+     "body": {
+      "paragraphs": 45,
+      "chars": 2818,
+      "tables": 1,
+      "images": 8,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "comparison",
+       "exception"
+      ],
+      "measuredAt": "2026-12-27T23:20:34.470Z"
+     }
+    }
+   ],
    "history": [
     {
      "day": "2026-12-18",
@@ -56548,28 +56295,12 @@
      "status": "sources",
      "count": 1,
      "blogs": 1
-    }
-   ],
-   "sources": [
+    },
     {
-     "url": "https://blog.naver.com/showpick_/224442693756",
-     "title": "미스터 션샤인 촬영지, 선샤인 스튜디오와 다른 촬영 장소는 어떻게 다를까?",
-     "sections": [
-      "촬영지 비교"
-     ],
-     "body": {
-      "paragraphs": 45,
-      "chars": 2818,
-      "tables": 1,
-      "images": 8,
-      "headings": 0,
-      "introMatch": false,
-      "signals": [
-       "comparison",
-       "exception"
-      ],
-      "measuredAt": "2026-12-27T23:20:34.470Z"
-     }
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 1,
+     "blogs": 1
     }
    ]
   },
@@ -57093,8 +56824,16 @@
    "topic": "문학·책",
    "volume": null,
    "measuredAt": null,
-   "status": "sources",
    "checkedAt": "2026-12-28T21:44:29.152Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/ehrbs50/224478425836",
@@ -57159,14 +56898,6 @@
       "measuredAt": "2026-12-28T21:44:38.057Z"
      }
     }
-   ],
-   "history": [
-    {
-     "day": "2026-12-29",
-     "status": "sources",
-     "count": 3,
-     "blogs": 3
-    }
    ]
   },
   {
@@ -57174,8 +56905,16 @@
    "topic": "세계여행",
    "volume": null,
    "measuredAt": null,
-   "status": "sources",
    "checkedAt": "2026-12-28T21:44:23.671Z",
+   "status": "sources",
+   "history": [
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    }
+   ],
    "sources": [
     {
      "url": "https://blog.naver.com/lnoy1214/224525361118",
@@ -57226,6 +56965,138 @@
       "measuredAt": "2026-12-28T21:44:38.057Z"
      }
     }
+   ]
+  },
+  {
+   "keyword": "미국 신발 사이즈표",
+   "topic": "패션·미용",
+   "volume": null,
+   "measuredAt": null,
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:09:24.426Z",
+   "sources": [
+    {
+     "url": "https://blog.naver.com/yeonju_hhh/224428678870",
+     "title": "미국신발사이즈표 6 7 8 9 유럽신발사이즈표 37 38 39, 여성 남성 한국 사이즈",
+     "sections": [
+      "첫 답변",
+      "미국 신발 사이즈(US) 환산표",
+      "사이즈 선택 시 주의사항"
+     ],
+     "body": {
+      "paragraphs": 71,
+      "chars": 1518,
+      "tables": 3,
+      "images": 8,
+      "headings": 6,
+      "introMatch": true,
+      "signals": [
+       "comparison",
+       "exception",
+       "example"
+      ],
+      "measuredAt": "2026-12-28T22:09:52.525Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/yeonju_hhh/224508065425",
+     "title": "해외직구 신발사이트 이용 전, 미국 신발 사이즈표 여자 남자 US 사이즈 정리",
+     "sections": [
+      "첫 답변",
+      "미국 신발 사이즈(US) 환산표",
+      "사이즈 선택 시 주의사항"
+     ],
+     "body": {
+      "paragraphs": 87,
+      "chars": 1463,
+      "tables": 2,
+      "images": 8,
+      "headings": 6,
+      "introMatch": false,
+      "signals": [
+       "comparison",
+       "exception",
+       "example"
+      ],
+      "measuredAt": "2026-12-28T22:09:52.525Z"
+     }
+    }
+   ],
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-19",
+     "status": "absent",
+     "count": 0,
+     "blogs": 0
+    },
+    {
+     "day": "2026-12-29",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    }
+   ]
+  },
+  {
+   "keyword": "통신판매업 신고 준비서류",
+   "topic": "비즈니스·경제",
+   "volume": null,
+   "measuredAt": null,
+   "status": "sources",
+   "checkedAt": "2026-12-28T22:09:42.976Z",
+   "sources": [
+    {
+     "url": "https://blog.naver.com/grove0207/224520034875",
+     "title": "구매안전서비스 이용확인증, 쿠팡윙에서 받는 순서와 에스크로 확인증 제출처",
+     "sections": [
+      "참고 사항"
+     ],
+     "body": {
+      "paragraphs": 65,
+      "chars": 1922,
+      "tables": 0,
+      "images": 6,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "exception",
+       "official",
+       "date",
+       "example"
+      ],
+      "measuredAt": "2026-12-28T22:09:52.525Z"
+     }
+    },
+    {
+     "url": "https://blog.naver.com/tax_seon/224509858574",
+     "title": "통신판매업 신고 방법, 구매안전서비스 확인증부터 신고증까지 캡처로 정리 | 성수동세무사",
+     "sections": [
+      "참고 사항"
+     ],
+     "body": {
+      "paragraphs": 61,
+      "chars": 2849,
+      "tables": 0,
+      "images": 12,
+      "headings": 0,
+      "introMatch": false,
+      "signals": [
+       "steps",
+       "exception",
+       "official",
+       "date",
+       "example",
+       "cost"
+      ],
+      "measuredAt": "2026-12-28T22:09:52.525Z"
+     }
+    }
    ],
    "history": [
     {
@@ -57239,12 +57110,176 @@
  ],
  "archive": [
   {
+   "keyword": "씨드비 물염색 방법",
+   "topic": "패션·미용",
+   "volume": 3800,
+   "measuredAt": "2026-12-28T12:25:07.761Z",
+   "status": "absent",
+   "checkedAt": "2026-12-28T22:09:18.670Z",
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 4,
+     "blogs": 4
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 5,
+     "blogs": 5
+    },
+    {
+     "day": "2026-12-29",
+     "status": "absent",
+     "count": 0,
+     "blogs": 0
+    }
+   ]
+  },
+  {
+   "keyword": "엽떡 창업 조건",
+   "topic": "비즈니스·경제",
+   "volume": 890,
+   "measuredAt": "2026-11-28T04:09:21.339Z",
+   "status": "absent",
+   "checkedAt": "2026-12-28T22:09:22.483Z",
+   "history": [
+    {
+     "day": "2026-12-18",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-19",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-20",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-21",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-22",
+     "status": "sources",
+     "count": 2,
+     "blogs": 2
+    },
+    {
+     "day": "2026-12-23",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-24",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-25",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-26",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-27",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-28",
+     "status": "sources",
+     "count": 3,
+     "blogs": 3
+    },
+    {
+     "day": "2026-12-29",
+     "status": "absent",
+     "count": 0,
+     "blogs": 0
+    }
+   ]
+  },
+  {
    "keyword": "책 pdf 스캔 가격",
    "topic": "문학·책",
    "volume": 670,
    "measuredAt": "2026-10-25T23:29:42.246Z",
-   "status": "present",
    "checkedAt": "2026-12-28T21:44:07.162Z",
+   "status": "present",
    "history": [
     {
      "day": "2026-12-18",
@@ -57325,8 +57360,8 @@
    "topic": "세계여행",
    "volume": 2060,
    "measuredAt": "2026-12-26T02:24:36.892Z",
-   "status": "present",
    "checkedAt": "2026-12-28T21:44:21.672Z",
+   "status": "present",
    "history": [
     {
      "day": "2026-12-18",
@@ -57675,8 +57710,8 @@
    "topic": "비즈니스·경제",
    "volume": 6340,
    "measuredAt": "2026-12-25T14:05:09.557Z",
-   "checkedAt": "2026-12-28T00:08:59.570Z",
    "status": "present",
+   "checkedAt": "2026-12-28T22:09:30.285Z",
    "history": [
     {
      "day": "2026-12-18",
@@ -57740,6 +57775,12 @@
     },
     {
      "day": "2026-12-28",
+     "status": "present",
+     "count": 0,
+     "blogs": 0
+    },
+    {
+     "day": "2026-12-29",
      "status": "present",
      "count": 0,
      "blogs": 0
@@ -58259,8 +58300,8 @@
    "topic": "문학·책",
    "volume": 520,
    "measuredAt": "2026-12-28T11:31:58.553Z",
-   "status": "present",
    "checkedAt": "2026-12-28T21:44:12.608Z",
+   "status": "present",
    "history": [
     {
      "day": "2026-12-18",
@@ -58807,8 +58848,8 @@
    "topic": "비즈니스·경제",
    "volume": 5140,
    "measuredAt": "2026-12-28T13:32:15.300Z",
-   "checkedAt": "2026-12-28T00:09:03.054Z",
    "status": "present",
+   "checkedAt": "2026-12-28T22:09:36.934Z",
    "history": [
     {
      "day": "2026-12-18",
@@ -58866,6 +58907,12 @@
     },
     {
      "day": "2026-12-28",
+     "status": "present",
+     "count": 0,
+     "blogs": 0
+    },
+    {
+     "day": "2026-12-29",
      "status": "present",
      "count": 0,
      "blogs": 0
@@ -59051,8 +59098,8 @@
    "topic": "문학·책",
    "volume": null,
    "measuredAt": null,
-   "status": "present",
    "checkedAt": "2026-12-28T21:44:18.261Z",
+   "status": "present",
    "history": [
     {
      "day": "2026-12-18",
@@ -60890,28 +60937,6 @@
     {
      "day": "2026-12-24",
      "status": "present",
-     "count": 0,
-     "blogs": 0
-    }
-   ]
-  },
-  {
-   "keyword": "미국 신발 사이즈표",
-   "topic": "패션·미용",
-   "volume": null,
-   "measuredAt": null,
-   "checkedAt": "2026-12-19T09:09:02.873Z",
-   "status": "absent",
-   "history": [
-    {
-     "day": "2026-12-18",
-     "status": "sources",
-     "count": 4,
-     "blogs": 4
-    },
-    {
-     "day": "2026-12-19",
-     "status": "absent",
      "count": 0,
      "blogs": 0
     }
