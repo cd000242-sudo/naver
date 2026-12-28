@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T13:55:46.834Z",
+ "builtAt": "2026-12-28T14:05:50.292Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "김민석 징계 청원 기각",
    "sources": [
+    "nate",
     "daum"
    ],
    "articles90": 96,
-   "recent20": 12,
-   "press": 57,
-   "firstArticleAt": "2026-12-28T12:34:00.000Z",
+   "recent20": 11,
+   "press": 55,
+   "firstArticleAt": "2026-12-28T12:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "鄭, 金징계 기각에 \"민주당 공정한가\"…친청 \"정의가 위험 처해\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T13:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524370?sid=100"
+     "title": "김민석 '신천지 발언' 징계 기각",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T14:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783873?sid=100"
     },
     {
-     "title": "정청래, 김민석 대표 징계 청원 기각 \"윤심원 판단, 납득할 수 없다\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-28T13:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196847?sid=102"
+     "title": "김민석 '신천지 발언' 징계 기각…친청 \"받아들일 수 없다\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-28T13:56:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036046"
     },
     {
-     "title": "'신천지 의혹 제기' 김민석 징계청원 기각…친청계 반발 \"공정과 상식 어...",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-28T13:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984588?sid=100"
+     "title": "민주 윤리심판원, 김민석 징계청원 기각…친청계 ‘형평성 논란’ 격화",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-28T13:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003066694?sid=100"
     }
    ]
   },
   {
    "keyword": "신천지 의혹 기각",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 90,
-   "recent20": 11,
-   "press": 55,
-   "firstArticleAt": "2026-12-28T12:30:00.000Z",
+   "articles90": 84,
+   "recent20": 9,
+   "press": 51,
+   "firstArticleAt": "2026-12-28T12:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "鄭, 金징계 기각에 \"민주당 공정한가\"…친청 \"정의가 위험 처해\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T13:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524370?sid=100"
+     "title": "김민석 '신천지 발언' 징계 기각…친청 \"받아들일 수 없다\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-28T13:56:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036046"
     },
     {
-     "title": "정청래, 김민석 대표 징계 청원 기각 \"윤심원 판단, 납득할 수 없다\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-28T13:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196847?sid=102"
+     "title": "민주 윤리심판원, 김민석 징계청원 기각…친청계 ‘형평성 논란’ 격화",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-28T13:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003066694?sid=100"
     },
     {
-     "title": "‘신천지 가입 의혹’ 김민석 징계 청원 기각…정청래 “상처받은 당원...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T13:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712937?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵소추 규탄 결의",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 45,
-   "recent20": 4,
-   "press": 30,
-   "firstArticleAt": "2026-12-28T12:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인천대 학생총회, 曺탄핵소추·劉임용 규탄 결의안 가결",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T13:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014410957?sid=102"
-    },
-    {
-     "title": "한국외대 글로벌캠·한국공학대도 '조희대 탄핵소추 규탄' 결의",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T13:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014410958?sid=102"
-    },
-    {
-     "title": "[르포] 방학 중에도 \"민주주의 수호·유담 채용 규탄\" 인천대 학생 한자...",
-     "press": "incheontoday.com",
-     "publishedAt": "2026-12-28T13:40:00.000Z",
-     "link": "https://www.incheontoday.com/news/articleView.html?idxno=328401"
+     "title": "與윤리심판원, 김민석 '신천지 발언' 징계청원 기각…정청래·친청계 \"납...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T13:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625685?sid=100"
     }
    ]
   },
@@ -113,72 +82,73 @@
    ],
    "articles90": 38,
    "recent20": 7,
-   "press": 24,
-   "firstArticleAt": "2026-12-28T12:26:00.000Z",
+   "press": 25,
+   "firstArticleAt": "2026-12-28T12:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 쿠바 공습에 국제사회 비판 확산…프랑스·멕시코 \"국제법 위반\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-28T13:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006431923?sid=104"
+     "title": "유럽·중남미·중국·러시아, 쿠바 공습 규탄…국제법 위반 지적",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-28T14:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165160?sid=104"
     },
     {
-     "title": "[美 쿠바 공격] 대미 경계감에 핵에 더 집착할 김정은…북미대화 멀어지...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T13:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524369?sid=100"
+     "title": "트럼프 \"드론·미사일 프로그램 타격\"…미국, 쿠바 아바나항 군사시설 ...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-28T14:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001413858?sid=104"
     },
     {
-     "title": "트럼프, 쿠바 군사시설 정밀 타격 성공 발표",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-28T13:44:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899069"
+     "title": "美 쿠바 공습에 국제사회 규탄… 동맹국도 확전 우려",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-28T14:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461387"
     }
    ]
   },
   {
-   "keyword": "고려아연 가처분 기각",
+   "keyword": "손범수 진양혜 부친상",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-28T12:28:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-28T12:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고려아연, 이사회 과반 유지 … 영풍·MBK 가처분 기각",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-28T13:50:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850412.html"
+     "title": "손범수, ‘예비역 공군 준장’ 부친상…진양혜 시부상",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-28T13:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003548689"
     },
     {
-     "title": "[이슈] 법원, 고려아연 이사 6명 직무정지 가처분 기각...최윤범 '경영권...",
-     "press": "seoultimes.news",
-     "publishedAt": "2026-12-28T13:44:00.000Z",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000104103"
+     "title": "손범수, 부친상…예비역 공군 준장 부친 향년 95세",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-28T13:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001290417"
     },
     {
-     "title": "[법정24] 고려아연, 이사회 과반 지켰다…법원, 영풍·MBK 이사 6명 직무...",
-     "press": "cfnews.kr",
-     "publishedAt": "2026-12-28T13:40:00.000Z",
-     "link": "https://www.cfnews.kr/news/article.html?no=114680"
+     "title": "[부고] 손범수(아나운서)씨 부친상",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T13:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712934?sid=102"
     }
    ]
   },
   {
    "keyword": "관세사",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T12:28:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-28T12:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,11 +175,10 @@
   {
    "keyword": "이상순",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-28T12:58:00.000Z",
    "exclusive": false,
@@ -236,9 +205,41 @@
    ]
   },
   {
-   "keyword": "이정재 최종 승소",
+   "keyword": "헌재 탄핵심판 진행",
    "sources": [
     "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T12:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재, 조희대 측 '재판관 회피' 요구 거부…김상환·오영준 심리 참여",
+     "press": "newsverse.kr",
+     "publishedAt": "2026-12-28T13:58:00.000Z",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12407"
+    },
+    {
+     "title": "'재판관 회피' 없이 조희대 탄핵심판...내일 첫 변론준비기일",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T13:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453109?sid=102"
+    },
+    {
+     "title": "국회 탄핵소추단 \"헌재 '재판부 유지' 판단 환영…당연하고 상식적\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-28T12:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974121?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "래몽래인 대표 승소",
+   "sources": [
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -302,9 +303,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 505,
-  "matched": 235,
-  "avgLeadMin": 2089,
+  "flagged": 503,
+  "matched": 231,
+  "avgLeadMin": 2072,
   "recent": [
    {
     "keyword": "대법원장 규탄 결의안 가결",
