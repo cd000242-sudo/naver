@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T11:55:01.800Z",
+ "builtAt": "2026-12-28T12:05:05.639Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,197 +8,133 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "조희대 탄핵 규탄",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 55,
+   "recent20": 18,
+   "press": 35,
+   "firstArticleAt": "2026-12-28T10:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "숙명여대 재학·졸업생들 ‘曺 탄핵 규탄’ 시국선언…“정당성 입증해...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T12:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783859?sid=102"
+    },
+    {
+     "title": "전국 대학서 탄핵소추 논의…전북대 학생총회 소집",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-28T12:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940588?sid=161"
+    },
+    {
+     "title": "카이스트, 15년 만의 학생총회…'조희대 탄핵소추 규탄' 가결(상보)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368889?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "트럼프 쿠바 군사행동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
-   "recent20": 9,
-   "press": 28,
-   "firstArticleAt": "2026-12-28T10:33:00.000Z",
+   "articles90": 43,
+   "recent20": 8,
+   "press": 31,
+   "firstArticleAt": "2026-12-28T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美, 쿠바 석유봉쇄 1년만에… 정밀폭탄 32발 새벽 기습 투하 [美, 쿠바 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625672?sid=104"
+     "title": "세계 공산당·좌파 정당 “美 쿠바 공습, 제국주의 침략... 트럼프는 민...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-28T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004017955?sid=104"
     },
     {
-     "title": "빗발친 반대에도 공습 감행…트럼프의 쿠바 '손익계산'은?",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T11:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940584?sid=161"
+     "title": "美, 쿠바 군사시설 때리고 협상 압박… 쿠바는 항전 선언",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-28T12:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461379"
     },
     {
-     "title": "트럼프, 전격 공습…쿠바 \"확전 피하려 노력\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940582?sid=161"
+     "title": "中, 미국의 쿠바 공습에 강력 반발…“군사행동 즉각 중단하라”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-28T11:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006431906?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "고려아연 직무정지 가처분 기각",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 31,
+   "recent20": 2,
+   "press": 25,
+   "firstArticleAt": "2026-12-28T10:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "영풍·MBK “1심서 인정한 권리남용…기각 납득 어려워” [시그널]",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-28T11:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697327?sid=101"
+    },
+    {
+     "title": "\"본안 1심과 다른 결론\"…고려아연, 이사 6명 직무정지 면해",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-28T11:48:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908349"
+    },
+    {
+     "title": "고려아연 이사 6명 직무정지 신청 기각…최윤범, 이사회 주도권 지켜",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-28T11:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697324?sid=101"
     }
    ]
   },
   {
    "keyword": "헌재 재판관 회피 없이 심판 진행",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 20,
    "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-28T10:32:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-28T10:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵소추단, 헌재 재판부 유지에 \"당연하고 상식적\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-28T11:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196842?sid=100"
+    },
+    {
+     "title": "'재판관 회피' 없이 조희대 탄핵심판...내일 첫 변론준비기일",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T11:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453073?sid=102"
+    },
     {
      "title": "헌재 ‘재판부 유지’ 결정에 국회 탄핵소추단 “상식적…曺, 미련 버려...",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-28T11:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002742521?sid=100"
-    },
-    {
-     "title": "조희대 탄핵소추단, 헌재 '재판부 유지' 결정 환영…\"당연하고 상식적\"",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-28T11:46:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612282040499801bb91c46fcd_1"
-    },
-    {
-     "title": "헌재, 曺 탄핵심판 재판관 회피 없이 진행",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-28T11:44:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569681"
-    }
-   ]
-  },
-  {
-   "keyword": "학생총회 운동장 학생들",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 34,
-   "recent20": 6,
-   "press": 16,
-   "firstArticleAt": "2026-12-28T10:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토뉴스] 경북대 대운동장 메운 학생들",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-28T11:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048272?sid=102"
-    },
-    {
-     "title": "[포토뉴스] 경북대 대운동장 메운 학생들…12년 만에 학생총회 성사",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-28T11:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048271?sid=102"
-    },
-    {
-     "title": "경북대 학생총회 정족수 2000명 넘어 4128명…아직 늘어선 입장 행렬",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T11:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368871?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "고려아연 경영권 분쟁",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-28T10:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고려아연 이사 6명 직무정지 신청 기각…최윤범, 이사회 주도권 지켜",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T11:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697324?sid=101"
-    },
-    {
-     "title": "고려아연 '이사 6명 직무정지' 가처분 기각…최윤범 회장 웃었다",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-28T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461086?sid=101"
-    },
-    {
-     "title": "최윤범, 고려아연 이사회 과반 지켰다...영풍·MBK 가처분 기각",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-28T11:30:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329347/?sc=Naver"
-    }
-   ]
-  },
-  {
-   "keyword": "검찰총장 후보 4명 추천",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T10:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵 헌재 재판부 유지… 검찰총장 후보 4인 추천에 노종면 '고...",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-28T11:34:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088880"
-    },
-    {
-     "title": "검찰총장 후보 4명 압축...박철우·성창익·여운국·이정현",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-28T11:20:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329346/?sc=Naver"
-    },
-    {
-     "title": "檢총장 후보에 '검사 2명·판사 출신 2명'…이용철 \"非검찰 출신 금기시...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T11:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171436?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "황병우 회장 연임 확정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-28T10:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "황병우 회장 2기 과제는 수익성 및 건전성 개선",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-12-28T11:36:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261228026129438"
-    },
-    {
-     "title": "황병우 iM금융 회장 연임 확정",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-28T11:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214451?sid=101"
-    },
-    {
-     "title": "iM금융 황병우 2기 체제로..시중은행 전환 이어 전국화 과제",
-     "press": "peoplewatch.co.kr",
-     "publishedAt": "2026-12-28T11:28:00.000Z",
-     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612280024"
     }
    ]
   },
@@ -207,13 +143,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T10:27:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-28T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국힘 의총서 \"내란·탈옥 단어 쓰지 말자\"…장동혁에 일침",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-28T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002472372?sid=100"
+    },
     {
      "title": "[이슈] 장동혁, 청년행진 닷새간 대여 공세 강화…\"재판 재개\"→\"끌어내...",
      "press": "sisafocus.co.kr",
@@ -225,60 +167,27 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-28T11:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002843063?sid=100"
-    },
-    {
-     "title": "“대통령, 화가 많이 난 것 같다”… ‘권한론’ 직격한 장동혁",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-28T11:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843059?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성바이오 임단협 합의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T10:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성바이오로직스 노사, 교섭 1년 만에 임단협 잠정합의",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-28T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001087631?sid=101"
-    },
-    {
-     "title": "삼성바이오로직스 노사, 임단협 잠정합의…30일 찬반투표",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T11:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171434?sid=101"
-    },
-    {
-     "title": "삼성바이오 노사, 교섭 1년 만에 임단협 잠정합의",
-     "press": "segye.com",
-     "publishedAt": "2026-12-28T10:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186419?sid=101"
     }
    ]
   },
   {
    "keyword": "여운국",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-28T10:30:00.000Z",
+   "firstArticleAt": "2026-12-28T10:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재명 정부 첫 검찰총장 후보 4명 압축...박철우·성창익·여운국·이정...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T11:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453074?sid=102"
+    },
     {
      "title": "검찰총장 후보 4명 압축...박철우·성창익·여운국·이정현",
      "press": "jasm.co.kr",
@@ -290,27 +199,59 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-28T11:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016524270?sid=102"
-    },
-    {
-     "title": "초대 공소청 수장 후보 4명 압축…박철우·성창익·여운국·이정현",
-     "press": "lec.co.kr",
-     "publishedAt": "2026-12-28T10:58:00.000Z",
-     "link": "http://www.lec.co.kr/news/articleView.html?idxno=753266"
     }
    ]
   },
   {
-   "keyword": "설현 모티브 혜은이 집 한 채",
+   "keyword": "에이티즈 우영 많이 벌어서",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T10:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "에이티즈, ‘전세기 재벌설’ 해명…“일반 항공권보다 싸다” (짠한형...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-28T11:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003548683"
+    },
+    {
+     "title": "에이티즈 우영 \"돈 많이 벌어서 전세기? 전세기 대여가 더 싸다\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-28T11:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332709"
+    },
+    {
+     "title": "에이티즈 전세기=재력 과시? 돈 얼마나 벌길래 “사실은‥” 반전 (짠한...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-28T10:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001200938"
+    }
+   ]
+  },
+  {
+   "keyword": "혜은이 하룻밤 집 한 채",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-28T10:29:00.000Z",
+   "firstArticleAt": "2026-12-28T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "혜은이 \"그시절 제인킴 출연료, 하룻밤에 집 한채…당연히 매매\"",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-28T11:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000645665"
+    },
     {
      "title": "'설현 실제모델' 혜은이 \"밤무대 하룻밤이면 압구정 집 한 채 샀다\"",
      "press": "osen.co.kr",
@@ -322,81 +263,75 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-28T10:52:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003498502"
-    },
-    {
-     "title": "'설현 모티브' 혜은이 \"'천강' 속 제인킴 日 출연료=집 한 채\" [RE:뷰]",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-28T10:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001413216"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 507,
-  "matched": 209,
-  "avgLeadMin": 1867,
+  "flagged": 508,
+  "matched": 226,
+  "avgLeadMin": 2273,
   "recent": [
    {
-    "keyword": "신한은행 단독 선두",
-    "hitKeyword": "신한은행 성과급",
-    "hitAt": "2026-12-28T20:30:00+09:00",
-    "leadMin": 9927
+    "keyword": "학생총회",
+    "hitKeyword": "경북대 학생총회 개회",
+    "hitAt": "2026-12-28T21:00:00+09:00",
+    "leadMin": 10068
    },
    {
-    "keyword": "신한은행 단독 선두 탈환",
-    "hitKeyword": "신한은행 성과급",
-    "hitAt": "2026-12-28T20:30:00+09:00",
-    "leadMin": 9877
+    "keyword": "모교 중앙대 학생총회",
+    "hitKeyword": "경북대 학생총회 개회",
+    "hitAt": "2026-12-28T21:00:00+09:00",
+    "leadMin": 10018
    },
    {
-    "keyword": "신한은행 단독 1위",
-    "hitKeyword": "신한은행 성과급",
-    "hitAt": "2026-12-28T20:30:00+09:00",
+    "keyword": "중앙대 학생총회",
+    "hitKeyword": "경북대 학생총회 개회",
+    "hitAt": "2026-12-28T21:00:00+09:00",
+    "leadMin": 10007
+   },
+   {
+    "keyword": "중앙대 학생총회 개의",
+    "hitKeyword": "경북대 학생총회 개회",
+    "hitAt": "2026-12-28T21:00:00+09:00",
+    "leadMin": 9997
+   },
+   {
+    "keyword": "중앙대 학생총회 소집",
+    "hitKeyword": "경북대 학생총회 개회",
+    "hitAt": "2026-12-28T21:00:00+09:00",
+    "leadMin": 9937
+   },
+   {
+    "keyword": "모교 중앙대 학생총회 열려",
+    "hitKeyword": "경북대 학생총회 개회",
+    "hitAt": "2026-12-28T21:00:00+09:00",
     "leadMin": 9846
    },
    {
-    "keyword": "금융권 양자내성암호 전환",
-    "hitKeyword": "금융권 양자 해킹 대비",
-    "hitAt": "2026-12-28T20:30:00+09:00",
-    "leadMin": 297
+    "keyword": "중앙대 학생총회 결의안 가결",
+    "hitKeyword": "경북대 학생총회 개회",
+    "hitAt": "2026-12-28T21:00:00+09:00",
+    "leadMin": 9836
    },
    {
-    "keyword": "시장",
-    "hitKeyword": "쿠바 공습 시장 충격",
-    "hitAt": "2026-12-28T20:00:00+09:00",
-    "leadMin": 9786
+    "keyword": "대법원장 탄핵 규탄안",
+    "hitKeyword": "영남대 탄핵 규탄안 가결",
+    "hitAt": "2026-12-28T21:00:00+09:00",
+    "leadMin": 9554
    },
    {
-    "keyword": "대학가 학생총회",
-    "hitKeyword": "대학가 탄핵 규탄",
-    "hitAt": "2026-12-28T20:00:00+09:00",
-    "leadMin": 327
+    "keyword": "부산대 학생총회 규탄 결의",
+    "hitKeyword": "경북대 학생총회 개회",
+    "hitAt": "2026-12-28T21:00:00+09:00",
+    "leadMin": 9524
    },
    {
-    "keyword": "황연주",
-    "hitKeyword": "황연주 은퇴식 예정",
-    "hitAt": "2026-12-28T20:00:00+09:00",
-    "leadMin": 86
-   },
-   {
-    "keyword": "이정현 박철우 여운국",
-    "hitKeyword": "이정현 올스타 투표 1위",
-    "hitAt": "2026-12-28T20:00:00+09:00",
-    "leadMin": 56
-   },
-   {
-    "keyword": "이정현 박철우 여운국 성창익 후보",
-    "hitKeyword": "이정현 올스타 투표 1위",
-    "hitAt": "2026-12-28T20:00:00+09:00",
-    "leadMin": 15
-   },
-   {
-    "keyword": "미국 쿠바 공습",
-    "hitKeyword": "쿠바 공습 시장 충격",
-    "hitAt": "2026-12-28T20:00:00+09:00",
-    "leadMin": 5
+    "keyword": "연세대 학생총회 결의안 가결",
+    "hitKeyword": "경북대 학생총회 개회",
+    "hitAt": "2026-12-28T21:00:00+09:00",
+    "leadMin": 9444
    }
   ]
  }
