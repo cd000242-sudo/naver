@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T12:35:16.447Z",
+ "builtAt": "2026-12-28T12:45:19.592Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "고려아연 가처분 기각",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 7,
-   "press": 29,
-   "firstArticleAt": "2026-12-28T11:07:00.000Z",
+   "articles90": 29,
+   "recent20": 5,
+   "press": 26,
+   "firstArticleAt": "2026-12-28T11:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법원, 고려아연 손 들어줬다…MBK·영풍 '상호주 제동' 불발",
+     "press": "bloter.net",
+     "publishedAt": "2026-12-28T12:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/293/0000095511?sid=101"
+    },
+    {
+     "title": "최윤범, 이사회 우위 유지...법원, 고려아연 이사 직무정지 가처분 기각",
+     "press": "fntimes.com",
+     "publishedAt": "2026-12-28T12:38:00.000Z",
+     "link": "https://www.fntimes.com/html/view.php?ud=2026122821351480077de3572ddd_18"
+    },
     {
      "title": "법원, MBK·영풍이 제기한 이사 직무집행정지 등 가처분 전부 기각",
      "press": "etnews.com",
      "publishedAt": "2026-12-28T12:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/030/0003501547?sid=101"
-    },
-    {
-     "title": "법원, 영풍·MBK 가처분 신청 기각…고려아연, 안정적 경영 환경 확보",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-28T12:28:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=762525"
-    },
-    {
-     "title": "고려아연, 영풍·MBK 가처분 기각에 이사회 우위 유지",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-28T12:28:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461397"
     }
    ]
   },
@@ -48,75 +48,42 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
+   "articles90": 15,
+   "recent20": 4,
+   "press": 14,
    "firstArticleAt": "2026-12-28T11:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "KAIST 학부총학생회, 조희대 탄핵 규탄 가결(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T12:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014410926?sid=102"
+     "title": "카이스트, 15년 만에 학생총회 … 대법원장 탄핵소추 규탄 가결",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T12:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783864?sid=102"
     },
     {
-     "title": "카이스트, 15년 만의 학생총회서 ‘대법원장 탄핵소추 규탄’ 가결…94...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T12:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712927?sid=102"
+     "title": "카이스트, 15년 만의 총회…'대법원장 탄핵소추 규탄' 가결",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-28T12:38:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548598"
     },
     {
-     "title": "‘하루 최대’ 41개 대학 “탄핵 규탄”…일부 집회 ‘뒷말’도",
+     "title": "곳곳 탄핵 규탄 학생총회…이 시각 카이스트",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-28T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321624?sid=102"
+     "publishedAt": "2026-12-28T12:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012321634?sid=102"
     }
    ]
   },
   {
-   "keyword": "경북대 총회 정족수 충족",
+   "keyword": "이정현 박철우 여운국 성창익 후보",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-28T11:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“히틀러의 사법부 무력화 떠올라”... 금오공대 학생총회, 99.1% 찬성으...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-28T12:26:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187096"
-    },
-    {
-     "title": "전국 대학서 탄핵소추 논의…전북대 학생총회 소집",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T12:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940588?sid=102"
-    },
-    {
-     "title": "추위 뚫고 모인 대학생들…대구경북 대학가 ‘탄핵 규탄’ 확산",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-28T12:00:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261228500747"
-    }
-   ]
-  },
-  {
-   "keyword": "여운국",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-28T11:06:00.000Z",
+   "firstArticleAt": "2026-12-28T11:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,14 +108,46 @@
    ]
   },
   {
+   "keyword": "솔로라서2 클라라",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-12-28T11:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "클라라, 휠체어 신세 어쩌나..쉴 새 없이 바쁘다더니 부상 “허리 못 숙...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-28T12:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659074"
+    },
+    {
+     "title": "'이혼' 클라라, 母 재혼 권유에 \"어떤 사람이 좋은지 모르겠어\" [솔로라...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-28T12:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498520"
+    },
+    {
+     "title": "클라라 \"물의를 일으켜 죄송합니다\"…과거 시구 의상 논란 해명 ('솔로라...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-28T12:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413226"
+    }
+   ]
+  },
+  {
    "keyword": "트럼프 반도체 수출통제법",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T11:12:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-28T11:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -177,10 +176,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
+   "articles90": 4,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-28T11:08:00.000Z",
+   "firstArticleAt": "2026-12-28T11:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -207,9 +206,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 508,
-  "matched": 228,
-  "avgLeadMin": 2277,
+  "flagged": 506,
+  "matched": 226,
+  "avgLeadMin": 2296,
   "recent": [
    {
     "keyword": "이강인 올해의 선수 수상",
