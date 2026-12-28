@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T09:13:57.623Z",
+ "builtAt": "2026-12-28T09:24:01.568Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
-  {
-   "keyword": "쿠바 군사시설 정밀 타격",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 94,
-   "recent20": 41,
-   "press": 68,
-   "firstArticleAt": "2026-12-28T08:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "쿠바 외교차관, “우리는 승리할 것” 반응 남겨…현지선 “미국 침공 ...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-28T09:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321447?sid=104"
-    },
-    {
-     "title": "산업부 \"美 쿠바 공습, 국내 기업 영향 제한적\" … 현지 진출 기업 없어",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-28T09:12:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850358.html"
-    },
-    {
-     "title": "쿠바 외교차관, 美 공습에 \"조국이 아니면 죽음을…우리는 승리할 것\"",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-28T09:12:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=735733"
-    }
-   ]
-  },
   {
    "keyword": "장동혁 국민의힘 대표",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 7,
-   "press": 33,
-   "firstArticleAt": "2026-12-28T07:44:00.000Z",
+   "articles90": 36,
+   "recent20": 6,
+   "press": 35,
+   "firstArticleAt": "2026-12-28T07:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대구서 출발 국민의힘 '탄핵 반대' 도보투쟁단, 9박10일 만에 국회 도착",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T09:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368673?sid=102"
+     "title": "국민의힘, 조희대 탄핵 저지 총력…청년행진 대국민 보고대회 개최",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-28T09:20:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261228500403"
     },
     {
-     "title": "국힘 내 '대사면·대통합론' 부상…장동혁 체제 압박 고조",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-28T09:06:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=566182"
+     "title": "[맞수토론] \"거대한 들불 만들 것\" 장동혁, '닷새 행진' 종료…남은 건...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-28T09:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000527707?sid=100"
     },
     {
-     "title": "장동혁, 4박 5일 도보 투쟁 마치고 국회 복귀…\"어른들이 결과 만들어야...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-28T09:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048251?sid=100"
+     "title": "장동혁, 조희대 탄핵 반대 도보투쟁 마무리…청년 앞세워 대여 공세",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-28T09:18:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612280139?mtm_campaign=naver"
     }
    ]
   },
@@ -79,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 4,
-   "press": 32,
-   "firstArticleAt": "2026-12-28T07:54:00.000Z",
+   "articles90": 33,
+   "recent20": 1,
+   "press": 31,
+   "firstArticleAt": "2026-12-28T08:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,14 +75,46 @@
    ]
   },
   {
+   "keyword": "정점식 대법원장 탄핵 기각",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 22,
+   "recent20": 7,
+   "press": 19,
+   "firstArticleAt": "2026-12-28T07:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정점식 \"대법원장 탄핵 기각, 똘똘 뭉쳐 막아야\"‥단합 강조",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-28T09:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001544888?sid=100"
+    },
+    {
+     "title": "국민의힘, 조희대 탄핵 저지 총력…청년행진 대국민 보고대회 개최",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-28T09:20:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261228500403"
+    },
+    {
+     "title": "장동혁, 조희대 탄핵 반대 도보투쟁 마무리…청년 앞세워 대여 공세",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-28T09:18:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612280139?mtm_campaign=naver"
+    }
+   ]
+  },
+  {
    "keyword": "정가네 류승룡 박해준 가족 영화",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 23,
-   "firstArticleAt": "2026-12-28T07:50:00.000Z",
+   "articles90": 19,
+   "recent20": 1,
+   "press": 19,
+   "firstArticleAt": "2026-12-28T07:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,81 +139,23 @@
    ]
   },
   {
-   "keyword": "조희대 탄핵심판",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 33,
-   "recent20": 7,
-   "press": 22,
-   "firstArticleAt": "2026-12-28T07:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵 변론준비 D-1…여야, '증언·회피' 충돌",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-28T09:12:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100102"
-    },
-    {
-     "title": "탄핵심판 첫 절차 앞두고 여론전 고삐…김민석 징계 심사",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T09:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940547?sid=100"
-    },
-    {
-     "title": "조희대 측, 김상환·오영준 재판관 회피 촉구…\"재판 독립 침해\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-28T09:08:00.000Z",
-     "link": "https://www.ajunews.com/view/20261228171359761"
-    }
-   ]
-  },
-  {
-   "keyword": "정점식 대법원장 탄핵 기각",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 5,
-   "press": 17,
-   "firstArticleAt": "2026-12-28T07:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵 변론준비 D-1…여야, '증언·회피' 충돌",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-28T09:12:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100102"
-    },
-    {
-     "title": "탄핵심판 첫 절차 앞두고 여론전 고삐…김민석 징계 심사",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T09:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940547?sid=100"
-    },
-    {
-     "title": "대구서 출발 국민의힘 '탄핵 반대' 도보투쟁단, 9박10일 만에 국회 도착",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T09:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368673?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "광주 군 공항 이전",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
+   "articles90": 16,
    "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-28T07:47:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-28T07:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "광주 군공항 무안 이전 주민투표 내년 2∼3월 전망",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T09:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524162?sid=100"
+    },
     {
      "title": "광주 軍공항 '이전 주변지역'에 전남 무안군…지원사업 대상",
      "press": "yna.co.kr",
@@ -225,12 +167,6 @@
      "press": "hani.co.kr",
      "publishedAt": "2026-12-28T09:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002838883?sid=100"
-    },
-    {
-     "title": "광주 군공항 이전 주변지역 '무안군' 결정…후속 절차 본격화",
-     "press": "namdonews.com",
-     "publishedAt": "2026-12-28T08:48:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=933355"
     }
    ]
   },
@@ -239,10 +175,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 17,
-   "recent20": 6,
-   "press": 14,
-   "firstArticleAt": "2026-12-28T07:44:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-28T07:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,66 +203,34 @@
    ]
   },
   {
-   "keyword": "코스피 2% 하락 마감",
+   "keyword": "선관위 직원 2명 구속영장",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 0,
+   "articles90": 12,
+   "recent20": 4,
    "press": 10,
-   "firstArticleAt": "2026-12-28T07:50:00.000Z",
+   "firstArticleAt": "2026-12-28T07:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美·中 반도체 갈등에 코스피 2% '급락'…환율도 1천335원대로 '상승'",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-28T08:52:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231740"
+     "title": "선관위 자체 보안점검 100점 '부실 관리 은폐' 의혹…특검, 직원 2명 영...",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-28T09:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984549?sid=102"
     },
     {
-     "title": "미-중 반도체 분쟁 우려…개인 매도에 코스피 2% '뚝'",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-28T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000551722?sid=101"
+     "title": "'활동비 부당지급' 노태악 2차 소환...선관위 직원 추가 구속영장",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T09:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453018?sid=102"
     },
     {
-     "title": "美中갈등에 양도세 회피 매물까지 … 코스피 반도체株 와르르",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T08:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783758?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "이정재 아티스트컴퍼니 승소!",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T07:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아티스트컴퍼니, 김동래 전 래몽래인 대표 상대 손해배상 소송 최종 승...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T09:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014410794"
-    },
-    {
-     "title": "이정재·아티스트컴퍼니, 전 래몽래인 대표 상대 손배소 승소…58억 받는...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-28T09:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006431838?sid=102"
-    },
-    {
-     "title": "이정재·아티스트컴퍼니, 58억 손배소 최종 승소…래몽래인 경영권 분쟁...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-28T09:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002093911"
+     "title": "특검, '부실 보안관리 은폐' 선관위 직원 2명 구속영장",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-28T09:16:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548554"
     }
    ]
   },
@@ -337,7 +241,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-28T08:11:00.000Z",
    "exclusive": false,
@@ -364,34 +268,66 @@
    ]
   },
   {
-   "keyword": "한태준 대체 황승빈",
+   "keyword": "아티스트컴퍼니, 58억 손배소 승소",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T07:53:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-28T08:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "우리카드 한태준, 오른 검지 골절로 V리그 올스타전 불참…현대캐피탈...",
-     "press": "sports.donga.com",
+     "title": "이정재·아티스트컴퍼니, 전 래몽래인 대표 상대 손배소 승소…58억 받는...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-28T09:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006431838?sid=102"
+    },
+    {
+     "title": "이정재·아티스트컴퍼니, 58억 손배소 최종 승소…래몽래인 경영권 분쟁...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-28T09:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002093911"
+    },
+    {
+     "title": "이정재·아티스트컴퍼니, 전 래몽래인 대표 상대 손배소 최종 승소",
+     "press": "hankookilbo.com",
      "publishedAt": "2026-12-28T08:49:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/382/0001312885"
+     "link": "https://m.entertain.naver.com/article/469/0000974083"
+    }
+   ]
+  },
+  {
+   "keyword": "이스라엘",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T08:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "추경호 대구시장, 이스라엘 대사 접견…교류 확대 논의",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T08:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224621?sid=102"
     },
     {
-     "title": "현대캐피탈 세터 황승빈, ‘손가락 부상’ 한태준 대체 선수로 올스타행",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T08:17:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/410/0001151602"
+     "title": "대구시·이스라엘, AI·반도체 첨단산업 협력 확대 모색",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-28T08:46:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261228500663"
     },
     {
-     "title": "우리카드 세터 한태준, 손가락 부상으로 올스타전 불참…황승빈 대체 출...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-28T08:12:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110578267474"
+     "title": "대구시, 이스라엘과 AI·반도체 기술협력 확대 모색",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-28T08:22:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=647035"
     }
    ]
   },
@@ -401,7 +337,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-28T08:30:00.000Z",
    "exclusive": false,
@@ -428,34 +364,66 @@
    ]
   },
   {
-   "keyword": "cuba",
+   "keyword": "나스닥 선물",
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 2,
-   "firstArticleAt": "2026-12-28T07:56:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T08:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "Serenity Identifies Company Opportunities in Cuba Policy Scenario",
-     "press": "econotimes.com",
-     "publishedAt": "2026-12-28T09:10:00.000Z",
-     "link": "https://econotimes.com/Serenity-Identifies-Company-Opportunities-in-Cuba-Policy-Scenario-1790102"
+     "title": "트럼프 쿠바 공습 충격…나스닥 선물·비트코인 약세",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-28T09:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003066647?sid=101"
     },
     {
-     "title": "Cuba US",
-     "press": null,
-     "publishedAt": "2026-12-28T09:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/077/0007278786?sid=104"
+     "title": "트럼프 쿠바 공습에 나스닥 선물 1%↓...“증시 크리스마스 평화 깨졌다...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T08:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575680?sid=101"
     },
     {
-     "title": "Cuba U.S.",
-     "press": null,
-     "publishedAt": "2026-12-28T09:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/077/0007278784?sid=104"
+     "title": "나스닥 선물 하락 … 원화값도 1340원대로 떨어져",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T08:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783785?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김정관 장관, 통영 방문",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T08:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정관 산업부 장관, 경남 통영 찾아 어업인 애로 들어",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-28T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165102?sid=101"
+    },
+    {
+     "title": "어민단체, 통영 찾은 산업부 장관에 \"CPTPP 가입하려면 선대책부터\"",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-28T08:46:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2023278"
+    },
+    {
+     "title": "김정관 장관, 통영 활어 수입현장 방문",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T08:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524103?sid=101"
     }
    ]
   }
@@ -463,8 +431,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 504,
-  "matched": 202,
-  "avgLeadMin": 1792,
+  "matched": 200,
+  "avgLeadMin": 1802,
   "recent": [
    {
     "keyword": "사쿠라 투표 1위",
