@@ -57,7 +57,10 @@ test('topics stand by category, six at a time, and the calendar is one press awa
 
 test('every topic has its picture place, the cards stand side by side, and LEWORD opens on its home-feed page', async () => {
   await page.locator('.today-home-tab[data-group="스포츠·게임"]').click();
-  await expect(page.locator('.today-home-photo img')).toHaveCount(5);
+  // The order differs on every PC, so the topic without a photo may be the seventh: open all seven before counting.
+  await page.locator('.today-home-more').click();
+  await expect(page.locator('.today-home-card')).toHaveCount(7);
+  await expect(page.locator('.today-home-photo img')).toHaveCount(6);
   await expect(page.locator('.today-home-photo span').first()).toHaveText('사진 스포츠신문');
   // The topic without a photo keeps its own words in a tile of the same size.
   const tiles = await page.locator('.today-home-photo').evaluateAll((all) => all.map((el) => { const r = el.getBoundingClientRect(); return [Math.round(r.width), Math.round(r.height)]; }));
