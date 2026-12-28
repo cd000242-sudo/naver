@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T08:03:29.083Z",
+ "builtAt": "2026-12-28T08:13:33.019Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "코스피 2% 하락 마감",
    "sources": [
     "nate"
    ],
-   "articles90": 40,
+   "articles90": 37,
    "recent20": 3,
-   "press": 37,
-   "firstArticleAt": "2026-12-28T06:36:00.000Z",
+   "press": 35,
+   "firstArticleAt": "2026-12-28T06:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "반도체 규제·배당락일 앞두고 코스피 하락 마감",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T08:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002452980?sid=101"
+    },
     {
      "title": "개인 2조원대 투매로 코스피 2% 하락",
      "press": "viewsnnews.com",
@@ -33,12 +39,38 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-28T07:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012321407?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "한동훈 의원, 외신기자 간담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 7,
+   "press": 15,
+   "firstArticleAt": "2026-12-28T06:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신당 창당에 선 그은 한동훈…\"국민의힘으로 복귀하겠다\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-28T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005370495?sid=100"
     },
     {
-     "title": "[증시in&put]코스피, 美 대중 반도체 규제 우려···5130선 마감",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-28T07:50:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=271213"
+     "title": "한동훈 \"국민의힘 복귀할 것…신당 쳐다보지 않아\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T08:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368547?sid=100"
+    },
+    {
+     "title": "한동훈, '독재 저지' 내걸고 국힘 복귀 의지…보수 재건 승부수",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-28T08:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006431795?sid=100"
     }
    ]
   },
@@ -48,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-28T06:34:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-28T06:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,66 +108,66 @@
    ]
   },
   {
-   "keyword": "한동훈 의원, 외신기자 간담회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 8,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T06:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "외신기자 만난 한동훈…“李 ‘권한’ 발언, 히틀러·스탈린이 할법한 ...",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-28T08:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001893849?sid=100"
-    },
-    {
-     "title": "한동훈 “민주당, 탄핵을 꺼내먹는 감자튀김 처럼 사용···대한민국 이...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-28T07:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054409?sid=100"
-    },
-    {
-     "title": "한동훈, 외신 기자들 만나 \"대법원장 탄핵, 재판 보복 저열한 욕망 때문...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-28T07:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413666?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "공공기관 이전 반발 확산",
    "sources": [
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-12-28T06:36:00.000Z",
+   "firstArticleAt": "2026-12-28T06:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "2차 공공기관 이전 청주 집중…충북 북부권 연일 성토",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224596?sid=102"
+    },
+    {
+     "title": "'공공기관 이전' 성난 민심 청와대로...도민회까지 나섰다",
+     "press": "samdailbo.com",
+     "publishedAt": "2026-12-28T08:12:00.000Z",
+     "link": "https://www.samdailbo.com/news/articleView.html?idxno=300421"
+    },
     {
      "title": "'공공기관 이전 배제' 충북 북부·남부권 반발 확산",
      "press": "ccn.hcn.co.kr",
      "publishedAt": "2026-12-28T07:44:00.000Z",
      "link": "https://ccn.hcn.co.kr/user/news/BD_newsView.do?news_category=01&story_id=NS2026122800076&story_seq=0&soCode=114&socttSn=NS2026122800076&socttSeq=0"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 임명장 수여",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-28T06:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 한준호·강금실 등에 임명장 수여…임명 14일 만",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413669?sid=100"
     },
     {
-     "title": "경남혁신도시 있는 진주, 2차 공공기관 이전 계획 반발 확산",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016523978?sid=102"
+     "title": "사전 공지 빠진 임명장 수여, 한준호 논란 의식",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-28T08:00:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/50007"
     },
     {
-     "title": "세종시 공공기관 27곳 추가배정 후폭풍…행정수도 완성 연대 흔들",
-     "press": "cctoday.co.kr",
-     "publishedAt": "2026-12-28T07:40:00.000Z",
-     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242905"
+     "title": "이 대통령, 반대 여론에도 한준호 장관 임명장 수여",
+     "press": "inews365.com",
+     "publishedAt": "2026-12-28T07:52:00.000Z",
+     "link": "https://www.inews365.com/news/article.html?no=949735"
     }
    ]
   },
@@ -144,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 2,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-28T06:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "또 153km 역대급 외인 영입했다…KBO에서 가장 외국인선수 잘 뽑는 팀의...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-28T08:04:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/477/0000645647"
+    },
     {
      "title": "NC “선발진 경쟁력 높여줄 것” 빅리그 7시즌 11승 올린 우드포드 영입",
      "press": "sports.khan.co.kr",
@@ -162,12 +200,6 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-28T07:46:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794579"
-    },
-    {
-     "title": "NC 다이노스, MLB 7시즌 경력 투수 제이크 우드포드 영입",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T07:29:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/119/0003171373"
     }
    ]
   },
@@ -177,13 +209,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T06:36:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-28T07:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이해민 靑 AI수석 “초지능 사회의 초입”…“단기적 기술경쟁에 매몰되...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-28T08:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003066629?sid=100"
+    },
     {
      "title": "이해민 \"'모두의 AI'로 격차 방지…풀스택 수출로 해외까지\"",
      "press": "yna.co.kr",
@@ -195,21 +233,143 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-28T07:41:00.000Z",
      "link": "https://www.newspim.com/news/view/20261228001018"
+    }
+   ]
+  },
+  {
+   "keyword": "전쟁",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T07:41:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "칩·희토류 전쟁 임박하자 … 트럼프 \"3차대전 안돼\" 中 달래기",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783692?sid=101"
     },
     {
-     "title": "이해민 \"2027년 AI정책, 성장·안전·기본사회 3대 축 추진\"",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-28T07:30:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760974"
+     "title": "송상교 진실화해위원장 \"한국전쟁 민간인 희생자 배·보상법 추진\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T07:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368536?sid=102"
+    },
+    {
+     "title": "창녕군 박진전쟁기념관, 솔개여단과 6·25전쟁 전적지 탐방",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-28T07:50:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=593437"
+    }
+   ]
+  },
+  {
+   "keyword": "31기 옥순",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T06:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘영호 여친 생겨’ DM에 31기 옥순 폭주…“기괴해서 소름 돋아”",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-28T07:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003548648"
+    },
+    {
+     "title": "31기 옥순 또 구설…‘영호 여친 생겼다’ 귀뜸에 “집 에서 한 발자국...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-28T07:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/016/0002742416"
+    },
+    {
+     "title": "31기 옥순, 영호와 거짓 결별 폭로 \"아파트 해달라고\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T07:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014410472"
+    }
+   ]
+  },
+  {
+   "keyword": "안랩 주가",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T07:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[특징주]안랩, 외국인·기관 동반 매수에 14.53% 올라…AI 해킹 늘며 보...",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-28T07:32:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=933325"
+    },
+    {
+     "title": "[오늘의 주목주] '차익실현·4분기 실적 우려' 현대차 주가 4%대 내려, 코...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-28T07:32:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455439"
+    },
+    {
+     "title": "[코스닥 외국인] 안랩 집중 매수…로보티즈·레인보우로보틱스도 담았다",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-28T07:06:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518422"
+    }
+   ]
+  },
+  {
+   "keyword": "정족수 기다리는 영남대 총회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-28T07:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정족수 기다리는 영남대 학생총회",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T07:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368465?sid=102"
+    },
+    {
+     "title": "'1945명 모여야 개회' 기다리는 영남대 학생들",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T07:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014410538?sid=102"
+    },
+    {
+     "title": "정족수 1945명 채워지길 기다리는 영남대 학생총회",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T07:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014410537?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 503,
-  "matched": 207,
-  "avgLeadMin": 1680,
+  "flagged": 500,
+  "matched": 202,
+  "avgLeadMin": 1712,
   "recent": [
    {
     "keyword": "공무원 시험 부정행위 방지",
