@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T16:36:53.331Z",
+ "builtAt": "2026-12-28T16:46:57.377Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "삼성",
@@ -16,13 +16,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-28T15:08:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T15:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[오늘의 경제뉴스] 中 희토류 대일 수출 제한…삼성전기·삼화콘덴서 수...",
+     "press": "newsverse.kr",
+     "publishedAt": "2026-12-28T16:46:00.000Z",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12400"
+    },
     {
      "title": "'이이지마 23점·진안 22점 10R' 하나은행, 삼성생명 79-63 제압…2연승...",
      "press": "jemin.com",
@@ -34,20 +40,13 @@
      "press": "dailysportshankook.co.kr",
      "publishedAt": "2026-12-28T16:00:00.000Z",
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437238"
-    },
-    {
-     "title": "[뉴욕증시 개장] 미국 쿠바 공습·반도체 규제에 하락 출발…삼성전자 ...",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-28T15:40:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99155"
     }
    ]
   },
   {
    "keyword": "헌재 조희대 탄핵심판 진행",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 8,
    "recent20": 0,
@@ -79,33 +78,32 @@
   {
    "keyword": "경북대 총회, 거수 표결",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
+   "articles90": 7,
+   "recent20": 3,
    "press": 6,
-   "firstArticleAt": "2026-12-28T15:07:00.000Z",
+   "firstArticleAt": "2026-12-28T15:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경북대 '대법원장 탄핵 규탄' 학생총회 12년 만에 성사…5700여명 참석(종...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T16:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014411031?sid=102"
+    },
+    {
+     "title": "경북대, 12년 만의 학생총회서 '曺탄핵 규탄안' 99.8% 찬성 가결…5700여...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T16:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625697?sid=102"
+    },
     {
      "title": "경북대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결…찬성 99.4%",
      "press": "newsis.com",
      "publishedAt": "2026-12-28T16:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014411030?sid=102"
-    },
-    {
-     "title": "경북대·영남대 등 TK대학 4곳 학생총회, 탄핵 규탄 결의안 가결(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T16:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524414?sid=100"
-    },
-    {
-     "title": "'조희대 탄핵 규탄' 경북대 학생총회 99.8% 찬성…전국 최대 규모",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T16:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368998?sid=102"
     }
    ]
   }
