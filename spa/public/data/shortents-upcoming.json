@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T10:54:35.918Z",
+ "builtAt": "2026-12-28T11:04:39.342Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "헌재 탄핵심판 진행",
+   "keyword": "헌재 조희대 탄핵 진행",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 55,
-   "recent20": 5,
-   "press": 44,
-   "firstArticleAt": "2026-12-28T09:28:00.000Z",
+   "articles90": 59,
+   "recent20": 3,
+   "press": 45,
+   "firstArticleAt": "2026-12-28T09:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "헌재, 조희대 탄핵심판 현 재판부 유지…김상환·오영준 회피 안 한다",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-28T10:58:00.000Z",
+     "link": "https://www.ajunews.com/view/20261228194552076"
+    },
     {
      "title": "헌재 \"재판관 회피 없이 탄핵심판 진행\"…기피신청 땐 심리 중단",
      "press": "news.tf.co.kr",
@@ -33,59 +39,60 @@
      "press": "inews24.com",
      "publishedAt": "2026-12-28T10:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/031/0001087619?sid=102"
-    },
-    {
-     "title": "초유의 대법원장 탄핵심판 “직접 보겠다”…방청 신청 196명 몰려 [세상...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-28T10:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742507?sid=102"
     }
    ]
   },
   {
-   "keyword": "미국 쿠바 공습",
+   "keyword": "노사 잠정합의 쟁의 중단",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 94,
-   "recent20": 18,
-   "press": 42,
-   "firstArticleAt": "2026-12-28T09:30:00.000Z",
+   "articles90": 22,
+   "recent20": 1,
+   "press": 22,
+   "firstArticleAt": "2026-12-28T09:40:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "러시아·이란 “美 쿠바 공습, 국제법 위반 침략 행위”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-28T10:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004017949?sid=104"
+     "title": "삼성바이오 노사, 교섭 1년 만에 임단협 잠정합의",
+     "press": "segye.com",
+     "publishedAt": "2026-12-28T10:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186419?sid=101"
     },
     {
-     "title": "쿠바 정부, 美 공습 규탄…\"정당화할 수 없는 침략 행위\"(종합)",
+     "title": "삼성바이오로직스 오는 31일 노사갈등 마무리할까…1년만의 합의안",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-28T10:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277768?sid=101"
+    },
+    {
+     "title": "삼성바이오로직스 노사, 임단협 잠정합의…29~30일 찬반 투표",
      "press": "news1.kr",
-     "publishedAt": "2026-12-28T10:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368810?sid=104"
-    },
-    {
-     "title": "[美 쿠바 공격] 트럼프 '의회 패스'했나…민주 '격분'·공화 '당혹'",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T10:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524260?sid=104"
+     "publishedAt": "2026-12-28T10:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368798?sid=105"
     }
    ]
   },
   {
    "keyword": "황병우 회장 연임 확정",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-28T09:28:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-28T09:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "황병우 iM금융 회장 연임…\"시중금융그룹 안착 적임자\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-28T10:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005370665?sid=101"
+    },
     {
      "title": "대구은행을 iM뱅크로 바꾼 황병우에게 다시 주어질 3년 : iM금융 회장 연...",
      "press": "huffingtonpost.kr",
@@ -97,27 +104,59 @@
      "press": "daily.hankooki.com",
      "publishedAt": "2026-12-28T10:36:00.000Z",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439465"
-    },
-    {
-     "title": "황병우 iM금융 회장 연임 가닥… \"시중금융그룹 안착 이끌 적임자\"",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-28T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048263?sid=101"
     }
    ]
   },
   {
-   "keyword": "이정현 박철우 여운국 성창익 후보",
+   "keyword": "트럼프 쿠바 추가 공격 없다",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-28T09:32:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-28T09:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "쿠바 정부, 美 공습 규탄…\"정당화할 수 없는 침략 행위\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T10:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368810?sid=104"
+    },
+    {
+     "title": "[종합] 쿠바 때린 트럼프 \"추가 공습 생각 없다\"…폭탄 32발 투하 후 대...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-28T10:48:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261228001134"
+    },
+    {
+     "title": "美 '쿠바 공습'에 러시아 반발…트럼프 노림수는?",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T10:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224649?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "여운국",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T09:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "초대 공소청 수장 후보 4명 압축…박철우·성창익·여운국·이정현",
+     "press": "lec.co.kr",
+     "publishedAt": "2026-12-28T10:58:00.000Z",
+     "link": "http://www.lec.co.kr/news/articleView.html?idxno=753266"
+    },
     {
      "title": "이정현·박철우·여운국·성창익…檢총장 후보 압축",
      "press": "mk.co.kr",
@@ -125,16 +164,10 @@
      "link": "https://n.news.naver.com/mnews/article/009/0005783847?sid=102"
     },
     {
-     "title": "이용철 법무장관, 검찰총장 후보 연내 제청…\"판사 출신 금기 아냐\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-28T10:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224647?sid=102"
-    },
-    {
-     "title": "대구 오성고 출신 성창익, 초대 공소청 수장 후보에",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-28T10:34:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261228500734"
+     "title": "李 정부 첫 검찰총장 후보에 여운국·성창익·이정현·박철우",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-28T10:30:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231758"
     }
    ]
   },
@@ -143,13 +176,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T09:32:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T09:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "신당 창당 선 그은 한동훈 “복당할 것”…도보행진 마친 장동혁 “들불...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-28T10:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838924?sid=100"
+    },
     {
      "title": "장동혁 \"학생 뜻 이어 결과 낼 것\"…당내 평가는 엇갈려",
      "press": "yonhapnewstv.co.kr",
@@ -161,12 +200,38 @@
      "press": "kookje.co.kr",
      "publishedAt": "2026-12-28T10:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000165152?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "카카오클라우드 해킹",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T09:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "카카오클라우드 뚫렸다…NHN·네이버 이어 클라우드 해킹 확산",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-28T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697316?sid=105"
     },
     {
-     "title": "장동혁 \"새로운 불길 만들어야\"…헌재 첫 변론 앞두고 총공세",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-28T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984567?sid=100"
+     "title": "카카오클라우드 해킹에 개인정보 유출…비밀번호 일부 해독 정황",
+     "press": "dealsite.co.kr",
+     "publishedAt": "2026-12-28T10:42:00.000Z",
+     "link": "https://dealsite.co.kr/articles/175438"
+    },
+    {
+     "title": "카카오클라우드도 뚫렸다…개인정보 접근 인증키도 유출",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-28T10:26:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612280178"
     }
    ]
   },
@@ -175,10 +240,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T09:26:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-28T09:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,7 +300,39 @@
    ]
   },
   {
-   "keyword": "학생총회, 운동장 둘러싼 학생들",
+   "keyword": "아티스트컴퍼니 손배소 승소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T09:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이정재·아티스트컴퍼니, 前래몽래인 대표 상대 손배소 최종 승소",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T10:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575695?sid=102"
+    },
+    {
+     "title": "이정재 측, 래몽래인 전 대표 상대 손배소 최종 승소",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-28T09:56:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312026"
+    },
+    {
+     "title": "이정재 손 들어줬다…아티스트컴퍼니, 래몽래인 前 대표 상대 최종 승소",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-28T09:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000502478"
+    }
+   ]
+  },
+  {
+   "keyword": "학생총회 운동장 둘러싼 학생들",
    "sources": [
     "nate"
    ],
@@ -259,84 +356,56 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009368755?sid=102"
     },
     {
-     "title": "경북대 학생총회, 순식간에 운동장 둘러싼 학생들",
+     "title": "경북대 학생총회, 입장과 동시에 '운동장 둘러싼 학생들'",
      "press": "news1.kr",
      "publishedAt": "2026-12-28T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368752?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "국민의힘 필리버스터",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T09:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공공기관 청년 의무고용제 사라지나…국힘, 필리버스터 강행",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-28T09:32:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=761001"
-    },
-    {
-     "title": "국민의힘 \"파병동의안 제외 본회의 상정 법안 전체 필리버스터\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-28T09:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001544891?sid=100"
-    },
-    {
-     "title": "국힘, 8개 일몰법안 “필리버스터 진행”…파병 연장안 처리 방침",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-28T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838902?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "아티스트컴퍼니 손배소 승소",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T09:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이정재 측, 래몽래인 전 대표 상대 손배소 최종 승소",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-28T09:56:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312026"
-    },
-    {
-     "title": "이정재 손 들어줬다…아티스트컴퍼니, 래몽래인 前 대표 상대 최종 승소",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-28T09:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000502478"
-    },
-    {
-     "title": "이정재·아티스트컴퍼니, 前래몽래인 대표 상대 손배소 최종 승소",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T09:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524189?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009368759?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 503,
-  "matched": 202,
-  "avgLeadMin": 1780,
+  "flagged": 506,
+  "matched": 207,
+  "avgLeadMin": 1787,
   "recent": [
+   {
+    "keyword": "시장",
+    "hitKeyword": "쿠바 공습 시장 충격",
+    "hitAt": "2026-12-28T20:00:00+09:00",
+    "leadMin": 9786
+   },
+   {
+    "keyword": "대학가 학생총회",
+    "hitKeyword": "대학가 탄핵 규탄",
+    "hitAt": "2026-12-28T20:00:00+09:00",
+    "leadMin": 327
+   },
+   {
+    "keyword": "황연주",
+    "hitKeyword": "황연주 은퇴식 예정",
+    "hitAt": "2026-12-28T20:00:00+09:00",
+    "leadMin": 86
+   },
+   {
+    "keyword": "이정현 박철우 여운국",
+    "hitKeyword": "이정현 올스타 투표 1위",
+    "hitAt": "2026-12-28T20:00:00+09:00",
+    "leadMin": 56
+   },
+   {
+    "keyword": "이정현 박철우 여운국 성창익 후보",
+    "hitKeyword": "이정현 올스타 투표 1위",
+    "hitAt": "2026-12-28T20:00:00+09:00",
+    "leadMin": 15
+   },
+   {
+    "keyword": "미국 쿠바 공습",
+    "hitKeyword": "쿠바 공습 시장 충격",
+    "hitAt": "2026-12-28T20:00:00+09:00",
+    "leadMin": 5
+   },
    {
     "keyword": "정백연 화보 촬영차 입국",
     "hitKeyword": "조춘청랑 정백연 내한",
@@ -360,42 +429,6 @@
     "hitKeyword": "경주시 공무원 구금",
     "hitAt": "2026-12-28T19:30:00+09:00",
     "leadMin": 6
-   },
-   {
-    "keyword": "검찰총장 후보추천위 회의",
-    "hitKeyword": "검찰총장 후보 추천",
-    "hitAt": "2026-12-28T19:00:00+09:00",
-    "leadMin": 177
-   },
-   {
-    "keyword": "코스피 2% 하락 마감",
-    "hitKeyword": "코스피 2% 하락",
-    "hitAt": "2026-12-28T19:00:00+09:00",
-    "leadMin": 56
-   },
-   {
-    "keyword": "여운국 검찰총장 후보 추천",
-    "hitKeyword": "검찰총장 후보 추천",
-    "hitAt": "2026-12-28T19:00:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "트럼프 쿠바 공습 소식",
-    "hitKeyword": "미국 쿠바 공습",
-    "hitAt": "2026-12-28T19:00:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "검찰총장 후보 이정현 박철우 여운국",
-    "hitKeyword": "검찰총장 후보 추천",
-    "hitAt": "2026-12-28T19:00:00+09:00",
-    "leadMin": 16
-   },
-   {
-    "keyword": "악뮤 이수현 인스타 삭제 예고",
-    "hitKeyword": "이수현 인스타 삭제 예고",
-    "hitAt": "2026-12-28T18:30:00+09:00",
-    "leadMin": 36
    }
   ]
  }
