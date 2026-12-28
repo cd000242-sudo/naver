@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T11:04:39.342Z",
+ "builtAt": "2026-12-28T11:14:43.185Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 59,
-   "recent20": 3,
-   "press": 45,
-   "firstArticleAt": "2026-12-28T09:36:00.000Z",
+   "articles90": 52,
+   "recent20": 6,
+   "press": 42,
+   "firstArticleAt": "2026-12-28T09:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 조희대 탄핵심판 현 재판부 유지…김상환·오영준 회피 안 한다",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-28T10:58:00.000Z",
-     "link": "https://www.ajunews.com/view/20261228194552076"
+     "title": "조희대 탄핵심판 내일 첫 대면…재판관 회피 없이 진행",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T11:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712918?sid=102"
     },
     {
-     "title": "헌재 \"재판관 회피 없이 탄핵심판 진행\"…기피신청 땐 심리 중단",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-28T10:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000565879?sid=102"
+     "title": "조희대 탄핵심판 첫 준비기일 D-1…헌재 \"현 재판부 그대로 진행\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-28T11:04:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548576"
     },
     {
-     "title": "현재, 조희대 탄핵심판 '재판관 회피' 없이 현 구성대로 진행한다",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-28T10:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001087619?sid=102"
+     "title": "헌재 “조희대 대법원장 탄핵심판, 재판관 회피 없이 현재 구성대로 진...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-28T11:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838925?sid=102"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 22,
+   "articles90": 21,
    "recent20": 1,
-   "press": 22,
-   "firstArticleAt": "2026-12-28T09:40:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-28T09:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성바이오로직스 노사, 임단협 잠정합의…30일 찬반투표",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-28T11:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171434?sid=101"
+    },
     {
      "title": "삼성바이오 노사, 교섭 1년 만에 임단협 잠정합의",
      "press": "segye.com",
@@ -65,45 +71,6 @@
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-28T10:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001277768?sid=101"
-    },
-    {
-     "title": "삼성바이오로직스 노사, 임단협 잠정합의…29~30일 찬반 투표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T10:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368798?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "황병우 회장 연임 확정",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-28T09:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "황병우 iM금융 회장 연임…\"시중금융그룹 안착 적임자\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-28T10:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005370665?sid=101"
-    },
-    {
-     "title": "대구은행을 iM뱅크로 바꾼 황병우에게 다시 주어질 3년 : iM금융 회장 연...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-28T10:36:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/263312"
-    },
-    {
-     "title": "iM금융, 차기 회장 후보에 황병우 현 회장…연임 수순",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-28T10:36:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439465"
     }
    ]
   },
@@ -113,29 +80,94 @@
     "nate"
    ],
    "articles90": 18,
-   "recent20": 3,
+   "recent20": 2,
    "press": 14,
-   "firstArticleAt": "2026-12-28T09:37:00.000Z",
+   "firstArticleAt": "2026-12-28T09:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "쿠바, 美 타격에 \"정당화할 수 없는 침략…국제법 위반\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-28T11:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005370670?sid=104"
+    },
+    {
+     "title": "트럼프, 결국 쿠바 공습…1961년 피그스만 이래 첫 직접 충돌[트럼프 2기...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-28T11:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002472367?sid=104"
+    },
     {
      "title": "쿠바 정부, 美 공습 규탄…\"정당화할 수 없는 침략 행위\"(종합)",
      "press": "news1.kr",
      "publishedAt": "2026-12-28T10:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009368810?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "황병우 회장 연임 확정",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-28T09:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "iM금융지주 황병우 연임 사실상 확정, 내년 3월 주총 거쳐 두 번째 임기...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-28T11:10:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455471"
     },
     {
-     "title": "[종합] 쿠바 때린 트럼프 \"추가 공습 생각 없다\"…폭탄 32발 투하 후 대...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-28T10:48:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261228001134"
+     "title": "황병우 iM금융 회장 연임⋯차기 회장 최종 후보 추천",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-28T11:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001087628?sid=101"
     },
     {
-     "title": "美 '쿠바 공습'에 러시아 반발…트럼프 노림수는?",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-28T10:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224649?sid=104"
+     "title": "황병우 iM금융 회장 연임…\"시중금융그룹 안착 적임자\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-28T10:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005370665?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T10:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“대통령, 화가 많이 난 것 같다”… ‘권한론’ 직격한 장동혁",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-28T11:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843059?sid=100"
+    },
+    {
+     "title": "[위클리오늘] 장동혁, 5일간 194㎞ 대구⇒여의도 국회 도보행진 마무리...",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-28T11:04:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=807095"
+    },
+    {
+     "title": "신당 창당 선 그은 한동훈 “복당할 것”…도보행진 마친 장동혁 “들불...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-28T10:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838924?sid=100"
     }
    ]
   },
@@ -145,12 +177,18 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-28T09:36:00.000Z",
+   "firstArticleAt": "2026-12-28T09:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "검찰총장 후보에 박철우·성창익·여운국·이정현…판사 출신도(종합2보...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T11:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524270?sid=102"
+    },
     {
      "title": "초대 공소청 수장 후보 4명 압축…박철우·성창익·여운국·이정현",
      "press": "lec.co.kr",
@@ -162,44 +200,6 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-28T10:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005783847?sid=102"
-    },
-    {
-     "title": "李 정부 첫 검찰총장 후보에 여운국·성창익·이정현·박철우",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-28T10:30:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231758"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T09:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신당 창당 선 그은 한동훈 “복당할 것”…도보행진 마친 장동혁 “들불...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-28T10:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838924?sid=100"
-    },
-    {
-     "title": "장동혁 \"학생 뜻 이어 결과 낼 것\"…당내 평가는 엇갈려",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T10:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940570?sid=100"
-    },
-    {
-     "title": "190㎞ 도보행진 마친 장동혁 “헌재, 권력 눈치 보지 말아야”",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-28T10:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165152?sid=100"
     }
    ]
   },
@@ -209,7 +209,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-28T09:45:00.000Z",
    "exclusive": false,
@@ -240,13 +240,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-28T09:35:00.000Z",
+   "firstArticleAt": "2026-12-28T10:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "호남 반도체 ‘800조 투자’ 가시권…군공항 이전 속도",
+     "press": "kjdaily.com",
+     "publishedAt": "2026-12-28T11:06:00.000Z",
+     "link": "https://www.kjdaily.com/article.php?aid=1798455265696582002"
+    },
     {
      "title": "광주 군 공항 이전 주변지역 '무안군' 결정…군 공항 이전 속도(종합)",
      "press": "news1.kr",
@@ -258,44 +264,38 @@
      "press": "jndn.com",
      "publishedAt": "2026-12-28T10:26:00.000Z",
      "link": "http://www.jndn.com/article.php?aid=1798453368445753001"
-    },
-    {
-     "title": "“광주 군공항 이전 무안 주민투표 2~3월 예상”",
-     "press": "jndn.com",
-     "publishedAt": "2026-12-28T10:24:00.000Z",
-     "link": "http://www.jndn.com/article.php?aid=1798453277445739001"
     }
    ]
   },
   {
-   "keyword": "르세라핌 딥페이크 4만건 삭제",
+   "keyword": "관세사 수석",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 3,
    "press": 4,
-   "firstArticleAt": "2026-12-28T09:40:00.000Z",
+   "firstArticleAt": "2026-12-28T10:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "르세라핌 딥페이크 4만건이나 삭제 조치..심각한 문제 \"전과 기록 남아...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-28T10:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000645661"
-    },
-    {
-     "title": "르세라핌 딥페이크 4만건 삭제…음란성 게시물 작성자 벌금 300만원",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-28T10:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000764987"
-    },
-    {
-     "title": "르세라핌 딥페이크 4만건 삭제·美 도메인 차단…음란물 유포 벌금 300만...",
+     "title": "경찰, '관세사 수석' 남편도 수사…화공기술사 AI커닝 의혹",
      "press": "newsis.com",
-     "publishedAt": "2026-12-28T10:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014410830"
+     "publishedAt": "2026-12-28T11:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014410887?sid=102"
+    },
+    {
+     "title": "‘AI 부정' 의혹 관세사 수석 합격자 남편도 입건…기술사 시험서 부정...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-28T11:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838926?sid=102"
+    },
+    {
+     "title": "경찰, 화공안전사 'AI 부정행위' 수사…관세사 수석 합격자의 남편",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T10:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524263?sid=102"
     }
    ]
   },
@@ -350,23 +350,55 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016524234?sid=102"
     },
     {
-     "title": "경북대, 12년 만의 학생총회 '운동장 둘러싼 학생들'",
+     "title": "경북대 학생총회, 순식간에 운동장 둘러싼 학생들",
      "press": "news1.kr",
      "publishedAt": "2026-12-28T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368755?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009368754?sid=102"
     },
     {
      "title": "경북대 학생총회, 입장과 동시에 '운동장 둘러싼 학생들'",
      "press": "news1.kr",
      "publishedAt": "2026-12-28T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368759?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009368757?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "르세라핌 딥페이크 4만건 삭제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T10:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "르세라핌 딥페이크 4만건이나 삭제 조치..심각한 문제 \"전과 기록 남아...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-28T10:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000645661"
+    },
+    {
+     "title": "르세라핌 딥페이크 4만건 삭제…음란성 게시물 작성자 벌금 300만원",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-28T10:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000764987"
+    },
+    {
+     "title": "르세라핌 딥페이크 4만건 삭제·美 도메인 차단…음란물 유포 벌금 300만...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T10:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014410830"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 506,
+  "flagged": 505,
   "matched": 207,
   "avgLeadMin": 1787,
   "recent": [
