@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T15:26:22.017Z",
+ "builtAt": "2026-12-28T15:36:25.756Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "김민석 징계 기각",
+   "keyword": "헌재 탄핵심판 재판관 회피 없이 진행",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 5,
-   "press": 17,
-   "firstArticleAt": "2026-12-28T14:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주, 김민석 '징계 청원' 기각…친청계 \"불공정\" 반발",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T15:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940630?sid=100"
-    },
-    {
-     "title": "김민석 징계 청원 '기각'...친청계 \"납득 불가\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T15:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453149?sid=100"
-    },
-    {
-     "title": "[사설] 탄핵 기각돼도 물러나지 않겠다는 여당 대표의 무책임",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-28T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974130?sid=110"
-    }
-   ]
-  },
-  {
-   "keyword": "재판관 회피 없이 탄핵심판",
-   "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-28T13:58:00.000Z",
+   "firstArticleAt": "2026-12-28T14:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대측, 김상환·오영준 회피 요구…헌재 “그대로 간다”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T15:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575774?sid=102"
+    },
     {
      "title": "헌재 \"재판관 회피 없이 전원 재판 참여\"",
      "press": "news.sbs.co.kr",
@@ -65,77 +40,70 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-28T15:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000565892?sid=102"
-    },
-    {
-     "title": "헌재, 김상환·오영준 회피 없이 ‘9인 체제’ 유지… 조희대 탄핵심판...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-28T14:48:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261228234316a8da"
     }
    ]
   },
   {
-   "keyword": "경북대 총회 정족수 충족",
+   "keyword": "독일 레버쿠젠 아파트 붕괴",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T14:34:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T14:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[르포] \"대학생이 아닌 한 나라의 주인으로\" 경북대 학생 '5589명' 대운동...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-28T15:16:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=735768"
+     "title": "독일서 4층 아파트 붕괴...5명 사상·10여 명 매몰",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T15:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453150?sid=104"
     },
     {
-     "title": "‘대법원장 탄핵 규탄’ 경북대 학생총회 5746명 운집…전국 최대 규모",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712940?sid=102"
+     "title": "독일 레버쿠젠서 4층 아파트 붕괴… 1명 사망·10여 명 매몰 추정",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-28T15:06:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74886"
     },
     {
-     "title": "추위 뚫고 경북대생 5746명 집결…전국 최대 규모 학생총회",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-28T15:00:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261228500762"
+     "title": "독일 레버쿠젠서 4층 아파트 건물 붕괴…최소 2명 사망",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T15:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368977?sid=104"
     }
    ]
   },
   {
-   "keyword": "소비",
+   "keyword": "금감원 4대 금융지주 은행장 점검",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-28T14:42:00.000Z",
+   "firstArticleAt": "2026-12-28T15:02:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "소비심리 7개월만에 반등…내수 한파 여전",
-     "press": "kado.net",
-     "publishedAt": "2026-12-28T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219516?sid=101"
+     "title": "‘낙하산’ 농협만 빼고… 빅4 은행장 선임 과정 조사",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-28T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004017994?sid=101"
     },
     {
-     "title": "강원 소비심리 7개월 만에 반등⋯살림살이는 여전히 팍팍",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-28T15:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001241089?sid=101"
+     "title": "금감원, 4대 금융지주 은행장 인선 들여다본다",
+     "press": "donga.com",
+     "publishedAt": "2026-12-28T15:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773005?sid=101"
     },
     {
-     "title": "고물가에 높아진 소비자 눈높이…고객만족도 1.2점 하락",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T14:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697339?sid=101"
+     "title": "‘금감원 출신’ NH농협 빼고…4대 금융 은행장 선임 공정성 점검",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575747?sid=101"
     }
    ]
   },
@@ -172,43 +140,76 @@
    ]
   },
   {
-   "keyword": "카카오",
+   "keyword": "소비",
    "sources": [
     "google"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-28T14:00:00.000Z",
+   "firstArticleAt": "2026-12-28T14:42:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "소비심리 7개월만에 반등…내수 한파 여전",
+     "press": "kado.net",
+     "publishedAt": "2026-12-28T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219516?sid=101"
+    },
+    {
+     "title": "강원 소비심리 7개월 만에 반등⋯살림살이는 여전히 팍팍",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-28T15:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001241089?sid=101"
+    },
+    {
+     "title": "고물가에 높아진 소비자 눈높이…고객만족도 1.2점 하락",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-28T14:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697339?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "경북대 학생총회 거수표결",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-28T14:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "카카오 채용·연봉·복지 총정리… 정신아 대표 체제와 AI 전환",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-28T15:00:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088699"
+     "title": "‘대법원장 탄핵 규탄’ 경북대 학생총회 5746명 운집…전국 최대 규모",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712940?sid=102"
     },
     {
-     "title": "[핫게임] 웹젠, '디겜폭' 한·일·대만 베타테스트 참가자 모집…카카오...",
-     "press": "webeconomy.co.kr",
-     "publishedAt": "2026-12-28T14:08:00.000Z",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2432177"
+     "title": "경북대 학생총회, 정족수 약 3배...5746명 거수 표결",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T14:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368955?sid=102"
     },
     {
-     "title": "카카오클라우드, 이용자 개인정보 유출…K-클라우드 해킹 '비상'",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-28T14:00:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036047"
+     "title": "경북대 학생총회, 거수 표결",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T14:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368953?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 505,
-  "matched": 232,
-  "avgLeadMin": 1930,
+  "flagged": 508,
+  "matched": 231,
+  "avgLeadMin": 1935,
   "recent": [
    {
     "keyword": "트럼프 쿠바 추가 공격 없다",
