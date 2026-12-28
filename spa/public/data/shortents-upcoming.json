@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T06:32:57.958Z",
+ "builtAt": "2026-12-28T06:43:01.162Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "한국은행 이전 반대",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 37,
+   "articles90": 32,
    "recent20": 6,
-   "press": 32,
-   "firstArticleAt": "2026-12-28T05:03:00.000Z",
+   "press": 31,
+   "firstArticleAt": "2026-12-28T05:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민주당 “한국은행 이전 춘천은 균형발전이고, 세종은 길들이기인가”",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-28T06:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001240960?sid=100"
+     "title": "\"졸속 이전\" vs \"근거 없는 의혹\"…공공기관 2차 이전 갈등 '폭발'",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-28T06:36:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=593423"
     },
     {
-     "title": "한은·예보 등 6개 기관 노조, 31일 ‘지방 이전’ 반대 집회",
-     "press": "busan.com",
-     "publishedAt": "2026-12-28T06:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001413767?sid=101"
+     "title": "춘천은 되고 세종은 안 된다? ‘한국은행 이전 반대’ 맞서는 이 대통령",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-28T06:32:00.000Z",
+     "link": "https://vop.co.kr/A00001698348.html"
     },
     {
-     "title": "한국은행·예보 등 6개 기관 노조, 지방 이전 반대 공동 대응키로",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-28T06:26:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127470"
+     "title": "한은·예보 등 금융기관 노조 뭉쳤다…지방 이전 반대 집회",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-28T06:32:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127366"
     }
    ]
   },
@@ -48,43 +47,42 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
+   "articles90": 33,
    "recent20": 8,
-   "press": 27,
+   "press": 29,
    "firstArticleAt": "2026-12-28T06:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "금융위, 금융권 양자내성암호 전환 추진…인터넷뱅킹·카드결제부터 적...",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-12-28T06:40:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145665"
+    },
+    {
+     "title": "내 통장부터 비트코인까지…'양자 해킹' 대비 나선 금융권",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T06:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625455?sid=101"
+    },
+    {
      "title": "금융당국, 양자컴퓨터 시대 대비...금융시스템 보안체계 대전환",
      "press": "m-economynews.com",
      "publishedAt": "2026-12-28T06:30:00.000Z",
      "link": "https://www.m-economynews.com/news/article.html?no=74872"
-    },
-    {
-     "title": "금융권 양자내성암호 전환 간담회 열려",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T06:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014410246?sid=101"
-    },
-    {
-     "title": "[포토]금융위, 금융권 양자내성암호 전환 간담회 개최",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-28T06:24:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010997"
     }
    ]
   },
   {
    "keyword": "공유, 소아암 1억 기부",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-28T05:06:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T05:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -115,7 +113,7 @@
     "nate"
    ],
    "articles90": 27,
-   "recent20": 8,
+   "recent20": 6,
    "press": 7,
    "firstArticleAt": "2026-12-28T05:24:00.000Z",
    "exclusive": false,
@@ -142,38 +140,6 @@
    ]
   },
   {
-   "keyword": "김정관 장관과 간담회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 6,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T05:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정관 \"통상협정 추진체계 전면 개편 검토\"…CPTPP 어업인 우려 청취",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T06:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625450?sid=101"
-    },
-    {
-     "title": "日 방어 밀려올라…김정관 “통상협정 추진 체계 개편 검토”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T06:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697181?sid=102"
-    },
-    {
-     "title": "김정관 산업장관 첫 어업인 간담회⋯CPTPP 개방 우려 청취",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-28T06:30:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2665931"
-    }
-   ]
-  },
-  {
    "keyword": "시장",
    "sources": [
     "signal.bz",
@@ -182,27 +148,59 @@
    "articles90": 6,
    "recent20": 6,
    "press": 6,
-   "firstArticleAt": "2026-12-28T06:28:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-28T06:37:00.000Z",
+   "exclusive": true,
    "capped": true,
    "samples": [
     {
-     "title": "대상 종가, 美 시장에 '매운실비김치' 2종 출시… 현지 제품군 확대",
-     "press": "biztribune.co.kr",
-     "publishedAt": "2026-12-28T06:30:00.000Z",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365170"
+     "title": "흥행 공식 대신 새로운 도전…글로벌 시장 사로잡은 ‘붉은사막’",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-28T06:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214402?sid=105"
     },
     {
-     "title": "충남 아산맑은배, 베트남 시장 공략…현지 소비자 입맛 사로잡아",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-12-28T06:30:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120151"
+     "title": "안도걸 \"남광주해뜨는시장·예술의거리, 문화관광형시장 동시 선정\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-28T06:41:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099744"
     },
     {
-     "title": "박용선 포항시장, 올해 공감 소통 간담회 ‘마무리’",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-28T06:30:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612280116?mtm_campaign=naver"
+     "title": "내년 디스플레이 시장 0.1% 성장…IT·로봇이 돌파구",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-28T06:40:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035956"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 한동훈 의원",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T05:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "발언하는 한동훈 의원",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T06:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368176?sid=100"
+    },
+    {
+     "title": "외신기자들과 간담회 하는 한동훈 의원",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T06:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368173?sid=100"
+    },
+    {
+     "title": "한동훈 의원, 외신기자클럽 초청 간담회",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T06:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368171?sid=100"
     }
    ]
   },
@@ -211,10 +209,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T05:06:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-28T05:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -237,46 +235,20 @@
      "link": "https://n.news.naver.com/mnews/article/449/0000372109?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "이지영의 초강수 이투스",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T05:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "일타 이지영의 '강의 중단' 초강수 통했다...이투스, 패스 판매 재개",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T05:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171297?sid=102"
-    },
-    {
-     "title": "“月 1만 7000원, 최소한의 양심” ‘1타 강사’ 이지영 초강수에 이투...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T05:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712811?sid=102"
-    },
-    {
-     "title": "이지영 초강수 통했다… 이투스, 월 1만7000원 '이지영 패스' 부활",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-28T05:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974000?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 512,
-  "matched": 213,
-  "avgLeadMin": 1536,
+  "flagged": 508,
+  "matched": 211,
+  "avgLeadMin": 1550,
   "recent": [
+   {
+    "keyword": "한은 노조 지방 이전 반대",
+    "hitKeyword": "한은 이전 보복설 부인",
+    "hitAt": "2026-12-28T15:30:00+09:00",
+    "leadMin": 77
+   },
    {
     "keyword": "리트 만점자 AI 수사",
     "hitKeyword": "리트 만점자 AI 수사",
@@ -330,12 +302,6 @@
     "hitKeyword": "조희대 탄핵 규탄 총회",
     "hitAt": "2026-12-28T12:00:00+09:00",
     "leadMin": 9800
-   },
-   {
-    "keyword": "헌재, 조희대 탄핵 논의",
-    "hitKeyword": "조희대 탄핵 규탄 총회",
-    "hitAt": "2026-12-28T12:00:00+09:00",
-    "leadMin": 9578
    }
   ]
  }
