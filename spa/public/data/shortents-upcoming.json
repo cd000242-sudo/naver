@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T07:43:22.141Z",
+ "builtAt": "2026-12-28T07:53:25.744Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "발언하는 장동혁 대표",
    "sources": [
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 6,
-   "press": 18,
-   "firstArticleAt": "2026-12-28T06:14:00.000Z",
+   "articles90": 33,
+   "recent20": 5,
+   "press": 17,
+   "firstArticleAt": "2026-12-28T06:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대구서 여의도로 이어진 ‘曺탄핵’ 도보투쟁, 장동혁 “학생들 뜻, 어...",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-28T07:46:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261228500615"
+    },
+    {
+     "title": "송석준 발언 듣는 장동혁 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368517?sid=100"
+    },
     {
      "title": "장동혁, 조 대법원장 탄핵 기각 촉구 발언",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-28T07:42:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794556"
-    },
-    {
-     "title": "발언 듣는 장동혁 대표",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T07:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016523972?sid=100"
-    },
-    {
-     "title": "\"한동훈 XX\" 외침에 장동혁 반응이?…한 \"테러 조장하나\" [포크뉴스]",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-28T07:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984526?sid=100"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-28T06:22:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-28T06:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "공정위, 쿠팡 본사 현장조사…김범석 총수 재지정 여부 촉각",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-28T07:52:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125040"
+    },
+    {
+     "title": "공정위, '총수 지정' 앞두고 쿠팡 본사 현장조사…김범석 친족 경영 참...",
+     "press": "pointe.co.kr",
+     "publishedAt": "2026-12-28T07:44:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89843"
+    },
     {
      "title": "공정위, 쿠팡 본사 현장조사…김범석 총수 지정 관련",
      "press": "socialvalue.kr",
      "publishedAt": "2026-12-28T07:40:00.000Z",
      "link": "https://www.socialvalue.kr/news/view/1065598711202278"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 임명장 수여",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 19,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-28T06:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 반대 여론에도 한준호 장관 임명장 수여",
+     "press": "inews365.com",
+     "publishedAt": "2026-12-28T07:52:00.000Z",
+     "link": "https://www.inews365.com/news/article.html?no=949735"
     },
     {
-     "title": "공정위, 쿠팡 본사 현장조사…법인 동일인 지정 여부 주목",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-28T07:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003501503?sid=101"
+     "title": "한준호에 '장관' 임명장 준 李대통령…국민적 반발에도 정면돌파",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T07:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048225?sid=100"
     },
     {
-     "title": "공정위, 쿠팡 서울 본사 현장조사…내년 총수 지정 관련",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-28T07:20:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329330/?sc=Naver"
+     "title": "이재명, 한준호 임명장 수여하고, 국힘 독재 프레임엔 반박 메시지 등 ...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-28T07:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165096?sid=100"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 6,
-   "press": 10,
+   "articles90": 11,
+   "recent20": 5,
+   "press": 11,
    "firstArticleAt": "2026-12-28T06:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'공공기관 이전 배제' 충북 북부·남부권 반발 확산",
+     "press": "ccn.hcn.co.kr",
+     "publishedAt": "2026-12-28T07:44:00.000Z",
+     "link": "https://ccn.hcn.co.kr/user/news/BD_newsView.do?news_category=01&story_id=NS2026122800076&story_seq=0&soCode=114&socttSn=NS2026122800076&socttSeq=0"
+    },
     {
      "title": "경남혁신도시 있는 진주, 2차 공공기관 이전 계획 반발 확산",
      "press": "yna.co.kr",
@@ -97,12 +135,6 @@
      "press": "cctoday.co.kr",
      "publishedAt": "2026-12-28T07:40:00.000Z",
      "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242905"
-    },
-    {
-     "title": "[공공기관 15곳 전북행 의미와 과제] 대한민국 경제의 ‘결정권’도 옮...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-28T07:38:00.000Z",
-     "link": "https://www.viva100.com/article/20261228500979"
     }
    ]
   },
@@ -111,30 +143,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 8,
+   "articles90": 11,
+   "recent20": 3,
+   "press": 10,
    "firstArticleAt": "2026-12-28T06:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "도보투쟁 끝 장동혁 눈물 글썽…외신간담회 한동훈 “국힘 복귀”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575658?sid=100"
+     "title": "한동훈, 외신 앞에서 李 직격… 히틀러·스탈린 거론하고 헌재엔 “기각...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-28T07:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000088770?sid=100"
     },
     {
-     "title": "장동혁 도보행진 마무리… 한동훈 \"히틀러·스탈린\"에 헌재 재판관회의",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-28T07:28:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088855"
+     "title": "한동훈, 외신 상대로 李 작심 비판…\"'권한 발언' 히틀러·스탈린이 할법...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-28T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171384?sid=100"
     },
     {
-     "title": "한동훈, 외신 간담회서 국힘 복당 의지 강조…헌재에 曺탄핵 각하 촉구",
+     "title": "외신 기자 만난 한동훈 \"국민의힘 복귀할 것\" [뉴시스Pic]",
      "press": "newsis.com",
-     "publishedAt": "2026-12-28T07:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014410549?sid=100"
+     "publishedAt": "2026-12-28T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014410615?sid=100"
     }
    ]
   },
@@ -144,13 +176,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T06:36:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T06:56:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "창녕군 박진전쟁기념관, 솔개여단과 6·25전쟁 전적지 탐방",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-28T07:50:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=593437"
+    },
     {
      "title": "전쟁이 끝난 지 반세기... 동남아가 찾는 불발탄 해법",
      "press": "ohmynews.com",
@@ -162,12 +200,38 @@
      "press": "4th.kr",
      "publishedAt": "2026-12-28T07:20:00.000Z",
      "link": "http://www.4th.kr/news/articleView.html?idxno=2125039"
+    }
+   ]
+  },
+  {
+   "keyword": "국가교육발전계획 발표하는 차정인",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-28T06:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차정인 국교위원장 “대입 개편 합의 어려운 문제⋯국민 의견 더 듣겠다...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-28T07:52:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2665994"
     },
     {
-     "title": "보험사 준비금 39조원 줄인다···'수수료 전쟁'엔 제동",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-28T07:14:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122813483978003"
+     "title": "국교위, 국가교육발전계획 시안 대국민 보고…\"대입 개편안은 없어\"",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-28T07:36:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=547782"
+    },
+    {
+     "title": "국가교육발전계획 시안서 수능 개편안 빠져…대입 개혁 ‘안갯속’",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-28T07:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000138489?sid=102"
     }
    ]
   },
@@ -176,13 +240,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 3,
+   "articles90": 18,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-28T06:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이해민 \"'모두의 AI'로 격차 방지…풀스택 수출로 해외까지\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T07:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016523996?sid=100"
+    },
     {
      "title": "이해민 AI수석 \"'모두의 AI' 피드백에 보상…'데이터 배당' 등 5~6가지 검...",
      "press": "newspim.com",
@@ -194,19 +264,13 @@
      "press": "newsprime.co.kr",
      "publishedAt": "2026-12-28T07:30:00.000Z",
      "link": "http://www.newsprime.co.kr/news/article.html?no=760974"
-    },
-    {
-     "title": "이해민 AI수석 \"내년 AI 정책 3대 축은 성장·안전·기본사회\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-28T07:26:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174735"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 502,
+  "flagged": 500,
   "matched": 207,
   "avgLeadMin": 1680,
   "recent": [
