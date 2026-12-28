@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T03:21:49.067Z",
+ "builtAt": "2026-12-28T03:31:54.062Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 75,
-   "recent20": 7,
+   "articles90": 76,
+   "recent20": 4,
    "press": 38,
    "firstArticleAt": "2026-12-28T02:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호에 임명장 준 李대통령…인사 논란 정면돌파(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T03:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009367748?sid=100"
+    },
     {
      "title": "李 대통령, 한준호·강유정 등 기관장 9명에 임명장 수여",
      "press": "iminju.net",
@@ -33,12 +39,6 @@
      "press": "inews24.com",
      "publishedAt": "2026-12-28T03:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/031/0001087413?sid=100"
-    },
-    {
-     "title": "李대통령, 한준호·강금실 등 9명 임명장 수여",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T03:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625317?sid=100"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 48,
-   "recent20": 3,
-   "press": 29,
-   "firstArticleAt": "2026-12-28T01:52:00.000Z",
+   "articles90": 45,
+   "recent20": 1,
+   "press": 27,
+   "firstArticleAt": "2026-12-28T02:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 2,
-   "press": 23,
-   "firstArticleAt": "2026-12-28T02:00:00.000Z",
+   "articles90": 19,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-28T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[일문일답] 개보위 \"피클·메타에도 안내서 적용⋯필요시 실태점검\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-28T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001087415?sid=105"
+    },
+    {
+     "title": "개인정보위, '에이전틱 AI' 맞춤형 개인정보 처리 기준 마련",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T03:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002452800?sid=102"
+    },
     {
      "title": "에이전틱 AI 개인정보 안내서 발간…챗GPT·클로드·구글 AI 비서, 어디까...",
      "press": "topstarnews.net",
      "publishedAt": "2026-12-28T03:16:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311777"
-    },
-    {
-     "title": "개인정보위가 '에이전틱 AI 개인정보 안내서' 발간…\"예약·결제 맡아도...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-28T03:02:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855704"
-    },
-    {
-     "title": "이용자 예상 가능 범위까지만… ‘AI 비서’ 개인정보 이용 제한",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-28T02:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002842952?sid=101"
     }
    ]
   },
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 13,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T01:52:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-28T02:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-12-28T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "특검, '활동비 부당지급 의혹' 노태악 2차 소환",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-28T03:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001544800?sid=102"
+    },
     {
      "title": "선관위 특검, 노태악 재소환…'활동비 6.8억 부당 지급' 의혹",
      "press": "sisajournal.com",
@@ -161,12 +167,6 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-28T03:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002842983?sid=102"
-    },
-    {
-     "title": "‘활동비 부당 지급’ 노태악 전 위원장 2차 조사",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-28T03:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321245?sid=102"
     }
    ]
   },
@@ -206,16 +206,10 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 558,
-  "matched": 244,
-  "avgLeadMin": 1461,
+  "flagged": 555,
+  "matched": 241,
+  "avgLeadMin": 1435,
   "recent": [
-   {
-    "keyword": "대학생 탄핵 규탄",
-    "hitKeyword": "조희대 탄핵 규탄 총회",
-    "hitAt": "2026-12-28T12:00:00+09:00",
-    "leadMin": 10052
-   },
    {
     "keyword": "조희대 답변서 제출",
     "hitKeyword": "조희대 탄핵 규탄 총회",
@@ -269,6 +263,12 @@
     "hitKeyword": "조희대 탄핵 규탄 총회",
     "hitAt": "2026-12-28T12:00:00+09:00",
     "leadMin": 8873
+   },
+   {
+    "keyword": "연세대 탄핵 규탄 가결",
+    "hitKeyword": "조희대 탄핵 규탄 총회",
+    "hitAt": "2026-12-28T12:00:00+09:00",
+    "leadMin": 8853
    }
   ]
  }
