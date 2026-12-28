@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T07:23:15.662Z",
+ "builtAt": "2026-12-28T07:33:18.999Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "삼성 갤럭시",
-   "sources": [
-    "google"
-   ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 17,
-   "firstArticleAt": "2026-12-28T05:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[출시 그후] 갤럭시 Z폴드8 구매자들의 반전 평가...\"펼쳐 쓰려고 샀는데...",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-28T07:22:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612281335451299de3f0aa1be_7"
-    },
-    {
-     "title": "스마트폰 더하고 소상공인 혜택 넓히고...삼성전자, 새해 맞아 '삼세페...",
-     "press": "updownnews.co.kr",
-     "publishedAt": "2026-12-28T07:10:00.000Z",
-     "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=320197"
-    },
-    {
-     "title": "‘폴더블 전쟁’ 호기롭게 참전했지만…끝내 갤럭시 못 넘은 아이폰 [20...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T07:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783624?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "청년행진 발언 장동혁",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 36,
-   "recent20": 5,
-   "press": 16,
+   "articles90": 38,
+   "recent20": 6,
+   "press": 17,
    "firstArticleAt": "2026-12-28T06:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "장동혁 도보행진 마무리… 한동훈 \"히틀러·스탈린\"에 헌재 재판관회의",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-28T07:28:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088855"
+    },
+    {
+     "title": "대국민 보고대회 발언하는 장동혁 대표",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-28T07:24:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794552"
+    },
+    {
      "title": "[오마이포토] 도보행진 마침표 찍은 장동혁 대표",
      "press": "ohmynews.com",
      "publishedAt": "2026-12-28T07:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/047/0002540923?sid=100"
-    },
-    {
-     "title": "규탄 발언하는 장동혁 대표",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-28T07:20:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794547"
-    },
-    {
-     "title": "「M포토」 ‘사법독립수호 대국민 보고대회’서 발언하는 장동혁",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-28T07:18:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74874"
     }
    ]
   },
@@ -79,10 +48,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-28T05:55:00.000Z",
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-28T06:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,54 +76,22 @@
    ]
   },
   {
-   "keyword": "검찰총장 후보추천위 회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 37,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T06:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李정부 첫 검찰총장 후보 심사 착수…문무일 “오직 후보자의 자질·역...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-28T07:18:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2665973"
-    },
-    {
-     "title": "첫 검찰총장 후보군 압축…후보추천위 회의 시작",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-28T07:06:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548526"
-    },
-    {
-     "title": "이재명 정부 첫 검찰총장 후보군 압축…추천위, 회의 시작",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-28T07:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413654?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "공정위 쿠팡 현장조사",
    "sources": [
     "signal.bz"
    ],
    "articles90": 14,
-   "recent20": 4,
+   "recent20": 3,
    "press": 14,
-   "firstArticleAt": "2026-12-28T05:59:00.000Z",
+   "firstArticleAt": "2026-12-28T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공정위, 쿠팡 동일인 지정 관련 현장조사 착수",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-28T07:20:00.000Z",
-     "link": "https://www.viva100.com/article/20261228500895"
+     "title": "공정위, 쿠팡 본사 현장조사…법인 동일인 지정 여부 주목",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-28T07:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003501503?sid=101"
     },
     {
      "title": "공정위, 쿠팡 서울 본사 현장조사…내년 총수 지정 관련",
@@ -163,171 +100,43 @@
      "link": "https://www.jasm.co.kr/news/view/329330/?sc=Naver"
     },
     {
-     "title": "공정위, 쿠팡 현장조사…총수 지정 예외요건 따진다",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-28T07:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224560?sid=101"
+     "title": "공정위, 쿠팡 동일인 지정 관련 현장조사 착수",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-28T07:20:00.000Z",
+     "link": "https://www.viva100.com/article/20261228500895"
     }
    ]
   },
   {
-   "keyword": "지방 이전 반대 투쟁",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-28T05:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정부 “보복성 한은 이전 사실 아냐”…노조 “이전 타당성부터 검증하...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-28T07:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575646?sid=101"
-    },
-    {
-     "title": "한은, 지방이전 TF 가동...예보 등 6개 노조 \"철회까지 투쟁\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T06:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002452931?sid=101"
-    },
-    {
-     "title": "200만 회원 자산 걸린 공제회 지방이전…與서도 신중론",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-28T06:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005370430?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "한태준 부상, 황승빈 대체 출전",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-28T05:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "황승빈, ‘손가락 골절’ 한태준 대신 올스타전 출전",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-28T07:06:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/021/0002843020"
-    },
-    {
-     "title": "'손가락 골절' 우리카드 한태준, 결국 올스타전 출전 불발…현대캐피탈...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-28T06:51:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/109/0005658909"
-    },
-    {
-     "title": "V리그 올스타전 명단 교체! '손가락 골절' 한태준, 불참…현대캐피탈 황...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-28T06:45:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/108/0003498447"
-    }
-   ]
-  },
-  {
-   "keyword": "기술",
+   "keyword": "전쟁",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 7,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T07:16:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T06:28:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "웅진, AWS AI 기술 전문성 인정…기업 AX 사업 확대",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-28T07:22:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309130"
-    },
-    {
-     "title": "GC녹십자, 사이버 공격에 내부 문서 유출…핵심 기술정보 유출 정황은 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-28T07:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/117/0004136590?sid=102"
-    },
-    {
-     "title": "[NQ기자의 쓴소리] 3900억 들인 국산 반도체 기술, '퇴직 당일 폰 촬영·...",
-     "press": "newsquest.co.kr",
+     "title": "트럼프 또 전쟁...\"쿠바 군시설 정밀타격\"",
+     "press": "4th.kr",
      "publishedAt": "2026-12-28T07:20:00.000Z",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307840"
-    }
-   ]
-  },
-  {
-   "keyword": "공유, 소아암 어린이 1억 기부",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T05:56:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공유, 소아암 어린이 위해 1억 기부…팬들과 10년째 '선행 릴레이' [공식...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-28T07:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000502435"
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125039"
     },
     {
-     "title": "배우 공유 백혈병어린이재단에 1억원 기부",
-     "press": "donga.com",
-     "publishedAt": "2026-12-28T06:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003772891?sid=102"
+     "title": "보험사 준비금 39조원 줄인다···'수수료 전쟁'엔 제동",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-28T07:14:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026122813483978003"
     },
     {
-     "title": "배우 공유, 소아암 치료비 1억원 기부",
-     "press": "kdpress.co.kr",
-     "publishedAt": "2026-12-28T06:46:00.000Z",
-     "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210528"
-    }
-   ]
-  },
-  {
-   "keyword": "CPTPP 통상협정 추진체계 개편",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T06:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "CPTPP 우려에 통영 찾은 김정관 \"통상협정 과정서 어민과 충분히 대화\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-28T07:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974048?sid=101"
-    },
-    {
-     "title": "김정관, CPTPP 어민 우려에 \"통상협정 추진 체계 전면 개편 검토\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-28T06:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224530?sid=103"
-    },
-    {
-     "title": "日 방어 밀려올라…김정관 “통상협정 추진 체계 개편 검토”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T06:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697181?sid=102"
+     "title": "‘폴더블 전쟁’ 호기롭게 참전했지만…끝내 갤럭시 못 넘은 아이폰 [20...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T07:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783624?sid=101"
     }
    ]
   },
@@ -337,12 +146,18 @@
     "nate"
    ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-28T05:54:00.000Z",
+   "firstArticleAt": "2026-12-28T06:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김희정 교육위원장, 국가교육발전계획 시안 비판…\"대입 개편 빠진 반쪽...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-28T07:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794549"
+    },
     {
      "title": "수능 개편 빠진 ‘10년 교육계획’…국교위 ‘중장기 국가교육발전계획...",
      "press": "kookje.co.kr",
@@ -354,86 +169,22 @@
      "press": "news.unn.net",
      "publishedAt": "2026-12-28T06:32:00.000Z",
      "link": "https://news.unn.net/news/articleView.html?idxno=603358"
-    },
-    {
-     "title": "국가교육발전계획 시안 발표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T06:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368229?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조국혁신당",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T06:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 조국혁신당 잇따라 논평 \"曺, 떳떳하면 변론기일 직접 출석하라...",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-28T07:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000034104?sid=100"
-    },
-    {
-     "title": "조국혁신당 경남도당 \"BNK금융지주 경남·부산은행 합병 반대\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016523846?sid=101"
-    },
-    {
-     "title": "조국혁신당, 연말연시 호남민심대장정…전남광주 민생행보 박차",
-     "press": "namdonews.com",
-     "publishedAt": "2026-12-28T06:56:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=933318"
-    }
-   ]
-  },
-  {
-   "keyword": "공공기관 이전 반발 확대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T06:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "상호금융 이어 예보도 세종 이전 반발…'금융위기 대응 약화' 우려",
-     "press": "bloter.net",
-     "publishedAt": "2026-12-28T06:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/293/0000095480?sid=101"
-    },
-    {
-     "title": "“균형발전 어디 갔나”…공공기관 이전 ‘경남 홀대’에 단체 집단 반...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T06:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712818?sid=102"
-    },
-    {
-     "title": "수협 노조도 총파업 카드···지방이전 반발, 연대투쟁으로 번지나",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-28T06:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000115015?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 511,
-  "matched": 211,
-  "avgLeadMin": 1699,
+  "flagged": 504,
+  "matched": 209,
+  "avgLeadMin": 1711,
   "recent": [
+   {
+    "keyword": "공무원 시험 부정행위 방지",
+    "hitKeyword": "경주시 공무원 구금",
+    "hitAt": "2026-12-28T16:30:00+09:00",
+    "leadMin": 87
+   },
    {
     "keyword": "서울행정법원 탄핵 반대",
     "hitKeyword": "고려대 교수 탄핵 반대 지지",
@@ -487,12 +238,6 @@
     "hitKeyword": "조석래 사망 의혹",
     "hitAt": "2026-12-28T15:00:00+09:00",
     "leadMin": 27
-   },
-   {
-    "keyword": "강남 이태원 마약사범 검거",
-    "hitKeyword": "강남 이태원 마약 검거",
-    "hitAt": "2026-12-28T14:00:00+09:00",
-    "leadMin": 78
    }
   ]
  }
