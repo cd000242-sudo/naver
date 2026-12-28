@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T15:46:29.469Z",
+ "builtAt": "2026-12-28T15:56:33.935Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,63 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
+  {
+   "keyword": "삼성",
+   "sources": [
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-28T14:30:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴욕증시 개장] 미국 쿠바 공습·반도체 규제에 하락 출발…삼성전자 ...",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-28T15:40:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99155"
+    },
+    {
+     "title": "'미네소타 복귀 요청 뿌리치고 택한 은사와의 동행' 수원 삼성, ‘중원...",
+     "press": "news.monsterzym.com",
+     "publishedAt": "2026-12-28T15:31:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/409/0000023159"
+    },
+    {
+     "title": "‘TV가 AI비서 역할까지’… 삼성, 패러다임 바꾼다",
+     "press": "donga.com",
+     "publishedAt": "2026-12-28T15:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773006?sid=101"
+    }
+   ]
+  },
   {
    "keyword": "헌재 조희대 탄핵심판 진행",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 1,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-28T14:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "헌재 “탄핵심판, 재판관 회피 없이 진행”… 曺 요구 거부",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-28T15:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018039?sid=102"
+    },
+    {
      "title": "조희대 탄핵심판 첫 준비기일...주요 쟁점·증인채택 등 논의",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-28T15:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002453156?sid=102"
-    },
-    {
-     "title": "오늘 첫 준비기일‥재판부 회피 없이 진행",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-28T15:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001544947?sid=102"
     },
     {
      "title": "조희대측, 김상환·오영준 회피 요구…헌재 “그대로 간다”",
@@ -75,12 +107,76 @@
    ]
   },
   {
+   "keyword": "소비",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T14:42:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "중고 쇼핑이 일상으로… 글로벌 소비자 47% “매달 구매”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-28T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001893949?sid=101"
+    },
+    {
+     "title": "소비심리 7개월만에 반등…내수 한파 여전",
+     "press": "kado.net",
+     "publishedAt": "2026-12-28T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219516?sid=101"
+    },
+    {
+     "title": "강원 소비심리 7개월 만에 반등⋯살림살이는 여전히 팍팍",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-28T15:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001241089?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "경북대 학생총회 거수표결",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T14:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "끓어넘치는 대학가 분노...경북대, 정족수 3배 달해 인터넷접속 먹통",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-28T15:48:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135472"
+    },
+    {
+     "title": "‘대법원장 탄핵 규탄’ 경북대 학생총회 5746명 운집…전국 최대 규모",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712940?sid=102"
+    },
+    {
+     "title": "경북대 학생총회, 정족수 약 3배...5746명 거수 표결",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T14:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009368955?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "금감원 4대 금융지주 은행장 점검",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-28T15:02:00.000Z",
    "exclusive": false,
@@ -137,77 +233,13 @@
      "link": "http://www.breaknews.com/1264765"
     }
    ]
-  },
-  {
-   "keyword": "소비",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T14:42:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "소비심리 7개월만에 반등…내수 한파 여전",
-     "press": "kado.net",
-     "publishedAt": "2026-12-28T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219516?sid=101"
-    },
-    {
-     "title": "강원 소비심리 7개월 만에 반등⋯살림살이는 여전히 팍팍",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-28T15:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001241089?sid=101"
-    },
-    {
-     "title": "고물가에 높아진 소비자 눈높이…고객만족도 1.2점 하락",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T14:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697339?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "경북대 학생총회 거수표결",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-28T14:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘대법원장 탄핵 규탄’ 경북대 학생총회 5746명 운집…전국 최대 규모",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712940?sid=102"
-    },
-    {
-     "title": "경북대 학생총회, 정족수 약 3배...5746명 거수 표결",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T14:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368957?sid=102"
-    },
-    {
-     "title": "'정족수 약 3배' 경북대 학생총회, 거수 표결",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T14:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368959?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 506,
-  "matched": 230,
-  "avgLeadMin": 1903,
+  "flagged": 505,
+  "matched": 228,
+  "avgLeadMin": 1834,
   "recent": [
    {
     "keyword": "트럼프 쿠바 추가 공격 없다",
