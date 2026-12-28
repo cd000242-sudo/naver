@@ -29,6 +29,7 @@ import { FULL_AUTO_THUMBNAIL_SLOT_KEY, describeFullAutoImageStage, fullAutoItems
 import { buildFullAutoDirectorRequest, buildFullAutoImageCallOptions } from '../../image/fullAuto/fullAutoImageRequest.js';
 import { gsPrefetchBodyIndexes, gsPrefetchLabel, gsPrefetchMatchImages, gsPrefetchTimeoutMs } from '../../image/fullAuto/gensparkBodyPrefetch.js';
 import { COLLECT_JOB_TIMEOUT_MS, collectJobApplies, collectJobRun } from '../../image/fullAuto/collectPhotosJob.js';
+import { issueCollectGalleryReset, issueCollectGalleryShow } from './issueCollectGallery.js';
 import { describeFullAutoImagePolicy } from '../../image/fullAuto/fullAutoImagePolicy.js';
 import { GstopHaltedError, gstopSlotKey } from '../../generationStop/stageGate.js';
 import { generationStopEndRun, generationStopRunStage } from './generationStopGate.js';
@@ -788,6 +789,9 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
         return safeBatch.images;
     }
     if (collectsWholeArticle) {
+        // The pictures show up in the progress window while they are found, as with the image tab's "AI 자동 수집".
+        issueCollectGalleryReset();
+        const stopPreviews = window.api.onIssueCollectProgress?.((info) => { if (info?.preview) issueCollectGalleryShow(info.preview); });
         const collected = await collectJobRun({
             items: itemsForGeneration,
             ledger: options.imageLedger,
@@ -810,7 +814,7 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
                 longRunImageGeneration: true,
                 imageGenerationTimeoutMs: COLLECT_JOB_TIMEOUT_MS,
             }),
-        });
+        }).finally(() => stopPreviews?.());
         // With slots, the empty cover holds the post for review; a caller without them has to hear it.
         if (collected.length === 0 && !continueOnImageFailure && !(stopCheck && stopCheck()))
             throw new Error('이 글에 맞는 사진을 한 장도 찾지 못했습니다. 다른 이미지 엔진을 고르거나 사진을 직접 넣어 주세요.');

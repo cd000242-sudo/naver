@@ -1041,6 +1041,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/renderer/modules/todayHomeBoard.ts',
   'src/renderer/modules/todayHomeData.ts',
   'src/renderer/modules/todayHomeImages.ts',
+  'src/renderer/modules/todayHomePictures.ts',
   'src/renderer/modules/todayHomeRun.ts',
   'src/renderer/modules/todayHomeSheet.ts',
   'src/renderer/modules/todayHomeSheetView.ts',

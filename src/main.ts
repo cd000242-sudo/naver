@@ -4957,10 +4957,11 @@ import { createNoticeFlag, createTrayResidency, parseQuitChoice } from './main/d
 import { completeDailyImages } from './main/services/dailyImageRefill.js';
 import { collectDailyImages, createDailyCollectDeps, dailyCollectHeadingBodies } from './main/services/dailyImageCollect.js';
 import { withPhotoHint } from './content/photoNotes.js';
-import { setCollectPhotosLogSink } from './main/services/collectPhotosEngine.js';
+import { setCollectPhotosLogSink, setCollectPhotosPreviewSink } from './main/services/collectPhotosEngine.js';
 import { dailyRealPhotoLine, generateImagesRealPhotoFirst, rememberPostRealPhotoField, resolveDailyRealPhotoMode } from './main/services/realPhotoFirstMain.js';
 import type { RealPhotoField } from './image/realPhotoFirst/realPhotoField.js';
 setCollectPhotosLogSink(sendLog); // 관련 사진 찾기 진행 문구를 렌더러 진행 로그로 보낸다
+setCollectPhotosPreviewSink(info => mainWindow?.webContents.send('issue:collectProgress', info)); // 찾은 사진을 「AI 자동 수집」과 같은 자리에 보여 준다
 import { setCodexImageLogSink } from './image/codex/codexImageGenerator.js';
 setCodexImageLogSink(sendLog); // Codex 구독 이미지 진행 문구("N번 이미지를 받지 못함" 포함)도 같은 진행 로그로 보낸다
 import { setGeminiCliImageLogSink } from './image/geminiCli/geminiCliImageGenerator.js';

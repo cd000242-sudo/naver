@@ -2,6 +2,7 @@ import type { IssueCandidateImage, IssueCollectPayload, IssueHarnessScope } from
 import { hammingDistance } from '../../crawler/issueHarness/candidateFetcher.js';
 import { fullAutoHeadingTitle } from '../../image/fullAuto/fullAutoImageRequest.js';
 import type { DailyRefillItem } from './dailyImageRefill.js';
+import type { IssueCollectLive } from './issueCollectLive.js';
 import type { PhotoCheckMode } from '../../crawler/issueHarness/photoCheckMode.js';
 import { withPhotoHint } from '../../content/photoNotes.js';
 
@@ -35,12 +36,16 @@ export interface DailyCollectInput {
   headingBodies?: Readonly<Record<string, string>>;
   /** What the collector calls the cover slot; the title when omitted. */
   coverHeading?: string;
+  /** [2026-12-28] Every photo the collector placed under a heading (up to three), as the "AI 자동 수집" button does; without it one per slot. */
+  placeAll?: boolean;
 }
 
 /** Near-identical photos (resized or re-encoded copies) differ by only a few dHash bits. */
 const SAME_PHOTO_BITS = 8;
 /** Bounded downloads per slot so one bad heading cannot eat the preparation hour. */
 const TRIES_PER_SLOT = 10;
+/** The collector's own ceiling (issueHarness/harness.ts perHeadingTarget). */
+const PHOTOS_PER_HEADING = 3;
 
 function reviewedOrder(list: readonly IssueCandidateImage[]): IssueCandidateImage[] {
   return list.filter((candidate, index) => candidate.url && list.findIndex(item => item.url === candidate.url) === index);
@@ -74,6 +79,8 @@ export function createDailyCollectDeps(context: {
   paidClaudePhotoRetry?: boolean;
   /** [2026-12-28] The request holds every slot of one article: run the same job as the "AI 자동 수집" button (issueCollectHandlers). */
   wholeArticle?: boolean;
+  /** The pictures found so far, for the progress window. Display only. */
+  live?: Pick<IssueCollectLive, 'onScene' | 'onPhotosPlaced' | 'onReference'>;
 }): DailyCollectDeps {
   return {
     log: context.log, signal: context.signal,
@@ -100,9 +107,10 @@ export function createDailyCollectDeps(context: {
       const { runPlanStage } = await import('../../crawler/issueHarness/planStage.js');
       const { createPhashRegistry } = await import('../../crawler/issueHarness/funnel.js');
       // [2026-12-25] Either way a post gets its public pages first and no heading is left empty while something was seen.
-      return collectComplete(payload, { ...options, ...(single ? {} : { pursueSectionPhotos: !whole || Boolean(visionRoute) }),
+      const { live } = context;
+      return collectComplete(payload, { ...options, ...(live ? { onPhotosPlaced: live.onPhotosPlaced, sceneCaptureView: { visible: false, onScene: live.onScene } } : {}), ...(single ? {} : { pursueSectionPhotos: !whole || Boolean(visionRoute) }),
         ...(whole ? { sceneResearch: visionRoute ? (await import('../../crawler/issueHarness/sceneResearch.js')).publicSceneResearch(ownBlogId) : undefined } : {}) }, {
-        plan: whole ? (await import('./issueCoverStage.js')).createCoverBriefPlan(runPlanStage, { ownBlogId }) : runPlanStage, newRegistry: createPhashRegistry,
+        plan: whole ? (await import('./issueCoverStage.js')).createCoverBriefPlan(runPlanStage, { ownBlogId, ...(live ? { onReference: live.onReference } : {}) }) : runPlanStage, newRegistry: createPhashRegistry,
         search: (open, limits, plan) => single ? collectIssueImages(open, { ...limits, plan })
           : collectWithAutoWiden(open, limits, { collect: collectIssueImages, plan: async () => plan, newRegistry: createPhashRegistry }),
       });
@@ -141,10 +149,7 @@ export async function collectDailyImages(input: DailyCollectInput, deps: DailyCo
   const triedUrls = new Set<string>();
   const usedHashes: bigint[] = [];
   const filled: DailyCollectedImage[] = [];
-  for (const slot of input.slots) {
-    if (deps.signal?.aborted) throw new Error('PUBLISH_CANCELLED');
-    const filledBefore = filled.length;
-    const own = byHeading.get(slot.isThumbnail ? (wantsThumbnail ? cover : input.title) : slot.heading) || [];
+  const fill = async (slot: DailyRefillItem, own: readonly IssueCandidateImage[]): Promise<boolean> => {
     let tries = 0;
     for (const candidate of own) {
       if (tries >= TRIES_PER_SLOT) break;
@@ -160,10 +165,26 @@ export async function collectDailyImages(input: DailyCollectInput, deps: DailyCo
       const siteName = candidate.credit ? undefined : await Promise.resolve(deps.describeSource?.(candidate)).catch(() => undefined);
       filled.push({ filePath, heading: slot.heading, isThumbnail: slot.isThumbnail, provider: 'collected',
         sourceUrl: source, caption: candidate.credit || `출처: ${siteName || hostOf(source) || candidate.sourceName}` });
-      break;
+      return true;
     }
-    if (filled.length === filledBefore) deps.log?.(`   ⚠️ "${slot.heading}" — 해당 ${slot.isThumbnail ? '제목' : '소제목'}의 검수 사진이 부족해 빈 슬롯 유지`);
+    return false;
+  };
+  const missed = new Set<DailyRefillItem>();
+  for (const slot of input.slots) {
+    if (deps.signal?.aborted) throw new Error('PUBLISH_CANCELLED');
+    const own = byHeading.get(slot.isThumbnail ? (wantsThumbnail ? cover : input.title) : slot.heading) || [];
+    if (await fill(slot, own)) continue;
+    missed.add(slot);
+    deps.log?.(`   ⚠️ "${slot.heading}" — 해당 ${slot.isThumbnail ? '제목' : '소제목'}의 검수 사진이 부족해 빈 슬롯 유지`);
   }
-  deps.log?.(`   📷 실제 사진 수집: ${filled.length}/${input.slots.length}자리 채움`);
+  // Second photos come last, so they can never take the only photo of another slot.
+  for (const slot of input.placeAll ? input.slots.filter(item => !item.isThumbnail && !missed.has(item)) : []) {
+    const placed = (result.images?.[slot.heading] || []).slice(0, PHOTOS_PER_HEADING);
+    for (const url of placed.slice(1)) {
+      if (deps.signal?.aborted) throw new Error('PUBLISH_CANCELLED');
+      await fill(slot, (byHeading.get(slot.heading) || []).filter(candidate => candidate.url === url));
+    }
+  }
+  deps.log?.(`   📷 실제 사진 수집: ${input.slots.length - missed.size}/${input.slots.length}자리 채움`);
   return filled;
 }

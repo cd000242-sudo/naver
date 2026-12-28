@@ -973,6 +973,9 @@ contextBridge.exposeInMainWorld('api', {
   // [2026-12-28] 첫 화면 「오늘의 홈판」 글감. force=true 면 10분 캐시를 건너뛴다.
   getHomefeedToday: (force?: boolean): Promise<{ success: boolean; board?: any; saved?: boolean; message?: string }> =>
     ipcRenderer.invoke('homefeed:today', force === true),
+  // 글감 하나의 뉴스 사진(미리보기). 맞는 사진이 없으면 null.
+  getHomefeedPicture: (id: string): Promise<{ image: string; source: string } | null> =>
+    ipcRenderer.invoke('homefeed:picture', id),
   // ✅ [100점 개선] AI 이미지 검색어 최적화 API
   optimizeImageSearchQuery: (title: string, heading: string): Promise<{
     success: boolean;

@@ -49,7 +49,7 @@ function todayHomeImageHtml(state: TodayHomeSheetState): string {
     `<option value="${todayHomeEscape(item.value)}"${item.value === state.engine ? ' selected' : ''}>${todayHomeEscape(item.label)}</option>`
   )).join('');
   return '<div class="today-home-two">'
-    + todayHomeChoice('today-home-image', 'collect', state.collect, '사진 수집하기', '기사와 방송에서 맞는 장면을 찾아 넣습니다')
+    + todayHomeChoice('today-home-image', 'collect', state.collect, '사진 수집하기', '이미지 탭의 「AI 자동 수집」과 똑같이 기사와 방송 장면을 찾아 넣습니다')
     + todayHomeChoice('today-home-image', 'ai', !state.collect, 'AI로 그리기', '고른 그림 엔진이 새로 그립니다')
     + `</div><div class="today-home-inline" id="today-home-engine-row"${state.collect ? ' hidden' : ''}><select id="today-home-engine" aria-label="그림 엔진">${engines}</select></div>`;
 }

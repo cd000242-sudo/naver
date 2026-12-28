@@ -8,6 +8,9 @@ import { gsPrefetchMatchImages } from './gensparkBodyPrefetch.js';
 
 /** Plan and cover look (~1 min) + photo search (at most 5.75 min) + last fill and downloads, with room for a slow PC. */
 export const COLLECT_JOB_TIMEOUT_MS = 12 * 60 * 1000;
+/** A heading can have more than one photo (as in the image tab): the rest travel with the first one. */
+const COLLECT_JOB_MORE = 'morePhotos';
+const COLLECT_JOB_PER_HEADING = 3;
 const COLLECT_JOB_NO_PHOTO = '맞는 사진을 찾지 못했습니다';
 
 export interface CollectJobItem {
@@ -56,6 +59,14 @@ function collectJobUntilStopped<R>(work: Promise<R>, stopCheck: () => boolean): 
   });
 }
 
+const collectJobPhotoKey = (image: any): string => String(image?.filePath || image?.url || image?.previewDataUrl || '');
+
+/** Every photo of one slot, the first one leading. */
+function collectJobAll(image: any): any[] {
+  const { [COLLECT_JOB_MORE]: more, ...first } = image;
+  return [first, ...(Array.isArray(more) ? more.map((photo: any) => ({ ...photo, heading: first.heading, isThumbnail: false, originalIndex: first.originalIndex })) : [])];
+}
+
 function collectJobCover(images: readonly any[]): any {
   return images.find((image) => image?.isThumbnail === true && Boolean(image.filePath || image.previewDataUrl || image.url));
 }
@@ -75,13 +86,25 @@ export async function collectJobRun<T extends CollectJobItem>(input: CollectJobI
     if (result?.success === false) throw new Error(result.message || '관련 사진 찾기에 실패했습니다.');
     const images = Array.isArray(result?.images) ? result.images as any[] : [];
     const body = open.filter((index) => items[index].isThumbnail !== true);
-    gsPrefetchMatchImages(items, body, images.filter((image) => image?.isThumbnail !== true)).forEach((image, index) => found.set(index, image));
+    let left = images.filter((image) => image?.isThumbnail !== true);
+    for (let round = 0; round < COLLECT_JOB_PER_HEADING && left.length > 0; round += 1) {
+      gsPrefetchMatchImages(items, round === 0 ? body : body.filter((index) => found.has(index)), left).forEach((image, index) => {
+        left = left.filter((photo) => collectJobPhotoKey(photo) !== collectJobPhotoKey(image));
+        const have = found.get(index);
+        found.set(index, have ? { ...have, [COLLECT_JOB_MORE]: [...collectJobAll(have).slice(1), image] } : image);
+      });
+    }
     const cover = open.find((index) => items[index].isThumbnail === true);
     if (cover !== undefined) {
       // The cover decides whether the post is opened: without its own photo it takes the first one of the body.
       const first = body.find((index) => found.has(index));
-      const image = collectJobCover(images) ?? (first === undefined ? undefined : found.get(first));
-      if (image && !collectJobCover(images) && first !== undefined) found.delete(first);
+      const own = collectJobCover(images);
+      const [lent, ...rest] = !own && first !== undefined ? collectJobAll(found.get(first)) : [];
+      const image = own ?? lent;
+      if (lent && first !== undefined) {
+        if (rest.length > 0) found.set(first, { ...rest[0], [COLLECT_JOB_MORE]: rest.slice(1) });
+        else found.delete(first);
+      }
       if (image) found.set(cover, { ...image, heading: items[cover].heading, isThumbnail: true, originalIndex: items[cover].originalIndex });
     }
   }
@@ -90,12 +113,12 @@ export async function collectJobRun<T extends CollectJobItem>(input: CollectJobI
     const image = found.get(index);
     if (image) {
       ledger?.set(ledgerKey(item), image);
-      input.onSlot?.(index, { state: 'SUCCESS', image });
+      input.onSlot?.(index, { state: 'SUCCESS', image: collectJobAll(image)[0] });
       return;
     }
     missing.push(item.isThumbnail === true ? '썸네일' : String(item.heading || ''));
     input.onSlot?.(index, { state: item.isThumbnail === true ? 'FAILED' : 'NO_PHOTO', reason: COLLECT_JOB_NO_PHOTO });
   });
   input.onProgress?.(`📷 사진 ${found.size}/${items.length}칸을 채웠습니다${missing.length > 0 ? ` — 맞는 사진이 없어 비워 둔 칸: ${missing.join(', ')}` : ''}`);
-  return [...found.entries()].sort((a, b) => a[0] - b[0]).map(([, image]) => image);
+  return [...found.entries()].sort((a, b) => a[0] - b[0]).flatMap(([, image]) => collectJobAll(image));
 }

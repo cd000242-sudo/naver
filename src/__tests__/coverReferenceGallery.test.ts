@@ -70,7 +70,7 @@ describe('배선', () => {
   const read = (rel: string): string => readFileSync(join(process.cwd(), 'src', rel), 'utf8');
   const NEW_FILES = ['crawler/issueHarness/coverReference.ts', 'crawler/issueHarness/coverBrief.ts', 'main/services/issueCoverStage.ts'];
 
-  it('runs the cover step from the image tab handler, and without a gallery for a whole article in unattended runs', () => {
+  it('runs the cover step from the image tab handler, and in unattended runs shows references only where a progress window listens', () => {
     const handler = read('main/ipc/issueCollectHandlers.ts');
     expect(handler).toContain("from '../services/issueCoverStage.js'");
     expect(handler).toMatch(/plan:\s*createCoverBriefPlan\(runPlanStage,\s*\{\s*onReference:\s*live\.onReference,\s*ownBlogId\s*\}\)/);
@@ -79,8 +79,9 @@ describe('배선', () => {
     expect(handler).not.toMatch(/plan:\s*runPlanStage\b/);
     const daily = read('main/services/dailyImageCollect.ts');
     // [2026-12-28 owner "this has to work by itself"] Full auto collects like the button; a one-slot request keeps the quick search.
-    expect(daily).toMatch(/plan: whole \? \(await import\('\.\/issueCoverStage\.js'\)\)\.createCoverBriefPlan\(runPlanStage, \{ ownBlogId \}\) : runPlanStage/);
-    expect(daily).not.toMatch(/onReference/);
+    expect(daily).toMatch(/plan: whole \? \(await import\('\.\/issueCoverStage\.js'\)\)\.createCoverBriefPlan\(runPlanStage, \{ ownBlogId, \.\.\.\(live \? \{ onReference: live\.onReference \} : \{\}\) \}\) : runPlanStage/);
+    // [2026-12-28 owner "it is the same thing as the button"] The gallery exists only for a whole article with a listening window.
+    expect(read('main/services/collectPhotosEngine.ts')).toMatch(/const live = wholeArticle && runtime\.preview \? createIssueCollectLive\(/);
   });
 
   it('keeps the collector core unaware of reference covers', () => {

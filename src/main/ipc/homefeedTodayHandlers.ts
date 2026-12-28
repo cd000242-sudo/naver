@@ -9,6 +9,7 @@ import axios from 'axios';
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import { HOMEFEED_TODAY_URL, parseHomefeedToday, type HomefeedToday } from '../../analytics/homefeedToday.js';
+import { createHomefeedPictureFinder, createPictureStore, type HomefeedPicture } from '../services/homefeedPictureFinder.js';
 
 export interface HomefeedTodayResult {
   readonly success: boolean;
@@ -52,6 +53,29 @@ export function createHomefeedTodayReader(source: HomefeedTodaySource): (force?:
   };
 }
 
+const BROWSER_HEADERS = {
+  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'Accept-Language': 'ko-KR,ko;q=0.9',
+};
+const PICTURE_WIDTH = 640;
+/** Smaller than this is an icon or a logo. */
+const PICTURE_MIN = 240;
+
+async function shrinkPicture(buffer: Buffer): Promise<string | undefined> {
+  const { default: sharp } = await import('sharp');
+  const { width = 0, height = 0 } = await sharp(buffer).metadata();
+  if (width < PICTURE_MIN || height < PICTURE_MIN / 2) return undefined;
+  const jpeg = await sharp(buffer).rotate().resize({ width: PICTURE_WIDTH, withoutEnlargement: true }).flatten({ background: '#ffffff' }).jpeg({ quality: 74 }).toBuffer();
+  return `data:image/jpeg;base64,${jpeg.toString('base64')}`;
+}
+
+const findPicture = createHomefeedPictureFinder({
+  fetchText: async (url) => String((await axios.get(url, { timeout: 10_000, responseType: 'text', headers: BROWSER_HEADERS, maxContentLength: 4_000_000 })).data),
+  articlePhoto: async (page) => (await (await import('../../crawler/issueHarness/sources/newsOgImageSource.js')).fetchArticleOgImage(page))?.image,
+  fetchImage: async (url) => Buffer.from((await axios.get(url, { timeout: 10_000, responseType: 'arraybuffer', headers: BROWSER_HEADERS, maxContentLength: 12_000_000 })).data),
+  shrink: shrinkPicture,
+  ...createPictureStore(() => path.join(app.getPath('userData'), 'homefeed-pictures')),
+});
+
 export function registerHomefeedTodayHandlers(): void {
   const file = (): string => path.join(app.getPath('userData'), 'homefeed-today.json');
   const read = createHomefeedTodayReader({
@@ -62,5 +86,15 @@ export function registerHomefeedTodayHandlers(): void {
     readSaved: async () => JSON.parse(await fs.readFile(file(), 'utf8')),
     writeSaved: async (value) => { await fs.writeFile(file(), JSON.stringify(value), 'utf8'); },
   });
-  ipcMain.handle('homefeed:today', (_event, force?: unknown): Promise<HomefeedTodayResult> => read(force === true));
+  // The screen names a topic by id only: the words that are searched come from the file this process read itself.
+  let shown: HomefeedToday | undefined;
+  ipcMain.handle('homefeed:today', async (_event, force?: unknown): Promise<HomefeedTodayResult> => {
+    const reply = await read(force === true);
+    shown = reply.board ?? shown;
+    return reply;
+  });
+  ipcMain.handle('homefeed:picture', async (_event, id?: unknown): Promise<HomefeedPicture | null> => {
+    const story = shown?.stories.find((item) => item.id === id);
+    return story ? findPicture(story) : null;
+  });
 }

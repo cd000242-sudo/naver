@@ -8,6 +8,7 @@ import {
 import { TODAY_HOME_PAGE_SIZE, todayHomeListHtml, todayHomeTabsHtml } from './todayHomeView.js';
 import { initTodayHomeRun } from './todayHomeRun.js';
 import { todayHomeOpenSheet } from './todayHomeSheet.js';
+import { todayHomeFillPictures } from './todayHomePictures.js';
 
 interface TodayHomeBoardState {
   readonly stories: readonly TodayHomeStory[];
@@ -21,6 +22,8 @@ let todayHomeState: TodayHomeBoardState = { stories: [], group: TODAY_HOME_ALL, 
 let todayHomeLoading = false;
 /** The app often stays open overnight: coming back to it after this long reads the topics again. */
 const TODAY_HOME_RELOAD_MS = 30 * 60 * 1000;
+/** The home-feed page of LEWORD, where these topics come from. */
+const TODAY_HOME_LEWORD_URL = 'https://www.leaderspro.kr/leword?tab=homefeed';
 
 const todayHomeEl = (id: string): HTMLElement | null => document.getElementById(id);
 
@@ -31,6 +34,7 @@ function todayHomePaint(next: Partial<TodayHomeBoardState> = {}): void {
   const { stories, group, shown } = todayHomeState;
   tabs.innerHTML = stories.length > 0 ? todayHomeTabsHtml(stories, group) : '';
   list.innerHTML = todayHomeListHtml(stories, group, shown, todayHomeUsed());
+  todayHomeFillPictures(list);
 }
 
 function todayHomeSay(text: string): void {
@@ -62,6 +66,11 @@ export async function todayHomeLoad(force = false): Promise<void> {
     todayHomeLoading = false;
     if (button) button.disabled = false;
   }
+}
+
+async function todayHomeOpenLeword(): Promise<void> {
+  const reply = await (window as any).api?.openExternalUrl?.(TODAY_HOME_LEWORD_URL)?.catch(() => null);
+  if (!reply?.success) todayHomeSay('LEWORD를 열지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.');
 }
 
 function todayHomeSetCalendar(open: boolean): void {
@@ -99,6 +108,7 @@ export function initTodayHomeBoard(): void {
   initTodayHomeRun();
   root.addEventListener('click', todayHomeClick);
   todayHomeEl('today-home-reload')?.addEventListener('click', () => { void todayHomeLoad(true); });
+  todayHomeEl('today-home-leword')?.addEventListener('click', () => { void todayHomeOpenLeword(); });
   todayHomeEl('today-home-calendar-btn')?.addEventListener('click', () => todayHomeSetCalendar(todayHomeEl('today-home-calendar')?.hidden === true));
   const stale = (): boolean => Date.now() - todayHomeState.loadedAt > TODAY_HOME_RELOAD_MS;
   window.addEventListener('focus', () => { if (stale()) void todayHomeLoad(); });

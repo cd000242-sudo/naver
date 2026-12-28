@@ -9,6 +9,7 @@ import { collectDailyImages, createDailyCollectDeps, type DailyCollectDeps, type
 import type { DailyRefillItem } from './dailyImageRefill.js';
 import { createSiteNameResolver } from './collectPhotosSiteName.js';
 import { withPhotoHint } from '../../content/photoNotes.js';
+import { createIssueCollectLive, type IssueCollectLive, type IssueCollectLiveInfo } from './issueCollectLive.js';
 import { trackCollectPhotos } from './collectPhotosAbort.js';
 import { untilAborted } from './untilAborted.js';
 
@@ -32,11 +33,17 @@ export const COLLECT_PHOTOS_SCOPE: IssueHarnessScope = { allowedSources: COLLECT
 
 export interface CollectPhotosRuntime {
   loadConsent(): Promise<unknown>;
-  buildDeps(context: { title: string; postId?: string; log: (message: string) => void; signal: AbortSignal; photoCheckMode?: PhotoCheckMode; paidClaudePhotoRetry?: boolean; wholeArticle?: boolean }): DailyCollectDeps;
+  buildDeps(context: { title: string; postId?: string; log: (message: string) => void; signal: AbortSignal; photoCheckMode?: PhotoCheckMode; paidClaudePhotoRetry?: boolean; wholeArticle?: boolean; live?: IssueCollectLive }): DailyCollectDeps;
   collect(input: DailyCollectInput, deps: DailyCollectDeps): Promise<DailyCollectedImage[]>;
   readPreview(filePath: string): Promise<string>;
   log(message: string): void;
+  /** The pictures found so far, for the progress window; nothing is shown without it. */
+  preview?(info: IssueCollectLiveInfo): void;
 }
+
+let collectPhotosPreviewSink: ((info: IssueCollectLiveInfo) => void) | null = null;
+/** main registers the progress window here, the same event the "AI 자동 수집" button listens to. */
+export function setCollectPhotosPreviewSink(sink: ((info: IssueCollectLiveInfo) => void) | null): void { collectPhotosPreviewSink = sink; }
 
 let collectPhotosLogSink: ((message: string) => void) | null = null;
 /** main registers its renderer log sender here, so "N칸은 맞는 사진을 못 찾아 비워 둠" reaches the progress log. */
@@ -58,6 +65,7 @@ function defaultRuntime(): CollectPhotosRuntime {
       try { return `data:image/jpeg;base64,${(await (await import('node:fs/promises')).readFile(filePath)).toString('base64')}`; } catch { return ''; }
     },
     log: emitCollectPhotosLog,
+    preview: info => { try { collectPhotosPreviewSink?.(info); } catch { /* display only */ } },
   };
 }
 
@@ -107,13 +115,15 @@ export async function generateCollectedPhotos(
   // [2026-12-28] The renderer says when a request holds the whole article; a one-slot retry keeps the quick search.
   const wholeArticle = options.collectWholeArticle === true;
   const mainKeyword = wholeArticle ? firstKeyword(options, title) : '';
+  // The log lines already reach the progress log, so only events that carry a picture are sent.
+  const live = wholeArticle && runtime.preview ? createIssueCollectLive(info => { if (info.preview) runtime.preview?.(info); }) : undefined;
   const abort = new AbortController();
   const untrack = trackCollectPhotos(abort);
   const watcher = setInterval(() => { if (options.stopCheck?.()) abort.abort(); }, 1000);
   try {
     // [2026-11-15] Only a mode the owner picked is passed on; without one the deps behave exactly as before.
     const deps = runtime.buildDeps({
-      title, postId: options.postId, log: runtime.log, signal: abort.signal, ...(wholeArticle ? { wholeArticle } : {}),
+      title, postId: options.postId, log: runtime.log, signal: abort.signal, ...(wholeArticle ? { wholeArticle } : {}), ...(live ? { live } : {}),
       ...(options.photoCheckMode === 'api-claude' && options.paidClaudePhotoRetry === true ? { paidClaudePhotoRetry: true } : {}),
       ...(isPhotoCheckMode(options.photoCheckMode) ? { photoCheckMode: options.photoCheckMode } : {}),
     });
@@ -121,7 +131,7 @@ export async function generateCollectedPhotos(
     try {
       // A picture check that is already running cannot be interrupted, so a stop does not wait for it.
       photos = await untilAborted(runtime.collect({
-        title, headings, slots, scope: { ownHeadingOnly: true }, ...(wholeArticle ? { coverHeading: COVER_HEADING } : {}), ...(mainKeyword ? { mainKeyword } : {}),
+        title, headings, slots, scope: { ownHeadingOnly: true }, ...(wholeArticle ? { coverHeading: COVER_HEADING, placeAll: true } : {}), ...(mainKeyword ? { mainKeyword } : {}),
         ...(options.articleContext ? { intro: options.articleContext.slice(0, 1200) } : {}),
         ...(Object.keys(headingBodies).length ? { headingBodies } : {}),
       }, deps), abort.signal, []);
@@ -133,7 +143,8 @@ export async function generateCollectedPhotos(
       throw error;
     }
     const empty = slots.filter(slot => !photos.some(photo => photo.heading === slot.heading && photo.isThumbnail === slot.isThumbnail));
-    runtime.log(`[이미지생성] 📷 관련 사진 찾기: ${slots.length}칸 중 ${photos.length}칸 채움${empty.length ? ` · ${empty.length}칸은 맞는 사진을 못 찾아 비워 둠 (${empty.map(slot => slot.heading).join(', ')})` : ''}`);
+    runtime.log(`[이미지생성] 📷 관련 사진 찾기: ${slots.length}칸 중 ${slots.length - empty.length}칸 채움${empty.length ? ` · ${empty.length}칸은 맞는 사진을 못 찾아 비워 둠 (${empty.map(slot => slot.heading).join(', ')})` : ''}`);
+    await live?.settle();
     const images: GeneratedImage[] = [];
     for (const photo of photos) {
       const image = toGeneratedImage(photo, await runtime.readPreview(photo.filePath), options.items);

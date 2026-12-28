@@ -28,6 +28,9 @@ test.beforeAll(async () => {
     // Set on the handler table itself: the app guards ipcMain.handle against a second registration of a channel.
     const handlers = (ipcMain as any)._invokeHandlers as Map<string, (...args: any[]) => unknown>;
     handlers.set('homefeed:today', async () => ({ success: true, board }));
+    // A 1x1 JPEG is enough: what is tested is that the picture reaches its card.
+    handlers.set('homefeed:picture', async (_event: unknown, id: string) => (id === 's1' ? null : { image: 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP//////////////////////////////////////////////////////////////////////////////////////wgALCAABAAEBAREA/8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPxA=', source: '스포츠신문' }));
+    handlers.set('openExternalUrl', async (_event: unknown, url: string) => { (globalThis as any).openedUrl = url; return { success: true }; });
     handlers.set('blog:fetchCategories', async () => ({ success: true, categories: [{ id: '7', name: '야구 이야기' }, { id: '8', name: '일상' }] }));
   }, feed);
   page = await waitForMainWindow(app);
@@ -37,11 +40,11 @@ test.beforeAll(async () => {
 });
 test.afterAll(async () => { await closeElectronTestSession(app, profile); });
 
-test('topics stand by category, five at a time, and the calendar is one press away', async () => {
+test('topics stand by category, six at a time, and the calendar is one press away', async () => {
   await expect(page.locator('.tab-button[data-tab="main"]')).toHaveText('🏠 오늘의 홈판');
   await expect(page.locator('.today-home-card')).toHaveCount(2);
   await page.locator('.today-home-tab[data-group="스포츠·게임"]').click();
-  await expect(page.locator('.today-home-card')).toHaveCount(5);
+  await expect(page.locator('.today-home-card')).toHaveCount(6);
   await page.locator('.today-home-more').click();
   await expect(page.locator('.today-home-card')).toHaveCount(7);
   await expect(page.locator('#calendar-widget')).toBeHidden();
@@ -50,6 +53,20 @@ test('topics stand by category, five at a time, and the calendar is one press aw
   await expect(page.locator('#current-time')).not.toHaveText('--:--:--');
   await page.locator('#today-home-calendar-btn').click();
   await expect(page.locator('.today-home-card').first()).toBeVisible();
+});
+
+test('every topic has its picture place, the cards stand side by side, and LEWORD opens on its home-feed page', async () => {
+  await page.locator('.today-home-tab[data-group="스포츠·게임"]').click();
+  await expect(page.locator('.today-home-photo img')).toHaveCount(5);
+  await expect(page.locator('.today-home-photo span').first()).toHaveText('사진 스포츠신문');
+  // The topic without a photo keeps its own words in a tile of the same size.
+  const tiles = await page.locator('.today-home-photo').evaluateAll((all) => all.map((el) => { const r = el.getBoundingClientRect(); return [Math.round(r.width), Math.round(r.height)]; }));
+  expect(new Set(tiles.map(String)).size).toBe(1);
+  const tops = await page.locator('.today-home-card').evaluateAll((all) => all.slice(0, 2).map((el) => Math.round(el.getBoundingClientRect().top)));
+  expect(tops[0]).toBe(tops[1]);
+  await page.locator('#today-home-leword').click();
+  await expect.poll(() => app.evaluate(() => (globalThis as any).openedUrl)).toBe('https://www.leaderspro.kr/leword?tab=homefeed');
+  await page.locator('.today-home-tab').first().click();
 });
 
 test('no button is covered by the floating tools at any scroll position, and the publish window stands in the middle', async () => {

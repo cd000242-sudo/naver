@@ -83,7 +83,10 @@ describe('the owner\'s switch survives saves and updates', () => {
 
 describe('unattended collection opens no window', () => {
   it('only the image tab handler asks for a visible capture window', () => {
-    expect(code(read('main/services/dailyImageCollect.ts'))).not.toMatch(/sceneCaptureView/);
+    // [2026-12-28] It shows the captured scenes in the progress window, but still opens no window of its own.
+    const unattended = code(read('main/services/dailyImageCollect.ts'));
+    expect(unattended).toMatch(/sceneCaptureView: \{ visible: false,/);
+    expect(unattended).not.toMatch(/visible: (?!false)|sceneCaptureWindowVisible/);
     expect(code(read('main/ipc/issueCollectHandlers.ts'))).toMatch(/sceneCaptureWindowVisible !== false/);
   });
 });

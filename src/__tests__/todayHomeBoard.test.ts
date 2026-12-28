@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { instructionTitleOf } from '../content/instructionTitle';
 import { TODAY_HOME_REQUEST_MAX, todayHomeAgo, todayHomeGroups, todayHomeMarkUsed, todayHomeOrder, todayHomeRequest, todayHomeUsed, todayHomeWhen } from '../renderer/modules/todayHomeData.js';
-import { todayHomeListHtml, todayHomeTabsHtml } from '../renderer/modules/todayHomeView.js';
+import { TODAY_HOME_PAGE_SIZE, todayHomeListHtml, todayHomeTabsHtml } from '../renderer/modules/todayHomeView.js';
 import { initTodayHomeBoard } from '../renderer/modules/todayHomeBoard.js';
 import { todayHomeAngleOf as angleOf, todayHomeStoryOf as storyOf } from './todayHomeFixture';
 
@@ -58,14 +58,16 @@ describe('오늘의 홈판 — 지시문', () => {
 });
 
 describe('오늘의 홈판 — 화면', () => {
-  it('전체에서는 분야마다 하나, 분야를 고르면 다섯 개씩 보인다', () => {
+  it('전체에서는 분야마다 하나, 분야를 고르면 여섯 개씩 보인다', () => {
     const stories = [...Array.from({ length: 7 }, (_, i) => storyOf(`s${i}`)), storyOf('h', { group: '건강' })];
-    const all = todayHomeListHtml(stories, '전체', 5, new Set(), NOW), one = todayHomeListHtml(stories, '스포츠·게임', 5, new Set(), NOW);
+    const all = todayHomeListHtml(stories, '전체', 5, new Set(), NOW), one = todayHomeListHtml(stories, '스포츠·게임', TODAY_HOME_PAGE_SIZE, new Set(), NOW);
     expect(all.match(/today-home-card"/g)).toHaveLength(2);
     expect(all).toContain('7개 모두 보기');
-    expect(one.match(/today-home-card"/g)).toHaveLength(5);
-    expect(one).toContain('2개 더 보기');
-    expect(one.match(/바로 발행하기<\/button>/g)).toHaveLength(10);
+    expect(one.match(/today-home-card"/g)).toHaveLength(6);
+    expect(one).toContain('1개 더 보기');
+    expect(one.match(/바로 발행하기<\/button>/g)).toHaveLength(12);
+    // Every card has a picture place that says which topic it is and shows the topic's own words until the picture is there.
+    expect(one.match(/class="today-home-photo" data-photo-of="s\d"><b>[^<]+<\/b>/g)).toHaveLength(6);
     expect(todayHomeTabsHtml(stories, '건강')).toContain('data-group="건강" aria-selected="true"');
   });
   it('받은 글은 그대로 적지 않고 기호를 바꿔 적는다', () => {
