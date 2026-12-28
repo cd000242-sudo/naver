@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T06:02:48.486Z",
+ "builtAt": "2026-12-28T06:12:51.554Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 7,
  "candidates": [
   {
    "keyword": "지방 이전 반대 집회",
@@ -17,29 +17,29 @@
     "nate"
    ],
    "articles90": 41,
-   "recent20": 5,
-   "press": 22,
-   "firstArticleAt": "2026-12-28T04:34:00.000Z",
+   "recent20": 9,
+   "press": 24,
+   "firstArticleAt": "2026-12-28T04:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정부 \"한은 세종 이전 '보복' 아냐\"…가짜뉴스 엄정 대응",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-28T06:00:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908282"
+     "title": "교직원공제회 노조·임직원, 지방이전 반대 야외 시위 돌입",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-28T06:06:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127469"
     },
     {
-     "title": "국토부 “한은 이전 ‘정부 보복설’ 사실 아냐, 가짜뉴스 엄정 대응”",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-28T05:58:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261228510294?OutUrl=naver"
+     "title": "상호금융 이어 예보도 세종 이전 반발…'금융위기 대응 약화' 우려",
+     "press": "bloter.net",
+     "publishedAt": "2026-12-28T06:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/293/0000095480?sid=101"
     },
     {
-     "title": "한국교직원공제회 노조 및 임직원, 지방이전 강력 반대 집회...\"자산운용...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-28T05:58:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518366"
+     "title": "한은·예보 등 6개 기관 노조, 지방 이전 반대 공동 대응…31일 결의대회",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-28T06:04:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=411971"
     }
    ]
   },
@@ -48,13 +48,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 22,
+   "articles90": 25,
+   "recent20": 2,
+   "press": 23,
    "firstArticleAt": "2026-12-28T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인천계양 첫 입주 코앞인데 철도는 2032년 이후…대장홍대선 계양역 연...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-28T06:06:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261228028358774"
+    },
     {
      "title": "국토부, 1조7805억 규모 3기 신도시 교통대책 속도…대장홍대선 계양역...",
      "press": "newsian.co.kr",
@@ -66,44 +72,6 @@
      "press": "biz.newdaily.co.kr",
      "publishedAt": "2026-12-28T05:50:00.000Z",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850233.html"
-    },
-    {
-     "title": "3기 신도시 인천계양 교통대책은?…대장홍대선 계양역까지 연장",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-28T05:48:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95916"
-    }
-   ]
-  },
-  {
-   "keyword": "공무원 시험 부정행위 방지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T04:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공무원 시험 응시자 전원 금속탐지…성적 사후 분석도",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-28T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838823?sid=102"
-    },
-    {
-     "title": "공무원시험 부정행위 사후에도 적발…\"응시제한 최대 10년 추진\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T05:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625404?sid=100"
-    },
-    {
-     "title": "공무원 시험 전원 금속탐지기 검색…부정행위 적발시 최대 10년 응시 제...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-28T05:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003772872?sid=102"
     }
    ]
   },
@@ -113,12 +81,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-28T04:40:00.000Z",
+   "firstArticleAt": "2026-12-28T04:47:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "공유, 소아암 환아 돕기 1억원 기부…누적 후원 2억원",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-28T06:04:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855753"
+    },
     {
      "title": "공유, 소아암 어린이 위해 1억원 쾌척…누적 기부액 2억원",
      "press": "segye.com",
@@ -130,12 +104,6 @@
      "press": "hg-times.com",
      "publishedAt": "2026-12-28T05:34:00.000Z",
      "link": "https://www.hg-times.com/news/articleView.html?idxno=308198"
-    },
-    {
-     "title": "공유, 소아암 환아 치료비 1억원 기부",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-28T05:06:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261228000710"
     }
    ]
   },
@@ -152,16 +120,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "조선 M.AX 기술명장 간담회",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T05:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014409976?sid=100"
-    },
-    {
      "title": "발언하는 김정관 장관",
      "press": "newsis.com",
      "publishedAt": "2026-12-28T05:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014409975?sid=100"
+    },
+    {
+     "title": "조선 M.AX 기술명장 간담회",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T05:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014409979?sid=100"
     },
     {
      "title": "정부, 중소조선사 선수금보증 1조 확대… 美 함정 MRO 지원",
@@ -174,10 +142,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 522,
-  "matched": 218,
-  "avgLeadMin": 1537,
+  "flagged": 515,
+  "matched": 217,
+  "avgLeadMin": 1526,
   "recent": [
+   {
+    "keyword": "리트 만점자 AI 수사",
+    "hitKeyword": "리트 만점자 AI 수사",
+    "hitAt": "2026-12-28T15:00:00+09:00",
+    "leadMin": 108
+   },
+   {
+    "keyword": "경찰, 리트 AI 기록 요청",
+    "hitKeyword": "리트 만점자 AI 수사",
+    "hitAt": "2026-12-28T15:00:00+09:00",
+    "leadMin": 27
+   },
+   {
+    "keyword": "조석래 사망 의혹 수사 확대",
+    "hitKeyword": "조석래 사망 의혹",
+    "hitAt": "2026-12-28T15:00:00+09:00",
+    "leadMin": 27
+   },
    {
     "keyword": "강남 이태원 마약사범 검거",
     "hitKeyword": "강남 이태원 마약 검거",
@@ -219,24 +205,6 @@
     "hitKeyword": "조희대 탄핵 규탄 총회",
     "hitAt": "2026-12-28T12:00:00+09:00",
     "leadMin": 9578
-   },
-   {
-    "keyword": "의정부",
-    "hitKeyword": "의정부 장암동 화재",
-    "hitAt": "2026-12-28T12:00:00+09:00",
-    "leadMin": 9478
-   },
-   {
-    "keyword": "조희대 탄핵 반대 확산",
-    "hitKeyword": "조희대 탄핵 규탄 총회",
-    "hitAt": "2026-12-28T12:00:00+09:00",
-    "leadMin": 9316
-   },
-   {
-    "keyword": "조희대 탄핵 반대 움직임",
-    "hitKeyword": "조희대 탄핵 규탄 총회",
-    "hitAt": "2026-12-28T12:00:00+09:00",
-    "leadMin": 9296
    }
   ]
  }
