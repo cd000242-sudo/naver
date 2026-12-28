@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T22:29:06.640Z",
+ "builtAt": "2026-12-28T22:39:10.333Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,71 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "유엔 안보리 긴급회의",
+   "keyword": "반도체",
    "sources": [
-    "daum"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 25,
-   "firstArticleAt": "2026-12-28T21:00:00.000Z",
+   "articles90": 22,
+   "recent20": 7,
+   "press": 21,
+   "firstArticleAt": "2026-12-28T22:01:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "호남 반도체 산업은 속도 내는데…전남공고 마이스터고 전환 ‘표류’",
+     "press": "geconomy.co.kr",
+     "publishedAt": "2026-12-28T22:36:00.000Z",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=327218"
+    },
+    {
+     "title": "뉴욕증시, 美쿠바 기습 공습·반도체 규제 강화에 하락…나스닥 0.4%↓",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-28T22:34:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892267"
+    },
+    {
+     "title": "美증시 나스닥100 '하락'..반도체장비주 '급등', 테슬라·마이크론 '뚝'",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-28T22:34:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174387"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 반대",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 11,
+   "press": 19,
+   "firstArticleAt": "2026-12-28T21:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "中·러, 미국의 쿠바 공격에 29일 안보리 긴급회의 소집",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-28T22:28:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247303"
+     "title": "조희대 탄핵심판 첫 공방…'소추 적법성' 놓고 충돌",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-28T22:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124636?sid=102"
     },
     {
-     "title": "中·러, 美 쿠바 공습 규탄…29일 유엔 안보리 긴급회의",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-28T22:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005861748?sid=104"
+     "title": "금오공대 학생총회서 대법원장 탄핵 규탄안 가결…99.2% 찬성",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-28T22:36:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439472"
     },
     {
-     "title": "중국·러시아, 29일 안보리 긴급회의 소집‥\"미국 불법 공격\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-28T22:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001544988?sid=104"
+     "title": "한동훈 “탄핵반대 배후? 알려주겠다···대한민국 헌법”",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-28T22:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054418?sid=100"
     }
    ]
   },
@@ -48,95 +82,62 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 35,
+   "articles90": 16,
    "recent20": 8,
-   "press": 22,
-   "firstArticleAt": "2026-12-28T21:00:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-28T21:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"나도 당했다\" 강남권에 쏠려…'천룡인 아파트' 지도",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413793?sid=102"
+    },
+    {
+     "title": "[포토] 독일 레버쿠젠서 아파트 붕괴…11명 실종",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009369191?sid=104"
+    },
     {
      "title": "아파트·상가 사이 보행로 누구나 이용…도시계획부터 관리",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-28T22:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003171494?sid=101"
-    },
-    {
-     "title": "[포토] 독일 아파트 붕괴 현장 투입된 구조대",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369176?sid=104"
-    },
-    {
-     "title": "강남3구·한강벨트 내년 상반기 까지 조정 … 하반기 '15억 이하' 아파트...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-28T22:26:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468662"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 반대",
+   "keyword": "김민석 징계 기각",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-28T21:00:00.000Z",
+   "articles90": 13,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-28T21:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "영남대 학생총회서 대법원장 탄핵 규탄안 가결…99.2% 찬성",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-28T22:24:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439470"
+     "title": "김민석 징계 기각에 친청계 일제히 반발...\"아니면 말고 식\"",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-28T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984611?sid=100"
     },
     {
-     "title": "조희대 '탄핵 철회'가 사실상 불가능한 까닭",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-28T22:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540974?sid=100"
+     "title": "김민석 \"조희대 탄핵, 거취 연결 사안 아냐\" 선 긋기…'대선 때 파기환...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-28T22:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984608?sid=100"
     },
     {
-     "title": "강원대·한림대 학생총회 새벽 의결...\"탄핵소추안 가결 규탄\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T22:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625736?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "자동차",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T21:00:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "“도심 운전도 이젠 자동차가 맡는다”..BYD, ‘신의 눈 C’ 무료 업데이...",
-     "press": "dailycar.co.kr",
-     "publishedAt": "2026-12-28T22:20:00.000Z",
-     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63575"
-    },
-    {
-     "title": "[단독] 현대제철, '차체·샤시' 간판 뗀다⋯R&D 4곳 재편해 비자동차 영...",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-28T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001087663?sid=101"
-    },
-    {
-     "title": "［자동차 인사이드］현대차 체코 공장, 순이익 60% 급감…전기차 3종 생...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-28T22:00:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612290649544592bd56fbc3c_1"
+     "title": "조선 \"김민석 탄핵 책임 회피, 선거 통해 유권자들이 책임 물을 것\"",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-28T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139492?sid=102"
     }
    ]
   },
@@ -173,12 +174,76 @@
    ]
   },
   {
+   "keyword": "자동차",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T22:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“도심 운전도 이젠 자동차가 맡는다”..BYD, ‘신의 눈 C’ 무료 업데이...",
+     "press": "dailycar.co.kr",
+     "publishedAt": "2026-12-28T22:20:00.000Z",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63575"
+    },
+    {
+     "title": "[단독] 현대제철, '차체·샤시' 간판 뗀다⋯R&D 4곳 재편해 비자동차 영...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-28T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001087663?sid=101"
+    },
+    {
+     "title": "［자동차 인사이드］현대차 체코 공장, 순이익 60% 급감…전기차 3종 생...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-28T22:00:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612290649544592bd56fbc3c_1"
+    }
+   ]
+  },
+  {
+   "keyword": "폭설",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T21:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "폭설·추위에 결항까지…연말 일본 삿포로 여행 괜찮을까?",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-28T22:34:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666095"
+    },
+    {
+     "title": "우박에 상품성 잃고 폭설에 냉해 위기…제주 감귤농가 시름",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-28T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171485?sid=101"
+    },
+    {
+     "title": "폭설 뒤 29일 맑음… 31일 연말 전국 다시 눈 수도권 1~5㎝",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-28T21:48:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088896"
+    }
+   ]
+  },
+  {
    "keyword": "솔로라서2 한보름",
    "sources": [
     "daum"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-28T21:21:00.000Z",
    "exclusive": false,
@@ -207,10 +272,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 500,
-  "matched": 226,
-  "avgLeadMin": 1607,
+  "flagged": 492,
+  "matched": 222,
+  "avgLeadMin": 1584,
   "recent": [
+   {
+    "keyword": "중국 SK하이닉스 협력",
+    "hitKeyword": "SK하이닉스 목표가 전망",
+    "hitAt": "2026-12-29T07:30:00+09:00",
+    "leadMin": 1078
+   },
+   {
+    "keyword": "안보리 긴급회의",
+    "hitKeyword": "쿠바 공습 안보리 회의",
+    "hitAt": "2026-12-29T07:30:00+09:00",
+    "leadMin": 21
+   },
+   {
+    "keyword": "유엔 안보리 긴급회의",
+    "hitKeyword": "쿠바 공습 안보리 회의",
+    "hitAt": "2026-12-29T07:30:00+09:00",
+    "leadMin": 1
+   },
    {
     "keyword": "2026년 12월 29일 운세",
     "hitKeyword": "12월 29일 운세",
@@ -252,24 +335,6 @@
     "hitKeyword": "iM금융 회장 연임",
     "hitAt": "2026-12-29T06:00:00+09:00",
     "leadMin": 656
-   },
-   {
-    "keyword": "고려아연 가처분 기각",
-    "hitKeyword": "고려아연 직무정지 기각",
-    "hitAt": "2026-12-29T06:00:00+09:00",
-    "leadMin": 444
-   },
-   {
-    "keyword": "경북대 학생총회 표결",
-    "hitKeyword": "경북대 탄핵 규탄 가결",
-    "hitAt": "2026-12-29T06:00:00+09:00",
-    "leadMin": 354
-   },
-   {
-    "keyword": "경북대 총회 정족수 충족",
-    "hitKeyword": "경북대 탄핵 규탄 가결",
-    "hitAt": "2026-12-29T06:00:00+09:00",
-    "leadMin": 344
    }
   ]
  }
