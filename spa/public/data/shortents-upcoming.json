@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T08:13:33.019Z",
+ "builtAt": "2026-12-28T08:23:37.136Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "미군 쿠바 정밀 타격",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 96,
+   "recent20": 30,
+   "press": 77,
+   "firstArticleAt": "2026-12-28T07:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헤그세스 미 국방장관 “쿠바 공습에 F-35 투입…보복시 압도적 대응”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-28T08:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012321422?sid=104"
+    },
+    {
+     "title": "\"자제하라\" 경고에도…트럼프, 결국 쿠바 공습 감행",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-28T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461011?sid=104"
+    },
+    {
+     "title": "美 국방장관 “쿠바 공습에 F-35 투입…보복 시 압도적 무력 대응”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-28T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003772923?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 쿠바",
+   "sources": [
+    "google"
+   ],
+   "articles90": 95,
+   "recent20": 41,
+   "press": 72,
+   "firstArticleAt": "2026-12-28T07:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헤그세스 미 국방장관 “쿠바 공습에 F-35 투입…보복시 압도적 대응”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-28T08:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012321422?sid=104"
+    },
+    {
+     "title": "\"미군, 이날 오전 2시에 쿠바 공습 개시…드론 창고 4곳 타격\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-28T08:22:00.000Z",
+     "link": "https://www.ajunews.com/view/20261228171117748"
+    },
+    {
+     "title": "\"자제하라\" 경고에도…트럼프, 결국 쿠바 공습 감행",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-28T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461011?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "코스피 2% 하락 마감",
    "sources": [
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 3,
-   "press": 35,
-   "firstArticleAt": "2026-12-28T06:44:00.000Z",
+   "articles90": 34,
+   "recent20": 2,
+   "press": 33,
+   "firstArticleAt": "2026-12-28T06:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미·중 반도체 전운·차익실현에 코스피 2%대↓",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-28T08:22:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94777"
+    },
     {
      "title": "반도체 규제·배당락일 앞두고 코스피 하락 마감",
      "press": "ytn.co.kr",
@@ -33,44 +103,6 @@
      "press": "viewsnnews.com",
      "publishedAt": "2026-12-28T08:02:00.000Z",
      "link": "https://www.viewsnnews.com/article?q=240660"
-    },
-    {
-     "title": "반도체 규제 강화 우려…코스피 2.05% 하락 마감·코스닥은 강보합",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-28T07:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321407?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "한동훈 의원, 외신기자 간담회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 7,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T06:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신당 창당에 선 그은 한동훈…\"국민의힘으로 복귀하겠다\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-28T08:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005370495?sid=100"
-    },
-    {
-     "title": "한동훈 \"국민의힘 복귀할 것…신당 쳐다보지 않아\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T08:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368547?sid=100"
-    },
-    {
-     "title": "한동훈, '독재 저지' 내걸고 국힘 복귀 의지…보수 재건 승부수",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-28T08:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006431795?sid=100"
     }
    ]
   },
@@ -80,13 +112,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 18,
+   "articles90": 19,
    "recent20": 1,
-   "press": 13,
+   "press": 14,
    "firstArticleAt": "2026-12-28T06:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁, 190㎞ 도보투쟁 마침표···\"주인답게 행동해야\"",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-28T08:18:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158686"
+    },
     {
      "title": "엄동설한에 도보행진까지…장동혁의 '버티기'는 이번에도 통할까",
      "press": "ntoday.co.kr",
@@ -98,12 +136,70 @@
      "press": "kbmaeil.com",
      "publishedAt": "2026-12-28T07:46:00.000Z",
      "link": "https://www.kbmaeil.com/article/20261228500615"
+    }
+   ]
+  },
+  {
+   "keyword": "양자내성암호 전환 간담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-28T07:04:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "양자내성암호 전환 서두르는 금융권…'공통 표준'이 관건",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-28T08:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171399?sid=101"
     },
     {
-     "title": "송석준 발언 듣는 장동혁 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368517?sid=100"
+     "title": "정부, '금융권·가상자산 PQC 전환' 공식화…'수주·상용화 레퍼런스' 보...",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-28T08:14:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760988"
+    },
+    {
+     "title": "'AI 다음은 양자컴'…보안 위협에 금융권, 양자내성암호 전환 본격화",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-28T08:10:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892224"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 임명장 수여",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-28T07:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령, 한준호·강금실 등에 임명장 수여",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-28T08:22:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=925463"
+    },
+    {
+     "title": "野와 공개 설전하고 한준호에 임명장…이 대통령도 ‘마이웨이’",
+     "press": "busan.com",
+     "publishedAt": "2026-12-28T08:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001413796?sid=100"
+    },
+    {
+     "title": "이 대통령, 한준호·강금실 등에 임명장 수여…임명 14일 만",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413669?sid=100"
     }
    ]
   },
@@ -140,34 +236,34 @@
    ]
   },
   {
-   "keyword": "이재명 임명장 수여",
+   "keyword": "이정재 58억 승소",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-28T06:44:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T07:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 한준호·강금실 등에 임명장 수여…임명 14일 만",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-28T08:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413669?sid=100"
+     "title": "아티스트컴퍼니·이정재 등, 1·2심 이어 대법원서도 웃었다…58억 원 지...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-28T08:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413204"
     },
     {
-     "title": "사전 공지 빠진 임명장 수여, 한준호 논란 의식",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-28T08:00:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/50007"
+     "title": "이정재 측 손 들어준 대법원…래몽래인 전 대표에 58억 배상 확정",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T07:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783681?sid=102"
     },
     {
-     "title": "이 대통령, 반대 여론에도 한준호 장관 임명장 수여",
-     "press": "inews365.com",
-     "publishedAt": "2026-12-28T07:52:00.000Z",
-     "link": "https://www.inews365.com/news/article.html?no=949735"
+     "title": "이정재·아티스트컴퍼니, 래몽래인 前대표 상대 58억 손배소 최종 승소",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-28T07:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332682"
     }
    ]
   },
@@ -176,10 +272,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T06:45:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T06:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -229,42 +325,10 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016523996?sid=100"
     },
     {
-     "title": "이해민 AI수석 \"'모두의 AI' 피드백에 보상…'데이터 배당' 등 5~6가지 검...",
+     "title": "이해민 \"'모두의 AI' 피드백에 보상…'데이터 배당' 등 5~6가지 검토 중...",
      "press": "newspim.com",
      "publishedAt": "2026-12-28T07:41:00.000Z",
      "link": "https://www.newspim.com/news/view/20261228001018"
-    }
-   ]
-  },
-  {
-   "keyword": "전쟁",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T07:41:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "칩·희토류 전쟁 임박하자 … 트럼프 \"3차대전 안돼\" 中 달래기",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-28T08:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005783692?sid=101"
-    },
-    {
-     "title": "송상교 진실화해위원장 \"한국전쟁 민간인 희생자 배·보상법 추진\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T07:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368536?sid=102"
-    },
-    {
-     "title": "창녕군 박진전쟁기념관, 솔개여단과 6·25전쟁 전적지 탐방",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-28T07:50:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=593437"
     }
    ]
   },
@@ -273,13 +337,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-28T06:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "31기 옥순, 영호 향한 작심 폭로…“울산에 아파트 하나만 해오라더니”...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T08:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001151601"
+    },
     {
      "title": "‘영호 여친 생겨’ DM에 31기 옥순 폭주…“기괴해서 소름 돋아”",
      "press": "isplus.com",
@@ -291,12 +361,38 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-28T07:13:00.000Z",
      "link": "https://m.entertain.naver.com/article/016/0002742416"
+    }
+   ]
+  },
+  {
+   "keyword": "정가네 류승룡 박해준 가족애",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T07:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[종합] \"가족영화 이상의 뜨거움\"…류승룡·박해준 '정가네', 韓영화 반...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-28T08:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261228165806677"
     },
     {
-     "title": "31기 옥순, 영호와 거짓 결별 폭로 \"아파트 해달라고\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T07:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014410472"
+     "title": "“한편의 동화이자 시”…류승룡X박해준 ‘정가네’, 극장가 온기 불어...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-28T08:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003548657"
+    },
+    {
+     "title": "“어떤 장면은 박해준보다 낫더라”…송아지 ‘장수’가 살린 류승룡의...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-28T08:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/119/0003171393"
     }
    ]
   },
@@ -363,13 +459,45 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014410537?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "cuba",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-28T07:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+     "press": "nytimes.com",
+     "publishedAt": "2026-12-28T07:56:00.000Z",
+     "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile?partner=naver"
+    },
+    {
+     "title": "The U.S. takeover of Cuba’s economy has been underway for months.",
+     "press": "nytimes.com",
+     "publishedAt": "2026-12-28T07:38:00.000Z",
+     "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months?partner=naver"
+    },
+    {
+     "title": "Trump Warns of Stronger U.S. Response to Cuban Offensive Action",
+     "press": "econotimes.com",
+     "publishedAt": "2026-12-28T07:30:00.000Z",
+     "link": "https://econotimes.com/Trump-Warns-of-Stronger-U-S-Response-to-Cuban-Offensive-Action-1790086"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 500,
-  "matched": 202,
-  "avgLeadMin": 1712,
+  "flagged": 503,
+  "matched": 201,
+  "avgLeadMin": 1714,
   "recent": [
    {
     "keyword": "공무원 시험 부정행위 방지",
