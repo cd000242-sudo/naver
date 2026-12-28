@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-28T00:15:30.078Z",
+  "publishedAt": "2026-12-28T04:21:44.812Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
-    "candidates": 240,
+    "candidates": 217,
     "niche": 0,
-    "preemption": 6,
+    "preemption": 9,
     "pending": 0
   },
   "freeSample": {
@@ -883,54 +883,36 @@
       "recommendationStatus": "recommend",
       "exclusionReason": null,
       "carried": true
-    },
+    }
+  ],
+  "observations": [
     {
-      "keyword": "임혜인 학교",
-      "issue": "임 혜인",
-      "topic": "임 혜인",
-      "lane": "realtime",
+      "keyword": "유로파 난로 수리",
+      "issue": "유로파",
+      "topic": "유로파",
+      "lane": "tech",
       "issueType": "fresh",
       "isDerived": true,
       "origin": "autocomplete",
       "originReason": null,
-      "verdict": "niche",
-      "preemptionKind": null,
-      "serp": {
-        "verdict": "WINNABLE",
-        "reason": "상위 10개 중 제목 정면 대응 0건(부분 0건) — 정면으로 답한 글 없음",
-        "exactTitleHits": 0,
-        "partialTitleHits": 0,
-        "sampledTitles": 10,
-        "topTitles": [
-          "임혜인 프로필, 개그맨 임혁필 둘째 딸 '시집 필사' 취미에 아빠도 당황(내새끼의연애3)",
-          "내새끼의 연애3 임혁필 딸 임혜인 (세바스찬 유전자의 반전) 최상문 정민재 몰표 부른 미모와 나이는",
-          "내 새끼의 연애3 남녀 출연진 나이·학교 반전 근황! 러브라인 총정리(+방송시간, 채널)",
-          "내새끼의연애3 연예인 자녀 출연진 프로필 인스타그램 정리",
-          "임혁필 딸 임혜인 누구? 프로필·나이·인스타…리틀 수지 미모 화제",
-          "내새끼의 연애3(6회) 나이와 직업 공개후 묘한 심리전 민재 재아 커플 준수는?",
-          "내 새끼의 연애3 출연진 나이 직업 인스타 프로필 총정리! 메기 이승훈 이재시 전지우 최상문 정민재 임혜인",
-          "내새끼의연애3 정민재 나이·인스타·학교·대학·직업 총정리｜내새연3 요리남, 이동국 딸 이재아와 쌍방 성공",
-          "내새끼의연애3 출연진 직업 학교, 이준수 전지우 메기 이재시까지 1화 (연애예능)",
-          "내새끼의연애3 최수린 나이, 최상문 나이, 이동국 리즈, 이재시 나이, 상문 재시, 준수 지우, 정민재 이재아, tvN STORY 내 새끼의 연애 시즌3"
-        ],
-        "measuredAt": "2026-12-26T00:28:22.527Z"
-      },
-      "documentCount": 446,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 76,
       "documentCountMeasured": true,
-      "searchVolume": 870,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": true,
-      "demandStatus": "stable",
-      "demandRatio": 0.8413456628889027,
+      "searchVolume": 10,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
       "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
+      "isHot": false,
+      "frontalDocCount": 1,
       "freshFrontalCount": 0,
       "reasons": [
-        "검색량 870",
-        "문서수 446",
-        "데이터랩 실측 수요",
-        "블로그탭 상위 10 정면글 0건 — 자리 있음"
+        "검색량 10",
+        "문서수 76",
+        "선점 후보 — 경쟁 문서 76건, 수요 미검출"
       ],
       "evidence": [
         {
@@ -938,110 +920,459 @@
           "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
         },
         {
-          "code": "traffic",
-          "text": "검색광고 월 검색량 870 실측 — 트래픽 하한 통과"
-        },
-        {
-          "code": "demand",
-          "text": "데이터랩 최근 7일 수요 실측 — 7일/30일 0.8배"
-        },
-        {
-          "code": "slot",
-          "text": "블로그탭 상위 10 제목 중 정면 대응 0건 — 자리 있음 (실측)"
-        },
-        {
           "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
         }
       ],
-      "whySearch": {
-        "text": "뉴진스 혜인의 아버지가 어도어와의 소송에 반대했고 결국 친권이 박탈됐다는 보도가 나왔다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
+      "whySearch": null,
       "intentLabel": "분류 안 됨",
       "adsenseFit": null,
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "임혜인 학교 검색 전 확인할 뉴진스 혜인 본명과 복귀 소식",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "임혜인 학교 찾다가 뉴진스 혜인 복귀 기사만 나온다면 이름부터 다시 보세요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
+      "titles": null,
       "subKeywords": null,
       "keywordPool": null,
-      "trend": {
-        "series": [
-          21,
-          6,
-          4,
-          51,
-          100,
-          41,
-          32,
-          12,
-          9,
-          7,
-          34,
-          35,
-          14,
-          15,
-          15,
-          4,
-          10,
-          38,
-          42,
-          8,
-          20,
-          15,
-          0,
-          0,
-          15,
-          30,
-          10,
-          0,
-          0
-        ],
-        "measuredAt": "2026-12-28T00:15:30.613Z"
-      },
-      "kinCount": 12,
+      "trend": null,
+      "kinCount": 1,
       "kinTop": [
         {
-          "title": "임혜인",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=110407&docId=30633819&answerNo=1",
-          "views": 1086,
-          "answers": 1
-        },
-        {
-          "title": "내새끼의연애3 출연진, 다른 멤버들 직업과 학교는 언제 공....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=3010202&docId=495937561&answerNo=0",
-          "views": 35,
-          "answers": null
-        },
-        {
-          "title": "★임혜인폰번호★",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=130107&docId=39137793&answerNo=0",
-          "views": 17,
+          "title": "유로파 EPH-8800 난로 A/S",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=50501&docId=288635928&answerNo=0",
+          "views": 48,
           "answers": null
         }
       ],
       "monetize": null,
-      "measuredAt": "2026-12-26T00:27:42.337Z",
-      "recommendationStatus": "recommend",
-      "exclusionReason": null,
-      "carried": true
-    }
-  ],
-  "observations": [
+      "measuredAt": "2026-12-28T04:20:59.726Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "마스오토 박일수",
+      "issue": "마스오토",
+      "topic": "마스오토",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 200,
+      "documentCountMeasured": true,
+      "searchVolume": 10,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "declining",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 10",
+        "문서수 200",
+        "선점 후보 — 경쟁 문서 200건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-28T04:20:59.726Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "마스오토 임규리",
+      "issue": "마스오토",
+      "topic": "마스오토",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 15,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "declining",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 15",
+        "선점 후보 — 경쟁 문서 15건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-28T04:20:59.726Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "마스오토 잡플래닛",
+      "issue": "마스오토",
+      "topic": "마스오토",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 26,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "declining",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 26",
+        "선점 후보 — 경쟁 문서 26건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-28T04:20:59.726Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "코람코 컨소",
+      "issue": "코람코 컨소",
+      "topic": "코람코 컨소",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 133,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 133",
+        "선점 후보 — 경쟁 문서 133건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-28T04:20:59.726Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "마스오토 연봉",
+      "issue": "마스오토",
+      "topic": "마스오토",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 135,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "declining",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 135",
+        "선점 후보 — 경쟁 문서 135건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 9,
+      "kinTop": [
+        {
+          "title": "세계최고회사연봉 1위~100위",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110412&docId=285651795&answerNo=1",
+          "views": 25289,
+          "answers": 1
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-28T04:20:59.726Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "마스오토 블라인드",
+      "issue": "마스오토",
+      "topic": "마스오토",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 141,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "declining",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 141",
+        "선점 후보 — 경쟁 문서 141건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 3,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-28T04:20:59.726Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "유로파 탐사 년도",
+      "issue": "유로파",
+      "topic": "유로파",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 204,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 204",
+        "선점 후보 — 경쟁 문서 204건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 29,
+      "kinTop": [
+        {
+          "title": "유로파 클리퍼 유로파 도달 시기",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1129&docId=477790910&answerNo=1",
+          "views": 73,
+          "answers": 2
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-28T04:20:59.726Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "마스오토 대용량",
+      "issue": "마스오토",
+      "topic": "마스오토",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 277,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "declining",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 277",
+        "선점 후보 — 경쟁 문서 277건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": null,
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": null,
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-28T04:20:59.726Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "홍정호 머니투데이",
       "issue": "머니투데이",
@@ -1100,7 +1431,8 @@
       "monetize": null,
       "measuredAt": "2026-12-28T00:14:42.765Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "머니투데이 홍정호",
@@ -1156,70 +1488,8 @@
       "monetize": null,
       "measuredAt": "2026-12-28T00:14:42.765Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "유로파 난로 수리",
-      "issue": "유로파",
-      "topic": "유로파",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 76,
-      "documentCountMeasured": true,
-      "searchVolume": 10,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 10",
-        "문서수 76",
-        "선점 후보 — 경쟁 문서 76건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "EU가 1조 매개변수 독자 AI '유로파' 개발에 나서 미·중에 도전장을 냈다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": [
-        {
-          "title": "유로파 EPH-8800 난로 A/S",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=50501&docId=288635928&answerNo=0",
-          "views": 42,
-          "answers": null
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-28T00:14:42.765Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "머니투데이 박새롬",
@@ -1275,69 +1545,8 @@
       "monetize": null,
       "measuredAt": "2026-12-28T00:14:42.765Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "유로파 탐사 년도",
-      "issue": "유로파",
-      "topic": "유로파",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 204,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 204",
-        "선점 후보 — 경쟁 문서 204건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "EU가 1조 매개변수 독자 AI '유로파' 개발에 나서 미·중에 도전장을 냈다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 29,
-      "kinTop": [
-        {
-          "title": "유로파 클리퍼 유로파 도달 시기",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1129&docId=477790910&answerNo=1",
-          "views": 67,
-          "answers": 2
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-28T00:14:42.765Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "치프스 대 포티나이너스",
@@ -1392,7 +1601,8 @@
       "monetize": null,
       "measuredAt": "2026-12-28T00:14:42.765Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "싱킹머신즈 창업멤버",
@@ -2820,696 +3030,10 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "임 혜인 임혁필",
-      "issue": "임 혜인",
-      "topic": "임 혜인",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 4,
-      "documentCountMeasured": true,
-      "searchVolume": 10,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 1,
-      "reasons": [
-        "검색량 10",
-        "문서수 4",
-        "선점 후보 — 경쟁 문서 4건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 1건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "뉴진스 혜인의 아버지가 어도어와의 소송에 반대했고 결국 친권이 박탈됐다는 보도가 나왔다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "임 혜인 임혁필 뉴진스 혜인 기사와 같은 인물인지 구분하기",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "임 혜인 임혁필 검색했는데 뉴진스 혜인 기사만 나온다면 여기서 많이들 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-26T00:27:42.337Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "임 혜인 kist",
-      "issue": "임 혜인",
-      "topic": "임 혜인",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 3,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 3",
-        "선점 후보 — 경쟁 문서 3건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "뉴진스 혜인의 아버지가 어도어와의 소송에 반대했고 결국 친권이 박탈됐다는 보도가 나왔다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "임 혜인 kist 검색 전 볼 KIST 학연생·인턴 차이",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "임 혜인 kist 찾다가 kist 학연생이랑 인턴 차이에서 많이들 헷갈리더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-26T00:27:42.337Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "임 혜인 한의사",
-      "issue": "임 혜인",
-      "topic": "임 혜인",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 20,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 20",
-        "선점 후보 — 경쟁 문서 20건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "뉴진스 혜인의 아버지가 어도어와의 소송에 반대했고 결국 친권이 박탈됐다는 보도가 나왔다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "home": {
-          "text": "임 혜인 한의사 한의원 찾을 때 이름만 보고 예약하면 의외로 여기서 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-26T00:27:42.337Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "임 혜인 외과",
-      "issue": "임 혜인",
-      "topic": "임 혜인",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 169,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 169",
-        "선점 후보 — 경쟁 문서 169건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "뉴진스 혜인의 아버지가 어도어와의 소송에 반대했고 결국 친권이 박탈됐다는 보도가 나왔다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "임 혜인 외과 방문 전 확인할 진료시간·예약·위치",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "임 혜인 외과 진료시간만 보고 가도 될까요 접수 마감은 의외로 따로 봐야 해요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 2,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-26T00:27:42.337Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "북한 삼지연시 스키휴양지",
-      "issue": "북한 삼지연시 스키휴양지",
-      "topic": "북한 삼지연시 스키휴양지",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 203,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": true,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 1,
-      "reasons": [
-        "문서수 203",
-        "선점 후보 — 경쟁 문서 203건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 1건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "김정은 딸 주애가 고글 없이 가죽코트를 입고 스키를 타는 모습이 또 등장했다.",
-        "basis": "뉴스 헤드라인 2건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "북한 삼지연시 스키휴양지 위치와 마식령스키장 차이 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "북한 삼지연시 스키휴양지 위치를 지도에서 찾아보니 스키장 자리가 의외로 눈에 띄네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "북한 스키장",
-          "searchVolume": 170,
-          "frame": "generic"
-        },
-        {
-          "keyword": "북한 삼지연시",
-          "searchVolume": null,
-          "frame": "generic"
-        },
-        {
-          "keyword": "북한 삼지연 위치",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "북한 스키장",
-          "searchVolume": 170,
-          "documentCount": 32934,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 14,
-      "kinTop": [
-        {
-          "title": "북한관광지",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60602&docId=124952564&answerNo=2",
-          "views": 16150,
-          "answers": 3
-        },
-        {
-          "title": "북한유적지나 관광지",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6130104&docId=48477816&answerNo=2",
-          "views": 2300,
-          "answers": 2
-        },
-        {
-          "title": "통일이 되서 북한에 가면 볼수있는것(사진도 )",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=130102&docId=36461245&answerNo=1",
-          "views": 2106,
-          "answers": 2
-        },
-        {
-          "title": "북한에 대헤",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=130102&docId=38354470&answerNo=4",
-          "views": 1975,
-          "answers": 3
-        },
-        {
-          "title": "북한의 대하여...",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=9&docId=74687151&answerNo=2",
-          "views": 1803,
-          "answers": 1
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-26T00:27:42.337Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "30주년 노브레인 인터뷰",
-      "issue": "30주년 노브레인 인터뷰",
-      "topic": "30주년 노브레인 인터뷰",
-      "lane": "realtime",
-      "issueType": "entertainment",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 194,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 194",
-        "선점 후보 — 경쟁 문서 194건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "데뷔 30주년을 맞은 밴드 노브레인이 인터뷰에서 무대를 향한 식지 않는 열정을 밝혔다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "30주년 노브레인 인터뷰 황현성과 멤버, 불타는 심장 발언까지",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "30주년 노브레인 인터뷰 넌 내게 반했어만 알고 보면 의외로 놓치는 말이 있어요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 21,
-      "kinTop": [
-        {
-          "title": "'유퀴즈' 노브레인의 매력은 무엇인가요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=3021401&docId=495014108&answerNo=2",
-          "views": 70,
-          "answers": 2
-        },
-        {
-          "title": "'유퀴즈' 노브레인 황현성과 이성우 케미, 어떻게 보셨나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=301&docId=495013985&answerNo=2",
-          "views": 60,
-          "answers": 2
-        },
-        {
-          "title": "'유퀴즈' 노브레인 이성우의 가장 인상적인 입담은 무엇인가....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=3021401&docId=495010619&answerNo=2",
-          "views": 51,
-          "answers": 2
-        },
-        {
-          "title": "'유퀴즈' 노브레인 황현성과 노홍철 에피소드, 보신 소감 들....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=301&docId=495010958&answerNo=1",
-          "views": 48,
-          "answers": 1
-        },
-        {
-          "title": "'유퀴즈' 노브레인 이성우의 크라잉넛 추억담, 무엇이 인상....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=3021401&docId=495011214&answerNo=1",
-          "views": 35,
-          "answers": 1
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-26T00:27:42.337Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
   "issues": [
-    {
-      "issue": "트럼프 반도체",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "트럼프가 대중 반도체 수출통제법에 서명하지 않고 발효는 허용하겠다고 밝혔다.",
-      "headlines": [
-        {
-          "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-27T21:51:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522298?sid=104"
-        },
-        {
-          "title": "트럼프 \"대중 반도체 수출통제법 서명 안 해\"",
-          "press": "mbn.mk.co.kr",
-          "publishedAt": "2026-12-27T22:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/057/0001984429?sid=104"
-        },
-        {
-          "title": "트럼프 “대중 반도체 수출통제법, 서명 않고 발효 허용”",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-27T22:10:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017853?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "트럼프 반도체 서명",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 반도체 수출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 반도체 거부권",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "맨유 강등권 탈출!",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "맨유가 노팅엄을 2-0으로 꺾고 시즌 첫 무실점 승리로 강등권을 벗어났다.",
-      "headlines": [
-        {
-          "title": "맨유, 시즌 첫 무실점 승리로 강등권 탈출…노팅엄에 2-0 완승",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-27T22:08:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/001/0016522321"
-        },
-        {
-          "title": "'성탄절 꼴찌' 맨유, 노팅엄 2-0 격파…강등권 탈출 성공",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-27T22:28:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/003/0014408738"
-        },
-        {
-          "title": "2년을 기다린 래시퍼드의 한 방…맨유, 무실점 승리로 ‘강등권 탈출’",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-27T22:17:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/011/0004696994"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "이재명 지지율 반등",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "리얼미터 조사에서 이 대통령 지지율이 31.6%로 5주 만에 반등했다.",
-      "headlines": [
-        {
-          "title": "이재명 대통령 지지율 5주 만에 반등 31.6%… 2.3%p 상승",
-          "press": "kmib.co.kr",
-          "publishedAt": "2026-12-27T23:43:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/005/0001893762?sid=100"
-        },
-        {
-          "title": "[속보]李대통령 지지율 5주만 반등, 29.3%→31.6% -리얼미터",
-          "press": "munhwa.com",
-          "publishedAt": "2026-12-27T23:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/021/0002842828?sid=100"
-        },
-        {
-          "title": "[속보]李대통령 지지율 31.6%…5주 만에 반등 30%대 회복",
-          "press": "ikbc.co.kr",
-          "publishedAt": "2026-12-27T23:39:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/660/0000124555?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "성남 하수 찌꺼기",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "성남시가 42억 원을 들여 판교수질복원센터 악취 저감 공사에 착수했다.",
-      "headlines": [
-        {
-          "title": "성남시, 판교 하수 찌꺼기 '밀폐 저장'…악취 민원 줄인다",
-          "press": "bzeronews.com",
-          "publishedAt": "2026-12-27T22:54:00.000Z",
-          "link": "https://www.bzeronews.com/news/articleView.html?idxno=827288"
-        },
-        {
-          "title": "성남시, 42억 들여 판교수질복원센터 악취 잡는다",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-27T22:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006431391?sid=100"
-        },
-        {
-          "title": "성남시, 판교수질복원센터 하수 찌꺼기 밀폐 저장시설 설치 공사 착수",
-          "press": "m-i.kr",
-          "publishedAt": "2026-12-27T23:38:00.000Z",
-          "link": "https://www.m-i.kr/news/articleView.html?idxno=2035572"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "악뮤 이수현 SNS",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "악뮤 이수현이 스트레스를 이유로 300만 팔로워 SNS 계정 폭파를 선언했다.",
-      "headlines": [
-        {
-          "title": "악뮤 이수현, 300만 팔로워 SNS 폭파 선언..\"변화 쫓는 인생 건강하지 않...",
-          "press": "sportschosun.com",
-          "publishedAt": "2026-12-27T22:35:00.000Z",
-          "link": "https://m.entertain.naver.com/article/076/0004478855"
-        },
-        {
-          "title": "\"평생 뒤꽁무니 쫓아\"…악뮤 이수현, SNS 계정 폭파 결심",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-27T20:28:00.000Z",
-          "link": "https://m.entertain.naver.com/article/008/0005460604"
-        },
-        {
-          "title": "악뮤 이수현, 300만 팔로워 SNS 계정 폭파 선언…“발 빼고 싶단 생각 들...",
-          "press": "isplus.com",
-          "publishedAt": "2026-12-27T22:44:00.000Z",
-          "link": "https://m.entertain.naver.com/article/241/0003548577"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "악뮤",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "악뮤 이수현",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
     {
       "issue": "치프스 대 포티나이너스",
       "issueType": "fresh",
@@ -3539,164 +3063,8 @@
       ],
       "concentrated": [],
       "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "힌턴 AI 체르노빌",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "'AI 대부' 힌턴이 내년 체르노빌급 AI 대재앙이 일어날 수 있다고 경고했다.",
-      "headlines": [
-        {
-          "title": "'AI 대부' 힌턴 \"내년에 '체르노빌' 같은 AI 대재앙 가능성\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-27T20:49:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522262?sid=104"
-        },
-        {
-          "title": "'AI 대부' 초지능 위험 경고..\"내년 체르노빌급 재앙 올수도\"",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-27T22:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006431385?sid=104"
-        },
-        {
-          "title": "‘AI 대부’ 힌턴 “내년 체르노빌급 대재앙 발생 가능성”",
-          "press": "dt.co.kr",
-          "publishedAt": "2026-12-27T21:16:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/029/0003066464?sid=105"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "연합뉴스와 인터뷰하는 의장",
-      "issueType": "entertainment",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "임만균 서울시의회 의장과 박종혁 인천시의회 의장이 연합뉴스와 인터뷰했다.",
-      "headlines": [
-        {
-          "title": "연합뉴스와 인터뷰하는 임만균 서울시의회 의장",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-27T22:10:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522325?sid=100"
-        },
-        {
-          "title": "연합뉴스와 인터뷰하는 박종혁 인천시의회 의장",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-27T22:11:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522347?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "신의 구슬",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "드라마 '신의 구슬'에서 안보현의 위기와 수현의 엇갈린 결단이 그려졌다.",
-      "headlines": [
-        {
-          "title": "신의구슬 몇부작·OTT…안보현 위기",
-          "press": "bntnews.co.kr",
-          "publishedAt": "2026-12-27T23:10:00.000Z",
-          "link": "https://www.bntnews.co.kr/article/view/bnt202612280060"
-        },
-        {
-          "title": "‘신의 구슬’ 안보현·수현 엇갈린 결단",
-          "press": "enter.etoday.co.kr",
-          "publishedAt": "2026-12-27T13:30:00.000Z",
-          "link": "https://enter.etoday.co.kr/news/view/307241"
-        },
-        {
-          "title": "하윤경, 결연한 눈빛→이준혁, 수현 조력자 등장 (신의 구슬)",
-          "press": "isplus.com",
-          "publishedAt": "2026-12-27T09:04:00.000Z",
-          "link": "https://m.entertain.naver.com/article/241/0003548547"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "신의 구슬 재방송",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "신의 구슬 ott",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "신의 구슬 몇부작",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "신의 구슬 시청률",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "신의 구슬 등장인물",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "신의 구슬 넷플릭스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "신의 구슬 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "신의 구슬 원작",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "신의구슬 결말",
-          "reason": "위기에 놓인 인물들의 운명이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "신의구슬 다음회 예고",
-          "reason": "하윤경 구출 성공 여부에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "신의구슬 하윤경 구출",
-          "reason": "안보현·이성민의 작전 결과 확인",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "신의구슬 실화 여부",
-          "reason": "역사적 배경의 사실 여부가 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "머니투데이",
@@ -3776,340 +3144,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "클로드",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "중국 AI 기업들이 앤트로픽의 자사 소프트웨어·자료 접근을 잇따라 제한했다.",
-      "headlines": [
-        {
-          "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"(종합)",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-27T12:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522223?sid=104"
-        },
-        {
-          "title": "“클로드는 빼고”…中 AI업계, 앤트로픽에 빗장",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-27T20:46:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004696965?sid=104"
-        },
-        {
-          "title": "中 AI 기업들, 美 앤트로픽 접근 차단…'기술 독점' 반발",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-27T14:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014408620?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "클로드 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 요금제",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 무료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 듀엣",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 모네",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 코워크",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 디자인",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "클로드 CU 사용법",
-          "reason": "점포 재고를 직접 조회하려는 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "클로드 해킹 악용",
-          "reason": "북한 해커 사용 보도 뒤 대책에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "유로파",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "EU가 1조 매개변수 독자 AI '유로파' 개발에 나서 미·중에 도전장을 냈다.",
-      "headlines": [
-        {
-          "title": "EU, 1조 매개변수 독자 AI '유로파' 개발…美·中 패권에 도전장",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-27T20:46:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006431369?sid=105"
-        },
-        {
-          "title": "EU, 오픈소스 유로파로 美·中 초거대 AI 추격…주피터 학습 착수",
-          "press": "g-enews.com",
-          "publishedAt": "2026-12-27T22:00:00.000Z",
-          "link": "https://www.g-enews.com/view.php?ud=2026122806543175542bd56fbc3c_1"
-        },
-        {
-          "title": "'조커' 오현규, 이번엔 선발로 나와 시즌 9호골",
-          "press": "ohmynews.com",
-          "publishedAt": "2026-12-25T08:22:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/047/0002540750"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "유로파 컨퍼런스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "토트넘 유로파 우승",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아디다스 유로파",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "유로파 챔스 차이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "유로파 위성",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "유로파 컨퍼런스리그",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "유로파 리포트",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "유로파 클리퍼",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "유로파 AI 공개일",
-          "reason": "학습 착수 뒤 출시 시점이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "유로파 AI 한국어",
-          "reason": "국내에서도 쓸 수 있는지 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "유로파 AI 성능",
-          "reason": "미·중 모델과의 격차가 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "엔비디아",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "declining",
-      "isHot": false,
-      "why": "내년 HBM 수요에서 엔비디아 비중이 절반 아래로 내려갈 것이란 전망이 나왔다.",
-      "headlines": [
-        {
-          "title": "\"1위 못 뺏겨\"…SK하이닉스, HBM 속도전",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-27T08:03:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370159?sid=101"
-        },
-        {
-          "title": "\"AI 성장 속도 의구심\"...내년 HBM '엔비디아 과반' 깨진다",
-          "press": "wowtv.co.kr",
-          "publishedAt": "2026-12-26T22:16:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/215/0001277581?sid=101"
-        },
-        {
-          "title": "“내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도...",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-27T01:20:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001214133?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "엔비디아 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 전망",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 그래픽카드",
-          "searchVolume": 3530,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 배당금",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 실적발표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 종토방",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "AI 챗봇",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "미국 성인이 넷플릭스·인스타에 AI 챗봇까지 쓰며 하루 32시간을 산다는 보도가 나왔다.",
-      "headlines": [
-        {
-          "title": "넷플릭스 보며 인스타에 AI까지…美성인 하루 '32시간' 산다",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-26T16:09:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016521183?sid=104"
-        },
-        {
-          "title": "넷플·인스타에 AI 챗봇까지…美성인, 하루 '32시간' 산다",
-          "press": "ddaily.co.kr",
-          "publishedAt": "2026-12-27T07:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/138/0002253411?sid=105"
-        },
-        {
-          "title": "북한 해커들, 챗GPT·제미나이 등 미국 AI로 4억 달러 훔쳤다",
-          "press": "munhwa.com",
-          "publishedAt": "2026-12-27T21:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/021/0002842801?sid=100"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "ai 챗봇 추천",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ai 챗봇 만들기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ai 챗봇 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ai 챗봇 무료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ai 챗봇 순위",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ai 챗봇 종류",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ai 챗봇 앱",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ai 챗봇 관련주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "AI 챗봇 중독",
-          "reason": "이용시간 증가의 부작용에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "싱킹머신즈",
@@ -4155,218 +3191,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "텍사스",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "트럼프 행정부가 '블루 쓰나미'가 휩쓴 텍사스에 유권자 명부를 요구하기로 했다.",
-      "headlines": [
-        {
-          "title": "성매매 집결지에서 고층 아파트 단지로…'미아리 텍사스'는 지금 [낮은...",
-          "press": "fnnews.com",
-          "publishedAt": "2026-12-26T21:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/014/0005624825?sid=102"
-        },
-        {
-          "title": "[단독] HD현대 변압기·두산 터빈…텍사스서 일감 챙긴다",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-27T08:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005783305?sid=101"
-        },
-        {
-          "title": "美법무부, '블루 쓰나미' 휩쓴 텍사스에 유권자 명부 요청키로",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-25T02:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016520223?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "텍사스 로드하우스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텍사스 바베큐",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텍사스 시간",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텍사스 레인저스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텍사스 레인저 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텍사스 날씨",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텍사스 여행",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텍사스 오스틴",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "텍사스 부정선거 의혹",
-          "reason": "명부 요구의 배경이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "텍사스 민주당 승리",
-          "reason": "공화당 텃밭이 바뀐 이유에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "텍사스 전력망 수주",
-          "reason": "국내 기업의 추가 일감에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "아마존",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "아마존이 샘 올트먼을 악당으로 그린 영화의 배급을 돌연 포기했다.",
-      "headlines": [
-        {
-          "title": "올트먼 '악역'으로 그렸더니…\"아마존, 돌연 영화 배급 포기\"",
-          "press": "wowtv.co.kr",
-          "publishedAt": "2026-12-25T12:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/215/0001277530?sid=104"
-        },
-        {
-          "title": "아마존, 스타링크 추격 진땀… 위성 발사 목표 절반 그쳐",
-          "press": "it.chosun.com",
-          "publishedAt": "2026-12-27T04:02:00.000Z",
-          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004222"
-        },
-        {
-          "title": "[미국 특징주] 아마존 위성 인터넷, 올해 발사 목표 절반 남짓 그쳐",
-          "press": "newspim.com",
-          "publishedAt": "2026-12-27T23:15:00.000Z",
-          "link": "https://www.newspim.com/news/view/20261228000056"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "아마존 재팬",
-          "searchVolume": 61900,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아마존 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아마존 활명수",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아마존 프라임",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "일본 아마존",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아마존 미국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아마존 드라마",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아마존 쇼핑",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "아마존 위성 서비스시기",
-          "reason": "발사 지연이 출시에 줄 영향에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "클레이 연구소",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "수학 난제에 AI 증명이 잇따르자 클레이 연구소가 3개 난제를 재분류했다.",
-      "headlines": [
-        {
-          "title": "세계 7대 수학 난제에 AI 증명 잇따라…클레이 연구소, 3개 재분류",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-26T23:10:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006431103?sid=105"
-        },
-        {
-          "title": "AI가 수학난제 풀면 상금 누가 받나…'리만 가설' 13억원 딜레마",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-03T01:04:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016477990?sid=104"
-        },
-        {
-          "title": "AI 연구소에 국가·교회의 공적 권한 집중…수학 난제 돌파에 인류 지식...",
-          "press": "asiatoday.co.kr",
-          "publishedAt": "2026-12-14T03:14:00.000Z",
-          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005421"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "클레이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "완주군",
@@ -5035,143 +3861,6 @@
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "북한 삼지연시 스키휴양지",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "김정은 딸 주애가 고글 없이 가죽코트를 입고 스키를 타는 모습이 또 등장했다.",
-      "headlines": [
-        {
-          "title": "북한 삼지연시 스키휴양지 전경",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-25T22:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016520697?sid=100"
-        },
-        {
-          "title": "고글도 없이 가죽코트 입고 스키…김정은 딸 주애 또 등장",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-25T23:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005369933?sid=100"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "북한",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "임 혜인",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "뉴진스 혜인의 아버지가 어도어와의 소송에 반대했고 결국 친권이 박탈됐다는 보도가 나왔다.",
-      "headlines": [
-        {
-          "title": "\"어도어와 소송 반대\" 뉴진스 혜인 아버지였다…결국 친권 박탈",
-          "press": "tvreport.co.kr",
-          "publishedAt": "2025-04-10T15:39:00.000Z",
-          "link": "https://m.entertain.naver.com/article/213/0001334089"
-        },
-        {
-          "title": "혜인, 자기주식취득 신탁계약 해지 결정",
-          "press": "digitaltoday.co.kr",
-          "publishedAt": "2026-04-09T09:56:00.000Z",
-          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=655383"
-        },
-        {
-          "title": "2년 넘는 갈등 끝 복귀...뉴진스 다시 돌풍 가능할까",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-08T19:25:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002444055?sid=103"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "임혁필 임혜인",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "임혜인 인스타",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "임혜인 직업",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "임혜인 대학",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "임혜인 학교",
-          "searchVolume": 870,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "임혜인 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "임혁필 임혜인 학교",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "임 혜인 나이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 1,
-      "carried": true
-    },
-    {
-      "issue": "30주년 노브레인 인터뷰",
-      "issueType": "entertainment",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "데뷔 30주년을 맞은 밴드 노브레인이 인터뷰에서 무대를 향한 식지 않는 열정을 밝혔다.",
-      "headlines": [
-        {
-          "title": "30주년 맞은 노브레인 인터뷰",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-25T23:00:00.000Z",
-          "link": "https://m.entertain.naver.com/article/001/0016520720"
-        },
-        {
-          "title": "30주년 맞은 밴드 노브레인 인터뷰",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-25T23:00:00.000Z",
-          "link": "https://m.entertain.naver.com/article/001/0016520712"
-        },
-        {
-          "title": "30주년 맞은 밴드 노브레인",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-25T23:00:00.000Z",
-          "link": "https://m.entertain.naver.com/article/001/0016520721"
-        }
-      ],
-      "concentrated": [],
       "nextWave": [],
       "rowCount": 0,
       "carried": true
