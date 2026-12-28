@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T19:58:09.214Z",
+ "builtAt": "2026-12-28T20:08:12.913Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,144 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "삼성",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T19:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자 ‘새해 세일 페스타’… 갤럭시폰 포함",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T20:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003713033?sid=101"
+    },
+    {
+     "title": "삼성 차세대 TV, 사용자 생활 패턴 파악해 스스로 실행",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T20:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003713024?sid=101"
+    },
+    {
+     "title": "삼성, 기술 확보 총력전 성과 본격화…내년 'HBM 1위' 노린다",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224673?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 징계 기각",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T19:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석 ‘신천지 징계’ 기각…정청래 “민주당, 공정한가”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712959?sid=100"
+    },
+    {
+     "title": "“탄핵 철회 주장하면 징계” … 위기감에 강공 나선 당청",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712949?sid=100"
+    },
+    {
+     "title": "커지는 '曺탄핵 책임론'에…유보 접고 선 그은 김민석",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224672?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "헌재 없이 탄핵심판 조희대 측",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T19:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재 “탄핵심판, 재판관 회피 없이 진행”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-28T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712950?sid=102"
+    },
+    {
+     "title": "조희대 탄핵심판 헌재서 양측 첫 공방…소추 적법성부터 쟁점",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524442?sid=102"
+    },
+    {
+     "title": "헌재 “재판관 회피없이 曺탄핵심판”… 오늘 첫 변론준비기일",
+     "press": "donga.com",
+     "publishedAt": "2026-12-28T19:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773066?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "2028",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T18:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "113만원 SK하이닉스, 목표가 105만 vs 380만원…2028년 무슨 일이",
+     "press": "segye.com",
+     "publishedAt": "2026-12-28T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186476?sid=101"
+    },
+    {
+     "title": "Cuba Military Strikes Divide 2028 Presidential Hopefuls",
+     "press": "nytimes.com",
+     "publishedAt": "2026-12-28T19:24:00.000Z",
+     "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html?partner=naver"
+    },
+    {
+     "title": "2028 LA 올림픽 앞두고 ‘그늘 부족’ 비상",
+     "press": "radiokorea.com",
+     "publishedAt": "2026-12-28T18:40:00.000Z",
+     "link": "https://www.radiokorea.com/news/article.php?uid=513988"
+    }
+   ]
+  },
   {
    "keyword": "푸틴 핀란드 미사일",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-28T19:18:00.000Z",
    "exclusive": false,
@@ -41,44 +170,11 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014411045?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "김민석 징계 기각",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T19:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘3자 연합 의혹’ 발언… 김민석 징계청원 기각",
-     "press": "donga.com",
-     "publishedAt": "2026-12-28T19:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773021?sid=100"
-    },
-    {
-     "title": "탄핵 철회도 안 하고, 퇴진도 안 하겠다는 김민석... 강공에 與 내부서...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-28T19:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974150?sid=100"
-    },
-    {
-     "title": "김민석 징계청원 기각에 정청래 \"공정한가\"… 탄핵 역풍 속 계파 갈등 불...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-28T19:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974148?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 505,
+  "flagged": 506,
   "matched": 223,
   "avgLeadMin": 1735,
   "recent": [
