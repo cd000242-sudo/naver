@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T20:38:24.491Z",
+ "builtAt": "2026-12-28T20:48:29.210Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "삼성",
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-28T19:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "연말연시 덮친 美 ‘이중 시한’…삼성ㆍSK 中 공장 긴장",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-28T20:42:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281324261750998"
+    },
     {
      "title": "[핌 포커스] '308억' 구자욱 없어도…삼성, 'PS 득점권 타율 6할' 박승규...",
      "press": "newspim.com",
@@ -33,12 +39,38 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-28T20:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003713033?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "헌재 회피 없이 탄핵심판",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T19:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재, 조 대법원장 탄핵심판 첫 변론준비기일",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-28T20:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002397053?sid=100"
     },
     {
-     "title": "삼성 차세대 TV, 사용자 생활 패턴 파악해 스스로 실행",
+     "title": "헌재 “탄핵심판, 재판관 회피 없이 진행”",
      "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T20:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003713024?sid=101"
+     "publishedAt": "2026-12-28T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003712950?sid=102"
+    },
+    {
+     "title": "[사설] 재판관 회피 거부한 헌재, 공정성 논란은 끝나지 않았다",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-28T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048286?sid=110"
     }
    ]
   },
@@ -48,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T19:10:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-28T19:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -74,45 +106,13 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004224672?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "헌재 탄핵심판 재판관 기피",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T19:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헌재 “탄핵심판, 재판관 회피 없이 진행”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712950?sid=102"
-    },
-    {
-     "title": "[사설] 재판관 회피 거부한 헌재, 공정성 논란은 끝나지 않았다",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-28T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048286?sid=110"
-    },
-    {
-     "title": "조희대 탄핵심판 헌재서 양측 첫 공방…소추 적법성부터 쟁점",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016524442?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 505,
-  "matched": 223,
-  "avgLeadMin": 1735,
+  "flagged": 504,
+  "matched": 222,
+  "avgLeadMin": 1700,
   "recent": [
    {
     "keyword": "트럼프 쿠바 추가 공격 없다",
