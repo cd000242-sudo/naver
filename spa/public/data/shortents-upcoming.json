@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T17:37:18.370Z",
+ "builtAt": "2026-12-28T17:47:22.692Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,73 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
- "candidates": [
-  {
-   "keyword": "경북대 학생총회 대법원장 규탄",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T16:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "5746명 모인 경북대…'대법원장 탄핵·정치적 도구화' 규탄(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T17:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369005?sid=102"
-    },
-    {
-     "title": "경북대 학생총회 5,746명 '전국 최대'...어둠 밝힌 청년들 \"권력, 역사 두...",
-     "press": "pn.or.kr",
-     "publishedAt": "2026-12-28T17:04:00.000Z",
-     "link": "https://www.pn.or.kr/news/articleView.html?idxno=34574"
-    },
-    {
-     "title": "대구·경북 대학생 1만여명 '대법원장 탄핵소추 규탄' 결의",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-28T17:02:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=566188"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 신천지 의혹 기각",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T16:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주당, '김민석 징계' 기각…정청래 \"공정한가? 납득 못해\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-28T17:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002472388?sid=100"
-    },
-    {
-     "title": "민주당 윤리심판원, 김민석 '신천지 개입설' 징계 청원 기각…명예훼손...",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-28T17:00:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634012"
-    },
-    {
-     "title": "與윤리심판원, '신천지 의혹 제기' 김민석 징계청원 기각",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T16:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940645?sid=100"
-    }
-   ]
-  }
- ],
+ "measured": 25,
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 506,
