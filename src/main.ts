@@ -2480,43 +2480,8 @@ async function createWindow(): Promise<void> {
     const htmlPath = path.join(publicPath, 'index.html');
     console.log('[Main] Loading HTML from:', htmlPath);
     debugLog(`[Main] Loading HTML from: ${htmlPath}`);
-    // [v2.10.240 BUG FIX] ERR_FAILED (-2) 회피 — 한글 경로 file:// 인코딩 강제
-    //   원인 후보: 한글 경로(C:\Users\박성현\...)가 file:// URL 변환 시 인코딩 누락 → Chromium loadFile 거부.
-    //   조치: loadFile 실패 시 url.pathToFileURL로 percent-encoded URL 만들어 loadURL fallback.
-    //   진단 로그도 강화 — 실패 시 정확한 에러 정보 debug.log에 기록.
-    try {
-      await mainWindow.loadFile(htmlPath);
-      console.log('[Main] HTML loaded successfully');
-      debugLog('[Main] HTML loaded successfully (loadFile)');
-    } catch (loadErr: any) {
-      const errMsg = (loadErr as Error)?.message || String(loadErr);
-      debugLog(`[Main] loadFile 실패 — fallback 시도. 원인: ${errMsg}`);
-      console.error('[Main] loadFile 실패:', errMsg);
-      // [v2.11.3 FIX] 라이선스 인증창 X 닫기 race 가드 — mainWindow destroy 후 fallback이
-      //   destroyed object에 호출되어 "Object has been destroyed" 다이얼로그가 뜨는 케이스 차단.
-      //   원인: 한글 경로 ERR_FAILED 발생 후 catch 진입 사이 사용자가 인증창을 닫아 app 종료 절차가
-      //         시작되면 mainWindow가 destroy. fallback loadURL이 destroyed window에 호출되어 throw.
-      //   조치: fallback 직전 + 직후 isDestroyed() 가드. destroy됐으면 사용자 종료 의도로 보고 silent return.
-      if (!mainWindow || mainWindow.isDestroyed()) {
-        debugLog('[Main] mainWindow가 fallback 시점에 destroy됨 — 사용자 종료로 간주, silent return');
-        return;
-      }
-      try {
-        const { pathToFileURL } = await import('url');
-        const fileUrl = pathToFileURL(htmlPath).toString();
-        debugLog(`[Main] loadURL fallback: ${fileUrl}`);
-        await mainWindow.loadURL(fileUrl);
-        debugLog('[Main] HTML loaded successfully (loadURL fallback)');
-      } catch (fallbackErr: any) {
-        const fbMsg = (fallbackErr as Error)?.message || String(fallbackErr);
-        debugLog(`[Main] loadURL fallback도 실패: ${fbMsg}`);
-        if (!mainWindow || mainWindow.isDestroyed()) {
-          debugLog('[Main] fallback 중 mainWindow destroy — silent return');
-          return;
-        }
-        throw new Error(`HTML 로드 실패 (loadFile: ${errMsg} / fallback loadURL: ${fbMsg})`);
-      }
-    }
+    // [2026-12-28] A Korean path refused by loadFile, a window closed meanwhile and a reload in the middle are all told apart there.
+    if (await openMainPage(mainWindow, htmlPath, (line) => debugLog(`[Main] ${line}`)) === 'closed') return;
 
     // ✅ [리팩토링] ipcHelpers에 mainWindow 참조 설정
     setMainWindowRef(mainWindow);
@@ -4957,6 +4922,7 @@ import { createNoticeFlag, createTrayResidency, parseQuitChoice } from './main/d
 import { completeDailyImages } from './main/services/dailyImageRefill.js';
 import { collectDailyImages, createDailyCollectDeps, dailyCollectHeadingBodies } from './main/services/dailyImageCollect.js';
 import { withPhotoHint } from './content/photoNotes.js';
+import { openMainPage } from './main/services/mainPageLoad.js';
 import { setCollectPhotosLogSink, setCollectPhotosPreviewSink } from './main/services/collectPhotosEngine.js';
 import { dailyRealPhotoLine, generateImagesRealPhotoFirst, rememberPostRealPhotoField, resolveDailyRealPhotoMode } from './main/services/realPhotoFirstMain.js';
 import type { RealPhotoField } from './image/realPhotoFirst/realPhotoField.js';

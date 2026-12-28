@@ -11,9 +11,9 @@ import { describe, expect, it } from 'vitest';
 const main = readFileSync(resolve(__dirname, '..', 'main.ts'), 'utf8').replace(/\r\n/g, '\n');
 
 describe('main window close handler is wired before the page loads', () => {
-  it('on("close") comes before loadFile(index.html) inside createWindow', () => {
+  it('on("close") comes before index.html is opened inside createWindow', () => {
     const closeAt = main.indexOf("mainWindow.on('close', (event) => {");
-    const loadAt = main.indexOf('await mainWindow.loadFile(htmlPath);');
+    const loadAt = main.indexOf('await openMainPage(mainWindow, htmlPath,');
     expect(closeAt).toBeGreaterThan(-1);
     expect(loadAt).toBeGreaterThan(-1);
     expect(closeAt).toBeLessThan(loadAt);
