@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T14:05:50.292Z",
+ "builtAt": "2026-12-28T14:15:54.503Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,33 +13,32 @@
   {
    "keyword": "김민석 징계 청원 기각",
    "sources": [
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 96,
-   "recent20": 11,
-   "press": 55,
-   "firstArticleAt": "2026-12-28T12:36:00.000Z",
+   "articles90": 82,
+   "recent20": 4,
+   "press": 52,
+   "firstArticleAt": "2026-12-28T12:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김민석 징계 기각…“납득 못해” “정의·민주 위험” 친청계 반발",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-28T14:12:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261228500754"
+    },
+    {
+     "title": "김민석 징계청원 기각…與 내홍 재점화",
+     "press": "segye.com",
+     "publishedAt": "2026-12-28T14:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186464?sid=100"
+    },
     {
      "title": "김민석 '신천지 발언' 징계 기각",
      "press": "mk.co.kr",
      "publishedAt": "2026-12-28T14:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005783873?sid=100"
-    },
-    {
-     "title": "김민석 '신천지 발언' 징계 기각…친청 \"받아들일 수 없다\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-28T13:56:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036046"
-    },
-    {
-     "title": "민주 윤리심판원, 김민석 징계청원 기각…친청계 ‘형평성 논란’ 격화",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-28T13:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003066694?sid=100"
     }
    ]
   },
@@ -48,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 84,
-   "recent20": 9,
-   "press": 51,
-   "firstArticleAt": "2026-12-28T12:36:00.000Z",
+   "articles90": 73,
+   "recent20": 3,
+   "press": 48,
+   "firstArticleAt": "2026-12-28T12:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김민석 징계 기각…“납득 못해” “정의·민주 위험” 친청계 반발",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-28T14:12:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261228500754"
+    },
+    {
+     "title": "김민석 징계청원 기각…與 내홍 재점화",
+     "press": "segye.com",
+     "publishedAt": "2026-12-28T14:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186464?sid=100"
+    },
     {
      "title": "김민석 '신천지 발언' 징계 기각…친청 \"받아들일 수 없다\"",
      "press": "m-i.kr",
      "publishedAt": "2026-12-28T13:56:00.000Z",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2036046"
-    },
-    {
-     "title": "민주 윤리심판원, 김민석 징계청원 기각…친청계 ‘형평성 논란’ 격화",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-28T13:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003066694?sid=100"
-    },
-    {
-     "title": "與윤리심판원, 김민석 '신천지 발언' 징계청원 기각…정청래·친청계 \"납...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T13:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625685?sid=100"
     }
    ]
   },
@@ -80,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
-   "recent20": 7,
-   "press": 25,
-   "firstArticleAt": "2026-12-28T12:40:00.000Z",
+   "articles90": 40,
+   "recent20": 9,
+   "press": 26,
+   "firstArticleAt": "2026-12-28T12:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유럽·중남미·중국·러시아, 쿠바 공습 규탄…국제법 위반 지적",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-28T14:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165160?sid=104"
+     "title": "駐쿠바 美대사관, 자국민에 안전 경보…\"눈에 띄지 말라\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-28T14:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014410963?sid=104"
     },
     {
-     "title": "트럼프 \"드론·미사일 프로그램 타격\"…미국, 쿠바 아바나항 군사시설 ...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-28T14:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001413858?sid=104"
+     "title": "쿠바 대통령 \"미국의 공습 명분은 중상모략·거짓\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-28T14:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540970?sid=104"
     },
     {
-     "title": "美 쿠바 공습에 국제사회 규탄… 동맹국도 확전 우려",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-28T14:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461387"
+     "title": "中 \"美 쿠바 공습 강력 규탄·즉각 중단\"…관영매체 \"서반구 지배 야욕...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T14:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625686?sid=104"
     }
    ]
   },
@@ -140,35 +139,34 @@
    ]
   },
   {
-   "keyword": "관세사",
+   "keyword": "헌재 탄핵심판 진행",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
+   "articles90": 5,
+   "recent20": 3,
    "press": 4,
-   "firstArticleAt": "2026-12-28T12:44:00.000Z",
+   "firstArticleAt": "2026-12-28T12:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "부부가 쌍으로 AI 커닝?…관세사 수석 남편도 경찰 수사",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-28T13:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001277784?sid=102"
+     "title": "조희대 탄핵심판 본격화에 靑 '거리두기'…'책임은 소추한 국회 몫' 기류",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-28T14:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171453?sid=100"
     },
     {
-     "title": "관세사 수석의 남편도 ‘AI 부정행위’ 입건",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-28T13:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003491825?sid=102"
+     "title": "헌재 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-28T14:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453131?sid=102"
     },
     {
-     "title": "딱 걸린 커닝, 들통난 정체… AI 부정행위 '관세사 수석' 남편이었다",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-28T12:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974120?sid=102"
+     "title": "헌재, 조희대 측 '재판관 회피' 요구 거부…김상환·오영준 심리 참여",
+     "press": "newsverse.kr",
+     "publishedAt": "2026-12-28T13:58:00.000Z",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12407"
     }
    ]
   },
@@ -205,105 +203,74 @@
    ]
   },
   {
-   "keyword": "헌재 탄핵심판 진행",
+   "keyword": "김수용 피어싱",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-28T12:48:00.000Z",
+   "firstArticleAt": "2026-12-28T12:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 조희대 측 '재판관 회피' 요구 거부…김상환·오영준 심리 참여",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-28T13:58:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12407"
+     "title": "김수용, 심정지 후 맞은 환갑 \"남은 인생은 보너스..하루하루 소중해\" [...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-28T14:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498530"
     },
     {
-     "title": "'재판관 회피' 없이 조희대 탄핵심판...내일 첫 변론준비기일",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-28T13:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453109?sid=102"
+     "title": "\"한번 갔다 왔다\" 김수용, 심정지 20분 사투 후 달라진 인생관 ('말자쇼...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-28T13:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413232"
     },
     {
-     "title": "국회 탄핵소추단 \"헌재 '재판부 유지' 판단 환영…당연하고 상식적\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-28T12:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974121?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "래몽래인 대표 승소",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T12:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“58억원 배상 확정” 이정재, 래몽래인 경영권 분쟁 최종 승소",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-28T13:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003712936?sid=102"
-    },
-    {
-     "title": "이정재·아티스트컴퍼니, 김동래 전 래몽래인 대표 상대 '44억' 손배소 승...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T13:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625682?sid=102"
-    },
-    {
-     "title": "이정재·아티스트컴퍼니, 래몽래인 상대 '44억' 손배소 승소 확정",
+     "title": "김수용, 환갑에 파격 변신?…\"피어싱 8개 뚫어\" 깜짝",
      "press": "news1.kr",
-     "publishedAt": "2026-12-28T12:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009368906?sid=102"
+     "publishedAt": "2026-12-28T12:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009368913"
     }
    ]
   },
   {
-   "keyword": "노종면",
+   "keyword": "관세사",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-28T12:48:00.000Z",
+   "firstArticleAt": "2026-12-28T12:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "노종면 “이 대통령, 파기환송 때 고법 판사들 탄핵해 손발 묶어야 한다...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-28T13:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054414?sid=100"
+     "title": "부부가 쌍으로 AI 커닝?…관세사 수석 남편도 경찰 수사",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-28T13:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277784?sid=102"
     },
     {
-     "title": "[김종석의 왜]與 노종면 “고법 판사도 탄핵”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-28T13:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000372191?sid=100"
+     "title": "관세사 수석의 남편도 ‘AI 부정행위’ 입건",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-28T13:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003491825?sid=102"
     },
     {
-     "title": "노종면 '고법 판사 탄핵' 발언 파장…주진우 \"이재명 죄 지우기 목적 자...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-28T12:48:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908344"
+     "title": "딱 걸린 커닝, 들통난 정체… AI 부정행위 '관세사 수석' 남편이었다",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-28T12:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974120?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 503,
+  "flagged": 504,
   "matched": 231,
   "avgLeadMin": 2072,
   "recent": [
