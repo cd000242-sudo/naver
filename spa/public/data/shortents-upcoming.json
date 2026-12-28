@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T21:58:54.452Z",
+ "builtAt": "2026-12-28T22:08:58.118Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,47 @@
  "measured": 24,
  "candidates": [
   {
+   "keyword": "안보리 긴급회의",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 23,
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-12-28T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "쿠바, 美 군사공격에 유엔 안보리·총회 긴급회의 소집 요구",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-28T22:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214484?sid=104"
+    },
+    {
+     "title": "중국·러시아, 29일 유엔 안보리 긴급회의 소집…“美 불법공격”",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-28T22:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165163?sid=104"
+    },
+    {
+     "title": "‘美 쿠바 공격’에 중·러, 유엔 안보리 긴급회의 소집…美 압박 나서",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-28T21:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742569?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "아파트",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 31,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-28T20:37:00.000Z",
+   "articles90": 30,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2026-12-28T20:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,99 +76,67 @@
    ]
   },
   {
-   "keyword": "김민석 징계청원 기각",
+   "keyword": "대법원장 탄핵 반대 결의안",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T21:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정철 \"탄핵 반대 시위 중학생, 불이익 걱정하며 연락와\"[한판승부]",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224693?sid=100"
+    },
+    {
+     "title": "전남대 이어 광주교대도 “조희대 탄핵 규탄”…무효표 제외 93.2% 찬성",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-28T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783887?sid=102"
+    },
+    {
+     "title": "경성대 학생총회, '조희대 대법원장 탄핵소추 규탄' 결의안 97.5%로 가결",
+     "press": "civicnews.com",
+     "publishedAt": "2026-12-28T21:54:00.000Z",
+     "link": "http://www.civicnews.com/news/articleView.html?idxno=40697"
+    }
+   ]
+  },
+  {
+   "keyword": "자동차",
    "sources": [
     "signal.bz",
-    "daum"
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민석 '신천지 의혹' 징계 기각.. 정청래 \"'아니면 말고식' 던지고 퉁치...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-28T21:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000088794?sid=100"
-    },
-    {
-     "title": "김민석 징계 청원 기각…정청래 \"민주당 공정한가\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-28T21:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413774?sid=102"
-    },
-    {
-     "title": "최민희 '2년 정지' 일주일 만에 김민석은 '기각'…與 징계 형평성 논란",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T21:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171477?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "2026년 12월 29일 운세",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 운세] 2026년 12월 29일 (화) 띠별운세 '다시 찾기 쉬운 자리를...",
-     "press": "dailypop.kr",
-     "publishedAt": "2026-12-28T21:30:00.000Z",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105760"
-    },
-    {
-     "title": "[오늘의 운세] 29일 화요일 나의 운세는?",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-28T21:30:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201824"
-    },
-    {
-     "title": "[오늘의 운세] 2026년 12월 29일 띠별 운세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-28T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006431963?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "조석래 회장 사망 의혹",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-28T21:00:00.000Z",
    "exclusive": true,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "조석래 공식 사인은 ‘바터팽대부암?’…조현문 “황망·참담”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-28T21:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321814?sid=102"
+     "title": "[단독] 현대제철, '차체·샤시' 간판 뗀다⋯R&D 4곳 재편해 비자동차 영...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-28T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001087663?sid=101"
     },
     {
-     "title": "[줌인] 故 조석래 효성그룹 회장 사망 수사…말기 환자 통증 치료와 살...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-28T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214475?sid=105"
+     "title": "［자동차 인사이드］현대차 체코 공장, 순이익 60% 급감…전기차 3종 생...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-28T22:00:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612290649544592bd56fbc3c_1"
     },
     {
-     "title": "효성 조석래 회장 '사망 의혹' 영장 반려 적정했나…오늘 영장심의위",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369098?sid=102"
+     "title": "[2027 K-자동차, 성장의 해법] ② 현대차그룹, 한국을 미래차 제조 허브...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-28T21:02:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261224000540"
     }
    ]
   },
@@ -145,7 +146,7 @@
     "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-28T21:21:00.000Z",
    "exclusive": false,
@@ -174,10 +175,22 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 500,
-  "matched": 228,
-  "avgLeadMin": 1637,
+  "flagged": 501,
+  "matched": 229,
+  "avgLeadMin": 1630,
   "recent": [
+   {
+    "keyword": "2026년 12월 29일 운세",
+    "hitKeyword": "12월 29일 운세",
+    "hitAt": "2026-12-29T07:00:00+09:00",
+    "leadMin": 11
+   },
+   {
+    "keyword": "조석래 회장 사망 의혹",
+    "hitKeyword": "조석래 사인 수사",
+    "hitAt": "2026-12-29T07:00:00+09:00",
+    "leadMin": 11
+   },
    {
     "keyword": "연세대 규탄 결의안 통과",
     "hitKeyword": "부산 대학 결의안 채택",
@@ -225,18 +238,6 @@
     "hitKeyword": "경북대 탄핵 규탄 가결",
     "hitAt": "2026-12-29T06:00:00+09:00",
     "leadMin": 354
-   },
-   {
-    "keyword": "경북대 총회 정족수 충족",
-    "hitKeyword": "경북대 탄핵 규탄 가결",
-    "hitAt": "2026-12-29T06:00:00+09:00",
-    "leadMin": 344
-   },
-   {
-    "keyword": "경북대 학생총회 거수표결",
-    "hitKeyword": "경북대 탄핵 규탄 가결",
-    "hitAt": "2026-12-29T06:00:00+09:00",
-    "leadMin": 324
    }
   ]
  }
