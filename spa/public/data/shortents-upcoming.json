@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T21:48:50.076Z",
+ "builtAt": "2026-12-28T21:58:54.452Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -10,6 +10,38 @@
  },
  "measured": 24,
  "candidates": [
+  {
+   "keyword": "아파트",
+   "sources": [
+    "google"
+   ],
+   "articles90": 31,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-28T20:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"새벽에 '쾅쾅' 폭발음이\"...아파트 무너져 6명 사상 [글로벌 Pick]",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-28T21:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277793?sid=104"
+    },
+    {
+     "title": "나는 솔로 31기 옥순 영호 위장이별 폭로… 집안 모욕·아파트 요구 주...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-28T21:48:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088901"
+    },
+    {
+     "title": "[실태조사 해보니] '배달라이더 출입금지' 아파트 전국 202곳",
+     "press": "labortoday.co.kr",
+     "publishedAt": "2026-12-28T21:34:00.000Z",
+     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238453"
+    }
+   ]
+  },
   {
    "keyword": "김민석 징계청원 기각",
    "sources": [
@@ -49,18 +81,12 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-28T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "[오늘의 운세] 29일 화요일 나의 운세는?",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-28T21:30:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201824"
-    },
     {
      "title": "[오늘의 운세] 2026년 12월 29일 (화) 띠별운세 '다시 찾기 쉬운 자리를...",
      "press": "dailypop.kr",
@@ -68,74 +94,16 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=105760"
     },
     {
+     "title": "[오늘의 운세] 29일 화요일 나의 운세는?",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-28T21:30:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201824"
+    },
+    {
      "title": "[오늘의 운세] 2026년 12월 29일 띠별 운세",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-28T21:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006431963?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "솔로라서2 한보름 결혼 고민",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T21:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'솔로라서2' 한보름 원형탈모 고백-이중 샴푸+결혼 고민",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-28T21:40:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97588"
-    },
-    {
-     "title": "'이혼' 조윤희, 이동건과 결혼 후회 안 한다 \"좋은 점 많아, 한번쯤 추천...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-28T21:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004479145"
-    },
-    {
-     "title": "'솔로라서2' 한보름, '돌싱' 조윤희·클라라 결혼 추천과 고민",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-28T21:32:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97587"
-    }
-   ]
-  },
-  {
-   "keyword": "독일 레버쿠젠 아파트 붕괴",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T20:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "독일 4층 아파트 붕괴‥2명 사망·10여 명 실종",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-28T21:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001544964?sid=104"
-    },
-    {
-     "title": "독일서 4층 아파트 붕괴…6명 사상·10여 명 매몰",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T20:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940669?sid=104"
-    },
-    {
-     "title": "독일 레버쿠젠서 4층 아파트 붕괴…6명 사상·10여명 매몰",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-28T20:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984599?sid=104"
     }
    ]
   },
@@ -170,13 +138,45 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009369098?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "솔로라서2 한보름",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-28T21:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'솔로라서2' 한보름 원형탈모 고백-이중 샴푸+결혼 고민",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-28T21:40:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97588"
+    },
+    {
+     "title": "'솔로라서2' 한보름, '돌싱' 조윤희·클라라 결혼 추천과 고민",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-28T21:32:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97587"
+    },
+    {
+     "title": "20대에 원형 탈모 한보름 10년째 이중 샴푸 “두피 1㎝ 처지면 얼굴 3㎝...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-28T21:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001200965"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 499,
-  "matched": 229,
-  "avgLeadMin": 1630,
+  "flagged": 500,
+  "matched": 228,
+  "avgLeadMin": 1637,
   "recent": [
    {
     "keyword": "연세대 규탄 결의안 통과",
