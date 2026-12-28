@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T05:22:34.337Z",
+ "builtAt": "2026-12-28T05:32:37.520Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,115 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 15,
  "candidates": [
   {
-   "keyword": "이재명 대통령 임명장",
+   "keyword": "대장홍대선 계양 연장 추진",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 34,
-   "recent20": 14,
-   "press": 28,
-   "firstArticleAt": "2026-12-28T04:00:00.000Z",
+   "articles90": 22,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-28T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정국 혼란 속 한준호 청와대로 부른 李대통령…李대통령 ‘정면돌파’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-28T05:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186314?sid=100"
+     "title": "인천계양에 대장홍대선 연장 추진…3기 신도시 광역교통망 확충 속도",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-28T05:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003501398?sid=101"
     },
     {
-     "title": "이재명 대통령, 한준호·강금실 등 9명에 임명장 수여…일정 비공개 해...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-28T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186313?sid=100"
+     "title": "3기 신도시 첫 입주 앞둔 계양…정부, 뒤늦게 대장홍대선 계양까지 연장",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-28T05:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000973995?sid=101"
     },
     {
-     "title": "李대통령, 친일재산조사위원장에 \"청산 마지막 기회…최선 다해달라\"",
-     "press": "mt.co.kr",
+     "title": "인천계양, S-BRT 대신 대장홍대선 연장 추진",
+     "press": "bizwork.co.kr",
+     "publishedAt": "2026-12-28T05:20:00.000Z",
+     "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=422187"
+    }
+   ]
+  },
+  {
+   "keyword": "대학가 학생총회",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 22,
+   "recent20": 1,
+   "press": 19,
+   "firstArticleAt": "2026-12-28T04:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“12인조 데뷔했으면” 난리 난 학생총회…결국 신상털이·항의 쇄도",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-28T05:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000138449?sid=102"
+    },
+    {
+     "title": "‘조희대 탄핵 규탄’ 결의 대학 26곳으로⋯오늘만 41곳 학생총회",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-28T05:12:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2665887"
+    },
+    {
+     "title": "강원 대학가도 '대법원장 탄핵 규탄' 논의 학생총회…강릉캠퍼스 첫 주...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-28T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009367968?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "지방 이전 반대 집회",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 39,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-28T04:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한국은행 등 6개 노조, 지방 이전 반대…31일 광화문 집회",
+     "press": "sisunnews.co.kr",
      "publishedAt": "2026-12-28T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005460861?sid=100"
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252399"
+    },
+    {
+     "title": "\"회원 동의 없는 지방이전 반대\"…거리로 나온 교직원공제회 직원들",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-28T05:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005861558?sid=101"
+    },
+    {
+     "title": "한은 노조 \"'정부 '정치프레임 씌우기' 그만⋯지방 이전 타당성부터 설...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-28T05:14:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2665888"
     }
    ]
   },
   {
    "keyword": "공유, 소아암 어린이 1억 기부",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-28T03:58:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-28T04:05:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -75,40 +141,9 @@
    ]
   },
   {
-   "keyword": "한은 노조 지방 이전 반대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-28T04:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[경제 직썰] 국토부 \"한은 세종 이전, '기습 포함' 아니었다\"",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-28T05:18:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=158626"
-    },
-    {
-     "title": "한은 노조 \"'정부 '정치프레임 씌우기' 그만⋯지방 이전 타당성부터 설...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-28T05:14:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2665888"
-    },
-    {
-     "title": "한은 노조, 李 압박에 정면 반박 “정치적 프레임 씌우기 그만”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T05:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697144?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "래퍼 BJ 71명 검거",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 17,
@@ -119,7 +154,7 @@
    "capped": false,
    "samples": [
     {
-     "title": "강남·이태원 클럽서 마약…래퍼·BJ 등 71명 검거",
+     "title": "강남·이태원 클럽서 마약…'쇼미더머니 출연' 래퍼 등 71명 검거",
      "press": "kookje.co.kr",
      "publishedAt": "2026-12-28T05:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000165084?sid=102"
@@ -139,17 +174,56 @@
    ]
   },
   {
-   "keyword": "리트 만점자 AI 수사",
+   "keyword": "보험사 배당 여력 확대",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T04:00:00.000Z",
+   "articles90": 16,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-28T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "보험사 이익잉여금 절반 묶었던 해약환급금준비금···39조원 줄인다",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-28T05:24:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646979"
+    },
+    {
+     "title": "보험사 해준금 확 줄었지만… 올해 배당 재개는 현대해상만?",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-28T05:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005460864?sid=101"
+    },
+    {
+     "title": "금융당국, 해약환급금준비금 39조 축소…보험사 숨통 트인다",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-28T05:14:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221455"
+    }
+   ]
+  },
+  {
+   "keyword": "경찰, 리트 AI 기록 요청",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-28T04:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경찰, '리트 만점자' 의혹에 해외 AI 본사 자료 요청…\"아직 회신 없어\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-28T05:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625385?sid=102"
+    },
     {
      "title": "'리트 만점자' 수사 경찰, 해외 AI 업체에 공조 요청",
      "press": "hankookilbo.com",
@@ -161,118 +235,112 @@
      "press": "sisunnews.co.kr",
      "publishedAt": "2026-12-28T04:58:00.000Z",
      "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252385"
-    },
-    {
-     "title": "경찰, 리트만점자 의혹 관련 구글 등 AI 업체들에 공조 요청",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-28T04:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001544813?sid=102"
     }
    ]
   },
   {
-   "keyword": "과학영재학교 지정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T04:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경남·경산·전북·충남과학고, 과학영재학교로 전환",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-28T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016523358?sid=102"
-    },
-    {
-     "title": "경남·경산·전북·충남과학고, 과기원 부설 과학영재학교 지정",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-28T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171279?sid=105"
-    },
-    {
-     "title": "충남과학고, KAIST 부설 과학영재학교 된다…2029년 개교",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-28T04:48:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107724"
-    }
-   ]
-  },
-  {
-   "keyword": "이해욱 회장 사과 촉구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T03:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'갑질 논란' 회장에 경고 \"31일까지 사과 없으면 셧다운\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-28T04:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540892?sid=102"
-    },
-    {
-     "title": "건설노동자들, DL 본사 앞 집회…\"이해욱, 직원에 직접 사과해라\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-28T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014409700?sid=102"
-    },
-    {
-     "title": "[AT 포토] 건설노조 DL 본사앞 시위…\"이해욱 회장, 직접 사과하라\"",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-28T03:56:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261228500211"
-    }
-   ]
-  },
-  {
-   "keyword": "과천선",
+   "keyword": "공군",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-28T04:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "의왕시 2026년 10대 뉴스 1위 '위례~과천선 의왕 연장'",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-28T04:38:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088774"
+     "title": "F-35A 운용 공군부대서 코스프레 행사…\"근무평정 앞두고 사실상 강제\" ...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-28T05:22:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333391"
     },
     {
-     "title": "의왕시 올해 10대 뉴스 발표...1위 위례~과천선 연장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-28T04:36:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261228000666"
+     "title": "공군, 올해를 빛낸 인물·단체 선정… 12개 팀 수상",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-28T05:12:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099926"
     },
     {
-     "title": "의왕시, 올해 10대 뉴스 1위에 ‘위례~과천선 의왕 연장 국가철도망 구...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-28T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000138425?sid=102"
+     "title": "[더벨][i-point] 아이티센엔텍, 380억 공군전술C4I체계 성능개량 착수",
+     "press": "thebell.co.kr",
+     "publishedAt": "2026-12-28T05:02:00.000Z",
+     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612280948198920107848"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 SK하이닉스 협력",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T04:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "中매체 \"韓 반도체 美에만 의존 한계\"…협력 강화 촉구",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-28T05:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224490?sid=104"
+    },
+    {
+     "title": "[반도체 패권 上] 삼성전자·SK하이닉스가 바꾼 메모리 시장…빅테크 물...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-28T05:04:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573788"
+    },
+    {
+     "title": "中 관영지, SK하이닉스 HBM4E 양산에 \"중국과 협력 강화해야\"",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-28T05:02:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855727"
+    }
+   ]
+  },
+  {
+   "keyword": "조석래 사망 의혹 수사 확대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T04:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘조석래 사망 의혹’에 입 연 차남 조현문?“진실 밝혀져야”",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-28T05:22:00.000Z",
+     "link": "https://www.viva100.com/article/20261228500711"
+    },
+    {
+     "title": "효성 차남 조현문, 故 조석래 회장 사망 의혹에 “황망하고 참담”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-28T05:08:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2665883"
+    },
+    {
+     "title": "故 조석래 효성 명예회장 사망의혹…조현문 전 부사장 \"진실 밝혀져야\"",
+     "press": "financialreview.co.kr",
+     "publishedAt": "2026-12-28T04:32:00.000Z",
+     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47520"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 533,
-  "matched": 229,
-  "avgLeadMin": 1511,
+  "flagged": 534,
+  "matched": 228,
+  "avgLeadMin": 1517,
   "recent": [
    {
     "keyword": "강남 이태원 마약사범 검거",
