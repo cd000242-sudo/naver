@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T04:52:23.418Z",
+ "builtAt": "2026-12-28T05:02:26.987Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,45 +13,109 @@
   {
    "keyword": "이재명 대통령 임명장",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 22,
-   "recent20": 7,
-   "press": 22,
-   "firstArticleAt": "2026-12-28T03:29:00.000Z",
+   "recent20": 5,
+   "press": 21,
+   "firstArticleAt": "2026-12-28T03:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 한준호·강금실 등 신임 장관급 인사에 임명장 수여",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-28T04:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006431646?sid=100"
+    },
+    {
+     "title": "[포토타임] 이 대통령, 청와대서 한준호 행안부 장관 등 9명에 임명장 수...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-28T04:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575616?sid=100"
+    },
     {
      "title": "李대통령, 한준호·강금실 등에 임명장 수여…일정 사전 공개 안 해",
      "press": "m-i.kr",
      "publishedAt": "2026-12-28T04:50:00.000Z",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2035845"
+    }
+   ]
+  },
+  {
+   "keyword": "공유, 소아암 1억 기부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-28T03:37:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'천천히 강렬하게' 배우 공유, 소아암 치료비 1억원 기부",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-28T04:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940442?sid=102"
     },
     {
-     "title": "이 대통령, 한준호·강금실 등 장관 임명장 수여…임명 14일 만",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-28T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321280?sid=100"
+     "title": "공유, 소아암 어린이들 위해 또 1억 기부…마음까지 따뜻한 남자 [공식...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-28T04:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332654"
     },
     {
-     "title": "이 대통령, 한준호 등 임명장 수여…국정 성과로 '정면승부' 기조",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-28T04:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984498?sid=102"
+     "title": "공유, 소아암 어린이 위해 1억 원 기부… 8년 만에 다시 전한 따뜻한 마...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-28T04:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000973978"
+    }
+   ]
+  },
+  {
+   "keyword": "지방 이전 반대 노조 집회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 12,
+   "press": 14,
+   "firstArticleAt": "2026-12-28T03:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "금융기관 6곳 노조, 31일 지방 이전 반대 결의대회…주최 측 5000명 추산",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-28T05:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794351"
+    },
+    {
+     "title": "한은 노조, '지방이전 추진 과정 규명' 요구⋯오늘부터 국회 찾는다",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-28T05:00:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2665831"
+    },
+    {
+     "title": "한은·예보·코트라·서울보증·KIC·교원공제회 노조, 지방이전 반대 3...",
+     "press": "hbnpress.com",
+     "publishedAt": "2026-12-28T04:52:00.000Z",
+     "link": "https://hbnpress.com/news/view/1065588071537039"
     }
    ]
   },
   {
    "keyword": "실조찬 수지 노력",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-28T03:27:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-28T03:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,15 +140,46 @@
    ]
   },
   {
+   "keyword": "중국 SK하이닉스 협력",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T04:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "中, SK하이닉스 HBM4E 기술력 주목…美 반도체 규제 속 한국에 협력 손짓",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-28T04:58:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573786"
+    },
+    {
+     "title": "SK하이닉스 HBM4E 세계 최초 양산…중국 관영매체도 한국 반도체 기술 주...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-28T04:56:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099638"
+    },
+    {
+     "title": "中관영지, SK하이닉스 차세대 메모리 양산에 한중 협력 요구",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-28T04:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940423?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "이해욱 회장 사과 촉구",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T03:28:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-28T03:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -113,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T03:24:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-28T03:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -147,7 +242,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-28T04:29:00.000Z",
    "exclusive": false,
@@ -172,45 +267,13 @@
      "link": "https://n.news.naver.com/mnews/article/666/0000138425?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "중국 SK하이닉스 협력",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T04:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "中관영지, SK하이닉스 차세대 메모리 양산에 한중 협력 요구",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940423?sid=104"
-    },
-    {
-     "title": "\"좌시하지 않겠다\" 美 때리더니…'SK하닉' 띄운 중국의 속내",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-28T04:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005370350?sid=104"
-    },
-    {
-     "title": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-28T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625327?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 539,
-  "matched": 231,
-  "avgLeadMin": 1504,
+  "flagged": 538,
+  "matched": 229,
+  "avgLeadMin": 1515,
   "recent": [
    {
     "keyword": "트럼프 아이젠코트 회담",
