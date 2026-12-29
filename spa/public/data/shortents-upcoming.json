@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T04:25:41.412Z",
+ "builtAt": "2026-12-29T04:35:44.543Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "트럼프 쿠바 군사행동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 7,
-   "press": 22,
-   "firstArticleAt": "2026-12-29T03:03:00.000Z",
+   "articles90": 31,
+   "recent20": 8,
+   "press": 24,
+   "firstArticleAt": "2026-12-29T03:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미국의 쿠바 군사시설 공습, 배경과 향후 파장",
-     "press": "ilyosisa.co.kr",
-     "publishedAt": "2026-12-29T04:20:00.000Z",
-     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259849"
+     "title": "[美 쿠바 공습] 마이애미선 환호, 아바나선 분노…세계 곳곳서 반전 시...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-29T04:32:00.000Z",
+     "link": "https://www.ajunews.com/view/20261229130052541"
     },
     {
-     "title": "쿠바, '美 침략행위에 주권적 권리 포기 않고 강력 대응할 것'",
-     "press": "tongilnews.com",
-     "publishedAt": "2026-12-29T04:18:00.000Z",
-     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218709"
+     "title": "“쿠바는 이란이 아니다”…美 공습에도 코스피 5200 회복, 유가·금값 ...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-29T04:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575890?sid=101"
     },
     {
-     "title": "쿠바계 美국민 73% “군사행동 지지”…세대별론 갈려",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-29T04:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697528?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "발언하는 이재명 대통령",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T03:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령 \"행정·공공기관 이전, 지방 경제·산업 기반 구축에 정부 역...",
-     "press": "korea.kr",
-     "publishedAt": "2026-12-29T04:22:00.000Z",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978913&call_from=naver_news"
-    },
-    {
-     "title": "정점식 “이재명 정권, 공소 취소 총동원 체제 돌입…수사관 강제징용 ...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-29T04:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003066797?sid=100"
-    },
-    {
-     "title": "이 대통령 \"대통령의 친구들, 돌맹이 도움 필요해\" 의미는? [시사정각]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-29T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453389?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "예산 화학공장 폭발 사망",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상",
-     "press": "fpn119.co.kr",
-     "publishedAt": "2026-12-29T04:08:00.000Z",
-     "link": "http://fpn119.co.kr/261529"
-    },
-    {
-     "title": "충남 예산 화학물질 공장서 불…노동자 1명 사망·2명 부상",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-29T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002839015?sid=102"
-    },
-    {
-     "title": "충남 예산 예당산단 화학공장서 폭발 화재…1명 사망·2명 중태",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-29T04:04:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726405"
-    }
-   ]
-  },
-  {
-   "keyword": "성착취 청소년 보호",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 28,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토]성착취 피해·가정 밖 청소년 보호 강화 방안 발표하는 윤세진 정...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-29T03:02:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011360"
-    },
-    {
-     "title": "‘제2의 성북구 사건 막는다’…정부, 가정 밖 청소년 보호 강화",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432198?sid=102"
-    },
-    {
-     "title": "\"성착취 피해 확인 즉시 청소년센터 연계\" 법개정 추진",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224826?sid=102"
+     "title": "쿠바에 폭탄 떨어졌는데…세계 금융시장은 '잠잠'",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-29T04:28:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946036"
     }
    ]
   },
@@ -143,166 +47,170 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
+   "articles90": 15,
+   "recent20": 6,
+   "press": 13,
    "firstArticleAt": "2026-12-29T03:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "선관위 특검 수사기간 2차 연장…내년 2월 3일까지",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322100?sid=102"
+     "title": "선관위특검 수사기간 2차 연장…법 개정 없으면 2월3일까지",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T04:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224846?sid=102"
     },
     {
-     "title": "선관위 특검 수사 2차 연장…내년 2월 3일까지 계속",
-     "press": "gukjenews.com",
+     "title": "선관위특검, 수사기간 2차 연장…내년 2월 3일까지",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-29T04:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165196?sid=100"
+    },
+    {
+     "title": "선관위 특검, 수사기간 2차 연장…내년 2월3일까지 수사",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T04:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171739?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "예산 화학공장 폭발 사망",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T03:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "예산 화학공장 폭발 화재…외주 노동자 1명 사망·직원 2명 중상",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-29T04:30:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312752"
+    },
+    {
+     "title": "충남 예산 화학물질 제조공장서 폭발·화재… 1명 사망·2명 부상",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-29T04:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196898?sid=102"
+    },
+    {
+     "title": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상",
+     "press": "fpn119.co.kr",
      "publishedAt": "2026-12-29T04:08:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795448"
-    },
-    {
-     "title": "선관위특검, 내년 2월 3일까지 수사…2차 연장 승인",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-29T04:06:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100401"
+     "link": "http://fpn119.co.kr/261529"
     }
    ]
   },
   {
-   "keyword": "2027시즌 역대 최대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T03:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[KLPGA] 2027시즌 일정 발표..30개 대회·총상금 368억 원",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-29T04:23:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751851"
-    },
-    {
-     "title": "KLPGA, 2027시즌 정규투어 30개 대회…총상금 368억 원 '역대 최대'",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-29T04:21:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/055/0001413885"
-    },
-    {
-     "title": "KLPGA 2027시즌 30개 대회…총상금 368억원 역대 최대",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T04:20:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/016/0002742899"
-    }
-   ]
-  },
-  {
-   "keyword": "의원총회 정점식 원내대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T02:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정점식 “조희대 탄핵 원점 재검토…국회 전원위원회 소집 요구할 것”",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-29T04:14:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261229500504"
-    },
-    {
-     "title": "정점식 \"曺 탄핵 원점 재검토 위한 국회의원 전원위원회 소집 요구 제안...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T03:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625937?sid=100"
-    },
-    {
-     "title": "국민의례하는 정점식 원내대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T03:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009370007?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "카카오클라우드 해킹 정보유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T03:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "카카오클라우드 관리자 계정 뚫렸다, NHN·네이버 이어 한 달 새 클라우...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-29T04:24:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/263332"
-    },
-    {
-     "title": "카카오클라우드도 뚫렸다‥개인·접속인증 정보 유출",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-29T04:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545073?sid=101"
-    },
-    {
-     "title": "네이버·카카오마저 나란히 뚫렸다…해킹에 클라우드 ‘수난시대’",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-29T04:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005784050?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "세액공제",
+   "keyword": "가수",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 7,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T04:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-29T03:23:00.000Z",
+   "exclusive": true,
+   "capped": true,
    "samples": [
     {
-     "title": "주말부부 월세 세액공제 각자 받는다… 주택청약 300만원도 31일까지",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-29T04:20:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088979"
+     "title": "LG생활건강, 닥터노비드 새 앰버서더에 가수 존박",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-29T04:34:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143614"
     },
     {
-     "title": "연금저축 IRP 세액공제 900만원 막차… 31일 마감 IRP는 오후 4시대",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-29T04:20:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088975"
+     "title": "LG생활건강 닥터노비드, 가수 존박 브랜드 앰버서더로 발탁",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-29T04:14:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518741"
     },
     {
-     "title": "연말정산 절세 마지막 기회…연금저축·IRP 세액공제 얼마나 받나",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-29T04:20:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104055"
+     "title": "LG생활건강, 두피 관리 브랜드 '닥터노비드' 새 앰배서더에 가수 존박",
+     "press": "hbnpress.com",
+     "publishedAt": "2026-12-29T04:10:00.000Z",
+     "link": "https://hbnpress.com/news/view/1065585984983575"
     }
    ]
   },
   {
-   "keyword": "투어스 지훈 A형 독감으로 불참",
+   "keyword": "예금",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 13,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T03:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "은행 주택담보대출 금리 7개월 만에 내려…예금 금리는 상승",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-29T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413883?sid=101"
+    },
+    {
+     "title": "[금융가 소식] KB국민은행, 최고 연 4.1% 예금 출시…신한 슈퍼SOL 1300만...",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-29T03:56:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065581940724993"
+    },
+    {
+     "title": "예금보험공사 강제이전 반대 총력투쟁",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009369995?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 대표 헌법 좌담회 참석",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T03:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "원내 5당 초청 헌법 전문가 좌담회",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-29T04:34:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795483"
+    },
+    {
+     "title": "[헤럴드pic] 물 마시는 김민석 대표",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742881?sid=100"
+    },
+    {
+     "title": "[헤럴드pic] 원내5당 초청 헌법 전문가 좌담회 참석한 김민석 대표",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742883?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "투어스 지훈 독감으로 불참",
+   "sources": [
+    "signal.bz",
+    "nate"
    ],
    "articles90": 4,
    "recent20": 0,
@@ -330,46 +238,20 @@
      "link": "https://m.entertain.naver.com/article/311/0002094143"
     }
    ]
-  },
-  {
-   "keyword": "김민석 대표, 헌법 좌담회 참석",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T03:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[헤럴드pic] 원내5당 초청 헌법 전문가 좌담회 참석한 김민석 대표",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742883?sid=100"
-    },
-    {
-     "title": "[헤럴드pic] 물 마시는 김민석 대표",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742881?sid=100"
-    },
-    {
-     "title": "조희대 대법원장 탄핵심판 '헌법적 쟁점과 진단'",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369961?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 488,
-  "matched": 202,
-  "avgLeadMin": 1510,
+  "matched": 199,
+  "avgLeadMin": 1478,
   "recent": [
+   {
+    "keyword": "이수근 첫째 아들 졸업",
+    "hitKeyword": "이수근 아들 졸업",
+    "hitAt": "2026-12-29T13:30:00+09:00",
+    "leadMin": 301
+   },
    {
     "keyword": "남벌",
     "hitKeyword": "남벌 초호화 라인업",
@@ -423,12 +305,6 @@
     "hitKeyword": "대학가 조희대 탄핵 규탄",
     "hitAt": "2026-12-29T11:00:00+09:00",
     "leadMin": 895
-   },
-   {
-    "keyword": "헌재 조희대 탄핵심판 진행",
-    "hitKeyword": "대학가 조희대 탄핵 규탄",
-    "hitAt": "2026-12-29T11:00:00+09:00",
-    "leadMin": 614
    }
   ]
  }
