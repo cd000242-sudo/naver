@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T07:06:49.652Z",
+ "builtAt": "2026-12-29T07:16:53.477Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,35 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "국회 본회의 통과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 66,
-   "recent20": 20,
-   "press": 33,
-   "firstArticleAt": "2026-12-29T06:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청해부대 작전구역 오만 남방까지 확대…파병 연장 동의안 4건 국회 통...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-29T07:06:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908462"
-    },
-    {
-     "title": "일몰법안 8건 중 3건 국회 통과...국힘, 나머지는 필버",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-29T07:02:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240686"
-    },
-    {
-     "title": "올해 마지막 본회의에도 필리버스터…일몰법 처리 '미지수'",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-29T07:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261229153727217"
-    }
-   ]
-  },
-  {
    "keyword": "포천~철원 고속도로 예타 통과",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 31,
-   "recent20": 5,
-   "press": 27,
-   "firstArticleAt": "2026-12-29T05:40:00.000Z",
+   "recent20": 9,
+   "press": 26,
+   "firstArticleAt": "2026-12-29T05:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[풀영상] 포천~철원 고속도로 건설사업 예비타당성조사 통과",
-     "press": "kado.net",
-     "publishedAt": "2026-12-29T07:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219632?sid=102"
+     "title": "포천~철원 고속도로 신설·창원~진영 고속도로 확장 예타 통과",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-29T07:16:00.000Z",
+     "link": "https://www.ajunews.com/view/20261229160929408"
     },
     {
-     "title": "27년 기다림 끝…포천~철원 고속도로 예타 통과",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-29T07:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002472500?sid=102"
+     "title": "'포천~철원 고속도로' 예타 통과…이동시간 40분→15분 단축",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T07:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009370869?sid=102"
     },
     {
-     "title": "고속도로 예타 통과 발표하는 김동일 철원군수",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T07:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526190?sid=101"
+     "title": "강원 북부권 숙원 사업 ‘포천~철원 고속도로’ 예타 통과",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-29T07:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843358?sid=102"
     }
    ]
   },
@@ -80,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-29T05:37:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-29T05:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -114,14 +82,20 @@
     "nate"
    ],
    "articles90": 16,
-   "recent20": 2,
+   "recent20": 1,
    "press": 16,
-   "firstArticleAt": "2026-12-29T05:42:00.000Z",
+   "firstArticleAt": "2026-12-29T05:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "안보현, 올해도 1억 원 기부…소아암·희귀질환 환아 지원",
+     "title": "배우 안보현 소아암 등 의료비 지원 위해 1억 원 기부",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T07:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004224942"
+    },
+    {
+     "title": "안보현, 올해도 1억원 기부…소아암·희귀질환 환아 지원",
      "press": "mediapen.com",
      "publishedAt": "2026-12-29T06:56:00.000Z",
      "link": "https://www.mediapen.com/news/view/1147766"
@@ -131,12 +105,6 @@
      "press": "maxmovie.com",
      "publishedAt": "2026-12-29T06:50:00.000Z",
      "link": "https://www.maxmovie.com/news/articleView.html?idxno=503688"
-    },
-    {
-     "title": "안보현, 백혈병재단 1억 기부…\"소아암 환아 위한, 큰 선물\"",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-29T06:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000133537"
     }
    ]
   },
@@ -146,12 +114,18 @@
     "signal.bz"
    ],
    "articles90": 14,
-   "recent20": 5,
+   "recent20": 3,
    "press": 14,
-   "firstArticleAt": "2026-12-29T05:42:00.000Z",
+   "firstArticleAt": "2026-12-29T05:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 한준호 행안장관에 \"가짜뉴스 대응 챙겨보실랍니까\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-29T07:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000145293?sid=100"
+    },
     {
      "title": "이 대통령 \"조직 이기주의에 흔들림 안 돼\"...한준호에 가짜뉴스 대응 ...",
      "press": "ytn.co.kr",
@@ -163,12 +137,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-29T07:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000566212?sid=100"
-    },
-    {
-     "title": "李대통령 “한준호 장관이 챙겨보시라”…계곡정비 일자리·가짜뉴스 대...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-29T06:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186629?sid=100"
     }
    ]
   },
@@ -178,12 +146,18 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T05:39:00.000Z",
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-29T06:01:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[美 쿠바 공습] 美 에너지 안보 위협?…\"이란과 달리 방해 역량 한계\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T07:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413045?sid=104"
+    },
     {
      "title": "'美 쿠바 공습' 고향이 폭격당했는데, 1530억 투수 왜 \"쿠바 자유 만세!...",
      "press": "xportsnews.com",
@@ -195,12 +169,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-29T06:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005626097?sid=100"
-    },
-    {
-     "title": "[美 쿠바 공습] 명령부터 폭격까지 32분…공중급유·스텔스기로 정밀 타...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T06:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014412846?sid=104"
     }
    ]
   },
@@ -210,10 +178,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 49,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T05:39:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T06:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -230,19 +198,19 @@
      "link": "https://m.sports.naver.com/golf/article/005/0001894071"
     },
     {
-     "title": "프로골퍼 이예원, 사랑의열매 '아너 소사이어티' 가입",
-     "press": "m-i.kr",
+     "title": "사랑의열매, 이예원 프로골퍼 고액 기부자 모임 ‘아너 소사이어티’ 등...",
+     "press": "segyebiz.com",
      "publishedAt": "2026-12-29T06:04:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036379"
+     "link": "http://www.segyebiz.com/newsView/20261229511421?OutUrl=naver"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 480,
-  "matched": 202,
-  "avgLeadMin": 1182,
+  "flagged": 475,
+  "matched": 200,
+  "avgLeadMin": 1189,
   "recent": [
    {
     "keyword": "전북대 규탄 결의",
