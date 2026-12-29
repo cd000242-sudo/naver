@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T21:48:14.459Z",
+ "builtAt": "2026-12-29T21:58:18.385Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,63 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 7,
+   "articles90": 18,
+   "recent20": 6,
    "press": 15,
-   "firstArticleAt": "2026-12-29T20:43:00.000Z",
+   "firstArticleAt": "2026-12-29T20:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-29T21:56:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793468"
+    },
+    {
+     "title": "짓눌린 투심 '구글 악재' 겹쳤다…마이크론 4%·오라클 2% ↓",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-29T21:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277936?sid=101"
+    },
     {
      "title": "구글 ‘제미나이 4’ 코드 해킹으로 유출…FBI 수사 착수",
      "press": "segye.com",
      "publishedAt": "2026-12-29T21:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004186824?sid=105"
-    },
-    {
-     "title": "구글 해킹·국채금리 부담에 뉴욕증시 이틀째 하락-[글로벌 마감 시황]",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-29T21:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001277933?sid=101"
-    },
-    {
-     "title": "뉴욕증시, 국채금리 급등·구글 AI 코드 유출에 이틀째 하락…산타 랠리...",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-29T21:46:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104110"
     }
    ]
   },
   {
    "keyword": "mbc 방송연예대상",
    "sources": [
-    "google",
-    "daum"
+    "google"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T20:20:00.000Z",
+   "articles90": 21,
+   "recent20": 7,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T20:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김연경, 신인상 1년 만에 MBC 연예대상 수상",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-29T21:46:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666618"
-    },
-    {
-     "title": "김연경 MBC 연예대상 대상 수상-체육인 대세 증명",
+     "title": "MBC 연예대상 김민, 수상 직후 퇴장 \"행복해서 소감 깜빡\"",
      "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-29T21:34:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97663"
+     "publishedAt": "2026-12-29T21:54:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97666"
     },
     {
-     "title": "신인상 1년 만에 대상… 김연경, MBC 예능 역사 새로 썼다(종합)",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T21:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006432531"
+     "title": "'원정 도박·뎅기열' 신정환, MBC 연예대상서 이름 불렸다",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T21:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014413776"
+    },
+    {
+     "title": "'2026 MBC 연예대상' 최초 외국인 MC 미나미…리센느, 여자 신인상까지 ...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T21:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856185"
     }
    ]
   },
