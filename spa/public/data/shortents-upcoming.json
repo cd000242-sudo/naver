@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T16:36:13.500Z",
+ "builtAt": "2026-12-29T16:46:18.394Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,66 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 규탄 결의안",
+   "keyword": "ai",
    "sources": [
-    "signal.bz",
+    "google"
+   ],
+   "articles90": 36,
+   "recent20": 6,
+   "press": 21,
+   "firstArticleAt": "2026-12-29T15:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[취재수첩] 공포영화보다 더 무서운 'AI 계급사회'",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-29T16:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005371203?sid=110"
+    },
+    {
+     "title": "장현국, 주식회사원 최대주주 오른다…\"AI 게임 플랫폼 구축에 총력\"",
+     "press": "apnews.kr",
+     "publishedAt": "2026-12-29T16:38:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054741"
+    },
+    {
+     "title": "경복대 AID사업단, P-AI Automation 공모 성료…8개 팀 수상",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-29T16:36:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261230026069397"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵 반대",
+   "sources": [
     "nate"
    ],
-   "articles90": 35,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-29T15:07:00.000Z",
+   "articles90": 31,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-29T15:19:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "명지대·홍익대, 조희대 탄핵소추 규탄 결의…찬성률 95.2%·98.8%",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-29T16:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796110"
+    },
+    {
+     "title": "'대법원장 탄핵 규탄 결의안' 전국 68개 대학총회서 가결…5곳 중 4곳 찬...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T16:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172016?sid=102"
+    },
     {
      "title": "인하대·충남대 등 전국 대학서 '조희대 탄핵소추 규탄' 결의",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-29T16:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016526688?sid=102"
-    },
-    {
-     "title": "진주교대 학생총회, 대법원장 탄핵소추 규탄 결의안 채택",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-29T16:28:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795513"
-    },
-    {
-     "title": "“여당이 사법질서 무너트려 화나”…충북대 학생들 “대법원장 탄핵 규...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-29T16:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576090?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "ai",
-   "sources": [
-    "google"
-   ],
-   "articles90": 38,
-   "recent20": 7,
-   "press": 20,
-   "firstArticleAt": "2026-12-29T15:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다",
-     "press": "dailysecu.com",
-     "publishedAt": "2026-12-29T16:32:00.000Z",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210592"
-    },
-    {
-     "title": "머스크·저커버그 등 AI업계 수장 5명, 내년 2월 美 의회 선다",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T16:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371428?sid=104"
-    },
-    {
-     "title": "美 하원, 내년 2월 머스크·저커버그·아모데이 등 AI 5개사 CEO 청문회",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-29T16:30:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451784"
     }
    ]
   },
@@ -80,30 +79,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 23,
-   "recent20": 13,
-   "press": 15,
+   "articles90": 27,
+   "recent20": 11,
+   "press": 18,
    "firstArticleAt": "2026-12-29T15:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김연경 대상·김민 돌발 퇴장… 웃음과 눈물 오간 '2026 MBC 연예대상' [...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-29T16:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000974380"
+     "title": "\"이변의 주인공=김연경\" 생애 첫 대상 수상…'신연경2' 4관왕 돌풍[MBC 연...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-29T16:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000645896"
     },
     {
-     "title": "김연경, 유재석 10번째 대상 막았다…18년 만에 운동선수 대상, 최초 여...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-29T16:34:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856143"
+     "title": "하하, '올해의 예능인상' 수상에 깜짝 \"대상 후보인 거냐\" (방송연예대상...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-29T16:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332934"
     },
     {
-     "title": "김연경 첫 연예대상 수상, 유재석 10번째 대상 수상 막았다 (MBC 연예대상...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-29T16:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001201277"
+     "title": "김연경, 연예대상",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-29T16:42:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313189"
     }
    ]
   },
@@ -112,30 +111,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 8,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-12-29T15:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "\"이변의 주인공=김연경\" 생애 첫 대상 수상…'신연경2' 4관왕 돌풍[MBC 연...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-29T16:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000645896"
+    },
+    {
+     "title": "［종합］‘2026 MBC 방송연예대상’ 김연경, 대상 수상..“믿기지 않아...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-29T16:36:00.000Z",
+     "link": "http://www.breaknews.com/1265272"
+    },
+    {
      "title": "MBC 방송연예대상 최우수상 주인공은 허경환→'아내·2세' 언급하며 '오...",
      "press": "mhnse.com",
      "publishedAt": "2026-12-29T16:02:00.000Z",
      "link": "https://m.entertain.naver.com/article/445/0000502817"
-    },
-    {
-     "title": "[MBC방송연예대상] 허경환, 최우수상⋯\"이젠 축하해줄 두 명 있다\" 눈물...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-29T15:54:00.000Z",
-     "link": "http://www.joynews24.com/view/9993285"
-    },
-    {
-     "title": "구성환, 수상소감서 밝힌 전현무 미담…\"반려견 떠난 날 '괜찮냐' 연락해...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T15:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094374"
     }
    ]
   },
@@ -145,10 +144,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
+   "articles90": 4,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T15:08:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-29T15:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -159,57 +158,25 @@
      "link": "https://www.bntnews.co.kr/article/view/bnt202612300002"
     },
     {
-     "title": "'식비 250만원' 김정아, ♥김진수 우승에 또 통 큰 내조[동상이몽2][★밤...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-29T15:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498799"
-    },
-    {
      "title": "'동상이몽2' 축구선수 김진수, 손흥민 가면 장난 실패 후 반전 영상편지",
      "press": "slist.kr",
      "publishedAt": "2026-12-29T15:26:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=793462"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 신천지 의혹 징계 기각",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T15:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정청래, 김민석 징계 청원 기각에 '면죄부'…최민희와 형평성 제기",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-29T16:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796108"
     },
     {
-     "title": "친청 “엄청난 분노”… ‘김민석 기각’ 집단반발",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-29T15:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018269?sid=100"
-    },
-    {
-     "title": "정청래, 김민석 징계 기각에 \"면죄부 준 것… 민주당 신뢰·공정 위기\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-29T15:18:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461823"
+     "title": "'식비 250만원' 김정아, ♥김진수 우승에 또 통 큰 내조[동상이몽2][★밤...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-29T15:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498799"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 540,
-  "matched": 216,
-  "avgLeadMin": 824,
+  "flagged": 539,
+  "matched": 215,
+  "avgLeadMin": 791,
   "recent": [
    {
     "keyword": "에이전틱 AI 개인정보 안내서",
