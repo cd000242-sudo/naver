@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T23:18:48.356Z",
+ "builtAt": "2026-12-29T23:28:51.921Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "김정은 트럼프 적대정책",
@@ -16,41 +16,42 @@
     "signal.bz"
    ],
    "articles90": 43,
-   "recent20": 6,
-   "press": 37,
-   "firstArticleAt": "2026-12-29T21:49:00.000Z",
+   "recent20": 5,
+   "press": 39,
+   "firstArticleAt": "2026-12-29T22:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 \"美 적대정책 철회시 못지낼 것 없어…韓은 철저히 배척\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-29T23:12:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036562"
+     "title": "김정은 \"트럼프엔 좋은 감정…한국은 무조건 배척\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T23:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941069?sid=100"
     },
     {
-     "title": "김정은 \"ICBM 3곳에 전개...내년 1월 이동식 추가 운용\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-29T23:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453798?sid=100"
+     "title": "김정은 “적대정책 철회하면 美와 좋게 지낼 것…韓은 철저한 무시”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-29T23:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697832?sid=100"
     },
     {
-     "title": "김정은 \"트럼프에 아직 좋은 감정…韓은 '철저한 무시' 원칙\"",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-29T23:08:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899570"
+     "title": "김정은 \"철저한 무시로 한국 다룰 것\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-29T23:18:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240690"
     }
    ]
   },
   {
    "keyword": "구글 제미나이 코드 유출",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 25,
-   "recent20": 7,
-   "press": 24,
-   "firstArticleAt": "2026-12-29T21:49:00.000Z",
+   "articles90": 23,
+   "recent20": 1,
+   "press": 23,
+   "firstArticleAt": "2026-12-29T21:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,15 +76,110 @@
    ]
   },
   {
-   "keyword": "이병헌 이민정 딸 울음",
+   "keyword": "이란, 한국 결정 책임져야",
    "sources": [
-    "signal.bz",
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-29T22:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이란, 파병연장안 가결에 \"韓, 근시안적 결정 책임져야\"",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-29T23:26:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892422"
+    },
+    {
+     "title": "이란, 청해부대 작전구역 확대에 강력 반발... \"한국 정부, 결과에 책임...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-29T23:22:00.000Z",
+     "link": "https://www.insight.co.kr/news/587924"
+    },
+    {
+     "title": "청해부대 작전구역 넓히자 이란 반발…“한국, 결정에 책임져야”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T23:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002743153?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "필라델피아 반도체 지수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "올해 마지막 거래일 반도체 약세…프리마켓서 삼전닉스 2%대 하락 [마켓...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-29T23:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697834?sid=101"
+    },
+    {
+     "title": "뉴욕증시 3대 지수 일제히 하락…필라델피아 반도체 1.9%↓ [투자360]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T23:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002743155?sid=101"
+    },
+    {
+     "title": "삼전·SK하닉, 프리마켓서 2%대 동반 하락…美반도체 약세 여파",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413847?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김민 묵언소감 이유는?",
+   "sources": [
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2026-12-29T21:49:00.000Z",
+   "firstArticleAt": "2026-12-29T22:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'신인상' 김민이 따라 한 최민수 수상소감 뭐길래…'레전드 영상' 속 숨...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-29T23:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094411"
+    },
+    {
+     "title": "김민 MBC 연예대상 침묵 패싱-건망증? 최민수 흉내?",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-29T23:22:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97677"
+    },
+    {
+     "title": "수상소감 '0초'로 전현무 당황시킨 김민...뒤늦게 알려진 이유와 뭉클한...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-29T23:12:00.000Z",
+     "link": "https://www.insight.co.kr/news/587920"
+    }
+   ]
+  },
+  {
+   "keyword": "이병헌 이민정 딸 울음",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,12 +204,12 @@
    ]
   },
   {
-   "keyword": "북한, 최고인민회의 개최",
+   "keyword": "북한 최고인민회의 개최",
    "sources": [
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-29T22:08:00.000Z",
    "exclusive": false,
@@ -136,6 +232,38 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-29T22:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016526849?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "예금",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "저축은행 특별계정 1년 연장…금융권 예금보험료로 잔여 부실 정리",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-29T23:22:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899577"
+    },
+    {
+     "title": "증자 재원 활용처는 '예금'…한화에어로, 투자 부담에 차입금 증가 '골...",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-29T23:00:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231764"
+    },
+    {
+     "title": "[Tech Insight] 은행들, 구체적 활용 사례 없이 토큰화 예금판 뛰어들고...",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-29T22:06:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726119"
     }
    ]
   },
@@ -172,12 +300,44 @@
    ]
   },
   {
+   "keyword": "서경석, 중2 딸에 공부 강요 안해",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T22:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'서울대 출신' 서경석, 중2 딸 공부에 손 뗐다…\"그냥 알아서 하게 둬\"",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-29T23:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004137024"
+    },
+    {
+     "title": "'서울대 출신' 서경석, 중2 딸 공부 강요 안 한다…\"그냥 알아서 하게 둬...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-29T23:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791019"
+    },
+    {
+     "title": "서울대 출신 서경석 “좋은 학원 갖다 대도 소용없다”…중2 딸 반전 교...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-29T22:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001290785"
+    }
+   ]
+  },
+  {
    "keyword": "운세",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-29T22:02:00.000Z",
    "exclusive": false,
@@ -202,43 +362,11 @@
      "link": "https://www.fntimes.com/html/view.php?ud=202612300653157255c1c16452b0_18"
     }
    ]
-  },
-  {
-   "keyword": "예금",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "증자 재원 활용처는 '예금'…한화에어로, 투자 부담에 차입금 증가 '골...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-29T23:00:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231764"
-    },
-    {
-     "title": "[Tech Insight] 은행들, 구체적 활용 사례 없이 토큰화 예금판 뛰어들고...",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-29T22:06:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726119"
-    },
-    {
-     "title": "상호금융, 예금 줄고 부실 쌓이고…자금조달·건전성 ‘이중고’",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-29T22:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003172042?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 557,
+  "flagged": 560,
   "matched": 236,
   "avgLeadMin": 421,
   "recent": [
