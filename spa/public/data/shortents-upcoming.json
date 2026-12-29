@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T21:58:18.385Z",
+ "builtAt": "2026-12-29T22:08:21.844Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
+  {
+   "keyword": "뉴욕증시 하락",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 41,
+   "recent20": 14,
+   "press": 31,
+   "firstArticleAt": "2026-12-29T21:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시, 4년 연속 강세 마무리 눈앞…내년에는 조정? [증시전략]",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-29T22:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000552005?sid=101"
+    },
+    {
+     "title": "마이크론 7거래일 연속 하락···깊어지는 반도체 부진",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-29T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003492085?sid=101"
+    },
+    {
+     "title": "구글 '제미나이' 코드 해킹으로 유출… 알파벳 1.6% 하락",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-29T22:02:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004419"
+    }
+   ]
+  },
   {
    "keyword": "구글 제미나이 코드 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 6,
-   "press": 15,
+   "articles90": 23,
+   "recent20": 7,
+   "press": 20,
    "firstArticleAt": "2026-12-29T20:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-29T21:56:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793468"
+     "title": "성탄절 연휴에 뚫린 구글...AI '제미나이' 코드 유출에 FBI 수사",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-29T22:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124725?sid=104"
     },
     {
-     "title": "짓눌린 투심 '구글 악재' 겹쳤다…마이크론 4%·오라클 2% ↓",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-29T21:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001277936?sid=101"
+     "title": "구글, 성탄절 해킹에 '최신 AI' 코드 털렸다...FBI 수사 착수",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T22:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461735?sid=104"
     },
     {
-     "title": "구글 ‘제미나이 4’ 코드 해킹으로 유출…FBI 수사 착수",
-     "press": "segye.com",
-     "publishedAt": "2026-12-29T21:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186824?sid=105"
+     "title": "구글 '제미나이' 코드 해킹으로 유출… 알파벳 1.6% 하락",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-29T22:02:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004419"
     }
    ]
   },
@@ -47,35 +79,99 @@
    "sources": [
     "google"
    ],
-   "articles90": 21,
-   "recent20": 7,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T20:30:00.000Z",
+   "articles90": 26,
+   "recent20": 11,
+   "press": 16,
+   "firstArticleAt": "2026-12-29T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "MBC 연예대상 김민, 수상 직후 퇴장 \"행복해서 소감 깜빡\"",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-29T21:54:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97666"
+     "title": "리센느, '2026 MBC 방송연예대상' 2관왕...\"기적 같은 일\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-29T22:06:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793472"
     },
     {
-     "title": "'원정 도박·뎅기열' 신정환, MBC 연예대상서 이름 불렸다",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T21:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014413776"
+     "title": "MBC연예대상, 제로베이스원 김태래 신인상",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-29T22:06:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612300017"
     },
     {
-     "title": "'2026 MBC 연예대상' 최초 외국인 MC 미나미…리센느, 여자 신인상까지 ...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-29T21:52:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856185"
+     "title": "리센느, MBC 방송연예대상 여자 신인상·2관왕",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-29T22:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313266"
     }
    ]
   },
   {
-   "keyword": "쿠바, 美 공격 반대",
+   "keyword": "지구 자전 정보 직접 계산",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국토지리정보원, 지구 자전 정보 직접 계산한다…국내 최초 국제기구 인...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-29T21:02:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666470"
+    },
+    {
+     "title": "지구 자전 정보 직접 산출… 국토지리정보원, 준해석센터 지정",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-29T21:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261229160334333"
+    },
+    {
+     "title": "받아 쓰던 지구 자전 정보, 세종 관측센터가 직접 계산한다",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004225065?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "식약처 AI 광고 적발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T20:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "비뇨기과 원장이 추천?…AI 광고 무더기 적발",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T21:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322639?sid=102"
+    },
+    {
+     "title": "\"AI활용 가짜의사 광고 철퇴\"…어떤 이슈 있었나[식약처 결산②]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T21:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413761?sid=102"
+    },
+    {
+     "title": "\"4개월이면 정수리 빽빽\" AI 가짜의사 활개",
+     "press": "dailymedi.com",
+     "publishedAt": "2026-12-29T20:46:00.000Z",
+     "link": "https://www.dailymedi.com/news/news_view.php?wr_id=944156"
+    }
+   ]
+  },
+  {
+   "keyword": "쿠바, 美 공격 반대하다",
    "sources": [
     "nate"
    ],
@@ -105,13 +201,45 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000941041?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "토트넘",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-29T21:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'마르무시 4분 선제골' 토트넘, 브라이턴과 1-1…홈 PL 7경기 연속 무패",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T22:02:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856188"
+    },
+    {
+     "title": "토트넘, 브라이턴과 1-1 무승부",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-29T21:32:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612300007"
+    },
+    {
+     "title": "토트넘·브라이턴 1-1…프리미어리그 순위 경쟁",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-29T21:14:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612300008"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 544,
-  "matched": 232,
-  "avgLeadMin": 515,
+  "flagged": 545,
+  "matched": 229,
+  "avgLeadMin": 487,
   "recent": [
    {
     "keyword": "쿠바 美 공습 반대",
