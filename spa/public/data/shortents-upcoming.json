@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T09:27:45.441Z",
+ "builtAt": "2026-12-29T09:37:48.546Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "조희대 탄핵심판 첫 변론준비기일",
@@ -16,94 +16,96 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 63,
-   "recent20": 15,
-   "press": 47,
-   "firstArticleAt": "2026-12-29T08:14:00.000Z",
+   "articles90": 62,
+   "recent20": 11,
+   "press": 45,
+   "firstArticleAt": "2026-12-29T08:16:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "조희대 측 \"판결 관련 증인·증거, 사법 독립 훼손\"…국회 측 \"답변 거부...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-29T09:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005862231?sid=102"
+     "title": "曺 대법원장 탄핵심판 첫 변론준비기일…여야 여론전 총력",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-29T09:36:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=566341"
     },
     {
-     "title": "헌재 첫 변론준비기일…조희대 측에 '계엄 당일 회의 목적' 자료 요구",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-29T09:24:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890893"
+     "title": "\"근거 없나\" \"왜 이재명만 예외인가\"…탄핵심판서 쏟아진 '송곳 질문'[영...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T09:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004225008?sid=102"
     },
     {
-     "title": "\"왜 이재명만\" \"근거가 뭐냐\"…헌재, 조희대 탄핵심판 '송곳 질문'",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-29T09:24:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325665&inflow=N"
+     "title": "조희대 탄핵 정당성 강조한 범여권…與 내부선 ‘소통 부족’ 자성",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-29T09:32:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612290175?mtm_campaign=naver"
     }
    ]
   },
   {
-   "keyword": "이재명 가짜뉴스 대응 지시",
+   "keyword": "현영민 전력강화위원장 사임",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate",
+    "daum"
    ],
-   "articles90": 32,
-   "recent20": 4,
-   "press": 30,
-   "firstArticleAt": "2026-12-29T08:04:00.000Z",
-   "exclusive": false,
+   "articles90": 22,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-29T08:11:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령, 가짜뉴스 수사 강화 지시",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-29T09:26:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312985"
+     "title": "'모레노 선임' 현영민 축구협회 전력강화위원장 사임",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-29T09:28:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/448/0000660423"
     },
     {
-     "title": "李대통령, 가짜뉴스 범정부 대책 지시…한준호 행안장관이 챙긴다",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-29T09:21:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751891"
-    },
-    {
-     "title": "[속보]보수野, 李대통령 '한준호에 가짜뉴스 대응 주문'에 \"코미디\"…'돌...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-29T09:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124701?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "법무부 교정시설 부지 선정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 28,
-   "recent20": 3,
-   "press": 24,
-   "firstArticleAt": "2026-12-29T07:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "주민이 유치 경쟁 벌인 교정시설...제천·보은·정선·의성 4곳 선정됐다",
-     "press": "chosun.com",
+     "title": "현영민 대한축구협회 전력강화위원장 사임…박충균 대행 체제",
+     "press": "ajunews.com",
      "publishedAt": "2026-12-29T09:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018172?sid=102"
+     "link": "https://www.ajunews.com/view/20261229181421117"
     },
     {
-     "title": "제천·보은에 교정시설 들어선다",
-     "press": "cctoday.co.kr",
-     "publishedAt": "2026-12-29T09:10:00.000Z",
-     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2243020"
+     "title": "[오피셜] '모레노 감독 선임' 현영민 전력강화위원장, 일산상의 이유로...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-29T09:12:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/413/0000228915"
+    }
+   ]
+  },
+  {
+   "keyword": "국회 일몰법 필리버스터",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-29T08:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국회, 국군 파견연장 동의안·청년고용 일몰법 처리…국힘은 필리버스터...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-29T09:32:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890895"
     },
     {
-     "title": "의성군, 4000억원 규모 신규 교정시설 유치 확정…지역발전 전환점 기대",
-     "press": "ksmnews.co.kr",
-     "publishedAt": "2026-12-29T09:10:00.000Z",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=635363"
+     "title": "정점식 “일몰법 처리 지연 책임은 민주당에…탄핵 취소하면 필버 중단...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-29T09:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214706?sid=100"
+    },
+    {
+     "title": "국힘 한발 물러섰지만…연말까지 필리버스터",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-29T09:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005371123?sid=100"
     }
    ]
   },
@@ -112,10 +114,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T08:07:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T08:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,10 +146,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T08:00:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-29T08:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,49 +174,56 @@
    ]
   },
   {
-   "keyword": "우크라이나 쿠바 공습 우려",
+   "keyword": "오세훈 서울시장 명동 방문",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T07:59:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T08:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[美 쿠바 공격] 침묵하는 젤렌스키…우크라전 종전 논의 또 밀리나",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T09:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526537?sid=104"
+     "title": "서울 외국인 관광객 1760만명 시대…오세훈 \"관광 수혜 확대\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T09:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371161?sid=102"
     },
     {
-     "title": "[美 쿠바 공습]\"암살까지 검토한 트럼프, 루비오 설득에 '경고사격'\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T09:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413352?sid=104"
+     "title": "명동 공실률 50%→5%…오세훈 “관광 수혜 서울 전역으로”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T09:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432447?sid=100"
     },
     {
-     "title": "F-35 영공 밖에서 쿠바 공습…\"중국의 대만 공격 명분 우려\"",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-29T09:04:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56504"
+     "title": "[현장] 오세훈 서울시장 \"명동이 서울 '투어노믹스' 베이스캠프…상권 ...",
+     "press": "news.ifm.kr",
+     "publishedAt": "2026-12-29T08:48:00.000Z",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=488683"
     }
    ]
   },
   {
-   "keyword": "계명대 총회 정족수 2032명",
+   "keyword": "계명대 학생총회 정족수 2032명",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 1,
-   "press": 2,
+   "press": 3,
    "firstArticleAt": "2026-12-29T08:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토] 대법원장 탄핵소추안 가결 규탄 총회…정족수 기다리는 계명대 ...",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-29T09:34:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096003"
+    },
     {
      "title": "계명대 학생총회, 조희대 탄핵 놓고 공개 토론의 장 마련",
      "press": "hansbiz.co.kr",
@@ -226,22 +235,60 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-29T08:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009371086?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "성착취 청소년 보호",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T08:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'성북구 10대 살해' 재발 막는다…성착취 가해자 분리 확대 검토",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-29T08:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413975?sid=102"
     },
     {
-     "title": "계명대 학생총회, 정족수 '2032명' 확보 관건",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T08:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371025?sid=102"
+     "title": "15살 청소년 피살 후속 대책‥쉼터 입소 기간 상한 폐지 추진",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-29T08:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545138?sid=102"
+    },
+    {
+     "title": "청소년쉼터 퇴소 후 지원 '1년 이상'으로 확대…보호 공백 해소",
+     "press": "korea.kr",
+     "publishedAt": "2026-12-29T08:23:00.000Z",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978934&call_from=naver_news"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 491,
-  "matched": 197,
-  "avgLeadMin": 1120,
+  "flagged": 495,
+  "matched": 199,
+  "avgLeadMin": 1109,
   "recent": [
+   {
+    "keyword": "우크라이나 쿠바 공습 우려",
+    "hitKeyword": "쿠바 공습 명령 실행",
+    "hitAt": "2026-12-29T18:30:00+09:00",
+    "leadMin": 22
+   },
+   {
+    "keyword": "쿠바 공습 논란",
+    "hitKeyword": "쿠바 공습 명령 실행",
+    "hitAt": "2026-12-29T18:30:00+09:00",
+    "leadMin": 12
+   },
    {
     "keyword": "코스피 5200선 회복",
     "hitKeyword": "코스피 5230선 회복",
@@ -289,18 +336,6 @@
     "hitKeyword": "MBK 부회장 기소",
     "hitAt": "2026-12-29T16:00:00+09:00",
     "leadMin": 54
-   },
-   {
-    "keyword": "공무원 보수 인상",
-    "hitKeyword": "공무원 보수 3.9% 인상",
-    "hitAt": "2026-12-29T16:00:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "미국 쿠바 공습",
-    "hitKeyword": "쿠바 공습 근거 논란",
-    "hitAt": "2026-12-29T16:00:00+09:00",
-    "leadMin": 13
    }
   ]
  }
