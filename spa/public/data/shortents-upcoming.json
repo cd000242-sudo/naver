@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T16:56:21.884Z",
+ "builtAt": "2026-12-29T17:06:25.271Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
+  {
+   "keyword": "대법원장 탄핵 반대",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 32,
+   "recent20": 6,
+   "press": 20,
+   "firstArticleAt": "2026-12-29T15:38:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충북대, 조희대 탄핵소추안 규탄 결의안 가결…찬성률 97.6%",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T16:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413648?sid=102"
+    },
+    {
+     "title": "인하대 曺탄핵소추 규탄 결의안 가결…찬성 6335표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T16:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413647?sid=102"
+    },
+    {
+     "title": "충북대 학생 97.5% 찬성…조희대 대법원장 탄핵소추 규탄",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T16:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371432?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "ai",
    "sources": [
     "google"
    ],
-   "articles90": 32,
-   "recent20": 3,
+   "articles90": 25,
+   "recent20": 4,
    "press": 20,
-   "firstArticleAt": "2026-12-29T15:27:00.000Z",
+   "firstArticleAt": "2026-12-29T15:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 아이돌 데뷔 예능 ‘데뷔 못하면 데이터 삭제됩니다’ 30일 공개",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-29T16:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001157367"
+     "title": "[초점] 美 사상 최대 무역적자, AI 탓만은 아니다…증가분 절반은 수출...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-29T17:02:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026122923104637299a1f309431_1"
     },
     {
-     "title": "[취재수첩] 공포영화보다 더 무서운 'AI 계급사회'",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-29T16:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005371203?sid=110"
+     "title": "0G Investment Chief Links Crypto Outlook to AI Spending Returns",
+     "press": "econotimes.com",
+     "publishedAt": "2026-12-29T17:00:00.000Z",
+     "link": "https://econotimes.com/0G-Investment-Chief-Links-Crypto-Outlook-to-AI-Spending-Returns-1790532"
     },
     {
-     "title": "장현국, 주식회사원 최대주주 오른다…\"AI 게임 플랫폼 구축에 총력\"",
-     "press": "apnews.kr",
-     "publishedAt": "2026-12-29T16:38:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054741"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 30,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-29T15:33:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "탄핵당한 제주대 총학생회장…조희대 탄핵 '규탄' 뺀 결의문 논란",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T16:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371431?sid=102"
-    },
-    {
-     "title": "명지대·홍익대, 조희대 탄핵소추 규탄 결의…찬성률 95.2%·98.8%",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-29T16:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796110"
-    },
-    {
-     "title": "'대법원장 탄핵 규탄 결의안' 전국 68개 대학총회서 가결…5곳 중 4곳 찬...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-29T16:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003172016?sid=102"
+     "title": "AI 시대, 점 잇기보다 선 그릴 때[투데이 窓/신성규]",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T17:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461666?sid=110"
     }
    ]
   },
@@ -79,13 +80,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 25,
-   "recent20": 3,
+   "articles90": 22,
+   "recent20": 1,
    "press": 18,
-   "firstArticleAt": "2026-12-29T15:27:00.000Z",
+   "firstArticleAt": "2026-12-29T15:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김연경, '방송연예대상' 반전의 대상 수상 “모든 예능인들 존경”(종합...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-29T16:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000527961"
+    },
     {
      "title": "\"이변의 주인공=김연경\" 생애 첫 대상 수상…'신연경2' 4관왕 돌풍[MBC 연...",
      "press": "spotvnews.co.kr",
@@ -97,12 +104,6 @@
      "press": "enews.imbc.com",
      "publishedAt": "2026-12-29T16:44:00.000Z",
      "link": "https://m.entertain.naver.com/article/408/0000332934"
-    },
-    {
-     "title": "김연경, 연예대상",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-29T16:42:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313189"
     }
    ]
   },
@@ -111,30 +112,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 9,
+   "articles90": 13,
+   "recent20": 2,
+   "press": 11,
    "firstArticleAt": "2026-12-29T15:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "김연경, '방송연예대상' 반전의 대상 수상 “모든 예능인들 존경”(종합...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-29T16:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000527961"
+    },
+    {
+     "title": "'방송연예대상' 이소라X홍진경, 최우수상 수상 \"모델로 살 수 있겠단 희...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-29T16:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332936"
+    },
+    {
      "title": "\"이변의 주인공=김연경\" 생애 첫 대상 수상…'신연경2' 4관왕 돌풍[MBC 연...",
      "press": "spotvnews.co.kr",
      "publishedAt": "2026-12-29T16:44:00.000Z",
      "link": "https://m.entertain.naver.com/article/477/0000645896"
-    },
-    {
-     "title": "［종합］‘2026 MBC 방송연예대상’ 김연경, 대상 수상..“믿기지 않아...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-29T16:36:00.000Z",
-     "link": "http://www.breaknews.com/1265272"
-    },
-    {
-     "title": "MBC 방송연예대상 최우수상 주인공은 허경환→'아내·2세' 언급하며 '오...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-29T16:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000502817"
     }
    ]
   }
