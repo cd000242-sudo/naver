@@ -197,7 +197,12 @@ function trackingClaimFromSource(
   // structuredContent.keywords[0] can be the auto pick itself (URL mode) — keep its auto label then.
   if (autoClaim && squashed(first) === squashed(autoClaim.value)) return autoClaim;
   const field = typeof document !== 'undefined' ? document.getElementById('unified-keywords') : null;
-  const fromLeword = field?.dataset?.keywordOrigin === 'leword' && field.dataset.keywordOriginValue === first;
+  const origin = field?.dataset?.keywordOrigin === 'leword' ? field.dataset : undefined;
+  const fromLeword = origin?.keywordOriginValue === first;
+  // [2026-12-29] For a shop product the box leads with its name (keywordOriginText); it was picked for a word people search.
+  const byName = origin?.keywordOriginText && origin.keywordOriginText === (field as HTMLInputElement).value
+    && squashed(origin.keywordOriginText.split(',')[0]) === squashed(first);
+  if (byName && origin.keywordOriginValue) return { value: origin.keywordOriginValue, source: 'leword' };
   return { value: first, source: fromLeword ? 'leword' : 'user-input' };
 }
 

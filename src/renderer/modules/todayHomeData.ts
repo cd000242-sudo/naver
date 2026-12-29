@@ -9,8 +9,10 @@ export type TodayHomeBoardData = HomefeedToday;
 
 export const TODAY_HOME_ALL = '전체';
 const TODAY_HOME_KEYS = { seed: 'todayHome.seed', used: 'todayHome.used' } as const;
-/** A topic lives two days, so a mark older than a week belongs to nothing on the screen. */
+/** A topic lives two days, so a mark older than a week belongs to nothing on the screen. A keyword comes back for weeks. */
 const TODAY_HOME_USED_KEEP_MS = 7 * 24 * 60 * 60 * 1000;
+const TODAY_HOME_WORD_KEEP_MS = 60 * 24 * 60 * 60 * 1000;
+const todayHomeKeepMs = (key: string): number => (/^(?:words|goods)\|/.test(key) ? TODAY_HOME_WORD_KEEP_MS : TODAY_HOME_USED_KEEP_MS);
 
 function todayHomeRead(key: string): string {
   try { return localStorage.getItem(key) || ''; } catch { return ''; }
@@ -29,7 +31,7 @@ export function todayHomeSeed(): string {
 }
 
 /** FNV-1a: the same story keeps its place on this PC until the board changes. */
-function todayHomeHash(text: string): number {
+export function todayHomeHash(text: string): number {
   let hash = 0x811c9dc5;
   for (let i = 0; i < text.length; i += 1) hash = Math.imul(hash ^ text.charCodeAt(i), 0x01000193) >>> 0;
   return hash;
@@ -57,14 +59,14 @@ export const todayHomeAngleKey = (story: TodayHomeStory, angle: TodayHomeAngle):
 export function todayHomeUsed(now: number = Date.now()): Set<string> {
   try {
     const saved = JSON.parse(todayHomeRead(TODAY_HOME_KEYS.used) || '{}') as Record<string, unknown>;
-    return new Set(Object.entries(saved).filter(([, at]) => typeof at === 'number' && now - at < TODAY_HOME_USED_KEEP_MS).map(([key]) => key));
+    return new Set(Object.entries(saved).filter(([key, at]) => typeof at === 'number' && now - at < todayHomeKeepMs(key)).map(([key]) => key));
   } catch { return new Set(); }
 }
 export function todayHomeMarkUsed(key: string, now: number = Date.now()): void {
   const kept: Record<string, number> = { [key]: now };
   try {
     for (const [old, at] of Object.entries(JSON.parse(todayHomeRead(TODAY_HOME_KEYS.used) || '{}') as Record<string, unknown>)) {
-      if (old !== key && typeof at === 'number' && now - at < TODAY_HOME_USED_KEEP_MS) kept[old] = at;
+      if (old !== key && typeof at === 'number' && now - at < todayHomeKeepMs(old)) kept[old] = at;
     }
   } catch { /* a broken record is replaced */ }
   todayHomeWrite(TODAY_HOME_KEYS.used, JSON.stringify(kept));

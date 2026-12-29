@@ -12,14 +12,6 @@ export function todayHomeEscape(value: string): string {
   return String(value || '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch] as string));
 }
 
-export function todayHomeTabsHtml(stories: readonly TodayHomeStory[], current: string): string {
-  const tab = (name: string, count: number): string => (
-    `<button type="button" role="tab" class="today-home-tab" data-group="${todayHomeEscape(name)}" aria-selected="${name === current}">`
-    + `${todayHomeEscape(name)} <span>${count}</span></button>`
-  );
-  return tab(TODAY_HOME_ALL, stories.length) + todayHomeGroups(stories).map((group) => tab(group.name, group.stories.length)).join('');
-}
-
 function todayHomeAngleHtml(story: TodayHomeStory, angle: TodayHomeAngle, index: number, used: ReadonlySet<string>): string {
   const done = used.has(todayHomeAngleKey(story, angle));
   return `<li class="today-home-angle"${done ? ' data-done="true"' : ''}>`

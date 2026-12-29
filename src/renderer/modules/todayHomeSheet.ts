@@ -104,7 +104,7 @@ async function todayHomeSubmit(start: boolean): Promise<void> {
   if (state.naverId && state.category) todayHomeRememberCategory(state.naverId, state.story.group, state.category);
   const applied = await todayHomeFillPublishTab({
     story: state.story, angle: state.angle, title: state.title, blogCategories: state.categories, blogCategory: state.category,
-    imageEngine: engine, publishMode: state.publishMode,
+    imageEngine: engine, publishMode: state.publishMode, titleInKeyword: !start,
   });
   todayHomeWhenPublished(applied.keyword, () => todayHomeSheetDone(state.story, state.angle));
   todayHomeOpenPublishTab(!start);

@@ -95,6 +95,10 @@ export function classifyShoppingConnectLink(url: string): ShoppingConnectLinkCla
         };
     }
 
+    if (/^https:\/\/toss\.im\/_m\//i.test(trimmed)) {
+        return { kind: 'marketplace-affiliate', supported: true, needsResolve: false, imageCollectionSupported: false };
+    }
+
     if (/11st\.co\.kr/i.test(trimmed)) {
         return {
             kind: 'marketplace-affiliate',

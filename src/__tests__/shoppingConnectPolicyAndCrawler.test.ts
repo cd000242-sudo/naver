@@ -64,7 +64,7 @@ describe('shopping-connect policy and crawler hardening', () => {
     expect(handler).toContain('AI 유사도 분석 생략');
     expect(readSource('src/crawler/shopping/providers/BrandStoreProvider.ts')).toContain('공식 추가이미지');
     expect(readSource('src/crawler/shopping/providers/SmartStoreProvider.ts')).toContain('공식 추가이미지');
-    expect(handler).toContain('COUPANG_IMAGES_REFUSED_MESSAGE');
+    expect(handler).toContain('imagesRefusedMessage(closedShop)');
   });
 
   it('routes brandconnect affiliate URLs as smart-store product URLs', () => {

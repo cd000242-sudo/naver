@@ -4804,6 +4804,9 @@ registerLewordBoardHandlers();
 // [2026-12-28] 첫 화면 「오늘의 홈판」 글감(달력 대신).
 import { registerHomefeedTodayHandlers } from './main/ipc/homefeedTodayHandlers.js';
 registerHomefeedTodayHandlers();
+// [2026-12-29] 첫 화면 서랍 · 추천 황금키워드 · 제휴 황금키워드 · 내 제휴 링크
+import { registerLewordShelfHandlers } from './main/ipc/lewordShelfHandlers.js';
+registerLewordShelfHandlers();
 // [v2.10.242] file:* 8개 IPC 핸들러 — main.ts에서 main/ipc/fileHandlers.ts 로 분리
 import { registerFileHandlers } from './main/ipc/fileHandlers.js';
 registerFileHandlers();

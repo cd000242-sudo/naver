@@ -41,6 +41,8 @@
     <dialog id="login-manage-dialog" aria-label="로그인 관리"></dialog>
     <!-- [2026-12-28] 「오늘의 홈판」 바로 발행하기 창 (src/renderer/modules/todayHomeSheet.ts). -->
     <dialog id="today-home-sheet" class="today-home-sheet" aria-label="바로 발행하기"></dialog>
+    <!-- [2026-12-29] 제휴 황금키워드 「내 링크로 글쓰기」 창 (src/renderer/modules/todayHomeLink.ts). -->
+    <dialog id="today-home-link" class="today-home-sheet" aria-label="내 링크로 글쓰기"></dialog>
     <!-- [2026-12-01] [매일 예약발행] 바로 왼쪽, 같은 모양(floating-buttons.css). -->
     <button type="button" id="open-login-manage">로그인 관리</button>
     <!-- [2026-11-03] 오른쪽 위 "도구 접기" 토글 바로 왼쪽(floating-buttons.css). 헤더의 필터 안에서는 fixed 가 화면이 아니라 헤더에 붙어서 body 바로 아래에 둔다. -->
@@ -340,7 +342,7 @@
             <section class="today-home" id="today-home">
                 <header class="today-home-head">
                     <div>
-                        <h2>오늘의 홈판 글감</h2>
+                        <h2 id="today-home-title">오늘의 홈판 글감</h2>
                         <p id="today-home-when" role="status"></p>
                     </div>
                     <div class="today-home-tools">
@@ -349,9 +351,10 @@
                         <button type="button" class="today-home-plain" id="today-home-calendar-btn" aria-controls="today-home-calendar" aria-expanded="false">달력 · 메모</button>
                     </div>
                 </header>
-                <div id="today-home-board">
-                    <div class="today-home-tabs" id="today-home-tabs" role="tablist" aria-label="분야"></div>
-                    <div id="today-home-list"></div>
+                <!-- [2026-12-29] 왼쪽 서랍 세 개(홈판 글감 · 추천 황금키워드 · 제휴 황금키워드), 오른쪽은 고른 목록 -->
+                <div id="today-home-board" class="today-home-board">
+                    <nav class="today-home-drawers" id="today-home-drawers" aria-label="글감 고르기"></nav>
+                    <div class="today-home-list" id="today-home-list"></div>
                 </div>
             </section>
             <section class="dashboard-section" id="today-home-calendar" hidden>

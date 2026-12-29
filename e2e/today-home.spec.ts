@@ -164,11 +164,14 @@ test('손보기 only fills, and shows the boxes it filled', async () => {
   // Nothing is left over, so nothing is asked.
   const asked: string[] = [];
   page.on('dialog', (dialog) => { asked.push(dialog.message()); void dialog.dismiss(); });
+  const title = (await page.locator('.today-home-angle-text strong').nth(1).textContent())!;
   await page.locator('.today-home-go').nth(1).click();
   await page.locator('#today-home-sheet [data-act="fill"]').click();
   await expect(page.locator('#unified-keywords')).toBeInViewport();
   await expect(page.locator('#unified-extra-request')).toBeVisible();
-  await expect(page.locator('#unified-keywords')).not.toHaveValue('');
+  // The picked title is in the keyword box, and "use it as the title" is on for both ways of writing.
+  await expect(page.locator('#unified-keywords')).toHaveValue(title);
+  expect(await page.evaluate(() => ['keyword-as-title', 'fullauto-keyword-as-title'].map((id) => (document.getElementById(id) as HTMLInputElement).checked))).toEqual([true, true]);
   // The flow this person starts with stays what it was.
   expect(await page.evaluate(() => localStorage.getItem('bln.publishFlow'))).toBe('import');
   expect(asked).toEqual([]);

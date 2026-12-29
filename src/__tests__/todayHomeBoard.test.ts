@@ -3,9 +3,9 @@ import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { instructionTitleOf } from '../content/instructionTitle';
 import { TODAY_HOME_REQUEST_MAX, todayHomeAgo, todayHomeGroups, todayHomeMarkUsed, todayHomeOrder, todayHomeRequest, todayHomeUsed, todayHomeWhen } from '../renderer/modules/todayHomeData.js';
-import { TODAY_HOME_PAGE_SIZE, todayHomeListHtml, todayHomeTabsHtml } from '../renderer/modules/todayHomeView.js';
+import { TODAY_HOME_PAGE_SIZE, todayHomeListHtml } from '../renderer/modules/todayHomeView.js';
 import { initTodayHomeBoard } from '../renderer/modules/todayHomeBoard.js';
-import { todayHomeAngleOf as angleOf, todayHomeStoryOf as storyOf } from './todayHomeFixture';
+import { TODAY_HOME_HTML, todayHomeAngleOf as angleOf, todayHomeStoryOf as storyOf } from './todayHomeFixture';
 
 /** [2026-12-28 사장님] "달력은 안 쓰는 것 같은데 … 홈판 키워드를 카테고리별로", "각도를 여러 개로 쪼개서 보여 주고". */
 const NOW = Date.parse('2026-12-28T05:00:00Z');
@@ -68,7 +68,6 @@ describe('오늘의 홈판 — 화면', () => {
     expect(one.match(/바로 발행하기<\/button>/g)).toHaveLength(12);
     // Every card has a picture place that says which topic it is and shows the topic's own words until the picture is there.
     expect(one.match(/class="today-home-photo" data-photo-of="s\d"><b>[^<]+<\/b>/g)).toHaveLength(6);
-    expect(todayHomeTabsHtml(stories, '건강')).toContain('data-group="건강" aria-selected="true"');
   });
   it('받은 글은 그대로 적지 않고 기호를 바꿔 적는다', () => {
     const html = todayHomeListHtml([storyOf('x', { seen: '"><img src=x onerror=alert(1)>' })], '전체', 5, new Set(), NOW);
@@ -78,10 +77,9 @@ describe('오늘의 홈판 — 화면', () => {
     expect(todayHomeListHtml([storyOf('x')], '전체', 5, new Set(), NOW)).not.toMatch(/확률|점수|%/);
   });
 
-  const board = '<button class="tab-button" data-tab="main"></button><section id="today-home"><p id="today-home-when"></p><button id="today-home-reload"></button><button id="today-home-calendar-btn">달력 · 메모</button><div id="today-home-board"><div id="today-home-tabs"></div><div id="today-home-list"></div></div></section><section id="today-home-calendar" hidden></section>';
   const settle = () => new Promise((resolve) => { setTimeout(resolve, 0); });
   it('앱을 켜면 글감을 불러오고, 분야를 고르고, 달력을 열고 닫을 수 있다', async () => {
-    document.body.innerHTML = board;
+    document.body.innerHTML = TODAY_HOME_HTML;
     const getHomefeedToday = vi.fn(async () => ({ success: true, board: { generatedAt: '2026-12-28T02:30:00Z', stories: [storyOf('a'), storyOf('b', { group: '건강' })] } }));
     (window as any).api = { getHomefeedToday };
     initTodayHomeBoard();
@@ -89,10 +87,10 @@ describe('오늘의 홈판 — 화면', () => {
     const el = (id: string) => document.getElementById(id) as HTMLElement;
     expect(el('today-home-list').querySelectorAll('.today-home-card')).toHaveLength(2);
     expect(el('today-home-when').textContent).toContain('새로 고침');
-    (el('today-home-tabs').querySelector('[data-group="건강"]') as HTMLElement).click();
+    (el('today-home-drawers').querySelector('[data-group="건강"]') as HTMLElement).click();
     expect(el('today-home-list').querySelectorAll('.today-home-card')).toHaveLength(1);
     el('today-home-calendar-btn').click();
-    expect([el('today-home-board').hidden, el('today-home-calendar').hidden, el('today-home-calendar-btn').textContent]).toEqual([true, false, '홈판 글감 보기']);
+    expect([el('today-home-board').hidden, el('today-home-calendar').hidden, el('today-home-calendar-btn').textContent]).toEqual([true, false, '글감 보기']);
     el('today-home-calendar-btn').click();
     expect([el('today-home-board').hidden, el('today-home-calendar').hidden]).toEqual([false, true]);
     getHomefeedToday.mockResolvedValueOnce({ success: false, message: '글감을 받지 못했습니다' } as never);
@@ -108,7 +106,7 @@ describe('오늘의 홈판 — 연결', () => {
   const read = (file: string) => readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
   it('모듈이 모두 묶이고, 창구가 양쪽에 등록되고, 달력과 메모는 그대로 남아 있다', () => {
     const copy = read('scripts/copy-static.mjs'), html = read('public/index.html');
-    for (const name of ['Data', 'View', 'BlogCategories', 'Apply', 'SheetView', 'Sheet', 'Board']) expect(copy).toContain(`'todayHome${name}.js'`);
+    for (const name of ['Data', 'View', 'BlogCategories', 'Apply', 'SheetView', 'Sheet', 'Shelf', 'ShelfView', 'LinkView', 'Link', 'Board']) expect(copy).toContain(`'todayHome${name}.js'`);
     expect(read('src/preload.ts')).toContain("ipcRenderer.invoke('homefeed:today'");
     expect(read('src/main.ts')).toContain('registerHomefeedTodayHandlers();');
     expect(read('src/renderer/renderer.ts')).toContain('initTodayHomeBoard();');

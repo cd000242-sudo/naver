@@ -40,7 +40,7 @@ import { getChromiumExecutablePath } from './browserUtils.js';
 import { extractLabeledPrice, formatPriceOrEmpty, hasValidPrice, parsePrice } from './services/priceNormalizer.js';
 import { validateProductInfo } from './schemas/productInfoSchema.js';
 import { buildShoppingEvidenceSnapshot, type ShoppingEvidenceSnapshot } from './content/shoppingEvidenceSource.js';
-import { buildCoupangSource, requireCoupangProductName, splitCoupangLinks } from './crawler/coupangLink.js';
+import { buildCoupangSource, nameLedShop, requireCoupangProductName, splitCoupangLinks } from './crawler/coupangLink.js';
 import {
   buildReviewSamplingPageUrls,
   collectGenericReviewTextCandidates,
@@ -7155,8 +7155,9 @@ export async function assembleContentSource(input: SourceAssemblyInput): Promise
   const naverClientSecret = input.naverClientSecret || process.env.NAVER_CLIENT_SECRET;
   const hasNaverApi = naverSearchAvailable(naverClientId, naverClientSecret);
 
-  // [2026-12-29] Coupang closes its product page to the app, so its link is never opened (crawler/coupangLink).
+  // [2026-12-29] Coupang and Toss close their product pages to the app, so their links are never opened (crawler/coupangLink).
   const { coupang: coupangLinks, others: otherLinks } = splitCoupangLinks(rssUrlInput);
+  const closedShop = nameLedShop(coupangLinks[0]) || '쿠팡';
   if (coupangLinks.length > 0 && !otherLinks) {
     return buildCoupangSource({
       url: coupangLinks[0],
@@ -7164,6 +7165,7 @@ export async function assembleContentSource(input: SourceAssemblyInput): Promise
         keywords: input.keywords,
         titles: [(input as any).manualTitleOverride, (input as any).title, baseText],
         personalExperience: input.personalExperience,
+        shop: closedShop,
       }),
       personalExperience: input.personalExperience,
       draftText: draft,
@@ -7178,7 +7180,7 @@ export async function assembleContentSource(input: SourceAssemblyInput): Promise
   }
   if (coupangLinks.length > 0) {
     rssUrlInput = otherLinks;
-    warnings.push('쿠팡 링크는 앱에서 열리지 않아 함께 넣은 다른 링크로 자료를 모읍니다.');
+    warnings.push(`${closedShop} 링크는 앱에서 열리지 않아 함께 넣은 다른 링크로 자료를 모읍니다.`);
   }
 
   // ✅ [2026-03-15 FIX] naver.me, brandconnect.naver.com 단축 URL도 스마트스토어로 간주

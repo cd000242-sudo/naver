@@ -976,6 +976,17 @@ contextBridge.exposeInMainWorld('api', {
   // 글감 하나의 뉴스 사진(미리보기). 맞는 사진이 없으면 null.
   getHomefeedPicture: (id: string): Promise<{ image: string; source: string } | null> =>
     ipcRenderer.invoke('homefeed:picture', id),
+  // [2026-12-29] 첫 화면 서랍: 추천 황금키워드('words') · 제휴 황금키워드('goods').
+  getLewordShelf: (kind: 'words' | 'goods', force?: boolean): Promise<{ success: boolean; shelf?: any; saved?: boolean; message?: string }> =>
+    ipcRenderer.invoke('leword:shelf', kind, force === true),
+  // 내 제휴 링크: 발급 화면을 내 브라우저로 열고, 내가 복사한 링크가 올 때까지 기다린다. 발급 버튼은 앱이 누르지 않는다.
+  openAffiliateIssue: (lane: string, word: string): Promise<{ success: boolean; first?: boolean; message?: string }> =>
+    ipcRenderer.invoke('affiliate:open', lane, word),
+  waitAffiliateLink: (lane: string): Promise<{ link?: string; space?: string; stopped?: string }> =>
+    ipcRenderer.invoke('affiliate:wait', lane),
+  takeAffiliateLink: (lane: string, text: string): Promise<{ link?: string; space?: string }> =>
+    ipcRenderer.invoke('affiliate:take', lane, text),
+  stopAffiliateWait: (): Promise<void> => ipcRenderer.invoke('affiliate:stop'),
   // ✅ [100점 개선] AI 이미지 검색어 최적화 API
   optimizeImageSearchQuery: (title: string, heading: string): Promise<{
     success: boolean;

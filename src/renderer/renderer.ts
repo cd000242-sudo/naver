@@ -365,6 +365,7 @@ import { initImageNarrativeMode } from './modules/imageNarrativeMode.js';
 import { initPlacePicker, readPickedPlace, readPickedPlaces } from './modules/placePicker.js';
 import { initLewordBoardPicker } from './modules/lewordBoardPicker.js';
 import { initTodayHomeBoard } from './modules/todayHomeBoard.js';
+import { todayHomeTrackedWord } from './modules/todayHomeTitle.js';
 import { applyEditedHeadingsToPreview, initHeadingControlPanel, renderHeadingList } from './modules/headingControlPanel.js';
 import { initSentenceEndingControl } from './modules/sentenceEndingControl.js';
 import { initPublishFlowChooser } from './modules/publishFlowChooser.js';
@@ -1972,9 +1973,9 @@ function updateRiskIndicators(content: StructuredContent | null): void {
  * "색인 확인"으로 라벨을 붙인다. 모르는 것을 모른다고 적는 편이 낫다.
  */
 function resolveTrackingKeyword(content: any): string {
-  const fromInput = String(
-    (document.getElementById('unified-keywords') as HTMLInputElement | null)?.value || '',
-  ).split(',')[0].trim();
+  const typed = String((document.getElementById('unified-keywords') as HTMLInputElement | null)?.value || '');
+  // [2026-12-29] The box can hold a title or a product name from 「오늘의 홈판」; the word people search for is kept behind it.
+  const fromInput = todayHomeTrackedWord(typed) || typed.split(',')[0].trim();
   // [2026-11-17] A field that only repeats the title is not a keyword — same rule as the main recorder.
   const squashed = (value: unknown) => String(value ?? '').replace(/\s+/g, '').toLowerCase();
   if (fromInput && squashed(fromInput) !== squashed(content?.selectedTitle)) return fromInput;

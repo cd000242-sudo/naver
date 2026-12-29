@@ -54,6 +54,7 @@ describe('manual keyword research and LEWORD brief', () => {
     expect(preflight).toContain('!!manualTitleOverride');
     expect(preflight).toContain('if (resolvedKeyword === null)');
     expect(body).toContain('...promptSnapshot,');
-    expect(body).toContain('normalizeKeywordsForGeneration(title, keywords)');
+    // [2026-12-29] A finished title from 「오늘의 홈판」 in the keyword box is researched by the word behind it; anything else goes as typed.
+    expect(body).toContain('normalizeKeywordsForGeneration(title, todayHomeSearchWord(keywords) || keywords)');
   });
 });

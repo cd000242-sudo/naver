@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   buildCoupangSource, COUPANG_IMAGES_REFUSED_MESSAGE, COUPANG_NAME_NEEDED_MESSAGE, coupangNameTooShortMessage,
-  coupangNothingFoundMessage, isCoupangLink, requireCoupangProductName, splitCoupangLinks, type CoupangSourceDeps,
+  coupangNothingFoundMessage, imagesRefusedMessage, isCoupangLink, nameLedShop, nameNeededMessage, requireCoupangProductName, splitCoupangLinks, type CoupangSourceDeps,
 } from '../crawler/coupangLink';
 import { PRODUCT_SECTION_TITLE } from '../crawler/textResearch/productResearch';
 import { assembleContentSource } from '../sourceAssembler';
@@ -35,6 +35,26 @@ describe('which links are Coupang', () => {
   it('keeps the other links of a mixed list', () => {
     expect(splitCoupangLinks(`${LINK}\nhttps://blog.naver.com/a/1`)).toEqual({ coupang: [LINK], others: 'https://blog.naver.com/a/1' });
     expect(splitCoupangLinks('https://naver.me/5Ne')).toEqual({ coupang: [], others: 'https://naver.me/5Ne' });
+  });
+});
+
+describe('a Toss share link goes the same way', () => {
+  const TOSS = 'https://toss.im/_m/xY_1-z';
+  it('is known by the share address only: articles on toss.im are read like any page', () => {
+    expect([TOSS, `${TOSS}/`, LINK].map(nameLedShop)).toEqual(['토스', '토스', '쿠팡']);
+    for (const url of ['https://toss.im/tossfeed/article/1', 'https://toss.im.evil.kr/_m/a', 'https://toss.im/_m/a/b', 'https://naver.me/5Ne', '', undefined]) expect(nameLedShop(url)).toBe('');
+    expect(splitCoupangLinks(`${TOSS}\nhttps://toss.im/tossfeed/article/1`)).toEqual({ coupang: [TOSS], others: 'https://toss.im/tossfeed/article/1' });
+  });
+  it('writes under its own shop name and never says Coupang', async () => {
+    const { source, warnings } = await buildCoupangSource({ url: TOSS, name: NAME }, deps());
+    expect(source.rawText).toContain('판매처: 토스');
+    expect([source.rawText, ...warnings, nameNeededMessage('토스'), imagesRefusedMessage('토스'), coupangNameTooShortMessage('컵', '토스')].join(' ')).not.toContain('쿠팡');
+  });
+  it('stops without opening the page when the name is missing', async () => {
+    const fetchSpy = vi.fn(async () => new Response('', { status: 200 }));
+    vi.stubGlobal('fetch', fetchSpy);
+    await expect(assembleContentSource({ rssUrl: TOSS, keywords: [] })).rejects.toThrow(nameNeededMessage('토스'));
+    expect(fetchSpy).not.toHaveBeenCalled();
   });
 });
 
@@ -122,7 +142,7 @@ describe('wiring', () => {
     const assembler = read('sourceAssembler.ts');
     expect(assembler.indexOf('splitCoupangLinks(rssUrlInput)')).toBeLessThan(assembler.indexOf('const isNaverStoreUrl = rssUrlInput'));
     const collector = read('main/ipc/imageCollectShoppingHandlers.ts');
-    expect(collector.indexOf('if (isCoupangLink(url))')).toBeLessThan(collector.indexOf('collectShoppingImages(url'));
-    expect(collector).toContain('!isCoupangLink(url) && hopCount');
+    expect(collector.indexOf('const closedShop = nameLedShop(url);')).toBeLessThan(collector.indexOf('collectShoppingImages(url'));
+    expect(collector).toContain('!nameLedShop(url) && hopCount');
   });
 });

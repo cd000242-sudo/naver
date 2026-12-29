@@ -11,7 +11,7 @@ import { validateLicenseAndQuota, isFreeTierUser } from '../utils/authUtils.js';
 import { consume as consumeQuota } from '../../quotaManager.js';
 import { filterDuplicateAndLowQualityImages } from '../utils/imageFilters.js';
 import { upscaleUrl } from '../../crawler/shopping/utils/imageUrlUtils.js';
-import { COUPANG_IMAGES_REFUSED_MESSAGE, isCoupangLink } from '../../crawler/coupangLink.js';
+import { imagesRefusedMessage, nameLedShop } from '../../crawler/coupangLink.js';
 
 /**
  * [2026-08-06] 목표 장수 — 소제목 3~5개 + 대표 1장 + 여유분.
@@ -37,7 +37,7 @@ export function registerImageCollectShoppingHandlers(): void {
             const SHORT_URL_PATTERNS = /naver\.me\/|brandconnect\.naver\.com\/|link\.coupang\.com\/|coupa\.ng\/|bit\.ly\/|goo\.gl\/|t\.ly\/|tinyurl\.com\//;
             const MAX_RESOLVE_HOPS = 3; // naver.me → brandconnect → brand.naver.com 같은 다단계 redirect 대응
             let hopCount = 0;
-            while (SHORT_URL_PATTERNS.test(url) && !isCoupangLink(url) && hopCount < MAX_RESOLVE_HOPS) {
+            while (SHORT_URL_PATTERNS.test(url) && !nameLedShop(url) && hopCount < MAX_RESOLVE_HOPS) {
                 const { resolveShortUrl } = await import('../../sourceAssembler.js');
                 try {
                     const resolved = await resolveShortUrl(url);
@@ -60,12 +60,13 @@ export function registerImageCollectShoppingHandlers(): void {
             const isSmartStore = url.includes('smartstore.naver.com');
             const isBrandConnect = url.includes('brandconnect.naver.com');
 
-            // [2026-12-29] Coupang closes its product page to the app: the same answer as always, without knocking.
-            if (isCoupangLink(url)) {
-                console.warn('[Main] 쿠팡 링크 — 상품 페이지를 열지 않고 안내합니다.');
+            // [2026-12-29] Coupang and Toss close their product pages to the app: the same answer as always, without knocking.
+            const closedShop = nameLedShop(url);
+            if (closedShop) {
+                console.warn(`[Main] ${closedShop} 링크 — 상품 페이지를 열지 않고 안내합니다.`);
                 return {
                     success: false,
-                    message: COUPANG_IMAGES_REFUSED_MESSAGE,
+                    message: imagesRefusedMessage(closedShop),
                     isErrorPage: true,
                     requiresCoupangApi: true,
                     resolvedUrl: url,

@@ -30,6 +30,7 @@ import { describeFullAutoImageReview } from '../../image/fullAuto/fullAutoPublis
 import { describeFullAutoImageStage } from '../../image/fullAuto/fullAutoImageSlots.js';
 import { recheckFullAutoDecisionBeforePublish, runFullAutoImages } from '../../image/fullAuto/fullAutoImageRunner.js';
 import { publishPreflightEnsureReady } from './publishStartPreflight.js';
+import { todayHomeSearchWord } from './todayHomeTitle.js';
 import { generationStopRunStage } from './generationStopGate.js';
 import { fullAutoStopResumeBeginRun, fullAutoStopResumeContext, fullAutoStopResumeFinishRun, fullAutoStopResumeMarkPublished } from './fullAutoStopResume.js';
 import { applyShoppingCollectedToContent, prepareShoppingCollectedImages } from '../utils/shoppingCollectToPool.js';
@@ -384,7 +385,10 @@ export async function handleFullAutoPublish(): Promise<void> {
   const pipelineCfg = resolvePipelineConfig('full-auto');
   const urls = getUnifiedUrls();
   const title = (document.getElementById('unified-title') as HTMLInputElement)?.value?.trim();
-  const keywords = (document.getElementById('unified-keywords') as HTMLInputElement)?.value?.trim();
+  const typedKeywords = (document.getElementById('unified-keywords') as HTMLInputElement)?.value?.trim();
+  // [2026-12-29] A title from 「오늘의 홈판」 stands in the keyword box: search, hashtags and records go by the word behind it.
+  const titledWord = todayHomeSearchWord(typedKeywords || '');
+  const keywords = titledWord || typedKeywords;
 
   // 입력 검증
   if (urls.length === 0 && !title && !keywords) {
@@ -467,7 +471,7 @@ export async function handleFullAutoPublish(): Promise<void> {
     // 콘텐츠 생성
     modal.setProgress(10, '콘텐츠 생성 중...');
     const toneStyle = UnifiedDOMCache.getToneStyle();
-    const faKeywordAsTitle = (document.getElementById('fullauto-keyword-as-title') as HTMLInputElement)?.checked || false;
+    const faKeywordAsTitle = !titledWord && ((document.getElementById('fullauto-keyword-as-title') as HTMLInputElement)?.checked || false);
     const faKeywordTitlePrefix = (document.getElementById('fullauto-keyword-title-prefix') as HTMLInputElement)?.checked || false;
     const earlyAffiliateLink = resolveAffiliateLink(
       (document.getElementById('shopping-connect-affiliate-link') as HTMLInputElement)?.value?.trim() || (document.getElementById('batch-link-input') as HTMLInputElement)?.value?.trim() || undefined,
@@ -522,7 +526,7 @@ export async function handleFullAutoPublish(): Promise<void> {
             appendLog('✏️ 키워드/제목 기반 콘텐츠 생성');
             modal.addLog(`📝 키워드: ${keywords || title}`);
             // ✅ [2026-02-13] 풀오토: 키워드 제목 옵션 적용
-            setKeywordTitleOptionsFromItem(keywords || title, faKeywordAsTitle, faKeywordTitlePrefix);
+            setKeywordTitleOptionsFromItem(titledWord ? typedKeywords : (keywords || title), faKeywordAsTitle || !!titledWord, faKeywordTitlePrefix);
             await generateContentFromKeywords(title, keywords, toneStyle, true); // suppressModal: true
           }
         });
@@ -1878,7 +1882,8 @@ export async function handleMultiAccountPublish(): Promise<void> {
   // 메인 화면의 현재 세팅 수집
   const mainSettings = {
     title: (document.getElementById('unified-title') as HTMLInputElement)?.value || '',
-    keywords: (document.getElementById('unified-keywords') as HTMLInputElement)?.value || '',
+    // [2026-12-29] A title from 「오늘의 홈판」 may stand in the box: hashtags and keywords go by the search word behind it.
+    keywords: todayHomeSearchWord((document.getElementById('unified-keywords') as HTMLInputElement)?.value || '') || (document.getElementById('unified-keywords') as HTMLInputElement)?.value || '',
     url: (document.querySelector('.unified-url-input') as HTMLInputElement)?.value || '',
     generator: UnifiedDOMCache.getGenerator(),
     imageSource: UnifiedDOMCache.getImageSource() || 'openai-image',

@@ -4,12 +4,15 @@
  * and wrote an article about nothing. So a Coupang link is never opened: the product name the owner typed is the
  * subject, and what others wrote and said about that very product is the material. No name or no material: stop
  * and say what to do. Price, discount, stars and review counts are never guessed.
+ * A Toss share link goes the same way: Toss closed its product data to programs, so the app does not read it either.
  */
 import type { ContentSource } from '../contentGenerator.js';
 import { buildProductIdentity, isSameProduct, type ProductIdentity } from './textResearch/productIdentity.js';
 import { PRODUCT_SECTION_TITLE } from './textResearch/productResearch.js';
 
 const COUPANG_HOST_RE = /(?:^|\.)(?:coupang\.com|coupa\.ng)$/i;
+/** Only the share link: toss.im also carries articles, which are read like any other page. */
+const TOSS_SHARE_RE = /^\/_m\/[\w-]+\/?$/;
 /** "140매", "8개", "1.5L": the listing name is typed with commas, so its size and count arrive as keywords of their own. */
 const AMOUNT_RE = /^\d+(?:\.\d+)?\s?(?:ml|l|g|kg|mg|cm|mm|m|w|인치|개|개입|매|장|롤|팩|봉|박스|세트|입|종|p|ea)$/i;
 /** The owner's own memo of this length is material by itself. A draft needs more: queues put the keyword or the link there. */
@@ -17,25 +20,28 @@ const OWN_MEMO_CHARS = 40;
 const OWN_DRAFT_CHARS = 200;
 const NAME_MAX_CHARS = 200;
 
-const COPY_THE_NAME = '쿠팡 화면의 상품 이름을 그대로 복사해 「키워드 입력」 칸에 넣고 다시 눌러 주세요. 링크는 그대로 두시면 됩니다.';
+export type NameLedShop = '쿠팡' | '토스';
+const copyTheName = (shop: NameLedShop): string => `${shop} 화면의 상품 이름을 그대로 복사해 「키워드 입력」 칸에 넣고 다시 눌러 주세요. 링크는 그대로 두시면 됩니다.`;
 const OR_YOUR_OWN_WORDS = '써 본 상품이면 「직접 사용한 내용」에 두세 문장 적어 주셔도 됩니다.';
 
-export const COUPANG_NAME_NEEDED_MESSAGE =
-  `쿠팡 상품 페이지는 앱에서 열리지 않아 상품 이름을 알 수 없습니다. ${COPY_THE_NAME}`;
+export const nameNeededMessage = (shop: NameLedShop): string =>
+  `${shop} 상품 페이지는 앱에서 열리지 않아 상품 이름을 알 수 없습니다. ${copyTheName(shop)}`;
+export const COUPANG_NAME_NEEDED_MESSAGE = nameNeededMessage('쿠팡');
 
-export const coupangNameTooShortMessage = (typed: string): string =>
-  `「${typed}」만으로는 어느 상품인지 정할 수 없어 글을 만들지 않았습니다. ${COPY_THE_NAME} ${OR_YOUR_OWN_WORDS}`;
+export const coupangNameTooShortMessage = (typed: string, shop: NameLedShop = '쿠팡'): string =>
+  `「${typed}」만으로는 어느 상품인지 정할 수 없어 글을 만들지 않았습니다. ${copyTheName(shop)} ${OR_YOUR_OWN_WORDS}`;
 
-export const COUPANG_IMAGES_REFUSED_MESSAGE =
-  '쿠팡 상품 사진은 앱이 가져올 수 없습니다. 쿠팡은 상품 페이지를 앱에 보여 주지 않습니다. '
+export const imagesRefusedMessage = (shop: NameLedShop): string =>
+  `${shop} 상품 사진은 앱이 가져올 수 없습니다. 상품 페이지를 앱에 보여 주지 않기 때문입니다. `
   + '이미지 관리의 「AI 자동 수집」을 쓰거나 상품 사진을 직접 넣어 주세요.';
+export const COUPANG_IMAGES_REFUSED_MESSAGE = imagesRefusedMessage('쿠팡');
 
-export function coupangNothingFoundMessage(name: string, canSearch: boolean): string {
+export function coupangNothingFoundMessage(name: string, canSearch: boolean, shop: NameLedShop = '쿠팡'): string {
   const reason = canSearch
     ? '같은 제품을 다룬 글과 영상을 찾지 못해'
     : '네이버 검색 키가 없어 같은 제품을 다룬 글을 찾지 못해';
   const next = canSearch
-    ? '쿠팡 화면의 상품 이름과 같은지 보고 다시 눌러 주세요.'
+    ? `${shop} 화면의 상품 이름과 같은지 보고 다시 눌러 주세요.`
     : '환경 설정에 네이버 검색 키를 넣고 다시 눌러 주세요.';
   return `「${name}」 ${reason} 글을 만들지 않았습니다. ${next} ${OR_YOUR_OWN_WORDS}`;
 }
@@ -48,7 +54,19 @@ export function isCoupangLink(url: unknown): boolean {
   }
 }
 
+/** The shop of a link whose page is never opened. '' = an ordinary link. */
+export function nameLedShop(url: unknown): NameLedShop | '' {
+  if (isCoupangLink(url)) return '쿠팡';
+  try {
+    const { hostname, pathname } = new URL(String(url || '').trim());
+    return hostname.toLowerCase() === 'toss.im' && TOSS_SHARE_RE.test(pathname) ? '토스' : '';
+  } catch {
+    return '';
+  }
+}
+
 export interface CoupangSplit {
+  /** Coupang and Toss links: the typed product name leads. */
   readonly coupang: readonly string[];
   /** The other links, one per line, as the assembler reads them. */
   readonly others: string;
@@ -57,8 +75,8 @@ export interface CoupangSplit {
 export function splitCoupangLinks(rssUrlInput: string): CoupangSplit {
   const links = rssUrlInput.split(/[\n\r,;]+/).map((link) => link.trim()).filter(Boolean);
   return {
-    coupang: links.filter(isCoupangLink),
-    others: links.filter((link) => !isCoupangLink(link)).join('\n'),
+    coupang: links.filter((link) => nameLedShop(link) !== ''),
+    others: links.filter((link) => nameLedShop(link) === '').join('\n'),
   };
 }
 
@@ -73,6 +91,7 @@ export interface CoupangNameInput {
   readonly keywords?: unknown;
   readonly titles?: readonly unknown[];
   readonly personalExperience?: string;
+  readonly shop?: NameLedShop;
 }
 
 const hasOwnMemo = (memo: unknown): boolean => squash(memo).length >= OWN_MEMO_CHARS;
@@ -92,7 +111,8 @@ export function requireCoupangProductName(input: CoupangNameInput): string {
   // "탐사 샘물" cannot be looked up safely, but the owner who used it can still write about it.
   const name = names.find((typed) => buildProductIdentity(typed)) ?? (hasOwnMemo(input.personalExperience) ? names[0] : undefined);
   if (name) return name;
-  throw new Error(names.length > 0 ? coupangNameTooShortMessage(names[0]) : COUPANG_NAME_NEEDED_MESSAGE);
+  const shop = input.shop ?? '쿠팡';
+  throw new Error(names.length > 0 ? coupangNameTooShortMessage(names[0], shop) : nameNeededMessage(shop));
 }
 
 /** The piece is about this product: its title says so, or its title names the brand and one line spells the whole name. */
@@ -140,6 +160,7 @@ export async function buildCoupangSource(
   deps: CoupangSourceDeps,
 ): Promise<{ source: ContentSource; warnings: string[] }> {
   const { name } = input;
+  const shop = nameLedShop(input.url) || '쿠팡';
   const written = squash(String(input.draftText ?? '').replace(/https?:\/\/\S+/g, ' '));
   const draft = written.length > OWN_DRAFT_CHARS ? `\n=== 작성자가 적어 둔 초안 ===\n${input.draftText}\n` : '';
   const base: ContentSource = {
@@ -148,7 +169,7 @@ export async function buildCoupangSource(
     title: name,
     rawText: `
 상품명: ${name}
-판매처: 쿠팡
+판매처: ${shop}
 ※ 상품 페이지는 읽지 않았다. 가격, 할인율, 배송, 별점, 후기 수는 확인되지 않았으니 쓰지 않는다.
 ${draft}`,
     crawledTime: new Date().toISOString(),
@@ -166,13 +187,13 @@ ${draft}`,
   const researched = await deps.research(base, name);
   const found = hasTextAboutProduct(String(researched.rawText || ''), name);
   const ownWords = Boolean(draft) || hasOwnMemo(input.personalExperience);
-  if (!found && !ownWords) throw new Error(coupangNothingFoundMessage(name, deps.canSearch));
+  if (!found && !ownWords) throw new Error(coupangNothingFoundMessage(name, deps.canSearch, shop));
 
   // Behind the product's own material: it only helps to compare. Texts about other products of the brand are left out.
   const market = await deps.comparison(name);
   const material = found ? researched : base;
   return {
     source: { ...material, rawText: `${material.rawText}${market}` },
-    warnings: [`✅ 쿠팡 링크: 상품 페이지 대신 「${name}」을 다룬 글과 영상으로 자료를 모았습니다${found ? '' : '(찾은 글이 없어 직접 적은 내용으로 씁니다)'}. 가격과 별점은 넣지 않습니다.`],
+    warnings: [`✅ ${shop} 링크: 상품 페이지 대신 「${name}」을 다룬 글과 영상으로 자료를 모았습니다${found ? '' : '(찾은 글이 없어 직접 적은 내용으로 씁니다)'}. 가격과 별점은 넣지 않습니다.`],
   };
 }

@@ -5,6 +5,7 @@
 import { getActivePipelineRun } from '../utils/pipelineRunCoordinator.js';
 import { clearPickedPlaces, readPickedPlaces } from './placePicker.js';
 import { todayHomeRestoreImages } from './todayHomeImages.js';
+import { initTodayHomeTitle, todayHomeForgetTitle, todayHomeNames } from './todayHomeTitle.js';
 
 // Bundle-scope name of publishingHandlers: it is not on window, so it is declared and called directly.
 declare function clearPublishContentRetryCache(): void;
@@ -77,11 +78,17 @@ export function todayHomeWhenPublished(keyword: string, done: () => void): void 
 export function initTodayHomeRun(): void {
   // The app was closed before the article was up: the person's own picture settings come back now.
   todayHomeRestoreImages();
+  initTodayHomeTitle();
   window.addEventListener(TODAY_HOME_PUBLISHED_EVENT, (event) => {
     todayHomePublishedAt = Date.now();
     todayHomeRestoreImages();
+    // A semi-auto publish names no keyword, but the box it was written from still holds it.
+    const said = String((event as CustomEvent).detail?.keywords ?? todayHomeText('unified-keywords')).trim();
     const waiting = todayHomeWaiting;
-    if (!waiting || String((event as CustomEvent).detail?.keywords || '').trim() !== waiting.keyword) return;
+    const ours = !!waiting && (said === waiting.keyword || (waiting.keyword === todayHomeNames()[0] && todayHomeNames().includes(said)));
+    // The check marks belong to this one article.
+    todayHomeForgetTitle();
+    if (!waiting || !ours) return;
     todayHomeWaiting = null;
     waiting.done();
   });

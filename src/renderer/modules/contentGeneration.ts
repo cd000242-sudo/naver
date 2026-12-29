@@ -22,6 +22,7 @@ import { decideKeywordPrefix } from '../../content/keywordTitlePrefixPolicy.js';
 import { renderTitleCandidateChips } from './titleCandidateChips.js';
 import { collectKeywordHomefeedPhotos } from '../utils/semiAutoImageSearch.js';
 import { runIssueEndgameCollect } from './issueCollectMode.js';
+import { todayHomeSearchWord } from './todayHomeTitle.js';
 
 declare let currentStructuredContent: any;
 declare let generatedImages: any[];
@@ -1287,7 +1288,8 @@ export async function generateContentFromKeywords(
 
   let crawledText = ''; // 크롤링된 텍스트
 
-  const normalizedKeywords = await normalizeKeywordsForGeneration(title, keywords);
+  // [2026-12-29] The keyword box can hold a finished title from 「오늘의 홈판」: the research goes by the word behind it.
+  const normalizedKeywords = await normalizeKeywordsForGeneration(title, todayHomeSearchWord(keywords) || keywords);
   if (normalizedKeywords.primaryKeyword) {
     appendLog(`🔎 주제 고정 키워드: ${normalizedKeywords.primaryKeyword}${normalizedKeywords.changed ? ` (자동정제: ${normalizedKeywords.reason})` : ''}`);
   }
@@ -1697,7 +1699,7 @@ export async function generateContentFromKeywords(
       // ✅ [v2.7.77] 풀오토/연속/다계정에서 force 옵션 주입
       // ✅ [v2.7.97] DOM 폴백 제거 — structuredContent.sourceUrl이 옵트인으로 오인되던 회귀 차단
       try {
-        const mainKw = keywords || structuredContent?.selectedTitle || '';
+        const mainKw = todayHomeSearchWord(keywords) || keywords || structuredContent?.selectedTitle || '';
         const forceOpts = (window as any)._publishForceOptions;
         await autoSearchAndPopulateImages(structuredContent, mainKw, suppressModal, forceOpts);
       } catch (imgErr) {
