@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T05:46:10.013Z",
+ "builtAt": "2026-12-29T05:56:13.275Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,197 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
+  {
+   "keyword": "조희대 탄핵 촉구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 59,
+   "recent20": 14,
+   "press": 35,
+   "firstArticleAt": "2026-12-29T04:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경기도의회 국민의힘, 조희대 대법원장 탄핵 규탄...\"삼권분립·사법부...",
+     "press": "kmaeil.com",
+     "publishedAt": "2026-12-29T05:52:00.000Z",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663716"
+    },
+    {
+     "title": "탄핵 심판정 나선 曺 측 \"사법 독립 지키려 절박한 심정으로 출석\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T05:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432286?sid=102"
+    },
+    {
+     "title": "'탄핵심판 첫날' 헌재 간 주진우⋯'반대'서명 68만건 제출",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-29T05:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001087874?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "소득세 과표 물가연동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
-   "recent20": 6,
-   "press": 28,
+   "articles90": 44,
+   "recent20": 11,
+   "press": 35,
    "firstArticleAt": "2026-12-29T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "소득세 과표구간 조정 추진... 靑 \"월급쟁이 유리지갑 보호\"",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-29T05:42:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892346"
+     "title": "[속보] 직장인 세부담 완화 소득세 과표 상향 추진…식대 비과세도 20만...",
+     "press": "kado.net",
+     "publishedAt": "2026-12-29T05:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219611?sid=101"
     },
     {
-     "title": "靑 \"소득세 과표 조정으로 세수 2조6000억원 감소 추정\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-29T05:38:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666409"
+     "title": "‘스텔스 증세 해소’ 세제개편 아젠다로?…與 정책위의장 “소득세 물...",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-29T05:54:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261229500465"
     },
     {
-     "title": "직장인 '스텔스 증세' 손본다…소득세 하위 2개구간 과표 상향(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T05:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009370358?sid=101"
+     "title": "\"월급 그대로인데 세금만 늘어\"…정부, 소득세 구간 손본다",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-29T05:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005370924?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "홈플러스 사태 기소된 부회장 등",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 33,
+   "recent20": 9,
+   "press": 31,
+   "firstArticleAt": "2026-12-29T05:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'홈플러스 사태' MBK 경영진 7명 기소…김병주 회장은 빠졌다",
+     "press": "kado.net",
+     "publishedAt": "2026-12-29T05:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219615?sid=102"
+    },
+    {
+     "title": "'홈플러스 사태' MBK 부회장 등 7명 기소...김병주는 제외",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-29T05:54:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107768"
+    },
+    {
+     "title": "'홈플러스 사태' MBK 부회장 등 관계자 7명 기소… 김병주 회장은 불기소",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-29T05:54:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97652"
     }
    ]
   },
   {
    "keyword": "안보현 1억 기부",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 3,
-   "press": 27,
+   "articles90": 31,
+   "recent20": 5,
+   "press": 29,
    "firstArticleAt": "2026-12-29T04:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "안보현, 2년 연속 1억원 기부…아동·청소년 의료비 지원",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-29T05:42:00.000Z",
-     "link": "https://www.viva100.com/article/20261229500648"
+     "title": "안보현 1억 기부-10년 전 격투기 재능 기부 후 선행 지속",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-29T05:54:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97653"
     },
     {
-     "title": "안보현, 소아암·희귀질환 아동 의료비 지원 1억 원 기부",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-29T05:34:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110587568449"
+     "title": "안보현, 소아암·희귀질환 환아 위해 1억원 기부",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T05:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014412571"
     },
     {
-     "title": "안보현, 2년 연속 1억 원 기부…뒤늦게 주목받은 10년 선행",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-29T05:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001313053"
+     "title": "안보현, 소아암·희귀질환 아동 위해 1억 원 기부",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-29T05:52:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569775"
+    }
+   ]
+  },
+  {
+   "keyword": "2027시즌 총상금 최대 368억",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-29T04:27:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "총상금 368억원…2027시즌 KLPGA 투어, 역대 최대 규모로 열린다",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-29T05:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261229144336947"
+    },
+    {
+     "title": "KLPGA, 내년 총상금 368억원 '역대 최대'",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-29T05:46:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/666/0000138633"
+    },
+    {
+     "title": "KLPGA, 2027 시즌 일정 발표… 총상금 368억원 '역대 최대'",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-29T05:46:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036355"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 쿠바 공습 규탄",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T04:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "中왕이, 美 쿠바 공습 규탄…\"주권·존엄 수호 지지\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T05:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009370406?sid=104"
+    },
+    {
+     "title": "“트럼프가 또”…이란 이어 쿠바 공습에 日 엔화 추락 [머니+]",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-29T05:52:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261229029579210"
+    },
+    {
+     "title": "\"美, 국제법 내팽개쳤다\"…쿠바 공습에 우방국들마저 트럼프 규탄",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T05:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171799?sid=104"
     }
    ]
   },
@@ -80,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-29T04:23:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T04:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,34 +235,34 @@
    ]
   },
   {
-   "keyword": "중국 쿠바 공습 규탄",
+   "keyword": "오세훈, 리더십 장애물",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T04:26:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T04:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"美, 국제법 내팽개쳤다\"…쿠바 공습에 우방국들마저 트럼프 규탄",
+     "title": "오세훈, 李대통령 향해 \"반대하면 '장애물'이라 부르는 건 전근대적 리...",
      "press": "dailian.co.kr",
-     "publishedAt": "2026-12-29T05:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171799?sid=104"
+     "publishedAt": "2026-12-29T05:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171793?sid=102"
     },
     {
-     "title": "美 쿠바 공습 뒤엔 코발트?…홍콩 매체 ‘광물 동기설’ 주목",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-29T05:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575908?sid=104"
+     "title": "오세훈 \"李, 하고 싶은 말만 해…국민이 바라는 답은 외면\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-29T05:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001087850?sid=100"
     },
     {
-     "title": "美 쿠바 공습에도 증시 충격 제한적…반도체는 中 대응 주목",
+     "title": "오세훈 \"반대하면 장애물?…李 대통령, 시대착오적 리더십\"",
      "press": "fnnews.com",
-     "publishedAt": "2026-12-29T05:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626006?sid=101"
+     "publishedAt": "2026-12-29T05:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626020?sid=100"
     }
    ]
   },
@@ -144,13 +271,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 2,
-   "press": 9,
+   "press": 10,
    "firstArticleAt": "2026-12-29T04:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'성북구 10대 살해' 재발 막는다...성착취 피해 즉시 통보, 가해자 분리...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-29T05:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000527860?sid=102"
+    },
     {
      "title": "성착취 피해 청소년 확인 즉시 전문기관 연계…정부, 청소년 보호체계 ...",
      "press": "womennews.co.kr",
@@ -162,12 +295,6 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-29T05:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003713155?sid=102"
-    },
-    {
-     "title": "청소년쉼터 퇴소 후에도 사후관리… 성착취 피해·가정 밖 청소년 보호...",
-     "press": "edu.chosun.com",
-     "publishedAt": "2026-12-29T05:24:00.000Z",
-     "link": "https://edu.chosun.com/site/data/html_dir/2026/12/29/2026122980095.html"
     }
    ]
   },
@@ -177,13 +304,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 7,
    "firstArticleAt": "2026-12-29T04:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "의정부시, 국제스케이트장 대체 시설 본격 유치활동 돌입",
+     "press": "newswhoplus.com",
+     "publishedAt": "2026-12-29T05:46:00.000Z",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=78323"
+    },
     {
      "title": "의정부시, 무질한 공중케이블 정비사업 2년 연속 선정 …구도심 안전.도...",
      "press": "metroseoul.co.kr",
@@ -195,12 +328,39 @@
      "press": "queen.co.kr",
      "publishedAt": "2026-12-29T05:40:00.000Z",
      "link": "http://www.queen.co.kr/news/articleView.html?idxno=468703"
+    }
+   ]
+  },
+  {
+   "keyword": "수수료",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-29T04:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[기획] 대관료·수수료·로열티에 줄줄 샌다…오픈런에 가려진 '반짝 특...",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-29T05:46:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036350"
     },
     {
-     "title": "의정부시, 국제스케이트장 유치 본격화…\"46만 시민의 힘 모은다\"",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-29T05:22:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291325427400159"
+     "title": "이광재 국회의원, 배달앱 수수료 빼고 영세 자영업 혜택 산정…'가짜 부...",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-29T05:46:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045552"
+    },
+    {
+     "title": "김용태 GA협회장 “판매수수료 분급제 안착·판매전문회사 법제화 추진...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-29T05:42:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666412"
     }
    ]
   },
@@ -213,60 +373,27 @@
    "articles90": 5,
    "recent20": 5,
    "press": 5,
-   "firstArticleAt": "2026-12-29T05:33:00.000Z",
+   "firstArticleAt": "2026-12-29T05:42:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "'조폐공사 자회사' 콤스코시큐리티-콤스코투게더 합병 결의",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-29T05:44:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439762"
+     "title": "조폐공사, 경비·시설관리 자회사 통합…내년 2분기 출범",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-29T05:54:00.000Z",
+     "link": "https://www.viva100.com/article/20261229500821"
     },
     {
-     "title": "김용태 GA협회장 “판매수수료 분급제 안착·판매전문회사 법제화 추진...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-29T05:42:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666412"
+     "title": "라이온코리아, 임직원 기증에 회사 기부 더해 장애인 자립 돕는다",
+     "press": "thefirstmedia.net",
+     "publishedAt": "2026-12-29T05:52:00.000Z",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217516"
     },
     {
-     "title": "한국조폐공사, 경비·시설관리 자회사 통합...경영 효율화·고용안정 두...",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-29T05:42:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261229500200"
-    }
-   ]
-  },
-  {
-   "keyword": "수수료",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T04:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김용태 GA협회장 “판매수수료 분급제 안착·판매전문회사 법제화 추진...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-29T05:42:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666412"
-    },
-    {
-     "title": "대구광역시, 공공배달앱 내년부터 신한은행 '땡겨요' 운영...수수료 2%",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-29T05:36:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795535"
-    },
-    {
-     "title": "양산서 부동산 중개하고 수수료 받은 무자격 60대 송치",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T05:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224868?sid=102"
+     "title": "김용태 GA협회장 “보험판매전문회사 법제화 추진”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-29T05:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697582?sid=101"
     }
    ]
   },
@@ -301,11 +428,43 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014412408?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "가맹사업법 시행령 개정안",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-29T04:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "가맹점주 5명만 모여도 단체등록…개정 가맹사업법 31일 시행",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-29T05:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002253627?sid=101"
+    },
+    {
+     "title": "가맹사업법 시행령 개정안 발표하는 주병기 공정위원장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T04:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014412346?sid=100"
+    },
+    {
+     "title": "가맹사업법 시행령 개정안 국무회의 통과 발표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T04:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014412348?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 482,
+  "flagged": 486,
   "matched": 199,
   "avgLeadMin": 1385,
   "recent": [
