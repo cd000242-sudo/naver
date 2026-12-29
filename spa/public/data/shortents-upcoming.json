@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T17:06:25.271Z",
+ "builtAt": "2026-12-29T17:16:29.442Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 6,
-   "press": 20,
-   "firstArticleAt": "2026-12-29T15:38:00.000Z",
-   "exclusive": true,
+   "articles90": 35,
+   "recent20": 8,
+   "press": 21,
+   "firstArticleAt": "2026-12-29T15:50:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "충북대, 조희대 탄핵소추안 규탄 결의안 가결…찬성률 97.6%",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T16:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413648?sid=102"
+     "title": "충북대 학생 2천166명 찬성…조희대 탄핵소추 규탄 결의",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-29T17:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000034127?sid=102"
     },
     {
-     "title": "인하대 曺탄핵소추 규탄 결의안 가결…찬성 6335표",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T16:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413647?sid=102"
+     "title": "계명대 99.5%·국립경국대 93.2% 찬성…대법원장 탄핵 규탄",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T17:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172018?sid=102"
     },
     {
-     "title": "충북대 학생 97.5% 찬성…조희대 대법원장 탄핵소추 규탄",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T16:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371432?sid=102"
+     "title": "홍익대 세종캠 曺 탄핵 반대 총회, 339명 참석… 정족수 미달",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T17:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413654?sid=102"
     }
    ]
   },
@@ -48,10 +48,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-29T15:39:00.000Z",
+   "articles90": 20,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-29T15:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -62,16 +62,16 @@
      "link": "https://www.g-enews.com/view.php?ud=2026122923104637299a1f309431_1"
     },
     {
-     "title": "0G Investment Chief Links Crypto Outlook to AI Spending Returns",
-     "press": "econotimes.com",
-     "publishedAt": "2026-12-29T17:00:00.000Z",
-     "link": "https://econotimes.com/0G-Investment-Chief-Links-Crypto-Outlook-to-AI-Spending-Returns-1790532"
-    },
-    {
      "title": "AI 시대, 점 잇기보다 선 그릴 때[투데이 窓/신성규]",
      "press": "mt.co.kr",
      "publishedAt": "2026-12-29T17:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005461666?sid=110"
+    },
+    {
+     "title": "0G Investment Chief Links Crypto Outlook to AI Spending Returns",
+     "press": "econotimes.com",
+     "publishedAt": "2026-12-29T17:00:00.000Z",
+     "link": "https://econotimes.com/0G-Investment-Chief-Links-Crypto-Outlook-to-AI-Spending-Returns-1790532"
     }
    ]
   },
@@ -80,10 +80,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 22,
+   "articles90": 20,
    "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-29T15:37:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-29T16:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,10 +112,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T15:38:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-29T15:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -142,9 +142,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 539,
-  "matched": 215,
-  "avgLeadMin": 791,
+  "flagged": 538,
+  "matched": 214,
+  "avgLeadMin": 758,
   "recent": [
    {
     "keyword": "에이전틱 AI 개인정보 안내서",
