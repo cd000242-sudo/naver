@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T04:45:48.911Z",
+ "builtAt": "2026-12-29T04:55:51.799Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 6,
-   "press": 24,
-   "firstArticleAt": "2026-12-29T03:19:00.000Z",
+   "articles90": 29,
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-29T03:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "프랑스 멜랑숑 “쿠바 지키는 최고의 방패”…파리 광장서 공습 규탄 집...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-29T04:40:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187330"
+     "title": "쿠바 공습…LA 규탄, 마이애미는 환호",
+     "press": "koreadaily.com",
+     "publishedAt": "2026-12-29T04:52:00.000Z",
+     "link": "https://www.koreadaily.com/article/20261228205150599"
     },
     {
-     "title": "트럼프, 왜 갑자기 쿠바 공격에 나섰나? [전화연결]",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-29T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000551880?sid=101"
+     "title": "쿠바 대통령 \"그 누구도 항복하지 않는다\"…미국과 외교관계 단절",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-29T04:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413897?sid=104"
     },
     {
-     "title": "[美 쿠바 공습] 마이애미선 환호, 아바나선 분노…세계 곳곳서 반전 시...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-29T04:32:00.000Z",
-     "link": "https://www.ajunews.com/view/20261229130052541"
+     "title": "한화투자증권 \"쿠바 사태, 증시 영향 제한적…유가 하향 안정에 무게\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T04:46:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261229000533"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 6,
+   "articles90": 14,
+   "recent20": 2,
    "press": 13,
-   "firstArticleAt": "2026-12-29T03:25:00.000Z",
+   "firstArticleAt": "2026-12-29T03:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선관위 특검, 수사기간 연장 승인...2월 3일까지 수사",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T04:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625976?sid=102"
+    },
     {
      "title": "선관위특검 수사기간 2차 연장…내년 2월 3일까지",
      "press": "obsnews.co.kr",
@@ -65,12 +71,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-29T04:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004224846?sid=102"
-    },
-    {
-     "title": "선관위특검, 수사기간 2차 연장…내년 2월 3일까지",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-29T04:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165196?sid=100"
     }
    ]
   },
@@ -80,10 +80,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T03:23:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T03:42:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -112,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T03:20:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T03:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,66 +140,66 @@
    ]
   },
   {
-   "keyword": "2027시즌 역대 최대",
+   "keyword": "의원총회 정점식 원내대표",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T03:20:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T03:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "KLPGA, 내년 정규투어 30개 대회 확정…총상금 368억 원 '역대 최대'",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T04:36:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/422/0000940808"
+     "title": "정점식 \"曺 탄핵추진 원점 재검토 해야…국회 전원위 소집 요구\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-29T04:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862029?sid=100"
     },
     {
-     "title": "女 골프, 내년 역대 최대 총상금 368억…LPGA 투어 'BMW 챔피언십' 등 30...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T04:27:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/079/0004224841"
+     "title": "정점식 “조희대 탄핵 원점 재검토…국회 전원위원회 소집 요구할 것”",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-29T04:14:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261229500504"
     },
     {
-     "title": "[KLPGA] 2027시즌 일정 발표..30개 대회·총상금 368억 원",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-29T04:23:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751851"
+     "title": "정점식 \"曺 탄핵 원점 재검토 위한 국회의원 전원위원회 소집 요구 제안...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T03:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625937?sid=100"
     }
    ]
   },
   {
-   "keyword": "브레이크 없는 자전거 과태료",
+   "keyword": "김민석 대표 헌법 좌담회 참석",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T03:16:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T03:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'브레이크 없는 픽시' 자전거도로 달리면 과태료 4만원…내달 8일부터",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T04:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009370056?sid=102"
+     "title": "[포토] 헌법 전문가 좌담회 참석한 김민석 대표",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-29T04:48:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461582"
     },
     {
-     "title": "제동장치 없는 픽시, 자전거도로 달리면 과태료 4만원…내년 1월 8일 시...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-29T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171719?sid=102"
+     "title": "원내 5당 초청 헌법 전문가 좌담회",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-29T04:34:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795483"
     },
     {
-     "title": "브레이크 없는 픽시자전거, 자전거도로서 타면 4만원 과태료",
+     "title": "[헤럴드pic] 물 마시는 김민석 대표",
      "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742868?sid=101"
+     "publishedAt": "2026-12-29T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742881?sid=100"
     }
    ]
   },
@@ -229,10 +229,10 @@
      "link": "https://sateconomy.co.kr/news/view/1065581940724993"
     },
     {
-     "title": "예금보험공사 강제이전 반대 총력투쟁",
+     "title": "예금보험공사 이전 반대 목소리 높이는 노조",
      "press": "news1.kr",
      "publishedAt": "2026-12-29T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369995?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009369997?sid=102"
     }
    ]
   },
@@ -241,13 +241,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T03:18:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T03:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "투어스 지훈, A형 독감 진단… '가요대제전' 녹화 불참",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-29T04:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000974216"
+    },
     {
      "title": "투어스 지훈, A형 독감 확진…MBC '가요대제전' 사녹 불참",
      "press": "jemin.com",
@@ -259,53 +265,15 @@
      "press": "stoo.com",
      "publishedAt": "2026-12-29T03:34:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110585488472"
-    },
-    {
-     "title": "[공식] 투어스 지훈, A형 독감 확진…결국 오늘(29일) '가요대제전' 사전...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T03:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094143"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 대표 헌법 좌담회 참석",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T03:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "원내 5당 초청 헌법 전문가 좌담회",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-29T04:34:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795483"
-    },
-    {
-     "title": "[헤럴드pic] 원내5당 초청 헌법 전문가 좌담회 참석한 김민석 대표",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742883?sid=100"
-    },
-    {
-     "title": "[헤럴드pic] 물 마시는 김민석 대표",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742881?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 486,
-  "matched": 197,
-  "avgLeadMin": 1492,
+  "flagged": 485,
+  "matched": 196,
+  "avgLeadMin": 1456,
   "recent": [
    {
     "keyword": "이수근 첫째 아들 졸업",
