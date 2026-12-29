@@ -29,11 +29,32 @@
         {
           "id": "naver-2",
           "rank": 2,
+          "keyword": "이서진 SBS 연예대상 참석",
+          "title": "이서진 SBS 연예대상 참석",
+          "rawKeyword": "이서진 SBS 연예대상 참석",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "이서진 나무위키",
+            "이서진 한지민",
+            "이서진 여자",
+            "이서진 양모이불",
+            "이서진 집안",
+            "이서진 mbti",
+            "이서진사탕",
+            "이서진 치약"
+          ],
+          "expansionSeed": "이서진"
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
           "keyword": "헌재 국회에 보완 요구",
           "title": "헌재 국회에 보완 요구",
           "rawKeyword": "헌재 국회에 보완 요구",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 98,
           "source": "naver",
           "expansions": [
             "보완수사요구",
@@ -48,55 +69,13 @@
           "expansionSeed": "헌재"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "MBC 연예대상 참석한 스타들",
-          "title": "MBC 연예대상 참석한 스타들",
-          "rawKeyword": "MBC 연예대상 참석한 스타들",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "mbc 연예대상",
-            "MBC every1 편성표",
-            "kbs 연예대상",
-            "sbs 연예대상",
-            "2026 연예대상",
-            "2026 kbs 연예대상 후보",
-            "2026 mbc 연예대상 후보",
-            "연예대상 후보"
-          ],
-          "expansionSeed": "MBC"
-        },
-        {
           "id": "naver-4",
           "rank": 4,
-          "keyword": "새해 인사말",
-          "title": "새해",
-          "rawKeyword": "새해",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "새해 인사말",
-            "새해 일출 명소",
-            "새해 카운트다운",
-            "새해인사",
-            "새해 일출",
-            "2027년 새해인사",
-            "새해선물",
-            "새해 디데이"
-          ],
-          "expansionSeed": "새해"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
           "keyword": "식약처 AI 광고 적발",
           "title": "식약처 AI 광고 적발",
           "rawKeyword": "식약처 AI 광고 적발",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 97,
           "source": "naver",
           "expansions": [
             "AI 수능 적발",
@@ -111,76 +90,13 @@
           "expansionSeed": "식약처"
         },
         {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "이 대통령 돌멩이 도움 요청",
-          "title": "이 대통령 돌멩이 도움 요청",
-          "rawKeyword": "이 대통령 돌멩이 도움 요청",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "역대 대통령 순서",
-            "대통령 지지율",
-            "대통령 임기",
-            "대통령선거",
-            "이재명 대통령 임기",
-            "대통령 월급",
-            "대통령 순서",
-            "쿠바 대통령"
-          ],
-          "expansionSeed": "대통령"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "공공기관 이전",
-          "title": "공공",
-          "rawKeyword": "공공",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "공공기관 이전",
-            "공공보건포털",
-            "공공임대주택",
-            "공공의적",
-            "공공기관",
-            "서울시공공예약",
-            "공공데이터포털",
-            "공공조달관리사"
-          ],
-          "expansionSeed": "공공"
-        },
-        {
-          "id": "naver-8",
-          "rank": 8,
-          "keyword": "조석래 사망 의혹 영장심의",
-          "title": "조석래 사망 의혹 영장심의",
-          "rawKeyword": "조석래 사망 의혹 영장심의",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "naver",
-          "expansions": [
-            "조석래회장",
-            "조석래 서울대병원",
-            "효성 조석래",
-            "조석래 나무위키",
-            "효성그룹 조석래",
-            "조석래 명예회장",
-            "효성조석래회장",
-            "조석래 효성"
-          ],
-          "expansionSeed": "조석래"
-        },
-        {
-          "id": "naver-9",
-          "rank": 9,
+          "id": "naver-5",
+          "rank": 5,
           "keyword": "튀르키예 쿠바 망명 제안 부인",
           "title": "튀르키예 쿠바 망명 제안 부인",
           "rawKeyword": "튀르키예 쿠바 망명 제안 부인",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
+          "priority": 96,
           "source": "naver",
           "expansions": [
             "튀르키예 여행",
@@ -195,25 +111,109 @@
           "expansionSeed": "튀르키예"
         },
         {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "현영민 KFA 위원장 사임",
+          "title": "현영민 KFA 위원장 사임",
+          "rawKeyword": "현영민 KFA 위원장 사임",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "사임 뜻",
+            "사임쌓임",
+            "사임당",
+            "박진영 사임",
+            "KFAD 여름용 50매",
+            "KFAD 라이트핏",
+            "KFAD 국산",
+            "사이먼도미닉"
+          ],
+          "expansionSeed": "사임"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "감염내과",
+          "title": "감염",
+          "rawKeyword": "감염",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "감염 영어로",
+            "감염내과",
+            "요로감염",
+            "cre 감염",
+            "요로감염 증상",
+            "mrsa 감염",
+            "VRE 감염",
+            "요로감염 원인"
+          ],
+          "expansionSeed": "감염"
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
+          "keyword": "며느리 노현정 20년",
+          "title": "며느리 노현정 20년",
+          "rawKeyword": "며느리 노현정 20년",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "naver",
+          "expansions": [
+            "노현정 아나운서",
+            "노현정 김민수",
+            "노현정 정대선",
+            "배우 노현정",
+            "노현정 사주",
+            "노현정노비스패딩",
+            "노현정 군산대",
+            "며느리발톱"
+          ],
+          "expansionSeed": "노현정"
+        },
+        {
+          "id": "naver-9",
+          "rank": 9,
+          "keyword": "방송편성표",
+          "title": "방송",
+          "rawKeyword": "방송",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "naver",
+          "expansions": [
+            "방송편성표",
+            "방송통신대학교",
+            "방송대",
+            "엑셀방송",
+            "동아방송예술대",
+            "서경방송",
+            "극동방송",
+            "기프트 방송시간"
+          ],
+          "expansionSeed": "방송"
+        },
+        {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "나솔 옥순 영호 폭로전",
-          "title": "나솔 옥순 영호 폭로전",
-          "rawKeyword": "나솔 옥순 영호 폭로전",
+          "keyword": "우물정자",
+          "title": "우물",
+          "rawKeyword": "우물",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "나솔 31기 옥순",
-            "31기 옥순 영호",
-            "나솔사계",
-            "나솔 35기",
-            "나솔갤",
-            "나솔 34기",
-            "나는 SOLO, 그 후 사랑은 계속된다(나솔사계)",
-            "나솔 34기 영철"
+            "우물집",
+            "우물정자",
+            "우물 정",
+            "우물천장",
+            "한우물",
+            "한우물 볶음밥",
+            "김포 우물",
+            "꽃우물수영장"
           ],
-          "expansionSeed": "나솔"
+          "expansionSeed": "우물"
         }
       ]
     },
@@ -224,131 +224,74 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "러브 액츄얼리",
-          "title": "러브 액츄얼리",
-          "rawKeyword": "러브 액츄얼리",
+          "keyword": "동상이몽2 김진수 컴백",
+          "title": "동상이몽2 김진수 컴백",
+          "rawKeyword": "동상이몽2 김진수 컴백",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
           "expansions": [
-            "러브 액츄얼리 ott",
-            "러브 액츄얼리 재개봉",
-            "러브 액츄얼리 보러가기",
-            "러브 액츄얼리 예매",
-            "러브 액츄얼리 뜻",
-            "러브 액츄얼리 넷플릭스",
-            "러브 액츄얼리 ost",
-            "러브 액츄얼리 나무위키"
+            "김진수 개그맨",
+            "김진수 축구선수",
+            "김진수 와이프",
+            "김진수 나무위키",
+            "고령 김진수",
+            "동상이몽2 재방송",
+            "컴백 사진관",
+            "컴백 포토부스"
           ],
-          "expansionSeed": "러브 액츄얼리"
+          "expansionSeed": "김진수"
         },
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "주우재 베스트엔터테이너상",
-          "title": "주우재 베스트엔터테이너상",
-          "rawKeyword": "주우재 베스트엔터테이너상",
+          "keyword": "원이 이선민 유영우 커플상",
+          "title": "원이 이선민 유영우 커플상",
+          "rawKeyword": "원이 이선민 유영우 커플상",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "주우재 패딩",
-            "주우재 나무위키",
-            "주우재 최예나",
-            "주우재 학력",
-            "주우재 옷걸이",
-            "주우재 노래",
-            "주우재 어그",
-            "주우재 mbti"
+            "이선민 원이",
+            "유영우 원이",
+            "이선민 개그맨",
+            "이선민 나무위키",
+            "이선민 누나",
+            "이선민 눈동자",
+            "이선민 모발이식",
+            "이선민 군대"
           ],
-          "expansionSeed": "주우재"
+          "expansionSeed": "이선민"
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "인하대 학생총회",
-          "title": "인하대 학생총회",
-          "rawKeyword": "인하대 학생총회",
+          "keyword": "노현정 유튜브 복귀 예정",
+          "title": "노현정 유튜브 복귀 예정",
+          "rawKeyword": "노현정 유튜브 복귀 예정",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "daum",
           "expansions": [
-            "인하대 학생총회 지원",
-            "인하대 학생총회 정족수",
-            "인하대 학생총회 나무위키",
-            "인하대 학생총회 일정"
+            "노현정 아나운서",
+            "노현정 김민수",
+            "노현정 정대선",
+            "배우 노현정",
+            "노현정 사주",
+            "노현정노비스패딩",
+            "노현정 군산대",
+            "유튜브 프리미엄"
           ],
-          "expansionSeed": "인하대 학생총회"
+          "expansionSeed": "노현정"
         },
         {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "틈만나면 김원희",
-          "title": "틈만나면 김원희",
-          "rawKeyword": "틈만나면 김원희",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "daum",
-          "expansions": [
-            "배우 김원희",
-            "미우새 김원희",
-            "김원희 나무위키",
-            "김원희 배우",
-            "김원희 리즈",
-            "김원희 아파트"
-          ],
-          "expansionSeed": "김원희"
-        },
-        {
-          "id": "daum-5",
-          "rank": 5,
-          "keyword": "김민 신인상 수상소감",
-          "title": "김민 신인상 수상소감",
-          "rawKeyword": "김민 신인상 수상소감",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "daum",
-          "expansions": [
-            "kbs 연예대상 신인상",
-            "danal 신인상",
-            "kbs 신인상",
-            "송혜교 신인상",
-            "연예대상 신인상",
-            "유재석 신인상",
-            "쿨투라 신인상",
-            "핑계고 신인상"
-          ],
-          "expansionSeed": "신인상"
-        },
-        {
-          "id": "daum-6",
-          "rank": 6,
-          "keyword": "한블리",
-          "title": "한블리",
-          "rawKeyword": "한블리",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "daum",
-          "expansions": [
-            "한블리 (한문철의 블랙박스 리뷰)",
-            "한블리 출연진",
-            "한블리 200회",
-            "한블리 재방송",
-            "한블리 ott",
-            "한블리 수빈",
-            "한블리 보름",
-            "한블리 예원"
-          ],
-          "expansionSeed": "한블리"
-        },
-        {
-          "id": "daum-7",
-          "rank": 7,
           "keyword": "박수홍 딸 비행기 영상 공개",
           "title": "박수홍 딸 비행기 영상 공개",
           "rawKeyword": "박수홍 딸 비행기 영상 공개",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 97,
           "source": "daum",
           "expansions": [
             "박수홍 친형 별세",
@@ -363,62 +306,121 @@
           "expansionSeed": "박수홍"
         },
         {
+          "id": "daum-5",
+          "rank": 5,
+          "keyword": "김연경 원더독스 팀워크상",
+          "title": "김연경 원더독스 팀워크상",
+          "rawKeyword": "김연경 원더독스 팀워크상",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "daum",
+          "expansions": [
+            "신인감독 김연경2",
+            "신인감독 김연경",
+            "김연경 나무위키",
+            "김연경 연봉",
+            "김연경 포지션",
+            "신인감독 김연경 ott",
+            "김연경 mbti",
+            "김연경 배구"
+          ],
+          "expansionSeed": "김연경"
+        },
+        {
+          "id": "daum-6",
+          "rank": 6,
+          "keyword": "송은이 김영희 재회",
+          "title": "송은이 김영희 재회",
+          "rawKeyword": "송은이 김영희 재회",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "daum",
+          "expansions": [
+            "개그우먼 김영희",
+            "김영희 나무위키",
+            "김영희 말자쇼",
+            "김영희동태찜",
+            "김영희 대상",
+            "김영희 결혼식",
+            "김영희 엄마",
+            "김영희아구찜"
+          ],
+          "expansionSeed": "김영희"
+        },
+        {
+          "id": "daum-7",
+          "rank": 7,
+          "keyword": "약한사람들",
+          "title": "약한사람들",
+          "rawKeyword": "약한사람들",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "daum",
+          "expansions": [
+            "하이 코리아: 약한 사람들",
+            "넷플릭스 약한사람들",
+            "넷플 약한사람들",
+            "약한 사람들 나무위키",
+            "약한사람들 감독",
+            "약한사람들 몇부작"
+          ],
+          "expansionSeed": "약한사람들"
+        },
+        {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "과기원 부설 영재학교 전환",
-          "title": "과기원 부설 영재학교 전환",
-          "rawKeyword": "과기원 부설 영재학교 전환",
+          "keyword": "울산대 학생총회 결의안 가결",
+          "title": "울산대 학생총회 결의안 가결",
+          "rawKeyword": "울산대 학생총회 결의안 가결",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "과기원 순위",
-            "광주과기원",
-            "과기원 정시",
-            "울산과기원",
-            "대구과기원",
-            "4대 과기원",
-            "과기원 편입",
-            "과기원 예비"
+            "울산대학교",
+            "울산대학교병원",
+            "울산대공원",
+            "울산대 입학처",
+            "울산대학교 uwins",
+            "울산대 맛집",
+            "울산대 입결",
+            "가결 뜻"
           ],
-          "expansionSeed": "과기원"
+          "expansionSeed": "울산대"
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "동상이몽 2",
-          "title": "동상이몽 2",
-          "rawKeyword": "동상이몽 2",
+          "keyword": "이창민 가수",
+          "title": "이창민 가수",
+          "rawKeyword": "이창민 가수",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "동상이몽 2 - 너는 내 운명",
-            "동상이몽2",
-            "동상이몽2 재방송"
+            "이창민가수"
           ],
-          "expansionSeed": "동상이몽 2"
+          "expansionSeed": "이창민 가수"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "틈만 나면 유재석 여의도",
-          "title": "틈만 나면 유재석 여의도",
-          "rawKeyword": "틈만 나면 유재석 여의도",
+          "keyword": "정계선 헌법재판관",
+          "title": "정계선 헌법재판관",
+          "rawKeyword": "정계선 헌법재판관",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "유재석 나무위키",
-            "유재석 프로그램",
-            "유재석 kbs",
-            "유재석 mbti",
-            "유재석 집",
-            "유재석 프로필",
-            "유재석캠프",
-            "유재석 갤러리"
+            "정계선 재판관",
+            "헌법재판관 구성",
+            "헌법재판관 성향 구성",
+            "헌법재판관 비법조인",
+            "헌법재판관 탄핵",
+            "헌법재판관 현황",
+            "헌법재판관 임기",
+            "이은애 헌법재판관"
           ],
-          "expansionSeed": "유재석"
+          "expansionSeed": "정계선"
         }
       ]
     },
@@ -429,107 +431,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "수석 AI 경찰",
-          "title": "수석 AI 경찰",
-          "rawKeyword": "수석 AI 경찰",
+          "keyword": "나영석 PD 번아웃",
+          "title": "나영석 PD 번아웃",
+          "rawKeyword": "나영석 PD 번아웃",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "수석 뜻",
-            "관세사 수석",
-            "민정수석",
-            "수석필름",
-            "최인호 정무수석",
-            "수서경찰서",
-            "수능 수석",
-            "경찰민원24"
+            "나영석pd",
+            "나영석 나무위키",
+            "나영석 예능",
+            "나영석 자녀",
+            "나영석 연봉",
+            "나영석 mbti",
+            "나영석피디",
+            "나영석 회사"
           ],
-          "expansionSeed": "수석"
+          "expansionSeed": "나영석"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "나혼산 출연료도 전액",
-          "title": "나혼산 출연료도 전액",
-          "rawKeyword": "나혼산 출연료도 전액",
+          "keyword": "해체 VS OK저축은행",
+          "title": "해체 VS OK저축은행",
+          "rawKeyword": "해체 VS OK저축은행",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "나혼산 재방송",
-            "나혼산 김민",
-            "나혼산 구성환",
-            "나혼산 멤버",
-            "나혼산 훠궈",
-            "나혼산 던",
-            "김민 나혼산",
-            "전액장학금"
+            "해체하다",
+            "블랙핑크 해체",
+            "에라이 해체",
+            "트와이스 해체",
+            "마마무 해체",
+            "유니스 해체",
+            "민주당 해체",
+            "해체주의"
           ],
-          "expansionSeed": "나혼산"
+          "expansionSeed": "해체"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "PD 우울증 번아웃",
-          "title": "PD 우울증 번아웃",
-          "rawKeyword": "PD 우울증 번아웃",
+          "keyword": "며느리 노현정 유튜브",
+          "title": "며느리 노현정 유튜브",
+          "rawKeyword": "며느리 노현정 유튜브",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "우울증초기증상",
-            "우울증종류",
-            "우울증테스트",
-            "우울증과불면증",
-            "중년우울증",
-            "청소년우울증",
-            "PD수첩",
-            "시카고 PD 시즌14"
+            "노현정 아나운서",
+            "노현정 김민수",
+            "노현정 정대선",
+            "배우 노현정",
+            "노현정 사주",
+            "노현정노비스패딩",
+            "노현정 군산대",
+            "유튜브 프리미엄"
           ],
-          "expansionSeed": "우울증"
+          "expansionSeed": "노현정"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "이정규 고강도 감사",
-          "title": "이정규 고강도 감사",
-          "rawKeyword": "이정규 고강도 감사",
+          "keyword": "김민 신인상 소감",
+          "title": "김민 신인상 소감",
+          "rawKeyword": "김민 신인상 소감",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "이정규 목사",
-            "이정규 감독",
-            "참치왕이정규",
-            "이정규내과",
-            "이정규내과 대구",
-            "감사패",
-            "감사 뜻",
-            "감사 김동률"
+            "kbs 연예대상 신인상",
+            "danal 신인상",
+            "kbs 신인상",
+            "송혜교 신인상",
+            "연예대상 신인상",
+            "유재석 신인상",
+            "쿨투라 신인상",
+            "핑계고 신인상"
           ],
-          "expansionSeed": "이정규"
+          "expansionSeed": "신인상"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "돌멩이 지지층 호소",
-          "title": "돌멩이 지지층 호소",
-          "rawKeyword": "돌멩이 지지층 호소",
+          "keyword": "경찰 부검 예정",
+          "title": "경찰 부검 예정",
+          "rawKeyword": "경찰 부검 예정",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "돌멩이",
-            "돌멩이 돌맹이",
-            "돌맹이 돌멩이",
-            "겨울왕국 돌멩이",
-            "돌멩이 가사",
-            "까만돌멩이",
-            "돌멩이 노래",
-            "호소 뜻"
+            "경찰민원24",
+            "경찰 계급",
+            "경찰 계급도",
+            "경찰공무원 시험",
+            "경찰 월급",
+            "경찰 분실물 조회",
+            "2027 경찰 봉급표",
+            "경찰청"
           ],
-          "expansionSeed": "돌멩"
+          "expansionSeed": "경찰"
         }
       ]
     },
@@ -1616,11 +1618,468 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "'우수상' 김신영, 故 전유성 떠올리며 눈물 \"하늘서 보실 것\"",
+          "title": "'우수상' 김신영, 故 전유성 떠올리며 눈물 \"하늘서 보실 것\"",
+          "rawKeyword": "'우수상' 김신영, 故 전유성 떠올리며 눈물 \"하늘서 보실 것\"",
+          "description": "스타뉴스 최신 기사 · '우수상' 김신영, 故 전유성 떠올리며 눈물 \"하늘서 보실 것\"",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026122919263774977",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "개그맨 전유성",
+            "전유성 별세",
+            "전유성 진미령",
+            "전유성 나무위키",
+            "전유성 김신영",
+            "진미령 전유성",
+            "전유성 사인",
+            "전유성분"
+          ],
+          "expansionSeed": "우수상",
+          "ago": "2분 전",
+          "agoMinutes": 2,
+          "publishedLabel": "2026-12-29T15:05:23.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919263774977_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'우수상' 김신영, 故 전유성 떠올리며 눈물 \"하늘서 보실 것\" 최신 이슈와 핵심 내용 정리",
+              "home": "'우수상' 김신영, 故 전유성 떠올리며 눈물 \"하늘서 보실 것\", '우수상' 김신영, 故 전유성 떠올리며 눈물 \"하늘서 보실 것\" 관련 확인할 점",
+              "topic": "'우수상' 김신영, 故 전유성 떠올리며 눈물 \"하늘서 보실 것\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '우수상' 김신영, 故 전유성 떠올리며 눈물 \"하늘서 보실 것\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/30/2026122919263774977",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919263774977_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'우수상' 김신영, 故 전유성 떠올리며 눈물 \"하늘서 보실 것\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-29T15:09:15.566Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "까망콩♥선장 현커 불발..\"가게 바빠, 시간 없었다\"",
+          "title": "까망콩♥선장 현커 불발..\"가게 바빠, 시간 없었다\"",
+          "rawKeyword": "까망콩♥선장 현커 불발..\"가게 바빠, 시간 없었다\"",
+          "description": "스타뉴스 최신 기사 · 까망콩♥선장 현커 불발..\"가게 바빠, 시간 없었다\"",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919353082739",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "돌싱앤모솔 현커",
+            "돌싱n모솔 현커",
+            "34기 현커",
+            "선장 까망콩 현커",
+            "돌싱모솔2 현커",
+            "계약결혼 현커",
+            "돌싱모솔 현커",
+            "연애남매2 현커"
+          ],
+          "expansionSeed": "현커",
+          "ago": "2026.12.29 ・ 23:45",
+          "publishedLabel": "2026-12-29T14:45:52.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919353082739_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "까망콩♥선장 현커 불발..\"가게 바빠, 시간 없었다\" 최신 이슈와 핵심 내용 정리",
+              "home": "까망콩♥선장 현커 불발..\"가게 바빠, 시간 없었다\", 까망콩♥선장 현커 불발..\"가게 바빠, 시간 없었다\" 관련 확인할 점",
+              "topic": "까망콩♥선장 현커 불발..\"가게 바빠, 시간 없었다\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 까망콩♥선장 현커 불발..\"가게 바빠, 시간 없었다\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919353082739",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919353082739_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "까망콩♥선장 현커 불발..\"가게 바빠, 시간 없었다\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-29T15:09:15.566Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "'신인감독' 김연경, 대상 후보에도 겸손..\"내가? 말도 안 돼\"",
+          "title": "'신인감독' 김연경, 대상 후보에도 겸손..\"내가? 말도 안 돼\"",
+          "rawKeyword": "'신인감독' 김연경, 대상 후보에도 겸손..\"내가? 말도 안 돼\"",
+          "description": "스타뉴스 최신 기사 · '신인감독' 김연경, 대상 후보에도 겸손..\"내가? 말도 안 돼\"",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919263242241",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "신인감독 김연경2",
+            "신인감독 김연경",
+            "김연경 나무위키",
+            "김연경 연봉",
+            "김연경 포지션",
+            "신인감독 김연경 ott",
+            "김연경 mbti",
+            "김연경 배구"
+          ],
+          "expansionSeed": "김연경",
+          "ago": "2026.12.29 ・ 23:44",
+          "publishedLabel": "2026-12-29T14:44:28.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919263242241_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'신인감독' 김연경, 대상 후보에도 겸손..\"내가? 말도 안 돼\" 최신 이슈와 핵심 내용 정리",
+              "home": "'신인감독' 김연경, 대상 후보에도 겸손..\"내가? 말도 안 돼\", '신인감독' 김연경, 대상 후보에도 겸손..\"내가? 말도 안 돼\" 관련 확인할 점",
+              "topic": "'신인감독' 김연경, 대상 후보에도 겸손..\"내가? 말도 안 돼\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '신인감독' 김연경, 대상 후보에도 겸손..\"내가? 말도 안 돼\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919263242241",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919263242241_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'신인감독' 김연경, 대상 후보에도 겸손..\"내가? 말도 안 돼\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-29T15:09:15.566Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
+          "keyword": "김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개",
+          "title": "김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개",
+          "rawKeyword": "김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개",
+          "description": "스타뉴스 최신 기사 · 김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개",
+          "priority": 97,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122923292335545",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "서울집시",
+            "서울 집값",
+            "서울 집회",
+            "서울 집값 하락",
+            "서울지방병무청",
+            "서울지방변호사회",
+            "서울 집회 일정",
+            "서울지방법원"
+          ],
+          "expansionSeed": "서울집",
+          "ago": "2026.12.29 ・ 23:39",
+          "publishedLabel": "2026-12-29T14:39:58.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122923292335545_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개 최신 이슈와 핵심 내용 정리",
+              "home": "김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개, 김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개 관련 확인할 점",
+              "topic": "김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122923292335545",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122923292335545_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-29T15:09:15.566Z"
+          }
+        },
+        {
+          "id": "issue-5",
+          "rank": 5,
+          "keyword": "김진수, K리그 우승하고도 ♥아내 앞 무릎 꿇을 위기..\"큰일 났는데?\"",
+          "title": "김진수, K리그 우승하고도 ♥아내 앞 무릎 꿇을 위기..\"큰일 났는데?\"",
+          "rawKeyword": "김진수, K리그 우승하고도 ♥아내 앞 무릎 꿇을 위기..\"큰일 났는데?\"",
+          "description": "스타뉴스 최신 기사 · 김진수, K리그 우승하고도 ♥아내 앞 무릎 꿇을 위기..\"큰일 났는데?\"",
+          "priority": 96,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122922452433340",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "김진수 개그맨",
+            "김진수 축구선수",
+            "김진수 와이프",
+            "김진수 나무위키",
+            "김진순",
+            "김진숙",
+            "고령 김진수",
+            "김진순 점심시간"
+          ],
+          "expansionSeed": "김진수",
+          "ago": "2026.12.29 ・ 23:32",
+          "publishedLabel": "2026-12-29T14:32:14.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122922452433340_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "김진수, K리그 우승하고도 ♥아내 앞 무릎 꿇을 위기..\"큰일 났는데?\" 최신 이슈와 핵심 내용 정리",
+              "home": "김진수, K리그 우승하고도 ♥아내 앞 무릎 꿇을 위기..\"큰일 났는데?\", 김진수, K리그 우승하고도 ♥아내 앞 무릎 꿇을 위기..\"큰일 났는데?\" 관련 확인할 점",
+              "topic": "김진수, K리그 우승하고도 ♥아내 앞 무릎 꿇을 위기..\"큰일 났는데?\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 김진수, K리그 우승하고도 ♥아내 앞 무릎 꿇을 위기..\"큰일 났는데?\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122922452433340",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122922452433340_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "김진수, K리그 우승하고도 ♥아내 앞 무릎 꿇을 위기..\"큰일 났는데?\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-29T15:09:15.566Z"
+          }
+        },
+        {
+          "id": "issue-6",
+          "rank": 6,
+          "keyword": "리센느 원이·이선민·유영우, 베스트 커플상 \"귀인 만났다\"",
+          "title": "리센느 원이·이선민·유영우, 베스트 커플상 \"귀인 만났다\"",
+          "rawKeyword": "리센느 원이·이선민·유영우, 베스트 커플상 \"귀인 만났다\"",
+          "description": "스타뉴스 최신 기사 · 리센느 원이·이선민·유영우, 베스트 커플상 \"귀인 만났다\"",
+          "priority": 95,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919262328687",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "리센느 원이",
+            "리센느 빵",
+            "리센느 제나",
+            "리센느 나무위키",
+            "리센느 리브",
+            "리센느 콘서트",
+            "리센느 메이",
+            "리센느 미나미"
+          ],
+          "expansionSeed": "리센느",
+          "ago": "2026.12.29 ・ 23:28",
+          "publishedLabel": "2026-12-29T14:28:16.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919262328687_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "리센느 원이·이선민·유영우, 베스트 커플상 \"귀인 만났다\" 최신 이슈와 핵심 내용 정리",
+              "home": "리센느 원이·이선민·유영우, 베스트 커플상 \"귀인 만났다\", 리센느 원이·이선민·유영우, 베스트 커플상 \"귀인 만났다\" 관련 확인할 점",
+              "topic": "리센느 원이·이선민·유영우, 베스트 커플상 \"귀인 만났다\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 리센느 원이·이선민·유영우, 베스트 커플상 \"귀인 만났다\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919262328687",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919262328687_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "리센느 원이·이선민·유영우, 베스트 커플상 \"귀인 만났다\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-29T15:09:15.566Z"
+          }
+        },
+        {
+          "id": "issue-7",
+          "rank": 7,
+          "keyword": "루팡♥뉴욕쥐, 최종 커플에서 친구로..\"그땐 진심\"",
+          "title": "루팡♥뉴욕쥐, 최종 커플에서 친구로..\"그땐 진심\"",
+          "rawKeyword": "루팡♥뉴욕쥐, 최종 커플에서 친구로..\"그땐 진심\"",
+          "description": "스타뉴스 최신 기사 · 루팡♥뉴욕쥐, 최종 커플에서 친구로..\"그땐 진심\"",
+          "priority": 94,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919350029693",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "영화 최종면접",
+            "최종면접",
+            "최종훈",
+            "최종원",
+            "최종학력증명서",
+            "최종수",
+            "최종현",
+            "최종건"
+          ],
+          "expansionSeed": "최종",
+          "ago": "2026.12.29 ・ 23:24",
+          "publishedLabel": "2026-12-29T14:24:52.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919350029693_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "루팡♥뉴욕쥐, 최종 커플에서 친구로..\"그땐 진심\" 최신 이슈와 핵심 내용 정리",
+              "home": "루팡♥뉴욕쥐, 최종 커플에서 친구로..\"그땐 진심\", 루팡♥뉴욕쥐, 최종 커플에서 친구로..\"그땐 진심\" 관련 확인할 점",
+              "topic": "루팡♥뉴욕쥐, 최종 커플에서 친구로..\"그땐 진심\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 루팡♥뉴욕쥐, 최종 커플에서 친구로..\"그땐 진심\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919350029693",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919350029693_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "루팡♥뉴욕쥐, 최종 커플에서 친구로..\"그땐 진심\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-29T15:09:15.566Z"
+          }
+        },
+        {
+          "id": "issue-8",
+          "rank": 8,
+          "keyword": "♥예비 신부 보고 있나..허경환, 축하 무대 '있는데' 열창",
+          "title": "♥예비 신부 보고 있나..허경환, 축하 무대 '있는데' 열창",
+          "rawKeyword": "♥예비 신부 보고 있나..허경환, 축하 무대 '있는데' 열창",
+          "description": "스타뉴스 최신 기사 · ♥예비 신부 보고 있나..허경환, 축하 무대 '있는데' 열창",
+          "priority": 93,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919261983536",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "허경환 예비신부",
+            "열창 뜻",
+            "신부전증",
+            "허경환 신부",
+            "봉지생춘: 비운의 신부",
+            "예비군",
+            "예비 매3비",
+            "예비군 홈페이지"
+          ],
+          "expansionSeed": "예비",
+          "ago": "2026.12.29 ・ 23:13",
+          "publishedLabel": "2026-12-29T14:13:57.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919261983536_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "♥예비 신부 보고 있나..허경환, 축하 무대 '있는데' 열창 최신 이슈와 핵심 내용 정리",
+              "home": "♥예비 신부 보고 있나..허경환, 축하 무대 '있는데' 열창, ♥예비 신부 보고 있나..허경환, 축하 무대 '있는데' 열창 관련 확인할 점",
+              "topic": "♥예비 신부 보고 있나..허경환, 축하 무대 '있는데' 열창",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · ♥예비 신부 보고 있나..허경환, 축하 무대 '있는데' 열창",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919261983536",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919261983536_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "♥예비 신부 보고 있나..허경환, 축하 무대 '있는데' 열창"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-29T15:09:15.566Z"
+          }
+        },
+        {
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "'모솔' 루팡, 대리운전 논란에 억울..사월은 \"아이와 영통 후 눈물나\"",
           "title": "'모솔' 루팡, 대리운전 논란에 억울..사월은 \"아이와 영통 후 눈물나\"",
           "rawKeyword": "'모솔' 루팡, 대리운전 논란에 억울..사월은 \"아이와 영통 후 눈물나\"",
           "description": "스타뉴스 최신 기사 · '모솔' 루팡, 대리운전 논란에 억울..사월은 \"아이와 영통 후 눈물나\"",
-          "priority": 100,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919343374959",
           "sourceLabel": "스타뉴스",
@@ -1635,8 +2094,7 @@
             "돌싱 모솔"
           ],
           "expansionSeed": "모솔",
-          "ago": "12분 전",
-          "agoMinutes": 12,
+          "ago": "2026.12.29 ・ 22:55",
           "publishedLabel": "2026-12-29T13:55:44.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919343374959_1.jpg",
           "insight": {
@@ -1668,17 +2126,17 @@
               "'모솔' 루팡, 대리운전 논란에 억울..사월은 \"아이와 영통 후 눈물나\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T14:09:12.746Z"
+            "collectedAt": "2026-12-29T15:09:15.566Z"
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "전현무, 수상 소감 논란 '90도' 사과 \"다 제 책임\"..유재석 '격려 박수'",
           "title": "전현무, 수상 소감 논란 '90도' 사과 \"다 제 책임\"..유재석 '격려 박수'",
           "rawKeyword": "전현무, 수상 소감 논란 '90도' 사과 \"다 제 책임\"..유재석 '격려 박수'",
           "description": "스타뉴스 최신 기사 · 전현무, 수상 소감 논란 '90도' 사과 \"다 제 책임\"..유재석 '격려 박수'",
-          "priority": 99,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919260493652",
           "sourceLabel": "스타뉴스",
@@ -1693,8 +2151,7 @@
             "전현무계획4"
           ],
           "expansionSeed": "전현무",
-          "ago": "21분 전",
-          "agoMinutes": 21,
+          "ago": "2026.12.29 ・ 22:46",
           "publishedLabel": "2026-12-29T13:46:16.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919260493652_1.jpg",
           "insight": {
@@ -1726,475 +2183,11 @@
               "전현무, 수상 소감 논란 '90도' 사과 \"다 제 책임\"..유재석 '격려 박수'"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T14:09:12.746Z"
-          }
-        },
-        {
-          "id": "issue-3",
-          "rank": 3,
-          "keyword": "'신인감독2' 김연경, 베스트 팀워크상 \"선수들 덕분에 받아\"",
-          "title": "'신인감독2' 김연경, 베스트 팀워크상 \"선수들 덕분에 받아\"",
-          "rawKeyword": "'신인감독2' 김연경, 베스트 팀워크상 \"선수들 덕분에 받아\"",
-          "description": "스타뉴스 최신 기사 · '신인감독2' 김연경, 베스트 팀워크상 \"선수들 덕분에 받아\"",
-          "priority": 98,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919260086924",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "신인감독 김연경2",
-            "신인감독 김연경",
-            "김연경 나무위키",
-            "김연경 연봉",
-            "김연경 포지션",
-            "신인감독 김연경 ott",
-            "김연경 mbti",
-            "김연경 배구"
-          ],
-          "expansionSeed": "김연경",
-          "ago": "30분 전",
-          "agoMinutes": 30,
-          "publishedLabel": "2026-12-29T13:37:45.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919260086924_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'신인감독2' 김연경, 베스트 팀워크상 \"선수들 덕분에 받아\" 최신 이슈와 핵심 내용 정리",
-              "home": "'신인감독2' 김연경, 베스트 팀워크상 \"선수들 덕분에 받아\", '신인감독2' 김연경, 베스트 팀워크상 \"선수들 덕분에 받아\" 관련 확인할 점",
-              "topic": "'신인감독2' 김연경, 베스트 팀워크상 \"선수들 덕분에 받아\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '신인감독2' 김연경, 베스트 팀워크상 \"선수들 덕분에 받아\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919260086924",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919260086924_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'신인감독2' 김연경, 베스트 팀워크상 \"선수들 덕분에 받아\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-29T14:09:12.746Z"
-          }
-        },
-        {
-          "id": "issue-4",
-          "rank": 4,
-          "keyword": "김민, 초유의 '침묵 소감' 해명 \"최민수 선배 따라해\"",
-          "title": "김민, 초유의 '침묵 소감' 해명 \"최민수 선배 따라해\"",
-          "rawKeyword": "김민, 초유의 '침묵 소감' 해명 \"최민수 선배 따라해\"",
-          "description": "스타뉴스 최신 기사 · 김민, 초유의 '침묵 소감' 해명 \"최민수 선배 따라해\"",
-          "priority": 97,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919255635139",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "최민수 강주은",
-            "최민수 나무위키",
-            "최민수 엄마",
-            "최민수 리즈",
-            "최민수 집",
-            "최민수 숙종",
-            "최민수 짤",
-            "최민수 아버지"
-          ],
-          "expansionSeed": "최민수",
-          "ago": "42분 전",
-          "agoMinutes": 42,
-          "publishedLabel": "2026-12-29T13:25:43.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919255635139_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "김민, 초유의 '침묵 소감' 해명 \"최민수 선배 따라해\" 최신 이슈와 핵심 내용 정리",
-              "home": "김민, 초유의 '침묵 소감' 해명 \"최민수 선배 따라해\", 김민, 초유의 '침묵 소감' 해명 \"최민수 선배 따라해\" 관련 확인할 점",
-              "topic": "김민, 초유의 '침묵 소감' 해명 \"최민수 선배 따라해\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 김민, 초유의 '침묵 소감' 해명 \"최민수 선배 따라해\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919255635139",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919255635139_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "김민, 초유의 '침묵 소감' 해명 \"최민수 선배 따라해\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-29T14:09:12.746Z"
-          }
-        },
-        {
-          "id": "issue-5",
-          "rank": 5,
-          "keyword": "주우재, 돌발 댄스로 '결혼' 허경환 샤라웃..\"이제 총각은 나뿐\"",
-          "title": "주우재, 돌발 댄스로 '결혼' 허경환 샤라웃..\"이제 총각은 나뿐\"",
-          "rawKeyword": "주우재, 돌발 댄스로 '결혼' 허경환 샤라웃..\"이제 총각은 나뿐\"",
-          "description": "스타뉴스 최신 기사 · 주우재, 돌발 댄스로 '결혼' 허경환 샤라웃..\"이제 총각은 나뿐\"",
-          "priority": 96,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919255386455",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "허경환 와이프",
-            "허경환 신부",
-            "허경환 나무위키",
-            "허경환 예비신부",
-            "허경환 닭가슴살",
-            "허경환 엄마",
-            "허경환 사주",
-            "허경환 유행어"
-          ],
-          "expansionSeed": "주우재",
-          "ago": "47분 전",
-          "agoMinutes": 47,
-          "publishedLabel": "2026-12-29T13:20:29.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919255386455_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "주우재, 돌발 댄스로 '결혼' 허경환 샤라웃..\"이제 총각은 나뿐\" 최신 이슈와 핵심 내용 정리",
-              "home": "주우재, 돌발 댄스로 '결혼' 허경환 샤라웃..\"이제 총각은 나뿐\", 주우재, 돌발 댄스로 '결혼' 허경환 샤라웃..\"이제 총각은 나뿐\" 관련 확인할 점",
-              "topic": "주우재, 돌발 댄스로 '결혼' 허경환 샤라웃..\"이제 총각은 나뿐\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 주우재, 돌발 댄스로 '결혼' 허경환 샤라웃..\"이제 총각은 나뿐\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919255386455",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919255386455_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "주우재, 돌발 댄스로 '결혼' 허경환 샤라웃..\"이제 총각은 나뿐\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-29T14:09:12.746Z"
-          }
-        },
-        {
-          "id": "issue-6",
-          "rank": 6,
-          "keyword": "'결혼+임신 발표' 허경환, 유연석과 뜻밖의 친분..\"집 짓기 전부터 함께\"",
-          "title": "'결혼+임신 발표' 허경환, 유연석과 뜻밖의 친분..\"집 짓기 전부터 함께\"",
-          "rawKeyword": "'결혼+임신 발표' 허경환, 유연석과 뜻밖의 친분..\"집 짓기 전부터 함께\"",
-          "description": "스타뉴스 최신 기사 · '결혼+임신 발표' 허경환, 유연석과 뜻밖의 친분..\"집 짓기 전부터 함께\"",
-          "priority": 95,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122921390767384",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "허경환 와이프",
-            "허경환 신부",
-            "허경환 나무위키",
-            "허경환 예비신부",
-            "허경환 닭가슴살",
-            "허경환 엄마",
-            "허경환 사주",
-            "허경환 유행어"
-          ],
-          "expansionSeed": "허경환",
-          "ago": "59분 전",
-          "agoMinutes": 59,
-          "publishedLabel": "2026-12-29T13:08:53.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122921390767384_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'결혼+임신 발표' 허경환, 유연석과 뜻밖의 친분..\"집 짓기 전부터 함께\" 최신 이슈와 핵심 내용 정리",
-              "home": "'결혼+임신 발표' 허경환, 유연석과 뜻밖의 친분..\"집 짓기 전부터 함께\", '결혼+임신 발표' 허경환, 유연석과 뜻밖의 친분..\"집 짓기 전부터 함께\" 관련 확인할 점",
-              "topic": "'결혼+임신 발표' 허경환, 유연석과 뜻밖의 친분..\"집 짓기 전부터 함께\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '결혼+임신 발표' 허경환, 유연석과 뜻밖의 친분..\"집 짓기 전부터 함께\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122921390767384",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122921390767384_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'결혼+임신 발표' 허경환, 유연석과 뜻밖의 친분..\"집 짓기 전부터 함께\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-29T13:11:31.865Z"
-          }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "\"대상? 김연경 받았으면 좋겠다\"..기안84, 대상 후보의 파격 소감",
-          "title": "\"대상? 김연경 받았으면 좋겠다\"..기안84, 대상 후보의 파격 소감",
-          "rawKeyword": "\"대상? 김연경 받았으면 좋겠다\"..기안84, 대상 후보의 파격 소감",
-          "description": "스타뉴스 최신 기사 · \"대상? 김연경 받았으면 좋겠다\"..기안84, 대상 후보의 파격 소감",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919254816068",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "신인감독 김연경2",
-            "신인감독 김연경",
-            "김연경 나무위키",
-            "김연경 연봉",
-            "김연경 포지션",
-            "신인감독 김연경 ott",
-            "김연경 mbti",
-            "김연경 배구"
-          ],
-          "expansionSeed": "김연경",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-29T13:07:08.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919254816068_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "\"대상? 김연경 받았으면 좋겠다\"..기안84, 대상 후보의 파격 소감 최신 이슈와 핵심 내용 정리",
-              "home": "\"대상? 김연경 받았으면 좋겠다\"..기안84, 대상 후보의 파격 소감, \"대상? 김연경 받았으면 좋겠다\"..기안84, 대상 후보의 파격 소감 관련 확인할 점",
-              "topic": "\"대상? 김연경 받았으면 좋겠다\"..기안84, 대상 후보의 파격 소감",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · \"대상? 김연경 받았으면 좋겠다\"..기안84, 대상 후보의 파격 소감",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122919254816068",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919254816068_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "\"대상? 김연경 받았으면 좋겠다\"..기안84, 대상 후보의 파격 소감"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-29T13:11:31.865Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "'이병헌♥' 이민정, 딸 서이 기내서 울고불고..결국 \"승객분들께 죄송\"",
-          "title": "'이병헌♥' 이민정, 딸 서이 기내서 울고불고..결국 \"승객분들께 죄송\"",
-          "rawKeyword": "'이병헌♥' 이민정, 딸 서이 기내서 울고불고..결국 \"승객분들께 죄송\"",
-          "description": "스타뉴스 최신 기사 · '이병헌♥' 이민정, 딸 서이 기내서 울고불고..결국 \"승객분들께 죄송\"",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/29/2026122921285633888",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "이병헌 영화",
-            "이병헌 나무위키",
-            "이병헌 감독",
-            "이병헌 이민정",
-            "이병헌 김태리",
-            "이병헌 드라마",
-            "두산 이병헌",
-            "이민정 이병헌"
-          ],
-          "expansionSeed": "이병헌",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-29T13:00:09.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122921285633888_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'이병헌♥' 이민정, 딸 서이 기내서 울고불고..결국 \"승객분들께 죄송\" 최신 이슈와 핵심 내용 정리",
-              "home": "'이병헌♥' 이민정, 딸 서이 기내서 울고불고..결국 \"승객분들께 죄송\", '이병헌♥' 이민정, 딸 서이 기내서 울고불고..결국 \"승객분들께 죄송\" 관련 확인할 점",
-              "topic": "'이병헌♥' 이민정, 딸 서이 기내서 울고불고..결국 \"승객분들께 죄송\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '이병헌♥' 이민정, 딸 서이 기내서 울고불고..결국 \"승객분들께 죄송\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/29/2026122921285633888",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122921285633888_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'이병헌♥' 이민정, 딸 서이 기내서 울고불고..결국 \"승객분들께 죄송\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-29T13:11:31.865Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "MBC 예능 편성표가 걸어 들어왔다 | 2026 MBC 방송연예대상 레드카펫 현장",
-          "title": "MBC 예능 편성표가 걸어 들어왔다 | 2026 MBC 방송연예대상 레드카펫 현장",
-          "rawKeyword": "MBC 예능 편성표가 걸어 들어왔다 | 2026 MBC 방송연예대상 레드카펫 현장",
-          "description": "스타뉴스 최신 기사 · MBC 예능 편성표가 걸어 들어왔다 | 2026 MBC 방송연예대상 레드카펫 현장",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/29/2026122921434898053",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "MBC every1 편성표",
-            "현장체험학습",
-            "네트워크 현장! 고향이 보인다",
-            "건설현장",
-            "현장직",
-            "현장실습",
-            "서도호 현장예매",
-            "현장 작업조끼"
-          ],
-          "expansionSeed": "MBC",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-29T12:45:10.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122921434898053_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "MBC 예능 편성표가 걸어 들어왔다 | 2026 MBC 방송연예대상 레드카펫 현장 최신 이슈와 핵심 내용 정리",
-              "home": "MBC 예능 편성표가 걸어 들어왔다 | 2026 MBC 방송연예대상 레드카펫 현장, MBC 예능 편성표가 걸어 들어왔다 관련 확인할 점",
-              "topic": "MBC 예능 편성표가 걸어 들어왔다 | 2026 MBC 방송연예대상 레드카펫 현장",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · MBC 예능 편성표가 걸어 들어왔다 | 2026 MBC 방송연예대상 레드카펫 현장",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/29/2026122921434898053",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122921434898053_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "MBC 예능 편성표가 걸어 들어왔다 | 2026 MBC 방송연예대상 레드카펫 현장"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-29T13:11:31.865Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "유재석, 데뷔 35년 만에 '퇴직 대상' 판정..\"아찔하네\"",
-          "title": "유재석, 데뷔 35년 만에 '퇴직 대상' 판정..\"아찔하네\"",
-          "rawKeyword": "유재석, 데뷔 35년 만에 '퇴직 대상' 판정..\"아찔하네\"",
-          "description": "스타뉴스 최신 기사 · 유재석, 데뷔 35년 만에 '퇴직 대상' 판정..\"아찔하네\"",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122921242583908",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "35년생 나이",
-            "35년생 띠",
-            "35년생",
-            "박시백 35년",
-            "35년 띠",
-            "글렌알라키 35년",
-            "징역 35년",
-            "35년전 금값"
-          ],
-          "expansionSeed": "유재석",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-29T12:39:21.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122921242583908_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "유재석, 데뷔 35년 만에 '퇴직 대상' 판정..\"아찔하네\" 최신 이슈와 핵심 내용 정리",
-              "home": "유재석, 데뷔 35년 만에 '퇴직 대상' 판정..\"아찔하네\", 유재석, 데뷔 35년 만에 '퇴직 대상' 판정..\"아찔하네\" 관련 확인할 점",
-              "topic": "유재석, 데뷔 35년 만에 '퇴직 대상' 판정..\"아찔하네\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 유재석, 데뷔 35년 만에 '퇴직 대상' 판정..\"아찔하네\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122921242583908",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122921242583908_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "유재석, 데뷔 35년 만에 '퇴직 대상' 판정..\"아찔하네\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-29T13:11:31.865Z"
+            "collectedAt": "2026-12-29T15:09:15.566Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-29T14:11:00.580Z"
+  "updatedAt": "2026-12-29T15:11:19.981Z"
 }
