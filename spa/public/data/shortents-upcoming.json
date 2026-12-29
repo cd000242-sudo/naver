@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T20:17:39.972Z",
+ "builtAt": "2026-12-29T20:27:43.839Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,48 +8,47 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "ai",
    "sources": [
     "google"
    ],
-   "articles90": 27,
-   "recent20": 21,
-   "press": 16,
-   "firstArticleAt": "2026-12-29T19:35:00.000Z",
+   "articles90": 25,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-29T19:54:00.000Z",
    "exclusive": true,
    "capped": true,
    "samples": [
     {
-     "title": "[씨줄날줄] AI의 역사 왜곡",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-29T20:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003713369?sid=110"
+     "title": "세무냥이로 시작해 수능 시험까지...'AI 쓴 자를 막아라'",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-29T20:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453761?sid=102"
     },
     {
-     "title": "“일할 땐 AI, 개인 일정은 손으로”…새해 앞두고 다시 뜨는 종이 다이...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-29T20:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186781?sid=102"
+     "title": "[스마트리빙] 명동은 롯데, 팝업은 현대…AI가 먼저 꺼낸 한국 백화점 어...",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-29T20:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612290907464210098"
     },
     {
-     "title": "\"AI·양자컴 결합으로 실용화 가속…신약 개발서 혁신 기대\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T20:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432503?sid=105"
+     "title": "[언주로 칼럼] 오세훈이 그리는 ‘AI 서울’",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-29T20:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291843120710232"
     }
    ]
   },
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 6,
+   "recent20": 1,
    "press": 10,
    "firstArticleAt": "2026-12-29T19:08:00.000Z",
    "exclusive": false,
@@ -76,73 +75,41 @@
    ]
   },
   {
-   "keyword": "쿠바, 美 공격 반대",
+   "keyword": "조희대 탄핵 규탄",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T18:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 쿠바 공습에… 존재감 과시 루비오-침묵한 밴스 ‘엇갈린 행보’",
-     "press": "donga.com",
-     "publishedAt": "2026-12-29T19:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773414?sid=104"
-    },
-    {
-     "title": "우크라 “美의 쿠바 공습으로 푸틴 공세 대담해질 것”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-29T19:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773367?sid=104"
-    },
-    {
-     "title": "중·러 안보리서 미 규탄…서방 동맹들도 등 돌려 [美, 쿠바 공습]",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T19:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626335?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "김진수",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
+   "articles90": 7,
    "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-29T18:48:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-29T19:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김진수 \"아내 조언 덕분\"…FC서울 이적→우승 비화[RE:TV]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T20:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009371476"
+     "title": "홍익대·인하대 등 전국서 '탄핵 규탄 결의' 가결",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T20:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941016?sid=102"
     },
     {
-     "title": "[스브스夜] '동상이몽2' 김진수, ♥김정아에 \"나를 위해 헌신한 것에 감...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-29T19:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000329043"
+     "title": "겨울방학에도 멈추지 않는 대학가…규탄 확산세 어디까지",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004225052?sid=102"
     },
     {
-     "title": "'동상이몽2' 김진수, 3살 아들의 '남다른 축구 실력'에 \"축구시켜야 하...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-29T18:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000329041"
+     "title": "[사설] 탄핵 앞장선 의원에게 공천 가점 주겠다는 여당 대표",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-29T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048529?sid=110"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 538,
+  "flagged": 539,
   "matched": 210,
   "avgLeadMin": 624,
   "recent": [
