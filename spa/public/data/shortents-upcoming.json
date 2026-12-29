@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T15:55:58.604Z",
+ "builtAt": "2026-12-29T16:06:02.003Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,94 @@
    "sources": [
     "nate"
    ],
-   "articles90": 51,
-   "recent20": 7,
-   "press": 28,
-   "firstArticleAt": "2026-12-29T14:26:00.000Z",
+   "articles90": 45,
+   "recent20": 10,
+   "press": 25,
+   "firstArticleAt": "2026-12-29T14:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "포천 대진대 학생총회 무산…'조희대 탄핵 규탄안' 표결 불발",
-     "press": "incheonilbo.com",
-     "publishedAt": "2026-12-29T15:54:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340449"
+     "title": "홍익대·명지대도 '曺 탄핵 규탄' 결의 … 홍익대 찬성률 98.8%",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-29T16:02:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050001.html"
     },
     {
-     "title": "진주교대 경남 첫 학생총회 개회…88% 찬성으로 탄핵소추 규탄 안건 가...",
-     "press": "knnews.co.kr",
-     "publishedAt": "2026-12-29T15:50:00.000Z",
-     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558687"
+     "title": "하루 만에 14곳 늘었다… '조희대 탄핵 규탄' 대학 60곳 돌파",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-29T16:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461825"
     },
     {
-     "title": "김민석, 탄핵 반대 의원엔 “징계”… 앞장선 의원엔 “공천 가점”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-29T15:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018271?sid=100"
+     "title": "인하대 총회서 '조희대 탄핵소추' 규탄 결의…95.7% 찬성",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T15:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526684?sid=102"
     }
    ]
   },
   {
-   "keyword": "원이 이선민 유영우 커플상",
+   "keyword": "홍익대 탄핵 규탄 결의안",
    "sources": [
     "daum"
    ],
    "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T14:28:00.000Z",
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T14:47:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "홍익대·명지대도 '曺 탄핵 규탄' 결의 … 홍익대 찬성률 98.8%",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-29T16:02:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050001.html"
+    },
+    {
+     "title": "하루 만에 14곳 늘었다… '조희대 탄핵 규탄' 대학 60곳 돌파",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-29T16:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461825"
+    },
+    {
+     "title": "홍익대 조희대 탄핵소추 규탄 결의안 공식 채택",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-29T15:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576086?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "하하 대상 후보",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T14:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "리센느 원이-이선민-유영우, '방송연예대상' 베스트 커플상",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-29T14:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332903"
+     "title": "MBC 방송연예대상 최우수상 주인공은 허경환→'아내·2세' 언급하며 '오...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-29T16:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000502817"
     },
     {
-     "title": "'나의 연수 아저씨' 인연...베스트 커플상 원이·이선민·유영우 수상",
+     "title": "하하, '2026 MBC 방송연예대상' 오늘의 예능인상·올해의 예능인상 겹경...",
      "press": "gukjenews.com",
-     "publishedAt": "2026-12-29T14:48:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796086"
+     "publishedAt": "2026-12-29T16:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796104"
     },
     {
-     "title": "리센느 원이, 이선민·유영우와 커플상…\"삼촌들이랑 받을 수 있어서 행...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-29T14:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004136961"
+     "title": "'100만원 당첨' 하하, 경사 터졌다..마지막 대상 후보 등극 [2026 MBC 연예...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-29T15:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659585"
     }
    ]
   },
@@ -80,10 +112,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 17,
-   "recent20": 1,
+   "articles90": 13,
+   "recent20": 0,
    "press": 11,
-   "firstArticleAt": "2026-12-29T14:32:00.000Z",
+   "firstArticleAt": "2026-12-29T14:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,73 +140,41 @@
    ]
   },
   {
-   "keyword": "명지대 홍익대 결의안 가결",
+   "keyword": "홍진경 최우수상 수상",
    "sources": [
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 1,
+   "articles90": 9,
+   "recent20": 4,
    "press": 8,
-   "firstArticleAt": "2026-12-29T14:35:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "홍익대 조희대 탄핵소추 규탄 결의안 공식 채택",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-29T15:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576086?sid=102"
-    },
-    {
-     "title": "홍익대·명지대 인문캠도 '曺탄핵 규탄' 가결…국민대 개회·찬반 토론...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T15:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626325?sid=102"
-    },
-    {
-     "title": "명지대·홍익대도 결의안 가결…전국 63곳서 \"조희대 탄핵 규탄\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T15:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413638?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김연경 대상 후보",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T14:44:00.000Z",
+   "firstArticleAt": "2026-12-29T15:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하하, 대상 후보 호명되자 '깜짝'…\"대상 받고 수상 소감 마저 할 것\" ('...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-29T15:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790994"
+     "title": "MBC 방송연예대상 최우수상 주인공은 허경환→'아내·2세' 언급하며 '오...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-29T16:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000502817"
     },
     {
-     "title": "[MBC방송연예대상] 하하, 마지막 대상 후보 \"이게 무슨 일? 준다면 감사...",
+     "title": "[MBC방송연예대상] 허경환, 최우수상⋯\"이젠 축하해줄 두 명 있다\" 눈물...",
      "press": "joynews24.com",
-     "publishedAt": "2026-12-29T15:26:00.000Z",
-     "link": "http://www.joynews24.com/view/9993280"
+     "publishedAt": "2026-12-29T15:54:00.000Z",
+     "link": "http://www.joynews24.com/view/9993285"
     },
     {
-     "title": "'대상 후보' 유재석, '놀뭐' 시청률에 속앓이…\"눈물을 흘리고 싶을 때...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-29T15:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004136974"
+     "title": "구성환, 수상소감서 밝힌 전현무 미담…\"반려견 떠난 날 '괜찮냐' 연락해...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-29T15:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094374"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 539,
+  "flagged": 542,
   "matched": 220,
   "avgLeadMin": 920,
   "recent": [
