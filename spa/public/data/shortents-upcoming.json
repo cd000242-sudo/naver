@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T01:00:04.500Z",
+ "builtAt": "2026-12-29T01:10:08.261Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,133 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "쿠바 공습과 반도체 규제",
+   "keyword": "윤여정, 갤럭시 전속계약",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 41,
+   "recent20": 11,
+   "press": 39,
+   "firstArticleAt": "2026-12-29T00:16:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "윤여정, 갤럭시코퍼레이션과 전속계약…송강호·지드래곤과 한솥밥",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-29T01:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261229100511888"
+    },
+    {
+     "title": "윤여정, 갤럭시코퍼레이션과 전속계약...GD·송강호·류준열과 한솥밥",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-29T01:06:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62694"
+    },
+    {
+     "title": "[방송소식] 윤여정, 'GD 소속사' 갤럭시코퍼레이션와 전속 계약",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T01:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524882?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "美 쿠바 공습 영향",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 60,
-   "recent20": 13,
-   "press": 48,
-   "firstArticleAt": "2026-12-28T23:32:00.000Z",
+   "articles90": 49,
+   "recent20": 9,
+   "press": 34,
+   "firstArticleAt": "2026-12-28T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피, 배당락·美 쿠바 공습에도 1%대↑···5200선 회복",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-29T00:58:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=271268"
+     "title": "北, 美 쿠바 공습에 입장 낼까…‘형제국’ 피격에 반응 주시",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T01:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742677?sid=100"
     },
     {
-     "title": "키움證 “美 쿠바 공습, 이란전만 한 파급력 없을 것”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-29T00:58:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612290031?mtm_campaign=naver"
+     "title": "의회 장악권 잃기 직전 쿠바 때린 트럼프…美 의회, 추가 공습 제동 추...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171587?sid=104"
     },
     {
-     "title": "[미국 쿠바 공습] 美 공습에 단교로 맞선 쿠바…또 다른 지정학적 충돌...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-29T00:56:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612290812498620fda4f5ab74_1"
+     "title": "국제유가, 美 쿠바 공습에도 하락…\"쿠바, 석유시장 영향력 미미\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014411534?sid=104"
     }
    ]
   },
   {
    "keyword": "대법원장 탄핵소추 규탄",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 40,
+   "articles90": 41,
    "recent20": 7,
-   "press": 31,
-   "firstArticleAt": "2026-12-28T23:35:00.000Z",
+   "press": 33,
+   "firstArticleAt": "2026-12-28T23:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강원권 대학 3곳, 학생총회서 ‘대법원장 탄핵소추 규탄’ 결의",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-29T00:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838971?sid=102"
+     "title": "정점식 \"李대통령, 대법원장 탄핵 한마디도 언급 안 해…비겁한 침묵\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-29T01:06:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451642"
     },
     {
-     "title": "경북대생 5746명 집결…대법원장 탄핵 규탄 99.8% 찬성",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-29T00:52:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261229500094"
+     "title": "부경대·경성대 대법원장 탄핵소추 규탄 결의안 가결",
+     "press": "busanmbc.co.kr",
+     "publishedAt": "2026-12-29T01:06:00.000Z",
+     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293409"
     },
     {
-     "title": "부경대·경성대도 대법원장 탄핵 규탄 결의…부산 대학가 확산",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224731?sid=102"
+     "title": "대학가 번지는 '탄핵 규탄'…내년에도 총회 예고",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T01:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940742?sid=102"
     }
    ]
   },
   {
-   "keyword": "서울 사무실 주택 비라고 공공기관 이전",
+   "keyword": "발언하는 정점식 원내대표",
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-28T23:35:00.000Z",
+   "articles90": 19,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T00:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"서울 사무실·주택 비라고 공공기관 지방 이전하는 것\"",
-     "press": "hidomin.com",
+     "title": "정점식 \"李대통령, 대법원장 탄핵 한마디도 언급 안 해…비겁한 침묵\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-29T01:06:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451642"
+    },
+    {
+     "title": "정점식 \"대통령도 민주당도 헌정 유린 대가 치를 것\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-29T01:04:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908393"
+    },
+    {
+     "title": "정점식 \"민주당의 대학생 경청은 사기…특검 인력 차출은 강제 징용\"",
+     "press": "ajunews.com",
      "publishedAt": "2026-12-29T00:54:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=735777"
-    },
-    {
-     "title": "李대통령, 공공기관 이전 정면돌파…“아무리 막아도 할 일은 한다”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-29T00:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003066734?sid=100"
-    },
-    {
-     "title": "李대통령 “가짜뉴스 엄정 수사...공공기관 지방 이전 차질 없이 추진”",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-29T00:32:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74894"
-    }
-   ]
-  },
-  {
-   "keyword": "황희찬 이달의 골",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T23:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "황희찬, 샬케 이적 후 데뷔골로 분데스리가 12월 ‘이달의 골’ 선정",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-29T00:55:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/666/0000138585"
-    },
-    {
-     "title": "‘황소의 부활’ 황희찬, 샬케 데뷔골로 분데스리가 ‘이달의 골’ 영예",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-29T00:51:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/241/0003548730"
-    },
-    {
-     "title": "황희찬, 샬케 데뷔골로 분데스리가 12월 '이달의 골' 수상",
-     "press": "kado.net",
-     "publishedAt": "2026-12-29T00:39:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/654/0000219570"
+     "link": "https://www.ajunews.com/view/20261229093617720"
     }
    ]
   },
@@ -144,7 +144,7 @@
     "nate"
    ],
    "articles90": 15,
-   "recent20": 6,
+   "recent20": 3,
    "press": 7,
    "firstArticleAt": "2026-12-28T23:47:00.000Z",
    "exclusive": false,
@@ -171,98 +171,34 @@
    ]
   },
   {
-   "keyword": "이무진 1월 12일 앨범 발매",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T23:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이무진, '실존주의'·'허무주의'로 새해 컴백…첫 정규앨범 11곡 담았다",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-29T00:44:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634070"
-    },
-    {
-     "title": "'1월 컴백' 이무진, 첫 정규 타이틀곡은 '실존주의'",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-29T00:42:00.000Z",
-     "link": "http://www.joynews24.com/view/9992824"
-    },
-    {
-     "title": "‘1월 12일 컴백’ 이무진, 첫 정규 타이틀곡 ‘실존주의’..전곡 작사·...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-29T00:36:00.000Z",
-     "link": "http://www.breaknews.com/1264792"
-    }
-   ]
-  },
-  {
-   "keyword": "화사 30분 4억 개런티",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T23:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "화사, 대만서 몸값 4억원설…공연 프로모터 \"사실 아냐\"",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-29T00:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790862"
-    },
-    {
-     "title": "화사, 대만 송년회 ‘30분 4억 출연료설’…프로모터 측 “합당한 개런...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-29T00:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001157204"
-    },
-    {
-     "title": "화사, 대만서 30분 노래하고 4억 받았다? 억대 몸값설에 “합당한 개런...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-29T00:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001200996"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 돈로주의",
+   "keyword": "한은 노조 지방 이전 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T23:31:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T00:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프의 쿠바 공습··· 정치적 '도박'이 부를 4대 시나리오",
-     "press": "greenpostkorea.co.kr",
-     "publishedAt": "2026-12-29T00:08:00.000Z",
-     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308497"
+     "title": "[한은 이전] 금융권 노조 이전 반대 연대 투쟁…\"이전 기준 재검토 불가...",
+     "press": "economytalk.kr",
+     "publishedAt": "2026-12-29T01:08:00.000Z",
+     "link": "https://www.economytalk.kr/news/articleView.html?idxno=426143"
     },
     {
-     "title": "전쟁 중독 트럼프…이란 이어 쿠바까지",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-28T23:54:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125093"
+     "title": "한은 “본점 지방 이전 두 차례 반대…정부 발표 전까지 추가 소통 없어...",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-29T00:54:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261229504595?OutUrl=naver"
     },
     {
-     "title": "선거 참패 아랑곳 않는 트럼프의 전쟁 본능…\"돈로주의 폭주\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-28T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369286?sid=104"
+     "title": "[기자노트/이예빈] 한은이 지킬 것은 중앙은행 자주성",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-29T00:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001169492?sid=101"
     }
    ]
   },
@@ -271,10 +207,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-28T23:37:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -299,41 +235,72 @@
    ]
   },
   {
-   "keyword": "계약결혼",
+   "keyword": "노종면 판사 탄핵 발언",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T00:16:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T00:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'계약결혼' 냉온탕 오간 현실 부부 모드…자체 최고 시청률 경신",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-29T00:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332755"
+     "title": "정점식 \"李대통령, 대법원장 탄핵 한마디도 언급 안 해…비겁한 침묵\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-29T01:06:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451642"
     },
     {
-     "title": "'계약결혼' 냉온탕 오간 현실부부 모드 ON",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-29T00:36:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612290094"
+     "title": "국힘 \"이 대통령, 탄핵에 비겁한 침묵…국민 시선 돌리려는 간계\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T01:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009369512?sid=100"
     },
     {
-     "title": "'계약결혼' 윤광진x심효정 '아침밤'·조성재x황아름 '스킨십' 갈등⋯자...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-29T00:16:00.000Z",
-     "link": "http://www.joynews24.com/view/9992790"
+     "title": "조희대 탄핵심판 첫 변론준비기일...여야, 절차적 공정성 놓고 격돌",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-29T00:20:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74893"
+    }
+   ]
+  },
+  {
+   "keyword": "고향사랑기부제",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T23:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T01:02:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855943"
+    },
+    {
+     "title": "인제군 고향사랑기부제 지정기부사업 첫 모금 목표 달성",
+     "press": "cnbnews.com",
+     "publishedAt": "2026-12-29T00:32:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030551"
+    },
+    {
+     "title": "인천시, 세무사회와 고향사랑기부제 홍보 채널 광역화",
+     "press": "businesskorea.co.kr",
+     "publishedAt": "2026-12-28T23:52:00.000Z",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284785"
     }
    ]
   },
   {
    "keyword": "육군",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
@@ -364,77 +331,68 @@
    ]
   },
   {
-   "keyword": "조윤희 한 번으로 재혼",
+   "keyword": "트럼프 연준 비판",
    "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T23:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이혼 조윤희 \"결혼 추천하지만 한 번으로 족해…재혼은 NO\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T00:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014411447"
-    },
-    {
-     "title": "'이동건과 이혼' 조윤희 \"결혼 추천, 한 번으로 족해\" 솔직 심경",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T00:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005461221"
-    },
-    {
-     "title": "조윤희, 이동건과 이혼했어도 결혼 추천…정작 재혼은 “한 번으로 족해...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-28T23:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001312946"
-    }
-   ]
-  },
-  {
-   "keyword": "고향사랑기부제",
-   "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-28T23:40:00.000Z",
+   "firstArticleAt": "2026-12-28T23:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인제군 고향사랑기부제 지정기부사업 첫 모금 목표 달성",
-     "press": "cnbnews.com",
-     "publishedAt": "2026-12-29T00:32:00.000Z",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030551"
+     "title": "트럼프 작심발언 “중국·러시아 아닌 ‘가장 크고 위험한 적’은 연준...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742656?sid=104"
     },
     {
-     "title": "인천시, 세무사회와 고향사랑기부제 홍보 채널 광역화",
-     "press": "businesskorea.co.kr",
-     "publishedAt": "2026-12-28T23:52:00.000Z",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284785"
+     "title": "[뉴욕마켓워치] 쿠바로 산타 걷어찬 트럼프…주식·채권↓달러↑",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-28T23:50:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451614"
     },
     {
-     "title": "인천시, 인천지방세무사회와 '인천고향사랑기부제' 안내 협력",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-28T23:40:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036035"
+     "title": "트럼프의 금리 압박에 달러·국채 출렁…외국인 자금 돌아올까",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-28T23:48:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518612"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 488,
+  "flagged": 487,
   "matched": 207,
   "avgLeadMin": 1627,
   "recent": [
+   {
+    "keyword": "아침마당 윤다훈 소문난 시상식",
+    "hitKeyword": "윤다훈 리프팅 고백",
+    "hitAt": "2026-12-29T10:00:00+09:00",
+    "leadMin": 40
+   },
+   {
+    "keyword": "아침마당 배우 윤다훈",
+    "hitKeyword": "윤다훈 리프팅 고백",
+    "hitAt": "2026-12-29T10:00:00+09:00",
+    "leadMin": 30
+   },
+   {
+    "keyword": "황희찬 이달의 골 선정",
+    "hitKeyword": "황희찬 이달의 골",
+    "hitAt": "2026-12-29T10:00:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "황희찬 이달의 골",
+    "hitKeyword": "황희찬 이달의 골",
+    "hitAt": "2026-12-29T10:00:00+09:00",
+    "leadMin": 10
+   },
    {
     "keyword": "중 러 안보리 긴급회의 소집",
     "hitKeyword": "쿠바 공습 안보리 소집",
@@ -470,30 +428,6 @@
     "hitKeyword": "쿠바 대통령 대응",
     "hitAt": "2026-12-29T09:00:00+09:00",
     "leadMin": 1218
-   },
-   {
-    "keyword": "쿠바 대통령",
-    "hitKeyword": "쿠바 대통령 대응",
-    "hitAt": "2026-12-29T09:00:00+09:00",
-    "leadMin": 926
-   },
-   {
-    "keyword": "쿠바 대통령 침략 격퇴",
-    "hitKeyword": "쿠바 대통령 대응",
-    "hitAt": "2026-12-29T09:00:00+09:00",
-    "leadMin": 665
-   },
-   {
-    "keyword": "쿠바 대통령, 제한적 타격 준비",
-    "hitKeyword": "쿠바 대통령 대응",
-    "hitAt": "2026-12-29T09:00:00+09:00",
-    "leadMin": 655
-   },
-   {
-    "keyword": "황희찬 이달의 골 수상",
-    "hitKeyword": "황희찬 이달의 골",
-    "hitAt": "2026-12-29T09:00:00+09:00",
-    "leadMin": 51
    }
   ]
  }
