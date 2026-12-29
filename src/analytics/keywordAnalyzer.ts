@@ -388,8 +388,8 @@ export class KeywordAnalyzer {
           { credentials, maxAttempts: Math.max(2, credentials.length), rotateOnQuota: true, timeoutMs: 10000 },
         );
         if (!result.ok) throw new Error(result.error ?? `네이버 검색 API 오류 (${result.status})`);
-        // From 2027-01-25 the HUB key stops counting at 200, which would read as "hardly any competing posts".
-        if (isTotalCapped(result.data?.total, result.mode)) throw new Error('글 수를 200까지만 알려 줘 검색 화면에서 셉니다');
+        // From 2027-01-25 NAVER stops counting at 200, which would read as "hardly any competing posts".
+        if (isTotalCapped(result.data?.total)) throw new Error('글 수를 200까지만 알려 줘 검색 화면에서 셉니다');
         const response = { data: result.data };
 
         const data = response.data;

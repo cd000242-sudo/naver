@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { callNaverSearch, resetNaverModeMemo } from '../naver/apiClient';
-import type { NaverCredential } from '../naver/apiEndpoints';
+import { buildNaverSearchUrl, type NaverCredential } from '../naver/apiEndpoints';
 import { isTotalCapped, withinSearchLimits } from '../naver/searchLimits';
 
 const hub: NaverCredential = { id: 'h', secret: 's', mode: 'hub', label: 'hub' };
@@ -19,7 +19,7 @@ const ask = async (credentials: NaverCredential[], params: Record<string, string
   return { result, query: new URL(urls[0]).searchParams };
 };
 
-describe('NAVER API HUB search limits from 2027-01-25', () => {
+describe('NAVER search limits from 2027-01-25', () => {
   beforeEach(() => { vi.useFakeTimers(); resetNaverModeMemo(); });
   afterEach(() => vi.useRealTimers());
 
@@ -35,10 +35,33 @@ describe('NAVER API HUB search limits from 2027-01-25', () => {
     expect([query.get('display'), query.get('sort')]).toEqual(['100', 'date']);
   });
 
-  it('leaves the developer-center key alone', async () => {
+  // [2026-12-29] The developer-center mail to the owner names the same limits and the same day, so the old key follows them too.
+  it('holds the developer-center key to the same limits', async () => {
     vi.setSystemTime(AFTER);
-    const { query } = await ask([legacy], { display: 100, sort: 'date' });
-    expect([query.get('display'), query.get('sort')]).toEqual(['100', 'date']);
+    const { query } = await ask([legacy], { display: 100, start: 901, sort: 'date' });
+    expect([query.get('display'), query.get('start'), query.get('sort')]).toEqual(['20', '181', 'sim']);
+  });
+
+  it('cannot be passed by: a caller that builds the address itself gets the limits as well (image search)', () => {
+    vi.setSystemTime(AFTER);
+    const image = new URL(buildNaverSearchUrl('image', { query: 'q', display: 100, sort: 'date' }, legacy)).searchParams;
+    expect([image.get('display'), image.get('sort')]).toEqual(['20', 'sim']);
+    vi.setSystemTime(BEFORE);
+    expect(new URL(buildNaverSearchUrl('image', { query: 'q', display: 100, sort: 'date' }, hub)).searchParams.get('display')).toBe('100');
+  });
+
+  it('does not go around a used-up quota with a second key of the same kind', async () => {
+    const second: NaverCredential = { ...hub, id: 'h2', label: 'hub2' };
+    const run = async () => {
+      const ids: string[] = [];
+      const fetchImpl = async (_url: string, init: { headers: Record<string, string> }) => { ids.push(init.headers['X-NCP-APIGW-API-KEY-ID']); return { ok: false, status: 429 }; };
+      await callNaverSearch('blog', { query: 'q' }, { credentials: [hub, second], fetchImpl, maxAttempts: 2, rotateOnQuota: true });
+      return ids;
+    };
+    vi.setSystemTime(AFTER);
+    expect(await run()).toEqual(['h']);
+    vi.setSystemTime(BEFORE);
+    expect(await run()).toEqual(['h', 'h2']);
   });
 
   it('puts the newest first for a caller that asked for it', async () => {
@@ -49,14 +72,13 @@ describe('NAVER API HUB search limits from 2027-01-25', () => {
   });
 
   it('does not touch values that already fit, or local search', () => {
-    expect(withinSearchLimits('news', { query: 'q', display: 5 }, 'hub', AFTER.getTime())).toMatchObject({ display: 5 });
-    expect(withinSearchLimits('local', { query: 'q', display: 5, sort: 'comment' }, 'hub', AFTER.getTime())).toEqual({ query: 'q', display: 5, sort: 'comment' });
+    expect(withinSearchLimits('news', { query: 'q', display: 5 }, AFTER.getTime())).toMatchObject({ display: 5 });
+    expect(withinSearchLimits('local', { query: 'q', display: 5, sort: 'comment' }, AFTER.getTime())).toEqual({ query: 'q', display: 5, sort: 'comment' });
   });
 
   it('knows that 200 no longer counts the posts', () => {
-    expect(isTotalCapped(200, 'hub', AFTER.getTime())).toBe(true);
-    expect(isTotalCapped(199, 'hub', AFTER.getTime())).toBe(false);
-    expect(isTotalCapped(812345, 'legacy', AFTER.getTime())).toBe(false);
-    expect(isTotalCapped(200, 'hub', BEFORE.getTime())).toBe(false);
+    expect(isTotalCapped(200, AFTER.getTime())).toBe(true);
+    expect(isTotalCapped(199, AFTER.getTime())).toBe(false);
+    expect(isTotalCapped(200, BEFORE.getTime())).toBe(false);
   });
 });

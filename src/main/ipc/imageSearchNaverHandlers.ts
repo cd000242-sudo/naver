@@ -9,7 +9,7 @@ import { ipcMain } from 'electron';
 import { loadConfig, applyConfigToEnv } from '../../configManager.js';
 import { ensureLicenseValid, enforceFreeTier, isFreeTierUser } from '../utils/authUtils.js';
 import { consume as consumeQuota } from '../../quotaManager.js';
-import { buildNaverSearchUrl, naverAuthHeaders, resolveAllNaverCredentials } from '../../naver/index.js';
+import { buildNaverSearchUrl, naverAuthHeaders, resolveAllNaverCredentials, searchLimitsApply } from '../../naver/index.js';
 import type { NaverCredential, NaverSearchParams } from '../../naver/index.js';
 
 export function registerImageSearchNaverHandlers(): void {
@@ -91,7 +91,7 @@ export function registerImageSearchNaverHandlers(): void {
             const buildNaverQuotaGuide = (): string =>
                 `
 
-네이버 이미지 API 일일 한도(쿼리) 초과로 보이면, API HUB(네이버클라우드) 콘솔에서 Application 을 추가 생성해 새 Client ID/Secret 을 발급받은 뒤 환경설정에 등록하세요.
+오늘 쓸 수 있는 네이버 검색 횟수를 다 쓴 것으로 보입니다. 내일 다시 되고, 그동안은 「AI 자동 수집」이나 그림 엔진을 쓰시면 됩니다. 콘솔에서 남은 횟수를 볼 수 있습니다.
 ` +
                 `${NAVER_NEW_APP_GUIDE_URL}`;
             const maybeAppendNaverQuotaGuide = (detail: string): string => {
@@ -171,6 +171,8 @@ export function registerImageSearchNaverHandlers(): void {
                         }
 
                         sameKey429Retries = 0;
+                        // From 2027-01-25 a second Client ID must not be used to get around the daily limit (NAVER notice).
+                        if (searchLimitsApply()) break;
                         credentialIndex = (credentialIndex + 1) % credentialCandidates.length;
                         attempts++;
                         console.log(`[Main] 네이버 API 키 전환: ${keyLabel} → ${credentialCandidates[credentialIndex]?.label || `key#${credentialIndex + 1}`}`);

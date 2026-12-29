@@ -10,6 +10,8 @@
 // Path AND header both differ — swapping only the domain fails.
 // `naveropenapi.apigw.ntruss.com` is a DIFFERENT gateway and 404s.
 
+import { withinSearchLimits } from './searchLimits.js';
+
 export type NaverApiMode = 'hub' | 'legacy';
 
 export interface NaverCredential {
@@ -47,13 +49,13 @@ function toQuery(params: NaverSearchParams): string {
   return sp.toString();
 }
 
-/** Mode-aware search URL. Legacy keeps the `.json` suffix; HUB does not use it. */
+/** Mode-aware search URL, inside the limits of the day. Legacy keeps the `.json` suffix; HUB does not use it. */
 export function buildNaverSearchUrl(
   type: NaverSearchType,
   params: NaverSearchParams,
   cred: Pick<NaverCredential, 'mode'>,
 ): string {
-  const query = toQuery(params);
+  const query = toQuery(withinSearchLimits(type, params));
   const suffix = query ? `?${query}` : '';
   return cred.mode === 'hub'
     ? `${HUB_SEARCH_BASE}/${type}${suffix}`
@@ -98,7 +100,7 @@ export function describeNaverFailure(status: number, mode: NaverApiMode): string
     return mode === 'hub'
       ? `호출 한도 초과 (429) — API HUB 는 Application 에서 해당 서비스를 선택하지 않아도 429 가 납니다. `
         + `콘솔에서 서비스 선택 여부와 호출 한도를 함께 확인하세요.`
-      : `호출 한도 초과 (429) — 순간 호출이 몰렸거나 하루 한도(25,000회)를 넘긴 경우입니다. `
+      : `호출 한도 초과 (429) — 순간 호출이 몰렸거나 하루 한도(2027년 1월 25일부터 5,000회)를 넘긴 경우입니다. `
         + `잠시 뒤 다시 되면 속도 문제이고, 계속 429 면 하루 한도입니다. 같은 계정의 다른 키로 바꿔도 결과는 같습니다.`;
   }
   if (status >= 500) return `네이버 서버 오류 (${status}) — 잠시 후 다시 시도하세요.`;

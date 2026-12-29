@@ -223,7 +223,7 @@ export function initApiGuideModal(): void {
           
           <div style="background: rgba(3, 199, 90, 0.1); border: 2px solid rgba(3, 199, 90, 0.3); border-radius: 8px; padding: 1rem; margin: 1rem 0;">
             <h4 style="color: #03c75a; margin-bottom: 0.5rem;">💰 비용 안내</h4>
-            <p style="margin: 0;">네이버 검색 API는 <strong>하루 25,000회까지 무료</strong>입니다.<br>2026-06-25 개편으로 신규 발급은 네이버클라우드(API HUB)에서 이뤄지며, <strong>쇼핑·책·전문자료 검색은 2026-07-31 종료</strong>되어 대체 API가 없습니다.</p>
+            <p style="margin: 0;">네이버 검색 API는 <strong>하루 25,000회까지 무료</strong>입니다(2027년 1월 25일부터는 하루 5,000회).<br>2026-06-25 개편으로 신규 발급은 네이버클라우드(API HUB)에서 이뤄지며, <strong>쇼핑·책·전문자료 검색은 2026-07-31 종료</strong>되어 대체 API가 없습니다.</p>
           </div>
         </div>
       `

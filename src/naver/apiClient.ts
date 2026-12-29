@@ -16,7 +16,7 @@ import {
   type NaverApiMode, type NaverCredential, type NaverSearchParams, type NaverSearchType,
 } from './apiEndpoints.js';
 import { resolveAllNaverCredentials, type NaverCredentialPayload } from './apiCredentials.js';
-import { newestFirst, withinSearchLimits } from './searchLimits.js';
+import { newestFirst, searchLimitsApply } from './searchLimits.js';
 import { classifyHttpStatus, type SearchStatus } from '../content/searchStatus.js';
 
 export type NaverFetch = (url: string, init?: any) => Promise<any>;
@@ -32,6 +32,7 @@ export interface NaverCallOptions {
    * On 429, move to the next key of the SAME mode (a separately registered app
    * has its own quota). Never crosses modes — the other mode shares the wall.
    * Only for call sites that already rotated across registered apps.
+   * Off from 2027-01-25: NAVER restricts using several Client IDs to get around the daily limit.
    */
   rotateOnQuota?: boolean;
 }
@@ -192,7 +193,7 @@ async function callWithFailover<T>(
       // quota → another app of the same mode (opt-in), else the other mode once.
       // [2026-11-03] HUB and the developer-center key are separate apps: the owner's HUB key answered 429 to every
       //   search (11/1 the same key worked; the site's 15-min jobs share it) and the legacy key was never tried.
-      next = (options.rotateOnQuota ? nextSameModeCandidate(ordered, used, cred.mode) : undefined)
+      next = (options.rotateOnQuota && !searchLimitsApply() ? nextSameModeCandidate(ordered, used, cred.mode) : undefined)
         ?? ordered.find((c) => c.mode !== cred.mode && !used.includes(c));
     } else {
       break;                                        // network/5xx → another key changes nothing
@@ -222,8 +223,8 @@ export async function callNaverSearch<T>(
       searchStatus: 'SEARCH_ERROR',
     };
   }
-  const answered = await callWithFailover<T>(type, (cred) => buildNaverSearchUrl(type, withinSearchLimits(type, params, cred.mode), cred), { method: 'GET' }, options);
-  const result = { ...answered, data: newestFirst(answered.data, params, answered.mode) };
+  const answered = await callWithFailover<T>(type, (cred) => buildNaverSearchUrl(type, params, cred), { method: 'GET' }, options);
+  const result = { ...answered, data: newestFirst(answered.data, params) };
   const itemCount = extractSearchItemCount(result.data);
   const searchStatus = classifyHttpStatus(result.status, itemCount, result.error);
   return { ...result, searchStatus };

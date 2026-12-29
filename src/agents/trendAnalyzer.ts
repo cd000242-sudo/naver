@@ -391,8 +391,8 @@ class TrendAnalyzer {
         { credentials, maxAttempts: Math.max(2, credentials.length), rotateOnQuota: true },
       );
 
-      // From 2027-01-25 the HUB key only says "200 or more"; read as a count it would call every keyword uncontested.
-      if (!result.ok || isTotalCapped(result.data?.total, result.mode)) return 0;
+      // From 2027-01-25 NAVER only says "200 or more"; read as a count it would call every keyword uncontested.
+      if (!result.ok || isTotalCapped(result.data?.total)) return 0;
 
       return result.data?.total || 0;
     } catch {
