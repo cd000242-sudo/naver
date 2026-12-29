@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T04:35:44.543Z",
+ "builtAt": "2026-12-29T04:45:48.911Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "트럼프 쿠바 군사행동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 8,
+   "articles90": 27,
+   "recent20": 6,
    "press": 24,
-   "firstArticleAt": "2026-12-29T03:06:00.000Z",
+   "firstArticleAt": "2026-12-29T03:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "프랑스 멜랑숑 “쿠바 지키는 최고의 방패”…파리 광장서 공습 규탄 집...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-29T04:40:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1187330"
+    },
+    {
+     "title": "트럼프, 왜 갑자기 쿠바 공격에 나섰나? [전화연결]",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-29T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000551880?sid=101"
+    },
     {
      "title": "[美 쿠바 공습] 마이애미선 환호, 아바나선 분노…세계 곳곳서 반전 시...",
      "press": "ajunews.com",
      "publishedAt": "2026-12-29T04:32:00.000Z",
      "link": "https://www.ajunews.com/view/20261229130052541"
-    },
-    {
-     "title": "“쿠바는 이란이 아니다”…美 공습에도 코스피 5200 회복, 유가·금값 ...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-29T04:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575890?sid=101"
-    },
-    {
-     "title": "쿠바에 폭탄 떨어졌는데…세계 금융시장은 '잠잠'",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-29T04:28:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946036"
     }
    ]
   },
@@ -55,6 +55,12 @@
    "capped": false,
    "samples": [
     {
+     "title": "선관위특검 수사기간 2차 연장…내년 2월 3일까지",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-29T04:38:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548648"
+    },
+    {
      "title": "선관위특검 수사기간 2차 연장…법 개정 없으면 2월3일까지",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-29T04:34:00.000Z",
@@ -65,28 +71,60 @@
      "press": "kookje.co.kr",
      "publishedAt": "2026-12-29T04:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000165196?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "가수",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T03:23:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "LG생활건강, '닥터노비드' 가수 존박과 '두피과학 솔루션' 제안",
+     "press": "sisacast.kr",
+     "publishedAt": "2026-12-29T04:44:00.000Z",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103753"
     },
     {
-     "title": "선관위 특검, 수사기간 2차 연장…내년 2월3일까지 수사",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-29T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171739?sid=102"
+     "title": "LG생활건강, '닥터노비드' 앰버서더에 가수 존박 발탁",
+     "press": "newscape.co.kr",
+     "publishedAt": "2026-12-29T04:42:00.000Z",
+     "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126830"
+    },
+    {
+     "title": "[뷰티브리핑] LG생활건강 닥터노비드, 브랜드 앰버서더 가수 존박 발탁...",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-29T04:41:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=647111"
     }
    ]
   },
   {
    "keyword": "예산 화학공장 폭발 사망",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T03:06:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T03:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "예산 화학공장서 폭발·화재…1명 사망, 2명 전신 화상 중태(종합2보)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T04:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009370114?sid=102"
+    },
     {
      "title": "예산 화학공장 폭발 화재…외주 노동자 1명 사망·직원 2명 중상",
      "press": "topstarnews.net",
@@ -98,45 +136,70 @@
      "press": "daejonilbo.com",
      "publishedAt": "2026-12-29T04:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/656/0000196898?sid=102"
-    },
-    {
-     "title": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상",
-     "press": "fpn119.co.kr",
-     "publishedAt": "2026-12-29T04:08:00.000Z",
-     "link": "http://fpn119.co.kr/261529"
     }
    ]
   },
   {
-   "keyword": "가수",
+   "keyword": "2027시즌 역대 최대",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2026-12-29T03:23:00.000Z",
-   "exclusive": true,
-   "capped": true,
+   "firstArticleAt": "2026-12-29T03:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
    "samples": [
     {
-     "title": "LG생활건강, 닥터노비드 새 앰버서더에 가수 존박",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-29T04:34:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143614"
+     "title": "KLPGA, 내년 정규투어 30개 대회 확정…총상금 368억 원 '역대 최대'",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T04:36:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/422/0000940808"
     },
     {
-     "title": "LG생활건강 닥터노비드, 가수 존박 브랜드 앰버서더로 발탁",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-29T04:14:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518741"
+     "title": "女 골프, 내년 역대 최대 총상금 368억…LPGA 투어 'BMW 챔피언십' 등 30...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T04:27:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/079/0004224841"
     },
     {
-     "title": "LG생활건강, 두피 관리 브랜드 '닥터노비드' 새 앰배서더에 가수 존박",
-     "press": "hbnpress.com",
-     "publishedAt": "2026-12-29T04:10:00.000Z",
-     "link": "https://hbnpress.com/news/view/1065585984983575"
+     "title": "[KLPGA] 2027시즌 일정 발표..30개 대회·총상금 368억 원",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-29T04:23:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751851"
+    }
+   ]
+  },
+  {
+   "keyword": "브레이크 없는 자전거 과태료",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-29T03:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'브레이크 없는 픽시' 자전거도로 달리면 과태료 4만원…내달 8일부터",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T04:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009370056?sid=102"
+    },
+    {
+     "title": "제동장치 없는 픽시, 자전거도로 달리면 과태료 4만원…내년 1월 8일 시...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171719?sid=102"
+    },
+    {
+     "title": "브레이크 없는 픽시자전거, 자전거도로서 타면 4만원 과태료",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742868?sid=101"
     }
    ]
   },
@@ -146,10 +209,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 13,
+   "articles90": 11,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-29T03:06:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-29T03:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -174,43 +237,9 @@
    ]
   },
   {
-   "keyword": "김민석 대표 헌법 좌담회 참석",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T03:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "원내 5당 초청 헌법 전문가 좌담회",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-29T04:34:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795483"
-    },
-    {
-     "title": "[헤럴드pic] 물 마시는 김민석 대표",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742881?sid=100"
-    },
-    {
-     "title": "[헤럴드pic] 원내5당 초청 헌법 전문가 좌담회 참석한 김민석 대표",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742883?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "투어스 지훈 독감으로 불참",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
@@ -238,13 +267,45 @@
      "link": "https://m.entertain.naver.com/article/311/0002094143"
     }
    ]
+  },
+  {
+   "keyword": "김민석 대표 헌법 좌담회 참석",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T03:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "원내 5당 초청 헌법 전문가 좌담회",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-29T04:34:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795483"
+    },
+    {
+     "title": "[헤럴드pic] 원내5당 초청 헌법 전문가 좌담회 참석한 김민석 대표",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742883?sid=100"
+    },
+    {
+     "title": "[헤럴드pic] 물 마시는 김민석 대표",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742881?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 488,
-  "matched": 199,
-  "avgLeadMin": 1478,
+  "flagged": 486,
+  "matched": 197,
+  "avgLeadMin": 1492,
   "recent": [
    {
     "keyword": "이수근 첫째 아들 졸업",
