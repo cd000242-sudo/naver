@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T18:26:56.219Z",
+ "builtAt": "2026-12-29T18:36:59.945Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,32 +13,33 @@
   {
    "keyword": "학생들 대법원장 탄핵 규탄",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 7,
+   "articles90": 23,
+   "recent20": 9,
    "press": 12,
-   "firstArticleAt": "2026-12-29T16:57:00.000Z",
+   "firstArticleAt": "2026-12-29T17:09:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "국민대 학생총회서 조희대 탄핵소추 규탄안 가결",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T18:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000041"
+     "title": "계명대·국립경국대 曺탄핵 규탄 결의",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-29T18:36:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261230500003"
     },
     {
-     "title": "새벽까지 이어진 국민대 학생총회…조희대 탄핵소추 규탄안 통과",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T18:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000043"
+     "title": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T18:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526697?sid=102"
     },
     {
-     "title": "찬성 2115표·반대 2표…국민대 학생총회 규탄안 가결",
+     "title": "조희대 탄핵소추 규탄안 가결에 박수",
      "press": "newspim.com",
      "publishedAt": "2026-12-29T18:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000042"
+     "link": "https://www.newspim.com/news/view/20261230000045"
     }
    ]
   },
@@ -47,13 +48,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 2,
+   "articles90": 9,
+   "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-29T17:00:00.000Z",
+   "firstArticleAt": "2026-12-29T17:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[전망 2027·피지컬AI 리포트①] 스마트 로봇 540억달러 전망…현대차·...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-29T18:32:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026122919511754842bd56fbc3c_1"
+    },
     {
      "title": "KAIST 자율주행 AI, 엔비디아 국제대회 혁신상…개발 5단계를 직접 설계...",
      "press": "wikitree.co.kr",
@@ -65,12 +72,6 @@
      "press": "econotimes.com",
      "publishedAt": "2026-12-29T18:10:00.000Z",
      "link": "https://econotimes.com/House-Committee-Lists-Five-Tech-CEOs-as-Witnesses-for-AI-Hearing-1790544"
-    },
-    {
-     "title": "AI·연합·이단 과제 마주하다… 한국교회는 재정비 중",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-29T18:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001894216?sid=103"
     }
    ]
   }
