@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T14:55:35.564Z",
+ "builtAt": "2026-12-29T15:05:38.908Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 21,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 반대",
+   "keyword": "조희대 탄핵 반대!",
    "sources": [
     "nate"
    ],
-   "articles90": 50,
-   "recent20": 4,
-   "press": 26,
-   "firstArticleAt": "2026-12-29T13:31:00.000Z",
+   "articles90": 56,
+   "recent20": 13,
+   "press": 31,
+   "firstArticleAt": "2026-12-29T13:37:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "홍익대·명지대·울산대 등 하루 새 10곳 이상…대학가 ‘대법원장 탄핵...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-29T14:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214728?sid=102"
+     "title": "추위 잊은 울산대 \"탄핵 규탄\" 열기",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-29T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076452"
     },
     {
-     "title": "충남대, 23년 만의 학생총회서 '曺탄핵 규탄안' 95.4% 찬성 가결",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T14:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626323?sid=102"
+     "title": "[포토] 홍익대 '조희대 탄핵 규탄' 결의안 가결",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-29T15:04:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461819"
     },
     {
-     "title": "홍익대·충남대·울산대·UNIST, 학생총회서 ‘대법원장 탄핵소추 규탄...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-29T14:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186768?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "정청래 김민석 징계 기각",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-29T13:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최민희 중징계·김민석 기각…정청래 “공정 무너지면 당도 위험”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-29T14:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576019?sid=100"
-    },
-    {
-     "title": "[시사천국] \"모두의 책임은 누구도 책임지지 않겠다는 뜻\"…김민석 향한...",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-12-29T14:18:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1178070?division=NAVER"
-    },
-    {
-     "title": "정청래, 김민석 징계 기각 작심 비판…\"면죄부 준 것\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-29T14:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414036?sid=100"
+     "title": "충남대 학생총회, '대법원장 탄핵소추안 규탄' 가결…찬성률 95.4%",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-29T15:04:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100682"
     }
    ]
   },
@@ -79,126 +47,158 @@
    "sources": [
     "google"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T13:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유승렬 청장 \"새해 인천 공공장소 경력 배치 계속 추진\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T14:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432491?sid=100"
-    },
-    {
-     "title": "트럼프 \"러시아-우크라이나, 31일부터 새해 휴전 개시\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-29T14:42:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451780"
-    },
-    {
-     "title": "[김도훈의 엑스레이] [153] 새해에도 돈 벌긴 글렀다",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-29T14:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018200?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "방송",
-   "sources": [
-    "google"
-   ],
-   "articles90": 18,
-   "recent20": 11,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T14:24:00.000Z",
+   "articles90": 19,
+   "recent20": 6,
+   "press": 18,
+   "firstArticleAt": "2026-12-29T13:36:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "손태진·안영미, 라디오 우수상…“청취자 사랑에 감사” [2026 MBC 방송연...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-29T14:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005784466"
-    },
-    {
-     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-29T14:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/015/0005371183"
-    },
-    {
-     "title": "[MBC방송연예대상] 안영미-손태진, 라디오 우수상 \"청취자들, 밀정처럼...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-29T14:52:00.000Z",
-     "link": "http://www.joynews24.com/view/9993270"
-    }
-   ]
-  },
-  {
-   "keyword": "동상이몽2 김진수",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T13:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "K리그 우승 이끌고도 아내 앞에 무릎 꿇을 뻔…김진수·김정아 3년 만에...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-29T14:40:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856130"
-    },
-    {
-     "title": "김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개[동상이...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-29T14:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498790"
-    },
-    {
-     "title": "김진수♥6살 연상 아내, 집 안에 키즈카페...서울 집 최초 공개 (동상이...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T14:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094361"
-    }
-   ]
-  },
-  {
-   "keyword": "충남대 학생총회 탄핵 규탄안",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T13:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충남대, 23년 만의 학생총회서 '曺탄핵 규탄안' 95.4% 찬성 가결",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T14:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626323?sid=102"
-    },
-    {
-     "title": "충남대 95.4% 찬성으로 대법원장 탄핵 규탄… 충북대도 총회 소집",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-29T14:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018195?sid=102"
-    },
-    {
-     "title": "충남대 학생총회 23년 만에 개회… 조희대 탄핵안 규탄안 95.4% 찬성으로...",
+     "title": "[석호익 IT칼럼] 정미년 새해의 정보통신 전망과 우리의 대응",
      "press": "newscj.com",
-     "publishedAt": "2026-12-29T14:14:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461798"
+     "publishedAt": "2026-12-29T15:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461739"
+    },
+    {
+     "title": "화천군, 새해 첫 인문학 강연 1월7일 개최",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-29T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001241408?sid=102"
+    },
+    {
+     "title": "새해 앞두고 모바일 게임 신규 이벤트 개막",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-29T15:02:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089044"
+    }
+   ]
+  },
+  {
+   "keyword": "원이 이선민 유영우 커플상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-29T14:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "리센느 원이-이선민-유영우, '방송연예대상' 베스트 커플상",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-29T14:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332903"
+    },
+    {
+     "title": "'나의 연수 아저씨' 인연...베스트 커플상 원이·이선민·유영우 수상",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-29T14:48:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796086"
+    },
+    {
+     "title": "리센느 원이, 이선민·유영우와 커플상…\"삼촌들이랑 받을 수 있어서 행...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-29T14:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004136961"
+    }
+   ]
+  },
+  {
+   "keyword": "공공",
+   "sources": [
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T13:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "울산 내년 공공 심야약국 6곳으로 확대",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-29T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076446"
+    },
+    {
+     "title": "울산 중소기업계 \"2차 공공기관 울산 이전 환영\"",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-29T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076435"
+    },
+    {
+     "title": "\"우리가 우습나\" … 공공기관 6곳 배정에 뿔난 경남도민 거리로",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-29T14:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862267?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "계명대 학생총회 대법원장 탄핵",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T13:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "홍익대, '조희대 탄핵 규탄' 결의안 가결…98.8% 찬성",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-29T14:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414039?sid=102"
+    },
+    {
+     "title": "홍익대·명지대·울산대 등 하루 새 10곳 이상…대학가 ‘대법원장 탄핵...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-29T14:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214728?sid=102"
+    },
+    {
+     "title": "방학 중에도 학생총회...항공대, 계명대서도 '대법원장 탄핵 규탄' 가결",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-29T14:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000527957?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "튀르키예 쿠바 망명 제안 부인",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T13:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "튀르키예 \"美 쿠바 공습 원칙적 반대\"…쿠바 지도부 망명 제안설도 일축...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T14:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626322?sid=104"
+    },
+    {
+     "title": "[美 쿠바 공습] 튀르키예 \"공격 반대\"…쿠바 지도부 망명 제안설 부인",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T14:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413604?sid=104"
+    },
+    {
+     "title": "튀르키예 \"쿠바 지도부 망명 제안 받은 적 없다\"… 美 공습에 반대",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-29T14:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974368?sid=104"
     }
    ]
   },
@@ -207,10 +207,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T13:32:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-29T13:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -233,105 +233,73 @@
      "link": "https://m.entertain.naver.com/article/421/0009371387"
     }
    ]
-  },
-  {
-   "keyword": "저축은행",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T13:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"구단 해체 협박\" vs \"총재가 반말·고성\"…배구연맹·OK저축은행 정면충...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T14:32:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/422/0000940996"
-    },
-    {
-     "title": "KOVO-OK저축은행 '정면충돌'...\"정말 해체냐?\" vs '총재 상벌위 요청'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-29T14:19:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/052/0002453712"
-    },
-    {
-     "title": "갈등 깊어지는 KOVO-OK저축은행…“해체 협박” VS “총재 반말-고성”",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-29T13:28:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/382/0001313137"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 536,
-  "matched": 216,
-  "avgLeadMin": 1037,
+  "flagged": 539,
+  "matched": 226,
+  "avgLeadMin": 1010,
   "recent": [
    {
-    "keyword": "계명대 학생총회 소집",
-    "hitKeyword": "계명대 탄핵 규탄",
-    "hitAt": "2026-12-29T23:30:00+09:00",
-    "leadMin": 383
+    "keyword": "에이전틱 AI 개인정보 안내서",
+    "hitKeyword": "클로드 개인정보 수집 논란",
+    "hitAt": "2026-12-30T00:00:00+09:00",
+    "leadMin": 2148
    },
    {
-    "keyword": "계명대 총회 정족수 2032명",
-    "hitKeyword": "계명대 탄핵 규탄",
-    "hitAt": "2026-12-29T23:30:00+09:00",
-    "leadMin": 312
+    "keyword": "개인정보 유출 사고",
+    "hitKeyword": "클로드 개인정보 수집 논란",
+    "hitAt": "2026-12-30T00:00:00+09:00",
+    "leadMin": 1373
    },
    {
-    "keyword": "계명대 학생총회 정족수 2032명",
-    "hitKeyword": "계명대 탄핵 규탄",
-    "hitAt": "2026-12-29T23:30:00+09:00",
-    "leadMin": 292
+    "keyword": "클로드",
+    "hitKeyword": "클로드 개인정보 수집 논란",
+    "hitAt": "2026-12-30T00:00:00+09:00",
+    "leadMin": 493
    },
    {
-    "keyword": "계명대 학생총회 대법원장 탄핵",
-    "hitKeyword": "계명대 탄핵 규탄",
-    "hitAt": "2026-12-29T23:30:00+09:00",
-    "leadMin": 75
+    "keyword": "우크라이나 쿠바 공습 우려",
+    "hitKeyword": "미국 쿠바 공습",
+    "hitAt": "2026-12-30T00:00:00+09:00",
+    "leadMin": 105
    },
    {
-    "keyword": "이정규 감독 경질 고강도 감사",
-    "hitKeyword": "광주FC 감독 경질",
-    "hitAt": "2026-12-29T23:30:00+09:00",
+    "keyword": "mbc",
+    "hitKeyword": "MBC 연예대상 개최",
+    "hitAt": "2026-12-30T00:00:00+09:00",
+    "leadMin": 55
+   },
+   {
+    "keyword": "이정규 감독 경질과 감사",
+    "hitKeyword": "광주FC 이정규 경질",
+    "hitAt": "2026-12-30T00:00:00+09:00",
+    "leadMin": 55
+   },
+   {
+    "keyword": "MBC 방송연예대상 참석한",
+    "hitKeyword": "MBC 연예대상 개최",
+    "hitAt": "2026-12-30T00:00:00+09:00",
     "leadMin": 45
    },
    {
-    "keyword": "쿠바 국민 안전 확인",
-    "hitKeyword": "쿠바 국민 결속력",
-    "hitAt": "2026-12-29T23:00:00+09:00",
-    "leadMin": 860
-   },
-   {
-    "keyword": "틈만나면 김원희 허경환",
-    "hitKeyword": "주우재 허경환 댄스",
-    "hitAt": "2026-12-29T23:00:00+09:00",
-    "leadMin": 45
-   },
-   {
-    "keyword": "틈만나면 김원희",
-    "hitKeyword": "틈만나면 김원희",
-    "hitAt": "2026-12-29T23:00:00+09:00",
+    "keyword": "KOVO 해체 OK저축은행",
+    "hitKeyword": "KOVO OK저축은행 갈등",
+    "hitAt": "2026-12-30T00:00:00+09:00",
     "leadMin": 35
    },
    {
-    "keyword": "광주FC 이정규 해임",
-    "hitKeyword": "광주FC 감독 해임",
-    "hitAt": "2026-12-29T23:00:00+09:00",
+    "keyword": "저축은행",
+    "hitKeyword": "KOVO OK저축은행 갈등",
+    "hitAt": "2026-12-30T00:00:00+09:00",
     "leadMin": 25
    },
    {
-    "keyword": "광주fc",
-    "hitKeyword": "광주FC 감독 해임",
-    "hitAt": "2026-12-29T23:00:00+09:00",
-    "leadMin": 15
+    "keyword": "방송",
+    "hitKeyword": "뮤직뱅크 일본 공연 방송",
+    "hitAt": "2026-12-30T00:00:00+09:00",
+    "leadMin": 4
    }
   ]
  }
