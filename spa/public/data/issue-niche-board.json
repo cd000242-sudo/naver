@@ -1,23 +1,395 @@
 {
-  "publishedAt": "2026-12-28T21:19:18.244Z",
+  "publishedAt": "2026-12-29T03:15:36.991Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
-    "issues": 16,
-    "candidates": 240,
-    "niche": 0,
-    "preemption": 1,
+    "issues": 17,
+    "candidates": 196,
+    "niche": 2,
+    "preemption": 21,
     "pending": 0
   },
   "freeSample": {
     "day": "2026-12-29",
     "keywords": [
-      "완주군 이서면 날씨",
-      "bob 니트",
-      "bob 신발"
+      "완주군 이서면 날씨"
     ]
   },
   "rows": [
+    {
+      "keyword": "충남교육청 인사발령",
+      "issue": "충남교육청",
+      "topic": "충남교육청",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "niche",
+      "preemptionKind": null,
+      "serp": {
+        "verdict": "WINNABLE",
+        "reason": "상위 10개 중 제목 정면 대응 0건(부분 2건) — 정면으로 답한 글 없음",
+        "exactTitleHits": 0,
+        "partialTitleHits": 2,
+        "sampledTitles": 10,
+        "topTitles": [
+          "\"자치법규 입법예고 '3일·생략' 관행에 위원회 27.7%는 개점휴업\"… 충남도의회 김은나 교육위원장, 충남교육청 불통·형식 행정 질타",
+          "[충남이음 메신저]충청남도교육청 이음 메신저 설치파일",
+          "인사이동 난 화분, 12월 사전예약 무료배송의 3가지 조건",
+          "2026 올해의 수업 혁신 교사상 #002 - 확정 공문",
+          "충남교육청 이병도 교육감, 2027년 1월 1일자 일반직공무원 정기인사 단행",
+          "고등학교는 교육지원청 소속이 아닙니다. | 시·도교육청 및 교육지원청 관할 체계",
+          "홍성 변호사 | 공무원·교원 징계와 소청심사·집행정지 — 징계 종류·30일 기한·행정소송 대응 기준",
+          "충청남도 교육청 교육공무직 채용 내용 대비 방안",
+          "[현장 문제해결] 공공계약 현장컨설팅 안내",
+          "인천교육청, 2026년 9월 1일자 교원 및 교육전문직원 정기 인사 발표"
+        ],
+        "measuredAt": "2026-12-29T03:13:08.648Z"
+      },
+      "documentCount": 4613,
+      "documentCountMeasured": true,
+      "searchVolume": 320,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": true,
+      "demandStatus": "stable",
+      "demandRatio": 0.6064688769007555,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 320",
+        "문서수 4,613",
+        "데이터랩 실측 수요",
+        "블로그탭 상위 10 정면글 0건 — 자리 있음"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "traffic",
+          "text": "검색광고 월 검색량 320 실측 — 트래픽 하한 통과"
+        },
+        {
+          "code": "demand",
+          "text": "데이터랩 최근 7일 수요 실측 — 7일/30일 0.6배"
+        },
+        {
+          "code": "slot",
+          "text": "블로그탭 상위 10 제목 중 정면 대응 0건 — 자리 있음 (실측)"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "충남과학고가 KAIST 부설 영재학교로 전환된다는 소식이 전해져서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "충남교육청 인사발령 교원·일반직 명단 확인 위치와 발표 시기 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "충남교육청 인사발령 일반직 인사는 교원이랑 올라오는 자리가 생각보다 헷갈리네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "충남교육청 인사",
+          "searchVolume": 500,
+          "frame": "generic"
+        },
+        {
+          "keyword": "충남교육청 교육공무직 채용",
+          "searchVolume": 150,
+          "frame": "generic"
+        },
+        {
+          "keyword": "충남교육청 일반직 인사",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "충남교육청 인사",
+          "searchVolume": 500,
+          "documentCount": 43881,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "충남교육청 교육공무직 채용",
+          "searchVolume": 150,
+          "documentCount": 2250,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "충남교육청 일반직 인사",
+          "searchVolume": 20,
+          "documentCount": 1719,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": {
+        "series": [
+          7,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          100,
+          45,
+          32,
+          21,
+          7,
+          11,
+          9,
+          24,
+          15,
+          7,
+          12,
+          0,
+          0,
+          11
+        ],
+        "label": "📉 단발성",
+        "recommendation": "회피! 지난 며칠 폭발 후 급락 중. 글 써도 유입 없음"
+      },
+      "kinCount": 350,
+      "kinTop": [
+        {
+          "title": "조리실무사 인사발령",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40602&docId=494843684&answerNo=2",
+          "views": 114,
+          "answers": 2
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "recommend",
+      "exclusionReason": null
+    },
+    {
+      "keyword": "충남교육청 누리집",
+      "issue": "충남교육청",
+      "topic": "충남교육청",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "niche",
+      "preemptionKind": null,
+      "serp": {
+        "verdict": "WINNABLE",
+        "reason": "상위 10개 중 제목 정면 대응 0건(부분 1건) — 정면으로 답한 글 없음",
+        "exactTitleHits": 0,
+        "partialTitleHits": 1,
+        "sampledTitles": 10,
+        "topTitles": [
+          "2027년 제1회 충청남도교육청 교육공무직원 채용시험",
+          "2027년 충남교육청 교육공무직원 채용 총정리｜지역별 303명, 응시자격·필기·면접 일정",
+          "충남교육청, 방과후 통합시스템 ‘방과후드림’ 2027년 도입",
+          "문제집 값 아끼는 초등 입학 준비! 충남교육청 무료 배포 '손에 잡히는 문해력' PDF 정보 및 활용 팁",
+          "2027 충남교육청 교육공무직 321명 채용(일정·면접·모집인원)",
+          "충남교육청 개발 초등학교 문해력향상 3종 세트",
+          "2027학년도 충남 중학교 신입생 교복 바우처카드 신청방법 총정리 (NH올원뱅크)",
+          "충남교육청 시책정리",
+          "충남 교복바우처 얼마? 천안 예비 중1 누리집 신청방법 올원뱅크 발급일자 확인",
+          "2027 충남 중학교 신입생 교복 바우처 34만원, 직접 신청해 봤어요 (신청 방법 총정리)"
+        ],
+        "measuredAt": "2026-12-29T03:13:04.743Z"
+      },
+      "documentCount": 7747,
+      "documentCountMeasured": true,
+      "searchVolume": 420,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": true,
+      "demandStatus": "stable",
+      "demandRatio": 0.5983826964145796,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 420",
+        "문서수 7,747",
+        "데이터랩 실측 수요",
+        "블로그탭 상위 10 정면글 0건 — 자리 있음"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "traffic",
+          "text": "검색광고 월 검색량 420 실측 — 트래픽 하한 통과"
+        },
+        {
+          "code": "demand",
+          "text": "데이터랩 최근 7일 수요 실측 — 7일/30일 0.6배"
+        },
+        {
+          "code": "slot",
+          "text": "블로그탭 상위 10 제목 중 정면 대응 0건 — 자리 있음 (실측)"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "충남과학고가 KAIST 부설 영재학교로 전환된다는 소식이 전해져서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "충남교육청 누리집 충남과학고 KAIST 부설 영재학교 전환 과학고 차이",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "충남교육청 누리집에서 기간제교사 공고 찾을 때 생각보다 여기서 많이 헤매더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "충남교육청 구인구직",
+          "searchVolume": 1930,
+          "frame": "generic"
+        },
+        {
+          "keyword": "충남교육청 인사발령",
+          "searchVolume": 320,
+          "frame": "generic"
+        },
+        {
+          "keyword": "충남교육청 기간제교사",
+          "searchVolume": 160,
+          "frame": "schedule"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "충남교육청 구인구직",
+          "searchVolume": 1930,
+          "documentCount": 1681,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "충남교육청 인사발령",
+          "searchVolume": 320,
+          "documentCount": 4613,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "충남교육청 기간제교사",
+          "searchVolume": 160,
+          "documentCount": 11644,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "충남교육청 교육공무직 채용",
+          "searchVolume": 150,
+          "documentCount": 2250,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "충남교육청 홈페이지",
+          "searchVolume": 60,
+          "documentCount": 46011,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "충남교육청 채용공고",
+          "searchVolume": 30,
+          "documentCount": 12372,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": {
+        "series": [
+          26,
+          69,
+          83,
+          64,
+          43,
+          0,
+          17,
+          31,
+          81,
+          100,
+          57,
+          38,
+          0,
+          17,
+          19,
+          62,
+          38,
+          29,
+          0,
+          0,
+          0,
+          0,
+          12,
+          26,
+          12,
+          0,
+          0,
+          12,
+          48
+        ]
+      },
+      "kinCount": 59,
+      "kinTop": [
+        {
+          "title": "충남교육청 학교텃밭정원사업 길라잡이는 어디에 있나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60105&docId=487578655&answerNo=1",
+          "views": 85,
+          "answers": 1
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "recommend",
+      "exclusionReason": null
+    },
     {
       "keyword": "완주군 이서면 날씨",
       "issue": "완주군",
@@ -196,54 +568,35 @@
       "recommendationStatus": "recommend",
       "exclusionReason": null,
       "carried": true
-    },
+    }
+  ],
+  "observations": [
     {
-      "keyword": "bob 니트",
-      "issue": "Bob",
-      "topic": "Bob",
+      "keyword": "함저협 월회비",
+      "issue": "함저협",
+      "topic": "함저협",
       "lane": "tech",
       "issueType": "fresh",
       "isDerived": true,
       "origin": "autocomplete",
       "originReason": null,
-      "verdict": "niche",
-      "preemptionKind": null,
-      "serp": {
-        "verdict": "WINNABLE",
-        "reason": "상위 10개 중 제목 정면 대응 0건(부분 0건) — 정면으로 답한 글 없음",
-        "exactTitleHits": 0,
-        "partialTitleHits": 0,
-        "sampledTitles": 10,
-        "topTitles": [
-          "BOB 동계 골프장갑 내돈내산 후기｜겨울 라운딩 필수템? 사이즈부터 그립감까지",
-          "울바인딩(니트바이어스) 반 접밴드 랍빠없이 이쁘게!",
-          "아기옷 : 9개월 아기 니트 • 콘크리트브레드 • 씨스프레이",
-          "겨울 패션 위시리스트 ☃️ | 겨울 데일리룩 추천, 예쁜 니트부터 코트까지",
-          "니트의 감성",
-          "2027년 단발머리 트렌드 6가지｜내년에는 어떤 단발이 세련돼 보일까?",
-          "겨울 단발 추천 3가지 포인트, 턱선 단발과 밤비 브라운으로 완성하는 윈터 코어",
-          "갤러리아 광교점 BOB(비오비) 12월 스페셜 할인행사 ｜12.11(금)~12.13(일) 3일간",
-          "2027 여자 단발머리 추천, 끝이 뻗쳐도 세련된 아웃컬 보브컷",
-          "빌리 아일리시, 확 달라진 헤어스타일… 밝은 적갈색 단발머리 공개"
-        ],
-        "measuredAt": "2026-12-26T08:59:58.857Z"
-      },
-      "documentCount": 2169,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 1,
       "documentCountMeasured": true,
-      "searchVolume": 700,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": true,
-      "demandStatus": "stable",
-      "demandRatio": 0.6817496119890138,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
       "issueStatus": "stable",
       "isHot": false,
       "frontalDocCount": 0,
       "freshFrontalCount": 0,
       "reasons": [
-        "검색량 700",
-        "문서수 2,169",
-        "데이터랩 실측 수요",
-        "블로그탭 상위 10 정면글 0건 — 자리 있음"
+        "문서수 1",
+        "선점 후보 — 경쟁 문서 1건, 수요 미검출"
       ],
       "evidence": [
         {
@@ -251,24 +604,12 @@
           "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
         },
         {
-          "code": "traffic",
-          "text": "검색광고 월 검색량 700 실측 — 트래픽 하한 통과"
-        },
-        {
-          "code": "demand",
-          "text": "데이터랩 최근 7일 수요 실측 — 7일/30일 0.7배"
-        },
-        {
-          "code": "slot",
-          "text": "블로그탭 상위 10 제목 중 정면 대응 0건 — 자리 있음 (실측)"
-        },
-        {
           "code": "empty-field",
           "text": "정면으로 다룬 글 0건 (최근 0건)"
         }
       ],
       "whySearch": {
-        "text": "쓰레스홀드(T)가 수수료 환급 폐지 직후 업비트에서 급등하며 BOB 내 tBTC 회수가 거론됐다.",
+        "text": "함저협이 AI 활용 음악의 인간 창작 부분만 인정하는 신탁등록 기준을 마련해서",
         "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
       "intentLabel": "분류 안 됨",
@@ -276,109 +617,68 @@
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
       "titles": {
         "seo": {
-          "text": "bob 니트 세탁 방법, 줄었을 때와 늘어났을 때 대처 비교",
+          "text": "함저협 월회비 가입 전 확인할 음저협 차이와 AI 음악 등록 기준",
           "frame": "ai",
           "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "bob 니트 세탁하고 줄었을 때 많이들 여기서 되돌릴 기회를 놓치더라고요",
+          "text": "함저협 월회비만 보고 가입하려다 AI 음악 등록 기준에서 많이들 멈추네요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
       },
-      "subKeywords": null,
+      "subKeywords": [
+        {
+          "keyword": "함저협 음저협 차이",
+          "searchVolume": null,
+          "frame": "compare"
+        },
+        {
+          "keyword": "함저협 가입",
+          "searchVolume": null,
+          "frame": "generic"
+        },
+        {
+          "keyword": "함저협 가입비",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
       "keywordPool": null,
-      "trend": {
-        "series": [
-          12,
-          10,
-          16,
-          0,
-          13,
-          33,
-          11,
-          8,
-          4,
-          45,
-          37,
-          9,
-          8,
-          7,
-          12,
-          0,
-          100,
-          34,
-          20,
-          13,
-          26,
-          19,
-          8,
-          16,
-          13,
-          8,
-          14,
-          17,
-          15
-        ],
-        "label": "📉 단발성",
-        "recommendation": "회피! 지난 며칠 폭발 후 급락 중. 글 써도 유입 없음",
-        "measuredAt": "2026-12-28T21:19:18.770Z"
-      },
-      "kinCount": 126,
+      "trend": null,
+      "kinCount": 0,
       "kinTop": null,
       "monetize": null,
-      "measuredAt": "2026-12-26T23:58:06.882Z",
-      "recommendationStatus": "recommend",
-      "exclusionReason": null,
-      "carried": true
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
     },
     {
-      "keyword": "bob 신발",
-      "issue": "Bob",
-      "topic": "Bob",
+      "keyword": "함저협 채용",
+      "issue": "함저협",
+      "topic": "함저협",
       "lane": "tech",
       "issueType": "fresh",
       "isDerived": true,
       "origin": "autocomplete",
       "originReason": null,
-      "verdict": "niche",
-      "preemptionKind": null,
-      "serp": {
-        "verdict": "WINNABLE",
-        "reason": "상위 10개 중 제목 정면 대응 0건(부분 0건) — 정면으로 답한 글 없음",
-        "exactTitleHits": 0,
-        "partialTitleHits": 0,
-        "sampledTitles": 10,
-        "topTitles": [
-          "BOB 아이코닉 메쉬 스니커즈",
-          "스케쳐스 밥스 비 플렉스 하이 부츠 여자 발편한 방한화 부모님 신발 추천",
-          "스케쳐스 슬립인스 여성 맥스쿠셔닝 메모리폼 인솔 키높이 발편한 운동화 내돈내산 후기 BOBS B FLEX HI",
-          "[내돈내산] 아디다스 아디제로 아디오스 프로 4｜아울렛 할인 구매 커플 10km 러닝 후기",
-          "스케쳐스 여성 겨울 부츠 추천, 슬립인스 방한화 착화감 후기",
-          "후진국의 성탄절과 선진국의 성탄절",
-          "[BOB골프] 남성 봉제선 없는 원터치 다이얼 스파이크리스 남성 골프화 - BGM6AGS5561",
-          "[강남 신논현 방탈출] 메모리컴퍼니 '필름 바이 밥(Film By Bob)' 후기｜역대급 엔딩 인생테마",
-          "화장실 방수커튼 만들기 with테프론 노루발",
-          "[내돈내산] 코스트코 스케쳐스 슬립온 46,990원 득템! 사이즈 팁 + 솔직 후기"
-        ],
-        "measuredAt": "2026-12-26T09:00:06.486Z"
-      },
-      "documentCount": 6996,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 8,
       "documentCountMeasured": true,
-      "searchVolume": 450,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": true,
-      "demandStatus": "stable",
-      "demandRatio": 0.6532662024039507,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
       "issueStatus": "stable",
       "isHot": false,
       "frontalDocCount": 0,
       "freshFrontalCount": 0,
       "reasons": [
-        "검색량 450",
-        "문서수 6,996",
-        "데이터랩 실측 수요",
-        "블로그탭 상위 10 정면글 0건 — 자리 있음"
+        "문서수 8",
+        "선점 후보 — 경쟁 문서 8건, 수요 미검출"
       ],
       "evidence": [
         {
@@ -386,24 +686,12 @@
           "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
         },
         {
-          "code": "traffic",
-          "text": "검색광고 월 검색량 450 실측 — 트래픽 하한 통과"
-        },
-        {
-          "code": "demand",
-          "text": "데이터랩 최근 7일 수요 실측 — 7일/30일 0.7배"
-        },
-        {
-          "code": "slot",
-          "text": "블로그탭 상위 10 제목 중 정면 대응 0건 — 자리 있음 (실측)"
-        },
-        {
           "code": "empty-field",
           "text": "정면으로 다룬 글 0건 (최근 0건)"
         }
       ],
       "whySearch": {
-        "text": "쓰레스홀드(T)가 수수료 환급 폐지 직후 업비트에서 급등하며 BOB 내 tBTC 회수가 거론됐다.",
+        "text": "함저협이 AI 활용 음악의 인간 창작 부분만 인정하는 신탁등록 기준을 마련해서",
         "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
       "intentLabel": "분류 안 됨",
@@ -411,137 +699,449 @@
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
       "titles": {
         "seo": {
-          "text": "bob 신발 스케쳐스 밥스 신발 사이즈·종류 비교",
+          "text": "함저협 채용 지원 전 볼 음저협 차이와 AI 음악 등록 기준",
           "frame": "ai",
           "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "bob 신발 찾다가 스케쳐스 밥스 신발까지 왔다면 여기서 많이들 헷갈려요",
+          "text": "함저협 채용 찾다가 음저협 채용이랑 같은 곳인 줄 알면 지원서부터 꼬여요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "함저협 음저협 차이",
+          "searchVolume": null,
+          "frame": "compare"
+        },
+        {
+          "keyword": "함저협 가입",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "진양혜 시부상",
+      "issue": "손범수",
+      "topic": "손범수",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 8,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "문서수 8",
+        "선점 후보 — 경쟁 문서 8건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "손범수 아나운서의 부친인 손호인 예비역 공군 준장이 별세해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "진양혜 시부상 손범수 부친 손호인 예비역 준장 별세, 독립운동가 집안",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "진양혜 시부상 소식 듣고 아나운서 부부 집안 이야기를 다시 찾아보게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "진양혜 아나운서",
+          "searchVolume": 350,
+          "frame": "generic"
+        },
+        {
+          "keyword": "진양혜 나이",
+          "searchVolume": 10,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "진양혜 아나운서",
+          "searchVolume": 350,
+          "documentCount": 1515,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "진양혜 나이",
+          "searchVolume": 10,
+          "documentCount": 462,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "힌튼 2027년 AI",
+      "issue": "힌튼",
+      "topic": "힌튼",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 17,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 2,
+      "reasons": [
+        "문서수 17",
+        "선점 후보 — 경쟁 문서 17건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 2건)"
+        }
+      ],
+      "whySearch": {
+        "text": "AI 대부 제프리 힌튼이 2027년 체르노빌급 AI 재앙 가능성을 경고해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "힌튼 2027년 AI 재앙 경고, 체르노빌급이라 말한 이유와 통제 문제",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "힌튼 2027년 AI 경고에서 체르노빌보다 먼저 봐야 할 말이 있더라고요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
       },
       "subKeywords": null,
       "keywordPool": null,
-      "trend": {
-        "series": [
-          9,
-          30,
-          32,
-          32,
-          47,
-          23,
-          37,
-          100,
-          9,
-          30,
-          9,
-          49,
-          14,
-          21,
-          21,
-          0,
-          0,
-          12,
-          25,
-          12,
-          9,
-          18,
-          23,
-          25,
-          11,
-          18,
-          9,
-          12,
-          9
-        ],
-        "measuredAt": "2026-12-28T21:19:18.770Z"
-      },
-      "kinCount": 452,
-      "kinTop": [
-        {
-          "title": "방콕에서 신기 좋은 신발, 현지 분위기에 맞을까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=9020103&docId=495334897&answerNo=4",
-          "views": 90,
-          "answers": 4
-        },
-        {
-          "title": "방콕 여행 시 꼭 챙겨야 할 신발은 뭘까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=9020103&docId=495334908&answerNo=3",
-          "views": 68,
-          "answers": 3
-        }
-      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
       "monetize": null,
-      "measuredAt": "2026-12-26T23:58:06.882Z",
-      "recommendationStatus": "recommend",
-      "exclusionReason": null,
-      "carried": true
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
     },
     {
-      "keyword": "관세청 수출입무역통계",
-      "issue": "관세청",
-      "topic": "관세청",
+      "keyword": "손범수 부친 빈소",
+      "issue": "손범수",
+      "topic": "손범수",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 22,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 22",
+        "선점 후보 — 경쟁 문서 22건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "손범수 아나운서의 부친인 손호인 예비역 공군 준장이 별세해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "손범수 부친 빈소 손호인 예비역 공군 준장 별세, 독립운동가 집안 이력",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "손범수 부친 빈소 소식 보다가 손범수 나이랑 집안 얘기까지 찾아보게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "손범수 나이",
+          "searchVolume": 170,
+          "frame": "generic"
+        },
+        {
+          "keyword": "손범수 진양혜",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "손범수 나이",
+          "searchVolume": 170,
+          "documentCount": 3198,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "손범수 진양혜",
+          "searchVolume": 20,
+          "documentCount": 1571,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "함저협 가입비",
+      "issue": "함저협",
+      "topic": "함저협",
       "lane": "tech",
       "issueType": "fresh",
       "isDerived": true,
       "origin": "autocomplete",
       "originReason": null,
-      "verdict": "niche",
-      "preemptionKind": null,
-      "serp": {
-        "verdict": "WINNABLE",
-        "reason": "상위 10개 중 제목 정면 대응 0건(부분 2건) — 정면으로 답한 글 없음",
-        "exactTitleHits": 0,
-        "partialTitleHits": 2,
-        "sampledTitles": 10,
-        "topTitles": [
-          "\"2026년 9월 기준\" 반도체 수출입 금액 직접 찾는 방법 총정리",
-          "HS코드 조회방법·관세청 검색 링크 총정리｜품목번호 잘못 입력하면 관세가 달라진다고?",
-          "관세청 12월 초순 수출 \"반도체가 거의 절반\" 48.1%, 투자자가 볼 숫자",
-          "[경제지표 읽는 법 17] 한국 수출입지표 읽는 법｜수출이 늘면 원화와 주식도 강해질까요?",
-          "2026년 수출실적 결산",
-          "[안트로젠] 20. 관세청 통계로 확인한 알로스템시트 2차 수출",
-          "고추참치도 해외로｜참치 조제품 수출 3,167만 달러, 미국에서 얼마나 늘었나",
-          "수출 1조 달러 달성 시기｜한국 수출 세계 4위 정리",
-          "[2026년 12월 넷째 주 증시 일정] 한국 반도체 수출과 미국 PCE, 코스피 전망은?",
-          "경상수지 뜻 쉽게 정리, 무역수지 차이와 흑자·적자 의미까지 시사상식 필수 어휘"
-        ],
-        "measuredAt": "2026-12-26T00:28:30.203Z"
-      },
-      "documentCount": 13807,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 30,
       "documentCountMeasured": true,
-      "searchVolume": 600,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": true,
-      "demandStatus": "stable",
-      "demandRatio": 0.8967032061538042,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 30",
+        "선점 후보 — 경쟁 문서 30건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "함저협이 AI 활용 음악의 인간 창작 부분만 인정하는 신탁등록 기준을 마련해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "거래",
+      "adsenseFit": false,
+      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+      "titles": {
+        "seo": {
+          "text": "함저협 가입비와 음저협 차이, AI 활용 음악 신탁 등록 기준",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "함저협 가입비만 보고 고르려다 음저협 차이에서 생각보다 오래 멈칫하게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "함저협 음저협 차이",
+          "searchVolume": null,
+          "frame": "compare"
+        },
+        {
+          "keyword": "함저협 가입",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 3,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "힌튼 체르노빌 AI",
+      "issue": "힌튼",
+      "topic": "힌튼",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 26,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "문서수 26",
+        "선점 후보 — 경쟁 문서 26건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        }
+      ],
+      "whySearch": {
+        "text": "AI 대부 제프리 힌튼이 2027년 체르노빌급 AI 재앙 가능성을 경고해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "힌튼 체르노빌 AI 경고, 2027년 재앙 가능성 발언 내용과 이유",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "힌튼 체르노빌 AI 경고에서 2027년만 보고 넘기면 많이들 착각하는 부분이 있어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "함저협 음저협 차이",
+      "issue": "함저협",
+      "topic": "함저협",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 48,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
       "issueStatus": "stable",
       "isHot": false,
       "frontalDocCount": 1,
       "freshFrontalCount": 0,
       "reasons": [
-        "검색량 600",
-        "문서수 13,807",
-        "데이터랩 실측 수요",
-        "블로그탭 상위 10 정면글 0건 — 자리 있음"
+        "문서수 48",
+        "선점 후보 — 경쟁 문서 48건, 수요 미검출"
       ],
       "evidence": [
         {
           "code": "autocomplete",
           "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "traffic",
-          "text": "검색광고 월 검색량 600 실측 — 트래픽 하한 통과"
-        },
-        {
-          "code": "demand",
-          "text": "데이터랩 최근 7일 수요 실측 — 7일/30일 0.9배"
-        },
-        {
-          "code": "slot",
-          "text": "블로그탭 상위 10 제목 중 정면 대응 0건 — 자리 있음 (실측)"
         },
         {
           "code": "empty-field",
@@ -549,7 +1149,99 @@
         }
       ],
       "whySearch": {
-        "text": "관세청 여행자 세관신고 웹이 AI 해킹을 당해 86만 명의 개인정보가 유출된 것으로 추정된다.",
+        "text": "함저협이 AI 활용 음악의 인간 창작 부분만 인정하는 신탁등록 기준을 마련해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "구매 검토",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "함저협 음저협 차이 비교, AI 활용 음악 신탁등록 새 기준까지",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "함저협 음저협 차이 모르고 AI 활용한 곡 등록하려다 여기서 많이들 막히네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "함저협 가입",
+          "searchVolume": null,
+          "frame": "generic"
+        },
+        {
+          "keyword": "함저협 저작권 등록",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 4,
+      "kinTop": [
+        {
+          "title": "작곡가가 가입해야할 기관이뭐가있나요?(ex함저협)",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=3021402&docId=461836489&answerNo=1",
+          "views": 88,
+          "answers": 1
+        },
+        {
+          "title": "저작권협회 차이점",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30205&docId=429765438&answerNo=1",
+          "views": 51,
+          "answers": 1
+        },
+        {
+          "title": "&quot;한국음악저작권협회&quot;와 &quot;함께하는음악저작인협회&quot;의 차이....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30212&docId=254030039&answerNo=0",
+          "views": 28,
+          "answers": null
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "함저협 AI 음악",
+      "issue": "함저협",
+      "topic": "함저협",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 52,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 52",
+        "선점 후보 — 경쟁 문서 52건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "함저협이 AI 활용 음악의 인간 창작 부분만 인정하는 신탁등록 기준을 마련해서",
         "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
       "intentLabel": "분류 안 됨",
@@ -557,112 +1249,1226 @@
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
       "titles": {
         "seo": {
-          "text": "관세청 수출입무역통계 품목별·국가별 조회, 86만 명 유출 건과 차이",
+          "text": "함저협 AI 음악 저작권 등록 기준, 인간 창작분만 인정되는 신탁 범위",
           "frame": "ai",
           "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "관세청 수출입무역통계도 86만 명 개인정보 유출된 그 사이트인지 헷갈리기 쉬워요",
+          "text": "함저협 AI 음악 등록 전에 음저협 차이부터 봤더니 생각보다 다른 데서 갈리네요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
       },
       "subKeywords": [
         {
-          "keyword": "관세청 개인정보 유출",
-          "searchVolume": 2510,
+          "keyword": "함저협 음저협 차이",
+          "searchVolume": null,
+          "frame": "compare"
+        }
+      ],
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": [
+        {
+          "title": "음악저작권협회,실연자협회가 수수료를 징수하는 근거법령....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=3021402&docId=453183439&answerNo=1",
+          "views": 170,
+          "answers": 1
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "함저협 등록 기준",
+      "issue": "함저협",
+      "topic": "함저협",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 52,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 52",
+        "선점 후보 — 경쟁 문서 52건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "함저협이 AI 활용 음악의 인간 창작 부분만 인정하는 신탁등록 기준을 마련해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": {
+        "seo": {
+          "text": "함저협 등록 기준 AI 활용 음악은 인간 창작 부분만 인정",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "함저협 등록 기준 보다 보니 음저협 차이가 의외로 AI 음악에서 갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "함저협 음저협 차이",
+          "searchVolume": null,
+          "frame": "compare"
+        },
+        {
+          "keyword": "함저협 가입",
+          "searchVolume": null,
           "frame": "generic"
         },
         {
-          "keyword": "관세청 해킹",
-          "searchVolume": 2350,
+          "keyword": "함저협 저작권 등록",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 3,
+      "kinTop": null,
+      "monetize": {
+        "verdict": "mixed",
+        "points": [
+          {
+            "text": "1) 검색자가 손에 넣으려는 것: 절차와 자격 판정이다. '함저협 등록 기준'은 '내가 지금 가입·등록이 되는 상태인가'를 묻는 검색이고, 함께 검색되는 '함저협 가입', '함저협 저작권 등록'은 그다음 행동인 신청으로 이어진다. 최종 목적지는 함저협 공식 사이트의 안내와 신청 페이지이므로, 공식 안내를 옮겨 적기만 한 글은 거쳐 가는 페이지에 그친다."
+          },
+          {
+            "text": "2) 광고 클릭 상태: 약하다. '함저협 가입비'에 돈 이야기가 있지만, 이는 상품을 비교해 사려는 돈이 아니라 정해진 단체에 내는 비용을 확인하려는 것이다. 가입할 곳이 이미 함저협으로 정해져 있어 광고주가 끼어들 틈이 좁다."
+          },
+          {
+            "text": "2-1) 뜰 법한 광고: 음원 유통 대행, 작곡·미디 레슨, 음악 장비·소프트웨어, 저작권 등록 대행이나 법률 상담 쪽으로 추정된다. 검색자가 자작곡을 가진 창작자일 가능성이 높아 음원 유통·음악 제작 광고와는 접점이 있다. 다만 제시된 검색어 중 이런 상품을 직접 찾는 것은 없으므로, 클릭은 검색 의도와 맞아서가 아니라 관심사가 겹쳐서 나오는 정도로 봐야 한다."
+          },
+          {
+            "text": "3) 체류 시간: 검색어마다 갈린다. '함저협 가입비'는 금액 한 줄을 보면 끝나는 검색이다. '함저협 등록 기준'도 조건 목록만 주면 금방 나간다. 반면 '함저협 음저협 차이'는 관리 방식, 비용, 정산, 이동 가능 여부를 자기 상황에 대입해야 풀리므로 읽는 검색이다. 이 묶음에서 체류를 만들 수 있는 핵심 검색어다."
+          }
+        ],
+        "angle": "'함저협 등록 기준, 내 곡으로 가입될까? 음저협과 비교해 고르는 법'. 첫머리에 가입 자격과 가입비를 공식 사이트에서 확인한 날짜와 함께 짧게 답한다. 이어서 '협회 가입, 작품 신고, 저작권 등록은 서로 다르다'를 정리하고, 본문 중심에는 함저협·음저협 비교표와 상황별 선택 기준(첫 음원 발매 전, 이미 유통 중, 이미 음저협 회원)을 둔다. 끝에는 준"
+      },
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "하이퍼엑셀 태국 실증",
+      "issue": "하이퍼엑셀",
+      "topic": "하이퍼엑셀",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 52,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 52",
+        "선점 후보 — 경쟁 문서 52건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "하이퍼엑셀이 삼성 4나노 AI 반도체 양산과 태국 첫 해외 실증에 나서서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "하이퍼엑셀 태국 실증, 삼성 4나노 LPU 양산과 물류센터 첫 해외 적용",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "하이퍼엑셀 태국 실증 상장 얘기보다 왜 물류센터인지가 의외로 더 궁금하더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "하이퍼엑셀 주가",
+          "searchVolume": 80,
           "frame": "generic"
         },
         {
-          "keyword": "관세청 수출입통계",
-          "searchVolume": 720,
+          "keyword": "하이퍼엑셀 채용",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "하이퍼엑셀 상장",
+          "searchVolume": 30,
           "frame": "generic"
         }
       ],
       "keywordPool": [
         {
-          "keyword": "관세청 개인정보 유출",
-          "searchVolume": 2510,
-          "documentCount": 23055,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "관세청 해킹",
-          "searchVolume": 2350,
-          "documentCount": 12047,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "관세청 수출입통계",
-          "searchVolume": 720,
-          "documentCount": 17165,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "관세청 무역통계",
+          "keyword": "하이퍼엑셀 주가",
           "searchVolume": 80,
-          "documentCount": 44170,
+          "documentCount": 2493,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 채용",
+          "searchVolume": 80,
+          "documentCount": 687,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 상장",
+          "searchVolume": 30,
+          "documentCount": 2000,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 투자",
+          "searchVolume": 10,
+          "documentCount": 4394,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 기업가치",
+          "searchVolume": 10,
+          "documentCount": 2548,
           "source": "ai-verified"
         }
       ],
-      "trend": {
-        "series": [
-          13,
-          46,
-          100,
-          56,
-          35,
-          37,
-          9,
-          33,
-          35,
-          35,
-          35,
-          37,
-          61,
-          0,
-          13,
-          48,
-          85,
-          46,
-          54,
-          26,
-          0,
-          9,
-          78,
-          46,
-          22,
-          17,
-          0,
-          0,
-          0
-        ],
-        "label": "📉 단발성",
-        "recommendation": "회피! 지난 며칠 폭발 후 급락 중. 글 써도 유입 없음",
-        "measuredAt": "2026-12-28T21:19:18.770Z"
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "함저협 가입",
+      "issue": "함저협",
+      "topic": "함저협",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 67,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 67",
+        "선점 후보 — 경쟁 문서 67건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "함저협이 AI 활용 음악의 인간 창작 부분만 인정하는 신탁등록 기준을 마련해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
-      "kinCount": 747,
+      "intentLabel": "거래",
+      "adsenseFit": false,
+      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+      "titles": {
+        "seo": {
+          "text": "함저협 가입 전 확인할 AI 활용 음악 신탁 등록 기준과 인정 범위",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "함저협 가입 전에 함저협 음저협 차이부터 봤는데 생각보다 헷갈리는 데가 있네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "함저협 음저협 차이",
+          "searchVolume": null,
+          "frame": "compare"
+        },
+        {
+          "keyword": "함저협 가입비",
+          "searchVolume": null,
+          "frame": "generic"
+        },
+        {
+          "keyword": "함저협 저작권 등록",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 18,
       "kinTop": [
         {
-          "title": "관세청 통계 여수항 수출입 물동량 질문",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40501&docId=495263817&answerNo=2",
-          "views": 117,
-          "answers": 2
+          "title": "작곡가가 가입해야할 기관이뭐가있나요?(ex함저협)",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=3021402&docId=461836489&answerNo=1",
+          "views": 88,
+          "answers": 1
+        },
+        {
+          "title": "음저협 함저협 음실연 음산협 구분",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30212&docId=390525852&answerNo=0",
+          "views": 22,
+          "answers": null
+        },
+        {
+          "title": "함저협 음저협 가입을 해야 할까요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30205&docId=437821828&answerNo=0",
+          "views": 16,
+          "answers": null
         }
       ],
       "monetize": null,
-      "measuredAt": "2026-12-26T23:58:06.882Z",
-      "recommendationStatus": "recommend",
-      "exclusionReason": null,
-      "carried": true
-    }
-  ],
-  "observations": [
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "손범수 할아버지 독립운동가",
+      "issue": "손범수",
+      "topic": "손범수",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 55,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 55",
+        "선점 후보 — 경쟁 문서 55건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "손범수 아나운서의 부친인 손호인 예비역 공군 준장이 별세해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "손범수 할아버지 독립운동가 집안, 부친 손호인 공군 준장까지 3대 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "손범수 할아버지 독립운동가 이야기는 아나운서 경력만 봐선 의외로 안 보이더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "손범수 아나운서",
+          "searchVolume": 1110,
+          "frame": "generic"
+        },
+        {
+          "keyword": "손범수 나이",
+          "searchVolume": 170,
+          "frame": "generic"
+        },
+        {
+          "keyword": "손범수 진양혜",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "손범수 아나운서",
+          "searchVolume": 1110,
+          "documentCount": 3737,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "손범수 나이",
+          "searchVolume": 170,
+          "documentCount": 3198,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "손범수 진양혜",
+          "searchVolume": 20,
+          "documentCount": 1571,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "손범수 아나운서 나이",
+          "searchVolume": 10,
+          "documentCount": 799,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "함저협 징수규정",
+      "issue": "함저협",
+      "topic": "함저협",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 81,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 81",
+        "선점 후보 — 경쟁 문서 81건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "함저협이 AI 활용 음악의 인간 창작 부분만 인정하는 신탁등록 기준을 마련해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "함저협 징수규정과 AI 음악 신탁등록 기준, 인간 창작분만 인정",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "함저협 징수규정 읽다 보니 음저협 차이부터 다시 찾아보게 되더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "함저협 음저협 차이",
+          "searchVolume": null,
+          "frame": "compare"
+        },
+        {
+          "keyword": "함저협 가입",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "하이퍼엑셀 블라인드",
+      "issue": "하이퍼엑셀",
+      "topic": "하이퍼엑셀",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 103,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 103",
+        "선점 후보 — 경쟁 문서 103건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "하이퍼엑셀이 삼성 4나노 AI 반도체 양산과 태국 첫 해외 실증에 나서서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "하이퍼엑셀 블라인드 보기 전 체크할 삼성 4나노 LPU 양산·태국 실증",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "하이퍼엑셀 블라인드 평만 보고 채용 지원하면 4나노 양산 소식은 놓치기 쉬워요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "하이퍼엑셀 채용",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "하이퍼엑셀 주가",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "하이퍼엑셀 연봉",
+          "searchVolume": 50,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "하이퍼엑셀 채용",
+          "searchVolume": 80,
+          "documentCount": 687,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 주가",
+          "searchVolume": 80,
+          "documentCount": 2493,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 연봉",
+          "searchVolume": 50,
+          "documentCount": 325,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 상장",
+          "searchVolume": 30,
+          "documentCount": 2000,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 3,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "하이퍼엑셀 베르다",
+      "issue": "하이퍼엑셀",
+      "topic": "하이퍼엑셀",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 144,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 144",
+        "선점 후보 — 경쟁 문서 144건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "하이퍼엑셀이 삼성 4나노 AI 반도체 양산과 태국 첫 해외 실증에 나서서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "하이퍼엑셀 베르다 삼성 4나노 LPU 양산과 태국 첫 해외 실증",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "하이퍼엑셀 베르다 보고 주가부터 검색했다면 상장 여부에서 생각보다 헷갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "하이퍼엑셀 주가",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "하이퍼엑셀 채용",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "하이퍼엑셀 상장",
+          "searchVolume": 30,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "하이퍼엑셀 주가",
+          "searchVolume": 80,
+          "documentCount": 2493,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 채용",
+          "searchVolume": 80,
+          "documentCount": 687,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 상장",
+          "searchVolume": 30,
+          "documentCount": 2000,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "함저협 음저협",
+      "issue": "함저협",
+      "topic": "함저협",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 168,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 168",
+        "선점 후보 — 경쟁 문서 168건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "함저협이 AI 활용 음악의 인간 창작 부분만 인정하는 신탁등록 기준을 마련해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "함저협 음저협 차이와 AI 활용 음악 신탁등록 새 기준",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "함저협 음저협 가입 고민 중이라면 AI로 만든 곡 등록은 여기서 갈리네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "함저협 음저협 차이",
+          "searchVolume": null,
+          "frame": "compare"
+        },
+        {
+          "keyword": "함저협 가입",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 37,
+      "kinTop": [
+        {
+          "title": "작곡가가 가입해야할 기관이뭐가있나요?(ex함저협)",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=3021402&docId=461836489&answerNo=1",
+          "views": 89,
+          "answers": 1
+        },
+        {
+          "title": "함저협 음저협 곡 등록비 질문",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60205&docId=461837463&answerNo=1",
+          "views": 49,
+          "answers": 1
+        },
+        {
+          "title": "저작권 등록 함저협 vs 음저협",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=3021104&docId=421821146&answerNo=0",
+          "views": 20,
+          "answers": null
+        },
+        {
+          "title": "함저협 음저협 가입을 해야 할까요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30205&docId=437821828&answerNo=0",
+          "views": 16,
+          "answers": null
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "하이퍼엑셀 김주영",
+      "issue": "하이퍼엑셀",
+      "topic": "하이퍼엑셀",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 172,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 172",
+        "선점 후보 — 경쟁 문서 172건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "하이퍼엑셀이 삼성 4나노 AI 반도체 양산과 태국 첫 해외 실증에 나서서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "하이퍼엑셀 김주영 삼성 4나노 LPU 양산과 태국 첫 해외 실증",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "하이퍼엑셀 김주영 LPU 양산 소식에 주가 찾아보면 의외로 여기서 막히더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "하이퍼엑셀 주가",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "하이퍼엑셀 채용",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "하이퍼엑셀 연봉",
+          "searchVolume": 50,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "하이퍼엑셀 주가",
+          "searchVolume": 80,
+          "documentCount": 2493,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 채용",
+          "searchVolume": 80,
+          "documentCount": 687,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 연봉",
+          "searchVolume": 50,
+          "documentCount": 325,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 상장",
+          "searchVolume": 30,
+          "documentCount": 2000,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 투자",
+          "searchVolume": 10,
+          "documentCount": 4394,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "하이퍼엑셀 멕시코",
+      "issue": "하이퍼엑셀",
+      "topic": "하이퍼엑셀",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 179,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 179",
+        "선점 후보 — 경쟁 문서 179건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "하이퍼엑셀이 삼성 4나노 AI 반도체 양산과 태국 첫 해외 실증에 나서서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "하이퍼엑셀 멕시코 시장 공략, 4나노 LPU 양산과 태국 실증",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "하이퍼엑셀 멕시코 소식 보고 주가부터 검색했다면 상장 여부를 먼저 보셔야 해요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "하이퍼엑셀 주가",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "하이퍼엑셀 채용",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "하이퍼엑셀 상장",
+          "searchVolume": 30,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "하이퍼엑셀 주가",
+          "searchVolume": 80,
+          "documentCount": 2493,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 채용",
+          "searchVolume": 80,
+          "documentCount": 687,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "하이퍼엑셀 상장",
+          "searchVolume": 30,
+          "documentCount": 2000,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "힌튼 형제",
+      "issue": "힌튼",
+      "topic": "힌튼",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 230,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 230",
+        "선점 후보 — 경쟁 문서 230건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "AI 대부 제프리 힌튼이 2027년 체르노빌급 AI 재앙 가능성을 경고해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "힌튼 형제 제프리 힌튼 AI 경고, 2027년 체르노빌급 재앙 발언",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "힌튼 형제 검색하면 뜨는 제프리 힌튼 AI 경고 왜 하필 2027년인지 봤어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "손범수 부인 나이",
+      "issue": "손범수",
+      "topic": "손범수",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 288,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 288",
+        "선점 후보 — 경쟁 문서 288건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "손범수 아나운서의 부친인 손호인 예비역 공군 준장이 별세해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "손범수 부인 나이 진양혜 프로필과 부친상으로 알려진 집안 이력",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "손범수 부인 나이 찾다 보면 진양혜 시아버지 이력에서 의외로 멈추게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "손범수 프로필",
+          "searchVolume": 240,
+          "frame": "generic"
+        },
+        {
+          "keyword": "손범수 나이",
+          "searchVolume": 170,
+          "frame": "generic"
+        },
+        {
+          "keyword": "손범수 진양혜",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "손범수 프로필",
+          "searchVolume": 240,
+          "documentCount": 868,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "손범수 나이",
+          "searchVolume": 170,
+          "documentCount": 3198,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "손범수 진양혜",
+          "searchVolume": 20,
+          "documentCount": 1571,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 13,
+      "kinTop": [
+        {
+          "title": "AIA 손범수씨가 광고하는 보험상품요",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=401030201&docId=197223976&answerNo=7",
+          "views": 1220,
+          "answers": 7
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-29T03:12:29.442Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "손범수 부친상 현충원",
       "issue": "손범수 부친상 현충원",
@@ -762,7 +2568,8 @@
       "monetize": null,
       "measuredAt": "2026-12-28T21:18:30.358Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "유로파 난로 수리",
@@ -2229,436 +4036,117 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "증여 돈키",
-      "issue": "증여",
-      "topic": "증여",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 60,
-      "documentCountMeasured": true,
-      "searchVolume": 10,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 10",
-        "문서수 60",
-        "선점 후보 — 경쟁 문서 60건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "연말 절세 점검 시기에 이혼 직전 9억 아파트를 시누이에 증여한 사연이 화제가 됐다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "증여 돈키 자녀 증여와 매도 비교, 양도세 지금 2억 2년 뒤 7억",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "증여 돈키 찾을 때 아파트 증여 취득세만 보면 양도세 2억 7억 차이를 놓쳐요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 7,
-      "kinTop": [
-        {
-          "title": "림버스컴퍼니 돈키정가",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=2010102&docId=492174592&answerNo=1",
-          "views": 111,
-          "answers": 1
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-26T23:58:06.882Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "앤트그룹(Ant Group) CFO",
-      "issue": "앤트그룹",
-      "topic": "앤트그룹",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 39,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 39",
-        "선점 후보 — 경쟁 문서 39건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "앤트그룹이 사진·영상도 읽는 AI '링 3.3 플래시'를 무료로 내놓고 로봇 투자를 확대했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "앤트그룹(Ant Group) CFO 알리페이 링 3.3과 홍콩 AI 투자",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "앤트그룹(Ant Group) CFO 찾다 보면 알리페이와 관계가 의외로 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-26T23:58:06.882Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "bob 니트세탁방법",
-      "issue": "Bob",
-      "topic": "Bob",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 71,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 71",
-        "선점 후보 — 경쟁 문서 71건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "쓰레스홀드(T)가 수수료 환급 폐지 직후 업비트에서 급등하며 BOB 내 tBTC 회수가 거론됐다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "거래",
-      "adsenseFit": false,
-      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
-      "titles": {
-        "seo": {
-          "text": "bob 니트세탁방법 손세탁과 세탁기 울코스 차이 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "bob 니트세탁방법 모르고 그냥 돌리면 줄어든 니트 복구부터 찾게 돼요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-26T23:58:06.882Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "앤트그룹 JB금융",
-      "issue": "앤트그룹",
-      "topic": "앤트그룹",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 108,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 108",
-        "선점 후보 — 경쟁 문서 108건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "앤트그룹이 사진·영상도 읽는 AI '링 3.3 플래시'를 무료로 내놓고 로봇 투자를 확대했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "앤트그룹 JB금융 동맹 확대, 리플·핀다까지 글로벌 핀테크 협력 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "앤트그룹 JB금융 손잡은 배경, JB금융지주 주가만 봐선 많이들 놓치더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-26T23:58:06.882Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "토스페이먼츠 앤트그룹",
-      "issue": "앤트그룹",
-      "topic": "앤트그룹",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 176,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 176",
-        "선점 후보 — 경쟁 문서 176건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "앤트그룹이 사진·영상도 읽는 AI '링 3.3 플래시'를 무료로 내놓고 로봇 투자를 확대했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "토스페이먼츠 앤트그룹 어떤 회사? 알리페이·JB금융 동맹까지",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "토스페이먼츠 앤트그룹 관계 궁금해서 채용 공고까지 열어보는 분들 있더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "토스페이먼츠 고객센터",
-          "searchVolume": 1010,
-          "frame": "generic"
-        },
-        {
-          "keyword": "토스페이먼츠 상점관리자",
-          "searchVolume": 580,
-          "frame": "generic"
-        },
-        {
-          "keyword": "토스페이먼츠 채용",
-          "searchVolume": 320,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "토스페이먼츠 고객센터",
-          "searchVolume": 1010,
-          "documentCount": 2073,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "토스페이먼츠 상점관리자",
-          "searchVolume": 580,
-          "documentCount": 361,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "토스페이먼츠 채용",
-          "searchVolume": 320,
-          "documentCount": 829,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "토스페이먼츠 수수료",
-          "searchVolume": 80,
-          "documentCount": 3987,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "토스페이먼츠 결제취소",
-          "searchVolume": 20,
-          "documentCount": 1466,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "토스페이먼츠 가입비",
-          "searchVolume": 10,
-          "documentCount": 1854,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 4,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-26T23:58:06.882Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "트럼프 쿠바 공습",
+      "issue": "美 쿠바 공습",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "트럼프가 65년 만에 쿠바를 전격 공습하고 보복 시 강력대응을 경고했기 때문",
+      "why": "미국의 쿠바 공습에 중·러가 요청한 유엔 안보리 긴급회의가 29일 열려서",
       "headlines": [
         {
-          "title": "\"잔혹한 독재 정권\"…트럼프, 쿠바까지 전격 공습",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-28T10:57:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001413701?sid=104"
+          "title": "美 쿠바 공습에 29일 안보리 긴급회의…中·러 요청",
+          "press": "news.tvchosun.com",
+          "publishedAt": "2026-12-29T00:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/448/0000660289?sid=104"
         },
         {
-          "title": "트럼프 \"쿠바 보복시 강력대응…이번 공습은 1단계\" 협상 압박(종합)",
+          "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-28T17:28:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016524425?sid=104"
+          "publishedAt": "2026-12-28T22:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524546?sid=104"
         },
         {
-          "title": "65년 만에 쿠바 전격 공습‥트럼프 기자회견",
-          "press": "imnews.imbc.com",
-          "publishedAt": "2026-12-28T15:24:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/214/0001544944?sid=104"
+          "title": "美 쿠바 공습에 29일 안보리 긴급회의…트럼프 \"너나 잘해라\" 막말",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-28T21:41:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004224691?sid=104"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "발언하는 이재명 대통령",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "이 대통령이 \"방해와 장애물이 너무 많다\"고 발언하자 한동훈이 반박해서",
+      "headlines": [
+        {
+          "title": "李대통령 \"임기유한·책임무한…조직 이기주의에 흔들려선 안돼\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-29T01:41:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016525055?sid=100"
+        },
+        {
+          "title": "\"장애물 많다\" 李 대통령 발언에…한동훈 \"장애물은 오직 민심\"",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-29T02:27:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005370862?sid=100"
+        },
+        {
+          "title": "李 \"방해와 장애물 많아…친구들 도움 필요한 때\"",
+          "press": "news.tf.co.kr",
+          "publishedAt": "2026-12-29T00:50:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/629/0000565946?sid=100"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "여객기 참사 2주기",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "12·29 여객기 참사 2주기 기억식이 엄수되고 이 대통령이 깊이 사죄해서",
+      "headlines": [
+        {
+          "title": "12.29 여객기 참사 2주기... 이 대통령 \"잊지 않겠습니다\"",
+          "press": "ohmynews.com",
+          "publishedAt": "2026-12-29T01:12:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/047/0002540990?sid=100"
+        },
+        {
+          "title": "제주항공 여객기 참사 2주기...무안국제공항 기억식",
+          "press": "ytn.co.kr",
+          "publishedAt": "2026-12-29T00:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/052/0002453278?sid=102"
+        },
+        {
+          "title": "이 대통령, 여객기 참사 2주기 “정부 절박한 호소에 답 못해…깊이 사...",
+          "press": "news.jtbc.co.kr",
+          "publishedAt": "2026-12-29T01:44:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/437/0000527817?sid=100"
         }
       ],
       "concentrated": [
         {
-          "keyword": "트럼프",
+          "keyword": "여객기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "여객기참사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "12.29 여객기 참사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "1229 여객기 참사",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -2667,92 +4155,30 @@
       "rowCount": 0
     },
     {
-      "issue": "김민석 징계 기각",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "민주당 윤리심판원이 '신천지 의혹 제기' 김민석 징계청원을 기각했기 때문",
-      "headlines": [
-        {
-          "title": "與윤리심판원, '신천지 의혹 제기' 김민석 징계청원 기각",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-28T12:43:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016524353?sid=100"
-        },
-        {
-          "title": "김민석 '신천지 발언' 징계 기각",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-28T14:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005783873?sid=100"
-        },
-        {
-          "title": "민주당 윤리심판원, 김민석 징계청원 기각",
-          "press": "hani.co.kr",
-          "publishedAt": "2026-12-28T12:50:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/028/0002838934?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "손범수 부친상 현충원",
+      "issue": "윤여정 송강호 한솥밥",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "손범수 아나운서의 부친인 예비역 공군 준장이 향년 95세로 별세했기 때문",
+      "why": "윤여정이 송강호·지드래곤이 있는 갤럭시코퍼레이션과 전속계약을 맺어서",
       "headlines": [
         {
-          "title": "손범수, 오늘 부친상 비보…진양혜 시부상",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-28T12:09:00.000Z",
-          "link": "https://m.entertain.naver.com/article/009/0005783860"
-        },
-        {
-          "title": "[부고] 손범수(아나운서)씨 부친상",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-28T11:45:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016524296?sid=102"
-        },
-        {
-          "title": "손범수, ‘예비역 공군 준장’ 부친상…진양혜 시부상",
-          "press": "isplus.com",
-          "publishedAt": "2026-12-28T13:31:00.000Z",
-          "link": "https://m.entertain.naver.com/article/241/0003548689"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "독일 레버쿠젠 아파트",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "독일 레버쿠젠에서 4층 아파트가 붕괴해 6명 사상·10여명이 매몰됐기 때문",
-      "headlines": [
-        {
-          "title": "독일 레버쿠젠서 4층 아파트 붕괴…6명 사상·10여명 매몰(종합2보)",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-28T17:43:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016524430?sid=104"
-        },
-        {
-          "title": "독일 레버쿠젠서 4층 아파트 붕괴…5명 사상·10여 명 매몰",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-28T15:43:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001413760?sid=104"
-        },
-        {
-          "title": "독일 레버쿠젠서 4층 아파트 건물 붕괴…최소 2명 사망",
+          "title": "윤여정, 송강호·지드래곤과 한솥밥…갤럭시코퍼레이션 전속계약",
           "press": "news1.kr",
-          "publishedAt": "2026-12-28T15:03:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009368977?sid=104"
+          "publishedAt": "2026-12-29T00:48:00.000Z",
+          "link": "https://m.entertain.naver.com/article/421/0009369448"
+        },
+        {
+          "title": "윤여정, 지드래곤·송강호와 한솥밥 먹는다",
+          "press": "munhwa.com",
+          "publishedAt": "2026-12-29T00:24:00.000Z",
+          "link": "https://m.entertain.naver.com/article/021/0002843135"
+        },
+        {
+          "title": "윤여정, 지드래곤·송강호와 한솥밥…갤럭시코퍼레이션 전속계약",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-29T00:29:00.000Z",
+          "link": "https://m.entertain.naver.com/article/018/0006432062"
         }
       ],
       "concentrated": [],
@@ -2760,291 +4186,388 @@
       "rowCount": 0
     },
     {
-      "issue": "전라남도",
+      "issue": "충남교육청",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
-      "isHot": false,
-      "why": "2026 전라남도 새마을지도자대회와 전문건설협회 전라남도회 기부 소식이 이어졌기 때문",
+      "isHot": true,
+      "why": "충남과학고가 KAIST 부설 영재학교로 전환된다는 소식이 전해져서",
       "headlines": [
         {
-          "title": "대한전문건설협회 전라남도회, 5년 연속 미래인재 육성 힘 보태",
-          "press": "nocutnews.co.kr",
-          "publishedAt": "2026-12-28T07:37:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/079/0004224577?sid=102"
+          "title": "충남과학고, KAIST 부설 영재학교로 전환한다",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-28T06:28:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016523698?sid=105"
         },
         {
-          "title": "건협 광주시회ㆍ전라남도회, 2026년도 건설공사 실적신고 설명회 개최",
-          "press": "dnews.co.kr",
-          "publishedAt": "2026-12-23T21:22:00.000Z",
-          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231644320650681"
+          "title": "충남과학고, KAIST 부설 영재학교로 전환",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-28T07:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009368395?sid=102"
         },
         {
-          "title": "손훈모 순천시장, 윤병태 나주시장 제치고 K-브랜드지수 전라남도 지자...",
-          "press": "hbnpress.com",
-          "publishedAt": "2026-12-25T00:06:00.000Z",
-          "link": "https://hbnpress.com/news/view/1065599948550867"
+          "title": "충남교육청, 기부 금액보다 사연에 주목한 장학금 기탁식",
+          "press": "newsfreezone.co.kr",
+          "publishedAt": "2026-12-28T07:52:00.000Z",
+          "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726297"
         }
       ],
       "concentrated": [
         {
-          "keyword": "전라남도 지도",
+          "keyword": "충남교육청 구인구직",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "전라남도 가볼만한곳",
+          "keyword": "충남교육청 인사",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "전라남도 날씨",
+          "keyword": "충남교육청 기간제교사",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "전라남도 광주",
+          "keyword": "충남교육청 기간제",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "전라남도 영어로",
+          "keyword": "충남교육청 채용",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "전라남도 장흥",
+          "keyword": "충남교육청 홈페이지",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "전라남도 축제",
+          "keyword": "충남교육청 전화번호",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "전라남도 북도 차이",
+          "keyword": "충남교육청 저소득",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
       "nextWave": [],
-      "rowCount": 0
+      "rowCount": 2
     },
     {
-      "issue": "롯데그룹",
+      "issue": "청와대 대학총장 공문",
       "issueType": "fresh",
       "lane": "realtime",
-      "issueStatus": "stable",
+      "issueStatus": "unknown",
       "isHot": true,
-      "why": "롯데월드타워가 31일 그룹 창립 60주년 기념 새해 카운트다운 불꽃을 쏘기 때문",
+      "why": "청와대가 학생총회 저지 공문설을 가짜뉴스라며 수사 의뢰해서",
       "headlines": [
         {
-          "title": "롯데월드타워, 31일 새해 카운트다운…그룹 창립 60주년 기념 연출",
-          "press": "weekly.hankooki.com",
-          "publishedAt": "2026-12-28T06:12:00.000Z",
-          "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200845"
-        },
-        {
-          "title": "롯데월드타워 카운트다운 사흘 앞으로…“희망찬 새해 응원”",
-          "press": "biz.heraldcorp.com",
-          "publishedAt": "2026-12-27T23:38:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/016/0002742077?sid=101"
-        },
-        {
-          "title": "롯데월드타워, 31일 새해맞이 카운트다운…불꽃 2만8000발 쏜다",
-          "press": "inews24.com",
-          "publishedAt": "2026-12-28T01:23:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/031/0001087350?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "롯데그룹 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데그룹 위기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데그룹 회장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데그룹 인사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데그룹 순위",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데그룹 일본",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데그룹 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데그룹 매출액",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "천천히",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "'천천히 강렬하게' 배우 공유가 소아암 어린이 치료비 1억원을 기부했기 때문",
-      "headlines": [
-        {
-          "title": "'천천히 강렬하게' 배우 공유, 소아암 치료비 1억원 기부",
-          "press": "yonhapnewstv.co.kr",
-          "publishedAt": "2026-12-28T04:55:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/422/0000940442?sid=102"
-        },
-        {
-          "title": "'천천히 강렬하게' 공유, 소아암 환아에 1억원 쾌척…누적 2억원",
-          "press": "kado.net",
-          "publishedAt": "2026-12-28T04:40:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/654/0000219358?sid=103"
-        },
-        {
-          "title": "고단한 삶에도 주저앉을 겨를 없던 청춘들의 그 시절",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-28T09:21:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370602?sid=103"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "천천히 강렬하게",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "천천히 강열하게",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "천천히 강렬하게 ost",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "천천히 찬란하게",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "천천히 격렬하게",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "천천히 강렬하게 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "천천히 강렬하게2",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "천천히 강렬",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "삼성",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "삼성전자가 새해부터 스마트폰까지 포함한 최대 700만원 혜택의 세일 페스타를 열기 때문",
-      "headlines": [
-        {
-          "title": "이 정도면 안 사면 손해…삼성전자, 새해부터 '700만원' 쏜다",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-28T06:43:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370427?sid=101"
-        },
-        {
-          "title": "삼성전자, 새해 '세일 페스타' 진행…스마트폰도 행사 품목 새로 추가",
+          "title": "靑 \"'대학총장 공문' 전혀 사실 아냐…가짜뉴스 수사의뢰 등 엄정 대응...",
           "press": "newsis.com",
-          "publishedAt": "2026-12-28T00:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014409103?sid=101"
+          "publishedAt": "2026-12-29T02:24:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014411898?sid=100"
         },
         {
-          "title": "삼성 '세일 페스타', 스마트폰도 행사 대상…최대 700만 원 혜택",
-          "press": "nocutnews.co.kr",
-          "publishedAt": "2026-12-28T01:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/079/0004224367?sid=101"
+          "title": "靑 \"대학 총장들에게 학생총회 저지 공문? SNS 유포 내용 전혀 사실 아냐...",
+          "press": "mediatoday.co.kr",
+          "publishedAt": "2026-12-29T02:33:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/006/0000139495?sid=100"
+        },
+        {
+          "title": "靑 “대학 총장들에 공문 발송? 전혀 사실 아냐…허위사실 유포 수사 의...",
+          "press": "biz.heraldcorp.com",
+          "publishedAt": "2026-12-29T02:15:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/016/0002742755?sid=100"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "조희대 탄핵",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "헌재에서 조희대 탄핵심판 첫 변론준비기일이 열려 소추 적법성 공방이 시작돼서",
+      "headlines": [
+        {
+          "title": "'조희대 탄핵심판' 첫 변론준비기일...양측 심판정 대면",
+          "press": "ytn.co.kr",
+          "publishedAt": "2026-12-29T00:39:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/052/0002453270?sid=102"
+        },
+        {
+          "title": "조희대 탄핵심판 헌재서 양측 첫 공방…소추 적법성부터 쟁점",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-28T20:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524442?sid=102"
+        },
+        {
+          "title": "'조희대 탄핵심판' 법정 공방 시작…오늘 첫 변론준비기일",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-28T20:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014411058?sid=102"
         }
       ],
       "concentrated": [
         {
-          "keyword": "삼성 서비스센터",
+          "keyword": "조희대 탄핵 이유",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "삼성 ai 안경",
+          "keyword": "조희대 탄핵 반대",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "삼성 e&a",
+          "keyword": "조희대 탄핵 가결",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "삼성 라이온즈",
+          "keyword": "조희대 탄핵 사유",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "삼성 폴드8",
+          "keyword": "조희대 탄핵 규탄",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "삼성 청소기",
+          "keyword": "조희대 탄핵 결과",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "삼성 갤럭시",
-          "searchVolume": 20190,
+          "keyword": "조희대 탄핵 여론조사",
+          "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "삼성 램",
+          "keyword": "조희대 탄핵 소추",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "조희대 탄핵 선고일",
+          "reason": "헌재 결정이 언제 나올지 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "손범수",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "손범수 아나운서의 부친인 손호인 예비역 공군 준장이 별세해서",
+      "headlines": [
+        {
+          "title": "손범수, 부친상…예비역 공군 준장 손호인 씨 별세",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-28T21:50:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014411139"
+        },
+        {
+          "title": "‘독립운동가·공군장교 집안’ 손범수 아나운서 부친상",
+          "press": "donga.com",
+          "publishedAt": "2026-12-29T02:46:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003773145?sid=102"
+        },
+        {
+          "title": "손범수 아나운서, '독립운동가 子' 부친상 비보..진양혜 시부상",
+          "press": "starnewskorea.com",
+          "publishedAt": "2026-12-29T01:35:00.000Z",
+          "link": "https://m.entertain.naver.com/article/108/0003498607"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "손범수 아나운서",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "청주 손범수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "운천동 손범수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "손범수 나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "손범수 근황",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "손범수 부인",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "손범수 아들",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "손범수 재산",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "손범수 조부 이름",
+          "reason": "독립운동가 조부가 누구인지 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "GMO 완전표시제 시행",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "31일부터 간장·당류·식용유에 GMO 완전표시제가 시행돼서",
+      "headlines": [
+        {
+          "title": "\"GMO 표시 붙는다\"…간장·당류·식용유 '완전표시제' 31일 시행",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-29T01:47:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005461284?sid=101"
+        },
+        {
+          "title": "31일부터 GMO 완전표시제…구매 시 '이것' 확인",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-28T23:41:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014411247?sid=102"
+        },
+        {
+          "title": "31일부터 간장·당류·식용유 ‘GMO 완전표시제’ 시행",
+          "press": "hani.co.kr",
+          "publishedAt": "2026-12-29T01:12:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/028/0002838975?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "GMO 완전표시제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "gmo",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
       "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "힌튼",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "AI 대부 제프리 힌튼이 2027년 체르노빌급 AI 재앙 가능성을 경고해서",
+      "headlines": [
+        {
+          "title": "공포 조장 아냐 \"당장 내년\"‥대석학이 단언한 '핵폭발급 위기'",
+          "press": "imnews.imbc.com",
+          "publishedAt": "2026-12-28T09:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/214/0001544883?sid=104"
+        },
+        {
+          "title": "\"AI 통제하지 못하면 인류의 미래는 암울하다\"…제프리 힌튼, 거듭 경고",
+          "press": "aitimes.kr",
+          "publishedAt": "2026-12-28T01:40:00.000Z",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43445"
+        },
+        {
+          "title": "AI 대부 제프리 힌튼, 2027년 체르노빌급 AI 재앙 가능성 경고",
+          "press": "thefairnews.co.kr",
+          "publishedAt": "2026-12-28T09:10:00.000Z",
+          "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99125"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "제프리 힌튼",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "힌튼 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "힌튼 교수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "힌튼 날씨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "힌튼 박사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "힌튼 형제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "힌튼 호텔",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "힌튼 노벨상",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "힌튼 얀 르쿤",
+          "reason": "경고에 반대하는 석학 의견 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
       "rowCount": 0
     },
     {
@@ -3053,25 +4576,25 @@
       "lane": "tech",
       "issueStatus": "declining",
       "isHot": false,
-      "why": "앤트로픽·오픈AI에 이어 구글도 AI 암호 해독 연구 제한에 동참했기 때문",
+      "why": "앤트로픽·오픈AI에 이어 구글도 AI 암호 해독 연구 제한에 동참해서",
       "headlines": [
         {
-          "title": "'AI 대부' 힌턴 \"내년에 '체르노빌' 같은 AI 대재앙 가능성\"",
+          "title": "하다하다 '냥이부부'…관세사 수석 남편도 AI 걸렸다",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-29T01:52:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001413857?sid=102"
+        },
+        {
+          "title": "네이버 D2SF, 피지컬 AI 스타트업 '오픈그래프랩스'에 투자",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-27T20:49:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522262?sid=104"
+          "publishedAt": "2026-12-29T01:42:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016525063?sid=105"
         },
         {
           "title": "\"AI 암호 해독 연구 제한\"…앤트로픽·오픈AI 이어 구글 동참",
           "press": "newsis.com",
           "publishedAt": "2026-12-28T06:48:00.000Z",
           "link": "https://n.news.naver.com/mnews/article/003/0014410416?sid=105"
-        },
-        {
-          "title": "AI대부의 경고… “2027년 체르노빌 사고 맞먹는 재앙올 것”",
-          "press": "segye.com",
-          "publishedAt": "2026-12-28T08:59:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/022/0004186377?sid=104"
         }
       ],
       "concentrated": [
@@ -3101,12 +4624,12 @@
           "origin": "autocomplete"
         },
         {
-          "keyword": "오픈ai 결혼식",
+          "keyword": "오픈ai 주식",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "오픈ai 주식",
+          "keyword": "오픈ai 결혼식",
           "searchVolume": null,
           "origin": "autocomplete"
         },
@@ -3120,12 +4643,232 @@
       "rowCount": 0
     },
     {
+      "issue": "하이퍼엑셀",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "하이퍼엑셀이 삼성 4나노 AI 반도체 양산과 태국 첫 해외 실증에 나서서",
+      "headlines": [
+        {
+          "title": "하이퍼엑셀, 삼성 4나노 AI 반도체 양산 돌입…태국서 첫 해외 실증",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-29T00:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006432052?sid=105"
+        },
+        {
+          "title": "하이퍼엑셀, 삼성 4나노 AI 반도체 양산 착수…태국 물류센터서 첫 해외...",
+          "press": "venturesquare.net",
+          "publishedAt": "2026-12-29T00:57:00.000Z",
+          "link": "https://www.venturesquare.net/1140648/"
+        },
+        {
+          "title": "하이퍼엑셀, 삼성 4나노 LPU 양산 본격화 ··· 태국 실증·글로벌 시장...",
+          "press": "datanet.co.kr",
+          "publishedAt": "2026-12-29T01:22:00.000Z",
+          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301726"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "하이퍼엑셀 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "하이퍼엑셀 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "하이퍼엑셀 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "하이퍼엑셀 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "하이퍼엑셀 매출",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "하이퍼엑셀 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "하이퍼엑셀 투자",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "하이퍼엑셀 기업가치",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "하이퍼엑셀 고객사",
+          "reason": "양산 칩을 누가 쓰는지 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "하이퍼엑셀 엔비디아 비교",
+          "reason": "탈엔비디아 대안의 성능 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "하이퍼엑셀 IPO 시기",
+          "reason": "양산 이후 상장 일정 기대",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "하이퍼엑셀 리벨리온 퓨리오사",
+          "reason": "국산 AI반도체 경쟁 구도 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "개인정보위",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "개인정보위가 삼성 협력사 해킹 유출 조사에 착수하고 에이전틱 AI 지침을 내서",
+      "headlines": [
+        {
+          "title": "‘AI비서’ 개인정보 사고 땐 사업자가 책임 부담",
+          "press": "segye.com",
+          "publishedAt": "2026-12-28T08:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004186378?sid=105"
+        },
+        {
+          "title": "AI가 대신 예약·쇼핑…정부, 개인정보 보호 기준 마련",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-28T04:55:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004224468?sid=103"
+        },
+        {
+          "title": "공공부문 개인정보 보호 전담인력 2배로 늘어…402명 확충",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-29T02:27:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016525265?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "개인정보위 이전",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "개인정보위 보도자료",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "개인정보위 직원수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "함저협",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "함저협이 AI 활용 음악의 인간 창작 부분만 인정하는 신탁등록 기준을 마련해서",
+      "headlines": [
+        {
+          "title": "함저협, AI 음악 신탁등록 기준 새로 마련했다",
+          "press": "insight.co.kr",
+          "publishedAt": "2026-12-28T03:54:00.000Z",
+          "link": "https://www.insight.co.kr/news/587703"
+        },
+        {
+          "title": "함저협, AI 활용 음악도 저작권 등록…인간 창작 부분만 인정",
+          "press": "bloter.net",
+          "publishedAt": "2026-12-28T03:56:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/293/0000095468?sid=101"
+        },
+        {
+          "title": "함저협, AI 활용 음악 등록 기준 마련",
+          "press": "ceoscoredaily.com",
+          "publishedAt": "2026-12-28T06:32:00.000Z",
+          "link": "https://www.ceoscoredaily.com/page/view/2026122815244802843"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "함저협 가입비",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "함저협 음저협 차이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "함저협 월회비",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "함저협 가입",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "함저협 디시",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "함저협 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "함저협 음저협",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "함저협 징수규정",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
       "issue": "중국 개발자들",
       "issueType": "fresh",
       "lane": "tech",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "중국 기업들이 앤트로픽의 자국 소프트웨어·자료 접근을 잇따라 제한했기 때문",
+      "why": "중국 기업들이 미국 앤트로픽의 자국 소프트웨어·자료 접근을 잇따라 제한해서",
       "headlines": [
         {
           "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"(종합)",
@@ -3140,10 +4883,10 @@
           "link": "https://n.news.naver.com/mnews/article/023/0004018001?sid=105"
         },
         {
-          "title": "AI 경쟁으로 불 붙은 미-중...중국, 이번엔 반격",
-          "press": "ikbc.co.kr",
-          "publishedAt": "2026-12-27T10:55:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/660/0000124533?sid=104"
+          "title": "[글로벌 경제 이슈] 인간 통제 벗어나는 AI 에이전트, 개발자 지시까지...",
+          "press": "kbiznews.co.kr",
+          "publishedAt": "2026-12-29T02:04:00.000Z",
+          "link": "https://www.kbiznews.co.kr/news/articleView.html?idxno=200113"
         }
       ],
       "concentrated": [],
@@ -3156,25 +4899,25 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "서울대 교수가 백신 설계 질문에 작업이 중단되자 클로드를 안 쓰겠다고 선언했기 때문",
+      "why": "클로드가 무단 개인정보 수집 논란에 휩싸이고 앤트로픽이 검사 기능을 삭제해서",
       "headlines": [
         {
-          "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"(종합)",
+          "title": "[단독] 클로드에 “룸메 살해할 것”… 여대 IP 확인에 美 공조 요청, 경...",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-29T02:04:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001214563?sid=102"
+        },
+        {
+          "title": "'악성코드? 계정단속?'…클로드, 무단 개인정보 수집 논란",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-27T12:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522223?sid=104"
+          "publishedAt": "2026-12-28T22:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524550?sid=104"
         },
         {
-          "title": "서울대 교수 \"클로드 안 쓰겠다\" 공개 선언한 이유",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-28T11:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006431895?sid=101"
-        },
-        {
-          "title": "“클로드는 빼고”…中 AI업계, 앤트로픽에 빗장",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-27T20:46:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004696965?sid=104"
+          "title": "클로드, 개인정보 무단 수집 논란…\"사실상 악성코드\"",
+          "press": "mbn.mk.co.kr",
+          "publishedAt": "2026-12-29T00:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001984636?sid=104"
         }
       ],
       "concentrated": [
@@ -3221,15 +4964,22 @@
       ],
       "nextWave": [
         {
-          "keyword": "클로드 대체 AI",
-          "reason": "사용 중단 선언 뒤 대안에 관심",
+          "keyword": "클로드 개인정보 설정",
+          "reason": "수집을 막는 설정 방법 수요",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "클로드 제한 해제",
-          "reason": "연구 목적 예외가 가능한지 궁금",
+          "keyword": "클로드 삭제 방법",
+          "reason": "불안해진 이용자의 프로그램 제거 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "클로드 대화 신고",
+          "reason": "AI 대화가 수사기관에 전달되는지 궁금",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3243,7 +4993,7 @@
       "lane": "tech",
       "issueStatus": "dead",
       "isHot": false,
-      "why": "중국 AI 기업들이 앤트로픽에 맞서 데이터와 모델 사용을 제한했기 때문",
+      "why": "오픈AI·앤트로픽의 AI 안전 기준 완화 의혹 관련 美 법원 진술이 공개돼서",
       "headlines": [
         {
           "title": "\"AI 암호 해독 연구 제한\"…앤트로픽·오픈AI 이어 구글 동참",
@@ -3271,299 +5021,40 @@
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [
-        {
-          "keyword": "오픈모델 상업적 이용",
-          "reason": "사용 제한 소식에 허용 범위가 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "오픈모델 보안 위험",
-          "reason": "안보 논의가 공개 모델로 확대",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "싱가포르",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "싱가포르가 엔비디아 칩 중국 우회 수출 의혹을 받는 메가스피드를 기소했기 때문",
-      "headlines": [
-        {
-          "title": "싱가포르, 엔비디아 칩 밀수 의혹 메가스피드 기소",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-28T07:05:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016523864?sid=101"
-        },
-        {
-          "title": "싱가포르, 엔비디아 칩 中 우회 수출 의혹 메가스피드 기소",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-28T04:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014409887?sid=104"
-        },
-        {
-          "title": "싱가포르, 메가스피드 기소…엔비디아 칩 탑재 서버 불법 이전 혐의",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-28T04:55:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009367900?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "싱가포르 환율",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "싱가포르 여행",
-          "searchVolume": 38210,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "싱가포르 항공권",
-          "searchVolume": 22370,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "싱가포르 날씨",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "싱가포르 시간",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "싱가포르 수도",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "싱가포르 호텔",
-          "searchVolume": 6930,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "싱가포르 지도",
-          "searchVolume": 4470,
-          "origin": "autocomplete"
-        }
-      ],
       "nextWave": [],
       "rowCount": 0
     },
     {
-      "issue": "이해민 AI수석",
+      "issue": "손범수 부친상 현충원",
       "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "이해민 AI수석이 2027년 AI 정책을 성장·안전·기본사회 중심으로 밝혔기 때문",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "손범수 아나운서의 부친인 예비역 공군 준장이 향년 95세로 별세했기 때문",
       "headlines": [
         {
-          "title": "이해민 靑 AI수석 \"내년 AI 정책 성장·안전·기본사회 중심으로…모두...",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-28T07:03:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014410458?sid=100"
+          "title": "손범수, 오늘 부친상 비보…진양혜 시부상",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-28T12:09:00.000Z",
+          "link": "https://m.entertain.naver.com/article/009/0005783860"
         },
         {
-          "title": "이해민 AI수석 “2027년 AI 정책 ‘성장·안전·기본사회’ 중심으로”",
-          "press": "segye.com",
-          "publishedAt": "2026-12-28T09:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/022/0004186397?sid=100"
-        },
-        {
-          "title": "이해민 AI수석 “핵무기 보유만큼, AI 독자 기술 확보한 나라 구분돼”",
-          "press": "hani.co.kr",
-          "publishedAt": "2026-12-27T07:50:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/028/0002838704?sid=100"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "이해민",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "테슬라",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "BYD가 테슬라 FSD를 겨냥해 도심 주행보조 평생 무료를 내걸었기 때문",
-      "headlines": [
-        {
-          "title": "테슬라 FSD 월15만원 보란듯이…BYD \"우리는 평생 무료\"",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-28T06:36:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006431727?sid=103"
-        },
-        {
-          "title": "“도심 주행보조 평생 공짜” BYD, 테슬라 ‘1400만원 FSD’ 겨냥…현대...",
-          "press": "khan.co.kr",
-          "publishedAt": "2026-12-28T06:09:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/032/0003491641?sid=101"
-        },
-        {
-          "title": "테슬라 FSD 겨냥한 BYD…300만명에 도심 보조주행 '평생 무료'",
-          "press": "digitaltoday.co.kr",
-          "publishedAt": "2026-12-28T00:14:00.000Z",
-          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725560"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "테슬라 모델y",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "테슬라 모델3",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "테슬라 yL",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "테슬라 모델x",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "테슬라 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "테슬라 모델s",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "테슬라 로드스터",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "테슬라 사이버트럭",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "테슬라 FSD 인하",
-          "reason": "BYD 무료화에 가격 대응할지 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "앤트로픽",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "중국 기업들이 앤트로픽의 자국 소프트웨어·자료 접근을 잇따라 제한했기 때문",
-      "headlines": [
-        {
-          "title": "\"AI 암호 해독 연구 제한\"…앤트로픽·오픈AI 이어 구글 동참",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-28T06:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014410416?sid=105"
-        },
-        {
-          "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"(종합)",
+          "title": "[부고] 손범수(아나운서)씨 부친상",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-27T12:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522223?sid=104"
+          "publishedAt": "2026-12-28T11:45:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016524296?sid=102"
         },
         {
-          "title": "中 AI 기업들, 앤트로픽에 '맞불'…데이터·모델 사용 제한",
-          "press": "nocutnews.co.kr",
-          "publishedAt": "2026-12-28T02:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/079/0004224392?sid=104"
+          "title": "손범수, ‘예비역 공군 준장’ 부친상…진양혜 시부상",
+          "press": "isplus.com",
+          "publishedAt": "2026-12-28T13:31:00.000Z",
+          "link": "https://m.entertain.naver.com/article/241/0003548689"
         }
       ],
-      "concentrated": [
-        {
-          "keyword": "앤트로픽 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 클로드",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ceo",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 관련주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 시총",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "앤트로픽 공식 입장",
-          "reason": "중국 측 차단에 대한 반응이 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 상장 영향",
-          "reason": "중국 갈등이 상장에 줄 변수에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "치프스 대 포티나이너스",
@@ -3906,358 +5397,6 @@
         }
       ],
       "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "앤트그룹",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "dead",
-      "isHot": false,
-      "why": "앤트그룹이 사진·영상도 읽는 AI '링 3.3 플래시'를 무료로 내놨다.",
-      "headlines": [
-        {
-          "title": "[오늘의 AI] 알리페이 앤트그룹, 사진·영상도 읽는 '링 3.3 플래시' 무료...",
-          "press": "thebigdata.co.kr",
-          "publishedAt": "2026-12-25T22:30:00.000Z",
-          "link": "https://www.thebigdata.co.kr/view.php?ud=20261226070512280d0a8833aad_23"
-        },
-        {
-          "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력...",
-          "press": "dailysecu.com",
-          "publishedAt": "2026-12-24T04:36:00.000Z",
-          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210474"
-        },
-        {
-          "title": "中 앤트그룹, 홍콩 최첨단 AI·로보틱스 전략 투자 확대… ‘물리적 AI’...",
-          "press": "g-enews.com",
-          "publishedAt": "2026-12-13T21:36:00.000Z",
-          "link": "https://www.g-enews.com/view.php?ud=2026121322491035960c8c1c064d_1"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "앤트그룹(Ant Group) CFO",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트그룹 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트그룹 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트그룹 토스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트그룹 ipo",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트그룹 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트그룹 알리바바",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트그룹 지분 구조",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "앤트그룹 휴머노이드",
-          "reason": "로보틱스 투자 확대의 다음 결과물",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "JB금융 앤트그룹 제휴",
-          "reason": "핀테크 동맹의 구체적 사업 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트그룹 홍콩 상장",
-          "reason": "홍콩 투자 확대로 상장 재추진 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "증여",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "연말 절세 점검 시기에 이혼 직전 9억 아파트를 시누이에 증여한 사연이 화제가 됐다.",
-      "headlines": [
-        {
-          "title": "연말 맞아 ‘세테크’ 분주… “절세 한도·자산 증여 등 점검해야”",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-26T21:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001214102?sid=101"
-        },
-        {
-          "title": "“남편이 이혼직전 9억 아파트 시누이에 증여했어요”",
-          "press": "munhwa.com",
-          "publishedAt": "2026-12-26T12:35:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/021/0002842659?sid=102"
-        },
-        {
-          "title": "이혼 직전, 9억 아파트 시누이에 증여한 남편…\"너 놀고먹는 동안, 내가...",
-          "press": "fnnews.com",
-          "publishedAt": "2026-12-26T08:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/014/0005624796?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "자녀 증여 신고",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "증여 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "자식 증여 한도",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "증여 돈키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "증여 영어로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "증여 대상",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "증여 내역 조회",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "증여 각서",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "증여 양도 비교",
-          "reason": "다주택자의 매도와 증여 선택이 고민돼서",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "증여 이월과세 기간",
-          "reason": "증여받은 집을 파는 시점이 중요해서",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "Bob",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "쓰레스홀드(T)가 수수료 환급 폐지 직후 업비트에서 급등하며 BOB 내 tBTC 회수가 거론됐다.",
-      "headlines": [
-        {
-          "title": "쓰레스홀드(T), 수수료 환급 폐지 직후 업비트 10% 급등…BOB 내 tBTC 회수...",
-          "press": "jemin.com",
-          "publishedAt": "2026-12-26T06:24:00.000Z",
-          "link": "https://www.jemin.com/news/articleView.html?idxno=855319"
-        },
-        {
-          "title": "Bob Woodward’s Secrets",
-          "press": "nytimes.com",
-          "publishedAt": "2026-12-19T12:02:00.000Z",
-          "link": "https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html?partner=naver"
-        },
-        {
-          "title": "Bob Elliott sees scope for a bond rally as growth slows",
-          "press": "econotimes.com",
-          "publishedAt": "2026-12-23T20:38:00.000Z",
-          "link": "https://econotimes.com/Bob-Elliott-sees-scope-for-a-bond-rally-as-growth-slows-1789385"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "bob 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "bob 니트",
-          "searchVolume": 700,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "bob 니트세탁방법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "bob ross",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "bob 골프",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "bob 모자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "bob 바지",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "bob 보안",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "BOB 코인 상장",
-          "reason": "거래할 수 있는 거래소를 확인하려고",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 2,
-      "carried": true
-    },
-    {
-      "issue": "관세청",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "관세청 여행자 세관신고 웹이 AI 해킹을 당해 86만 명의 개인정보가 유출된 것으로 추정된다.",
-      "headlines": [
-        {
-          "title": "“입국 때 쓴 내 정보 털렸다”…관세청 해킹에 86만 명 정보 유출",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-25T12:11:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012320534?sid=101"
-        },
-        {
-          "title": "관세청 여행자 세관신고 웹 해킹…86만명 여권번호 등 유출 추정",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-25T06:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017531?sid=101"
-        },
-        {
-          "title": "관세청 세관신고 웹 해킹…86만 명 개인정보 유출 추정",
-          "press": "nocutnews.co.kr",
-          "publishedAt": "2026-12-25T07:16:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/079/0004224001?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "관세청 유니패스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "관세청 통관번호",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "관세청 통관조회",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "관세청 해킹",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "관세청 홈페이지",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "관세청 전자상거래",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "관세청 유출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "관세청 공무원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "관세청 유출 보상",
-          "reason": "피해 보상을 받을 수 있는지 궁금해서",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "관세청 집단소송",
-          "reason": "대규모 유출로 소송 움직임에 관심이 가서",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 1,
       "carried": true
     }
   ]
