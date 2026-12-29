@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T00:39:55.914Z",
+ "builtAt": "2026-12-29T00:50:00.349Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,83 +8,113 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "쿠바 공습과 반도체 규제",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 63,
-   "recent20": 20,
-   "press": 51,
-   "firstArticleAt": "2026-12-28T23:10:00.000Z",
+   "articles90": 61,
+   "recent20": 16,
+   "press": 49,
+   "firstArticleAt": "2026-12-28T23:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "배당락에도 반도체 강세…코스피 0.96% 상승해 5200선 눈앞",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-29T00:38:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104044"
+     "title": "장 초반 '5200피' 되찾은 코스피⋯美 쿠바 공습 충격 제한적",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-29T00:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001087702?sid=101"
     },
     {
-     "title": "코스피, 상승 출발…반도체주 강세에 5200선 회복",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-29T00:38:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163698"
+     "title": "美, 창신메모리 군사기업 지정 해제…K반도체 긴장",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-29T00:44:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125096"
     },
     {
-     "title": "코스피, 美 쿠바 공습에도 상승 출발…장중 5200선 재진입",
-     "press": "g-enews.com",
+     "title": "[외환] 美 쿠바 공습에 1,340원 돌파 후 숨 고르기…2.70원↑",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-29T00:44:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451632"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵소추 규탄",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 40,
+   "recent20": 8,
+   "press": 31,
+   "firstArticleAt": "2026-12-28T23:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인천대 학생총회 조희대 탄핵 규탄 결의안 채택, 찬성률 94.5%",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-29T00:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005783941?sid=102"
+    },
+    {
+     "title": "헌재 첫 준비기일 앞두고 대학가 반발 확산 … '曺 탄핵' 규탄 하루만 4...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-29T00:44:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950061.html"
+    },
+    {
+     "title": "부경대 경성대 학생총회 탄핵소추 규탄 결의…동명·동의·부산가톨릭대...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-29T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165172?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 사무실 주택 비라고 공공기관 이전",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-12-28T23:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, 공공기관 이전 정면돌파…“아무리 막아도 할 일은 한다”",
+     "press": "dt.co.kr",
      "publishedAt": "2026-12-29T00:34:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612290918346638923c501012_1"
+     "link": "https://n.news.naver.com/mnews/article/029/0003066734?sid=100"
+    },
+    {
+     "title": "李대통령 “가짜뉴스 엄정 수사...공공기관 지방 이전 차질 없이 추진”",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-29T00:32:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74894"
+    },
+    {
+     "title": "李 \"서울 사무실·주택 비라고 지방 이전하는 것\"…\"아무리 막아도 한다...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-29T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000064230?sid=100"
     }
    ]
   },
   {
-   "keyword": "장윤정 모친 사기 상고",
+   "keyword": "황희찬 이달의 골",
    "sources": [
-    "daum"
-   ],
-   "articles90": 22,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-28T23:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'딸 언급해 사기' 혐의 장윤정 모친, 2심 패소에 대법원 간다",
-     "press": "kado.net",
-     "publishedAt": "2026-12-29T00:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219571?sid=102"
-    },
-    {
-     "title": "‘딸 언급 사기’ 장윤정 모친, 징역 10개월 불복해 상고",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-29T00:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000765016"
-    },
-    {
-     "title": "장윤정 모친 사기-징역 10개월 불복, 상고",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-29T00:30:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97605"
-    }
-   ]
-  },
-  {
-   "keyword": "황희찬 이달의 골 선정",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T23:13:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-28T23:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -92,7 +122,7 @@
      "title": "황희찬, 샬케 데뷔골로 분데스리가 12월 '이달의 골' 수상",
      "press": "kado.net",
      "publishedAt": "2026-12-29T00:39:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/654/0000219570"
+     "link": "https://m.sports.naver.com/wfootball/article/654/0000219570"
     },
     {
      "title": "황희찬 오랜만에 '좋은 소식'…황인범·송민규도 경기 뛰었다",
@@ -101,42 +131,42 @@
      "link": "https://www.wikitree.co.kr/articles/1187176"
     },
     {
-     "title": "황희찬, 샬케 데뷔골로 '분데스리가 이달의 골' 영예",
-     "press": "edaily.co.kr",
+     "title": "부활하는 황희찬, 분데스리가 '이달의 골' 수상",
+     "press": "ohmynews.com",
      "publishedAt": "2026-12-29T00:21:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/018/0006432057"
+     "link": "https://m.sports.naver.com/wfootball/article/047/0002540984"
     }
    ]
   },
   {
-   "keyword": "남벌",
+   "keyword": "이무진 1월 12일 앨범 발매",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 12,
+   "articles90": 7,
    "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-28T23:20:00.000Z",
-   "exclusive": true,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T23:29:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이동욱·고윤정→이도현 뭉친 '남벌', 23일 크랭크인",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-29T00:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000565938"
+     "title": "이무진, '실존주의'·'허무주의'로 새해 컴백…첫 정규앨범 11곡 담았다",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-29T00:44:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634070"
     },
     {
-     "title": "크랭크업 '남벌', 이병헌·이동욱·고윤정·이도현·우즈 등 캐스팅 라인...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T00:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009369402"
+     "title": "'1월 컴백' 이무진, 첫 정규 타이틀곡은 '실존주의'",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-29T00:42:00.000Z",
+     "link": "http://www.joynews24.com/view/9992824"
     },
     {
-     "title": "이상이, ‘사냥개들’ 이어 무협 액션 도전…영화 ‘남벌’ 합류",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-29T00:20:00.000Z",
-     "link": "https://www.viva100.com/article/20261229500140"
+     "title": "‘1월 12일 컴백’ 이무진, 첫 정규 타이틀곡 ‘실존주의’..전곡 작사·...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-29T00:36:00.000Z",
+     "link": "http://www.breaknews.com/1264792"
     }
    ]
   },
@@ -145,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-28T23:14:00.000Z",
+   "firstArticleAt": "2026-12-28T23:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,10 +203,137 @@
    ]
   },
   {
+   "keyword": "송일국 근황 공개",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T23:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "송일국 세 쌍둥이 근황 공개 \"180cm 돌파 옷 같이 입어\"",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-29T00:46:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97608"
+    },
+    {
+     "title": "'송일국 子' 삼둥이, 중2인데 188cm까지 컸다..\"아빠와 옷 같이 입어\" ('...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-29T00:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004479188"
+    },
+    {
+     "title": "송일국, '슈돌'로 그렇게 사랑받았는데…삼둥이는 \"방송서 자기 얘기하...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-29T00:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094059"
+    }
+   ]
+  },
+  {
+   "keyword": "이동건",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T23:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"아빠 이름 부르지 마\"…조윤희, 딸 로아 입단속→父 이동건 부르는 호...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-29T00:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413259"
+    },
+    {
+     "title": "조윤희, 딸 로아 입단속 \"밖에서 이동건 부르지 말라고\"(솔로라서2)",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-29T00:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332751"
+    },
+    {
+     "title": "조윤희, 사람들 앞 前남편 이동건 이름 부르는 딸에 당황 \"엄마 부끄러...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-29T00:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004479183"
+    }
+   ]
+  },
+  {
+   "keyword": "화사 30분 4억 개런티",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-28T23:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "화사, 대만 송년회 ‘30분 4억 출연료설’…프로모터 측 “합당한 개런...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-29T00:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001157204"
+    },
+    {
+     "title": "화사, 대만서 30분 노래하고 4억 받았다? 억대 몸값설에 “합당한 개런...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-29T00:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001200996"
+    },
+    {
+     "title": "화사, 30분 공연에 4억 몸값='젠슨황 픽'?..\"합당 개런티, 순수하게 축하...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-29T00:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498590"
+    }
+   ]
+  },
+  {
+   "keyword": "국산 1세대 호위함 전역",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-28T23:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "동해 지킨 부산함 34년 만에 전역…국산 1세대 호위함 역사 속으로",
+     "press": "kado.net",
+     "publishedAt": "2026-12-29T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219572?sid=102"
+    },
+    {
+     "title": "해군, 국산 1세대 호위함 시대 마감…34년 해양수호 임무 완수",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-29T00:42:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100238"
+    },
+    {
+     "title": "퇴역하는 국산 1세대 호위함 청주함",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016524739?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "계약결혼",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 2,
@@ -198,106 +355,10 @@
      "link": "https://www.bntnews.co.kr/article/view/bnt202612290094"
     },
     {
-     "title": "'계약결혼' 14회, 시청률 3.4%…30대 男女 전 채널 1위",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-29T00:16:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312514"
-    }
-   ]
-  },
-  {
-   "keyword": "남편도 AI 커닝 적발",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T23:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "부부가 나란히 AI커닝?…관세사 수석 남편도 부정행위 의혹 수사",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-29T00:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169493?sid=102"
-    },
-    {
-     "title": "부부가 나란히 AI 커닝?…부정행위 의혹 '관세사 수석' 남편도 경찰 수...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-29T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000527789?sid=102"
-    },
-    {
-     "title": "부부가 함께 AI 커닝?…'관세냥이' 남편도 경찰 수사",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-28T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984634?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이동건",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-28T23:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조윤희, 딸 로아 입단속 \"밖에서 이동건 부르지 말라고\"(솔로라서2)",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-29T00:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332751"
-    },
-    {
-     "title": "조윤희, 사람들 앞 前남편 이동건 이름 부르는 딸에 당황 \"엄마 부끄러...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-29T00:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004479183"
-    },
-    {
-     "title": "'이동건과 이혼' 조윤희 \"재혼 원하지 않아…한 번으로 족해\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T00:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005461221"
-    }
-   ]
-  },
-  {
-   "keyword": "아침마당 윤다훈 소문난 시상식",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T23:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "윤다훈 \"배우 생활 43년째, 가끔 리프팅 한다…안면 거상 NO\" (아침마당)",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-29T00:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058058"
-    },
-    {
-     "title": "'아침마당' 송일국 \"세 쌍둥이 전원 180cm 넘어, 나와 옷 같이 입는다\"",
+     "title": "'계약결혼' 윤광진x심효정 '아침밤'·조성재x황아름 '스킨십' 갈등⋯자...",
      "press": "joynews24.com",
-     "publishedAt": "2026-12-29T00:04:00.000Z",
-     "link": "http://www.joynews24.com/view/9992783"
-    },
-    {
-     "title": "'61세' 윤다훈, 리프팅 고백…안면거상은 부인 \"얼굴 찢은 적 없다\" (아...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-28T23:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094052"
+     "publishedAt": "2026-12-29T00:16:00.000Z",
+     "link": "http://www.joynews24.com/view/9992790"
     }
    ]
   },
@@ -335,43 +396,43 @@
    ]
   },
   {
-   "keyword": "전북대 규탄 결의",
+   "keyword": "조윤희 한 번으로 재혼",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-28T23:24:00.000Z",
+   "firstArticleAt": "2026-12-28T23:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경북대, 카이스트, 전북대, 영남대도 탄핵 규탄 대오 합류…교대들도 잇...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-28T23:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697417?sid=102"
+     "title": "이혼 조윤희 \"결혼 추천하지만 한 번으로 족해…재혼은 NO\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T00:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014411447"
     },
     {
-     "title": "전북대도 대법원장 탄핵 규탄 결의 ‘가결’…호남권 거점국립대 모두...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-28T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003066719?sid=100"
+     "title": "'이동건과 이혼' 조윤희 \"결혼 추천, 한 번으로 족해\" 솔직 심경",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T00:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005461221"
     },
     {
-     "title": "밤사이 대학 학생총회 잇따라…대법원장 탄핵 규탄 결의",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-28T23:24:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100059"
+     "title": "조윤희, 이동건과 이혼했어도 결혼 추천…정작 재혼은 “한 번으로 족해...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-28T23:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001312946"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 485,
-  "matched": 211,
-  "avgLeadMin": 1638,
+  "flagged": 487,
+  "matched": 207,
+  "avgLeadMin": 1627,
   "recent": [
    {
     "keyword": "중 러 안보리 긴급회의 소집",
