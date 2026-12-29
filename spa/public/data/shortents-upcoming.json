@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T13:24:59.879Z",
+ "builtAt": "2026-12-29T13:35:03.533Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
-  {
-   "keyword": "김민 신인상 수상 소감",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 26,
-   "recent20": 7,
-   "press": 21,
-   "firstArticleAt": "2026-12-29T12:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민, 초유의 '수상소감 패싱' 해명…\"깜빡하고 들어갔다\" (MBC 연예대상...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T13:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094328"
-    },
-    {
-     "title": "김민, MBC 연예대상 남자 신인상",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-29T13:14:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313144"
-    },
-    {
-     "title": "'나혼산' 전현무 \"김민 신인상\" 적중...동두천 자연인의 수상 소감은 '침...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-29T13:14:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62738"
-    }
-   ]
-  },
   {
    "keyword": "계명대 학생총회 대법원장 탄핵",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-29T11:56:00.000Z",
+   "articles90": 17,
+   "recent20": 0,
+   "press": 16,
+   "firstArticleAt": "2026-12-29T12:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,12 +48,18 @@
     "daum"
    ],
    "articles90": 23,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T12:00:00.000Z",
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T12:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'틈만나면' 김원희, 미션 연습하는 유연석에 폭소…\"진중한 애인줄\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-29T13:28:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793455"
+    },
     {
      "title": "'틈만나면' 김원희, 아비규환 결혼식 회상 \"내가 마지막 공개 결혼식......",
      "press": "joynews24.com",
@@ -97,44 +71,102 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-29T13:23:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002094330"
-    },
-    {
-     "title": "'혼전임신' 허경환, 곧 애 아빠 되는데 키 지적에 머쓱..김원희 “잘생...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-29T13:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659536"
     }
    ]
   },
   {
-   "keyword": "헌재, 조희대 보완 요구",
+   "keyword": "조석래 사망 의혹 영장심의",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T11:57:00.000Z",
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T12:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵심판 첫날…헌재가 집중적으로 따져 물은 '6가지'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-29T13:00:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187474"
+     "title": "'조석래 사망의혹' 영장심의위, 압수영장 청구 '부적정' 판단",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-29T13:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000551978?sid=101"
     },
     {
-     "title": "헌재, 조희대 탄핵 6개 사유 모두 보완 요구 쟁점은",
-     "press": "mhj21.com",
-     "publishedAt": "2026-12-29T13:00:00.000Z",
-     "link": "https://www.mhj21.com/news/articleView.html?idxno=255579"
+     "title": "조석래 사망 의혹 영장심의위도 '불청구 적정'…경찰 추가 압수수색 제...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-29T13:26:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890910"
     },
     {
-     "title": "헌재, 국회에 \"조희대 탄핵 사유 보완\" 요구",
-     "press": "idaegu.co.kr",
+     "title": "‘조석래 사망의혹’ 영장심의위, 압수영장 청구 부적정 판단",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T13:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322537?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "광주FC 이정규 해임",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T12:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"해산 검토\" 민형배 질타 하루 만에…광주FC, 이정규 감독 해임(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T12:59:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009371377"
+    },
+    {
+     "title": "광주FC, 이정규 감독 경질…‘구단 운영’ 감사",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T12:57:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/056/0012322534"
+    },
+    {
+     "title": "광주FC, '1부 잔류' 이정규 감독 전격 경질…전남광주통합시 고강도 감...",
+     "press": "fnnews.com",
      "publishedAt": "2026-12-29T12:54:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569903"
+     "link": "https://m.sports.naver.com/kfootball/article/014/0005626312"
+    }
+   ]
+  },
+  {
+   "keyword": "기안84 올해의예능인상 수상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T13:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "기안84, 논란될까 말 아끼다 결국…\"대상? 전현무는 NO, 김연경 예상\" [...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-29T13:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413334"
+    },
+    {
+     "title": "기안84 \"전현무, 일단 아니고\"…김연경 대상 수상 점쳤다 [MBC 연예대상]",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-29T13:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004136951"
+    },
+    {
+     "title": "기안84, '올해의 예능인상' 수상 \"대상, 김연경이 받을 듯\" (방송연예대...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-29T13:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332881"
     }
    ]
   },
@@ -144,7 +176,7 @@
     "daum"
    ],
    "articles90": 17,
-   "recent20": 3,
+   "recent20": 0,
    "press": 10,
    "firstArticleAt": "2026-12-29T12:22:00.000Z",
    "exclusive": false,
@@ -171,34 +203,67 @@
    ]
   },
   {
-   "keyword": "LG 마레이 복귀하나?",
+   "keyword": "압수수색",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T12:22:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-29T12:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'변준형 동점 3점+토마스 결승 득점' 정관장 극적 역전승…LG 꺾고 3연승...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-29T13:14:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001414035"
+     "title": "조석래 사망 의혹 영장심의위도 '불청구 적정'…경찰 추가 압수수색 제...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-29T13:26:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890910"
     },
     {
-     "title": "'고글 쓴 마레이' 복귀전서 18점·15리바운드…LG, 정관장에 역전패",
-     "press": "jemin.com",
+     "title": "경찰, 원주시청 압수수색…개인정보 유출 수사",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322548?sid=102"
+    },
+    {
+     "title": "산림사업 뇌물수수 혐의 영덕군청 압수수색",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T12:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322525?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "헌재, 조희대 보완 요구",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-29T12:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 탄핵심판 첫날…헌재가 집중적으로 따져 물은 '6가지'",
+     "press": "wikitree.co.kr",
      "publishedAt": "2026-12-29T13:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856114"
+     "link": "https://www.wikitree.co.kr/articles/1187474"
     },
     {
-     "title": "경기 종료 1초 전 변준형과 토마스의 연속 미라클 슛···정관장, LG 잡...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-29T12:56:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/144/0001157353"
+     "title": "헌재, 조희대 탄핵 6개 사유 모두 보완 요구 쟁점은",
+     "press": "mhj21.com",
+     "publishedAt": "2026-12-29T13:00:00.000Z",
+     "link": "https://www.mhj21.com/news/articleView.html?idxno=255579"
+    },
+    {
+     "title": "헌재, 국회에 \"조희대 탄핵 사유 보완\" 요구",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-29T12:54:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569903"
     }
    ]
   },
@@ -207,10 +272,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T12:03:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T12:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,109 +300,68 @@
    ]
   },
   {
-   "keyword": "압수수색",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T12:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 원주시청 압수수색…개인정보 유출 수사",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T13:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322548?sid=102"
-    },
-    {
-     "title": "산림사업 뇌물수수 혐의 영덕군청 압수수색",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T12:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322525?sid=102"
-    },
-    {
-     "title": "‘조석래 사망의혹’ 영장심의위 “압수수색 영장 청구 부적정” 판단",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-29T12:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697761?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "우크라이나 쿠바 공습 우려",
+   "keyword": "튀르키예 쿠바 망명 제안 부인",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-29T12:17:00.000Z",
+   "firstArticleAt": "2026-12-29T12:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전문가들 \"쿠바 드론, 미국 본토에 임박한 위협 아니었을 가능성\"",
-     "press": "the-today.com",
-     "publishedAt": "2026-12-29T13:04:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95887"
+     "title": "튀르키예 \"美, 쿠바 지도부 망명 받아달라 요청한 적 없어\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T13:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371382?sid=104"
     },
     {
-     "title": "\"쿠바 가져라, 우린 발트 3국 갖겠다\"…되살아난 미·러 밀약설",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-29T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000660455?sid=104"
+     "title": "튀르키예 \"쿠바 지도부 망명 제안받은 적 없어\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-29T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453678?sid=104"
     },
     {
-     "title": "‘돈로주의’에 공습당한 세계[뉴스분석]",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-29T12:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003492065?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "KOVO 구단 해체 공식 입장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T12:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"차라리 구단 없애자는 생각도\" 폭탄발언?…OK저축은행, '해체 운운' 초...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T13:00:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/311/0002094313"
-    },
-    {
-     "title": "주말 경기 확대 놓고 KOVO-OK저축은행 갈등 격화…‘해체 협박’ VS ‘총...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T12:50:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/056/0012322515"
-    },
-    {
-     "title": "\"시비 걸러 왔나\" vs \"해체 언급은 협박\"…KOVO·OK저축은행, 회의 녹취록...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-29T12:41:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/109/0005659500"
+     "title": "[美 쿠바 공격] 튀르키예 \"쿠바 지도부 망명 제안 받은 적 없어\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T12:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526649?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 511,
-  "matched": 202,
-  "avgLeadMin": 1097,
+  "flagged": 515,
+  "matched": 206,
+  "avgLeadMin": 1077,
   "recent": [
+   {
+    "keyword": "쿠바 대통령 반응",
+    "hitKeyword": "쿠바 대통령 군복 집회",
+    "hitAt": "2026-12-29T22:30:00+09:00",
+    "leadMin": 293
+   },
+   {
+    "keyword": "김민 신인상 퇴장",
+    "hitKeyword": "김태래 라디오 신인상",
+    "hitAt": "2026-12-29T22:30:00+09:00",
+    "leadMin": 15
+   },
+   {
+    "keyword": "김민 신인상 수상 소감",
+    "hitKeyword": "김태래 라디오 신인상",
+    "hitAt": "2026-12-29T22:30:00+09:00",
+    "leadMin": 5
+   },
+   {
+    "keyword": "KOVO 구단 해체 공식 입장",
+    "hitKeyword": "KOVO OK저축은행 갈등",
+    "hitAt": "2026-12-29T22:30:00+09:00",
+    "leadMin": 5
+   },
    {
     "keyword": "반도체",
     "hitKeyword": "코스피 반도체주 강세",
@@ -373,30 +397,6 @@
     "hitKeyword": "코스피 5230선 회복",
     "hitAt": "2026-12-29T17:30:00+09:00",
     "leadMin": 53
-   },
-   {
-    "keyword": "쿠바 대통령 반응",
-    "hitKeyword": "쿠바 대통령 항복 거부",
-    "hitAt": "2026-12-29T17:00:00+09:00",
-    "leadMin": 53
-   },
-   {
-    "keyword": "홈플러스 사태 기소는 김병주 제외",
-    "hitKeyword": "홈플러스 사태 MBK 기소",
-    "hitAt": "2026-12-29T17:00:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "성빈",
-    "hitKeyword": "성빈 대학 4곳 합격",
-    "hitAt": "2026-12-29T16:30:00+09:00",
-    "leadMin": 340
-   },
-   {
-    "keyword": "전북대 규탄 결의",
-    "hitKeyword": "서강대 전북대 화답",
-    "hitAt": "2026-12-29T16:00:00+09:00",
-    "leadMin": 380
    }
   ]
  }
