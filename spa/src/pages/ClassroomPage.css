@@ -119,6 +119,9 @@
 .cr-book-actions {gap:12px;flex-wrap:wrap}
 .cr-book-actions a {justify-content:center;min-height:52px;padding:0 20px;font-size:16px;font-weight:740;border:1px solid #b3c5bb;border-radius:12px;color:#18493c}
 .cr-book-actions a[download] {background:var(--cr-green);border-color:transparent;color:white}
+.cr-ebook+.cr-ebook {margin-top:26px}
+.cr-book-extras {display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:14px}
+.cr-book-extras a {display:flex;align-items:center;gap:7px;min-height:44px;font-size:15px;font-weight:650;color:var(--cr-green);text-decoration:underline;text-underline-offset:4px}
 @media(hover:hover){
     .cr-book-art a:hover {transform:rotate(-2deg) translateY(-4px)}
     .cr-book-actions a:hover {background:#e7f1e9}
@@ -141,6 +144,7 @@
     .cr-book-actions {gap:8px}
     .cr-book-actions a {padding:0 7px;min-height:48px;flex:1}
     .cr-book-actions a[download] {flex:1.6}
+    .cr-ebook+.cr-ebook {margin-top:18px}
 }
 @media(max-width:365px){.cr-book-actions a {flex-basis:100%}}
 .cr-upcoming {text-align:center;padding:86px 24px;background:radial-gradient(ellipse at 50% 120%,#165b46,transparent 72%),#091f1b;color:white;border-radius:25px}

@@ -1,6 +1,7 @@
 import {useEffect,useRef,useState} from 'react';
 import {Link,useLocation,useNavigate} from 'react-router-dom';
 import {courses,lessons,locate,readProgress,timeLabel,videoSource,type Lesson,type Selection} from '../lib/classroom.mjs';
+import {EDITION,ebooks,type Ebook} from '../lib/classroomEbooks';
 import {ClassroomArt} from './ClassroomArt';
 import './ClassroomMotion.css';
 import './ClassroomPage.css';
@@ -229,23 +230,26 @@ function Classes({selection,done,setDone}:{
         </section>}
     </>;
 }
-function Ebooks(){
-    const pdf='/ebooks/homefeed-starter-revised.pdf';
-    return <article className="cr-ebook" aria-labelledby="cr-ebook-title">
+function BookCard({book}:{book:Ebook}){
+    const pdf=book.base+'.pdf',heading='cr-ebook-'+book.id;
+    return <article className="cr-ebook" aria-labelledby={heading}>
         <div className="cr-book-art">
-            <a href={pdf} target="_blank" rel="noopener" aria-label="홈판 무료입문편 개정판 PDF 새 탭에서 읽기">
-                <img src="/ebooks/homefeed-starter-revised.jpg" width="700" height="980" alt="네이버 홈판, 내 글이 뜨는 길 표지"/>
+            <a href={pdf} target="_blank" rel="noopener" aria-label={book.kind+' '+EDITION+' PDF 새 탭에서 읽기'}>
+                <img src={book.base+'.jpg'} width="700" height="980" alt={book.title.join(' ')+' 표지'}/>
             </a>
         </div>
         <div className="cr-book-copy">
-            <div className="cr-edition"><Icon name="book"/>홈판 무료입문편 <span>개정판</span></div>
-            <h2 id="cr-ebook-title">네이버 홈판,<br/>내 글이 뜨는 길</h2>
-            <p>같은 카페 창가를 담은 두 장면 중 어디에 눈길이 갈까요? 대표 사진을 고르고 제목과 첫 문단을 쓴 뒤, 발행 7일 후 통계에서 다음 글감을 찾아보세요.</p>
-            <div className="cr-book-meta">리더남 지음　·　40쪽　·　PDF 4.5 MB</div>
+            <div className="cr-edition"><Icon name="book"/>{book.kind} <span>{EDITION}</span></div>
+            <h2 id={heading}>{book.title[0]}<br/>{book.title[1]}</h2>
+            <p>{book.intro}</p>
+            <div className="cr-book-meta">{book.meta}</div>
             <div className="cr-book-actions">
-                <a href={pdf} download="홈판_무료입문편_개정판.pdf"><Icon name="download"/>무료 PDF 다운로드</a>
+                <a href={pdf} download={book.download}><Icon name="download"/>무료 PDF 다운로드</a>
                 <a href={pdf} target="_blank" rel="noopener">바로 읽기<Icon name="external"/></a>
             </div>
+            {book.extras.length>0&&<div className="cr-book-extras">
+                {book.extras.map(x=><a key={x.href} href={x.href} download={x.download}><Icon name="download"/>{x.label}</a>)}
+            </div>}
         </div>
     </article>;
 }
@@ -286,6 +290,6 @@ export default function ClassroomPage(){
         </header>
         {tab==='free'&&<Classes selection={selection} done={done} setDone={setDone}/>}
         {tab==='paid'&&<PaidCourses/>}
-        {tab==='ebooks'&&<Ebooks/>}
+        {tab==='ebooks'&&ebooks.map(book=><BookCard key={book.id} book={book}/>)}
     </div>;
 }
