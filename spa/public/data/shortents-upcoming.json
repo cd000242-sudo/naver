@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T01:40:20.796Z",
+ "builtAt": "2026-12-29T01:50:24.454Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,50 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "삼성전자 스타트업 지원",
+   "keyword": "12·29 여객기 참사 2주기",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 8,
-   "press": 39,
-   "firstArticleAt": "2026-12-29T00:12:00.000Z",
+   "articles90": 46,
+   "recent20": 10,
+   "press": 31,
+   "firstArticleAt": "2026-12-29T00:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자, CES 2027서 C랩 스타트업 15개사 글로벌 진출 지원",
-     "press": "socialvalue.kr",
-     "publishedAt": "2026-12-29T01:38:00.000Z",
-     "link": "https://www.socialvalue.kr/news/view/1065576959888876"
+     "title": "\"우리의 하늘은 안전한가\"…여객기 참사 2주기 기억식 엄수(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T01:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014411748?sid=102"
     },
     {
-     "title": "입는 로봇부터 신소재 만드는 AI까지…삼성이 키운 스타트업 CES 출격",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-29T01:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697470?sid=101"
+     "title": "여객기 참사 희생자 추모하는 한성숙 총리",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T01:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016525072?sid=100"
     },
     {
-     "title": "삼성전자, 'CES 2027'에 C랩 전시관 마련…스타트업 15개사 참가",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-29T01:32:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890825"
+     "title": "與, 여객기 참사 2주기에 \"한 점 의혹 없는 진상 규명…끝까지 책임\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014411738?sid=100"
     }
    ]
   },
   {
    "keyword": "윤여정 갤럭시 송강호와 한솥밥",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 37,
-   "recent20": 3,
-   "press": 35,
-   "firstArticleAt": "2026-12-29T00:18:00.000Z",
+   "articles90": 33,
+   "recent20": 0,
+   "press": 31,
+   "firstArticleAt": "2026-12-29T00:21:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -76,47 +75,14 @@
    ]
   },
   {
-   "keyword": "12·29 여객기 참사 2주기",
+   "keyword": "美 쿠바 공습에도 상승",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
-   "recent20": 12,
-   "press": 29,
-   "firstArticleAt": "2026-12-29T00:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "12·29 참사 유가족대표 \"정부, 책임 인정하고 사과하라\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T01:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014411710?sid=102"
-    },
-    {
-     "title": "李 “12·29 여객기 참사, 진상 규명 아직 가야 할 길 멀어\"",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-29T01:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214546?sid=100"
-    },
-    {
-     "title": "李대통령, 제주항공 참사 2주기 \"초기 유해 수습 부실 사죄…진실 규명...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-29T01:32:00.000Z",
-     "link": "https://www.ajunews.com/view/20261229095944839"
-    }
-   ]
-  },
-  {
-   "keyword": "美 쿠바 공습에도 상승",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 40,
-   "recent20": 5,
-   "press": 27,
-   "firstArticleAt": "2026-12-29T00:14:00.000Z",
+   "articles90": 38,
+   "recent20": 3,
+   "press": 25,
+   "firstArticleAt": "2026-12-29T00:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,18 +107,87 @@
    ]
   },
   {
+   "keyword": "한화시스템 AI 개발 착수",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 22,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-12-29T00:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한화시스템, 233억원 규모 자율전투체계 AI 기술 개발 착수",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-29T01:38:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10131"
+    },
+    {
+     "title": "한화시스템, 233억 규모 '자율전투 AI' 개발 착수…미래 방산 경쟁력 강...",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-29T01:34:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576725886706"
+    },
+    {
+     "title": "한화시스템, 유·무인 복합체계 이끌 '자율전투AI' 개발 착수",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-29T01:32:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368158"
+    }
+   ]
+  },
+  {
+   "keyword": "이소라, 정오의 희망곡 DJ 복귀",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-29T00:26:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "1년에 한두번 집밖에 나간다던 이소라, 무슨 바람이 불었나…17년만에 ...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-29T01:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001290516"
+    },
+    {
+     "title": "김신영 후임 드디어 정해졌다…이소라, ‘정오의 희망곡’ 새 DJ 발탁[공...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-29T01:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659195"
+    },
+    {
+     "title": "가수 이소라, '정오의 희망곡'으로 17년 만에 라디오 DJ 복귀",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-29T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453298?sid=103"
+    }
+   ]
+  },
+  {
    "keyword": "황희찬 이달의 골",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 16,
    "recent20": 3,
    "press": 16,
-   "firstArticleAt": "2026-12-29T00:14:00.000Z",
+   "firstArticleAt": "2026-12-29T00:21:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[공식발표] '혈 뚫는 한 방' 황희찬 시즌 1호골, 분데스리가 이달의 골 ...",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-12-29T01:45:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/436/0000116157"
+    },
     {
      "title": "황희찬, 12경기 침묵 깬 한 방이 분데스리가 12월 최고의 골",
      "press": "maniareport.com",
@@ -164,45 +199,6 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-29T01:32:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795236"
-    },
-    {
-     "title": "'대박' 황희찬, 골 세리머니 참은 골이 '12월 이달의 골' 선정... 뮌헨·...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-29T01:29:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/108/0003498606"
-    }
-   ]
-  },
-  {
-   "keyword": "발언하는 정점식 원내대표",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-29T00:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정점식 \"조작기소특검, 李공소취소 총동원체제로 수사관 '강제징용'\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-29T01:34:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461499"
-    },
-    {
-     "title": "정점식 \"이 대통령, 대법원장 탄핵 한마디 언급도 안해...뻔뻔\"",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-29T01:24:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1147671"
-    },
-    {
-     "title": "정점식, “국민 심판 시작, 헌정 유린 대가 반드시 치를 것”",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-29T01:14:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261229500176"
     }
    ]
   },
@@ -211,30 +207,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 12,
+   "articles90": 14,
    "recent20": 4,
-   "press": 12,
+   "press": 14,
    "firstArticleAt": "2026-12-29T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[기고] 자치의 책임과 시장의 활력, 고향사랑기부제 재설계의 두 축",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-29T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001894022?sid=101"
+    },
+    {
+     "title": "성동구, '고향사랑기부' 내년 기금사업 2개 선정",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016525064?sid=102"
+    },
+    {
      "title": "연말 기부 몰리는데 시스템은 먹통…고향사랑기부 잇단 오류",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-29T01:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003171607?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 정점식 원내대표",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T00:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정점식 \"李대통령·민주당, 비겁함과 뻔뻔함으로 일관\"",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-29T01:48:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158778"
     },
     {
-     "title": "광주 남구, 고향사랑 기부금 '217억 시대' 활짝",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-29T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540995?sid=102"
+     "title": "SNS서 '친구들''돌맹이' 찾은 李대통령…정점식 \"대법원장 탄핵엔 비겁...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171621?sid=100"
     },
     {
-     "title": "인제군 고향사랑기부 지정사업 첫 목표 달성…독거노인 프로젝트 4개월...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-29T01:26:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794989"
+     "title": "정점식 \"조작기소특검, 李공소취소 총동원체제로 수사관 '강제징용'\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-29T01:34:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461499"
     }
    ]
   },
@@ -243,30 +271,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-29T00:18:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-29T00:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "하츠웨이브 하기와, 사생활 의혹 극구 부인 \"나쁜 짓 한 적 없어\"",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-29T01:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058071"
+    },
+    {
+     "title": "하츠웨이브 하기와, 사생활 의혹에…\"그렇게 나쁜 짓 한 적 없어\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T01:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009369672"
+    },
     {
      "title": "하츠웨이브 하기와 사생활·정체 논란",
      "press": "bntnews.co.kr",
      "publishedAt": "2026-12-29T01:32:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612290135"
+    }
+   ]
+  },
+  {
+   "keyword": "송가인",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-29T00:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "송가인 생일 팬미팅 ‘메리 가인스 데이’, 순발력 보여준 MC 누구?",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-29T01:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001157233"
     },
     {
-     "title": "하츠웨이브 하기와, 폭력·임신·낙태 의혹..정체 폭로까지",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-29T01:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021983"
+     "title": "진진경, 송가인 원곡 '서울의 달' 리메이크…알고보니혼수상태와 협업",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-12-29T01:44:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605616"
     },
     {
-     "title": "하기와 사생활 의혹 부인 \"낙태 등 하지 않아\" 하츠웨이브는?",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-29T01:22:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97611"
+     "title": "MC 하루, 송가인 팬미팅서 '엄마아리랑' 열창",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-29T01:42:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612290137"
     }
    ]
   },
@@ -277,11 +337,17 @@
    ],
    "articles90": 11,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T00:20:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-29T00:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김미경 수원시의장, 대한민국 글로벌 리더십 골든 어워즈 수상",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-29T01:40:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509450"
+    },
     {
      "title": "수원시, 재개발·재건축 후보지와 정책간담회",
      "press": "arunews.com",
@@ -293,12 +359,6 @@
      "press": "enewstoday.co.kr",
      "publishedAt": "2026-12-29T01:30:00.000Z",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509452"
-    },
-    {
-     "title": "수원시, 올 한해 성과 ‘생활 분야 대전환’ 귀결",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-29T01:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/468/0001290501?sid=102"
     }
    ]
   },
@@ -307,10 +367,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
+   "articles90": 9,
+   "recent20": 0,
    "press": 7,
-   "firstArticleAt": "2026-12-29T00:14:00.000Z",
+   "firstArticleAt": "2026-12-29T00:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -339,10 +399,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-29T00:12:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -367,137 +427,74 @@
    ]
   },
   {
-   "keyword": "중등 임용고시 합격자 발표",
+   "keyword": "이종석 전 헌법재판소장",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T01:08:00.000Z",
+   "articles90": 31,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T00:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전남광주 중등교사 임용 1차 841명 합격…2차 시험 내년 1월",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-29T01:27:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100138"
-    },
-    {
-     "title": "전남광주교육청, 중등교사 임용시험 1차 합격자 841명 발표",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-29T01:24:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612291015295720caa2b7671d_7"
-    },
-    {
-     "title": "세종교육청, 중등교사 임용 1차 71명 합격",
+     "title": "취재진 질문 듣는 이종석 전 헌법재판소장",
      "press": "newspim.com",
-     "publishedAt": "2026-12-29T01:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261229000309"
+     "publishedAt": "2026-12-29T01:17:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261229000311"
+    },
+    {
+     "title": "질문에 답하는 이종석 전 헌법재판소장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T01:15:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261229000304"
+    },
+    {
+     "title": "출근하는 이종석 전 헌법재판소장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T01:15:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261229000301"
     }
    ]
   },
   {
-   "keyword": "송가인",
+   "keyword": "성빈",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T00:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"2027년에도 송가인이어라\"…새해 첫 일출 함께하고 싶은 스타 1위",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-29T01:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261229102312942"
-    },
-    {
-     "title": "송가인, 새해 첫 일출 함께 보고 싶은 스타 1위",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-29T01:16:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312560"
-    },
-    {
-     "title": "송가인, 새해 첫 일출 함께 보고 싶은 스타 1위…박지현·뷔 뒤이어",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-29T01:12:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793330"
-    }
-   ]
-  },
-  {
-   "keyword": "노종면 고법 판사 탄핵 발언",
-   "sources": [
-    "daum"
-   ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-29T01:02:00.000Z",
+   "firstArticleAt": "2026-12-29T00:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김준일 \"김민석, 장동혁 닮아가…曺 탄핵 기각되면 지도부 총사퇴 불가...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224759?sid=100"
+     "title": "'성동일 딸' 성빈, 가족 반대 무릅쓰고 예고 가더니…무용으로 명문대 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T01:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005625863?sid=102"
     },
     {
-     "title": "노종면 '고법 판사 탄핵' 발언에…국힘 \"탄핵, 방탄 도구로 여겨\"",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-29T01:12:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369607"
+     "title": "성동일 딸 성빈, 성균관대→중앙대…입시 4관왕",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-29T01:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332767"
     },
     {
-     "title": "국힘 \"이 대통령, 탄핵에 비겁한 침묵…국민 시선 돌리려는 간계\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T01:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369512?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 임명장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T00:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, 한준호 행안부 장관 임명장 수여…AI 행정 혁신 과제",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-29T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002451211?sid=105"
-    },
-    {
-     "title": "한준호 장관 임명장 수여…이 대통령 ‘정면 돌파’ 기조",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T00:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012321961?sid=100"
-    },
-    {
-     "title": "李 대통령, 각종 논란에 정면돌파 '한준호 임명장' 수여",
-     "press": "mhj21.com",
-     "publishedAt": "2026-12-29T00:18:00.000Z",
-     "link": "https://www.mhj21.com/news/articleView.html?idxno=255561"
+     "title": "대학 4관왕이 납득되는 ‘압도적 피지컬’…‘아빠 어디가’ 성빈, 잘 ...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-29T00:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001290481"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 496,
+  "flagged": 500,
   "matched": 207,
   "avgLeadMin": 1623,
   "recent": [
