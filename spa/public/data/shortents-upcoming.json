@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T08:47:30.776Z",
+ "builtAt": "2026-12-29T08:57:34.414Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 13,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "국회 본회의 통과",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 53,
-   "recent20": 7,
-   "press": 48,
-   "firstArticleAt": "2026-12-29T07:22:00.000Z",
+   "articles90": 48,
+   "recent20": 4,
+   "press": 45,
+   "firstArticleAt": "2026-12-29T07:28:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "국회 청해부대 등 파병 연장안·일몰법안 3건 처리, 국힘 지방세기본법...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-29T08:42:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455562"
+     "title": "민생법안 3건 국회 문턱 넘어…나머지 5건 필리버스터",
+     "press": "iusm.co.kr",
+     "publishedAt": "2026-12-29T08:56:00.000Z",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072116"
+    },
+    {
+     "title": "대전시의회, 지방의회법 통과 대응방안 모색 정책토론회 개최",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-29T08:50:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522358"
     },
     {
      "title": "청해부대 파견연장안 본회의 통과…일몰법 3건도 처리",
      "press": "sedaily.com",
      "publishedAt": "2026-12-29T08:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004697691?sid=100"
-    },
-    {
-     "title": "청해부대 파견연장 동의안, 여야 합의로 본회의 통과",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-29T08:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005784319?sid=100"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵심판 변론준비기일",
+   "keyword": "조희대 탄핵심판 첫 변론준비기일",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 65,
-   "recent20": 5,
-   "press": 42,
-   "firstArticleAt": "2026-12-29T07:53:00.000Z",
+   "articles90": 62,
+   "recent20": 12,
+   "press": 41,
+   "firstArticleAt": "2026-12-29T07:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵심판 첫 변론기일…헌재, 국회에 소추사유 보완 요구",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-29T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005371080?sid=102"
+     "title": "대법원장 탄핵심판 본궤도…법리 공방에 여권 내부 이견도",
+     "press": "iusm.co.kr",
+     "publishedAt": "2026-12-29T08:56:00.000Z",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072117"
     },
     {
-     "title": "조희대 탄핵심판 첫날 …'소추권 남용' 공방",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-29T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005784355?sid=102"
+     "title": "헌재, 내년 1월 12일 조희대 탄핵 2차 변론준비기일",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-29T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196950?sid=102"
     },
     {
-     "title": "헌재, 조희대 탄핵심판서 '소송지휘·재판 진행 행위 탄핵사유 될 수 있...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-29T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048481?sid=102"
+     "title": "조희대 탄핵심판 첫 준비기일 종료…다음달 12일 2차 기일",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-29T08:54:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127772"
     }
    ]
   },
@@ -79,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 6,
-   "press": 34,
-   "firstArticleAt": "2026-12-29T07:18:00.000Z",
+   "articles90": 40,
+   "recent20": 8,
+   "press": 35,
+   "firstArticleAt": "2026-12-29T07:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "콩나물 교도소 이제 사라진다…‘교정시설 조성 부지’ 의성군·보은군...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743036?sid=102"
+     "title": "의성군, 4000억원 규모 신규 교정시설 유치…2035년 운영 목표",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-29T08:52:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=735922"
     },
     {
-     "title": "제천 송학면 도화1리, 4천억 원 규모 교정시설 유치 확정",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-12-29T08:46:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929586"
+     "title": "의성·보은·제천·정선에 교정시설 들어선다",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-29T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697706?sid=102"
     },
     {
-     "title": "[그래픽] 교정시설 신규 조성 지역",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526502?sid=102"
+     "title": "의성군, 2419억 규모 신규 교정시설 유치",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-29T08:50:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=566326"
     }
    ]
   },
@@ -112,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 31,
-   "recent20": 9,
+   "recent20": 4,
    "press": 29,
    "firstArticleAt": "2026-12-29T07:32:00.000Z",
    "exclusive": false,
@@ -144,29 +144,29 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 3,
    "press": 9,
-   "firstArticleAt": "2026-12-29T07:20:00.000Z",
+   "firstArticleAt": "2026-12-29T07:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강준현 의원 “행정수도 세종 완성, 2027년 입법·예산으로 결실 맺겠다...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-29T08:56:00.000Z",
+     "link": "http://www.breaknews.com/1265163"
+    },
+    {
+     "title": "[속보] 이 대통령 \"세종 제2집무실 속도감 있게 추진\"… 신속 집행 주문",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-29T08:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196948?sid=100"
+    },
     {
      "title": "CTX 서대전 연장·세종연결선…충청권 철도망 대폭 확충",
      "press": "joongdo.co.kr",
      "publishedAt": "2026-12-29T08:38:00.000Z",
      "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009987"
-    },
-    {
-     "title": "李대통령 “직장인 스텔스 증세 막겠다”...소득세 물가연동제 추진",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-29T08:36:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74932"
-    },
-    {
-     "title": "李대통령, \"세종 제2집무실 조성에 속도\" 주문",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T08:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626162?sid=100"
     }
    ]
   },
@@ -175,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T07:22:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-29T07:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -207,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-29T07:27:00.000Z",
+   "firstArticleAt": "2026-12-29T07:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -227,82 +227,17 @@
      "link": "http://www.paxetv.com/news/articleView.html?idxno=290554"
     },
     {
-     "title": "‘탄핵소추 규탄’ 계명대, 학생총회",
+     "title": "계명대 '대법원장 탄핵소추안 가결 규탄' 학생총회",
      "press": "newsis.com",
      "publishedAt": "2026-12-29T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413199?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "프리랜서",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T08:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대학·대학원 취업률 72.5% '역대 최고'…직장가입자 줄고 프리랜서 급증",
-     "press": "smarttimes.co.kr",
-     "publishedAt": "2026-12-29T08:26:00.000Z",
-     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51819"
-    },
-    {
-     "title": "취업률 72.5% 역대급?…8명 중 1명 프리랜서",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-29T08:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110676?sid=102"
-    },
-    {
-     "title": "‘대졸’ 취업자, 10명 중 1명 이상 ‘프리랜서’…‘회사원’은 감소",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T08:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322255?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "경찰개혁 100일 보고회",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-29T07:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김종철 \"경찰개혁은 국민 만나는 현장에서 완성 돼\" [뉴시스Pic]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T07:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413138?sid=102"
-    },
-    {
-     "title": "경찰개혁 100일 보고회서 인사말하는 김종철 경찰청장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T07:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009370900?sid=102"
-    },
-    {
-     "title": "경찰개혁 100일 보고회 참석한 김종철 경찰청장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T07:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009370885?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014413204?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 485,
+  "flagged": 486,
   "matched": 197,
   "avgLeadMin": 1120,
   "recent": [
