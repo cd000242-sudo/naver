@@ -27,7 +27,9 @@ describe('발행 화면 채우기', () => {
     expect([blog.value, blog.selectedOptions[0].dataset.realBlogCategoryId]).toEqual(['야구 이야기', '7']);
     expect(el<HTMLSelectElement>('image-source-select').value).toBe('collect-photos');
     expect(el('unified-publish-mode').value).toBe('publish');
-    expect((window as any).syncPublishMode).toHaveBeenCalledWith('full-auto');
+    // [2026-12-29 사장님] "기본적으로 반자동발행으로": the screen used to be left on full-auto after every topic picked here.
+    expect((window as any).syncPublishMode).toHaveBeenLastCalledWith('semi-auto');
+    expect((window as any).syncPublishMode).not.toHaveBeenCalledWith('full-auto');
     expect(el('unified-keywords').dataset).toMatchObject({ keywordOrigin: 'leword', keywordOriginValue: angle.keyword });
   });
   it('전에 쓰던 주소 · 쇼핑 링크 · 키워드를 제목으로 같은 것이 새 글을 바꾸지 못한다', async () => {

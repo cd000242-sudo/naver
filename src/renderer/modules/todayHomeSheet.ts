@@ -113,7 +113,7 @@ async function todayHomeSubmit(start: boolean): Promise<void> {
     toast?.success?.(`발행 화면에 채웠습니다: ${applied.keyword}`);
     return;
   }
-  if (!todayHomeStartPublish()) toast?.error?.('발행을 시작하지 못했습니다. 글 발행하기에서 발행 버튼을 눌러 주세요.');
+  if (!todayHomeStartPublish()) toast?.error?.('발행을 시작하지 못했습니다. 글 발행하기에서 [키워드로 AI 글 생성하기]를 눌러 주세요.');
 }
 
 function todayHomeSheetBind(root: HTMLDialogElement): void {

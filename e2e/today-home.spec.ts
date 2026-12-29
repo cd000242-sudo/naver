@@ -123,7 +123,7 @@ test('바로 발행하기 fills everything and starts the publish run', async ()
       engine: localStorage.getItem('globalImageSource'), auto: value('publish-mode-top-select'), tab: document.querySelector('.tab-button.active')?.getAttribute('data-tab'),
     };
   });
-  expect(filled).toMatchObject({ mode: 'homefeed', publish: 'publish', field: '스포츠', blog: '야구 이야기', blogId: '7', engine: 'flow', auto: 'full-auto', tab: 'unified' });
+  expect(filled).toMatchObject({ mode: 'homefeed', publish: 'publish', field: '스포츠', blog: '야구 이야기', blogId: '7', engine: 'flow', auto: 'semi-auto', tab: 'unified' });
   expect(filled.keyword).toMatch(/찾을 말$/);
   expect(filled.request.startsWith(`[제목]\n${title}\n- 이 제목으로 씁니다`)).toBe(true);
   // Pressing the button is not publishing: the angle is marked, and the person's own picture setting is back, when the article is up.

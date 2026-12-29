@@ -97,7 +97,8 @@ export async function todayHomeFillPublishTab(pick: TodayHomePick): Promise<Toda
   const blogCategory = todayHomePutBlogCategory(pick.blogCategories, pick.blogCategory);
   const image = todayHomePutImageEngine(pick.imageEngine);
   document.querySelector<HTMLButtonElement>(`.publish-mode-btn[data-mode="${pick.publishMode}"]`)?.click();
-  (window as any).syncPublishMode?.('full-auto');
+  // The run presses the full-auto button itself, so the screen stays on the owner's default: write, check, publish.
+  (window as any).syncPublishMode?.('semi-auto');
   return { keyword: keyword?.value ?? '', field, blogCategory, image };
 }
 
