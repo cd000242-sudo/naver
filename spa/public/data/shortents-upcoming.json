@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T13:45:08.072Z",
+ "builtAt": "2026-12-29T13:55:11.802Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
+  {
+   "keyword": "공공",
+   "sources": [
+    "google"
+   ],
+   "articles90": 21,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T12:38:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "평택시, 공공·민간 건설현장 지역업체 참여 확대",
+     "press": "newstown.co.kr",
+     "publishedAt": "2026-12-29T13:49:00.000Z",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727107"
+    },
+    {
+     "title": "[공공기관 이전]경남 홀대에 성난 도민들 ′정부 규탄′",
+     "press": "mbcgn.kr",
+     "publishedAt": "2026-12-29T13:46:00.000Z",
+     "link": "https://mbcgn.kr/01_new/new01_view.asp?idx=413271"
+    },
+    {
+     "title": "市, 내년 공공심야약국 5→6곳으로 확대 운영",
+     "press": "ujeil.com",
+     "publishedAt": "2026-12-29T13:40:00.000Z",
+     "link": "http://www.ujeil.com/news/articleView.html?idxno=397728"
+    }
+   ]
+  },
   {
    "keyword": "계명대 학생총회 대법원장 탄핵",
    "sources": [
     "signal.bz"
    ],
    "articles90": 14,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-29T12:20:00.000Z",
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T12:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'탄핵 반발' 전국 대학 20여 곳 총회...전국 의견수렴 진행",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-29T13:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453695?sid=102"
+    },
     {
      "title": "계명대 학생총회서 조 탄핵 규탄안 가결 99.5%[초유의 대법원장 탄핵]",
      "press": "fnnews.com",
@@ -33,12 +71,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-29T13:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003576012?sid=102"
-    },
-    {
-     "title": "계명대·명지대·항공대 '조희대 탄핵 규탄' 가결",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T13:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461664?sid=102"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 23,
-   "recent20": 1,
+   "articles90": 22,
+   "recent20": 0,
    "press": 12,
-   "firstArticleAt": "2026-12-29T12:21:00.000Z",
+   "firstArticleAt": "2026-12-29T12:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T12:16:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-29T12:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,66 +139,34 @@
    ]
   },
   {
-   "keyword": "광주fc",
+   "keyword": "헌재, 국회에 보완 요구",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T12:28:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T12:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "광주FC, 해마다 100억 원 지원에도 재정난…‘고강도 감사’ 착수",
-     "press": "geconomy.co.kr",
-     "publishedAt": "2026-12-29T13:04:00.000Z",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=327242"
+     "title": "\"소추 사유 보완·간부회의 목적 소명\"...양측에 '송곳' 질문",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-29T13:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453693?sid=102"
     },
     {
-     "title": "\"해산 검토\" 민형배 질타 하루 만에…광주FC, 이정규 감독 해임(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T12:59:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/421/0009371377"
+     "title": "조희대 탄핵심판 첫 변론준비기일...소추사유·주장 보완 요구",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-29T13:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453692?sid=102"
     },
-    {
-     "title": "광주FC, 이정규 감독 경질…‘구단 운영’ 감사",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T12:57:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/056/0012322534"
-    }
-   ]
-  },
-  {
-   "keyword": "헌재, 조희대 보완 요구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T12:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "조희대 탄핵심판 첫날…헌재가 집중적으로 따져 물은 '6가지'",
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-29T13:00:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1187474"
-    },
-    {
-     "title": "헌재, 조희대 탄핵 6개 사유 모두 보완 요구 쟁점은",
-     "press": "mhj21.com",
-     "publishedAt": "2026-12-29T13:00:00.000Z",
-     "link": "https://www.mhj21.com/news/articleView.html?idxno=255579"
-    },
-    {
-     "title": "헌재, 국회에 \"조희대 탄핵 사유 보완\" 요구",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-29T12:54:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569903"
     }
    ]
   },
@@ -175,10 +175,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-29T12:16:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T12:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -272,23 +272,23 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-29T12:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "튀르키예 \"쿠바 지도부 망명 제안 받은 적 없어\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T13:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004225044?sid=104"
+    },
+    {
      "title": "튀르키예 \"美, 쿠바 지도부 망명 받아달라 요청한 적 없어\"",
      "press": "news1.kr",
      "publishedAt": "2026-12-29T13:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009371382?sid=104"
-    },
-    {
-     "title": "튀르키예 \"쿠바 지도부 망명 제안받은 적 없어\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-29T13:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453678?sid=104"
     },
     {
      "title": "[美 쿠바 공격] 튀르키예 \"쿠바 지도부 망명 제안 받은 적 없어\"",
@@ -301,7 +301,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 517,
+  "flagged": 519,
   "matched": 206,
   "avgLeadMin": 1077,
   "recent": [
