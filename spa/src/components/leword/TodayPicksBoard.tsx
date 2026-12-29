@@ -14,7 +14,7 @@ import Reveal from '../motion/Reveal';
 import KeywordGraph from './shared/KeywordGraph';
 import SeatLine from './seat/SeatLine';
 import SeatPicks from './seat/SeatPicks';
-import { loadSeats, type SeatMap } from '../../lib/seatNow.mjs';
+import { bySeat, loadSeats, type SeatMap } from '../../lib/seatNow.mjs';
 
 /**
  * 오늘의 네이버 추천키워드 — 사이드 메뉴에서 실검 틈새키워드와 키워드 분석 **사이의 서브탭**,
@@ -163,7 +163,9 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     }),[topics,editionDay,trends,unlocked,minRatio]);
     const openTopics = useMemo(() => topics.map(({ topic: name }, index) => ({ topic: name, rows: ranked[index].map(({ row }) => row) })), [topics, ranked]);
     const highlights = useMemo(() => shortlist(unlocked ? ranked : ranked.map(list => list.filter(({ row }) => row.ratio >= minRatio))), [ranked,unlocked,minRatio]);
-    const rows = active ? ranked[topics.indexOf(active)] : [];
+    // The seats only reorder the rows that are already on screen: they never add one for a guest, and a past board was measured on another day.
+    const rows = active ? bySeat(ranked[topics.indexOf(active)], day ? undefined : seats, ({ row }) => row.keyword) : [];
+    const seatLed = !day && rows.length > 0 && Boolean(seats.get(rows[0].row.keyword)?.small);
     const activeSummary = active ? summarizePickTopic(active, minRatio, data?.keep) : null;
     const shown = unlocked ? total : topics.reduce((sum, topic) => sum + Math.min(topic.rows.length, FREE_PICK_ROWS), 0);
     const summary = data
@@ -234,7 +236,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                         <strong>{active.topic}</strong>
                         <span>{activeSummary && `${pickCountText(activeSummary)}${activeSummary.shortfall > 0 ? ` · 목표보다 ${activeSummary.shortfall}개 적습니다` : ''}`}</span>
                     </div>
-                    <p className="rq-caption">{unlocked ? '분야와 맞고 독자가 결정할 일이 뚜렷한 검색어부터 보여드려요.' : '분야에 맞는 황금키워드부터 보여드려요.'} ‘글 방향’에서 첫 문단과 확인할 자료를 보세요.</p>
+                    <p className="rq-caption">{seatLed ? '작은 블로그가 실제로 첫 화면에 오른 검색어부터 보여드려요.' : unlocked ? '분야와 맞고 독자가 결정할 일이 뚜렷한 검색어부터 보여드려요.' : '분야에 맞는 황금키워드부터 보여드려요.'} ‘글 방향’에서 첫 문단과 확인할 자료를 보세요.</p>
                     <Reveal key={`${day ?? 'today'}|${active.topic}`} className="lw-picks-scroll">
                         <table className="lw-picks-table">
                             <thead>

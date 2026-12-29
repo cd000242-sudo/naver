@@ -12,6 +12,7 @@ export function parseSeats(data: unknown, now: number): SeatMap;
 export function seatProof(seat: Seat): string;
 export function seatDates(seat: Seat, volumeAt: string | null | undefined): string;
 export function seatRank(seat: Seat | undefined): number;
+export function bySeat<T>(rows: readonly T[], seats: SeatMap | undefined, keywordOf?: (row: T) => string): T[];
 export function inSeatView(seat: Seat | undefined, view: SeatView): boolean;
 export function countSeats(rows: readonly { keyword: string }[], seats: SeatMap | undefined): SeatCounts;
 export function resolveSeatView(picked: SeatView | null | undefined, counts: SeatCounts): SeatView;

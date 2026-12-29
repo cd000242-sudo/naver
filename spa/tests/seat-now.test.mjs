@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { citedFacts, citedLine, countSeats, inSeatView, parseCited, parseSeats, resolveSeatView, seatDates, seatProof, seatRank } from '../src/lib/seatNow.mjs';
+import { bySeat, citedFacts, citedLine, countSeats, inSeatView, parseCited, parseSeats, resolveSeatView, seatDates, seatProof, seatRank } from '../src/lib/seatNow.mjs';
 
 const NOW = Date.parse('2026-12-24T03:00:00Z');
 const at = (hoursAgo) => new Date(NOW - hoursAgo * 3_600_000).toISOString();
@@ -26,10 +26,20 @@ test('the first page and the search count carry their own dates', () => {
   assert.equal(seatDates(seat('open'), undefined), '첫 화면 12월 24일 확인');
 });
 
-test('proof by a small blog leads its group; not measured is not treated as shut', () => {
+test('proof by a small blog leads every seat; not measured is not treated as shut', () => {
   const small = { age: 2, visitors: 40 };
-  const best = [seat('open', { small }), seat('open'), seat('narrow', { small }), seat('narrow'), seat('quiet'), seat('quiet', { newest: 200 }), undefined, seat('shut')];
+  const best = [seat('open', { small }), seat('narrow', { small }), seat('open'), seat('narrow'), seat('quiet'), seat('quiet', { newest: 200 }), undefined, seat('shut')];
   assert.deepEqual(best.map(seatRank), [0, 1, 2, 3, 4, 5, 6, 7]);
+});
+
+test('a table keeps its own order inside a group: proven seats rise, a shut page sinks, the rest stay as they were', () => {
+  const small = { age: 2, visitors: 40 };
+  const seats = new Map(Object.entries({ shut: seat('shut'), quiet: seat('quiet'), narrow: seat('narrow'), open: seat('open'), tiny: seat('narrow', { small }) }));
+  const rows = ['plain1', 'shut', 'narrow', 'quiet', 'open', 'plain2', 'tiny'].map((keyword) => ({ row: { keyword } }));
+  const names = (list) => list.map(({ row }) => row.keyword);
+  assert.deepEqual(names(bySeat(rows, seats, ({ row }) => row.keyword)), ['tiny', 'narrow', 'open', 'plain1', 'quiet', 'plain2', 'shut']);
+  assert.equal(rows[0].row.keyword, 'plain1');
+  assert.deepEqual(names(bySeat(rows, new Map(), ({ row }) => row.keyword)), names(rows));
 });
 
 test('the proven list opens first only when it is long enough, and the reader has the last word', () => {

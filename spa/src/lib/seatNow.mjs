@@ -36,11 +36,20 @@ const dayText = (at) => new Date(at).toLocaleDateString('ko-KR', { timeZone: 'As
 /** Two dates, because the two things were measured on different days. */
 export const seatDates = (seat, volumeAt) => [`첫 화면 ${dayText(seat.at)} 확인`, Number.isFinite(Date.parse(volumeAt ?? '')) && `검색량 ${dayText(volumeAt)} 기준`].filter(Boolean).join(' · ');
 
-/** Smaller comes first: an open page, proof by a small blog, then a page nobody wrote for. Not measured sits before shut. */
+/** Smaller comes first: proof by a small blog, then a page with posts of this week, then a page nobody wrote for. Not measured sits before shut. */
 export function seatRank(seat) {
   if (!seat) return 6;
   if (seat.seat === 'quiet') return seat.newest !== null && seat.newest <= 30 ? 4 : 5;
-  return seat.seat === 'shut' ? 7 : RANK[seat.seat] * 2 + (seat.small ? 0 : 1);
+  return seat.seat === 'shut' ? 7 : RANK[seat.seat] + (seat.small ? 0 : 2);
+}
+
+/** For a table that has an order of its own: proven seats rise, a shut page sinks, everything between stays where it was. */
+export function bySeat(rows, seats, keywordOf = (row) => row.keyword) {
+  const group = (row) => {
+    const rank = seatRank(seats?.get(keywordOf(row)));
+    return rank < 4 ? rank >> 1 : rank === 7 ? 3 : 2;
+  };
+  return rows.map((row, index) => [group(row), index, row]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(([, , row]) => row);
 }
 
 /** now: posts of this week are on the page. quiet: nobody wrote this week, and the page does show blog posts. */
