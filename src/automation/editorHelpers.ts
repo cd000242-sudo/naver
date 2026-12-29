@@ -1132,6 +1132,9 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
       self.__affiliateProductImageLinkAttached = true;
     };
 
+    // The banner under the 2nd section already carries the product link; the ending must not repeat the same picture.
+    let affiliateBannerPlaced = false;
+
     // ✅ [2026-02-24 FIX] 서론에 썸네일이 실제로 삽입되었는지 추적
     let thumbnailInsertedInIntro = false;
     // ✅ [2026-02-24 FIX] 이미 삽입된 이미지 파일 경로를 추적하여 중복 삽입 방지
@@ -2430,6 +2433,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
 
                 // ✅ 배너에 제휴 링크 삽입
                 await attachAffiliateProductLinkOnce();
+                affiliateBannerPlaced = true;
                 self.log(`   ✅ 2번 섹션 CTA 배너 + 제휴 링크 삽입 완료`);
               } catch (bannerError) {
                 self.log(`   ⚠️ 2번 섹션 CTA 배너 생성 실패: ${(bannerError as Error).message} `);
@@ -2633,7 +2637,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
     }
 
     // 4. CTA 버튼 삽입 (해시태그 전에 배치, skipCta가 false인 경우만)
-    // ✅ 쇼핑커넥트 모드: CTA가 없어도 자동으로 후킹 CTA 생성
+    //    쇼핑커넥트의 제휴 링크 카드는 planEditorTail 이 항상 맨 앞에 넣는다.
     let effectiveCtas = resolved.ctas || [];
     let previousPostTailInserted = false;
     let previousPostCardReady = false;
@@ -2641,20 +2645,6 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
     let previousPostCardCount = 0;
     let tailLinkCardInserted = false;
     let tailLinkCardReady = false;
-    if (!resolved.skipCta && resolved.affiliateLink && effectiveCtas.length === 0) {
-      // 쇼핑커넥트 자동 CTA: 구매 압박 없이 현재 상품 조건 확인만 안내한다.
-      const hookTexts = [
-        '현재 가격과 옵션 확인하기 →',
-        '상품 정보 자세히 보기 →',
-        '실구매 후기 더 보기 →',
-        '상세 규격 확인하기 →',
-        '배송·교환 조건 확인하기 →'
-      ];
-      const randomHook = hookTexts[Math.floor(Math.random() * hookTexts.length)];
-      effectiveCtas = [{ text: randomHook, link: resolved.affiliateLink }];
-      self.log(`   🛒 [쇼핑커넥트] 자동 CTA 생성: "${randomHook}"`);
-    }
-
     // [2026-06-11 S16] The continuous flow ships the SAME previous-post URL in
     // BOTH the CTA fields and previousPostUrl ("3개 필드 통일" 설계). Until
     // today one copy silently died outside the editor model; with typing fixed
@@ -2719,7 +2709,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
           if (isFirstCta) {
             // ✅ 첫 번째 CTA: 배너 이미지 + 제휴링크 (Enhanced CTA)
             self.log(`   🛒 [쇼핑커넥트] 첫 번째 CTA (제품): \"${c.text}\"`);
-            await self.insertEnhancedCta(
+            const productResult = await self.insertEnhancedCta(
               resolved.affiliateLink, // 제휴링크
               c.text,
               resolved.title || '',
@@ -2728,7 +2718,8 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
               resolved.hashtags,
               resolved.useAiBanner,
               resolved.customBannerPath,
-              resolved.autoBannerGenerate // ✅ [2026-01-21] 배너 자동 랜덤 생성
+              resolved.autoBannerGenerate, // ✅ [2026-01-21] 배너 자동 랜덤 생성
+              affiliateBannerPlaced
             );
             recordMainProcessEditorCommitSemantic(resolved, {
               kind: 'deterministic-adornment',
@@ -2736,7 +2727,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
               templateId: 'banner-cta-closed-pools-v1',
             });
             tailLinkCardInserted = true;
-            tailLinkCardReady = true;
+            tailLinkCardReady = productResult.cardReady;
           } else {
             // ✅ 추가 CTA들: 배너 없이 구분선 + 후킹 + 링크만 (사용자 추가 CTA)
             const page = self.ensurePage();
@@ -2992,7 +2983,11 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
       self.log('\n🔍 CTA 버튼 최종 확인 중...');
       const frame = (await self.getAttachedFrame());
       // [2026-10-13] Check every CTA text, not only the first — a lost 2nd/3rd CTA was invisible here.
-      const ctaTexts: string[] = (resolved.ctas.length > 0 ? resolved.ctas : [{ text: resolved.ctaText }])
+      // [2026-12-29] Only texts that were meant to be typed: the previous post and the product card write their own line, and
+      //   looking for their CTA text reported "1/1 missing" on every shopping post.
+      const ownLine = new Set([resolved.previousPostUrl, resolved.affiliateLink].map(normalizeComparableUrl).filter(Boolean));
+      const ctaTexts: string[] = (resolved.ctas.length > 0 ? resolved.ctas : [{ text: resolved.ctaText, link: resolved.ctaLink }])
+        .filter((c: { link?: string }) => !ownLine.has(normalizeComparableUrl(c?.link)))
         .map((c: { text?: string }) => String(c?.text || '').trim())
         .filter(Boolean);
       const missing: string[] = [];
@@ -3001,7 +2996,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
       }
 
       if (missing.length === 0) {
-        self.log(`✅ CTA ${ctaTexts.length}개가 정상적으로 삽입되었습니다.`);
+        if (ctaTexts.length > 0) self.log(`✅ CTA ${ctaTexts.length}개가 정상적으로 삽입되었습니다.`);
       } else {
         self.log(`⚠️ CTA ${missing.length}/${ctaTexts.length}개가 확인되지 않습니다: ${missing.map((t) => `"${t}"`).join(', ')} — 발행 후 브라우저에서 직접 확인해주세요.`);
         self.log('💡 만약 버튼이 보이지 않으면, 네이버 블로그 에디터에서 직접 링크를 추가해주세요.');

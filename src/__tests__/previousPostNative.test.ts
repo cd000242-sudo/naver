@@ -81,7 +81,7 @@ describe('previous post native editing',()=>{
     const press=vi.fn();
     await expect(insertPreviewDialog(frame as never,{keyboard:{press}} as never,url,{delay:vi.fn()})).rejects.toThrow('POST_TAIL_INCOMPLETE');
     expect(press).toHaveBeenCalledWith('Escape');
-    expect(await insertPreviewDialog(frame as never,{} as never,'https://other.example',{delay:vi.fn()})).toBe(false);
+    expect(await insertPreviewDialog(frame as never,{} as never,'https://',{delay:vi.fn()})).toBe(false);
   });
   it.each([true,false])('only removes an exact, verified selection, including wrapped URLs (%s)',async(exact)=>{
     install(alias,url,false);

@@ -168,8 +168,12 @@ describe('B9 이전 글 안내 문구 — 말투를 본문과 맞추고 이모�
     expect(PREV_POST_HOOKS_POLITE).toContain(pickPreviousPostHook({ contentMode: 'homefeed' }, legacy, () => 0));
   });
 
-  it('홈판이 아니면 예전 문구 그대로다 (쇼핑 · 검색 글 동작 불변)', () => {
-    expect(pickPreviousPostHook({ contentMode: 'affiliate' }, legacy, () => 0)).toBe(legacy[0]);
+  it('쇼핑 글도 이모지 없는 본문 말투로 고른다 — 광고 줄 같은 문구가 글 끝에 붙지 않게 (2026-12-29)', () => {
+    expect(PREV_POST_HOOKS_POLITE).toContain(pickPreviousPostHook({ contentMode: 'affiliate' }, legacy, () => 0));
+    expect(PREV_POST_HOOKS_PLAIN).toContain(pickPreviousPostHook({ contentMode: 'affiliate', register: 'plain' }, legacy, () => 0));
+  });
+
+  it('검색 글은 예전 문구 그대로다', () => {
     expect(pickPreviousPostHook({ contentMode: 'seo', register: 'plain' }, legacy, () => 0)).toBe(legacy[0]);
     expect(pickPreviousPostHook({}, legacy, () => 0)).toBe(legacy[0]);
   });

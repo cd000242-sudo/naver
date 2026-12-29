@@ -33,9 +33,10 @@ describe('공정위 문구 서식', () => {
   it('꼬리 타이핑(구분선·다음 글·해시태그) 앞에서도 서식을 리셋한다', () => {
     const cta = readFileSync(resolve(__dirname, '..', 'automation', 'ctaHelpers.ts'), 'utf-8').replace(/\r/g, '');
     const resetAt = cta.indexOf('pasteTypingStyleReset(page, tailFrame)');
-    const dividerAt = cta.indexOf('// ✅ 2. 구분선 삽입');
+    // [2026-12-29] The separator is typed by insertTailLinkCardBlock now; the reset still has to come before it.
+    const blockAt = cta.indexOf('insertTailLinkCardBlock({');
     expect(resetAt).toBeGreaterThan(0);
-    expect(dividerAt).toBeGreaterThan(resetAt);
+    expect(blockAt).toBeGreaterThan(resetAt);
   });
 
   it('도입부 있는 경로·없는 경로 둘 다 서식 삽입기를 쓴다 — 타이핑 직접 호출이 남지 않는다', () => {

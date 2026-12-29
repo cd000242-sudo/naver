@@ -9,7 +9,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
-import { removeBareUrlParagraphs } from '../automation/bareUrlCleanupDom';
+import { findBareUrlLines } from '../automation/bareUrlCleanupDom';
 
 const src = (p: string) => readFileSync(resolve(p), 'utf8').replace(/\r\n/g, '\n');
 const P = (text: string) => `<p class="se-text-paragraph">${text}</p>`;
@@ -17,8 +17,8 @@ const CARD = '<div class="se-component se-oglink"><a href="https://x.example/a">
 
 beforeEach(() => { document.body.innerHTML = ''; });
 
-describe('removeBareUrlParagraphs (링크 카드 뒤 URL 원문 정리)', () => {
-  it('지정한 URL 문단만 지우고, 같은 컴포넌트의 구분선·문구·다른 CTA 의 URL 은 남긴다', () => {
+describe('findBareUrlLines (링크 카드 뒤 URL 원문 정리)', () => {
+  it('지정한 URL 문단만 고르고, 같은 컴포넌트의 구분선·문구·다른 CTA 의 URL 은 고르지 않는다', () => {
     document.body.innerHTML = `
       <div class="se-main-container">
         <div class="se-component se-text"><div class="se-module-text">
@@ -27,24 +27,21 @@ describe('removeBareUrlParagraphs (링크 카드 뒤 URL 원문 정리)', () => 
         </div></div>
         ${CARD}
       </div>`;
-    expect(removeBareUrlParagraphs('https://second.example')).toBe(1);
-    const texts = Array.from(document.querySelectorAll('.se-text-paragraph')).map((p) => p.textContent);
-    expect(texts).toEqual(['━━━━━━', '📎 첫 번째 CTA', 'https://first.example/path?utm=1', '━━━━━━', '📎 두 번째 CTA']);
-    expect(document.querySelectorAll('.se-component.se-text')).toHaveLength(1);
+    expect(findBareUrlLines('https://second.example')).toEqual([{ index: 5, value: 'https://second.example/' }]);
+    // Reading only: a paragraph taken off the screen by script stays in the published post.
+    expect(document.querySelectorAll('.se-text-paragraph')).toHaveLength(6);
   });
 
-  it('URL 만 있는 컴포넌트는 문단을 지운 뒤 빈 컴포넌트까지 정리한다', () => {
+  it('앞에 손가락 표시가 붙은 주소 줄도 고른다', () => {
     document.body.innerHTML = `<div class="se-main-container"><div class="se-component se-text"><div class="se-module-text">${P('👉 https://only.example')}</div></div>${CARD}</div>`;
-    expect(removeBareUrlParagraphs('https://only.example/')).toBe(1);
-    expect(document.querySelector('.se-component.se-text')).toBeNull();
+    expect(findBareUrlLines('https://only.example/')).toEqual([{ index: 0, value: '👉 https://only.example' }]);
   });
 
-  it('링크 카드가 하나도 없으면 아무것도 지우지 않고, 대상 URL 이 없으면 URL 전용 문단 전부(문단 단위)를 지운다', () => {
+  it('링크 카드가 하나도 없으면 아무것도 고르지 않고, 대상 URL 이 없으면 URL 전용 문단을 모두 고른다', () => {
     document.body.innerHTML = `<div class="se-main-container"><div class="se-component se-text"><div class="se-module-text">${P('https://a.example')}${P('본문 문장')}</div></div></div>`;
-    expect(removeBareUrlParagraphs('https://a.example')).toBe(0);
+    expect(findBareUrlLines('https://a.example')).toEqual([]);
     document.body.innerHTML += CARD;
-    expect(removeBareUrlParagraphs()).toBe(1);
-    expect(Array.from(document.querySelectorAll('.se-text-paragraph')).map((p) => p.textContent)).toEqual(['본문 문장']);
+    expect(findBareUrlLines().map((line) => line.value)).toEqual(['https://a.example']);
   });
 });
 
@@ -53,7 +50,8 @@ describe('배선(소스 가드)', () => {
     const auto = src('src/naverBlogAutomation.ts');
     expect(auto).toContain("from './automation/bareUrlCleanupDom");
     expect(auto).toMatch(/removeBareUrlTextAfterLinkCard\(targetUrl\?: string\)/);
-    expect(auto).toContain('frame.evaluate(removeBareUrlParagraphs, ');
+    expect(auto).toContain('frame.evaluate(findBareUrlLines, ');
+    expect(auto).toContain('deleteAddressLine(frame, page, line');
     expect(auto).toContain('this.removeBareUrlTextAfterLinkCard(finalUrl)');
     const tail = src('src/automation/editorTailActions.ts');
     expect(tail).toContain('self.removeBareUrlTextAfterLinkCard(url)');

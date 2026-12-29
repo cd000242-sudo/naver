@@ -12,7 +12,10 @@ import { getAccountExecutionGuard, AccountExecutionGuardError, ACCOUNT_PAUSE_COD
 import { waitForLoginRedirectToSettle, isRestartRecoverableEntryError, describeUrlForLog } from './automation/editorEntryRecovery.js';
 import { explainUserRunStop, resumePausedAccountForUserRun, type UserRunResumeDeps } from './automation/userRunResume.js';
 import { classifyPublishFailure } from './automation/publishFailureClassifier.js';
-import { removeBareUrlParagraphs } from './automation/bareUrlCleanupDom.js';
+import { findBareUrlLines } from './automation/bareUrlCleanupDom.js';
+import { deleteAddressLine } from './automation/previousPostNative.js';
+import { refocusPreviousPostTail } from './automation/previousPostTailHelpers.js';
+import { PREV_POST_HOOKS_POLITE } from './automation/previousPostHookPhrases.js';
 import { recoverSubtitleTyping } from './automation/subtitleRecovery.js';
 import { typeBodyWithPullQuotes, typeModernSubtitle } from './automation/modernEditorSteps.js';
 // [2026-10-11] Plain puppeteer (see browserSessionManager): no puppeteer-extra global plugins on the publish window.
@@ -933,11 +936,18 @@ export class NaverBlogAutomation {
   /** [2026-10-13] Only the paragraph holding `targetUrl` goes (see bareUrlCleanupDom.ts for why). */
   private async removeBareUrlTextAfterLinkCard(targetUrl?: string): Promise<void> {
     const frame = await this.getAttachedFrame();
-    const removed = await frame.evaluate(removeBareUrlParagraphs, String(targetUrl || '').trim() || undefined);
-
-    if (removed > 0) {
-      this.log(`   ✅ 링크카드 생성 후 URL 원문 ${removed}개 정리 완료`);
+    const page = this.ensurePage();
+    const lines = await frame.evaluate(findBareUrlLines, String(targetUrl || '').trim() || undefined);
+    if (lines.length === 0) return;
+    let removed = 0;
+    // Last line first, so the numbers of the earlier ones stay right.
+    for (const line of [...lines].reverse()) {
+      if (await deleteAddressLine(frame, page, line, { delay: (ms) => this.delay(ms) })) removed += 1;
     }
+    this.log(removed === lines.length
+      ? `   ✅ 링크카드 생성 후 URL 원문 ${removed}개 정리 완료`
+      : `   ⚠️ 링크카드 뒤 URL 원문 ${lines.length}개 중 ${removed}개만 지웠습니다.`);
+    await refocusPreviousPostTail(this, page);
   }
 
   private ensureNotCancelled(): void {
@@ -1132,7 +1142,7 @@ export class NaverBlogAutomation {
   /** Shopping mode: photos, link cards and the banner block go to the centre (body paragraphs stay left). Never throws. */
   private async alignShoppingPostCenter(): Promise<void> {
     const frame = await this.getAttachedFrame();
-    await alignShoppingPostCenterInEditor(frame as any, ctaHelpers.PREV_POST_HOOKS, { log: (message) => this.log(message), delay: (ms) => this.delay(ms) });
+    await alignShoppingPostCenterInEditor(frame as any, [...ctaHelpers.PREV_POST_HOOKS, ...PREV_POST_HOOKS_POLITE], { log: (message) => this.log(message), delay: (ms) => this.delay(ms) });
   }
 
   /** Extra sources for up to three previous-post cards (blog-wide fill + recent-card history). */
@@ -5883,8 +5893,9 @@ export class NaverBlogAutomation {
     hashtags?: string[],
     useAiBanner?: boolean,
     customBannerPath?: string,
-    autoBannerGenerate?: boolean
-  ): Promise<void> {
+    autoBannerGenerate?: boolean,
+    skipBanner?: boolean
+  ): Promise<{ cardReady: boolean }> {
     return await ctaHelpers.insertEnhancedCta(
       this,
       url,
@@ -5896,6 +5907,7 @@ export class NaverBlogAutomation {
       useAiBanner,
       customBannerPath,
       autoBannerGenerate,
+      skipBanner,
     );
   }
 

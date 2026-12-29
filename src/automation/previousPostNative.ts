@@ -4,10 +4,14 @@ import { parsePreviousPostUrl } from '../shared/previousPostPolicy.js';
 type Row = { index: number; value: string; centered: boolean };
 type Tail = { rows: Row[]; cards: Row[]; model: boolean; addresses: string[] };
 type Controls = { delay: (ms:number)=>Promise<void>; timeout?:number; check?:()=>void };
+const isWebAddress = (s:string) => /^https?:\/\/\S+$/i.test(String(s || '').trim());
+const plain = (s:string) => s.trim().replace(/^https?:\/\//i,'').replace(/#.*$/,'').replace(/\/+$/,'');
+// Blog posts are one post under several addresses; any other link (affiliate, CTA) is itself only.
 const same = (a:string,b:string) => {
   const first = parsePreviousPostUrl(a);
   const second = parsePreviousPostUrl(b);
-  return !!first && first.blogId === second?.blogId && first.postId === second.postId;
+  if (first || second) return !!first && first.blogId === second?.blogId && first.postId === second.postId;
+  return isWebAddress(a) && isWebAddress(b) && plain(a) === plain(b);
 };
 
 // Executed in SmartEditor. Never edit its DOM or re-import the document.
@@ -150,7 +154,7 @@ async function dismissPreview(frame:Frame,page:Page,controls:Controls,submitted:
   if (await waitPreviewClosed(frame,controls,3)) return;
   await clickVisible(frame,previewClose);
   if (!await waitPreviewClosed(frame,controls,14)) {
-    throw new Error('POST_TAIL_INCOMPLETE: 이전글 링크 창이 닫히지 않아 입력을 멈췄습니다.');
+    throw new Error('POST_TAIL_INCOMPLETE: 링크 창이 닫히지 않아 입력을 멈췄습니다.');
   }
 }
 
@@ -180,7 +184,7 @@ async function submitPreview(frame:Frame,page:Page,url:string,controls:Controls)
 }
 
 export async function insertPreviewDialog(frame:Frame,page:Page,url:string,controls:Controls) {
-  if (!parsePreviousPostUrl(url)) return false;
+  if (!isWebAddress(url)) return false;
   const open = 'button.se-oglink-toolbar-button,button[data-name="oglink"],button[data-log="tlt.oglink"]';
   if (!await clickVisible(frame,open)) return false;
   let submitted:boolean;
@@ -222,6 +226,21 @@ async function selectUrl(frame:Frame,page:Page,index:number,value:string) {
     }
   } finally { await page.keyboard.up('Shift'); }
   return frame.evaluate(selectedAddress,{index,value});
+}
+
+/** Deletes one address line with real keys: a paragraph removed by script leaves the screen but stays in the published post. */
+export async function deleteAddressLine(frame:Frame,page:Page,line:{index:number;value:string},controls:Controls) {
+  let removed = false;
+  try {
+    if (await selectUrl(frame,page,line.index,line.value)) {
+      await page.keyboard.press('Backspace');
+      removed=true;
+      await controls.delay(220);
+    }
+  } finally {
+    if (!removed) await page.keyboard.press('ArrowRight');
+  }
+  return removed;
 }
 
 export async function formatTailCard(frame:Frame,page:Page,hook:string,url:string,controls:Controls) {

@@ -185,10 +185,11 @@ describe('the line above the cards', () => {
     expect(hook({ nouns: ['KBO', '김도영'], cardTitles: ['김도영이 코뼈 다친 날', '날씨'] })).toBe('김도영 이야기, 여기 더 있어요');
     expect(hook({ register: 'plain', nouns: ['김도영'], cardTitles: ['김도영 유격수'] })).toBe('김도영 이야기, 여기 더 있다');
   });
-  it('stays general when nothing is shared, and shopping keeps the lines its centring recognises', () => {
+  it('stays general when nothing is shared, and shopping names the shared thing like homefeed does', () => {
     expect(sharedTopicWord(['김도영'], ['날씨', '등산'])).toBe('');
     expect(hook({ nouns: ['김도영'], cardTitles: ['날씨'] })).toBe('이어서 읽으면 좋은 글이에요');
-    expect(pickPreviousPostHook({ contentMode: 'affiliate', nouns: ['잠옷'], cardTitles: ['잠옷'] }, ['legacy'], () => 0)).toBe('legacy');
+    expect(pickPreviousPostHook({ contentMode: 'affiliate', nouns: ['잠옷'], cardTitles: ['잠옷'] }, ['legacy'], () => 0)).toBe('잠옷 이야기, 여기 더 있어요');
+    expect(pickPreviousPostHook({ contentMode: 'seo', nouns: ['잠옷'], cardTitles: ['잠옷'] }, ['legacy'], () => 0)).toBe('legacy');
   });
   it('never glues a phrase or a glue word into the line', () => {
     expect(sharedTopicWord(['정작', '커플 잠옷', '2026'], ['정작 커플 잠옷 2026'])).toBe('');

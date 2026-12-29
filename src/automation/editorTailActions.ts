@@ -7,6 +7,7 @@ import { getHashtagGapEnterCount, resolvePreviousPostCardList } from './editorTa
 import { refocusPreviousPostTail, runPreviousPostCardsLayoutHook } from './previousPostTailHelpers.js';
 import { alignActive, blankTailAfterCard, finishCardTail, formatTailCard, needsAddressRecovery, insertPreviewDialog, readCardTail, resolveTailCard, waitForTailCard } from './previousPostNative.js';
 import { parsePreviousPostUrl } from '../shared/previousPostPolicy.js';
+import { placeNativeTailCard } from './tailNativeCard.js';
 
 function emitTailDebug(stage: string, payload: Record<string, unknown>): void {
   try {
@@ -325,11 +326,15 @@ export async function insertTailLinkCardBlock(input: {
   url: string;
 }): Promise<{ cardReady: boolean }> {
   const { self, page, label, url } = input;
+  const frame = typeof self.getAttachedFrame === 'function' ? await self.getAttachedFrame() : null;
+  // Without a verified caret nothing below may click around in the editor; the plain typing path stays as it was.
+  const native = frame?.evaluate && frame.$$ && await ensureTailTypingReady(page, frame, (m: string) => self.log(m));
 
   await page.keyboard.press('Enter');
   await safeKeyboardType(page, PREVIOUS_POST_SEPARATOR, { delay: 5 });
   await page.keyboard.press('Enter');
   await safeKeyboardType(page, label, { delay: 10 });
+  if (native) return { cardReady: await placeNativeTailCard({ self, page, frame, hook: label, url }) };
   await page.keyboard.press('Enter');
   // Keep the URL bare. Naver SmartEditor reliably converts a plain URL into
   // a link card; prefixing it with emoji/text can leave it as raw text and

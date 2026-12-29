@@ -3,8 +3,8 @@
  *
  * Lecture 홈판 1탄 97~98: entertainment, sports, IT and cars are written in plain endings (~다);
  * everything else keeps polite endings. The old hook lines were 해요체 with an emoji, which clashed with both.
- * Homefeed posts now take a hook in the body's own register, without emoji. Every other mode keeps the legacy list
- * (shopping centering still recognises those exact lines), so this module changes nothing outside homefeed.
+ * Homefeed posts now take a hook in the body's own register, without emoji. [2026-12-29] Shopping posts too: an emoji banner line
+ * right after a written article is what reads as automated. Every other mode keeps the legacy list.
  * [2026-12-26] When a card really is about the same person or thing, the line says so by name: "이어서 읽으면 좋은 글이에요" fits any
  * post, and a line that fits any post gives nobody a reason to press.
  */
@@ -46,7 +46,7 @@ export interface PreviousPostHookContext {
 }
 
 /**
- * Picks one hook line. Homefeed → register pool (unknown register falls to polite, the common case);
+ * Picks one hook line. Homefeed and shopping → register pool (unknown register falls to polite, the common case);
  * any other mode → the legacy list unchanged.
  */
 export function pickPreviousPostHook(
@@ -54,10 +54,10 @@ export function pickPreviousPostHook(
   legacyHooks: readonly string[],
   random: () => number = Math.random,
 ): string {
-  const homefeed = context.contentMode === 'homefeed';
-  const word = homefeed ? sharedTopicWord(context.nouns ?? [], context.cardTitles ?? []) : '';
+  const written = context.contentMode === 'homefeed' || context.contentMode === 'affiliate';
+  const word = written ? sharedTopicWord(context.nouns ?? [], context.cardTitles ?? []) : '';
   const register: PreviousPostHookRegister = context.register === 'plain' ? 'plain' : 'polite';
-  const pool = !homefeed ? legacyHooks
+  const pool = !written ? legacyHooks
     : word ? TOPIC_HOOKS[register].map((line) => line.replace('{w}', word))
     : register === 'plain' ? PREV_POST_HOOKS_PLAIN : PREV_POST_HOOKS_POLITE;
   if (pool.length === 0) return '';

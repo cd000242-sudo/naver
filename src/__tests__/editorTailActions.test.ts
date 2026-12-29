@@ -133,19 +133,25 @@ describe('editor tail actions', () => {
     expect(typed[1]).not.toMatch(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u);
   });
 
-  it('keeps the legacy hook line outside homefeed (shopping / SEO unchanged)', async () => {
+  it('keeps the legacy hook line in SEO posts, and writes a plain sentence without emoji in shopping posts', async () => {
     const self = makeSelf();
     const { page } = makePage();
 
     await insertPreviousPostTailBlock(
       self,
       page as any,
-      { contentMode: 'affiliate', previousPostUrl: 'https://blog.naver.com/rimi_77-/224299610946' },
+      { contentMode: 'seo', previousPostUrl: 'https://blog.naver.com/rimi_77-/224299610946' },
       [],
       'unit'
     );
-
     expect(typed[1]).toBe('hook line');
+
+    typed.length = 0;
+    await insertPreviousPostTailBlock(
+      makeSelf(), page as any,
+      { contentMode: 'affiliate', previousPostUrl: 'https://blog.naver.com/rimi_77-/224299610946' }, [], 'unit'
+    );
+    expect(PREV_POST_HOOKS_POLITE).toContain(typed[1]);
   });
 
   it('skips the previous-post block when the affiliate URL is the same target', async () => {

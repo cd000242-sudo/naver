@@ -18,6 +18,7 @@ import {
   getSelectorStrings,
 } from './selectors';
 import { pasteTypingStyleReset } from './richTextPaste.js';
+import { insertTailLinkCardBlock } from './editorTailActions.js';
 
 // ✅ [2026-03-20] 이전글 후킹 문구 공유 상수 (editorHelpers에서도 import하여 사용)
 export const PREV_POST_HOOKS = [
@@ -84,39 +85,13 @@ export async function verifyCtaInsertion(self: any, frame: any, ctaText: string)
 
 // ========== Enhanced CTA (배너 + 텍스트) ==========
 
-export async function insertEnhancedCta(
+/** The product banner picture with the affiliate link on it. A failure here never costs the product card that follows. */
+async function insertProductBanner(
     self: any,
-    url: string,
-    hookText: string,
-    productName: string,
-    previousPostTitle?: string,
-    previousPostUrl?: string,
-    hashtags?: string[],
-    useAiBanner?: boolean,
-    customBannerPath?: string,
-    autoBannerGenerate?: boolean
+    page: Page,
+    input: { url: string; bannerHook: string; displayProductName: string; useAiBanner?: boolean; customBannerPath?: string; autoBannerGenerate?: boolean },
 ): Promise<void> {
-    const page = self.ensurePage();
-    self.ensureNotCancelled();
-
-    if (!url || !hookText) {
-        return;
-    }
-
-    // ✅ 안전 검사: 열린 패널/모달 닫기
-    for (let i = 0; i < 2; i++) {
-        await page.keyboard.press('Escape');
-        await self.delay(50);
-    }
-
-    // ✅ [2026-05-18] 공통 풀(20개) + 최근 3개 회피 — bannerPhrasePool.ts 헬퍼로 일원화
-    const bannerHook = pickBannerHook();
-    const ctaHook = pickCtaHook();
-
-    const displayProductName = productName || '상품 상세보기';
-
-    self.log(`🔗 [Enhanced CTA] 배너+CTA 삽입 중: 배너="${bannerHook}", CTA="${ctaHook}" → ${url}`);
-
+    const { url, bannerHook, displayProductName, useAiBanner, customBannerPath, autoBannerGenerate } = input;
     try {
         // ✅ [2026-01-19] 커스텀 배너가 있으면 우선 사용 (쇼핑커넥트 배너 생성기로 만든 배너)
         let bannerImagePath: string;
@@ -162,72 +137,59 @@ export async function insertEnhancedCta(
         await self.delay(300);
         await page.keyboard.press('Escape');
         await self.delay(200);
-
-        // [2026-09-03] 꼬리 타이핑(구분선·다음 글·해시태그)은 캐럿 문단의 서식을 물려받는다 — 앞선 서식 블록이
-        //   남긴 가운데·빨강이 통째로 번졌다(사장님 실측). 본문 기본값 리셋 문단을 먼저 붙이고 그 안에서 이어간다.
-        try {
-          const tailFrame = await self.getAttachedFrame();
-          if (tailFrame && await pasteTypingStyleReset(page, tailFrame)) self.log('   🔄 꼬리 서식 리셋 (좌측·본문색·15px)');
-        } catch { /* best-effort */ }
-        // ✅ 2. 구분선 삽입
-        const divider = '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━';
-        await page.keyboard.press('Enter'); // ✅ [2026-01-19] 엔터 1회로 축소
-        await safeKeyboardType(page, divider, { delay: 5 });
-        await page.keyboard.press('Enter');
-        self.log(`   ✅ 구분선 1 삽입 완료`);
-
-        // ✅ 3. [신규] CTA 텍스트 삽입 (📎 후킹문구 + 제휴링크)
-        // 배너와 다른 강력한 구매 결심 유도 문구!
-        self.log(`   🛒 CTA 텍스트 삽입 중: "${ctaHook}"`);
-        await page.keyboard.press('Enter');
-        await safeKeyboardType(page, `📎 ${ctaHook}`, { delay: 10 });
-        await page.keyboard.press('Enter');
-        await safeKeyboardType(page, `👉 ${url}`, { delay: 10 });
-        await page.keyboard.press('Enter');
-        self.log(`   ✅ CTA 텍스트 + 제휴링크 삽입 완료`);
-
-        // ✅ 4. [신규] 링크 카드 로딩 대기 (polling 방식)
-        self.log(`   ⏳ 링크 카드 로딩 대기 중...`);
-        const ctaCardReady = await self.waitForLinkCard(15000, 500);
-        if (ctaCardReady && typeof self.removeBareUrlTextAfterLinkCard === 'function') {
-            await self.removeBareUrlTextAfterLinkCard(url);
-        }
-
-        // ✅ [2026-03-20] 이전글 삽입은 editorHelpers.ts에서 일원화 처리 (이중 삽입 방지)
-        // insertEnhancedCta에서는 CTA 배너+텍스트만 담당, 이전글은 editorHelpers에서 삽입
-        if (previousPostTitle && previousPostUrl) {
-            self.log(`   ℹ️ 이전글 정보 있음 ("${previousPostTitle}") — editorHelpers에서 삽입 예정`);
-        }
-
-        // ✅ [2026-01-18 수정] 해시태그는 본문 작성 후 별도로 삽입됨 (6291행)
-        // 여기서는 엔터 5번만 추가하여 공간 확보
-        self.log(`   📏 CTA 하단 여백 추가 (Enter 5회)...`);
-        for (let i = 0; i < 5; i++) {
-            await page.keyboard.press('Enter');
-            await self.delay(50);
-        }
     } catch (error) {
-        self.log(`⚠️ CTA 배너 생성/삽입 실패: ${(error as Error).message}`);
-        // 폴백: 기존 텍스트 방식으로 삽입
-        self.log(`   🔄 폴백: 텍스트 CTA로 대체합니다.`);
-        try {
-            const divider = '━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━';
-            await page.keyboard.press('Enter');
-            await safeKeyboardType(page, divider, { delay: 5 });
-            await page.keyboard.press('Enter');
-            await page.keyboard.press('Enter');
-            await safeKeyboardType(page, ctaHook, { delay: 10 });
-            await page.keyboard.press('Enter');
-            await page.keyboard.press('Enter');
-            await safeKeyboardType(page, `🔗 ${displayProductName}`, { delay: 10 });
-            await page.keyboard.press('Enter');
-            await safeKeyboardType(page, `👉 ${url}`, { delay: 10 });
-            await page.keyboard.press('Enter');
-            self.log(`   ✅ 텍스트 CTA 폴백 완료`);
-        } catch (fallbackError) {
-            self.log(`⚠️ 텍스트 CTA 폴백도 실패: ${(fallbackError as Error).message}`);
-        }
+        self.log(`⚠️ CTA 배너 생성/삽입 실패 (상품 카드는 이어서 넣습니다): ${(error as Error).message}`);
     }
+}
+
+export async function insertEnhancedCta(
+    self: any,
+    url: string,
+    hookText: string,
+    productName: string,
+    previousPostTitle?: string,
+    previousPostUrl?: string,
+    hashtags?: string[],
+    useAiBanner?: boolean,
+    customBannerPath?: string,
+    autoBannerGenerate?: boolean,
+    skipBanner?: boolean
+): Promise<{ cardReady: boolean }> {
+    const page = self.ensurePage();
+    self.ensureNotCancelled();
+
+    if (!url || !hookText) {
+        return { cardReady: false };
+    }
+
+    // ✅ 안전 검사: 열린 패널/모달 닫기
+    for (let i = 0; i < 2; i++) {
+        await page.keyboard.press('Escape');
+        await self.delay(50);
+    }
+
+    // ✅ [2026-05-18] 공통 풀(20개) + 최근 3개 회피 — bannerPhrasePool.ts 헬퍼로 일원화
+    const bannerHook = pickBannerHook();
+    const ctaHook = pickCtaHook();
+
+    const displayProductName = productName || '상품 상세보기';
+
+    self.log(`🔗 [Enhanced CTA] 글 끝 상품 카드 삽입 중: 배너="${skipBanner ? '본문에 있음' : bannerHook}", CTA="${ctaHook}" → ${url}`);
+
+    if (!skipBanner) {
+        await insertProductBanner(self, page, { url, bannerHook, displayProductName, useAiBanner, customBannerPath, autoBannerGenerate });
+    }
+    self.ensureNotCancelled();
+
+    // [2026-09-03] 꼬리 타이핑(구분선·다음 글·해시태그)은 캐럿 문단의 서식을 물려받는다 — 앞선 서식 블록이
+    //   남긴 가운데·빨강이 통째로 번졌다(사장님 실측). 본문 기본값 리셋 문단을 먼저 붙이고 그 안에서 이어간다.
+    try {
+      const tailFrame = await self.getAttachedFrame();
+      if (tailFrame && await pasteTypingStyleReset(page, tailFrame)) self.log('   🔄 꼬리 서식 리셋 (좌측·본문색·15px)');
+    } catch { /* best-effort */ }
+
+    // [2026-12-29 owner] The ending is exactly: one line, the issued link's card (no address text), then the previous post.
+    return await insertTailLinkCardBlock({ self, page, label: ctaHook, url });
 }
 
 // ========== CTA 링크 삽입 (텍스트 기반) ==========

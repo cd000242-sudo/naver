@@ -6,6 +6,7 @@ import {
   type PreviousPostScope,
 } from '../shared/previousPostPolicy.js';
 import { selectPreviousPostCards, type PreviousPostCardPick } from '../shared/previousPostCardSelection.js';
+import { AFFILIATE_PREVIOUS_POST_CARDS, isAffiliatePost } from './editorTailPlan.js';
 
 /** Optional extra sources; without them the payload keeps exactly one previous-post card. */
 export interface RuntimePreviousPostCardSources {
@@ -84,7 +85,7 @@ export async function attachRuntimePreviousPostCards<T extends Record<string, an
     excludePostId: clean.postId || clean.currentPostId,
     recentUrls,
     pinned: manual ? verifiedFirst || { publishedUrl: firstUrl, title: clean.previousPostTitle } : undefined,
-    count,
+    count: isAffiliatePost(clean) ? AFFILIATE_PREVIOUS_POST_CARDS : count,
   });
   if (picks.length === 0) return single;
 

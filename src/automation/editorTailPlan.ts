@@ -124,6 +124,9 @@ export function getHashtagGapEnterCount(previousPostTailInserted: boolean): numb
   return 5;
 }
 
+/** Label recorded for the affiliate card the plan adds by itself; the line actually typed comes from the hook pool. */
+export const AFFILIATE_ENDING_LABEL = '상품 정보 확인하기';
+
 /** `previousPostCards` is the number of previous-post cards actually left in the body (true = legacy single card). */
 export function getExpectedLinkCardMin(
   previousPostCards: boolean | number,
@@ -137,6 +140,12 @@ export function getExpectedLinkCardMin(
 }
 
 export const MAX_PREVIOUS_POST_TAIL_CARDS = 3;
+/** [2026-12-29 owner] A shopping post ends with the issued link and exactly one previous post. */
+export const AFFILIATE_PREVIOUS_POST_CARDS = 1;
+
+export function isAffiliatePost(input: { readonly contentMode?: unknown; readonly affiliateLink?: unknown }): boolean {
+  return input.contentMode === 'affiliate' || Boolean(String(input.affiliateLink || '').trim());
+}
 
 export type PreviousPostCardEntry = { readonly url: string; readonly title?: string };
 
@@ -155,8 +164,10 @@ export function resolvePreviousPostCardList(input: {
   readonly previousPostTitle?: string;
   readonly previousPostCards?: readonly PreviousPostCardEntry[];
   readonly affiliateLink?: string;
+  readonly contentMode?: string;
   readonly ctas?: readonly EditorTailCta[];
 }): PreviousPostCardEntry[] {
+  const limit = isAffiliatePost(input) ? AFFILIATE_PREVIOUS_POST_CARDS : MAX_PREVIOUS_POST_TAIL_CARDS;
   const firstUrl = String(input.previousPostUrl || '').trim();
   if (!firstUrl) return [];
   const affiliate = cardIdentity(input.affiliateLink);
@@ -171,7 +182,7 @@ export function resolvePreviousPostCardList(input: {
   for (const card of Array.isArray(input.previousPostCards) ? input.previousPostCards : []) {
     const url = String(card?.url || '').trim();
     const key = cardIdentity(url);
-    if (list.length >= MAX_PREVIOUS_POST_TAIL_CARDS) break;
+    if (list.length >= limit) break;
     if (!key || seen.has(key) || key === affiliate || ctaLinks.has(key)) continue;
     if (!firstBlog || parsePreviousPostUrl(url)?.blogId !== firstBlog) continue;
     seen.add(key);
@@ -199,8 +210,15 @@ export function planEditorTail(input: EditorTailPlanInput): EditorTailPlan {
     ? initialCtas.filter((cta) => normalizeComparableUrl(cta?.link) !== previousPostComparable)
     : initialCtas;
   const skippedDuplicateCtaCount = initialCtas.length - withoutPreviousPost.length;
-  const effectiveCtas = dedupeCtasByLink(withoutPreviousPost);
-  const skippedSameLinkCtaCount = withoutPreviousPost.length - effectiveCtas.length;
+  // [2026-12-29] The renderer fills the CTA box with the previous post, so "no CTA yet" was never true and a shopping post
+  //   lost its own link. The affiliate card is now part of the plan: always at the bottom, always first.
+  const affiliateLink = String(input.affiliateLink || '').trim();
+  const affiliateCtas: EditorTailCta[] = affiliateLink && !input.skipCta
+    ? [{ text: AFFILIATE_ENDING_LABEL, link: affiliateLink, position: 'bottom' }]
+    : [];
+  const wanted = [...affiliateCtas, ...withoutPreviousPost];
+  const effectiveCtas = dedupeCtasByLink(wanted);
+  const skippedSameLinkCtaCount = wanted.length - effectiveCtas.length;
   const isHeadingPosition = isHeadingCtaPosition(input.ctaPosition);
   // [v2.11.142] Per-CTA positions: bottom CTAs are the ones whose EFFECTIVE position
   // (own > global > 'bottom') is not a heading slot. A mixed set now works — some CTAs
