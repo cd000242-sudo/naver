@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T14:45:31.943Z",
+ "builtAt": "2026-12-29T14:55:35.564Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 48,
-   "recent20": 13,
-   "press": 25,
-   "firstArticleAt": "2026-12-29T13:19:00.000Z",
+   "articles90": 50,
+   "recent20": 4,
+   "press": 26,
+   "firstArticleAt": "2026-12-29T13:31:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "명지대, 자연캠 이어 인문캠도 '조희대 탄핵 규탄' 가결",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T14:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371404?sid=102"
+     "title": "홍익대·명지대·울산대 등 하루 새 10곳 이상…대학가 ‘대법원장 탄핵...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-29T14:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214728?sid=102"
     },
     {
-     "title": "명지대·홍익대도 '曺 탄핵 규탄' 가결…대학가 확산 계속",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T14:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004225045?sid=102"
+     "title": "충남대, 23년 만의 학생총회서 '曺탄핵 규탄안' 95.4% 찬성 가결",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T14:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626323?sid=102"
     },
     {
-     "title": "홍익대, '조희대 탄핵 규탄' 결의안 가결…98.8% 찬성",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T14:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526669?sid=102"
+     "title": "홍익대·충남대·울산대·UNIST, 학생총회서 ‘대법원장 탄핵소추 규탄...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-29T14:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186768?sid=102"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 16,
+   "articles90": 15,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T13:16:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-29T13:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,23 +80,23 @@
     "google"
    ],
    "articles90": 15,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T13:24:00.000Z",
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T13:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유승렬 청장 \"새해 인천 공공장소 경력 배치 계속 추진\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T14:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432491?sid=100"
+    },
     {
      "title": "트럼프 \"러시아-우크라이나, 31일부터 새해 휴전 개시\"",
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-29T14:42:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451780"
-    },
-    {
-     "title": "'군체' 구교환, '춘사영화제' 남우조연상…특급 새해 인사 \"떡국 씹어 드...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-29T14:36:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62746"
     },
     {
      "title": "[김도훈의 엑스레이] [153] 새해에도 돈 벌긴 글렀다",
@@ -107,34 +107,98 @@
    ]
   },
   {
-   "keyword": "공공",
+   "keyword": "방송",
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 1,
+   "articles90": 18,
+   "recent20": 11,
    "press": 10,
-   "firstArticleAt": "2026-12-29T13:20:00.000Z",
+   "firstArticleAt": "2026-12-29T14:24:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "손태진·안영미, 라디오 우수상…“청취자 사랑에 감사” [2026 MBC 방송연...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-29T14:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005784466"
+    },
+    {
+     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-29T14:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/015/0005371183"
+    },
+    {
+     "title": "[MBC방송연예대상] 안영미-손태진, 라디오 우수상 \"청취자들, 밀정처럼...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-29T14:52:00.000Z",
+     "link": "http://www.joynews24.com/view/9993270"
+    }
+   ]
+  },
+  {
+   "keyword": "동상이몽2 김진수",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-29T13:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공공기관 이전 계획에 들끓는 경남…\"전면 재검토하라\"",
-     "press": "gimhaenews.co.kr",
-     "publishedAt": "2026-12-29T14:26:00.000Z",
-     "link": "http://www.gimhaenews.co.kr/news/articleView.html?idxno=54726"
+     "title": "K리그 우승 이끌고도 아내 앞에 무릎 꿇을 뻔…김진수·김정아 3년 만에...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T14:40:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856130"
     },
     {
-     "title": "안양시, 제2차 공공디자인 진흥계획 확정",
-     "press": "newstown.co.kr",
-     "publishedAt": "2026-12-29T14:15:00.000Z",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727117"
+     "title": "김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개[동상이...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-29T14:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498790"
     },
     {
-     "title": "[포토뉴스] 평창군시설관리공단, 2026년 지방공공기관 혁신경진대회 '혁...",
-     "press": "gw.newdaily.co.kr",
-     "publishedAt": "2026-12-29T14:12:00.000Z",
-     "link": "https://gw.newdaily.co.kr/site/data/html/2026/12/29/2026122950383.html"
+     "title": "김진수♥6살 연상 아내, 집 안에 키즈카페...서울 집 최초 공개 (동상이...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-29T14:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094361"
+    }
+   ]
+  },
+  {
+   "keyword": "충남대 학생총회 탄핵 규탄안",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T13:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충남대, 23년 만의 학생총회서 '曺탄핵 규탄안' 95.4% 찬성 가결",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T14:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626323?sid=102"
+    },
+    {
+     "title": "충남대 95.4% 찬성으로 대법원장 탄핵 규탄… 충북대도 총회 소집",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-29T14:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018195?sid=102"
+    },
+    {
+     "title": "충남대 학생총회 23년 만에 개회… 조희대 탄핵안 규탄안 95.4% 찬성으로...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-29T14:14:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461798"
     }
    ]
   },
@@ -176,7 +240,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-29T13:28:00.000Z",
    "exclusive": false,
@@ -205,7 +269,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 533,
+  "flagged": 536,
   "matched": 216,
   "avgLeadMin": 1037,
   "recent": [
