@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T06:06:16.724Z",
+ "builtAt": "2026-12-29T06:16:20.441Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "홈플러스 사태 MBK 기소",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 50,
-   "recent20": 18,
+   "articles90": 52,
+   "recent20": 12,
    "press": 43,
    "firstArticleAt": "2026-12-29T05:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "공소청, '홈플러스 사태' MBK 관계자 7명 기소…김병주 회장 제외",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T06:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171816?sid=102"
+    },
+    {
+     "title": "총장 대행 김병주 기소 지휘에도 '불기소'…공소청-서울중앙청 기싸움?",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T06:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009370528?sid=102"
+    },
+    {
      "title": "'홈플러스 사태' MBK 부회장 등 7명 기소…김병주 회장 '혐의 없음'",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-29T06:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001413926?sid=102"
-    },
-    {
-     "title": "'홈플러스 사태' MBK 부회장 등 기소...김병주는 불기소",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-29T06:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453470?sid=102"
-    },
-    {
-     "title": "공소청, '홈플러스 사태' MBK 김병주 불기소...부회장 등 7명 기소",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-29T06:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002397109?sid=100"
     }
    ]
   },
@@ -47,62 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 58,
-   "recent20": 7,
-   "press": 36,
-   "firstArticleAt": "2026-12-29T04:38:00.000Z",
+   "articles90": 56,
+   "recent20": 10,
+   "press": 33,
+   "firstArticleAt": "2026-12-29T04:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "장동혁 \"2년 임기 채울 것\" … 曺 탄핵정국에 총구 돌린 친한계에 쐐기",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-29T06:04:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950240.html"
+     "title": "헌재, 조희대 탄핵심판 첫 변론기일... 9인 체제 유지하기로",
+     "press": "siminilbo.co.kr",
+     "publishedAt": "2026-12-29T06:14:00.000Z",
+     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160285976677757"
     },
     {
-     "title": "안양시의회 국민의힘 “조희대 대법원장 탄핵소추 강력 규탄”",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-29T06:04:00.000Z",
-     "link": "https://www.viva100.com/article/20261229500793"
+     "title": "박충권 국민의힘 수석대변인, 탄핵·헌재·특검 비판",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-29T06:12:00.000Z",
+     "link": "http://www.breaknews.com/1265028"
     },
     {
-     "title": "임종석도 쓴소리 “단추 잘못 꿰었다면 풀어야” 曺탄핵 재고 거론",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-29T06:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843331?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "안보현, 1억 기부",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 31,
-   "recent20": 9,
-   "press": 29,
-   "firstArticleAt": "2026-12-29T04:37:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "안보현, 환아들 위해 1억원 기부",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-29T06:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790919"
-    },
-    {
-     "title": "안보현, 소아암·희귀질환 아이들 치료비에 1억원 기부…10년 이어온 나...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-29T06:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856002"
-    },
-    {
-     "title": "안보현, 또 통 큰 선행…아픈 아이들 위해 1억 쾌척",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-29T06:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021990"
+     "title": "조희대 탄핵 첫 준비기일 앞두고 신경전…\"소추권 남용\" vs \"떳떳하게 답...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T06:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009370551?sid=102"
     }
    ]
   },
@@ -112,12 +80,18 @@
     "signal.bz"
    ],
    "articles90": 28,
-   "recent20": 5,
+   "recent20": 3,
    "press": 27,
-   "firstArticleAt": "2026-12-29T04:37:00.000Z",
+   "firstArticleAt": "2026-12-29T04:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "내년 공무원 보수 3.9% 인상…\"9급 월평균 300만 원\"",
+     "press": "lec.co.kr",
+     "publishedAt": "2026-12-29T06:14:00.000Z",
+     "link": "http://www.lec.co.kr/news/articleView.html?idxno=753269"
+    },
     {
      "title": "내년 공무원 보수 3.9% 인상…9급 초임 연봉 3601만원, 월평균 300만원 시...",
      "press": "gosiweek.com",
@@ -129,12 +103,38 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-29T06:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001413925?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "안보현, 1억 기부",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 27,
+   "recent20": 6,
+   "press": 25,
+   "firstArticleAt": "2026-12-29T04:47:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "배우 안보현, 한국백혈병어린이재단에 1억 원 기부...10년 전 나눔 인연...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-29T06:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018144?sid=103"
     },
     {
-     "title": "내년 공무원 보수 3.9% 인상…9급 초임 연봉 3601만원 시대",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-29T05:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575917?sid=102"
+     "title": "안보현, 환아들 위해 1억원 기부",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-29T06:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000790919"
+    },
+    {
+     "title": "안보현, 소아암·희귀질환 아이들 치료비에 1억원 기부…10년 이어온 나...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T06:00:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856002"
     }
    ]
   },
@@ -143,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 15,
    "recent20": 1,
-   "press": 14,
+   "press": 15,
    "firstArticleAt": "2026-12-29T04:52:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "KLPGA, 2027시즌 정규투어 총상금 368억... 역대 최대 규모",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-29T06:12:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899398"
+    },
     {
      "title": "총상금 368억원…2027시즌 KLPGA 투어, 역대 최대 규모로 열린다",
      "press": "ajunews.com",
@@ -161,12 +167,6 @@
      "press": "m-i.kr",
      "publishedAt": "2026-12-29T05:46:00.000Z",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2036355"
-    },
-    {
-     "title": "KLPGA, 내년 총상금 368억원 '역대 최대'",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-29T05:46:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/666/0000138633"
     }
    ]
   },
@@ -176,30 +176,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 23,
-   "recent20": 23,
+   "articles90": 13,
+   "recent20": 13,
    "press": 13,
-   "firstArticleAt": "2026-12-29T05:52:00.000Z",
+   "firstArticleAt": "2026-12-29T05:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "장동혁, 이 대통령 겨냥 \"언제부터 공공기관 이전이 부동산 대책 됐나\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-29T06:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196907?sid=100"
+     "title": "[속보]청년고용촉진법 본회의 통과...공공기관 청년 의무고용 29년말까...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T06:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626054?sid=100"
     },
     {
-     "title": "충주 국힘 도·시의원, \"2차 이전 공공기관 인원 76%가 청주\"",
-     "press": "ccdailynews.com",
-     "publishedAt": "2026-12-29T06:04:00.000Z",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458957"
+     "title": "공공기관 지방 이전 반발 확산…한은·예보 등 6개 기관 노조 공동투쟁...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-29T06:10:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751838"
     },
     {
-     "title": "제주 경제계도 뿔났다…\"공공기관 추가 이전으로 답하라\"",
-     "press": "newsjeju.net",
-     "publishedAt": "2026-12-29T06:02:00.000Z",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430454"
+     "title": "李 대통령 \"과도한 조직 이기주의에 흔들려선 안 돼\"…공공기관 이전 강...",
+     "press": "kmaeil.com",
+     "publishedAt": "2026-12-29T06:10:00.000Z",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663721"
     }
    ]
   },
@@ -208,7 +208,7 @@
    "sources": [
     "nate"
    ],
-   "articles90": 21,
+   "articles90": 20,
    "recent20": 2,
    "press": 11,
    "firstArticleAt": "2026-12-29T05:00:00.000Z",
@@ -241,13 +241,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 19,
+   "articles90": 20,
    "recent20": 2,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-29T04:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미국의 쿠바 침공 규탄 \"오늘 쿠바를 지키는 것이 내일 한반도의 평화를...",
+     "press": "worknworld.kctu.org",
+     "publishedAt": "2026-12-29T06:12:00.000Z",
+     "link": "http://worknworld.kctu.org/news/articleView.html?idxno=510525"
+    },
     {
      "title": "돈도 석유도 친구도 없다…쿠바 사면초가",
      "press": "mt.co.kr",
@@ -259,12 +265,39 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-29T05:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014412560?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "가맹사업법 시행령 개정안",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T04:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "가맹사업법 개정안 설명하는 주병기 공정거래위원장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T06:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016525840?sid=101"
     },
     {
-     "title": "'쿠바 침공' 미국 규탄하는 시민단체",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T05:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016525747?sid=102"
+     "title": "점주와 본사 협의에 외부인이?...프랜차이즈 업계, 가맹사업법 개정에 ...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-29T05:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018139?sid=101"
+    },
+    {
+     "title": "가맹점주 5명만 모여도 단체등록…개정 가맹사업법 31일 시행",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-29T05:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002253627?sid=101"
     }
    ]
   }
