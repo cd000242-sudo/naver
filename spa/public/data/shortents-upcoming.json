@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T22:08:21.844Z",
+ "builtAt": "2026-12-29T22:18:26.103Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "뉴욕증시 하락",
+   "keyword": "뉴욕증시 연속 하락",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 41,
-   "recent20": 14,
-   "press": 31,
-   "firstArticleAt": "2026-12-29T21:01:00.000Z",
+   "articles90": 32,
+   "recent20": 8,
+   "press": 29,
+   "firstArticleAt": "2026-12-29T21:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕증시, 4년 연속 강세 마무리 눈앞…내년에는 조정? [증시전략]",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-29T22:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000552005?sid=101"
+     "title": "뉴욕증시, 국채금리 상승·제미나이 코드 해킹에 연이틀 하락",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-29T22:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214750?sid=104"
     },
     {
-     "title": "마이크론 7거래일 연속 하락···깊어지는 반도체 부진",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-29T22:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003492085?sid=101"
+     "title": "AI 불안에 국채금리까지 급등…美증시 이틀 연속 하락",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172051?sid=104"
     },
     {
-     "title": "구글 '제미나이' 코드 해킹으로 유출… 알파벳 1.6% 하락",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-29T22:02:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004419"
+     "title": "뉴욕증시, 이틀 연속 하락…S&P500 0.34%·나스닥 0.61%↓",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-29T22:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001169624?sid=101"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
+   "articles90": 25,
    "recent20": 7,
-   "press": 20,
+   "press": 22,
    "firstArticleAt": "2026-12-29T20:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "뉴욕증시, 국채금리 상승·제미나이 코드 해킹에 연이틀 하락",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-29T22:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214750?sid=104"
+    },
+    {
+     "title": "[속보] 구글 제미나이4 코드 유출 해킹당했다…FBI 수사, AI 보안 문제 부...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-29T22:10:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639968"
+    },
+    {
      "title": "성탄절 연휴에 뚫린 구글...AI '제미나이' 코드 유출에 FBI 수사",
      "press": "ikbc.co.kr",
      "publishedAt": "2026-12-29T22:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000124725?sid=104"
-    },
-    {
-     "title": "구글, 성탄절 해킹에 '최신 AI' 코드 털렸다...FBI 수사 착수",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T22:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461735?sid=104"
-    },
-    {
-     "title": "구글 '제미나이' 코드 해킹으로 유출… 알파벳 1.6% 하락",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-29T22:02:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004419"
     }
    ]
   },
@@ -79,30 +79,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 26,
-   "recent20": 11,
-   "press": 16,
+   "articles90": 30,
+   "recent20": 9,
+   "press": 18,
    "firstArticleAt": "2026-12-29T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "리센느, '2026 MBC 방송연예대상' 2관왕...\"기적 같은 일\"",
+     "title": "유재석·전현무 다 제쳤다…김연경, 여성 선수 최초 MBC 대상이 던진 예...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-29T22:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001151782"
+    },
+    {
+     "title": "제베원 김태래, 'MBC 방송연예대상' 라디오 신인상...'친친' 4개월 만",
      "press": "slist.kr",
-     "publishedAt": "2026-12-29T22:06:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793472"
+     "publishedAt": "2026-12-29T22:10:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793475"
     },
     {
-     "title": "MBC연예대상, 제로베이스원 김태래 신인상",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-29T22:06:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612300017"
-    },
-    {
-     "title": "리센느, MBC 방송연예대상 여자 신인상·2관왕",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-29T22:06:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313266"
+     "title": "리센느 \"올해 기적 같은 일 많이 일어나\"..'MBC 연예대상' 2관왕 기염",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-29T22:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498826"
     }
    ]
   },
@@ -111,18 +111,18 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
    "firstArticleAt": "2026-12-29T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국토지리정보원, 지구 자전 정보 직접 계산한다…국내 최초 국제기구 인...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-29T21:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666470"
+     "title": "한국도 지구 자전 정보 직접 산출…국토지리정보원, 준해석센터 지정",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T22:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172049?sid=101"
     },
     {
      "title": "지구 자전 정보 직접 산출… 국토지리정보원, 준해석센터 지정",
@@ -131,42 +131,42 @@
      "link": "https://www.ajunews.com/view/20261229160334333"
     },
     {
-     "title": "받아 쓰던 지구 자전 정보, 세종 관측센터가 직접 계산한다",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004225065?sid=101"
+     "title": "국토지리정보원, 지구 자전 정보 직접 계산한다…국내 최초 국제기구 인...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-29T21:02:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666470"
     }
    ]
   },
   {
-   "keyword": "식약처 AI 광고 적발",
+   "keyword": "경제",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T20:46:00.000Z",
+   "articles90": 7,
+   "recent20": 7,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T22:00:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "비뇨기과 원장이 추천?…AI 광고 무더기 적발",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322639?sid=102"
+     "title": "[신년인터뷰] 나동연 양산시장 \"민생경제 회복 우선…화합과 성장 이룰...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T22:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526811?sid=102"
     },
     {
-     "title": "\"AI활용 가짜의사 광고 철퇴\"…어떤 이슈 있었나[식약처 결산②]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T21:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413761?sid=102"
+     "title": "[신년인터뷰] 김태석 부산 사하구청장 \"스마트산단 전환으로 지역경제 ...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T22:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526796?sid=102"
     },
     {
-     "title": "\"4개월이면 정수리 빽빽\" AI 가짜의사 활개",
-     "press": "dailymedi.com",
-     "publishedAt": "2026-12-29T20:46:00.000Z",
-     "link": "https://www.dailymedi.com/news/news_view.php?wr_id=944156"
+     "title": "[신년인터뷰] 변광용 거제시장 \"시민 일상 회복·민생 경제 활성화\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T22:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526810?sid=102"
     }
    ]
   },
@@ -175,13 +175,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-29T21:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美·中, 쿠바 공습 놓고 유엔 안보리서 격돌, 쿠바행 中 항공편도 취소",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T22:14:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000059"
+    },
     {
      "title": "[美 쿠바 공습]\"근거 뭐냐\" 안보리 15개국 중 13개국 규탄·우려(종합)",
      "press": "newsis.com",
@@ -193,51 +199,13 @@
      "press": "chosun.com",
      "publishedAt": "2026-12-29T21:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004018288?sid=104"
-    },
-    {
-     "title": "쿠바 공습 후폭풍…유엔서 美·쿠바 정면 충돌",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T21:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941041?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "토트넘",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-29T21:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'마르무시 4분 선제골' 토트넘, 브라이턴과 1-1…홈 PL 7경기 연속 무패",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-29T22:02:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856188"
-    },
-    {
-     "title": "토트넘, 브라이턴과 1-1 무승부",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-29T21:32:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612300007"
-    },
-    {
-     "title": "토트넘·브라이턴 1-1…프리미어리그 순위 경쟁",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-29T21:14:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612300008"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 545,
+  "flagged": 547,
   "matched": 229,
   "avgLeadMin": 487,
   "recent": [
