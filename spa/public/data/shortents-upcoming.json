@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T17:36:36.391Z",
+ "builtAt": "2026-12-29T17:46:40.929Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "하하 대상 후보",
@@ -16,7 +16,7 @@
     "daum"
    ],
    "articles90": 19,
-   "recent20": 1,
+   "recent20": 0,
    "press": 17,
    "firstArticleAt": "2026-12-29T16:18:00.000Z",
    "exclusive": false,
@@ -35,43 +35,10 @@
      "link": "https://m.entertain.naver.com/article/437/0000527961"
     },
     {
-     "title": "\"이변의 주인공=김연경\" 생애 첫 대상 수상…'신연경2' 4관왕 돌풍[MBC 연...",
-     "press": "spotvnews.co.kr",
+     "title": "하하, '올해의 예능인상' 수상에 깜짝 \"대상 후보인 거냐\" (방송연예대상...",
+     "press": "enews.imbc.com",
      "publishedAt": "2026-12-29T16:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000645896"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵 반대",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 27,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T16:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인하대 총회서 '조희대 탄핵소추' 규탄 결의…95.7% 찬성(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T17:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526695?sid=102"
-    },
-    {
-     "title": "인하대·충남대 등에서도 ‘조희대 탄핵소추 규탄’ 결의",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T17:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322608?sid=102"
-    },
-    {
-     "title": "충북대 학생 2천166명 찬성…조희대 탄핵소추 규탄 결의",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-29T17:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000034127?sid=102"
+     "link": "https://m.entertain.naver.com/article/408/0000332934"
     }
    ]
   },
@@ -80,10 +47,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T16:14:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-29T16:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,34 +75,34 @@
    ]
   },
   {
-   "keyword": "홍익대 탄핵 규탄 결의안",
+   "keyword": "대법원장 탄핵 규탄 총회",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T16:11:00.000Z",
-   "exclusive": false,
+   "articles90": 26,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T16:24:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "인하대·충남대 등에서도 ‘조희대 탄핵소추 규탄’ 결의",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T17:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322608?sid=102"
+     "title": "가천대, '조희대 탄핵소추 규탄' 결의안 가결…97.2% 찬성",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T17:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371437?sid=102"
     },
     {
-     "title": "홍익대 세종캠 曺 탄핵 반대 총회, 339명 참석… 정족수 미달",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T17:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413654?sid=102"
+     "title": "한국항공대, 대법원장 탄핵소추 규탄 결의안 공식 가결",
+     "press": "cwn.kr",
+     "publishedAt": "2026-12-29T17:36:00.000Z",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=65350"
     },
     {
-     "title": "명지대·홍익대, 조희대 탄핵소추 규탄 결의…찬성률 95.2%·98.8%",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-29T16:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796110"
+     "title": "인하대 총회서 '조희대 탄핵소추' 규탄 결의…95.7% 찬성(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T17:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526695?sid=102"
     }
    ]
   },
@@ -174,7 +141,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 538,
+  "flagged": 539,
   "matched": 213,
   "avgLeadMin": 724,
   "recent": [
