@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T22:38:33.147Z",
+ "builtAt": "2026-12-29T22:48:37.232Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,134 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
-  {
-   "keyword": "김정은 트럼프 좋은 감정",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 45,
-   "recent20": 12,
-   "press": 34,
-   "firstArticleAt": "2026-12-29T21:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은 \"트럼프에 좋은 감정\"…쿠바 침공엔 \"야만적 주권침해행위\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-29T22:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984769?sid=100"
-    },
-    {
-     "title": "김정은 \"트럼프에 여전히 좋은 감정…韓은 무조건적 배척\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413800?sid=100"
-    },
-    {
-     "title": "김정은 \"트럼프와 좋은 관계\"…핵보유국 인정·적대정책 철회 요구",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-29T22:34:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247464"
-    }
-   ]
-  },
   {
    "keyword": "미국 쿠바 공습",
    "sources": [
     "daum"
    ],
-   "articles90": 52,
-   "recent20": 16,
-   "press": 33,
-   "firstArticleAt": "2026-12-29T21:36:00.000Z",
+   "articles90": 49,
+   "recent20": 20,
+   "press": 31,
+   "firstArticleAt": "2026-12-29T21:51:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "\"트럼프, 쿠바 지도부 사살·생포까지 검토…루비오가 만류\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-29T22:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003172054?sid=104"
+     "title": "\"불법 침략\" \"트럼프 옳아\"…안보리서 미·쿠바 정면 충돌",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-29T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000527969?sid=104"
     },
     {
-     "title": "미국인 10명 중 6명 공격 반대…절반 \"쿠바, 美 위협 아냐\" [美 쿠바 공습...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T22:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626364?sid=104"
+     "title": "[뉴스초점] '쿠바 타격' 작전 막전막후 전말은?",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941059?sid=104"
     },
     {
-     "title": "[속보]트럼프 \"쿠바 드론, 美 국가안보 직접적 위협\"이라더니 실제론 '취...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-29T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165279?sid=104"
+     "title": "[속보] 김정은, 美 쿠바 공습에 \"금지선 넘었다\"…트럼프엔 \"좋은 감정\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T22:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432542?sid=100"
     }
    ]
   },
   {
    "keyword": "구글 제미나이 코드 유출",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 23,
+   "articles90": 27,
+   "recent20": 4,
+   "press": 26,
    "firstArticleAt": "2026-12-29T21:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "구글, 제미나이 소스코드 탈취 충격…알파벳 281.75달러로 하락 마감",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-29T22:30:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856197"
+     "title": "[글로벌 마켓시황] 3대 지수 이틀 연속 하락…'구글 해킹' 투자심리 약화",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-29T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414087?sid=101"
     },
     {
-     "title": "구글도 뚫렸다…'제미나이 4' 코드 유출에 FBI 수사 착수",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-29T22:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005371226?sid=104"
+     "title": "구글 제미나이 해킹… 제미나이 4 코드 탈취에 알파벳 SEC 공시",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-29T22:40:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089103"
     },
     {
-     "title": "해커에 뚫린 구글…‘제미나이 4’ 코드 2종 유출돼",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-29T22:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000372308?sid=104"
+     "title": "구글 제미나이도 뚫렸다⋯최신 AI 모델 프로그램 코드 탈취 당해",
+     "press": "autodaily.co.kr",
+     "publishedAt": "2026-12-29T22:38:00.000Z",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603283"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 반대 결의안",
+   "keyword": "이병헌 이민정 딸 울음",
    "sources": [
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 7,
-   "press": 17,
-   "firstArticleAt": "2026-12-29T21:12:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T21:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경기 대학가도 “탄핵 규탄”…가천대·한양대 에리카, 결의안 가결",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-29T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843423?sid=102"
+     "title": "이민정, 딸 서이 비행기서 울음 터지자 승객들에 사과 “피해를 드려 죄...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-29T22:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004186830"
     },
     {
-     "title": "홍익대·국민대·명지대, 조희대 탄핵 규탄 결의안 통과",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-29T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843421?sid=100"
+     "title": "이병헌♥이민정도 이코노미석 탄다…딸 울음에 \"스미마셍\" 진땀 뺀 가족...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-29T22:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659622"
     },
     {
-     "title": "인하대 학생총회서 ‘조희대 대법원장 탄핵소추 규탄’ 결의안 가결",
-     "press": "kyeongin.com",
-     "publishedAt": "2026-12-29T22:28:00.000Z",
-     "link": "https://www.kyeongin.com/article/1777950"
+     "title": "“울고불고 헬이었다”…‘이병헌♥’ 이민정, 딸 비행기 소란에 결국 ...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-29T22:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003548933"
     }
    ]
   },
@@ -145,13 +112,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 3,
    "press": 4,
-   "firstArticleAt": "2026-12-29T22:10:00.000Z",
+   "firstArticleAt": "2026-12-29T22:24:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "수도권 경제 비중 53.3% 최고치… 대구는 역성장·경북은 투자 위축·소...",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-29T22:42:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261229500432"
+    },
     {
      "title": "은평구, 사회연대경제 청년 일경험 우수사례 선정…서울 자치구 유일 4...",
      "press": "biz.heraldcorp.com",
@@ -163,87 +136,48 @@
      "press": "fntimes.com",
      "publishedAt": "2026-12-29T22:32:00.000Z",
      "link": "https://www.fntimes.com/html/view.php?ud=202612300708463679141825007d_18"
-    },
-    {
-     "title": "[분석] 최태원·류진·손경식 등 주요 경제단체장 2027년 신년사…AI 전...",
-     "press": "greened.kr",
-     "publishedAt": "2026-12-29T22:24:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=358992"
     }
    ]
   },
   {
-   "keyword": "한서희 하이 코리아 출연",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T22:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "마약으로 감옥 갔던 한서희 \"필로폰 투약 제일 후회해\" 눈물",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T22:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014413796"
-    },
-    {
-     "title": "한서희 출연 '하이 코리아', 마약왕 박왕열 조카 섭외 비화",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-29T22:20:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97669"
-    },
-    {
-     "title": "탑과 마약했던 한서희 ‘하이 코리아’ 출연해 “딸이 망가지는 모습 보...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-29T22:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001201293"
-    }
-   ]
-  },
-  {
-   "keyword": "돌멩이 도움 요청",
+   "keyword": "북한 최고인민회의 개최",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T21:17:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T21:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'돌멩이' 언급한 이 대통령 \"장애물 너무 많다\"…'지방 이전' 지지층에...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-29T22:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984767?sid=100"
+     "title": "북한, 최고인민회의 제15기 제2차 회의 개최",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526849?sid=100"
     },
     {
-     "title": "李 \"돌멩이 도움\" 호소에 중앙일보 정치부장 \"尹과 평행이론\"",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-29T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139507?sid=102"
+     "title": "북한, 최고인민회의 개최…김정은 시정연설",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T22:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526829?sid=100"
     },
     {
-     "title": "돌멩이 거론하며 지지층 결집…한준호엔 가짜 뉴스 대응 주문",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T21:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322623?sid=100"
+     "title": "[전문] 대미·대남 입장 밝힌 김정은 北최고인민회의 시정연설",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T22:11:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000060"
     }
    ]
   },
   {
    "keyword": "빡빡이 최시훈 이혼 후 근황",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-29T21:43:00.000Z",
    "exclusive": false,
@@ -268,45 +202,13 @@
      "link": "https://m.entertain.naver.com/article/008/0005461730"
     }
    ]
-  },
-  {
-   "keyword": "서인영 재혼 사진 공개",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T21:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서인영, 남편 공개-결혼식 배경 1억 꽃 대신 십자가",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-29T22:36:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97671"
-    },
-    {
-     "title": "'재혼' 서인영, 6세 연상 CEO 남편 얼굴 공개..소박한 결혼식 현장",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-29T22:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498827"
-    },
-    {
-     "title": "'재혼' 서인영, CEO 남편 얼굴 전격 공개...본식 사진 속 간절한 기도",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-29T21:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004137005"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 556,
-  "matched": 233,
-  "avgLeadMin": 450,
+  "matched": 232,
+  "avgLeadMin": 418,
   "recent": [
    {
     "keyword": "조석래 사망 의혹 영장심의",
