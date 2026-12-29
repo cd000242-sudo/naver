@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T18:57:08.045Z",
+ "builtAt": "2026-12-29T19:07:12.218Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "ai",
    "sources": [
     "google"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T17:34:00.000Z",
+   "articles90": 20,
+   "recent20": 10,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T17:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전남광주교육청AI교육원, 초·중·고 ‘인공지능 윤리’ 자료 보급…내...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-29T18:56:00.000Z",
-     "link": "http://www.breaknews.com/1265282"
+     "title": "엔비디아 중심 AI 반도체 시장에 변화 조짐…구글·AMD 추격 가속",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T19:06:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856155"
     },
     {
-     "title": "올해 전 세계 M&A 6797조원…AI 붐이 동력",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T18:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626332?sid=101"
+     "title": "공부도 놀이도 AI로...중고생 95%·초등 51%가 쓴다는데 사용 기준은?",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T19:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461694?sid=102"
     },
     {
-     "title": "류승룡X박해준 '정가네', 겨울 녹일 뜨거운 가족애… AI시대에 건네는 ...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-29T18:44:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946092"
+     "title": "AI 데이터센터 부채 부담 커져…사업 지연에 채무불이행 우려",
+     "press": "tokenpost.kr",
+     "publishedAt": "2026-12-29T19:06:00.000Z",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/462001"
     }
    ]
   },
   {
-   "keyword": "학생들 대법원장 탄핵 규탄",
+   "keyword": "대법원장 탄핵 반대",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T17:29:00.000Z",
-   "exclusive": true,
+   "articles90": 11,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T17:41:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "제주대 총학생회장 탄핵‥출석 579명 중 441명 찬성",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-29T18:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545214?sid=102"
-    },
-    {
-     "title": "계명대·국립경국대 曺탄핵 규탄 결의",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-29T18:36:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261230500003"
-    },
     {
      "title": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-29T18:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016526697?sid=102"
+    },
+    {
+     "title": "조희대 탄핵소추 규탄안 가결…환호하는 국민대",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T18:19:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000044"
+    },
+    {
+     "title": "국민대, 조희대 탄핵소추 규탄안 통과",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T18:19:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000040"
     }
    ]
   }
