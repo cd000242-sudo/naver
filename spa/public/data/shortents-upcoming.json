@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T08:37:27.010Z",
+ "builtAt": "2026-12-29T08:47:30.776Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,65 +13,64 @@
   {
    "keyword": "국회 본회의 통과",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 55,
-   "recent20": 15,
-   "press": 49,
-   "firstArticleAt": "2026-12-29T07:19:00.000Z",
+   "articles90": 53,
+   "recent20": 7,
+   "press": 48,
+   "firstArticleAt": "2026-12-29T07:22:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "국회 청해부대 등 파병 연장안·일몰법안 3건 처리, 국힘 지방세기본법...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-29T08:42:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455562"
+    },
+    {
+     "title": "청해부대 파견연장안 본회의 통과…일몰법 3건도 처리",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-29T08:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697691?sid=100"
+    },
     {
      "title": "청해부대 파견연장 동의안, 여야 합의로 본회의 통과",
      "press": "mk.co.kr",
      "publishedAt": "2026-12-29T08:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005784319?sid=100"
-    },
-    {
-     "title": "국군 파견연장 동의안·청년고용촉진법 등 일몰법 국회 통과",
-     "press": "goodkyung.com",
-     "publishedAt": "2026-12-29T08:34:00.000Z",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294953"
-    },
-    {
-     "title": "국회 통과해도 ‘비상’…국힘 필버에 청년고용·세금 감면 위기",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-29T08:32:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=925637"
     }
    ]
   },
   {
-   "keyword": "포천~철원 고속도로 예타 통과",
+   "keyword": "조희대 탄핵심판 변론준비기일",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 39,
-   "recent20": 6,
-   "press": 34,
-   "firstArticleAt": "2026-12-29T07:12:00.000Z",
+   "articles90": 65,
+   "recent20": 5,
+   "press": 42,
+   "firstArticleAt": "2026-12-29T07:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "포천~철원 고속도로 예타 통과...추미애 지사 \"후속 절차 끝까지 챙길 것...",
-     "press": "consumernews.co.kr",
-     "publishedAt": "2026-12-29T08:32:00.000Z",
-     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771562"
+     "title": "조희대 탄핵심판 첫 변론기일…헌재, 국회에 소추사유 보완 요구",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-29T08:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005371080?sid=102"
     },
     {
-     "title": "경기도, 포천~철원 고속도로 예타 통과…16년 숙원 해결",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-29T08:30:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509798"
+     "title": "조희대 탄핵심판 첫날 …'소추권 남용' 공방",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-29T08:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005784355?sid=102"
     },
     {
-     "title": "[영상] 길 끝의 철원, 마침내 길이 열린다! 포천~철원 고속도로 예타 통...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-29T08:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001241346?sid=102"
+     "title": "헌재, 조희대 탄핵심판서 '소송지휘·재판 진행 행위 탄핵사유 될 수 있...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-29T08:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048481?sid=102"
     }
    ]
   },
@@ -80,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 41,
-   "recent20": 7,
-   "press": 32,
-   "firstArticleAt": "2026-12-29T07:10:00.000Z",
+   "articles90": 42,
+   "recent20": 6,
+   "press": 34,
+   "firstArticleAt": "2026-12-29T07:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법무부, 교정시설 부지에 보은군·제천시·정선군·의성군 선정",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-29T08:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000034122?sid=102"
+     "title": "콩나물 교도소 이제 사라진다…‘교정시설 조성 부지’ 의성군·보은군...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T08:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002743036?sid=102"
     },
     {
-     "title": "충북 제천·보은 교정시설 유치 성공…지역경제 새 동력 기대",
-     "press": "inews365.com",
-     "publishedAt": "2026-12-29T08:26:00.000Z",
-     "link": "https://www.inews365.com/news/article.html?no=949938"
+     "title": "제천 송학면 도화1리, 4천억 원 규모 교정시설 유치 확정",
+     "press": "chungnamilbo.co.kr",
+     "publishedAt": "2026-12-29T08:46:00.000Z",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929586"
     },
     {
-     "title": "충북 제천·보은 2곳 법무부 교정시설 신규 ‘낙점’",
-     "press": "cc.newdaily.co.kr",
-     "publishedAt": "2026-12-29T08:24:00.000Z",
-     "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/29/2026122950305.html"
+     "title": "[그래픽] 교정시설 신규 조성 지역",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T08:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526502?sid=102"
     }
    ]
   },
@@ -112,62 +111,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 11,
-   "press": 26,
-   "firstArticleAt": "2026-12-29T07:11:00.000Z",
+   "articles90": 31,
+   "recent20": 9,
+   "press": 29,
+   "firstArticleAt": "2026-12-29T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 계곡정비 업무보고…이재명 대통령, 가짜뉴스 체계적 대응도 주...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-29T08:34:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639857"
+     "title": "이재명, 한준호에 '가짜뉴스 대응' 적극 지시 : 장관 청문회 당시 본인...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-29T08:46:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/263353"
     },
     {
-     "title": "최은석 \"'가짜 인생' 한준호에 가짜뉴스 대응이라니…국민이 우습나\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-29T08:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984714?sid=100"
+     "title": "한준호에 가짜뉴스 대응 맡긴 李…국정 비판엔 “방해·장애물 너무 많...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-29T08:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697689?sid=100"
     },
     {
-     "title": "국힘 \"'가짜뉴스' 대통령이 '일생 가짜' 한준호에게 단속 지시\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T08:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371064?sid=100"
+     "title": "‘가짜 인생’ 비판받은 한준호, 가짜뉴스 대응 맡는다…李 대통령 직접...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-29T08:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000138708?sid=100"
     }
    ]
   },
   {
-   "keyword": "주호영 장동혁 사퇴 요구",
+   "keyword": "세종 제2집무실 추진",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T07:22:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-29T07:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘내 연이은 사퇴론에도 장동혁 \"임기 채울것\" 일축",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-29T08:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005784316?sid=102"
+     "title": "CTX 서대전 연장·세종연결선…충청권 철도망 대폭 확충",
+     "press": "joongdo.co.kr",
+     "publishedAt": "2026-12-29T08:38:00.000Z",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009987"
     },
     {
-     "title": "장동혁 엄동설한 도보행진 직후 불거진 사퇴 요구...張 \"임기 채울 것\" ...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-29T08:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974317?sid=100"
+     "title": "李대통령 “직장인 스텔스 증세 막겠다”...소득세 물가연동제 추진",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-29T08:36:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74932"
     },
     {
-     "title": "[이슈] 韓 가처분 앞 장동혁 리더십에 반발 확산...張 \"싸우지 않는 자 ...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-29T08:10:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751880"
+     "title": "李대통령, \"세종 제2집무실 조성에 속도\" 주문",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T08:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626162?sid=100"
     }
    ]
   },
@@ -176,13 +175,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-29T07:14:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-29T07:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 '돈로주의' 과속 … \"쿠바, 美적국 전초기지\"",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-29T08:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005784352?sid=104"
+    },
     {
      "title": "\"국제법 위반\" \"독재 종식\"… 쿠바 공습에 갈라진 세계",
      "press": "mk.co.kr",
@@ -194,136 +199,32 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-29T08:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000940903?sid=104"
-    },
-    {
-     "title": "겁에 질린 아바나·환호하는 마이애미…美 쿠바 공습에 극과극 반응",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T08:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371034?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "세종 제2집무실 추진",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T07:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, \"세종 제2집무실 조성에 속도\" 주문",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T08:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626162?sid=100"
-    },
-    {
-     "title": "李대통령, 세종 제2집무실 건립 속도전 주문...\"너무 오래 걸려, 신속히...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-29T08:00:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574110"
-    },
-    {
-     "title": "이 대통령, '청와대 제2집무실' 속도감 있는 진행 주문",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-29T07:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545126?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 계곡정비",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T07:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 계곡정비 업무보고…이재명 대통령, 가짜뉴스 체계적 대응도 주...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-29T08:34:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639857"
-    },
-    {
-     "title": "李, 한준호에 허위정보 대응 맡겨…野 “가짜인생 장관에, 국민이 우습...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-29T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773221?sid=100"
-    },
-    {
-     "title": "李, '수사받는' 한준호에 가짜뉴스 대응 맡겼다",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-29T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000064237?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "노화",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T07:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "살 빼는 위고비, 노화까지 늦출까…사람 혈액서도 단서 찾았다",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T08:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413244?sid=102"
-    },
-    {
-     "title": "노화로 깊어지는 이중턱 고민, 거상수술의 의학적 접근",
-     "press": "livesnews.com",
-     "publishedAt": "2026-12-29T08:14:00.000Z",
-     "link": "https://www.livesnews.com/news/article.html?no=67602"
-    },
-    {
-     "title": "농촌진흥청, 반려견 노화 안내서 발간…달력 나이와 신체 나이 살핀다",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-29T07:16:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468711"
     }
    ]
   },
   {
    "keyword": "계명대 학생총회 소집",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-29T07:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "\"민주주의 가치 지켜야\"…계명대 외국인 유학생도 '탄핵 규탄'(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T08:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371086?sid=102"
+    },
+    {
      "title": "조희대 대법원장 탄핵소추 여파…전국 대학가 학생총회·거리 행진 확산",
      "press": "paxetv.com",
      "publishedAt": "2026-12-29T08:12:00.000Z",
      "link": "http://www.paxetv.com/news/articleView.html?idxno=290554"
-    },
-    {
-     "title": "계명대 '대법원장 탄핵소추안 가결 규탄' 학생총회",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413198?sid=102"
     },
     {
      "title": "‘탄핵소추 규탄’ 계명대, 학생총회",
@@ -334,15 +235,47 @@
    ]
   },
   {
+   "keyword": "프리랜서",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T08:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대학·대학원 취업률 72.5% '역대 최고'…직장가입자 줄고 프리랜서 급증",
+     "press": "smarttimes.co.kr",
+     "publishedAt": "2026-12-29T08:26:00.000Z",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51819"
+    },
+    {
+     "title": "취업률 72.5% 역대급?…8명 중 1명 프리랜서",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-29T08:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/024/0000110676?sid=102"
+    },
+    {
+     "title": "‘대졸’ 취업자, 10명 중 1명 이상 ‘프리랜서’…‘회사원’은 감소",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T08:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322255?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "경찰개혁 100일 보고회",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T07:08:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-29T07:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -369,7 +302,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 483,
+  "flagged": 485,
   "matched": 197,
   "avgLeadMin": 1120,
   "recent": [
