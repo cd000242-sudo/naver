@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T07:16:53.477Z",
+ "builtAt": "2026-12-29T07:26:56.761Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,33 +13,32 @@
   {
    "keyword": "포천~철원 고속도로 예타 통과",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 9,
-   "press": 26,
-   "firstArticleAt": "2026-12-29T05:52:00.000Z",
+   "articles90": 33,
+   "recent20": 10,
+   "press": 27,
+   "firstArticleAt": "2026-12-29T05:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "포천~철원 고속도로 신설·창원~진영 고속도로 확장 예타 통과",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-29T07:16:00.000Z",
-     "link": "https://www.ajunews.com/view/20261229160929408"
+     "title": "포천시, 한탄강 관광 산업과 기업유치 활성화 본격화되나...포천~철원 고...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T07:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171872?sid=102"
     },
     {
-     "title": "'포천~철원 고속도로' 예타 통과…이동시간 40분→15분 단축",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T07:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009370869?sid=102"
+     "title": "포천~철원 고속도로 예타 통과…철원군 숙원사업 해결 청신호",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-29T07:24:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100409"
     },
     {
-     "title": "강원 북부권 숙원 사업 ‘포천~철원 고속도로’ 예타 통과",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-29T07:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843358?sid=102"
+     "title": "포천~철원 고속도로 예타 통과…총사업비 1조3,394억원",
+     "press": "engdaily.com",
+     "publishedAt": "2026-12-29T07:18:00.000Z",
+     "link": "http://www.engdaily.com/news/articleView.html?idxno=24235"
     }
    ]
   },
@@ -48,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-29T05:50:00.000Z",
+   "articles90": 16,
+   "recent20": 0,
+   "press": 16,
+   "firstArticleAt": "2026-12-29T05:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,45 +75,12 @@
    ]
   },
   {
-   "keyword": "안보현 소아암 기부",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-29T05:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배우 안보현 소아암 등 의료비 지원 위해 1억 원 기부",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T07:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/079/0004224942"
-    },
-    {
-     "title": "안보현, 올해도 1억원 기부…소아암·희귀질환 환아 지원",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-29T06:56:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1147766"
-    },
-    {
-     "title": "안보현 1억 기부…선한 영향력",
-     "press": "maxmovie.com",
-     "publishedAt": "2026-12-29T06:50:00.000Z",
-     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503688"
-    }
-   ]
-  },
-  {
    "keyword": "이재명 가짜뉴스 대응 지시",
    "sources": [
     "signal.bz"
    ],
    "articles90": 14,
-   "recent20": 3,
+   "recent20": 1,
    "press": 14,
    "firstArticleAt": "2026-12-29T05:57:00.000Z",
    "exclusive": false,
@@ -145,30 +111,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 9,
+   "articles90": 15,
+   "recent20": 4,
+   "press": 12,
    "firstArticleAt": "2026-12-29T06:01:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[美 쿠바 공습] 美 에너지 안보 위협?…\"이란과 달리 방해 역량 한계\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T07:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413045?sid=104"
+     "title": "쿠바 폭격엔 침묵, 파병은 더 멀리",
+     "press": "newscham.net",
+     "publishedAt": "2026-12-29T07:24:00.000Z",
+     "link": "https://newscham.net/130366/"
     },
     {
-     "title": "'美 쿠바 공습' 고향이 폭격당했는데, 1530억 투수 왜 \"쿠바 자유 만세!...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T07:00:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/311/0002094173"
+     "title": "미국, 쿠바 타격에 지정학 긴장 고조…방산주 다시 들썩이나",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-29T07:22:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518877"
     },
     {
-     "title": "美 쿠바 공습에 커지는 與 자주외교론..한미동맹 재설계 목소리",
-     "press": "fnnews.com",
+     "title": "美 쿠바 공습에 둘로 갈라진 중남미... 유럽은 일제히 비판",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-29T07:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974291?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "안보현 소아암 기부",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T05:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "배우 안보현 소아암 등 의료비 지원 위해 1억 원 기부",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T07:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004224942"
+    },
+    {
+     "title": "안보현, 올해도 1억원 기부…소아암·희귀질환 환아 지원",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-29T06:56:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1147766"
+    },
+    {
+     "title": "안보현 1억 기부…선한 영향력",
+     "press": "maxmovie.com",
      "publishedAt": "2026-12-29T06:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626097?sid=100"
+     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503688"
     }
    ]
   },
@@ -198,19 +196,19 @@
      "link": "https://m.sports.naver.com/golf/article/005/0001894071"
     },
     {
-     "title": "사랑의열매, 이예원 프로골퍼 고액 기부자 모임 ‘아너 소사이어티’ 등...",
-     "press": "segyebiz.com",
+     "title": "프로골퍼 이예원, 사랑의열매 '아너 소사이어티' 가입",
+     "press": "m-i.kr",
      "publishedAt": "2026-12-29T06:04:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261229511421?OutUrl=naver"
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036379"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 475,
-  "matched": 200,
-  "avgLeadMin": 1189,
+  "flagged": 474,
+  "matched": 199,
+  "avgLeadMin": 1195,
   "recent": [
    {
     "keyword": "전북대 규탄 결의",
