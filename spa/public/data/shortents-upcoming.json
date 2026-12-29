@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T06:46:35.869Z",
+ "builtAt": "2026-12-29T06:56:45.118Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 17,
  "candidates": [
   {
    "keyword": "홈플러스 사태 MBK 기소",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 57,
+   "articles90": 42,
    "recent20": 5,
-   "press": 49,
-   "firstArticleAt": "2026-12-29T05:17:00.000Z",
+   "press": 39,
+   "firstArticleAt": "2026-12-29T05:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'홈플러스 사태' MBK 관계자들 기소…최고결정권자 김병주는 제외",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-29T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984695?sid=102"
+    },
+    {
+     "title": "‘홈플러스 사태’ 김병주 회장 기소 대상서 제외…MBK 부회장 등 7명 기...",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-29T06:52:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612290122"
+    },
     {
      "title": "'홈플러스 사태' 김병주 회장 불기소...MBK 부회장 등 7명 기소",
      "press": "hbnpress.com",
      "publishedAt": "2026-12-29T06:44:00.000Z",
      "link": "https://hbnpress.com/news/view/1065594716865505"
-    },
-    {
-     "title": "홈플러스, 공소청 기소에 \"깊은 유감…M&A·경영 정상화 전념\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-29T06:42:00.000Z",
-     "link": "https://www.ajunews.com/view/20261229153744218"
-    },
-    {
-     "title": "서울중앙공소청, 이정현 지휘에도 MBK 김병주 결국 불기소",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T06:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224923?sid=102"
     }
    ]
   },
   {
-   "keyword": "미국 쿠바 공습",
+   "keyword": "국회 본회의 통과",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 82,
-   "recent20": 16,
-   "press": 42,
-   "firstArticleAt": "2026-12-29T05:27:00.000Z",
-   "exclusive": true,
-   "capped": true,
+   "articles90": 69,
+   "recent20": 28,
+   "press": 32,
+   "firstArticleAt": "2026-12-29T06:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
    "samples": [
     {
-     "title": "코스피, 쿠바 공습·배당락에도 1.9% 반등…5200선 회복",
-     "press": "news.mtn.co.kr",
-     "publishedAt": "2026-12-29T06:44:00.000Z",
-     "link": "https://news.mtn.co.kr/article/2026122915435697158"
-    },
-    {
-     "title": "시민단체들, 美 쿠바 공습 잇단 규탄…쿠바 대사 “주권 지켜낼 것”",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-29T06:44:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261229512698?OutUrl=naver"
-    },
-    {
-     "title": "쿠바 맞아도 국제유가는 하락⋯“주요 산유국 아니잖아” [美 쿠바 공격...",
+     "title": "예금자보호법 개정안 국회 통과…저축은행 특별계정 1년 연장",
      "press": "etoday.co.kr",
-     "publishedAt": "2026-12-29T06:42:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666487"
+     "publishedAt": "2026-12-29T06:56:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666498"
+    },
+    {
+     "title": "예금자보호법 일부개정법률안 본회의 통과",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T06:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526149?sid=100"
+    },
+    {
+     "title": "청년고용촉진 특별법 일부개정법률안 본회의 통과",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T06:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526150?sid=100"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 42,
-   "recent20": 9,
-   "press": 34,
-   "firstArticleAt": "2026-12-29T05:17:00.000Z",
+   "articles90": 34,
+   "recent20": 3,
+   "press": 31,
+   "firstArticleAt": "2026-12-29T05:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,30 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 5,
-   "press": 24,
-   "firstArticleAt": "2026-12-29T05:20:00.000Z",
+   "articles90": 33,
+   "recent20": 8,
+   "press": 28,
+   "firstArticleAt": "2026-12-29T05:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "주진우, 탄핵 반대 서명 68만 건 헌재 제출…\"1월 중 선고해야\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-29T06:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984691?sid=100"
+     "title": "인천대 학생들, '유담 임용' 탄원서 제출…총장 사과 촉구",
+     "press": "news.ifm.kr",
+     "publishedAt": "2026-12-29T06:52:00.000Z",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=488654"
     },
     {
-     "title": "\"탄핵반대 집회 학생 파악\"…교사 단톡방 '긴급 공지' 뭐길래",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T06:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432329?sid=100"
+     "title": "'청소년 曺탄핵 집회 사찰 의혹'에 \"사실 왜곡\" 반박한 강원교육청",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T06:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224932?sid=102"
     },
     {
-     "title": "부산 교수·예술인 250여명 '조희대 파면하라'…헌재에 결론 촉구",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-29T06:36:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890870"
+     "title": "주진우, ‘조희대 탄핵 반대’ 총 68만 명 서명 제출…“빨리 복귀시켜...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-29T06:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000372243?sid=100"
     }
    ]
   },
@@ -143,30 +143,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 32,
+   "articles90": 28,
    "recent20": 5,
    "press": 20,
-   "firstArticleAt": "2026-12-29T05:18:00.000Z",
+   "firstArticleAt": "2026-12-29T05:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'살던 집에서 진료·임종까지'…노인·장애인 '지역사회 통합돌봄' 본격...",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-29T06:52:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127692"
+    },
+    {
+     "title": "2030년까지 113만명 통합돌봄 시대…'살던 곳' 지킬 '사회적 처방'도 제...",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-29T06:46:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100924"
+    },
     {
      "title": "통합돌봄 113만명 확대… 경북 15곳 '공공 돌봄센터' 겨냥",
      "press": "hidomin.com",
      "publishedAt": "2026-12-29T06:42:00.000Z",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=735872"
-    },
-    {
-     "title": "노인·장애인 113만명에 2030년까지 통합돌봄…인구감소지역엔 공공돌봄...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-29T06:40:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890871"
-    },
-    {
-     "title": "아파도 살던 집에서 임종까지…정부 113만명 통합돌봄 나선다(종합)",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T06:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432323?sid=102"
     }
    ]
   },
@@ -175,13 +175,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 19,
+   "articles90": 17,
    "recent20": 1,
-   "press": 19,
-   "firstArticleAt": "2026-12-29T05:18:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-29T05:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "안보현 1억 기부…선한 영향력",
+     "press": "maxmovie.com",
+     "publishedAt": "2026-12-29T06:50:00.000Z",
+     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503688"
+    },
     {
      "title": "안보현, 백혈병재단 1억 기부…\"소아암 환아 위한, 큰 선물\"",
      "press": "dispatch.co.kr",
@@ -193,12 +199,6 @@
      "press": "star.ytn.co.kr",
      "publishedAt": "2026-12-29T06:18:00.000Z",
      "link": "https://m.entertain.naver.com/article/052/0002453482"
-    },
-    {
-     "title": "안보현, 소아암·희귀질환 아동 의료비 지원에 1억 원 기부",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-29T06:16:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666451"
     }
    ]
   },
@@ -207,94 +207,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 15,
    "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T05:20:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-29T05:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "세종연결선이 오송역 위상 약화? 충청권 철도망 재편에 주목해야",
+     "press": "dtnews24.com",
+     "publishedAt": "2026-12-29T06:54:00.000Z",
+     "link": "http://www.dtnews24.com/news/articleView.html?idxno=819076"
+    },
+    {
+     "title": "강준현 \"중앙행정기관 44곳·공공기관 27곳 세종 이전 추진…행정수도 ...",
+     "press": "cctimes.kr",
+     "publishedAt": "2026-12-29T06:52:00.000Z",
+     "link": "http://www.cctimes.kr/news/articleView.html?idxno=944602"
+    },
     {
      "title": "'고속철도 세종 연결선' 제5차 국가철도망 최종 반영… 1조3천억여 원 전...",
      "press": "jbnews.com",
      "publishedAt": "2026-12-29T06:40:00.000Z",
      "link": "https://www.jbnews.com/news/articleView.html?idxno=1519073"
-    },
-    {
-     "title": "충청권 핵심 철도사업 제5차 국가철도망 구축계획 최종 반영",
-     "press": "dtnews24.com",
-     "publishedAt": "2026-12-29T06:40:00.000Z",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=819072"
-    },
-    {
-     "title": "충청권 철도지도 10년 판 바뀐다…세종 연결선·서대전 연장 '초광역 축...",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-29T06:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196914?sid=101"
     }
    ]
   },
   {
-   "keyword": "공공기관",
+   "keyword": "쿠바 침공 규탄",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 16,
-   "recent20": 16,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T06:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공공기관 이전 결정 규탄 삭발",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T06:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526079?sid=102"
-    },
-    {
-     "title": "[나주 시정] 공공기관 32곳 집적·인공태양에 글로벌 에너지 특화도시 ...",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-29T06:42:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726433"
-    },
-    {
-     "title": "민주당 '공공기관 지방 이전' 국회 특위 구성 추진",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-29T06:42:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548679"
-    }
-   ]
-  },
-  {
-   "keyword": "회사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 7,
+   "articles90": 9,
+   "recent20": 4,
    "press": 7,
-   "firstArticleAt": "2026-12-29T06:34:00.000Z",
+   "firstArticleAt": "2026-12-29T05:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이사회 사과해도 DL이앤씨 노조 이해욱 회장 형사 고소",
-     "press": "businesskorea.co.kr",
+     "title": "[美 쿠바 공격] '13년간 쿠바 체류' 탈북외교관 \"北, 대미 불신·경계심...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T06:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526132?sid=104"
+    },
+    {
+     "title": "[美 쿠바 공격] 시민단체들, 미국 규탄…\"군사 침략 중단해야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T06:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526103?sid=102"
+    },
+    {
+     "title": "시민단체들, 美 쿠바 공습 잇단 규탄…쿠바 대사 “주권 지켜낼 것”",
+     "press": "segyebiz.com",
      "publishedAt": "2026-12-29T06:44:00.000Z",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284891"
-    },
-    {
-     "title": "[더파워 ISSUE] 조영훈 회장 개인회사 대광에이엠씨, 적자 계열사 3곳에...",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-29T06:40:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=20261229152137321de3f0aa1be_7"
-    },
-    {
-     "title": "지주회사 체제 밖 계열사...1년 새 85개 늘어 469개",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-29T06:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005784155?sid=101"
+     "link": "http://www.segyebiz.com/newsView/20261229512698?OutUrl=naver"
     }
    ]
   },
@@ -318,48 +286,16 @@
      "link": "https://m.sports.naver.com/golf/article/005/0001894071"
     },
     {
-     "title": "프로골퍼 이예원, 사랑의열매 '아너 소사이어티' 가입",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-29T06:04:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036379"
-    },
-    {
      "title": "사랑의열매, 이예원 프로골퍼 고액 기부자 모임 ‘아너 소사이어티’ 등...",
      "press": "segyebiz.com",
      "publishedAt": "2026-12-29T06:04:00.000Z",
      "link": "http://www.segyebiz.com/newsView/20261229511421?OutUrl=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "의정부시",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T05:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[위클리오늘] 의정부시장, 사업가 13명에 경영 고충 들어",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-29T06:24:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=807210"
     },
     {
-     "title": "의정부시, 전국 최초 '디자인 전문 공공도서관' 개관",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014412712?sid=102"
-    },
-    {
-     "title": "[위클리오늘] 의정부시, 46만 시민과 국제스케이트장 유치 총력전 나선...",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-29T06:02:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=807206"
+     "title": "프로골퍼 이예원, 사랑의열매 '아너 소사이어티' 가입",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-29T06:04:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036379"
     }
    ]
   },
@@ -368,10 +304,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-29T05:18:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-29T05:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -388,115 +324,19 @@
      "link": "https://n.news.naver.com/mnews/article/055/0001413920?sid=100"
     },
     {
-     "title": "임광현 비서실장, 월급 방위대 TF의 1호 과제 관련 브리핑",
+     "title": "브리핑 하는 임광현 비서실장",
      "press": "newsis.com",
      "publishedAt": "2026-12-29T05:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014412467?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "수수료",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-29T05:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "앱마켓에 수수료 내주고 투자마저 급감…'첩첩산중' 게임업계",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-29T06:16:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201044"
-    },
-    {
-     "title": "게임 산업 지원 논의 나선 野…업계는 세액공제 확대·수수료 완화 요구",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-29T06:08:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261229500296"
-    },
-    {
-     "title": "[기획] 대관료·수수료·로열티에 줄줄 샌다…오픈런에 가려진 '반짝 특...",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-29T05:46:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036350"
-    }
-   ]
-  },
-  {
-   "keyword": "솔로라서2 클라라 부모님",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T05:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘솔로라서2’ 클라라, 부모님 일상 첫 공개…“제가 더 챙겨드려야겠다...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-29T06:30:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666474"
-    },
-    {
-     "title": "'솔로라서2' 클라라, 코리아나 이승규 당뇨 합병증에 충격 \"걸음도 느려...",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-29T06:16:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97659"
-    },
-    {
-     "title": "클라라, '레깅스 시구' 사과했다 \"많이 입어보고 골라…몸매 좋아보이고...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-29T06:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000645751"
-    }
-   ]
-  },
-  {
-   "keyword": "클로드",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T05:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코인 캐는 트로이목마, 클로드 코드·커서 로그인까지 빼갔다…중국 당...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-29T06:08:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187380"
-    },
-    {
-     "title": "클로드 무단 개인정보 수집 논란…미공개 연구 유출 의혹 이어 ‘AI 불안...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-29T06:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003491923?sid=105"
-    },
-    {
-     "title": "앤스로픽, 클로드 PC앱에서 사용자 키보드 조작 내역 무단 수집",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-29T06:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018141?sid=105"
+     "link": "https://n.news.naver.com/mnews/article/003/0014412470?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 485,
-  "matched": 201,
-  "avgLeadMin": 1234,
+  "flagged": 481,
+  "matched": 198,
+  "avgLeadMin": 1209,
   "recent": [
    {
     "keyword": "공유 소아암 1억 기부",
