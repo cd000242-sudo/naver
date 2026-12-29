@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T16:06:02.003Z",
+ "builtAt": "2026-12-29T16:16:06.200Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 10,
-   "press": 25,
-   "firstArticleAt": "2026-12-29T14:44:00.000Z",
+   "articles90": 47,
+   "recent20": 7,
+   "press": 27,
+   "firstArticleAt": "2026-12-29T14:47:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "홍익대·명지대도 '曺 탄핵 규탄' 결의 … 홍익대 찬성률 98.8%",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-29T16:02:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050001.html"
+     "title": "홍익대, '조희대 탄핵 규탄' 결의안 가결…98.8% 찬성",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-29T16:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/448/0000660470"
     },
     {
-     "title": "하루 만에 14곳 늘었다… '조희대 탄핵 규탄' 대학 60곳 돌파",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-29T16:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461825"
+     "title": "한양대 에리카, '조희대 탄핵소추 규탄' 결의안 가결…97.1% 찬성",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T16:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371426?sid=102"
     },
     {
-     "title": "인하대 총회서 '조희대 탄핵소추' 규탄 결의…95.7% 찬성",
-     "press": "yna.co.kr",
+     "title": "충남대, 23년 만의 학생총회서 '대법원장 탄핵소추 규탄' 결의",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-29T16:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000660469?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "ai",
+   "sources": [
+    "google"
+   ],
+   "articles90": 34,
+   "recent20": 5,
+   "press": 17,
+   "firstArticleAt": "2026-12-29T15:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[여행업계 HOT 뉴스] \"기분 따라 떠나고, 일은 AI에 맡긴다\"…2027년 여행...",
+     "press": "bizwnews.com",
+     "publishedAt": "2026-12-29T16:14:00.000Z",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156873"
+    },
+    {
+     "title": "코스닥 신규상장 12년 만에 최저…AI·방산·우주는 약진",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-29T16:00:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56551"
+    },
+    {
+     "title": "美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입",
+     "press": "irobotnews.com",
      "publishedAt": "2026-12-29T15:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526684?sid=102"
+     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50343"
     }
    ]
   },
@@ -48,17 +80,17 @@
     "daum"
    ],
    "articles90": 15,
-   "recent20": 2,
+   "recent20": 3,
    "press": 13,
    "firstArticleAt": "2026-12-29T14:47:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "홍익대·명지대도 '曺 탄핵 규탄' 결의 … 홍익대 찬성률 98.8%",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-29T16:02:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050001.html"
+     "title": "홍익대, '조희대 탄핵 규탄' 결의안 가결…98.8% 찬성",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-29T16:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/448/0000660470"
     },
     {
      "title": "하루 만에 14곳 늘었다… '조희대 탄핵 규탄' 대학 60곳 돌파",
@@ -67,10 +99,10 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3461825"
     },
     {
-     "title": "홍익대 조희대 탄핵소추 규탄 결의안 공식 채택",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-29T15:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576086?sid=102"
+     "title": "홍익대·명지대도 '曺 탄핵 규탄' 결의 … 홍익대 찬성률 98.8%",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-29T16:02:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050001.html"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T14:41:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-29T15:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,10 +144,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 13,
+   "articles90": 11,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T14:39:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-29T14:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -145,7 +177,7 @@
     "daum"
    ],
    "articles90": 9,
-   "recent20": 4,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-29T15:38:00.000Z",
    "exclusive": false,
@@ -175,8 +207,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 542,
-  "matched": 220,
-  "avgLeadMin": 920,
+  "matched": 219,
+  "avgLeadMin": 889,
   "recent": [
    {
     "keyword": "에이전틱 AI 개인정보 안내서",
