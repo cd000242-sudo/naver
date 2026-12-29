@@ -4,6 +4,7 @@
  * Before the day nothing here changes anything. LEWORD_SEARCH_LIMITS_FROM moves the day, to rehearse or when NAVER postpones it.
  */
 export const SEARCH_TOTAL_CAP = 200;
+export const SEARCH_MAX_DISPLAY = 20;
 const LIMITS_FROM = Date.parse('2027-01-25T00:00:00+09:00');
 
 export function searchLimitsApply(now = Date.now()) {
