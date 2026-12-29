@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T20:47:51.646Z",
+ "builtAt": "2026-12-29T20:57:55.142Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "ai",
    "sources": [
     "google"
    ],
-   "articles90": 27,
-   "recent20": 8,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T20:01:00.000Z",
+   "articles90": 26,
+   "recent20": 10,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T20:02:00.000Z",
    "exclusive": true,
    "capped": true,
    "samples": [
     {
-     "title": "[핫이슈] 北 IT 인력, AI로 신분 위조해 日 업체 잠입…'노트북 농장' 정...",
-     "press": "the-today.com",
-     "publishedAt": "2026-12-29T20:46:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95907"
+     "title": "구글도 뚫렸다…제미나이 AI 코드 2종 유출",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T20:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432517?sid=101"
     },
     {
-     "title": "경복대 AID사업단, 'AI 자동화 공모전 최종 발표회·시상식' 열어…8개 ...",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-29T20:46:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733733"
+     "title": "[AI 대격변 2026] 엔비디아 GPU 독주에 균열…AI 반도체 경쟁 본격화",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-29T20:56:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004193"
     },
     {
-     "title": "\"4개월이면 정수리 빽빽\" AI 가짜의사 활개",
-     "press": "dailymedi.com",
-     "publishedAt": "2026-12-29T20:46:00.000Z",
-     "link": "https://www.dailymedi.com/news/news_view.php?wr_id=944156"
+     "title": "'AI 둠스데이 온다'…생존가방 싸는 세계",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T20:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432513?sid=101"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 8,
-   "press": 9,
-   "firstArticleAt": "2026-12-29T19:18:00.000Z",
+   "articles90": 15,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T19:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "제주대 총학생회장 첫 탄핵…전국 대학 밤샘 규탄 결의 [초유의 대법원...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T20:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626343?sid=102"
+     "title": "인하대·충남대·계명대 ‘방방곡곡’ “曺탄핵 규탄” 결의",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-29T20:56:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261230027449423"
     },
     {
-     "title": "충북대, 대법원장 탄핵소추 규탄 결의…후속 안건은 정족수 못 채워 12시...",
-     "press": "jbnews.com",
-     "publishedAt": "2026-12-29T20:42:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1519103"
+     "title": "한밭대 '탄핵소추안 규탄' 학생총회 개회…한남대는 여전히 정족수 미달",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T20:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371490?sid=102"
     },
     {
-     "title": "'탄핵 규탄' 뺀 제주대 총학생회장 탄핵안 가결",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T20:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941024?sid=102"
+     "title": "충북대, 1호 안건 '曺 탄핵소추 규탄안' 97.6%로 가결… 소집 12시간 6분...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-29T20:54:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461832"
     }
    ]
   }
