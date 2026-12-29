@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T09:57:58.435Z",
+ "builtAt": "2026-12-29T13:14:56.099Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,305 +8,290 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "조희대 탄핵심판 첫 변론준비기일",
+   "keyword": "계명대 학생총회 대법원장 탄핵",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 50,
-   "recent20": 10,
-   "press": 39,
-   "firstArticleAt": "2026-12-29T08:36:00.000Z",
+   "articles90": 32,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-29T11:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국회 측 “법관 증인 자격제한 법 없어” vs 조희대 측 “법정 서는 순...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-29T09:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186664?sid=102"
+     "title": "계명대 학생총회서 조 탄핵 규탄안 가결 99.5%[초유의 대법원장 탄핵]",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T13:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626315?sid=102"
     },
     {
-     "title": "[종합]헌재, 조희대 탄핵 첫 준비기일서 국회 측 질타…\"소추사유 불명...",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-29T09:56:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333740"
+     "title": "“침묵하면 미래도 없다”…계명대 ‘대법원장 탄핵소추 규탄 결의’ 뒤...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-29T13:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576012?sid=102"
     },
     {
-     "title": "이재명·한덕수 재판 차이 집중 질문에 조희대 측 \"재판 사항이라 확인...",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-29T09:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002541086?sid=102"
+     "title": "계명대·명지대·항공대 '조희대 탄핵 규탄' 가결",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T13:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461664?sid=102"
     }
    ]
   },
   {
-   "keyword": "국회 일몰법 필리버스터",
+   "keyword": "틈만나면 김원희 허경환",
    "sources": [
-    "signal.bz"
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T12:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'결혼+임신 발표' 허경환, 유연석과 뜻밖의 친분..\"집 짓기 전부터 함께...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-29T13:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498780"
+    },
+    {
+     "title": "'예비 아빠' 허경환, '168cm' 키 지적 당했다...김원희 \"얼굴로 커버 가...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-29T13:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094318"
+    },
+    {
+     "title": "틈만 나면, 김원희·허경환 여의도 출격…유재석과 증명사진 추억 소환",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-29T13:02:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639893"
+    }
+   ]
+  },
+  {
+   "keyword": "김민 신인상 퇴장",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T12:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'폼생폼사' 김민, 신인상 받고 한마디 없이 퇴장…류혜영과 시상하러 나...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-29T13:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659535"
+    },
+    {
+     "title": "‘신인상’ 김민, 뒤늦은 수상 소감 “깜빡하고 들어갔다” [2026 MBC 방송...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-29T13:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005784452"
+    },
+    {
+     "title": "[MBC 연예대상] '신인상' 리센느 \"기적 같은 한 해\"…김민은 소감 없이 ...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-29T12:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000566342"
+    }
+   ]
+  },
+  {
+   "keyword": "정관장 LG 역전승",
+   "sources": [
+    "daum"
    ],
    "articles90": 16,
    "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-29T08:28:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-29T12:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "野 “민생 고려” 필버 일부 막판 철회… 파병연장안·일몰법안들 본회...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-29T09:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186662?sid=100"
+     "title": "'변준형 동점 3점+토마스 결승 버저비터' 정관장, LG 잡고 3연승 질주…...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T13:09:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/422/0000940977"
     },
     {
-     "title": "파병안·일몰법 일부 본회의 통과… 나머지는 ‘필버’",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-29T09:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001894144?sid=100"
+     "title": "'극적 역전승' 정관장 유도훈 감독 \"진 경기나 마찬가지…공격 부분과 ...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-29T13:08:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110600620767"
     },
     {
-     "title": "국회, 파병 연장·일몰법 3건 처리…5건은 필버 변수",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-29T09:38:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=593643"
+     "title": "[승리뷰] ‘기적의 역전승’ 유도훈 정관장 감독, “선수들이 끝까지 간...",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-12-29T13:03:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000090345"
     }
    ]
   },
   {
-   "keyword": "현영민 전력강화위원장 사임",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T08:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현영민, KFA 전강위원장 사임… 박충균 대행 체제로",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-29T09:48:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899497"
-    },
-    {
-     "title": "'모레노 선임' 현영민 축구협회 전력강화위원장 사임",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-29T09:28:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/448/0000660423"
-    },
-    {
-     "title": "현영민 대한축구협회 전력강화위원장 사임…박충균 대행 체제",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-29T09:18:00.000Z",
-     "link": "https://www.ajunews.com/view/20261229181421117"
-    }
-   ]
-  },
-  {
-   "keyword": "성북 10대 살해 전 연인 송치",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T08:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘성북 10대 살해’ 피의자 전 연인, 보복살인 교사 혐의 송치",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-29T09:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000372255?sid=102"
-    },
-    {
-     "title": "'10대 소녀 살해범' 전 연인, 보복살인 교사 혐의 송치",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-29T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000566318?sid=102"
-    },
-    {
-     "title": "'성북 10대 살해' 50대 전 연인, 보복살인 교사 혐의 송치",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T09:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461638?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "세종 제2집무실 추진",
+   "keyword": "LG 마레이 복귀하나?",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T08:36:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-29T12:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "아파트 더 짓고 대출도 해줄게…정부, ‘세종 이전’ 직원 지원책 마련...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T09:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743054?sid=100"
+     "title": "'고글 쓴 마레이' 복귀전서 18점·15리바운드…LG, 정관장에 역전패",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T13:00:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856114"
     },
     {
-     "title": "李대통령 \"세종시 제2 집무실, 속도감 있게 진행해야\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-29T09:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000551974?sid=101"
+     "title": "경기 종료 1초 전 변준형과 토마스의 연속 미라클 슛···정관장, LG 잡...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-29T12:56:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/144/0001157353"
     },
     {
-     "title": "이 대통령, 세종 제2 집무실에 \"속도감 있게 진행해야\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-29T09:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453621?sid=100"
+     "title": "변준형 끝내기 3점포·라숀 토마스 결승골, 정관장 LG 꺾고 선두 질주",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-29T12:52:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313142"
     }
    ]
   },
   {
-   "keyword": "민생법안 연내 처리 촉구",
+   "keyword": "압수수색",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 6,
+   "articles90": 10,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-29T11:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경찰, 원주시청 압수수색…개인정보 유출 수사",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322548?sid=102"
+    },
+    {
+     "title": "산림사업 뇌물수수 혐의 영덕군청 압수수색",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T12:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322525?sid=102"
+    },
+    {
+     "title": "‘조석래 사망의혹’ 영장심의위 “압수수색 영장 청구 부적정” 판단",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-29T12:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697761?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "ai 데이터 센터",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-29T08:30:00.000Z",
+   "firstArticleAt": "2026-12-29T12:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국회, 파병 연장·일몰법 3건 처리…5건은 필버 변수",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-29T09:38:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=593643"
+     "title": "앤트로픽, 2027년 성장성 검증 시험대…매출 확대와 AI 안전성 동시 과제",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T13:12:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856118"
     },
     {
-     "title": "정점식 “일몰법 처리 지연 책임은 민주당에…탄핵 취소하면 필버 중단...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-29T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214706?sid=100"
+     "title": "동해는 착공, 강릉은 공방…AI 데이터센터 명암",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T12:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322512?sid=102"
     },
     {
-     "title": "與 \"일몰법 연내 처리해야\" 농성 돌입...野 \"입법 불발 책임 소수야당에...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T09:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626186?sid=100"
+     "title": "‘AIDC’ 신성장동력 될까…유치 진위 논란 여전",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T12:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322467?sid=102"
     }
    ]
   },
   {
-   "keyword": "명동 찾은 오세훈 시장",
+   "keyword": "우크라이나 쿠바 공습 우려",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-29T08:48:00.000Z",
+   "firstArticleAt": "2026-12-29T11:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오세훈 \"관광객 소비하는 돈, 서울 전체에 잘 돌아야\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T09:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413391?sid=102"
+     "title": "전문가들 \"쿠바 드론, 미국 본토에 임박한 위협 아니었을 가능성\"",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-29T13:04:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95887"
     },
     {
-     "title": "서울 외국인 관광객 1760만명 시대…오세훈 \"관광 수혜 확대\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T09:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371161?sid=102"
+     "title": "\"쿠바 가져라, 우린 발트 3국 갖겠다\"…되살아난 미·러 밀약설",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-29T12:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000660455?sid=104"
     },
     {
-     "title": "명동 공실률 50%→5%…오세훈 “관광 수혜 서울 전역으로”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T09:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432447?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "계명대 학생총회 정족수 2032명",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T08:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 대법원장 탄핵소추안 가결 규탄 총회…정족수 기다리는 계명대 ...",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-29T09:34:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096003"
-    },
-    {
-     "title": "계명대 학생총회, 조희대 탄핵 놓고 공개 토론의 장 마련",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-29T09:08:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899468"
-    },
-    {
-     "title": "\"민주주의 가치 지켜야\"…계명대 외국인 유학생도 '탄핵 규탄'(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371086?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "성착취 청소년 보호",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 2,
-   "firstArticleAt": "2026-12-29T08:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "초기 대응부터 사후관리까지…위기청소년 보호 강화",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-29T09:40:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202360"
-    },
-    {
-     "title": "[사설] 위기 청소년 보호 대책 강화, 보완점은 없나",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-29T09:40:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202377"
-    },
-    {
-     "title": "'성북구 10대 살해' 재발 막는다…성착취 가해자 분리 확대 검토",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-29T08:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413975?sid=102"
+     "title": "‘돈로주의’에 공습당한 세계[뉴스분석]",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-29T12:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003492065?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 499,
-  "matched": 199,
-  "avgLeadMin": 1109,
+  "flagged": 507,
+  "matched": 202,
+  "avgLeadMin": 1097,
   "recent": [
+   {
+    "keyword": "반도체",
+    "hitKeyword": "코스피 반도체주 강세",
+    "hitAt": "2026-12-29T20:30:00+09:00",
+    "leadMin": 771
+   },
+   {
+    "keyword": "이억원 위원장 시장 방문",
+    "hitKeyword": "현영민 위원장 사임",
+    "hitAt": "2026-12-29T19:00:00+09:00",
+    "leadMin": 42
+   },
+   {
+    "keyword": "현영민 전력강화위원장 사임",
+    "hitKeyword": "현영민 위원장 사임",
+    "hitAt": "2026-12-29T19:00:00+09:00",
+    "leadMin": 22
+   },
    {
     "keyword": "우크라이나 쿠바 공습 우려",
     "hitKeyword": "쿠바 공습 명령 실행",
@@ -348,24 +333,6 @@
     "hitKeyword": "서강대 전북대 화답",
     "hitAt": "2026-12-29T16:00:00+09:00",
     "leadMin": 380
-   },
-   {
-    "keyword": "중국 쿠바 공습 규탄",
-    "hitKeyword": "쿠바 공습 근거 논란",
-    "hitAt": "2026-12-29T16:00:00+09:00",
-    "leadMin": 84
-   },
-   {
-    "keyword": "홈플러스 사태 기소된 부회장 등",
-    "hitKeyword": "MBK 부회장 기소",
-    "hitAt": "2026-12-29T16:00:00+09:00",
-    "leadMin": 64
-   },
-   {
-    "keyword": "홈플러스 사태 MBK 기소",
-    "hitKeyword": "MBK 부회장 기소",
-    "hitAt": "2026-12-29T16:00:00+09:00",
-    "leadMin": 54
    }
   ]
  }
