@@ -16,12 +16,13 @@
  * 추가 baseline 신호:
  *   - hasSmartblock — AI 스마트블록 노출 여부 (네이버가 AI로 골라 띄우는 영역)
  *   - influencerRatio — 인플루언서 비율 (키워드 진입 난이도)
- *   - difficultyTier — 키워드 진입 난이도 등급 (easy/medium/hard/expert)
+ *   - difficulty.tier — how many influencers stand on the first page (searchCrowd.ts); our own text score takes no part in it
  */
 
 import { probeSerp, type SerpProbeReport, type SerpProbeOptions } from './serpProbe';
 import { probeDynamicSerp, type DynamicSerpReport } from './dynamicSerpProbe';
 import type { Mode } from '../content/qualityEvaluator';
+import { crowdTier, describeCrowd } from './searchCrowd';
 
 export interface UnifiedSerpReport {
   readonly staticReport: SerpProbeReport;
@@ -39,51 +40,6 @@ export interface UnifiedSerpReport {
 export interface UnifiedSerpProbeOptions extends SerpProbeOptions {
   readonly skipDynamic?: boolean;          // true 시 동적 호출 건너뜀
   readonly dynamicTimeout?: number;        // 동적 HTML fetch 타임아웃 (기본 8000ms)
-}
-
-/**
- * 키워드 진입 난이도 산출 (실측 신호 기반).
- *   - 인플루언서 비율 + 스마트블록 노출 + 상위 노출 평균 점수로 종합 판정
- */
-function classifyDifficulty(
-  influencerRatio: number,
-  hasSmartblock: boolean,
-  avgFinalScore: number,
-): UnifiedSerpReport['difficulty']['tier'] {
-  // 인플루언서 비율 70%+ → expert (인플루언서 키워드)
-  if (influencerRatio >= 0.7) return 'expert';
-
-  // 스마트블록 + 평균 점수 80+ → hard
-  if (hasSmartblock && avgFinalScore >= 80) return 'hard';
-
-  // 인플루언서 40%+ 또는 평균 점수 75+ → hard
-  if (influencerRatio >= 0.4 || avgFinalScore >= 75) return 'hard';
-
-  // 인플루언서 20%+ 또는 평균 65+ → medium
-  if (influencerRatio >= 0.2 || avgFinalScore >= 65) return 'medium';
-
-  // 그 외 → easy
-  return 'easy';
-}
-
-function buildReasoning(
-  tier: UnifiedSerpReport['difficulty']['tier'],
-  influencerRatio: number,
-  hasSmartblock: boolean,
-  avgFinalScore: number,
-): string {
-  const signals: string[] = [];
-  signals.push(`평균 점수 ${avgFinalScore}`);
-  signals.push(`인플루언서 ${Math.round(influencerRatio * 100)}%`);
-  if (hasSmartblock) signals.push('AI 스마트블록 노출');
-
-  const tierLabel: Record<string, string> = {
-    easy: '🟢 진입 쉬움 — 평범한 글로도 노출 가능',
-    medium: '🟡 진입 중간 — 평균 이상 품질 필요',
-    hard: '🟠 진입 어려움 — 상위 노출에 강한 신호 필요',
-    expert: '🔴 인플루언서 영역 — 일반 블로그 노출 한계',
-  };
-  return `${tierLabel[tier]} (${signals.join(', ')})`;
 }
 
 /**
@@ -125,8 +81,8 @@ export async function probeUnifiedSerp(
     : 0;
   const hasSmartblock = dynamicReport?.hasSmartblock ?? false;
 
-  const tier = classifyDifficulty(influencerRatio, hasSmartblock, avgScore);
-  const reasoning = buildReasoning(tier, influencerRatio, hasSmartblock, avgScore);
+  const tier = crowdTier(influencerRatio);
+  const reasoning = describeCrowd(influencerRatio, hasSmartblock);
 
   return {
     staticReport,

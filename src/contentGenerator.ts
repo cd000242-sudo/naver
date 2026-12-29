@@ -9150,7 +9150,7 @@ async function generateStructuredContentInternal(
                 mode: _autoMode as any,
               });
               const _serpReport = _unifiedReport.staticReport;
-              console.log(`[AutoSerpBenchmark] 🎯 키워드 난이도: ${_unifiedReport.difficulty.tier} — ${_unifiedReport.difficulty.reasoning}`);
+              console.log(`[AutoSerpBenchmark] 🎯 검색 첫 화면: ${_unifiedReport.difficulty.reasoning}`);
 
               if (_gateResult) {
                 const _ourConcrete = (_gateResult.modeScore.details as Record<string, number>).concreteNumberCount ?? 0;

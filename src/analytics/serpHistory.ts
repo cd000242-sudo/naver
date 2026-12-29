@@ -17,6 +17,7 @@
 
 import fs from 'fs';
 import path from 'path';
+import { crowdTier } from './searchCrowd';
 
 export interface SerpHistoryEntry {
   readonly timestamp: string;      // ISO 8601
@@ -162,7 +163,9 @@ export function computeStats(entries: SerpHistoryEntry[]): SerpHistoryStats {
       strengthCount[sig] = (strengthCount[sig] ?? 0) + 1;
     }
     if (e.difficultyTier) {
-      difficultyCount[e.difficultyTier] = (difficultyCount[e.difficultyTier] ?? 0) + 1;
+      // Tiers saved before 2026-12-29 also counted this app's own text score; the saved ratio tells it again without that.
+      const tier = typeof e.influencerRatio === 'number' ? crowdTier(e.influencerRatio) : e.difficultyTier;
+      difficultyCount[tier] = (difficultyCount[tier] ?? 0) + 1;
       difficultyDataPoints++;
     }
     if (e.hasSmartblock) smartblockCount++;

@@ -11366,20 +11366,16 @@ function renderSerpHistoryContent(content: HTMLElement, stats: any, recent: any[
         easy: '#4ade80', medium: '#fbbf24', hard: '#f97316', expert: '#ef4444',
       };
       const diffLabels: Record<string, string> = {
-        easy: '🟢 진입 쉬움', medium: '🟡 중간', hard: '🟠 어려움', expert: '🔴 인플루언서 영역',
+        easy: '🟢 인플루언서 적음', medium: '🟡 조금 있음', hard: '🟠 많음', expert: '🔴 대부분 인플루언서',
       };
       const tiers = ['easy', 'medium', 'hard', 'expert'];
       const totalDiff = tiers.reduce((sum, t) => sum + (diff[t] || 0), 0);
       if (totalDiff === 0) return '';
       const expertPct = Math.round(((diff.expert || 0) / totalDiff) * 100);
       const hardPct = Math.round(((diff.hard || 0) / totalDiff) * 100);
-      const warnMsg = expertPct >= 30
-        ? '🔴 expert 키워드 비중 높음 — 일반 블로그 노출 한계'
-        : (hardPct + expertPct) >= 50
-          ? '🟠 어려운 키워드 다수 — 강한 신호 필요'
-          : (diff.easy || 0) >= totalDiff * 0.5
-            ? '🟢 진입 쉬운 키워드 위주 — 안정적'
-            : '🟡 다양한 난이도 분포';
+      const warnMsg = (hardPct + expertPct) >= 50
+        ? '🟠 인플루언서 글이 많은 키워드가 절반을 넘어요'
+        : '🟢 인플루언서 글이 적은 키워드가 더 많아요';
       const barsHtml = tiers.filter(t => diff[t] > 0).map(t => {
         const count = diff[t] || 0;
         const pct = Math.round((count / totalDiff) * 100);
@@ -11396,7 +11392,7 @@ function renderSerpHistoryContent(content: HTMLElement, stats: any, recent: any[
         : '';
       return `
         <div style="background: rgba(0,0,0,0.2); padding: 0.9rem; border-radius: 6px; margin-bottom: 1.2rem; border: 1px solid rgba(212, 175, 55, 0.3);">
-          <h4 style="margin: 0 0 0.6rem 0; color: #D4AF37; font-size: 0.9rem;">🎯 키워드 진입 난이도 분포 (${diffData}건)</h4>
+          <h4 style="margin: 0 0 0.6rem 0; color: #D4AF37; font-size: 0.9rem;">🎯 검색 첫 화면의 인플루언서 (${diffData}건)</h4>
           ${barsHtml}
           <div style="margin-top: 0.6rem; padding: 0.4rem 0.6rem; background: rgba(255,255,255,0.04); border-radius: 4px; font-size: 0.82rem; font-weight: 600; color: rgba(255,255,255,0.85);">${warnMsg}</div>
           ${smartblockNote}
@@ -11491,26 +11487,24 @@ function showSerpAlertCard(autoSerp: any, type: 'warn' | 'good' = 'warn'): void 
       </div>`
     : '';
 
-  // ✅ [v2.10.196] 난이도 tier 표시 (있을 때만)
-  const difficultyHtml = autoSerp.difficulty ? (() => {
+  // [2026-12-29] Says who stands on the first page, and only when influencers do. The old "hard to enter" came from this app's own text score.
+  const difficultyHtml = autoSerp.difficulty && autoSerp.difficulty.tier !== 'easy' ? (() => {
     const tierColors: Record<string, string> = {
-      easy: '#4ade80',
       medium: '#fbbf24',
       hard: '#f97316',
       expert: '#ef4444',
     };
     const tierLabels: Record<string, string> = {
-      easy: '🟢 진입 쉬움',
-      medium: '🟡 진입 중간',
-      hard: '🟠 진입 어려움',
-      expert: '🔴 인플루언서 영역',
+      medium: '🟡 인플루언서 글이 조금 있어요',
+      hard: '🟠 인플루언서 글이 많아요',
+      expert: '🔴 인플루언서 글이 대부분이에요',
     };
     const tier = autoSerp.difficulty.tier;
     const tColor = tierColors[tier] || '#888';
     const tLabel = tierLabels[tier] || tier;
     return `<div style="margin-top: 0.4rem; padding: 0.4rem 0.6rem; background: ${tColor}1a; border-left: 3px solid ${tColor}; border-radius: 4px; font-size: 0.78rem;">
       <strong style="color: ${tColor};">${tLabel}</strong>
-      <span style="color: rgba(255,255,255,0.7); font-size: 0.92em;"> · 인플루언서 ${Math.round(autoSerp.difficulty.influencerRatio * 100)}%${autoSerp.difficulty.hasSmartblock ? ' · AI 스마트블록 노출' : ''}</span>
+      <span style="color: rgba(255,255,255,0.7); font-size: 0.92em;"> · 첫 화면의 ${Math.round(autoSerp.difficulty.influencerRatio * 100)}%${autoSerp.difficulty.hasSmartblock ? ' · AI 스마트블록 노출' : ''}</span>
     </div>`;
   })() : '';
 
