@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T03:45:29.308Z",
+ "builtAt": "2026-12-29T03:55:32.417Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 17,
  "candidates": [
+  {
+   "keyword": "손경식 신년사",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 35,
+   "recent20": 1,
+   "press": 35,
+   "firstArticleAt": "2026-12-29T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "손경식 경총 회장 신년사… \"기업하기 좋은 환경 조성해야 경제 도약\"",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-29T03:40:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97629"
+    },
+    {
+     "title": "[2027 신년사] 손경식 경총 회장 \"기업하기 좋은 환경 조성해야…노동시...",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-29T03:10:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158796"
+    },
+    {
+     "title": "[신년사]손경식 경총 회장 \"도전·혁신 정신으로 신산업 개척…글로벌 ...",
+     "press": "taxtimes.co.kr",
+     "publishedAt": "2026-12-29T03:08:00.000Z",
+     "link": "https://www.taxtimes.co.kr/news/article.html?no=278452"
+    }
+   ]
+  },
   {
    "keyword": "트럼프 쿠바 군사행동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 47,
-   "recent20": 2,
-   "press": 31,
-   "firstArticleAt": "2026-12-29T02:16:00.000Z",
+   "articles90": 36,
+   "recent20": 1,
+   "press": 24,
+   "firstArticleAt": "2026-12-29T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 쿠바 공습에 유럽 전역 반발…마크롱·유엔 \"국제법 위반\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461388?sid=104"
+    },
     {
      "title": "쿠바 상황 일단락될까…일단은 안심한 亞 증시[Asia오전]",
      "press": "mt.co.kr",
@@ -33,12 +71,6 @@
      "press": "ohmynews.com",
      "publishedAt": "2026-12-29T03:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/047/0002541020?sid=104"
-    },
-    {
-     "title": "\"너네 일이나 신경 써\"...트럼프 쿠바 공격 비판에 '발끈'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-29T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453382?sid=104"
     }
    ]
   },
@@ -48,30 +80,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 31,
+   "articles90": 27,
    "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-29T02:16:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-29T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[영상] 포털도 다 잡아먹혔다..끔찍하다. 심각한 대통령 발언 이유 있었...",
+     "press": "facttv.kr",
+     "publishedAt": "2026-12-29T03:54:00.000Z",
+     "link": "https://www.facttv.kr/news/articleView.html?idxno=51447"
+    },
+    {
+     "title": "[영상] \"억지주장에는 한치의 흔들림없이\" 대통령의 한국은행 이전 직격...",
+     "press": "facttv.kr",
+     "publishedAt": "2026-12-29T03:52:00.000Z",
+     "link": "https://www.facttv.kr/news/articleView.html?idxno=51445"
+    },
     {
      "title": "민주, \"이재명 진짜 계엄 할지도\" 발언 野대변인 징계 요구",
      "press": "m.skyedaily.com",
      "publishedAt": "2026-12-29T03:44:00.000Z",
      "link": "https://m.skyedaily.com/news_view.html?ID=316952"
-    },
-    {
-     "title": "李대통령 \"과도한 조직 이기주의·억지 주장에 흔들림 없어야\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-29T03:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145260?sid=100"
-    },
-    {
-     "title": "오세훈 \"대통령, 반대하는 국민 장애물로 봐…시대착오적\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-29T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000566067?sid=102"
     }
    ]
   },
@@ -80,10 +112,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-29T02:16:00.000Z",
+   "articles90": 24,
+   "recent20": 0,
+   "press": 19,
+   "firstArticleAt": "2026-12-29T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-29T02:24:00.000Z",
+   "articles90": 19,
+   "recent20": 0,
+   "press": 19,
+   "firstArticleAt": "2026-12-29T02:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,13 +208,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 11,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T02:22:00.000Z",
+   "articles90": 27,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-29T02:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[헤럴드pic] 원내5당 초청 헌법 전문가 좌담회 참석한 김민석 대표",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742883?sid=100"
+    },
     {
      "title": "범여권 5당, 조희대 탄핵 첫 준비기일 맞춰 좌담회⋯“소추권 남용 아냐...",
      "press": "etoday.co.kr",
@@ -190,80 +228,10 @@
      "link": "https://www.etoday.co.kr/news/view/2666328"
     },
     {
-     "title": "원내 5당 초청 헌법 전문가 좌담회",
+     "title": "조희대 대법원장 탄핵심판 전문가 의견 듣는 원내5당",
      "press": "news1.kr",
      "publishedAt": "2026-12-29T03:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369967?sid=100"
-    },
-    {
-     "title": "인사말하는 김준혁 조국혁신당 원내대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T03:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369964?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "투어스 지훈 A형 독감으로 불참",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T02:17:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "투어스 지훈, A형 독감 진단…'가요대제전' 사녹 불참 [공식]",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-29T03:34:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110585488472"
-    },
-    {
-     "title": "[공식] 투어스 지훈, A형 독감 확진…결국 오늘(29일) '가요대제전' 사전...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T03:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094143"
-    },
-    {
-     "title": "투어스 지훈, A형 독감으로 가요대제전 사전녹화 불참",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-29T03:18:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312728"
-    }
-   ]
-  },
-  {
-   "keyword": "투자 전략",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T02:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "부자들 돈 어디로 향하나…내년 투자 전략 살펴보니",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-29T03:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001277835?sid=101"
-    },
-    {
-     "title": "이남억 경북도 본부장 “올해 투자유치 13조원”",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-29T03:12:00.000Z",
-     "link": "https://www.naeil.com/news/read/614007?ref=naver"
-    },
-    {
-     "title": "국내 AI 스타트업, 실리콘밸리서 글로벌 사업화 성과…해외 실증·투자...",
-     "press": "aitimes.kr",
-     "publishedAt": "2026-12-29T02:50:00.000Z",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43468"
+     "link": "https://n.news.naver.com/mnews/article/421/0009369970?sid=100"
     }
    ]
   },
@@ -300,41 +268,73 @@
    ]
   },
   {
-   "keyword": "하츠웨이브 하기와, 나쁜 짓 없다",
+   "keyword": "측면 수비수 장부성",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-29T02:22:00.000Z",
+   "firstArticleAt": "2026-12-29T02:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하츠웨이브 하기와, 사생활 의혹 부인…\"나쁜 짓 한 적 없어\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-29T03:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000566060"
+     "title": "강원FC, 측면 수비수 장부성 영입",
+     "press": "chmbc.co.kr",
+     "publishedAt": "2026-12-29T02:56:00.000Z",
+     "link": "https://chmbc.co.kr/article/14207534"
     },
     {
-     "title": "\"나쁜 짓 한 적 없다\"…하츠웨이브 하기와, 사생활 의혹에 입장 발표 [M...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-29T02:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000502605"
+     "title": "강원FC, 수비수 장부성 영입.. 측면 공격력 강화",
+     "press": "chmbc.co.kr",
+     "publishedAt": "2026-12-29T02:56:00.000Z",
+     "link": "https://chmbc.co.kr/article/14207543"
     },
     {
-     "title": "하츠웨이브 하기와, 사생활 의혹 직접 해명... \"나쁜 짓 한 적 없다\"",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-29T02:22:00.000Z",
-     "link": "https://www.insight.co.kr/news/587846"
+     "title": "강원FC, 김포서 35경기 뛴 수비수 장부성 영입",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-29T02:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795353"
+    }
+   ]
+  },
+  {
+   "keyword": "투자 전략",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T02:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부자들 돈 어디로 향하나…내년 투자 전략 살펴보니",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-29T03:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277835?sid=101"
+    },
+    {
+     "title": "이남억 경북도 본부장 “올해 투자유치 13조원”",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-29T03:12:00.000Z",
+     "link": "https://www.naeil.com/news/read/614007?ref=naver"
+    },
+    {
+     "title": "국내 AI 스타트업, 실리콘밸리서 글로벌 사업화 성과…해외 실증·투자...",
+     "press": "aitimes.kr",
+     "publishedAt": "2026-12-29T02:50:00.000Z",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43468"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 488,
+  "flagged": 486,
   "matched": 204,
   "avgLeadMin": 1537,
   "recent": [
