@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T21:18:03.327Z",
+ "builtAt": "2026-12-29T21:28:06.924Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,55 +8,29 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
-  {
-   "keyword": "ai",
-   "sources": [
-    "google"
-   ],
-   "articles90": 29,
-   "recent20": 29,
-   "press": 25,
-   "firstArticleAt": "2026-12-29T21:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "AI 에이전트를 위한 경량 DB가 뜬다",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-29T21:16:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004360"
-    },
-    {
-     "title": "13배 가벼워진 ‘눈앞의 AI 비서’…삼성 글로벌 데뷔 vs 中 26g 초경량 ...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-29T21:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697801?sid=101"
-    },
-    {
-     "title": "[속보] AI 우려·국채금리 상승에 뉴욕증시 하락…7대 기술주 동반 약세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T21:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432530?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "mbc 방송연예대상",
    "sources": [
     "google",
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 8,
-   "press": 7,
+   "articles90": 13,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-29T20:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김연경, 유재석·전현무 제치고 MBC 연예대상…여성 운동선수 최초",
+     "title": "'MBC 10번째 대상 불발' 유재석 예상 적중..김연경, 강호동 잇는 스포츠...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-29T21:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659607"
+    },
+    {
+     "title": "유재석·전현무 제쳤다…김연경, 女운동선수 최초 MBC 연예대상",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-29T21:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003576117?sid=103"
@@ -66,59 +40,27 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-29T21:02:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001201283"
-    },
-    {
-     "title": "“기분 째져”…★ 유리·주우재의 사생활 (‘MBC 방송연예대상’) [★말...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-29T21:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058260"
     }
    ]
   },
   {
-   "keyword": "수요일 영하 강추위",
+   "keyword": "쿠바, 美 공습 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-29T20:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘날씨]출근길 영하 10도 이하 강추위..경기·강원 북부 '한파주의보...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-29T21:00:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329452/?sc=Naver"
-    },
-    {
-     "title": "\"아침 영하 6도 강추위\"…전남광주, 출근길 안개·살얼음 주의",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-29T21:00:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100612"
-    },
-    {
-     "title": "아침 영하 11도…밤부터 제주 눈·비",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-29T20:56:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612300005"
-    }
-   ]
-  },
-  {
-   "keyword": "쿠바 美 공습 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-29T20:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[美 쿠바 공습]\"근거 뭐냐\" 안보리 15개국 중 13개국 규탄·우려(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T21:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413753?sid=104"
+    },
     {
      "title": "안보리서 美 꾸짖은 좌파 교수… 왈츠 “쿠바였으면 당신은 이미 감옥”",
      "press": "chosun.com",
@@ -130,19 +72,77 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-29T21:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000941041?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "수요일 영하 강추위 제주 눈 비",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T20:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "아침 영하 11도…밤부터 제주 눈·비",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-29T20:56:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612300005"
     },
     {
-     "title": "美공습에 입 연 젤렌스키 \"쿠바 옹호자들, 우크라도 외면 말아야\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T20:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371480?sid=104"
+     "title": "아침 영하 11도 강추위…10도 안팎 큰 일교차[오늘의 날씨]",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-29T20:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697783?sid=102"
+    },
+    {
+     "title": "[사찰 날씨] 12월 30일(음 11.22) 본사 25곳 모두 영하 출발, 월정사 -13도...",
+     "press": "bulkyo21.com",
+     "publishedAt": "2026-12-29T20:24:00.000Z",
+     "link": "http://www.bulkyo21.com/news/articleView.html?idxno=66067"
+    }
+   ]
+  },
+  {
+   "keyword": "12월 30일 날씨 추위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T20:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘 날씨] 12월 30일 아침 추위…제주 오후부터 비·눈",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-29T21:20:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=433444"
+    },
+    {
+     "title": "[사찰 날씨] 12월 30일(음 11.22) 본사 25곳 모두 영하 출발, 월정사 -13도...",
+     "press": "bulkyo21.com",
+     "publishedAt": "2026-12-29T20:24:00.000Z",
+     "link": "http://www.bulkyo21.com/news/articleView.html?idxno=66067"
+    },
+    {
+     "title": "[기상속보]오늘날씨 출근길 전국 영하권 추위 서울 낮 5도 제주산지 밤...",
+     "press": "public25.com",
+     "publishedAt": "2026-12-29T20:00:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=61222"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 541,
+  "flagged": 543,
   "matched": 232,
   "avgLeadMin": 587,
   "recent": [
