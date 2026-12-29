@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { articlePrompt, buildArticleGuide } from '../../lib/articleGuide';
 import { expansionTier } from '../../lib/expansionTier';
 import { formatCount, getStoredLicense, setStoredLicense } from '../../lib/keywordApi';
+import { ledgerNote } from '../../lib/postCounts.mjs';
 import { betterWord, rankNextWords, standingOf } from '../../lib/keywordVerdict';
 import AnalyzeSearch from './analyze/AnalyzeSearch';
 import AnalyzeStart from './analyze/AnalyzeStart';
@@ -26,16 +27,16 @@ import './analyze/analyze.css';
  */
 export default function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
     const at = useKeywordAnalysis(initialKeyword);
-    const { error, result, titles, docs } = at;
+    const { error, result, titles, docs, many } = at;
     const [mode, setMode] = useState<'one' | 'csv'>('one');
     const [licenseOpen, setLicenseOpen] = useState(false);
     const [licenseInput, setLicenseInput] = useState(getStoredLicense());
 
-    const measured = at.words.map((word) => ({ ...word, docs: docs[word.keyword], titles: titles[word.keyword] }));
+    const measured = at.words.map((word) => ({ ...word, docs: docs[word.keyword], many: many.has(word.keyword), titles: titles[word.keyword] }));
     // While the counts are still coming the list keeps one order; it is sorted once, when they are in.
     const ranked = rankNextWords(measured);
     const listed = at.docsBusy ? measured.map((word) => ranked.find((row) => row.keyword === word.keyword)!) : ranked;
-    const standing = result ? standingOf({ keyword: result.keyword, volume: result.measured.searchVolume, docs: result.measured.documentCount, titles: titles[result.keyword] }) : 'unknown';
+    const standing = result ? standingOf({ keyword: result.keyword, volume: result.measured.searchVolume, docs: result.measured.documentCount, many: result.measured.manyPosts, titles: titles[result.keyword] }) : 'unknown';
 
     const guideRelated = at.words.filter((row) => row.tier === 1 && !row.drifted).slice(0, 8).map((row) => row.keyword);
     const guide = result && !at.loading ? {
@@ -103,11 +104,12 @@ export default function AnalyzeTab({ initialKeyword }: { initialKeyword: string 
                             <details className="nw-old" key={`guide-${result.keyword}`}><summary>글 쓰는 순서와 넣을 내용 보기</summary><ArticleGuide {...guide} /></details>
                             {ranked.length > 0 && (
                                 <DeepBoard label={`잰 말 ${ranked.length}개를 표로 보기`}>
-                                    <WordTables keyword={result.keyword} words={ranked} related={result.related} docs={docs} titles={titles} onDig={dig} />
+                                    <WordTables keyword={result.keyword} words={ranked} related={result.related} docs={docs} many={many} titles={titles} onDig={dig} />
                                 </DeepBoard>
                             )}
                         </>
                     )}
+                    {result && ledgerNote() && <p className="nw-note">{ledgerNote()}</p>}
                     <UsageBar usage={at.usage} />
                 </>
             )}

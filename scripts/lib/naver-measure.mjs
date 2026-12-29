@@ -8,6 +8,7 @@
  *  심장이라 이번 회차에 건드리지 않았다 — 나중에 그쪽도 이 파일로 모은다.)
  */
 import { createHmac } from 'node:crypto';
+import { isTotalCapped, searchLimitsApply } from './naver-search-limits.mjs';
 
 const env = (name) => String(process.env[name] || '').trim();
 
@@ -121,14 +122,18 @@ export async function fetchVolumeDetails(keywords) {
     }
 }
 
-/** 블로그 검색 한 번. 인증 실패와 한도(429)는 다음 키로 넘긴다 — 개발자센터와 HUB 는 앱이 달라 한도가 따로다(2026-11-03). */
+/**
+ * 블로그 검색 한 번. 인증 실패와 한도(429)는 다음 키로 넘긴다 — 개발자센터와 HUB 는 앱이 달라 한도가 따로다(2026-11-03).
+ * 2027-01-25 부터는 한도가 끝났다고 다른 키로 넘기지 않는다. 네이버가 여러 키로 한도를 피하는 것을 제한한다.
+ */
 async function searchBlog(qs) {
     const creds = searchCredentials();
+    const nextKeyOn = searchLimitsApply() ? [401, 403, 404] : [401, 403, 404, 429];
     for (let index = 0; index < creds.length; index += 1) {
         try {
             const response = await fetch(creds[index].url('blog', qs), { headers: creds[index].headers });
             if (!response.ok) {
-                if ([401, 403, 404, 429].includes(response.status) && index < creds.length - 1) continue;
+                if (nextKeyOn.includes(response.status) && index < creds.length - 1) continue;
                 return null;
             }
             return await response.json();
@@ -139,11 +144,17 @@ async function searchBlog(qs) {
     return null;
 }
 
-/** 블로그 문서 총건수 — 이게 곧 경쟁이다. */
-export async function fetchDocumentCount(keyword) {
+/** 네이버가 말한 전체 글 수. 2027-01-25 부터 200 은 "200개 이상"이라는 뜻이다(isTotalCapped). */
+export async function fetchBlogTotal(keyword) {
     const data = await searchBlog(`query=${encodeURIComponent(keyword)}&display=1`);
     const total = Number(data?.total);
     return data && Number.isFinite(total) ? total : null;
+}
+
+/** 블로그 문서 총건수 — 이게 곧 경쟁이다. 정확히 모르면 null. */
+export async function fetchDocumentCount(keyword) {
+    const total = await fetchBlogTotal(keyword);
+    return total !== null && isTotalCapped(total) ? null : total;
 }
 
 /**

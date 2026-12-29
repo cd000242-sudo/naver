@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { frontalCount } from '../../../lib/expansionTier';
-import { formatCount } from '../../../lib/keywordApi';
+import { formatCount, formatPosts } from '../../../lib/keywordApi';
 import { STANDING_LABEL, type RankedWord } from '../../../lib/keywordVerdict';
 import { RowFigure } from '../now/PickBoard';
 
@@ -45,9 +45,9 @@ export default function NextWords({ rows, busy, done, onDig }: Props) {
                     return (
                         <li key={row.keyword}>
                             <button type="button" className="nw-row" onClick={() => onDig(row.keyword)}>
-                                <span className="nw-row-word"><strong>{row.keyword}</strong><small className={`an-standing is-${row.standing}`}>{busy && row.docs === undefined ? '재는 중' : STANDING_LABEL[row.standing]}</small></span>
+                                <span className="nw-row-word"><strong>{row.keyword}</strong><small className={`an-standing is-${row.standing}`}>{busy && row.docs === undefined && !row.many ? '재는 중' : STANDING_LABEL[row.standing]}</small></span>
                                 <RowFigure label="한 달 검색">{formatCount(row.searchVolume)}</RowFigure>
-                                <RowFigure label="쌓인 글">{typeof row.docs === 'number' ? formatCount(row.docs) : '—'}</RowFigure>
+                                <RowFigure label="쌓인 글">{formatPosts(row.docs, row.many)}</RowFigure>
                                 <RowFigure label="노란 칸">{frontal === null ? '—' : `${page - Math.min(page, frontal)}/${page}`}</RowFigure>
                             </button>
                         </li>

@@ -1,5 +1,6 @@
 import { goldenIndex } from '../../../lib/goldenIndex';
-import { formatCount, type KeywordAnalysis } from '../../../lib/keywordApi';
+import { countedOn } from '../../../lib/homeKeywordBriefing';
+import { formatCount, formatPosts, type KeywordAnalysis } from '../../../lib/keywordApi';
 import { STANDING_HEADLINE, verdictReason, type RankedWord, type Standing } from '../../../lib/keywordVerdict';
 import CopyButton from '../now/CopyButton';
 import { naverSearchUrl } from '../preemptionMeta';
@@ -30,7 +31,7 @@ export default function VerdictCard({ result, board, standing, titles, titlesBus
             <div className="nw-card-copy">
                 <h2>{keyword}</h2>
                 <p className="an-verdict">{STANDING_HEADLINE[standing]}</p>
-                <p className="nw-proof">{verdictReason({ volume: measured.searchVolume, docs: measured.documentCount, titles, keyword })}</p>
+                <p className="nw-proof">{verdictReason({ volume: measured.searchVolume, docs: measured.documentCount, many: measured.manyPosts, titles, keyword })}</p>
                 {better && (
                     <button type="button" className="an-better" onClick={() => onDig(better.keyword)}>
                         <span>대신 이 말이 낫습니다</span>
@@ -40,9 +41,9 @@ export default function VerdictCard({ result, board, standing, titles, titlesBus
                 )}
                 <dl className="nw-facts">
                     <div><dt>한 달 검색</dt><dd>{formatCount(measured.searchVolume)}<small>휴대폰 {formatCount(measured.searchVolumeMobile)} · PC {formatCount(measured.searchVolumePc)}</small></dd></div>
-                    <div><dt>쌓인 블로그 글</dt><dd>{formatCount(measured.documentCount)}</dd></div>
+                    <div><dt>쌓인 블로그 글</dt><dd>{formatPosts(measured.documentCount, measured.manyPosts)}{measured.docsAt && <small>{countedOn({ docsAt: measured.docsAt })}</small>}</dd></div>
                     {index && <div><dt>황금지수</dt><dd>{index.ratio! < 0.1 ? index.ratio!.toFixed(2) : index.ratio!.toFixed(1)}<small>{index.label} · 검색 ÷ 쌓인 글</small></dd></div>}
-                    <div><dt>지식인 질문</dt><dd>{formatCount(measured.kinCount ?? null)}</dd></div>
+                    <div><dt>지식인 질문</dt><dd>{formatPosts(measured.kinCount, measured.manyQuestions)}</dd></div>
                     <div><dt>광고 경쟁</dt><dd>{measured.competition || '—'}{typeof board?.serp?.adCount === 'number' && <small>첫 화면 광고 {board.serp.adCount}개</small>}</dd></div>
                     {board?.openSlot ? <div><dt>빈자리</dt><dd>{board.openSlot}위<small>황금키워드에서 확인</small></dd></div> : null}
                 </dl>

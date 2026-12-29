@@ -11,15 +11,18 @@ export type Standing = 'open' | 'narrow' | 'hard' | 'quiet' | 'unknown';
 /** Under this many searches a month even the first place brings nobody. Same floor as grade B in goldenIndex. */
 const QUIET_BELOW = 30;
 
-export interface Measured { volume: number | null | undefined; docs: number | null | undefined; titles?: readonly string[]; keyword: string }
+/** many: the count is not known, only that it is 200 or more (NAVER tells no more from 2027-01-25). */
+export interface Measured { volume: number | null | undefined; docs: number | null | undefined; many?: boolean; titles?: readonly string[]; keyword: string }
 
-export function standingOf({ volume, docs, titles, keyword }: Measured): Standing {
+export function standingOf({ volume, docs, many, titles, keyword }: Measured): Standing {
     if (typeof volume !== 'number') return 'unknown';
     if (volume < QUIET_BELOW) return 'quiet';
-    if (typeof docs !== 'number' || docs <= 0) return 'unknown';
-    const ratio = volume / docs;
     const frontal = frontalCount(titles, keyword);
     const packed = frontal !== null && frontal >= FRONTAL_SATURATION;
+    // The first page alone never makes a word "open": of 223 board words with free seats, 144 had fewer searches than posts (2026-12-29).
+    if (typeof docs !== 'number' && many) return frontal === null ? 'unknown' : packed ? 'hard' : 'narrow';
+    if (typeof docs !== 'number' || docs <= 0) return 'unknown';
+    const ratio = volume / docs;
     if (ratio >= 1) return packed ? 'narrow' : 'open';
     if (ratio >= 0.1) return packed ? 'hard' : 'narrow';
     return 'hard';
@@ -41,14 +44,14 @@ export const STANDING_RANK: Record<Standing, number> = { open: 0, narrow: 1, unk
 const count = (value: number) => value.toLocaleString('ko-KR');
 
 /** The two measured facts behind the headline. */
-export function verdictReason({ volume, docs, titles, keyword }: Measured): string {
+export function verdictReason({ volume, docs, many, titles, keyword }: Measured): string {
     const parts: string[] = [];
     if (typeof volume === 'number' && typeof docs === 'number' && docs > 0) {
         const ratio = volume / docs;
         parts.push(ratio >= 1
             ? `한 달에 ${count(volume)}번 찾는데 쌓인 글은 ${count(docs)}개뿐입니다.`
             : `한 달에 ${count(volume)}번 찾는데 쌓인 글이 ${count(docs)}개입니다.`);
-    } else if (typeof volume === 'number') parts.push(`한 달에 ${count(volume)}번 찾습니다.`);
+    } else if (typeof volume === 'number') parts.push(`한 달에 ${count(volume)}번 찾습니다.${many ? ' 쌓인 글은 200개가 넘습니다.' : ''}`);
     const frontal = frontalCount(titles, keyword);
     if (frontal !== null && titles) {
         const free = Math.min(10, titles.length) - Math.min(10, frontal);
@@ -62,12 +65,12 @@ export function openSeats(titles: readonly string[] | undefined, keyword: string
     return (titles ?? []).slice(0, 10).map((title) => frontalCount([title], keyword) === 0);
 }
 
-export interface NextWord { keyword: string; searchVolume: number | null; tier: number; drifted?: boolean; docs?: number; titles?: readonly string[] }
+export interface NextWord { keyword: string; searchVolume: number | null; tier: number; drifted?: boolean; docs?: number; many?: boolean; titles?: readonly string[] }
 export interface RankedWord extends NextWord { standing: Standing }
 
 export function rankNextWords(words: readonly NextWord[]): RankedWord[] {
     return words
-        .map((word) => ({ ...word, standing: standingOf({ volume: word.searchVolume, docs: word.docs, titles: word.titles, keyword: word.keyword }) }))
+        .map((word) => ({ ...word, standing: standingOf({ volume: word.searchVolume, docs: word.docs, many: word.many, titles: word.titles, keyword: word.keyword }) }))
         .sort((a, b) => STANDING_RANK[a.standing] - STANDING_RANK[b.standing] || a.tier - b.tier || (b.searchVolume ?? 0) - (a.searchVolume ?? 0));
 }
 

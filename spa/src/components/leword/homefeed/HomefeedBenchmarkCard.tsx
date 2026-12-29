@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { SOLO_TOPIC, soloSeasonLabel } from '../../../lib/homefeedTopic.mjs';
 
 import { bridgeBenchmarkTitles } from '../../../lib/bridge';
+import { countedOn } from '../../../lib/homeKeywordBriefing';
 import { benchmarkTime, metricText, type BenchmarkCandidate } from '../../../lib/homefeedBenchmarkModel.mjs';
 import type { HomefeedEvidence } from '../../../lib/homefeedEvidence.mjs';
 // 그래프 · 성과 내는 순서(2026-10-22 사장님 "홈판 추천에는 그래프가 안 나오네요 · 어떻게 활용해야 성과가 나는지 모르겠다")
@@ -138,7 +139,7 @@ export default function HomefeedBenchmarkCard({candidate:c,angleIndex,activeSeas
   <p className="hfb-now"><DemandStep demand={enrich?.demand} fallback="원문 발행일과 사건일을 비교하고 후속 보도나 정정이 있는지 먼저 확인하세요." /></p>
   {/* 키워드 줄 = 노릴 검색어(2026-10-27 비평 3번) — 카드 keyword 는 기사 제목 조각(1,000장 중 975장)이라 검색량을 잴 수 없었다.
       작성 안내의 자동완성 검색어가 있을 때만 그리고, 수치는 검색어 덧붙이기(keyword-enrich)가 잰 실측만 쓴다. */}
-  {searchQuery&&<div className="hfb-keyword"><span>같이 찾는 말</span><strong>{searchQuery}</strong><span>월 검색량 <b>{metricText(enrich?.measure?.searchVolume)}</b></span><span>블로그 문서 <b>{metricText(enrich?.measure?.documentCount)}</b></span></div>}
+  {searchQuery&&<div className="hfb-keyword"><span>같이 찾는 말</span><strong>{searchQuery}</strong><span>월 검색량 <b>{metricText(enrich?.measure?.searchVolume)}</b></span><span>블로그 문서 <b>{metricText(enrich?.measure?.documentCount)}</b>{enrich?.measure?.docsAt&&` (${countedOn(enrich.measure)})`}</span></div>}
   {enrich?.demand?<DemandBlock c={demandCard}/>:searchQuery&&<div style={{margin:'2px 0 12px'}}><KeywordGraph keyword={searchQuery}/></div>}
   <p className="hfb-caption"><a href={trackUrl(searchQuery||c.keyword)}>검색 순위 추적에 등록</a> · 검색 순위만 잽니다. 홈판 유입은 내 블로그 통계에서 확인하세요.</p>
   </details>

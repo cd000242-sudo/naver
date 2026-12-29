@@ -11,7 +11,7 @@ import {
     type HomeKeywordBriefingResult,
     type HomeNotice,
 } from '../lib/siteOps';
-import { selectKeywordChartRows, type HomeKeywordRow } from '../lib/homeKeywordBriefing';
+import { countedOn, selectKeywordChartRows, type HomeKeywordRow } from '../lib/homeKeywordBriefing';
 import { keywordSlug, isEvergreenKeyword } from '../lib/keywordDetailContent.mjs';
 import NewBadge from './NewBadge';
 import TrendSparkline from './leword/TrendSparkline';
@@ -402,7 +402,7 @@ function KeywordTable({ rows }: { rows: HomeKeywordRow[] }) {
                                 <CopyKeywordButton text={row.keyword} />
                             </th>
                             <td>{numberFormatter.format(row.searchVolume)}</td>
-                            <td>{numberFormatter.format(row.documentCount)}</td>
+                            <td>{numberFormatter.format(row.documentCount)}{row.docsAt && <small className="home-ops-counted">{countedOn(row)}</small>}</td>
                             <td>
                                 <span className={`home-ops-seat tone-${seatOf(row.documentCount).tone}`}>
                                     <i />{seatOf(row.documentCount).label}
@@ -451,7 +451,7 @@ function KeywordMobileCards({ rows }: { rows: HomeKeywordRow[] }) {
                         </div>
                         <div>
                             <dt>문서수</dt>
-                            <dd>{numberFormatter.format(row.documentCount)}</dd>
+                            <dd>{numberFormatter.format(row.documentCount)}{row.docsAt && <small className="home-ops-counted">{countedOn(row)}</small>}</dd>
                         </div>
                         <div>
                             <dt>기회지수</dt>
@@ -1002,6 +1002,7 @@ function HomeOperationsBoard({ realtimePanel, ribbon, managedProofs = [], briefi
                 .home-ops-table tbody td.home-ops-search-cell { min-width: 178px; text-align: left; }
                 .home-ops-table tbody tr:hover { background: ${light.raised}; }
                 .home-ops-keyword-link,
+                .home-ops-counted { display: block; margin-top: 2px; font-size: 12px; font-weight: 400; opacity: .7; }
                 .home-ops-opportunity-link {
                     color: inherit;
                     text-decoration: none;

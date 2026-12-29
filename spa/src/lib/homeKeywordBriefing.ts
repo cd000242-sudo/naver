@@ -4,6 +4,8 @@ export type HomeKeywordRow = {
     documentCount: number;
     opportunity: number;
     ocrConfidence?: number;
+    /** The day the posts were counted, when it was not today: from 2027-01-25 NAVER no longer counts above 200. */
+    docsAt?: string;
 };
 
 export type HomeKeywordSourceImage = {
@@ -46,6 +48,12 @@ function finiteNumber(value: unknown): number | null {
     return Number.isFinite(parsed) ? parsed : null;
 }
 
+/** "12월 24일 셈" beside a count that is older than the list. */
+export function countedOn(row: Pick<HomeKeywordRow, 'docsAt'>): string {
+    const [, month, day] = row.docsAt?.split('-') ?? [];
+    return month && day ? `${Number(month)}월 ${Number(day)}일 셈` : '';
+}
+
 function positiveInteger(value: unknown): number | null {
     const parsed = finiteNumber(value);
     return parsed !== null && parsed > 0 ? Math.round(parsed) : null;
@@ -71,6 +79,7 @@ function normalizeRow(value: unknown): HomeKeywordRow | null {
         documentCount,
         opportunity,
         ...(confidence !== null ? { ocrConfidence: Math.max(0, Math.min(100, confidence)) } : {}),
+        ...(/^\d{4}-\d{2}-\d{2}$/.test(String(raw.docsAt ?? '')) ? { docsAt: String(raw.docsAt) } : {}),
     };
 }
 

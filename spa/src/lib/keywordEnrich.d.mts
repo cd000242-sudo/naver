@@ -3,7 +3,7 @@ import type { AdsenseDemand } from './adsenseBenchmarkModel.mjs';
 export interface KeywordEnrich {
   query: string;
   demand?: AdsenseDemand;
-  measure?: { searchVolume: number | null; documentCount: number | null };
+  measure?: { searchVolume: number | null; documentCount: number | null; /** Day of an older count (from 2027-01-25). */ docsAt?: string };
   kinQuestions: Array<{ title: string; link: string; views: number | null; answers: number | null; askedAt: string }>;
   solves: string[];
   actionTitles: string[];

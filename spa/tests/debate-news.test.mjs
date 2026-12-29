@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {collectDebateNews,debateQueries,restoreRecentNews,recentPage} from '../scripts/debate-news.mjs';
+import {collectDebateNews,debateQueries,publishedNews,restoreRecentNews,recentPage} from '../scripts/debate-news.mjs';
 
 // No live credentials, filesystem writes or external requests during tests.
 test.beforeEach(()=>{
@@ -46,6 +46,24 @@ test('일시 수집 실패 시에만 직전 뉴스의 시각을 유지하고, �
   assert.deepEqual(restoreRecentNews(current,prev),current);
  }
  assert.equal(restoreRecentNews(recent,current),recent);
+});
+
+test('2027-01-25 부터는 관련순 20개로 묻고, 한 시간 안에 모은 공개본이 있으면 다시 묻지 않는다',async()=>{
+ const recent={generatedAt:iso(now-50*60000),articles:Array.from({length:12},(_,i)=>({...news,url:url(10+i)}))};
+ const published=async()=>new Response(JSON.stringify(recent));
+ assert.equal(await publishedNews({now,request:published}),null);
+ process.env.LEWORD_SEARCH_LIMITS_FROM='2026-01-01T00:00:00+09:00';
+ try{
+  const kept=await publishedNews({now,request:published});
+  assert.equal(kept.generatedAt,recent.generatedAt);assert.equal(kept.articles.length,12);assert.equal('retained' in kept,false);
+  for(const change of [{generatedAt:iso(now-61*60000)},{articles:recent.articles.slice(0,7)}])
+   assert.equal(await publishedNews({now,request:async()=>new Response(JSON.stringify({...recent,...change}))}),null);
+  assert.equal(await publishedNews({now,request:async()=>{throw new Error();}}),null);
+  process.env.NAVER_CLIENT_ID='test-id';process.env.NAVER_CLIENT_SECRET='test-secret';
+  const asked=[];
+  await collectDebateNews({now,rising,intervalMs:0,request:async u=>{asked.push(u);return new Response('{"items":[]}',{headers:{'content-type':'application/json'}});}});
+  assert.equal(asked.length,14);assert.ok(asked.every(u=>/display=20&sort=sim$/.test(u)));
+ }finally{delete process.env.LEWORD_SEARCH_LIMITS_FROM;}
 });
 
 test('최근 3시간 내 신규와 상승 실측값을 사용하고 유지 중인 상승 주제와 다양한 고정 검색을 포함한다',()=>{

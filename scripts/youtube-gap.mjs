@@ -17,6 +17,9 @@ import { isUsefulYoutubeLead, isRelevantYoutubeTopic, isWritableYoutubeTopic } f
 import { fetchAutocomplete, fetchBlogSupply, fetchBusyWeek, fetchVolumeDetails, missingNaverCredentials, sleep } from './lib/naver-measure.mjs';
 import { openMeasureCache } from './lib/measure-cache.mjs';
 import { chooseGapRows, choosePicks, compact, leadsOfTitle, liftSupply, PICK_RULE, publishDecision, suggestionsFor, usableVideos, WORTH_COUNTING } from './lib/youtube-gap-pick.mjs';
+import { openDocumentCounter } from './lib/document-counter.mjs';
+import { searchLimitsApply } from './lib/naver-search-limits.mjs';
+import { supplyAfterLimits, TOTALS_A_DAY } from './lib/youtube-supply-after-limits.mjs';
 import { boardVideos, popularVideos, shortFormOf } from './lib/youtube-gap-sources.mjs';
 import { probeShoppingClicks } from './shopping-insight.mjs';
 
@@ -131,6 +134,13 @@ async function countPosts(word, volume) {
 /** ④ 글 수. 몇 시간 안에 잰 것은 다시 묻지 않는다. 연달아 답이 없으면 하루 한도가 끝난 것이라 멈춘다. */
 async function supplyOf(volumes, cache) {
     const words = [...volumes.keys()];
+    // 2027-01-25 부터 최신순과 200 넘는 수가 없어진다. 이번 주 새 글은 네이버 블로그 탭을 한 쪽 열어 센다.
+    if (searchLimitsApply()) {
+        const counter = await openDocumentCounter({ cache, name: 'youtube', share: TOTALS_A_DAY });
+        const supply = await supplyAfterLimits(words, { cache, counter, stop: () => past(0.95) });
+        log(`글 수: 필요한 ${words.length}개 중 아는 것 ${supply.found.size} · 이번에 연 쪽 ${supply.asked} · 읽은 쪽 ${supply.answered}`);
+        return supply;
+    }
     const found = new Map();
     let asked = 0, answered = 0, silent = 0;
     const known = (word) => cache.get(`supply:${compact(word)}`, SUPPLY_AGE);
@@ -192,12 +202,12 @@ async function main() {
 
     const supply = await supplyOf(new Map(words.map(({ keyword, detail }) => [keyword, detail.volume])), cache);
     const counted = words.filter(({ keyword }) => supply.found.has(keyword)).map(({ keyword, video, detail }) => {
-        const { total, week } = supply.found.get(keyword);
+        const { total, week, about, at, many } = supply.found.get(keyword);
         return { keyword, expansions: [], searchVolume: detail.volume, compIdx: detail.compIdx || '', topics: [],
-            documentCount: total, weekPosts: week, ratio: 0, video };
+            documentCount: total, weekPosts: week, ...(about ? { weekAbout: true } : {}), ...(at ? { docsAt: at } : {}), ...(many ? { manyPosts: true } : {}), ratio: 0, video };
     });
     const measured = liftSupply(counted)
-        .map((row) => ({ ...row, ratio: Math.round((row.searchVolume / Math.max(1, row.documentCount)) * 10) / 10 }));
+        .map((row) => ({ ...row, ratio: row.documentCount === null ? null : Math.round((row.searchVolume / Math.max(1, row.documentCount)) * 10) / 10 }));
     // 게임 말은 이어지는 검색어를 받아야 가릴 수 있다. 여기서는 있다고 치고 뽑고, 받은 뒤(finish) 다시 고른다.
     const likely = choosePicks(measured.map((row) => ({ ...row, expansions: [`${row.keyword} 공략`] })), { now }).map((row) => row.keyword);
     const gap = chooseGapRows(measured, { maxDocs: MAX_DOCS, minRatio: MIN_RATIO, perVideo: MAX_PER_VIDEO, limit: MAX_ROWS });
@@ -221,7 +231,7 @@ async function main() {
         rows: rows.length > 0 ? rows : previous.rows,
     }, null, 1), 'utf8');
     log(`글감 ${picks.length}건 · 앱 목록 ${rows.length}건 발행`);
-    picks.slice(0, 10).forEach((row) => log(`  · ${row.keyword} — 검색 ${row.searchVolume} / 이번 주 새 글 ${row.weekPosts} / 쌓인 글 ${row.documentCount}`));
+    picks.slice(0, 10).forEach((row) => log(`  · ${row.keyword} — 검색 ${row.searchVolume} / 이번 주 새 글 ${row.weekPosts} / 쌓인 글 ${row.documentCount ?? (row.manyPosts ? '200 이상' : '모름')}`));
 }
 
 main().catch((error) => {

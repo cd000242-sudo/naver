@@ -45,13 +45,19 @@ export function leadsOfTitle(title) {
  * 짧은 말로 찾은 글 수는, 그 말이 든 긴 말로 찾은 글 수보다 적을 수 없다. 그런데 네이버는
  * "혼마니" 에 6개, "혼마니 아리가또네" 에 459개를 준다(실측 2026-12-25). 적게 나온 쪽을 끌어올린다.
  * weekPosts null 은 많아서 다 세지 않은 말이다 — 그 말이 든 짧은 말도 몇 개인지 말할 수 없다.
+ * documentCount null 은 2027-01-25 뒤의 "200개 이상"이다. 아는 수가 200 을 넘을 때만 그 수를 쓴다.
  */
+function mostOf(counts) {
+  const known = Math.max(...counts.filter((count) => count !== null));
+  return counts.includes(null) && known < 200 ? null : known;
+}
+
 export function liftSupply(rows) {
   const words = rows.map((row) => new Set(row.keyword.split(/\s+/)));
   return rows.map((row, index) => {
     const wider = rows.filter((_, other) => [...words[index]].every((word) => words[other].has(word)));
     const unknown = wider.some((item) => item.weekPosts === null);
-    return { ...row, documentCount: Math.max(...wider.map((item) => item.documentCount)), weekPosts: unknown ? null : Math.max(...wider.map((item) => item.weekPosts)) };
+    return { ...row, documentCount: mostOf(wider.map((item) => item.documentCount)), weekPosts: unknown ? null : Math.max(...wider.map((item) => item.weekPosts)) };
   });
 }
 
@@ -116,7 +122,7 @@ export function choosePicks(rows, { now, previous = [], rule = PICK_RULE }) {
 export function chooseGapRows(rows, { maxDocs, minRatio, perVideo, limit }) {
   const used = new Map();
   return rows
-    .filter((row) => row.documentCount <= maxDocs && row.ratio >= minRatio)
+    .filter((row) => Number.isFinite(row.documentCount) && row.documentCount <= maxDocs && row.ratio >= minRatio)
     .sort((a, b) => b.ratio - a.ratio)
     .filter((row) => { const count = used.get(row.video.videoId) || 0; used.set(row.video.videoId, count + 1); return count < perVideo; })
     .slice(0, limit);

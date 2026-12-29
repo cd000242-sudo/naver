@@ -1,4 +1,4 @@
-/** Usage: node ... --project-root=<root with .env> [--deploy --expected-sha=<inspected hash>]
+/** Usage: node ... --project-root=<root with .env> [--patch=search-limits] [--deploy --expected-sha=<inspected hash>]
  * Cloudflare /content PUT changes code only, leaving config/metadata intact.
  * Docs: https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/content/methods/update/
  */
@@ -8,6 +8,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { patchCoupangWorker } from './coupang-worker-patch.mjs';
+import { patchSearchLimits } from './search-limits-worker-patch.mjs';
 
 const args = process.argv.slice(2);
 const option = name => args.find(arg => arg.startsWith(`--${name}=`))?.slice(name.length + 3);
@@ -43,7 +44,10 @@ const getCode = async () => {
 const current = await getCode();
 const beforeSettings = await settings();
 const beforeHash = hash(current.source);
-const patched = patchCoupangWorker(current.source);
+const patches = { coupang: patchCoupangWorker, 'search-limits': patchSearchLimits };
+const patch = patches[option('patch') || 'coupang'];
+if (!patch) throw new Error('Unknown --patch');
+const patched = patch(current.source);
 console.log(JSON.stringify({ mode: args.includes('--deploy') ? 'deploy' : 'inspect', beforeHash, afterHash: hash(patched), module: current.moduleName,
   needsChange: patched !== current.source, bindings: (beforeSettings.bindings || []).map(({ name, type }) => ({ name, type })) }));
 if (args.includes('--deploy') && patched !== current.source) {

@@ -9,6 +9,7 @@
 import { GAS_URL } from './siteOps';
 import { loadUserKeys, sharedKeys, type UserKeys } from './userKeys';
 import { stripLegacyClaudeFields } from './legacyClaudeState.mjs';
+import { honestDocs, honestMeasured, type DocsAnswer } from './postCounts.mjs';
 
 const ENDPOINT = GAS_URL;
 
@@ -104,6 +105,11 @@ export type KeywordMeasured = {
     kinCount?: number | null;
     productCount: number | null;
     ratio: number | null;
+    /** 2027-01-25 부터 네이버는 200 까지만 센다 — 수를 모르고 200개가 넘는 것만 아는 말. */
+    manyPosts?: boolean;
+    manyQuestions?: boolean;
+    /** 문서수를 장부에서 읽었으면 그 수를 센 날. */
+    docsAt?: string | null;
 };
 
 export type RelatedKeyword = {
@@ -273,8 +279,11 @@ async function call<T>(action: string, params: Record<string, string>): Promise<
     }
 }
 
-export const analyzeKeyword = (keyword: string) =>
-    call<KeywordAnalysis>('keyword-analyze', { keyword });
+export const analyzeKeyword = async (keyword: string): Promise<KeywordApiResult<KeywordAnalysis>> => {
+    const answer = await call<KeywordAnalysis>('keyword-analyze', { keyword });
+    if (!answer.ok || !answer.data) return answer;
+    return { ...answer, data: { ...answer.data, measured: await honestMeasured(answer.data.keyword, answer.data.measured) } };
+};
 
 /** 무료 황금보드 모달용 경량 조회 — 데이터랩 30일 추이 하나만 잰다. */
 export const fetchKeywordTrend = (keyword: string) =>
@@ -462,11 +471,14 @@ export const fetchKeywordExpansions = (keyword: string) =>
         items: Array<{ keyword: string; seed: string; drifted: boolean; tier?: number; searchVolume: number | null }>;
     }>('keyword-expansions', { keyword });
 
-export const fetchKeywordDocs = (keywords: string[]) =>
+export const fetchKeywordDocs = async (keywords: string[]): Promise<KeywordApiResult<DocsAnswer>> => {
     // call 은 문자열 파라미터만 받는다 — keyword-volumes 와 같이 줄바꿈으로 잇는다.
-    call<{ docs: Record<string, number> }>('keyword-docs', {
+    const answer = await call<{ docs: Record<string, number>; many?: string[] }>('keyword-docs', {
         keywords: keywords.join(String.fromCharCode(10)),
     });
+    if (!answer.ok || !answer.data) return { ...answer, data: null };
+    return { ...answer, data: await honestDocs(keywords, answer.data) };
+};
 
 /**
  * 정면 글 재료 — **실제 블로그 탭 화면** 상위 10개 제목(노출 순서). 12개까지.
@@ -609,6 +621,9 @@ export function formatCount(value: number | null | undefined): string {
     if (value === null || value === undefined || !Number.isFinite(value)) return '—';
     return value.toLocaleString('ko-KR');
 }
+
+/** 쌓인 글 수 — 모르지만 200개가 넘는 것은 확실하면 그렇게만 적는다. */
+export const formatPosts = (docs: number | null | undefined, many?: boolean): string => (typeof docs !== 'number' && many ? '200개 이상' : formatCount(docs));
 
 /**
  * 쿠팡 상품을 가져온다.

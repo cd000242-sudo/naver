@@ -15,8 +15,10 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchDailyTrends, hasDatalabCredentials } from './lib/naver-datalab.mjs';
+import { openDocumentCounter } from './lib/document-counter.mjs';
 import { fetchDocumentCount, fetchVolumes, missingNaverCredentials, sleep } from './lib/naver-measure.mjs';
 import { openMeasureCache } from './lib/measure-cache.mjs';
+import { searchLimitsApply } from './lib/naver-search-limits.mjs';
 import { DATALAB_DAILY_CAP, DATALAB_GROUPS_PER_CALL, buildBoard, chunk, hasMeasurements, isDue, kstDateKey, pickCandidates, trendWindow, usedToday } from './lib/topic-now-core.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -48,6 +50,7 @@ async function measureVolumes(keywords) {
 async function measureDocs(keywords) {
   const docs = new Map();
   const cache = openMeasureCache(join(ROOT, '.cache', 'naver-measures.json'));
+  if (searchLimitsApply()) return knownDocs(keywords, cache);
   for (const keyword of keywords) {
     const key = `total:${compact(keyword)}`;
     const known = cache.get(key, 12 * 3_600_000);
@@ -58,7 +61,23 @@ async function measureDocs(keywords) {
     await sleep(110); // the blog search API rejects bursts (429)
   }
   cache.save();
-  return docs;
+  return { docs, docDays: new Map() };
+}
+
+/** From 2027-01-25 a count of 200 or more is only known from the ledger. A word without one stays null on the board, as before. */
+const CALLS_A_DAY = 60;
+async function knownDocs(keywords, cache) {
+  const docs = new Map(), docDays = new Map();
+  const counter = await openDocumentCounter({ cache, name: 'topic-now', share: CALLS_A_DAY });
+  for (const keyword of keywords) {
+    const asked = counter.heard.asked;
+    const known = await counter.count(keyword);
+    if (Number.isFinite(known?.docs)) docs.set(compact(keyword), known.docs);
+    if (known?.at) docDays.set(compact(keyword), known.at);
+    if (counter.heard.asked > asked) await sleep(110);
+  }
+  cache.save();
+  return { docs, docDays };
 }
 
 async function main() {
@@ -76,14 +95,14 @@ async function main() {
   const needed = Math.ceil(new Set(keywords).size / DATALAB_GROUPS_PER_CALL);
   const allowed = Math.max(0, Math.min(needed, DATALAB_DAILY_CAP - spent));
 
-  const [volumes, docs] = [await measureVolumes(keywords), await measureDocs(keywords)];
+  const [volumes, { docs, docDays }] = [await measureVolumes(keywords), await measureDocs(keywords)];
   const trend = hasDatalabCredentials(process.env) && allowed > 0
     ? await fetchDailyTrends(keywords, { ...window, maxCalls: allowed })
     : { trends: new Map(), calls: 0, error: allowed > 0 ? 'no-keys' : 'quota-cap' };
 
   const board = buildBoard({
     now, candidates, window,
-    measurements: { volumes, docs, trends: trend.trends },
+    measurements: { volumes, docs, docDays, trends: trend.trends },
     usage: { date: kstDateKey(now), datalabCalls: spent + trend.calls },
     status: { candidates: candidates.length, volumes: volumes.size, docs: docs.size, trends: trend.trends.size, datalab: trend.error || 'ok' },
   });

@@ -7,6 +7,8 @@
 const str = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 const strs = (v, n, max) => (Array.isArray(v) ? v.map((x) => str(x, max)).filter(Boolean).slice(0, n) : []);
 const num = (v) => (typeof v === 'number' && Number.isFinite(v) && v >= 0 ? v : null);
+/** The day a count was made, when it is not from the same round. */
+const koreanDay = (at) => { const ms = Date.parse(at || ''); return Number.isFinite(ms) ? { docsAt: new Date(ms + 9 * 3_600_000).toISOString().slice(0, 10) } : {}; };
 export const enrichKey = (query) => String(query || '').replace(/\s+/g, '').toLowerCase();
 const VERDICTS = new Set(['new', 'rising', 'season-soon', 'steady', 'cooling', 'past-peak', 'unknown']);
 const HOT = new Set(['new', 'rising', 'season-soon']);
@@ -31,7 +33,7 @@ export function parseKeywordEnrich(store) {
       .filter((q) => typeof q?.link === 'string' && /^https:\/\/kin\.naver\.com\//.test(q.link) && str(q.title, 160))
       .slice(0, 3)
       .map((q) => ({ title: str(q.title, 160), link: q.link, views: num(q.views), answers: num(q.answers), askedAt: str(q.askedAt, 20) }));
-    const measure = e.measure && typeof e.measure === 'object' ? { searchVolume: num(e.measure.searchVolume), documentCount: num(e.measure.documentCount) } : undefined;
+    const measure = e.measure && typeof e.measure === 'object' ? { searchVolume: num(e.measure.searchVolume), documentCount: num(e.measure.documentCount), ...koreanDay(e.measure.docsAt) } : undefined;
     out.set(enrichKey(query), {
       query: str(query, 60),
       demand: parseDemand(e.demand),

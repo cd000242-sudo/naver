@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
-import { fetchKeywordDocs, fetchKeywordFrontal, fetchKeywordVolumes } from '../../lib/keywordApi';
+import { fetchKeywordDocs, fetchKeywordFrontal, fetchKeywordVolumes, formatPosts } from '../../lib/keywordApi';
+import { ledgerNote } from '../../lib/postCounts.mjs';
 import { countFacing, seatFromFacing, volumeKey, type TrendSeat } from '../../lib/trendCsv';
 import KeywordGraph from './shared/KeywordGraph';
 
@@ -31,6 +32,7 @@ interface Row {
     keyword: string;
     searchVolume: number | null;
     documentCount: number | null;
+    manyPosts?: boolean;
     facing: number | null;
 }
 
@@ -81,7 +83,8 @@ export default function LiveNichePanel({ items }: { items: Array<{ rank: number;
             setStatus('문서수 재는 중…');
             const docRes = await fetchKeywordDocs(keywords).catch(() => null);
             const docs = docRes?.ok ? docRes.data?.docs || {} : {};
-            working = working.map((row) => (docs[row.keyword] === undefined
+            const many = new Set(docRes?.ok ? docRes.data?.many : []);
+            working = working.map((row) => (many.has(row.keyword) ? { ...row, manyPosts: true } : docs[row.keyword] === undefined
                 ? row : { ...row, documentCount: Number(docs[row.keyword]) }));
             setRows(working);
 
@@ -168,7 +171,7 @@ export default function LiveNichePanel({ items }: { items: Array<{ rank: number;
                                     <td className="r dim">{row.rank}</td>
                                     <td><b>{row.keyword}</b> <KeywordGraph keyword={row.keyword} /></td>
                                     <td className="r">{num(row.searchVolume)}</td>
-                                    <td className="r">{num(row.documentCount)}</td>
+                                    <td className="r">{formatPosts(row.documentCount, row.manyPosts)}</td>
                                     <td>
                                         <span className={`seat ${SEAT_CLASS[seat]}`}>{seat}</span>
                                         {row.facing !== null && <span className="dim"> · 정면 {row.facing}</span>}
@@ -179,6 +182,7 @@ export default function LiveNichePanel({ items }: { items: Array<{ rank: number;
                     </tbody>
                 </table>
             )}
+            {shown.length > 0 && ledgerNote() && <p className="lw-livenc-note">{ledgerNote()}</p>}
         </section>
     );
 }

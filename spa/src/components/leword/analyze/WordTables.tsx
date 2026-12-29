@@ -1,6 +1,6 @@
 import { frontalCount, tierHeading, type ExpansionTier } from '../../../lib/expansionTier';
 import { groupByIntent } from '../../../lib/intentGroups';
-import { formatCount, type RelatedKeyword } from '../../../lib/keywordApi';
+import { formatCount, formatPosts, type RelatedKeyword } from '../../../lib/keywordApi';
 import { STANDING_LABEL, rankNextWords, type RankedWord } from '../../../lib/keywordVerdict';
 import KeywordGraph from '../shared/KeywordGraph';
 
@@ -20,7 +20,7 @@ function Table({ label, groups, notes, onDig }: { label: string; groups: Group[]
                                 <tr key={row.keyword}>
                                     <td title={notes?.get(row.keyword)}>{row.keyword} <KeywordGraph keyword={row.keyword} /></td>
                                     <td>{formatCount(row.searchVolume)}</td>
-                                    <td>{typeof row.docs === 'number' ? formatCount(row.docs) : '—'}</td>
+                                    <td>{formatPosts(row.docs, row.many)}</td>
                                     <td>{row.docs && row.searchVolume ? (row.searchVolume / row.docs).toFixed(2) : '—'}</td>
                                     <td>{frontal === null ? '—' : `${frontal}/${Math.min(10, row.titles?.length ?? 0)}`}</td>
                                     <td><span className={`an-standing is-${row.standing}`}>{STANDING_LABEL[row.standing]}</span></td>
@@ -35,11 +35,11 @@ function Table({ label, groups, notes, onDig }: { label: string; groups: Group[]
     );
 }
 
-interface Props { keyword: string; words: RankedWord[]; related: RelatedKeyword[]; docs: Record<string, number>; titles: Record<string, string[]>; onDig: (keyword: string) => void }
+interface Props { keyword: string; words: RankedWord[]; related: RelatedKeyword[]; docs: Record<string, number>; many: ReadonlySet<string>; titles: Record<string, string[]>; onDig: (keyword: string) => void }
 
 /** Every measured word at once, for readers who compare by figures: by subject, then by what the searcher wants to do. */
-export default function WordTables({ keyword, words, related, docs, titles, onDig }: Props) {
-    const ranked = rankNextWords(related.map((row) => ({ keyword: row.keyword, searchVolume: row.searchVolume, tier: 1, docs: docs[row.keyword], titles: titles[row.keyword] })));
+export default function WordTables({ keyword, words, related, docs, many, titles, onDig }: Props) {
+    const ranked = rankNextWords(related.map((row) => ({ keyword: row.keyword, searchVolume: row.searchVolume, tier: 1, docs: docs[row.keyword], many: many.has(row.keyword), titles: titles[row.keyword] })));
     const notes = new Map(related.map((row) => [row.keyword, `PC ${formatCount(row.searchVolumePc)} · 휴대폰 ${formatCount(row.searchVolumeMobile)}${row.competition ? ` · 광고 경쟁 ${row.competition}` : ''}`]));
     return (
         <div className="an-tables">

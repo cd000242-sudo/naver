@@ -2,6 +2,7 @@
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {setTimeout as sleep} from 'node:timers/promises';
+import {SEARCH_MAX_DISPLAY,searchLimitsApply} from '../../scripts/lib/naver-search-limits.mjs';
 
 const hour=3_600_000,maxBytes=400_000;
 const base=['반발','가격 인상','개편','찬반','형평성','규제 도입','폐지','위약금','오심 판정','방송 편집','판매 중단'];
@@ -127,7 +128,8 @@ async function readItems(response){
 
 async function search(query,request,credentials,ms){
  const url=new URL('https://openapi.naver.com/v1/search/news.json');
- url.search=new URLSearchParams({query,display:'50',sort:'date'});
+ // From 2027-01-25 only the 20 best matches come. Measured 2026-12-29: 14 searches then still gave 72 articles of the last 12 hours.
+ url.search=new URLSearchParams(searchLimitsApply()?{query,display:String(SEARCH_MAX_DISPLAY),sort:'sim'}:{query,display:'50',sort:'date'});
  const controller=new AbortController();
  let timer;
  const expired=new Promise(resolve=>{timer=setTimeout(()=>{controller.abort();resolve([]);},ms);});
@@ -169,9 +171,9 @@ async function local(name){
  try{return JSON.parse(await readFile(new URL('../public/data/'+name+'.json',import.meta.url),'utf8'));}
  catch{return null;}
 }
-export function restoreRecentNews(current,previous){
+export function restoreRecentNews(current,previous,age=45*60000){
  const now=Date.parse(current.generatedAt);
- if(current.articles.length>=8||!fresh(previous?.generatedAt,now,45*60000))return current;
+ if(current.articles.length>=8||!fresh(previous?.generatedAt,now,age))return current;
  const stamp=Date.parse(previous.generatedAt),seen=new Map();
  for(const r of list(previous.articles,500)){
   if(!Number.isSafeInteger(r?.at)||r.at>stamp||r.at<now-12*hour)continue;
@@ -221,10 +223,26 @@ async function retain(){
   }
  }catch{console.log('재사용 가능한 직전 뉴스 없음');}
 }
+/**
+ * From 2027-01-25 all collectors share 5,000 searches a day, and 14 searches in each of up to 232 deployments a day would take
+ * most of them. The published reports are kept for an hour, with the time they were really collected.
+ */
+export async function publishedNews({now=Date.now(),request=fetch}={}){
+ if(!searchLimitsApply(now))return null;
+ try{
+  const response=await request('https://leaderspro.kr/data/debate-news.json',{redirect:'error',signal:AbortSignal.timeout(5000),cache:'no-store'});
+  const data=response.ok?JSON.parse((await response.text()).slice(0,maxBytes)):null;
+  const at=data?.generatedAt;
+  if(!fresh(at,now,hour)||list(data.articles,500).length<8)return null;
+  const kept=restoreRecentNews({generatedAt:new Date(now).toISOString(),articles:[]},data,hour);
+  // Not marked as retained: it is a full collection of its own hour, and the screen shows those for six hours.
+  return kept.retained?{generatedAt:kept.generatedAt,articles:kept.articles}:null;
+ }catch{return null;}
+}
 async function main(){
  if(process.argv.includes('--retain'))return retain();
  const [rising,fallback]=await Promise.all([local('shortents-rising'),local('issue-niche-board')]);
- const data=await collectDebateNews({rising,fallback});
+ const data=await publishedNews()??await collectDebateNews({rising,fallback});
  const folder=new URL('../dist/data/',import.meta.url);
  await mkdir(folder,{recursive:true});
  await writeFile(new URL('debate-news.json',folder),JSON.stringify(data));

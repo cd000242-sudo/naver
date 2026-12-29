@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { callWorkerRaw, fetchKeywordBid, fetchKeywordDocs, fetchKeywordExpansions, fetchKeywordFrontal, fetchKeywordVolumes } from '../../lib/keywordApi';
+import { callWorkerRaw, fetchKeywordBid, fetchKeywordDocs, fetchKeywordExpansions, fetchKeywordFrontal, fetchKeywordVolumes, formatPosts } from '../../lib/keywordApi';
 import { frontalCount, FRONTAL_SATURATION } from '../../lib/expansionTier';
 import { forgeVariedTitles } from '../../lib/titleForge.generated.mjs';
 import { expansionRetryQueries, matchAppPlan, questionChecklist, searchCuriosities, spaceOutKeyword, volumeOf, type PlanQuestion } from '../../lib/postPlanSiteModel.mjs';
@@ -19,6 +19,8 @@ interface SiteResult {
     keyword: string;
     volume: number | null;
     docs: number | null;
+    manyPosts?: boolean;
+    docsAt?: string;
     frontal: number | null;
     sampled: number;
     board: { openSlot: number | null; tierLabel: string } | null;
@@ -80,6 +82,8 @@ async function measureOnSite(keyword: string): Promise<SiteResult> {
         keyword,
         volume: vol.ok ? volumeOf(vol.data?.volumes, keyword) : null,
         docs: docs.ok ? (docs.data?.docs?.[keyword] ?? null) : null,
+        manyPosts: docs.data?.many.includes(keyword),
+        docsAt: docs.data?.countedAt[keyword],
         frontal: frontalCount(topTitles, keyword),
         sampled: topTitles.length,
         board: row ? { openSlot: row.openSlot ?? null, tierLabel: String(row.tierLabel || '') } : null,
@@ -208,7 +212,7 @@ export default function PostPlanTab({ initialKeyword = '' }: { initialKeyword?: 
                     <Box title="① 이 키워드, 이길 수 있나">
                         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                             <Stat label="월 검색량" value={num(result.volume)} count={result.volume} />
-                            <Stat label="블로그 문서수" value={num(result.docs)} count={result.docs} />
+                            <Stat label="블로그 문서수" value={formatPosts(result.docs, result.manyPosts)} count={result.docs} note={result.docsAt ? `${day(result.docsAt)}에 센 수` : ''} />
                             <Stat label="1페이지 정면 글" value={result.frontal == null ? '—' : `${result.frontal}개 / ${result.sampled}`}
                                 note={result.frontal != null && result.frontal >= FRONTAL_SATURATION ? '정면 글이 많음 — 같은 제목으로는 들어가기 어렵습니다' : '실제 블로그탭 상위 제목 기준'} />
                             {result.board && <Stat label="선점 보드" value={result.board.tierLabel || '실림'} note={result.board.openSlot ? `빈자리 ${result.board.openSlot}위` : ''} />}

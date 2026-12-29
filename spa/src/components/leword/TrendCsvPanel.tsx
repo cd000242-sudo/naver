@@ -1,5 +1,6 @@
 import { useMemo, useRef, useState } from 'react';
-import { fetchKeywordDocs, fetchKeywordFrontal, fetchKeywordVolumes } from '../../lib/keywordApi';
+import { fetchKeywordDocs, fetchKeywordFrontal, fetchKeywordVolumes, formatPosts } from '../../lib/keywordApi';
+import { ledgerNote } from '../../lib/postCounts.mjs';
 import { countFacing, parseTrendCsv, seatFromFacing, volumeKey, type TrendCsvRow, type TrendSeat } from '../../lib/trendCsv';
 import CountUp from '../motion/CountUp';
 import KeywordGraph from './shared/KeywordGraph';
@@ -30,9 +31,12 @@ const SEAT_CAP = 60;
 interface Row extends TrendCsvRow {
     searchVolume: number | null;
     documentCount: number | null;
+    /** 수는 모르고 200개가 넘는 것만 안다(2027-01-25 부터). 자리는 똑같이 잰다. */
+    manyPosts?: boolean;
     facing: number | null;
 }
 
+const counted = (row: Row) => row.documentCount !== null || Boolean(row.manyPosts);
 const num = (value: number | null) => (value === null ? '—' : value.toLocaleString('ko-KR'));
 const chunk = <T,>(list: T[], size: number): T[][] => {
     const out: T[][] = [];
@@ -76,8 +80,8 @@ export default function TrendCsvPanel() {
     const measureSeats = async (base: Row[]) => {
         let working = base;
         const targets = working
-            .filter((row) => row.documentCount !== null && row.facing === null)
-            .sort((a, b) => (a.documentCount as number) - (b.documentCount as number))
+            .filter((row) => counted(row) && row.facing === null)
+            .sort((a, b) => (a.documentCount ?? Number.MAX_SAFE_INTEGER) - (b.documentCount ?? Number.MAX_SAFE_INTEGER))
             .slice(0, SEAT_CAP)
             .map((row) => row.keyword);
         if (targets.length === 0) {
@@ -96,7 +100,7 @@ export default function TrendCsvPanel() {
         }
         const measured = working.filter((row) => row.facing !== null).length;
         const opened = working.filter((row) => seatFromFacing(row.facing) === '열림').length;
-        const left = working.filter((row) => row.documentCount !== null && row.facing === null).length;
+        const left = working.filter((row) => counted(row) && row.facing === null).length;
         setStatus(`고유 ${working.length}개 · 자리 잰 것 ${measured} · 빈자리 ${opened}`
             + (left > 0 ? ` · 아직 안 잰 것 ${left} — [이어 재기]` : ''));
     };
@@ -147,7 +151,8 @@ export default function TrendCsvPanel() {
                 setStatus(`문서수 재는 중… ${index * DOC_CHUNK + part.length}/${keywords.length}`);
                 const res = await fetchKeywordDocs(part).catch(() => null);
                 const docs = res?.ok ? res.data?.docs || {} : {};
-                working = working.map((row) => (docs[row.keyword] === undefined
+                const many = new Set(res?.ok ? res.data?.many : []);
+                working = working.map((row) => (many.has(row.keyword) ? { ...row, manyPosts: true } : docs[row.keyword] === undefined
                     ? row : { ...row, documentCount: Number(docs[row.keyword]) }));
                 setRows(working);
             }
@@ -164,7 +169,7 @@ export default function TrendCsvPanel() {
     const measuredVolume = rows.filter((row) => row.searchVolume !== null).length;
     const measuredSeat = rows.filter((row) => row.facing !== null).length;
     const openSeats = rows.filter((row) => row.facing !== null && seatFromFacing(row.facing) === '열림').length;
-    const pending = rows.filter((row) => row.documentCount !== null && row.facing === null).length;
+    const pending = rows.filter((row) => counted(row) && row.facing === null).length;
 
     return (
         <section className="lw-csv" aria-labelledby="lw-csv-title">
@@ -311,7 +316,7 @@ export default function TrendCsvPanel() {
                                                     {row.change !== null && row.change > 0 ? <span className="up"> ▲{row.change}</span> : null}
                                                 </td>
                                                 <td className="r">{num(row.searchVolume)}</td>
-                                                <td className="r">{num(row.documentCount)}</td>
+                                                <td className="r">{formatPosts(row.documentCount, row.manyPosts)}</td>
                                                 <td>
                                                     <span className={`seat ${SEAT_CLASS[seat]}`}>{seat}</span>
                                                     {row.facing !== null && <span className="dim"> · 정면 {row.facing}</span>}
@@ -321,6 +326,7 @@ export default function TrendCsvPanel() {
                                     })}
                                 </tbody>
                             </table>
+                            {ledgerNote() && <p className="dim">{ledgerNote()}</p>}
                         </div>
                     )}
                 </>

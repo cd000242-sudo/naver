@@ -16,17 +16,25 @@
  *   opportunity    searchVolume / documentCount — 수요 대비 공급이 얼마나 비었나
  *
  * 추정하지 않는다. 두 값 중 하나라도 못 재면 그 키워드는 버린다.
+ * 2027-01-25 부터 네이버가 문서수를 200 까지만 알려 준다. 그때부터는 장부(doc-ledger)와 200 미만만 쓴다.
  * 화면에 나가는 숫자는 전부 API 가 준 값이다.
  */
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHmac } from 'node:crypto';
+import { openDocumentCounter } from './lib/document-counter.mjs';
+import { fillFromPicks, goldenRow } from './lib/golden-briefing-after-limits.mjs';
+import { openMeasureCache } from './lib/measure-cache.mjs';
+import { searchLimitsApply } from './lib/naver-search-limits.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = join(ROOT, 'spa', 'public', 'data');
 const SIGNALS = join(OUT_DIR, 'source-signals.json');
 const OUT = join(OUT_DIR, 'home-keyword-briefing-seed.json');
+const PICKS = join(OUT_DIR, 'today-picks.json');
+/** 2027-01-25 부터 이 스크립트가 하루에 물을 수 있는 횟수. 열쇠 하나의 5,000번을 여러 수집기가 나눠 쓴다. */
+const CALLS_A_DAY = 160;
 
 const SEARCHAD_LICENSE = String(process.env.NAVER_SEARCHAD_ACCESS_LICENSE || '').trim();
 const SEARCHAD_SECRET = String(process.env.NAVER_SEARCHAD_SECRET_KEY || '').trim();
@@ -169,6 +177,25 @@ function collectCandidates() {
   return out.slice(0, MAX_CANDIDATES);
 }
 
+/** 2027-01-25 부터 — 장부 · 오늘 들은 값 · 네이버 차례로 문서수를 찾고, 모자라면 오늘의 추천으로 채운다. */
+async function rowsAfterLimits(worth, volumes) {
+  const rule = { minVolume: MIN_VOLUME, maxDocs: MAX_DOCS, minOpportunity: MIN_OPPORTUNITY };
+  const cache = openMeasureCache(join(ROOT, '.cache', 'naver-measures.json'));
+  const counter = await openDocumentCounter({ cache, name: 'golden', share: CALLS_A_DAY });
+  const rows = [];
+  for (const keyword of worth) {
+    const asked = counter.heard.asked;
+    const known = await counter.count(keyword);
+    if (counter.heard.asked > asked) await sleep(110);
+    const row = known && goldenRow({ keyword, searchVolume: volumes.get(keyword.replace(/\s+/g, '')) || 0, ...known }, rule);
+    if (row) rows.push(row);
+  }
+  cache.save();
+  log(`  INFO     문서수 — 장부 ${counter.heard.ledger} · 새로 물음 ${counter.heard.asked} · 판정 통과 ${rows.length}`);
+  const picks = existsSync(PICKS) ? JSON.parse(readFileSync(PICKS, 'utf8')) : null;
+  return fillFromPicks(rows, picks, rule);
+}
+
 async function main() {
   const missing = missingCredentials();
   if (missing.length > 0) {
@@ -194,8 +221,8 @@ async function main() {
   const worth = candidates.filter((k) => (volumes.get(k.replace(/\s+/g, '')) || 0) >= MIN_VOLUME);
   log(`  INFO     검색량 ${MIN_VOLUME} 이상 ${worth.length}건 → 문서수 조회`);
 
-  const rows = [];
-  for (const keyword of worth) {
+  const rows = searchLimitsApply() ? await rowsAfterLimits(worth, volumes) : [];
+  for (const keyword of searchLimitsApply() ? [] : worth) {
     const searchVolume = volumes.get(keyword.replace(/\s+/g, '')) || 0;
     const documentCount = await fetchDocumentCount(keyword);
     await sleep(80);

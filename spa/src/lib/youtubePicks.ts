@@ -18,9 +18,15 @@ export interface YoutubePick {
     keyword: string;
     expansions?: string[];
     searchVolume: number;
-    documentCount: number;
+    /** null = not known: from 2027-01-25 NAVER says no more than "200 or more" (manyPosts). */
+    documentCount: number | null;
+    manyPosts?: boolean;
+    /** The day documentCount was made, when it comes from the ledger. */
+    docsAt?: string;
     /** Blog posts written in the last 7 days. Missing in files made before 2026-12-24. */
     weekPosts?: number;
+    /** weekPosts is a pace read from one page of newest posts, not a count. */
+    weekAbout?: boolean;
     compIdx?: string;
     topics?: string[];
     /** When this word first came on the board. */
@@ -84,11 +90,15 @@ export function spokenDays(publishedAt: string, now: number): string {
     return days <= 0 ? '오늘' : days === 1 ? '어제' : `${days}일 전`;
 }
 
+/** "1,178", "200개 이상", or a dash when nobody counted. */
+export const postsText = (row: YoutubePick): string => row.documentCount?.toLocaleString('ko-KR') ?? (row.manyPosts ? '200개 이상' : '–');
+export const weekText = (row: YoutubePick): string => (typeof row.weekPosts === 'number' ? `${row.weekAbout ? '약 ' : ''}${row.weekPosts.toLocaleString('ko-KR')}` : '–');
+
 /** The sentence on the open card: demand against what has been written, as counted. */
 export function roomSentence(row: YoutubePick): string {
     const asked = `한 달에 ${row.searchVolume.toLocaleString('ko-KR')}번 찾는데`;
-    if (typeof row.weekPosts !== 'number') return `${asked}, 블로그 글은 모두 ${row.documentCount.toLocaleString('ko-KR')}개입니다.`;
-    return row.weekPosts === 0 ? `${asked}, 이번 주에 올라온 블로그 글이 없습니다.` : `${asked}, 이번 주에 올라온 블로그 글은 ${row.weekPosts}개입니다.`;
+    if (typeof row.weekPosts !== 'number') return row.documentCount === null ? `한 달에 ${row.searchVolume.toLocaleString('ko-KR')}번 찾습니다.` : `${asked}, 블로그 글은 모두 ${row.documentCount.toLocaleString('ko-KR')}개입니다.`;
+    return row.weekPosts === 0 ? `${asked}, 이번 주에 올라온 블로그 글이 없습니다.` : `${asked}, 이번 주에 올라온 블로그 글은 ${weekText(row)}개입니다.`;
 }
 
 const HOME_KIT: Readonly<Record<string, string>> = { 스포츠: '스포츠', '연예 · 예능': '연예', '드라마 · 영화': '문화', 'IT · 기계': 'IT', 게임: '게임', '집 · 살림': '생활', '여행 · 동물': '여행', 뉴스: '이슈' };

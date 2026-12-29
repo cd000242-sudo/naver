@@ -41,7 +41,7 @@ jobs:
           npx playwright install --with-deps chromium
 
       - name: Verify YouTube topic and question selection
-        run: node --test scripts/tests/youtube-topic-quality.test.mjs scripts/tests/youtube-gap-pick.test.mjs scripts/tests/kin-picks.test.mjs scripts/tests/kin-golden-list-parse.test.mjs
+        run: node --test scripts/tests/youtube-topic-quality.test.mjs scripts/tests/youtube-gap-pick.test.mjs scripts/tests/kin-picks.test.mjs scripts/tests/kin-golden-list-parse.test.mjs scripts/tests/naver-search-limits.test.mjs scripts/tests/naver-blog-week.test.mjs scripts/tests/topic-now.test.mjs
 
       # 네이버 글 수 조회는 하루 25,000회다. 매시간 같은 말을 다시 물어 저녁마다 한도가 끝났다(2026-12-24).
       # 몇 시간 안에 잰 값을 다음 회차가 이어 쓰게 기억을 넘긴다. 없으면 새로 잰다.

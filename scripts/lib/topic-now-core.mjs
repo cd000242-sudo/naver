@@ -101,10 +101,10 @@ export function fillDays(series, { startDate, endDate }) {
 
 /**
  * The published board. Rows keep only measured values; a value Naver did not return stays null.
- * measurements: { volumes: Map(compact → n), docs: Map(compact → n), trends: Map(compact → number[]) }
+ * measurements: { volumes: Map(compact → n), docs: Map(compact → n), docDays: Map(compact → day of an older count), trends: Map(compact → number[]) }
  */
 export function buildBoard({ now, candidates, measurements, window, usage, status }) {
-  const { volumes = new Map(), docs = new Map(), trends = new Map() } = measurements || {};
+  const { volumes = new Map(), docs = new Map(), docDays = new Map(), trends = new Map() } = measurements || {};
   const rows = candidates.map(candidate => {
     const key = compact(candidate.keyword);
     const points = trends.get(key);
@@ -112,6 +112,7 @@ export function buildBoard({ now, candidates, measurements, window, usage, statu
       ...candidate,
       searchVolume: volumes.has(key) ? volumes.get(key) : null,
       documentCount: docs.has(key) ? docs.get(key) : null,
+      ...(docDays.has(key) ? { docsAt: docDays.get(key) } : {}),
       daily: Array.isArray(points) && points.length >= 2 ? { end: window.endDate, points } : null,
       measuredAt: new Date(now).toISOString(),
     };

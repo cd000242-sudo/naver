@@ -52,6 +52,7 @@ export default function useKeywordAnalysis(initialKeyword: string) {
     const [usage, setUsage] = useState<KeywordUsage | null>(null);
     const [boardRows, setBoardRows] = useState<BoardJoinRow[]>([]);
     const [docs, setDocs] = useState<Record<string, number>>({});
+    const [many, setMany] = useState<ReadonlySet<string>>(new Set());
     const [docsBusy, setDocsBusy] = useState(false);
     const [titles, setTitles] = useState<Record<string, string[]>>({});
     const [titlesBusy, setTitlesBusy] = useState(0);
@@ -114,6 +115,7 @@ export default function useKeywordAnalysis(initialKeyword: string) {
         setExtra([]);
         setExtraDone(false);
         setDocs({});
+        setMany(new Set());
         docsAsked.current = new Set();
         setResult(response.data);
         rememberWord(response.data.keyword);
@@ -142,7 +144,12 @@ export default function useKeywordAnalysis(initialKeyword: string) {
         docsInFlight.current += 1;
         setDocsBusy(true);
         fetchKeywordDocs(targets)
-            .then((res) => { if (res.ok && res.data) setDocs((prev) => ({ ...prev, ...(res.data?.docs ?? {}) })); })
+            .then((res) => {
+                if (!res.ok || !res.data) return;
+                const found = res.data;
+                setDocs((prev) => ({ ...prev, ...found.docs }));
+                if (found.many.length) setMany((prev) => new Set([...prev, ...found.many]));
+            })
             .catch(() => { /* Not measured stays blank, never 0. */ })
             .finally(() => { docsInFlight.current -= 1; if (docsInFlight.current === 0) setDocsBusy(false); });
         // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -199,7 +206,7 @@ export default function useKeywordAnalysis(initialKeyword: string) {
 
     const questions: Question[] = (boardRow?.kinTop?.length ? boardRow.kinTop : result?.kinTop) || [];
     return {
-        keyword, setKeyword, asked, result, loading, error, usage, boardRow, words, docs, docsBusy, titles, titlesBusy: titlesBusy > 0,
+        keyword, setKeyword, asked, result, loading, error, usage, boardRow, words, docs, many, docsBusy, titles, titlesBusy: titlesBusy > 0,
         extraDone, ideas, trail, questions, run, dig, start, back, makeIdeas,
     };
 }

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { measuredLabel } from '../../lib/affiliateNow.mjs';
 import { bridgeGapTopics } from '../../lib/bridge';
 import { loadUserKeys } from '../../lib/userKeys';
-import { isNewToday, readYoutubeBoard, sellsGoods, spokenViews, YOUTUBE_KINDS, youtubeKind, type YoutubeBoard, type YoutubePick } from '../../lib/youtubePicks';
+import { isNewToday, postsText, readYoutubeBoard, sellsGoods, spokenViews, weekText, YOUTUBE_KINDS, youtubeKind, type YoutubeBoard, type YoutubePick } from '../../lib/youtubePicks';
 import { useEvidenceClock } from './useEvidenceClock';
 import PickBoard, { DeepBoard, RowFigure } from './now/PickBoard';
 import TrendingVideos from './now/TrendingVideos';
@@ -40,8 +40,8 @@ function YoutubeRow({ row }: { row: YoutubePick }) {
             <span className="pb-shot">{row.video.thumbnail && <img src={row.video.thumbnail} alt="" loading="lazy" referrerPolicy="no-referrer" />}</span>
             <span className="nw-row-word"><strong>{row.keyword}</strong><small>{[views && `조회 ${views}`, row.video.title].filter(Boolean).join(' · ')}</small></span>
             <RowFigure label="한 달 검색">{row.searchVolume.toLocaleString('ko-KR')}</RowFigure>
-            <RowFigure label="이번 주 새 글">{row.weekPosts ?? '–'}</RowFigure>
-            <RowFigure label="쌓인 글">{row.documentCount.toLocaleString('ko-KR')}</RowFigure>
+            <RowFigure label="이번 주 새 글">{weekText(row)}</RowFigure>
+            <RowFigure label="쌓인 글">{postsText(row)}</RowFigure>
         </>
     );
 }

@@ -1,4 +1,5 @@
-import { roomSentence, sellsGoods, spokenDays, spokenViews, watchUrl, youtubeHomeGuide, youtubeSearchGuide, type YoutubePick } from '../../../lib/youtubePicks';
+import { postsText, roomSentence, sellsGoods, spokenDays, spokenViews, watchUrl, weekText, youtubeHomeGuide, youtubeSearchGuide, type YoutubePick } from '../../../lib/youtubePicks';
+import { countedOn } from '../../../lib/homeKeywordBriefing';
 import KeywordGraph from '../shared/KeywordGraph';
 import AppTitles from './AppTitles';
 import CopyButton from './CopyButton';
@@ -19,8 +20,8 @@ export default function YoutubeNowCard({ row, now, judged, onAnalyze }: Props) {
                 <p className="nw-proof">{roomSentence(row)}</p>
                 <dl className="nw-facts">
                     <div><dt>한 달 검색</dt><dd>{count(row.searchVolume)}</dd></div>
-                    {typeof row.weekPosts === 'number' && <div><dt>이번 주 새 글</dt><dd>{row.weekPosts}</dd></div>}
-                    <div><dt>쌓인 블로그 글</dt><dd>{count(row.documentCount)}</dd></div>
+                    {typeof row.weekPosts === 'number' && <div><dt>이번 주 새 글</dt><dd>{weekText(row)}</dd></div>}
+                    <div><dt>쌓인 블로그 글</dt><dd>{postsText(row)}{row.docsAt && <small> ({countedOn(row)})</small>}</dd></div>
                     <div><dt>검색 추이</dt><dd><KeywordGraph keyword={keyword} /></dd></div>
                 </dl>
                 {sellsGoods(row, judged) && <p className="nw-tags"><span>상품을 함께 소개하기 좋은 말</span></p>}

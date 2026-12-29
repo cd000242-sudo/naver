@@ -67,7 +67,7 @@ jobs:
         run: node --test spa/tests/purchase-guide.test.mjs spa/tests/lookup-email-verify.test.mjs spa/tests/leword-web-session.test.mjs spa/tests/app-key-sync.test.mjs spa/tests/product-pages.test.mjs scripts/tests/free-sample-repair.test.mjs spa/tests/post-plan-site.test.mjs
 
       - name: Check homefeed debates
-        run: node --test spa/tests/debate-news.test.mjs spa/tests/early-debates-ui.test.mjs spa/tests/daily-early-debates.test.mjs
+        run: node --test spa/tests/post-counts.test.mjs scripts/tests/search-limits-worker-patch.test.mjs spa/tests/debate-news.test.mjs spa/tests/early-debates-ui.test.mjs spa/tests/daily-early-debates.test.mjs
 
       - name: Collect current public news for homefeed debates
         env:

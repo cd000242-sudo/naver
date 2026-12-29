@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { filterSeasonalTopics, isPlanningPriority, koreaMonth, loadSeasonalBoard, nextMonth, paginateTopics, timingNotice, type SeasonalBoard, type SeasonalTopic } from './seasonalModel.mjs';
 // 검색어 덧붙이기(2026-10-20 사장님 "시즌키워드도 마찬가지") — 그래프 · 검색량 · 문서수 · 지식인 · 해결할 문제 · 행동 제목 · 벤치마킹, 섞기
 import { enrichKey, loadKeywordEnrich, seasonalOrderTier, type KeywordEnrich } from '../../../lib/keywordEnrich.mjs';
+import { countedOn } from '../../../lib/homeKeywordBriefing';
 import { shuffleWithinTiers } from '../../../lib/hourlyShuffle.mjs';
 import { useShuffleSeed } from '../../../lib/useShuffleSeed';
 import KeywordAids from '../shared/KeywordAids';
@@ -35,6 +36,7 @@ function TopicCard({ topic, currentMonth, onAnalyze, enrich }: { topic: Seasonal
     <p style={{ margin: 0, color: colors.muted, fontSize: 13, lineHeight: 1.65 }}><strong style={{ color: colors.gold, fontWeight: 600 }}>{topic.type}</strong> · {timingNotice(topic.type)}</p>
     <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, fontSize: 13, color: colors.muted, fontVariantNumeric: 'tabular-nums' }}>
       {([['월 검색량', enrich?.measure?.searchVolume], ['블로그 문서량', enrich?.measure?.documentCount]] as const).map(([label, value]) => <span key={label} style={{ padding: '4px 8px', borderRadius: 6, background: colors.raised }}>{label} <strong style={{ fontWeight: value == null ? 400 : 600, color: value == null ? colors.faint : colors.ink }}>{value == null ? '미측정' : value.toLocaleString('ko-KR')}</strong></span>)}
+      {enrich?.measure?.docsAt && <span style={{ padding: '4px 0' }}>문서량은 {countedOn(enrich.measure)}</span>}
     </div>
     <KeywordAids query={topic.keyword} enrich={enrich} />
     <details style={{ background: colors.raised, border: `1px solid ${colors.line}`, borderRadius: 10, padding: '0 12px' }}>
