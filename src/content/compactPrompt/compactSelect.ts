@@ -21,6 +21,7 @@ import { buildCompactPrompt, compactMaterial } from './buildCompactPrompt.js';
 import type { CompactMode } from './compactOutput.js';
 import { buildBusinessInfoBlock, type BusinessInfoPromptInput } from '../businessInfoPromptBlock.js';
 import { businessFacts } from './compactBusinessFacts.js';
+import { voiceOnlyProfile } from './compactRecentPosts.js';
 import type { SearchStudy } from '../searchStudy/studyTypes.js';
 import { isSentenceEnding } from '../sentenceEnding.js';
 
@@ -135,7 +136,7 @@ export function buildCompactPromptFromSource(source: CompactSource, mode: Compac
     toneStyle: source.toneStyle,
     sentenceEnding: isSentenceEnding(source.sentenceEnding) ? source.sentenceEnding : undefined,
     product: productOf(source, mode, extra.price),
-    policyPrompt: source.contentPolicyPrompt,
+    policyPrompt: mode === 'affiliate' ? voiceOnlyProfile(source.contentPolicyPrompt) : source.contentPolicyPrompt,
     searchBrief: homefeedSearchBrief(mode, source.homefeedSeo),
     publicInfo: shouldRequireFactTable({ ...source } as never),
     extraInstruction: extra.retryInstruction,

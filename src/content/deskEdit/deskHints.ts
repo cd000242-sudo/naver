@@ -4,6 +4,7 @@
  * hands the desk the exact lines. Pure functions, no I/O. A hint is a suggestion: the desk still decides, deskPatch.ts still checks.
  */
 import type { DeskMode } from './deskPrompt.js';
+import { findShopTells, withoutStory } from './deskShopTells.js';
 import { findMachineTells } from './deskTells.js';
 
 /** Ending → how many of it a whole article can carry before it is heard as a tic. */
@@ -14,9 +15,9 @@ const ENDING_LIMITS: ReadonlyArray<readonly [name: string, ending: RegExp, limit
   ['~네요', /네요$/, 4],
   ['~셈이죠', /셈(?:이죠|이네요|이에요|입니다|이고요|이라)$/, 2],
 ];
-/** "They say …": what someone else told, read out. A shopping article sells with it once or twice, not more. */
+/** "They say …": what someone else told, read out. A shopping article carries a few besides the one buyer's story, not more. */
 export const RELAY_LINE = /(?:대요|래요|답니다|다네요|다고\s*(?:해요|하네요|합니다|하더라고요)|(?:다|라)는\s*(?:분|말|평|후기)[^\n]*|분(?:이|도)\s*(?:있|계)[^\n]*)$/;
-const RELAY_LIMIT: Readonly<Record<DeskMode, number>> = { affiliate: 2, homefeed: 4, seo: 2, mate: 2, business: 1, custom: 3 };
+const RELAY_LIMIT: Readonly<Record<DeskMode, number>> = { affiliate: 3, homefeed: 4, seo: 2, mate: 2, business: 1, custom: 3 };
 /**
  * Lines one article can carry and a blog cannot: written side by side, six of eight homefeed posts announced their opinion with the
  * same line, five named "a blog" as the source, and all five shopping posts closed on "just right for you" (blind judges, 2026-12-26).
@@ -28,7 +29,7 @@ const TICS: ReadonlyArray<readonly [pattern: RegExp, advice: string, mode?: Desk
 ];
 /** One buyer's complaint stays in the article, but "someone said" three to five times a post turns it into a reading of reviews. */
 const ONE_PERSON: Readonly<Record<DeskMode, string>> = {
-  affiliate: '한 사람만 말한 것은 빼지 말고 물건을 주어로 낮춰 말한다("약해 보일 수 있어요")',
+  affiliate: '한 사람만 말한 흠은 "~대요"로 짧게 둔다',
   homefeed: '한 사람만 말했거나 걸리는 점을 알리는 줄은 둔다',
   ...Object.fromEntries((['seo', 'mate', 'business', 'custom'] as const).map((mode) => [mode, '한 사람만 말한 값이면 어림한 값이라고 밝힌다'])) as Record<'seo' | 'mate' | 'business' | 'custom', string>,
 };
@@ -61,7 +62,8 @@ export function findDeskHints(article: string, mode: DeskMode): string[] {
     const hits = lines.filter((line) => ending.test(bare(line)));
     return hits.length > limit ? [`"${name}"로 끝나는 줄이 ${hits.length}개다. ${limit}개쯤 남기고 다른 말끝으로 바꾼다: ${listed(hits)}`] : [];
   });
-  const relays = lines.filter((line) => RELAY_LINE.test(bare(line)));
+  const heard = mode === 'affiliate' ? withoutStory(article).split('\n').map((line) => line.trim()).filter((line) => line && !line.startsWith('#')) : lines;
+  const relays = heard.filter((line) => RELAY_LINE.test(bare(line)));
   const relay = relays.length > RELAY_LIMIT[mode]
     ? [`남의 말을 옮기는 줄이 ${relays.length}개다. 확인된 일이거나 여럿이 말한 것은 바로 말하는 줄로 바꾼다. ${ONE_PERSON[mode]}: ${listed(relays)}`] : [];
   const tics = TICS.flatMap(([pattern, advice, only]) => {
@@ -70,5 +72,6 @@ export function findDeskHints(article: string, mode: DeskMode): string[] {
   });
   const name = repeatedName(lines);
   const repeated = name ? [`"${name[0]}"이 ${name[1]}번 나온다. 처음과 꼭 필요한 곳만 남기고 "이 색", "그 말"처럼 바꿔 부른다`] : [];
-  return [...findMachineTells(article, mode).hints, ...relay, ...tics, ...endings, ...repeated].slice(0, MAX_HINTS);
+  const shop = mode === 'affiliate' ? findShopTells(article) : [];
+  return [...shop, ...findMachineTells(article, mode).hints, ...relay, ...tics, ...endings, ...repeated].slice(0, MAX_HINTS);
 }

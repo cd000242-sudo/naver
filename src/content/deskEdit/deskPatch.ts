@@ -9,6 +9,7 @@ import { clashProblem, leavesOpenClause } from './deskClash.js';
 import { countRelayEnds } from './deskHabits.js';
 import { countedKeys, numberProblem, numbersOf } from './deskNumbers.js';
 import { MAX_DESK_EDITS, MAX_RELAYS, type DeskMode } from './deskPrompt.js';
+import { plainerThan, shopEditProblem } from './deskShopTells.js';
 import { findMachineTells } from './deskTells.js';
 
 export type DeskReason = '사실' | '앞뒤' | '알맹이' | '군더더기' | '말맛' | '처음끝' | '소제목' | '제목';
@@ -127,8 +128,10 @@ export function rejectReason(edit: DeskEdit, ctx: DeskGuardContext): string {
   const loud = (replace.match(LOUD_WORDS) ?? []).filter((w) => !find.includes(w));
   if (loud.some((w) => ctx.mode === 'affiliate' || !ctx.material.includes(squash(w)))) return `근거 없는 센 말 ${loud[0]}`;
   if (ctx.mode === 'affiliate' && !ctx.ownExperience && findOwnUseClaims(replace).length > findOwnUseClaims(find).length) return '산 사람처럼 읽힘';
+  const shop = ctx.mode === 'affiliate' ? shopEditProblem(find, replace) : '';
+  if (shop) return shop;
   const relayed = countOf(replace, RELAY) - countOf(find, RELAY);
-  if (ctx.mode === 'affiliate' && relayed > 0 && (!isFact(edit) || ctx.relays + relayed > MAX_RELAYS)) return '남의 말을 옮기는 줄이 늘어남';
+  if (ctx.mode === 'affiliate' && relayed > 0 && ((!isFact(edit) && !plainerThan(find, replace)) || ctx.relays + relayed > MAX_RELAYS)) return '남의 말을 옮기는 줄이 늘어남';
   // GPT as the desk turned "the moment a prize was put on it ㅋㅋ he said double" into "he answered double" (2026-12-26).
   //   Bringing in somebody's real words is still welcome.
   if (!isFact(edit) && countRelayEnds(replace) > countRelayEnds(find) && quotesOf(replace).length <= quotesOf(find).length) return '내 말을 옮기는 말로 바꿈';

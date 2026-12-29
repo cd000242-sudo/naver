@@ -56,12 +56,13 @@ describe('이번 글의 짜임', () => {
     expect(COMPACT_FACT_RULES).not.toContain('글 전체에 한 번이면 된다');
   });
 
-  it('한 사람 말은 빼지 않고 낮춰 말하게 하고, "~다는 분이 있었어요"를 예시로 주지 않는다 (쇼핑 5편에 15번 나왔다, 1226)', () => {
+  // [2026-12-29] "낮춰 말한다" had become "~할 수 있어요" in every paragraph; one buyer's word is now said as "~대요" (deskShopTells.test.ts).
+  it('한 사람 말은 빼지 않고 짧게 말하게 하고, "~다는 분이 있었어요"를 예시로 주지 않는다 (쇼핑 5편에 15번 나왔다, 1226)', () => {
     const desk = buildDeskPrompt({ mode: 'affiliate', article: '좋다는 분이 있었어요\n편하다는 분도 있었어요\n가볍다는 말도 있었어요', material: '자료', today: '2026년 12월 26일' });
-    expect(COMPACT_SHOPPING_RULES).toContain('빼지 말고 물건을 주어로 낮춰 말한다');
+    expect(COMPACT_SHOPPING_RULES).toContain('빼지 말고 "~대요"로 짧게 말한다');
     expect(COMPACT_SHOPPING_RULES).not.toContain('"그런 분도 있었어요"로 남긴다');
     expect(desk).not.toContain('"~다는 분이 있었어요"로 적어도 된다');
-    expect(desk.match(/물건을 주어로 낮춰 말한다/gu)).toHaveLength(2);
+    expect(desk).toContain('한 사람 것이면 "~대요"로 짧게 말한다');
     expect(desk).toContain('제목과 첫 덩어리는 글자 그대로 읽어 본다');
     expect(desk).toContain('확인하라고 시키지 않는다');
     expect(COMPACT_FACT_RULES).toContain('하나만 골라 쓴다');

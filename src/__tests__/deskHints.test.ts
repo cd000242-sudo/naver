@@ -34,10 +34,10 @@ describe('센 불만은 한 사람의 말로 넣을 수 있다', () => {
 
 describe('앱이 세어 주는 것', () => {
   it('되풀이된 말끝과 옮기는 줄을 줄째로 짚는다', () => {
-    const lines = ['좋거든요', '가볍거든요 ㅎㅎ', '편하거든요', '따뜻하거든요', '부드럽대요', '안 조인다는 분이 있었어요', '세탁도 된다고 해요'];
+    const lines = ['좋거든요', '가볍거든요 ㅎㅎ', '편하거든요', '따뜻하거든요', '부드럽대요', '안 조인다는 분이 있었어요', '세탁도 된다고 해요', '가볍대요'];
     const hints = findDeskHints(`# 제목\n\n## 소제목이거든요\n${lines.join('\n')}`, 'affiliate').join('\n');
     expect(hints).toContain('"~거든요"로 끝나는 줄이 4개다');
-    expect(hints).toContain('남의 말을 옮기는 줄이 3개다');
+    expect(hints).toContain('남의 말을 옮기는 줄이 4개다');
     expect(hints).not.toContain('소제목이거든요');
   });
   it('같은 이름을 줄마다 부르면 짚고, 고른 글에는 아무 말도 하지 않는다', () => {

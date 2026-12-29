@@ -30,6 +30,24 @@ function readPosts(block: string): RecentPost[] {
 const clean = (value: unknown): string => (typeof value === 'string' ? value.replace(/\s+/g, ' ').trim() : '');
 const headingLine = (value: unknown): string => (Array.isArray(value) ? value : []).map((heading) => clean(heading).slice(0, HEADING_CHARS)).filter(Boolean).slice(0, 6).join(' · ');
 
+const PROFILE = /(BLOG_PROFILE_DATA\n)(\{[^\n]*\})(?=\nEND_BLOG_PROFILE_DATA)/u;
+/** What a blog profile says about HOW its writer sounds. Its reader and questions belong to the blog's own subject: a TV-talk blog told a
+ *  boots post to answer "why did that scene go viral" (2026-12-29). In a shopping post the product decides who reads. */
+const READER_LINE = /^이 글은 아래 블로그의 독자에게 쓴다\.[^\n]*$/mu;
+const ANGLE_LINE = /^- 독자 · 상황 · 질문에 맞는 각도와 예시를 고른다\. /mu;
+const VOICE_KEYS = ['profileVersion', 'status', 'exclusions', 'voiceExamples', 'voicePreferences'] as const;
+
+export function voiceOnlyProfile(policyPrompt: unknown): string {
+  const text = typeof policyPrompt === 'string' ? policyPrompt : '';
+  const lines = text.replace(READER_LINE, '이 블로그의 말투와 다루지 않는 주제다. 이 글을 읽는 사람은 이 물건을 살까 말까 하는 사람이다.').replace(ANGLE_LINE, '- ');
+  return lines.replace(PROFILE, (whole, open: string, json: string) => {
+    try {
+      const data = JSON.parse(json) as Record<string, unknown>;
+      return `${open}${JSON.stringify(Object.fromEntries(VOICE_KEYS.flatMap((key) => (key in data ? [[key, data[key]]] : []))))}`;
+    } catch { return whole; }
+  });
+}
+
 /** Never throws: an unknown shape simply yields no recent-post lines and leaves the rest of the block untouched. */
 export function compactPolicyContext(policyPrompt: unknown): { readonly recent: string; readonly rest: string } {
   const text = typeof policyPrompt === 'string' ? policyPrompt : '';
