@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T08:17:20.011Z",
+ "builtAt": "2026-12-29T08:27:23.216Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "국회 본회의 통과",
@@ -16,63 +16,94 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 50,
-   "recent20": 10,
-   "press": 42,
-   "firstArticleAt": "2026-12-29T07:06:00.000Z",
+   "articles90": 52,
+   "recent20": 14,
+   "press": 45,
+   "firstArticleAt": "2026-12-29T07:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국회, 국군부대 파견 연장·청년고용 일몰법 등 7건 의결",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-29T08:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984710?sid=100"
+     "title": "통과되는 청해부대 파견연장 수정 동의안",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-29T08:26:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795789"
     },
     {
-     "title": "한병도, 野 필버 맞서 국회 숙식농성 돌입…\"민생 인질극 멈추라\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T08:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461587?sid=100"
+     "title": "한병도 “野 필버 악용해 국민 피해 양산... 국회서 밤 지새울 것”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T08:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432422?sid=100"
     },
     {
-     "title": "국회, 본회의서 軍 파견 연장 동의안·일부 일몰법안 처리…나머지 법안...",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-29T08:10:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261229500837"
+     "title": "‘청해부대 파병연장 동의안’ 국회 통과…여야 ‘네 탓 공방’에 일몰...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-29T08:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003491986?sid=100"
     }
    ]
   },
   {
    "keyword": "조희대 탄핵 심판 준비",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 82,
-   "recent20": 39,
-   "press": 38,
-   "firstArticleAt": "2026-12-29T07:44:00.000Z",
+   "articles90": 85,
+   "recent20": 49,
+   "press": 44,
+   "firstArticleAt": "2026-12-29T07:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 국회에 \"曺탄핵 6개 이유 보완\"...曺측엔 ''李사건 신속 이유 밝혀...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-29T08:16:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329443/?sc=Naver"
+     "title": "[속보] 조희대 탄핵심판 첫 준비기일 종료…1월12일 2차 기일",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-29T08:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002839081?sid=102"
     },
     {
-     "title": "조희대 탄핵 심판 첫 준비기일…헌재, 6개 사유 보완 요구",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-29T08:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984709?sid=102"
+     "title": "조희대 대법원장 탄핵심판 양측 첫 대면…심판정 분위기 어땠나?",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T08:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224987?sid=102"
     },
     {
-     "title": "헌법재판소, 대법원장 탄핵심판 첫 변론준비기일 [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-29T08:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000566283?sid=102"
+     "title": "曺 탄핵심판 2차 준비기일 내년 1월 12일…헌재, 재판행위 탄핵 기준 검...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T08:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626174?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "포천~철원 고속도로 예타 통과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 39,
+   "recent20": 4,
+   "press": 35,
+   "firstArticleAt": "2026-12-29T07:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "포천~철원 고속도로 예타 통과… 2037년 개통 목표",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-29T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000143063?sid=102"
+    },
+    {
+     "title": "남북4축 마지막 구간 잇는다···포천~철원 고속도로 예타 통과",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-29T08:21:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509786"
+    },
+    {
+     "title": "'포천-철원고속도로' 정부 예타 통과…접경지 광역교통망 확충 '쾌거'",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T08:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432411?sid=100"
     }
    ]
   },
@@ -81,62 +112,127 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 2,
-   "press": 31,
-   "firstArticleAt": "2026-12-29T06:50:00.000Z",
+   "articles90": 31,
+   "recent20": 5,
+   "press": 29,
+   "firstArticleAt": "2026-12-29T06:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "배당락 악재 뚫은 코스피 5200선 회복…코스닥 3.27% 급등",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-29T08:16:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261229500733"
+     "title": "<오늘의 주식 시황> 코스피 5200선 회복⋯코스닥 3%대 급등",
+     "press": "ilyosisa.co.kr",
+     "publishedAt": "2026-12-29T08:24:00.000Z",
+     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259870"
     },
     {
-     "title": "코스피, 전날 하락 반등하며 5200선 회복…미 쿠바 공습 등 타격 없어",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-29T08:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984708?sid=101"
+     "title": "코스피, 대외 불확실성 뚫고 5200선 회복…코스닥 3%대 급등",
+     "press": "goodkyung.com",
+     "publishedAt": "2026-12-29T08:24:00.000Z",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294949"
     },
     {
-     "title": "코스피, 쿠바 공습·배당락일 뚫고 5200선 '회복'",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-29T07:54:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100492"
+     "title": "코스피, 개인 매수세에 1.93% 반등…하루 만에 5200선 회복",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-29T08:20:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104093"
     }
    ]
   },
   {
-   "keyword": "공공기관 이전 철회 촉구",
+   "keyword": "김병주",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T06:56:00.000Z",
+   "articles90": 29,
+   "recent20": 7,
+   "press": 28,
+   "firstArticleAt": "2026-12-29T06:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공영홈쇼핑·한유원 이어 상생협력재단도…\"진주 이전 철회\" 촉구",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-29T08:12:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612290139"
+     "title": "'홈플러스 사태' MBK 부회장 등 7명 기소…김병주 회장은 빠져",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-29T08:24:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143652"
     },
     {
-     "title": "“갱남이 우습나”…공공기관 이전 발표에 뿔난 도민 1만명 모였다",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-29T08:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575973?sid=102"
+     "title": "사건심의위원 13명 중 12명 '기소' 의견에도…공소청, MBK 김병주 불기소",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-29T08:24:00.000Z",
+     "link": "https://www.ajunews.com/view/20261229171108769"
     },
     {
-     "title": "헤드)경남도민 1만2천명, \"원칙 없는 2차 공공기관 이전 거부한다\"",
+     "title": "[마켓인]김병주 불기소에 한숨 돌린 MBK…남은 불씨는",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T08:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432414?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "민생·일몰법안 처리 촉구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T07:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한병도, 국힘에 일몰법 처리 촉구…\"다리 분지르더니 목발도 걷어차\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T08:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371051?sid=100"
+    },
+    {
+     "title": "청년고용·지방세 등 일몰법 3건만 통과…5개 민생법안은 필리버스터",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T08:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461589?sid=100"
+    },
+    {
+     "title": "올해 마지막 본회의서 민생 일몰법안 8건 '필리버스터' 충돌",
      "press": "gukjenews.com",
-     "publishedAt": "2026-12-29T08:08:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795702"
+     "publishedAt": "2026-12-29T08:18:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795533"
+    }
+   ]
+  },
+  {
+   "keyword": "공공기관 2차 이전 반대 집회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-29T07:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산 이전 추진부터 서울 잔류까지…산업은행 4년여의 우여곡절",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T08:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526474?sid=101"
+    },
+    {
+     "title": "20년 전에도 극심한 갈등 겪은 공공기관 지방이전, 그땐 '정주 여건' 지...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-29T08:20:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455543"
+    },
+    {
+     "title": "\"갈라치기 반대\" 화합 목청 높이는 대학생들…일각선 애써 평가절하",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T08:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171895?sid=102"
     }
    ]
   },
@@ -145,13 +241,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T06:54:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T07:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 \"새해 핵심 국정과제는 균형발전\"…울산 후속 유치전 촉각",
+     "press": "iusm.co.kr",
+     "publishedAt": "2026-12-29T08:16:00.000Z",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072109"
+    },
     {
      "title": "이재명 대통령, 공공기관 지방 이전에 속도…정치권에 초당적 협력 촉구",
      "press": "kyongbuk.co.kr",
@@ -163,12 +265,6 @@
      "press": "goodmorningcc.com",
      "publishedAt": "2026-12-29T07:56:00.000Z",
      "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458528"
-    },
-    {
-     "title": "우주항공산업 금융 지원 확대…이 대통령 \"국토균형발전에 정부 역량 집...",
-     "press": "idomin.com",
-     "publishedAt": "2026-12-29T07:16:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2023361"
     }
    ]
   },
@@ -178,13 +274,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-29T07:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "살 빼는 위고비, 노화까지 늦출까…사람 혈액서도 단서 찾았다",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T08:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413244?sid=102"
+    },
     {
      "title": "노화로 깊어지는 이중턱 고민, 거상수술의 의학적 접근",
      "press": "livesnews.com",
@@ -196,12 +298,38 @@
      "press": "queen.co.kr",
      "publishedAt": "2026-12-29T07:16:00.000Z",
      "link": "http://www.queen.co.kr/news/articleView.html?idxno=468711"
+    }
+   ]
+  },
+  {
+   "keyword": "계명대 학생총회 소집",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 5,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T07:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 대법원장 탄핵소추 여파…전국 대학가 학생총회·거리 행진 확산",
+     "press": "paxetv.com",
+     "publishedAt": "2026-12-29T08:12:00.000Z",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=290554"
     },
     {
-     "title": "마운자로, 노화까지 막아준다?…뜻밖의 연구 결과 보니",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-29T07:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005862155?sid=104"
+     "title": "계명대 '대법원장 탄핵소추안 가결 규탄' 학생총회",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T08:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413204?sid=102"
+    },
+    {
+     "title": "계명대 학생총회 개회 정족수는 2,032명",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T08:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413205?sid=102"
     }
    ]
   },
@@ -272,7 +400,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 477,
+  "flagged": 478,
   "matched": 196,
   "avgLeadMin": 1126,
   "recent": [
