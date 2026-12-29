@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T21:38:10.422Z",
+ "builtAt": "2026-12-29T21:48:14.459Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "구글 제미나이 코드 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 8,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T20:14:00.000Z",
+   "articles90": 17,
+   "recent20": 7,
+   "press": 15,
+   "firstArticleAt": "2026-12-29T20:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴욕증시] 국채 금리 급등·제미나이 코드 해킹…3대 지수 이틀째 하락",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-29T21:36:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612300632219417e250e8e188_1"
+     "title": "구글 ‘제미나이 4’ 코드 해킹으로 유출…FBI 수사 착수",
+     "press": "segye.com",
+     "publishedAt": "2026-12-29T21:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186824?sid=105"
     },
     {
-     "title": "구글도 뚫렸다 ... 성탄절 해킹에 제미나이 코드 유출",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-29T21:36:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050017.html"
+     "title": "구글 해킹·국채금리 부담에 뉴욕증시 이틀째 하락-[글로벌 마감 시황]",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-29T21:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277933?sid=101"
     },
     {
-     "title": "구글도 뚫렸다…해킹에 '제미나이 4' 2종 코드 털려",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-29T21:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003502093?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "군 적금 신용점수 가점 추진",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "군 적금 꼬박꼬박 부으면 신용점수 오른다",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432520?sid=101"
-    },
-    {
-     "title": "군 적금 꾸준히 부으면 신용점수도 오른다…별도 신청 없이 가점 추진",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743110?sid=101"
-    },
-    {
-     "title": "\"장병내일준비적금 꾸준히 납입하면 신용점수 오른다\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-29T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003172025?sid=101"
+     "title": "뉴욕증시, 국채금리 급등·구글 AI 코드 유출에 이틀째 하락…산타 랠리...",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-29T21:46:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104110"
     }
    ]
   },
@@ -80,13 +48,19 @@
     "google",
     "daum"
    ],
-   "articles90": 15,
+   "articles90": 16,
    "recent20": 4,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-12-29T20:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김연경, 신인상 1년 만에 MBC 연예대상 수상",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-29T21:46:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666618"
+    },
     {
      "title": "김연경 MBC 연예대상 대상 수상-체육인 대세 증명",
      "press": "mediafine.co.kr",
@@ -98,85 +72,47 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-29T21:31:00.000Z",
      "link": "https://m.entertain.naver.com/article/018/0006432531"
-    },
-    {
-     "title": "하하 \"♥별 아니었으면 객사\"·허경환 오열…트로피 앞 사랑 고백 [MBC 연...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T21:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094401"
     }
    ]
   },
   {
-   "keyword": "수요일 영하 강추위 제주 눈 비",
+   "keyword": "쿠바, 美 공격 반대",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-29T20:24:00.000Z",
+   "firstArticleAt": "2026-12-29T21:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "아침 영하 11도…밤부터 제주 눈·비",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-29T20:56:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612300005"
+     "title": "[美 쿠바 공습]\"근거 뭐냐\" 안보리 15개국 중 13개국 규탄·우려(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T21:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413753?sid=104"
     },
     {
-     "title": "아침 영하 11도 강추위…10도 안팎 큰 일교차[오늘의 날씨]",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-29T20:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697783?sid=102"
+     "title": "안보리서 美 꾸짖은 좌파 교수… 왈츠 “쿠바였으면 당신은 이미 감옥”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-29T21:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018288?sid=104"
     },
     {
-     "title": "[사찰 날씨] 12월 30일(음 11.22) 본사 25곳 모두 영하 출발, 월정사 -13도...",
-     "press": "bulkyo21.com",
-     "publishedAt": "2026-12-29T20:24:00.000Z",
-     "link": "http://www.bulkyo21.com/news/articleView.html?idxno=66067"
-    }
-   ]
-  },
-  {
-   "keyword": "정미년",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T20:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "55년생 식품업계 양띠 총수 신동빈·담철곤·김호연·윤홍근 정미년 키...",
-     "press": "consumernews.co.kr",
-     "publishedAt": "2026-12-29T21:10:00.000Z",
-     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771541"
-    },
-    {
-     "title": "정미년 첫 정기세일 포문…신세계百, 체험·특가 승부",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-29T21:02:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/50047"
-    },
-    {
-     "title": "부여군, 성흥산서 2027년 새해 첫 일출…희망찬 정미년 맞이",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-29T20:22:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036541"
+     "title": "쿠바 공습 후폭풍…유엔서 美·쿠바 정면 충돌",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T21:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941041?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 545,
-  "matched": 233,
-  "avgLeadMin": 551,
+  "flagged": 544,
+  "matched": 232,
+  "avgLeadMin": 515,
   "recent": [
    {
     "keyword": "쿠바 美 공습 반대",
