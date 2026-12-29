@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T05:05:55.906Z",
+ "builtAt": "2026-12-29T05:15:59.710Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 11,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T03:40:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-29T04:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선관위 특검, 수사기간 내년 2월 3일까지 2차 연장",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-29T05:06:00.000Z",
+     "link": "https://www.ajunews.com/view/20261229133333611"
+    },
+    {
+     "title": "선관위 특검 수사기간 2차 연장…내년 2월3일까지",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-29T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000566110?sid=102"
+    },
     {
      "title": "선관위 특검, 수사기간 30일 추가 연장… 내년 2월 3일까지",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-29T04:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000974219?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "쿠바 대통령 반응",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-29T04:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[美 쿠바 공습] 이란 이어 쿠바까지…트럼프발 군사행동에 부담 커진 韓...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-29T05:14:00.000Z",
+     "link": "https://www.ajunews.com/view/20261229100631890"
     },
     {
-     "title": "선관위 특검, 수사기간 연장 승인...2월 3일까지 수사",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T04:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625976?sid=102"
+     "title": "'美 쿠바 공습' 트럼프, 국제사회 반발 '역풍'",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-29T05:10:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036329"
     },
     {
-     "title": "선관위특검 수사기간 2차 연장…내년 2월 3일까지",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-29T04:38:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548648"
+     "title": "[뉴스특보] 왜 지금 쿠바 때렸나…트럼프 공습 속내는?",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940824?sid=104"
     }
    ]
   },
@@ -48,12 +80,18 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 0,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-29T03:44:00.000Z",
+   "firstArticleAt": "2026-12-29T03:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "충남 예산군 예당산단 내 화학공장 폭발… 1명 사망·2명 중태",
+     "press": "joongdo.co.kr",
+     "publishedAt": "2026-12-29T05:08:00.000Z",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009855"
+    },
     {
      "title": "예산 화학공장서 폭발·화재…1명 사망, 2명 전신 화상 중태(종합2보)",
      "press": "news1.kr",
@@ -65,44 +103,39 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-29T04:30:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312752"
-    },
-    {
-     "title": "충남 예산 화학물질 제조공장서 폭발·화재… 1명 사망·2명 부상",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-29T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196898?sid=102"
     }
    ]
   },
   {
-   "keyword": "쿠바 대통령 반응",
+   "keyword": "성착취 청소년 보호 강화",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 5,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T04:00:00.000Z",
+   "articles90": 5,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T04:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, \"쿠바의 드론 위협\" 핑계 댔지만…전문가들 \"국민을 바보로 아...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T05:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005625985?sid=104"
+     "title": "‘성북구 10대 살인’ 되풀이 않도록…성착취 피해 청소년 보호망 손본...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-29T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003491905?sid=102"
     },
     {
-     "title": "쿠바 공습…LA 규탄, 마이애미는 환호",
-     "press": "koreadaily.com",
-     "publishedAt": "2026-12-29T04:52:00.000Z",
-     "link": "https://www.koreadaily.com/article/20261228205150599"
+     "title": "성착취 피해 청소년·가해자 분리기간 확대 추진…쉼터 입소기간 상한은...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-29T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862050?sid=102"
     },
     {
-     "title": "美 쿠바 공격, 글로벌 경제에 미칠 여파 \"크지 않을 것\"",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-29T04:48:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149019"
+     "title": "성북구 10대 피살에 보호 체계 손본다…성 착취 피해 즉시 개입·쉼터 입...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T05:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742922?sid=102"
     }
    ]
   },
@@ -115,15 +148,15 @@
    "articles90": 4,
    "recent20": 4,
    "press": 4,
-   "firstArticleAt": "2026-12-29T05:00:00.000Z",
+   "firstArticleAt": "2026-12-29T05:02:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "시바이누 0.00419원…소수점 가격대서 0.96% 상승",
-     "press": "job-post.co.kr",
-     "publishedAt": "2026-12-29T05:04:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=248347"
+     "title": "[안희민의 에너지산책] 배출권 시장안정 예비분 정비…가격 현실화 '시...",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-29T05:10:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439699"
     },
     {
      "title": "안랩, 장중 변동폭 17.80%p…고점·저점 주가 격차 7만3000원",
@@ -132,10 +165,10 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=793387"
     },
     {
-     "title": "유가 진정세…아시아 LNG 가격은 두 배 육박",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-29T05:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003501863?sid=100"
+     "title": "시바이누 0.00419원…소수점 가격대서 0.96% 상승",
+     "press": "job-post.co.kr",
+     "publishedAt": "2026-12-29T05:04:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=248347"
     }
    ]
   },
@@ -145,13 +178,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-29T03:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "범여권, ‘조희대 탄핵’ 헌법 전문가 간담회…“사법부도 견제 받아야...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322123?sid=100"
+    },
     {
      "title": "[포토] 헌법 전문가 좌담회 참석한 김민석 대표",
      "press": "newscj.com",
@@ -163,44 +202,6 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-29T04:34:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795483"
-    },
-    {
-     "title": "[헤럴드pic] 물 마시는 김민석 대표",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742881?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "박왕열 탈옥 인터뷰",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T03:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'약한 사람들' 박미소 PD \"탈옥 중인 박왕열 조카 인터뷰 후 현지 당국에...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-29T04:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000329029"
-    },
-    {
-     "title": "\"목숨 걸었다\" '하이 코리아', 마약왕 박왕열→버닝썬..韓마약 실태 폭...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-29T03:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659273"
-    },
-    {
-     "title": "\"목숨 걸고 만들었다\"…'약한 사람들' 박왕열·버닝썬 마약범죄 밀착 취...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T03:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009369977"
     }
    ]
   },
@@ -239,7 +240,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 484,
+  "flagged": 483,
   "matched": 196,
   "avgLeadMin": 1456,
   "recent": [
