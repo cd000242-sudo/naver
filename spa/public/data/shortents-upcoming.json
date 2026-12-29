@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T09:07:37.725Z",
+ "builtAt": "2026-12-29T09:17:42.166Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 5,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "조희대 탄핵심판 첫 변론준비기일",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 60,
-   "recent20": 11,
-   "press": 43,
-   "firstArticleAt": "2026-12-29T08:04:00.000Z",
+   "articles90": 63,
+   "recent20": 10,
+   "press": 45,
+   "firstArticleAt": "2026-12-29T08:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[WIKI 분석] 조희대 탄핵심판 첫 심리, '조기 각하'보다 '본안' 무게...'...",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-29T09:04:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197153"
+     "title": "[속보]헌재, 국회 측에 6개 조희대 탄핵소추 사유별 보완 요구",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-29T09:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843375?sid=102"
     },
     {
-     "title": "[속보] 曺탄핵심판 첫 변론준비기일 종료...다음달 12일 추가 기일",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-29T09:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124697?sid=102"
+     "title": "조희대 탄핵심판 첫날, 헌재가 던진 질문",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-29T09:12:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=109153"
     },
     {
-     "title": "[오마이포토] 조희대 대법원장 탄핵심판 개시... 헌재서 마주한 양측",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-29T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002541078?sid=100"
+     "title": "[현장연결] 조희대 탄핵심판 첫 변론준비기일 종료…국회 소추단 \"탄핵...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T09:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940926?sid=102"
     }
    ]
   },
@@ -48,29 +48,93 @@
     "signal.bz"
    ],
    "articles90": 31,
-   "recent20": 1,
+   "recent20": 4,
    "press": 29,
-   "firstArticleAt": "2026-12-29T07:41:00.000Z",
+   "firstArticleAt": "2026-12-29T07:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李, '가짜경력' 한준호에 가짜뉴스 대응 지시?…정점식 \"이게 가짜뉴스...",
-     "press": "dailian.co.kr",
+     "title": "[속보]李대통령 '한준호에 가짜뉴스 대응 주문'에 보수野 \"코미디\"…'돌...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-29T09:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124701?sid=100"
+    },
+    {
+     "title": "'李, 한준호에 가짜뉴스 대응 지시'에 국힘 \"가짜뉴스인 줄 알아\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-29T09:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545147?sid=100"
+    },
+    {
+     "title": "이 대통령, '돌멩이' 지지층에 호소...한준호에 가짜뉴스 대응 지시",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-12-29T09:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171924?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/052/0002453603?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "법무부 교정시설 부지 선정",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 32,
+   "recent20": 3,
+   "press": 29,
+   "firstArticleAt": "2026-12-29T07:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제천·보은에 교정시설 들어선다",
+     "press": "cctoday.co.kr",
+     "publishedAt": "2026-12-29T09:10:00.000Z",
+     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2243020"
     },
     {
-     "title": "이재명, 한준호에 '가짜뉴스 대응' 적극 지시 : 장관 청문회 당시 본인...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-29T08:46:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/263353"
+     "title": "의성군, 4000억원 규모 신규 교정시설 유치 확정…지역발전 전환점 기대",
+     "press": "ksmnews.co.kr",
+     "publishedAt": "2026-12-29T09:10:00.000Z",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=635363"
     },
     {
-     "title": "한준호에 가짜뉴스 대응 맡긴 李…국정 비판엔 “방해·장애물 너무 많...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-29T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697689?sid=100"
+     "title": "법무부 새 교정시설 터 4곳 확정…의성·보은·제천·정선에 2034년까지",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T08:58:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856063"
+    }
+   ]
+  },
+  {
+   "keyword": "민생·일몰법안 처리 촉구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 21,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-29T07:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한병도 \"민생 인질극\" vs 정점식 \"민생 파탄 세력\"…정면 충돌(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T09:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371145?sid=100"
+    },
+    {
+     "title": "국힘 필버에 범여도 비협조…일몰법 5건 연내 처리 불발 가능성(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T09:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526545?sid=100"
+    },
+    {
+     "title": "한병도, 국힘 '일몰법 필버'에 본회의장 앞 농성 돌입…\"정쟁 위한 민생...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-29T09:06:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908503"
     }
    ]
   },
@@ -80,12 +144,18 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 4,
+   "recent20": 3,
    "press": 10,
-   "firstArticleAt": "2026-12-29T07:38:00.000Z",
+   "firstArticleAt": "2026-12-29T07:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 “‘스텔스 증세’ 방치 못해…세종 제2집무실도 속도”",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-29T09:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003066924?sid=100"
+    },
     {
      "title": "李대통령 \"세종 대통령 제2집무실, 속도감 있게 진행해 달라\"",
      "press": "tjb.co.kr",
@@ -97,51 +167,109 @@
      "press": "sisajournal.com",
      "publishedAt": "2026-12-29T09:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/586/0000145312?sid=100"
-    },
-    {
-     "title": "강준현 의원 “행정수도 세종 완성, 2027년 입법·예산으로 결실 맺겠다...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-29T08:56:00.000Z",
-     "link": "http://www.breaknews.com/1265163"
     }
    ]
   },
   {
-   "keyword": "우크라이나 쿠바 공습 우려",
+   "keyword": "쿠바 공습 논란",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-29T07:38:00.000Z",
+   "articles90": 10,
+   "recent20": 5,
+   "press": 8,
+   "firstArticleAt": "2026-12-29T07:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[美 쿠바 공습]\"암살까지 검토한 트럼프, 루비오 설득에 '경고사격'\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T09:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413352?sid=104"
+     "title": "[글로벌 오피니언 리더] 노벨평화상 수상 마차도 “트럼프의 쿠바 공격...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-29T09:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003066922?sid=110"
     },
     {
-     "title": "F-35 영공 밖에서 쿠바 공습…\"중국의 대만 공격 명분 우려\"",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-29T09:04:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56504"
+     "title": "쿠바 폭격 이어 대만도 흔들었다…트럼프 “대만은 中 영토” 발언 일파...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-29T09:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003066925?sid=104"
     },
     {
-     "title": "막가는 트럼프 \"쿠바 공습 1단계일 뿐\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-29T08:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005371097?sid=104"
+     "title": "민변 \"미국의 쿠바 공습, 국제법 위반\"…추가 군사행동 중단 촉구",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-29T09:00:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247396"
+    }
+   ]
+  },
+  {
+   "keyword": "이억원 위원장 시장 방문",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T08:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전통시장서 '서민에게 다가가은 금융 대책' 소개",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T09:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371136?sid=101"
+    },
+    {
+     "title": "금융위원장, '서민에게 다가가은 금융 대책' 현장 방문",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T09:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371135?sid=101"
+    },
+    {
+     "title": "공릉동 도깨비시장 찾은 이억원 금융위원장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T09:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371137?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "계명대 총회 정족수 2032명",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-29T08:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "계명대 학생총회, 조희대 탄핵 놓고 공개 토론의 장 마련",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-29T09:08:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899468"
+    },
+    {
+     "title": "\"민주주의 가치 지켜야\"…계명대 외국인 유학생도 '탄핵 규탄'(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T08:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371086?sid=102"
+    },
+    {
+     "title": "'정족수 2032명' 모여라! 계명대 학생총회",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371027?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 487,
+  "flagged": 490,
   "matched": 197,
   "avgLeadMin": 1120,
   "recent": [
