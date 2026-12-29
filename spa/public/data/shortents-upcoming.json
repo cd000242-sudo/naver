@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T19:27:20.475Z",
+ "builtAt": "2026-12-29T19:37:24.110Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "ai",
    "sources": [
     "google"
    ],
-   "articles90": 27,
-   "recent20": 8,
-   "press": 14,
-   "firstArticleAt": "2026-12-29T18:00:00.000Z",
+   "articles90": 36,
+   "recent20": 16,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T18:32:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "\"빅테크 스스로 감시하던 시대 끝\"…美하원, AI 5개사 청문회",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-29T19:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000551982?sid=101"
+     "title": "KAIST ‘자율주행 AI’ 엔비디아 대회서 혁신상",
+     "press": "donga.com",
+     "publishedAt": "2026-12-29T19:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773379?sid=102"
     },
     {
-     "title": "Brokers Debate AI Trading Safeguards as Crypto Exchanges Compete",
-     "press": "econotimes.com",
-     "publishedAt": "2026-12-29T19:20:00.000Z",
-     "link": "https://econotimes.com/Brokers-Debate-AI-Trading-Safeguards-as-Crypto-Exchanges-Compete-1790561"
+     "title": "“생각 먼저, AI는 그 다음”… 초중고 ‘AI 가이드’ 나와",
+     "press": "donga.com",
+     "publishedAt": "2026-12-29T19:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773377?sid=102"
     },
     {
-     "title": "20년 vs 2년 기자, 취재계획·기사검수 AI에 맡겼더니…",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T19:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461698?sid=102"
+     "title": "AI 교육 속도… 5극3특 맞춰 ‘정주형 인재’ 양성",
+     "press": "donga.com",
+     "publishedAt": "2026-12-29T19:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773358?sid=102"
     }
    ]
   },
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 13,
    "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-29T18:06:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-29T18:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경기 대학가도 '조희대 탄핵소추 규탄' 결의안 잇따라 가결(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T19:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371447?sid=102"
+    },
+    {
+     "title": "탄핵 앞장서면 '공천 가점'·반대하면 '징계'… 김민석의 정면돌파",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-29T19:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974388?sid=100"
+    },
     {
      "title": "한동대 학생들 캠퍼스 밖으로…31일 포항서 탄핵 규탄 행진",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-29T19:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003172020?sid=102"
-    },
-    {
-     "title": "국민의힘 장동혁·정점식, 대법원장 탄핵 및 인사·특검 공세",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-29T19:08:00.000Z",
-     "link": "http://www.breaknews.com/1265305"
-    },
-    {
-     "title": "정족수 1196명, 끝내 1505명 모였다…울산대 학생총회 曺 탄핵 규탄 99.3...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-29T19:08:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=151353"
     }
    ]
   }
