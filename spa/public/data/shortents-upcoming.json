@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T22:48:37.232Z",
+ "builtAt": "2026-12-29T22:58:40.762Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,195 @@
  "measured": 24,
  "candidates": [
   {
+   "keyword": "뉴욕증시 하락",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 52,
+   "recent20": 10,
+   "press": 42,
+   "firstArticleAt": "2026-12-29T21:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[3분증시] 뉴욕증시, 반도체·기술주 약세에 하락",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T22:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941060?sid=101"
+    },
+    {
+     "title": "올해 18% 하락한 국제 금값…국내 금시세는?",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-29T22:54:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666634"
+    },
+    {
+     "title": "마이크론, 中발 변수에 7일째 하락... 기술주도 약세",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-29T22:48:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892419"
+    }
+   ]
+  },
+  {
    "keyword": "미국 쿠바 공습",
    "sources": [
     "daum"
    ],
-   "articles90": 49,
-   "recent20": 20,
-   "press": 31,
-   "firstArticleAt": "2026-12-29T21:51:00.000Z",
+   "articles90": 53,
+   "recent20": 23,
+   "press": 30,
+   "firstArticleAt": "2026-12-29T22:08:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "\"불법 침략\" \"트럼프 옳아\"…안보리서 미·쿠바 정면 충돌",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-29T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000527969?sid=104"
+     "title": "트럼프, '이란 늪' 이어 '쿠바 늪'에 빠지나?",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-29T22:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000552021?sid=104"
     },
     {
-     "title": "[뉴스초점] '쿠바 타격' 작전 막전막후 전말은?",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941059?sid=104"
+     "title": "[포토] 미국 쿠바 공습 비판하는 멕시코 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T22:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371608?sid=104"
     },
     {
-     "title": "[속보] 김정은, 美 쿠바 공습에 \"금지선 넘었다\"…트럼프엔 \"좋은 감정\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T22:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432542?sid=100"
+     "title": "미군 공습 이후 위성으로 본 쿠바 해군 조선소",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T22:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413831?sid=104"
     }
    ]
   },
   {
    "keyword": "구글 제미나이 코드 유출",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 27,
+   "articles90": 24,
    "recent20": 4,
-   "press": 26,
-   "firstArticleAt": "2026-12-29T21:19:00.000Z",
+   "press": 22,
+   "firstArticleAt": "2026-12-29T21:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "구글, 해킹으로 제미나이4 코드 유출...주가 1.6%↓",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-29T22:56:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149048"
+    },
+    {
+     "title": "구글, 성탄절 해킹에 제미나이 털렸다...코드 탈취돼 '발칵'",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-29T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277942?sid=105"
+    },
     {
      "title": "[글로벌 마켓시황] 3대 지수 이틀 연속 하락…'구글 해킹' 투자심리 약화",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-29T22:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001414087?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "엄지성",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-29T21:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "韓 축구 2선 자원 '풍년'이다…김민수·엄지성 이어 배준호까지 골 맛→...",
+     "press": "goal.com",
+     "publishedAt": "2026-12-29T22:55:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/216/0000144675"
     },
     {
-     "title": "구글 제미나이 해킹… 제미나이 4 코드 탈취에 알파벳 SEC 공시",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-29T22:40:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089103"
+     "title": "엄지성 1골 1도움 원맨쇼에도… 스완지, 추가시간 통한의 동점골에 눈물",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-29T22:52:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437286"
     },
     {
-     "title": "구글 제미나이도 뚫렸다⋯최신 AI 모델 프로그램 코드 탈취 당해",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2026-12-29T22:38:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603283"
+     "title": "미쳤다! '韓 축구 공격의 미래' 엄지성, 폭풍 질주 도움부터 환상적인 ...",
+     "press": "besteleven.com",
+     "publishedAt": "2026-12-29T22:34:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/343/0000150182"
+    }
+   ]
+  },
+  {
+   "keyword": "이란 파병연장안 가결 비판",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-29T22:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이란 외교부, 한국 파병연장안 가결에 “근시안적 결정 책임지게 될 것...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-29T22:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002839144?sid=104"
+    },
+    {
+     "title": "이란, 한국 파병연장안 가결에 \"근시안적 결정 책임져야\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626362?sid=104"
+    },
+    {
+     "title": "이란, 파병연장안 가결에 “한국, 근시안적 결정 책임져야”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T22:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322652?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "빡빡이 최시훈 이혼 후 근황",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T21:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“안타까워” 이혼 후유증? 에일리는 라이브 실력 논란·최시훈은 삭발...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-29T22:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659630"
+    },
+    {
+     "title": "최시훈, 에일리 이혼 후 확 달라져",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-29T22:50:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313292"
+    },
+    {
+     "title": "‘에일리와 이혼’ 최시훈, 일주일만 첫 근황 의미심장…확 짧아진 머리...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-29T22:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003548934"
     }
    ]
   },
@@ -80,7 +209,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-29T21:49:00.000Z",
    "exclusive": false,
@@ -107,17 +236,49 @@
    ]
   },
   {
+   "keyword": "북한 최고인민회의 개최",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T21:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "북한, 최고인민회의 제15기 제2차 회의 개최",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526849?sid=100"
+    },
+    {
+     "title": "북한, 최고인민회의 개최…김정은 시정연설",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T22:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526822?sid=100"
+    },
+    {
+     "title": "[전문] 대미·대남 입장 밝힌 김정은 北최고인민회의 시정연설",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T22:11:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000060"
+    }
+   ]
+  },
+  {
    "keyword": "경제",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T22:24:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T22:32:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
      "title": "수도권 경제 비중 53.3% 최고치… 대구는 역성장·경북은 투자 위축·소...",
@@ -138,75 +299,11 @@
      "link": "https://www.fntimes.com/html/view.php?ud=202612300708463679141825007d_18"
     }
    ]
-  },
-  {
-   "keyword": "북한 최고인민회의 개최",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T21:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북한, 최고인민회의 제15기 제2차 회의 개최",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T22:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526849?sid=100"
-    },
-    {
-     "title": "북한, 최고인민회의 개최…김정은 시정연설",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T22:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526829?sid=100"
-    },
-    {
-     "title": "[전문] 대미·대남 입장 밝힌 김정은 北최고인민회의 시정연설",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T22:11:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000060"
-    }
-   ]
-  },
-  {
-   "keyword": "빡빡이 최시훈 이혼 후 근황",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T21:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘에일리와 이혼’ 최시훈, 일주일만 첫 근황 의미심장…확 짧아진 머리...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-29T22:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003548934"
-    },
-    {
-     "title": "‘에일리와 파경’ 최시훈, 이혼 발표 후 첫 근황… 헤어스타일 변신 “...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-29T22:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004137006"
-    },
-    {
-     "title": "에일리와 이혼 후 심경 변화?…최시훈 \"빡빡이\" 근황 눈길",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T21:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005461730"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 556,
+  "flagged": 558,
   "matched": 232,
   "avgLeadMin": 418,
   "recent": [
