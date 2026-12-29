@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T20:27:43.839Z",
+ "builtAt": "2026-12-29T20:37:47.283Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,110 +8,79 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "ai",
    "sources": [
     "google"
    ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-29T19:54:00.000Z",
-   "exclusive": true,
+   "articles90": 24,
+   "recent20": 6,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T20:00:00.000Z",
+   "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "세무냥이로 시작해 수능 시험까지...'AI 쓴 자를 막아라'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-29T20:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453761?sid=102"
+     "title": "[2026 中 AI] 막힌 길 위에 세운 국산 생태계…반도체 자립의 '절반의 성...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-29T20:36:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026122917255067350c8c1c064d_1"
     },
     {
-     "title": "[스마트리빙] 명동은 롯데, 팝업은 현대…AI가 먼저 꺼낸 한국 백화점 어...",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-29T20:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612290907464210098"
+     "title": "“AI가 리만 가설 풀었다고 인간의 패배?…인간 지성의 확장”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T20:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432509?sid=105"
     },
     {
-     "title": "[언주로 칼럼] 오세훈이 그리는 ‘AI 서울’",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-29T20:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291843120710232"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵 반대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T19:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] 탄핵 앞장엔 ‘가점’, 반대엔 ‘징계’… 민심 역행하는 金 대...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-29T20:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003713372?sid=110"
-    },
-    {
-     "title": "조희대 탄핵 이끈 의원 대부분 민주당 '텃밭' 지역구였다",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004225056?sid=100"
-    },
-    {
-     "title": "[사설] 탄핵 앞장선 의원에게 공천 가점 주겠다는 여당 대표",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-29T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048529?sid=110"
+     "title": "AI 옥외광고 기업 드래프타입, 30억 규모 시리즈B 투자 유치",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-29T20:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697782?sid=101"
     }
    ]
   },
   {
    "keyword": "조희대 탄핵 규탄",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 13,
+   "recent20": 7,
+   "press": 10,
    "firstArticleAt": "2026-12-29T19:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "홍익대·인하대 등 전국서 '탄핵 규탄 결의' 가결",
+     "title": "'탄핵 규탄' 뺀 제주대 총학생회장 탄핵안 가결",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T20:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941016?sid=102"
+     "publishedAt": "2026-12-29T20:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941024?sid=102"
     },
     {
-     "title": "겨울방학에도 멈추지 않는 대학가…규탄 확산세 어디까지",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004225052?sid=102"
+     "title": "정족수 채우고도 2시간 더 토론…홍익대 '조희대 탄핵 규탄' 98.8% 찬성 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T20:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626341?sid=102"
     },
     {
-     "title": "[사설] 탄핵 앞장선 의원에게 공천 가점 주겠다는 여당 대표",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-29T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048529?sid=110"
+     "title": "자정 넘어 가까스로 문 연 서울교대 학생총회…'탄핵소추 규탄' 93% 찬성...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T20:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626342?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 539,
-  "matched": 210,
-  "avgLeadMin": 624,
+  "flagged": 538,
+  "matched": 209,
+  "avgLeadMin": 590,
   "recent": [
    {
     "keyword": "에이전틱 AI 개인정보 안내서",
