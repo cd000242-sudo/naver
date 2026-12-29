@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T19:07:12.218Z",
+ "builtAt": "2026-12-29T19:17:16.859Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 20,
-   "recent20": 10,
-   "press": 13,
+   "articles90": 26,
+   "recent20": 15,
+   "press": 14,
    "firstArticleAt": "2026-12-29T17:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "엔비디아 중심 AI 반도체 시장에 변화 조짐…구글·AMD 추격 가속",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-29T19:06:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856155"
-    },
-    {
-     "title": "공부도 놀이도 AI로...중고생 95%·초등 51%가 쓴다는데 사용 기준은?",
+     "title": "\"제일 싼 걸로 사줘\"…AI가 장 보는 시대, 쿠팡은 막고 G마켓은 열었다",
      "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T19:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461694?sid=102"
+     "publishedAt": "2026-12-29T19:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461699?sid=101"
     },
     {
-     "title": "AI 데이터센터 부채 부담 커져…사업 지연에 채무불이행 우려",
-     "press": "tokenpost.kr",
-     "publishedAt": "2026-12-29T19:06:00.000Z",
-     "link": "https://www.tokenpost.kr/news/cryptocurrency/462001"
+     "title": "20년 vs 2년 기자, 취재계획·기사검수 AI에 맡겼더니…",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T19:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461698?sid=102"
+    },
+    {
+     "title": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-29T19:10:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451788"
     }
    ]
   },
@@ -47,39 +47,39 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T17:41:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T17:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국민의힘 장동혁·정점식, 대법원장 탄핵 및 인사·특검 공세",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-29T19:08:00.000Z",
+     "link": "http://www.breaknews.com/1265305"
+    },
+    {
+     "title": "정족수 1196명, 끝내 1505명 모였다…울산대 학생총회 曺 탄핵 규탄 99.3...",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-29T19:08:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=151353"
+    },
     {
      "title": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-29T18:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016526697?sid=102"
-    },
-    {
-     "title": "조희대 탄핵소추 규탄안 가결…환호하는 국민대",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T18:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000044"
-    },
-    {
-     "title": "국민대, 조희대 탄핵소추 규탄안 통과",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T18:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000040"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 539,
-  "matched": 212,
-  "avgLeadMin": 691,
+  "flagged": 538,
+  "matched": 211,
+  "avgLeadMin": 658,
   "recent": [
    {
     "keyword": "에이전틱 AI 개인정보 안내서",
