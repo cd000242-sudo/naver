@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T19:47:28.428Z",
+ "builtAt": "2026-12-29T19:57:32.009Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 35,
-   "recent20": 16,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T18:47:00.000Z",
+   "articles90": 36,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T19:00:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "AI '빚의 역습'...빅테크 부도보험료 사상 최고",
+     "title": "Dirtier Air, Dirtier Water",
+     "press": "nytimes.com",
+     "publishedAt": "2026-12-29T19:54:00.000Z",
+     "link": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html?partner=naver"
+    },
+    {
+     "title": "미국 11월 상품 무역적자 1,627억 달러 '사상 최대'…AI 설비 수입이 절...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T19:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856163"
+    },
+    {
+     "title": "AI에 뚫린 中 금융망...결제통제·보안투자 강화",
      "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-29T19:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000551988?sid=101"
-    },
-    {
-     "title": "구글 \"해커에 제미나이 AI 코드 탈취…모델 변조·데이터 접근 흔적은 없...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T19:41:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000047"
-    },
-    {
-     "title": "KAIST ‘자율주행 AI’ 엔비디아 대회서 혁신상",
-     "press": "donga.com",
-     "publishedAt": "2026-12-29T19:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773379?sid=102"
+     "publishedAt": "2026-12-29T19:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000551989?sid=101"
     }
    ]
   },
@@ -48,24 +48,24 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T18:18:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T19:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "탄핵 앞장서면 '공천 가점'·반대하면 '징계'… 김민석의 정면돌파",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-29T19:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974388?sid=100"
-    },
     {
      "title": "경기 대학가도 '조희대 탄핵소추 규탄' 결의안 잇따라 가결(종합)",
      "press": "news1.kr",
      "publishedAt": "2026-12-29T19:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009371447?sid=102"
+    },
+    {
+     "title": "탄핵 앞장서면 '공천 가점'·반대하면 '징계'… 김민석의 정면돌파",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-29T19:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974388?sid=100"
     },
     {
      "title": "한동대 학생들 캠퍼스 밖으로…31일 포항서 탄핵 규탄 행진",
@@ -81,7 +81,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-29T18:55:00.000Z",
    "exclusive": false,
