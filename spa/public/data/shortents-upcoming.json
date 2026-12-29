@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T13:35:03.533Z",
+ "builtAt": "2026-12-29T13:45:08.072Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "계명대 학생총회 대법원장 탄핵",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
+   "articles90": 14,
    "recent20": 0,
-   "press": 16,
-   "firstArticleAt": "2026-12-29T12:08:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-29T12:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,7 +48,7 @@
     "daum"
    ],
    "articles90": 23,
-   "recent20": 4,
+   "recent20": 1,
    "press": 12,
    "firstArticleAt": "2026-12-29T12:21:00.000Z",
    "exclusive": false,
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T12:06:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-29T12:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,17 +107,23 @@
    ]
   },
   {
-   "keyword": "광주FC 이정규 해임",
+   "keyword": "광주fc",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 13,
+   "articles90": 8,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T12:08:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-29T12:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "광주FC, 해마다 100억 원 지원에도 재정난…‘고강도 감사’ 착수",
+     "press": "geconomy.co.kr",
+     "publishedAt": "2026-12-29T13:04:00.000Z",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=327242"
+    },
     {
      "title": "\"해산 검토\" 민형배 질타 하루 만에…광주FC, 이정규 감독 해임(종합)",
      "press": "news1.kr",
@@ -129,116 +135,13 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-29T12:57:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/056/0012322534"
-    },
-    {
-     "title": "광주FC, '1부 잔류' 이정규 감독 전격 경질…전남광주통합시 고강도 감...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T12:54:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/014/0005626312"
-    }
-   ]
-  },
-  {
-   "keyword": "기안84 올해의예능인상 수상",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T13:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기안84, 논란될까 말 아끼다 결국…\"대상? 전현무는 NO, 김연경 예상\" [...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-29T13:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001413334"
-    },
-    {
-     "title": "기안84 \"전현무, 일단 아니고\"…김연경 대상 수상 점쳤다 [MBC 연예대상]",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-29T13:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004136951"
-    },
-    {
-     "title": "기안84, '올해의 예능인상' 수상 \"대상, 김연경이 받을 듯\" (방송연예대...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-29T13:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332881"
-    }
-   ]
-  },
-  {
-   "keyword": "정관장 LG 역전승",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T12:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'변준형 동점 3점+토마스 결승 득점' 정관장 극적 역전승…LG 꺾고 3연승...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-29T13:14:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001414035"
-    },
-    {
-     "title": "'변준형 동점 3점+토마스 결승 버저비터' 정관장, LG 잡고 3연승 질주…...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T13:09:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/422/0000940977"
-    },
-    {
-     "title": "'극적 역전승' 정관장 유도훈 감독 \"진 경기나 마찬가지…공격 부분과 ...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-29T13:08:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110600620767"
-    }
-   ]
-  },
-  {
-   "keyword": "압수수색",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T12:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조석래 사망 의혹 영장심의위도 '불청구 적정'…경찰 추가 압수수색 제...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-29T13:26:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890910"
-    },
-    {
-     "title": "경찰, 원주시청 압수수색…개인정보 유출 수사",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T13:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322548?sid=102"
-    },
-    {
-     "title": "산림사업 뇌물수수 혐의 영덕군청 압수수색",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T12:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322525?sid=102"
     }
    ]
   },
   {
    "keyword": "헌재, 조희대 보완 요구",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 7,
    "recent20": 0,
@@ -268,14 +171,46 @@
    ]
   },
   {
+   "keyword": "압수수색",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T12:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조석래 사망 의혹 영장심의위도 '불청구 적정'…경찰 추가 압수수색 제...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-29T13:26:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890910"
+    },
+    {
+     "title": "경찰, 원주시청 압수수색…개인정보 유출 수사",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322548?sid=102"
+    },
+    {
+     "title": "산림사업 뇌물수수 혐의 영덕군청 압수수색",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T12:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322525?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "ai 데이터 센터",
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-29T12:06:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T12:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -300,12 +235,44 @@
    ]
   },
   {
+   "keyword": "이정규 감독 경질 고강도 감사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T12:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "광주FC, 이정규 감독 경질…‘구단 운영’ 감사",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T12:57:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/056/0012322534"
+    },
+    {
+     "title": "광주FC, '1부 잔류' 이정규 감독 전격 경질…전남광주통합시 고강도 감...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T12:54:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/014/0005626312"
+    },
+    {
+     "title": "광주FC 사령탑 이정규 감독 전격 해임…구단은 고강도 감사",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-29T12:53:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/025/0003576011"
+    }
+   ]
+  },
+  {
    "keyword": "튀르키예 쿠바 망명 제안 부인",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-29T12:35:00.000Z",
    "exclusive": false,
@@ -334,7 +301,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 515,
+  "flagged": 517,
   "matched": 206,
   "avgLeadMin": 1077,
   "recent": [
