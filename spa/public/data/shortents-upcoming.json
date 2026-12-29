@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T07:47:07.767Z",
+ "builtAt": "2026-12-29T07:57:11.561Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 58,
-   "recent20": 14,
-   "press": 41,
-   "firstArticleAt": "2026-12-29T06:44:00.000Z",
+   "articles90": 56,
+   "recent20": 11,
+   "press": 40,
+   "firstArticleAt": "2026-12-29T06:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국회 본회의서 파병안·일몰법 3건 가결···국힘, 남은 안건 '필버' 돌...",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-29T07:46:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411202"
+     "title": "청해부대 파병 연장 수정안 국회 통과…청년고용촉진법 국회 본회의 통...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-29T07:50:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639844"
     },
     {
-     "title": "국회, 해외파병 연장안 4건·일몰법안 3건 본회의 통과",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-29T07:40:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=468074"
+     "title": "저축은행 구조조정 특별계정 1년 연장…예금자보호법 국회 통과",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T07:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171888?sid=101"
     },
     {
-     "title": "장애인단체 다 죽이는 주민세 폭탄 구제, 국회서 '면제·환급 법안' 통과",
-     "press": "ablenews.co.kr",
-     "publishedAt": "2026-12-29T07:40:00.000Z",
-     "link": "https://www.ablenews.co.kr/news/articleView.html?idxno=235546"
+     "title": "청년 고용 촉진법 등 일몰법안 3건 국회 본회의 통과",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-29T07:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545125?sid=100"
     }
    ]
   },
@@ -48,94 +48,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 3,
-   "press": 31,
+   "articles90": 38,
+   "recent20": 5,
+   "press": 33,
    "firstArticleAt": "2026-12-29T06:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "개미가 되찾은 코스피 5200선…새해 반등 열쇠는 '외국인'",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009370938?sid=101"
+     "title": "코스피, 쿠바 공습·배당락일 뚫고 5200선 '회복'",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-29T07:54:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100492"
     },
     {
-     "title": "[증시in&put]코스피, 배당락 부담에도 1%대 반등···5200선 마감",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-29T07:36:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=271357"
+     "title": "코스피, 배당락에도 반등…5200선 회복 [애프터마켓 브리핑]",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-29T07:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000551941?sid=101"
     },
     {
-     "title": "[포토] 코스피, 5200선 회복",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-29T07:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003066879?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 심판 준비",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 61,
-   "recent20": 22,
-   "press": 25,
-   "firstArticleAt": "2026-12-29T07:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헌재, 曺탄핵 소추사유 6개 보완·계엄 당일 회의 목적 요구",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-29T07:46:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036445"
-    },
-    {
-     "title": "[포토] 조희대 탄핵 심판 첫 변론준비기일",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-29T07:44:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461666"
-    },
-    {
-     "title": "[포토] 조희대 탄핵 첫 준비기일 자리한 한동수 변호사",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-29T07:44:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461671"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 가짜뉴스 대응 지시",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-29T06:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李, 논란의 한준호에 가짜뉴스 대응 맡겼다…첫 공개 업무 지시",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432374?sid=100"
-    },
-    {
-     "title": "李, '수사받는' 한준호에 가짜뉴스 대응 맡겼다",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-29T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000064237?sid=100"
-    },
-    {
-     "title": "李, 한준호에 “가짜뉴스 대응” 지시…野 “하필 거짓말 의혹 장관에,...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-29T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773221?sid=100"
+     "title": "코스피, 배당락에도 반등…내년까지 상승세 이어갈까 [증시 인사이트]",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-29T07:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000551940?sid=101"
     }
    ]
   },
@@ -145,12 +81,18 @@
     "signal.bz"
    ],
    "articles90": 16,
-   "recent20": 3,
+   "recent20": 2,
    "press": 13,
-   "firstArticleAt": "2026-12-29T06:20:00.000Z",
+   "firstArticleAt": "2026-12-29T06:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "67년 반미 외길의 막다른 골목…쿠바 혁명정권 '최후의 시험대'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T07:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009370951?sid=104"
+    },
     {
      "title": "오늘의뉴스 - 소득세 감면 추진에서 미국 쿠바 공습까지",
      "press": "topstarnews.net",
@@ -162,12 +104,38 @@
      "press": "pinpointnews.co.kr",
      "publishedAt": "2026-12-29T07:36:00.000Z",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518886"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 가짜뉴스 대응 지시",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T06:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[양준서의 정조준] '거짓말 논란' 한준호에게 '가짜뉴스 대응' 맡긴 이 ...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-29T07:48:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135563"
     },
     {
-     "title": "코스피, 쿠바 공습에도 상승 마감…“향후 미·중 관계가 변수”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-29T07:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002839070?sid=101"
+     "title": "李, 논란의 한준호에 가짜뉴스 대응 맡겼다…첫 공개 업무 지시",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432374?sid=100"
+    },
+    {
+     "title": "李, 한준호에 “가짜뉴스 대응” 지시…野 “하필 거짓말 의혹 장관에,...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-29T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773221?sid=100"
     }
    ]
   },
@@ -176,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T06:26:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-29T06:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,51 +172,24 @@
    ]
   },
   {
-   "keyword": "술",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T06:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하리수, 모임 끊은 이유 \"술 마시면 남자 목소리라고\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-29T07:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332820"
-    },
-    {
-     "title": "식품진흥원, 술 품질인증기관 지정…우리술 경쟁력 강화",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T07:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526262?sid=101"
-    },
-    {
-     "title": "식품진흥원, 국립농산물품질관리인증원으로터 '술 품질인증기관' 지정받...",
-     "press": "foodnews.co.kr",
-     "publishedAt": "2026-12-29T07:14:00.000Z",
-     "link": "http://www.foodnews.co.kr/news/articleView.html?idxno=121610"
-    }
-   ]
-  },
-  {
    "keyword": "농구",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-29T06:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "코트를 가로지른 기적… 농구 역사에 남은 버저비터",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-29T07:47:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/469/0000974304"
+    },
     {
      "title": "코웨이 '비렉스 세렌토 프레임' 출시·블루휠스 '휠체어농구 체험교실'...",
      "press": "wsobi.com",
@@ -260,21 +201,80 @@
      "press": "enter.etoday.co.kr",
      "publishedAt": "2026-12-29T07:02:00.000Z",
      "link": "https://enter.etoday.co.kr/news/view/307332"
+    }
+   ]
+  },
+  {
+   "keyword": "안보현, 소아암 아동에 1억 기부",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T06:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "안보현, 지난해 이어 올해도 1억 기부…소아암 환아 치료비 지원",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-29T07:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001151691"
     },
     {
-     "title": "나우즈 진혁, 내년 1월 3일 프로농구 울산 현대모비스 홈경기 시투",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-29T07:00:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065589829212158"
+     "title": "안보현·공유·김재원까지…추운 연말 녹이는 ★들의 기부 릴레이 [종합...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-29T07:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332822"
+    },
+    {
+     "title": "배우 안보현 소아암 등 의료비 지원 위해 1억 원 기부",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T07:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004224942"
+    }
+   ]
+  },
+  {
+   "keyword": "술",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T06:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "하리수, 모임 끊은 이유 \"술 마시면 남자 목소리라고\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-29T07:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332820"
+    },
+    {
+     "title": "식품진흥원, 국립농산물품질관리인증원으로터 '술 품질인증기관' 지정받...",
+     "press": "foodnews.co.kr",
+     "publishedAt": "2026-12-29T07:14:00.000Z",
+     "link": "http://www.foodnews.co.kr/news/articleView.html?idxno=121610"
+    },
+    {
+     "title": "식품진흥원, 술 품질인증기관 지정…우리술 경쟁력 강화",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T07:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526262?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 473,
-  "matched": 196,
-  "avgLeadMin": 1169,
+  "flagged": 469,
+  "matched": 194,
+  "avgLeadMin": 1137,
   "recent": [
    {
     "keyword": "성빈",
