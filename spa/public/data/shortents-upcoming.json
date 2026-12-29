@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T00:09:44.875Z",
+ "builtAt": "2026-12-29T00:19:48.516Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "쿠바 공습과 반도체 규제",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 52,
-   "recent20": 8,
-   "press": 46,
-   "firstArticleAt": "2026-12-28T22:40:00.000Z",
+   "articles90": 51,
+   "recent20": 4,
+   "press": 43,
+   "firstArticleAt": "2026-12-28T22:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피, 미중 반도체 갈등·쿠바 공습 딛고 반등할까",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-28T23:54:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261229500045"
+     "title": "美 쿠바 공습에 산타 랠리 ‘주춤’…희토류株 급등 [뉴욕증시]",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-29T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/024/0000110658?sid=101"
     },
     {
-     "title": "뉴욕증시 3대 지수 동반 하락…美 쿠바 공습에도 충격 제한적[투자360]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-28T23:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742611?sid=101"
+     "title": "美반도체주 반등, SK하닉 2% 강세…'배당락일' 삼성전자 강보합[핫종목...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T00:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009369357?sid=101"
     },
     {
-     "title": "뉴욕증시, 쿠바 공격·대중국 반도체 수출통제에 하락 [글로벌마켓 모닝...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-28T23:52:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666147"
+     "title": "美 쿠바 공습·반도체 수출법에도…코스피, 장 초반 상승세",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-29T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214507?sid=101"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 3,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-28T22:50:00.000Z",
    "exclusive": false,
@@ -79,30 +79,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-28T22:40:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-28T23:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[美쿠바공습]中·러 요구에 유엔 안보리 긴급회의…佛 등 국제사회 규탄",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-29T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005861833?sid=104"
+    },
+    {
+     "title": "美 쿠바 공습에 中·러도 반발···유엔 안보리 긴급회의 소집",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-29T00:12:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163685"
+    },
     {
      "title": "美 쿠바 공습에 국제사회 우려·규탄…중·러, 안보리 긴급 소집 [美 쿠...",
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-28T23:58:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2666153"
-    },
-    {
-     "title": "中·러, 美 쿠바 공습에 공동 대응...유엔 안보리 긴급회의 소집",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-28T23:56:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573914"
-    },
-    {
-     "title": "美 쿠바 공습에...외교부 \"현지 교민 20여명 전원 안전 확인\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-28T23:52:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573911"
     }
    ]
   },
@@ -112,12 +112,18 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-28T22:45:00.000Z",
+   "firstArticleAt": "2026-12-28T22:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조윤희, 사람들 앞 前남편 이동건 이름 부르는 딸에 당황 \"엄마 부끄러...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-29T00:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004479183"
+    },
     {
      "title": "'이동건과 이혼' 조윤희 \"재혼 원하지 않아…한 번으로 족해\"",
      "press": "mt.co.kr",
@@ -129,12 +135,38 @@
      "press": "sports.donga.com",
      "publishedAt": "2026-12-28T23:37:00.000Z",
      "link": "https://m.entertain.naver.com/article/382/0001312946"
+    }
+   ]
+  },
+  {
+   "keyword": "투수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-28T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "18세 日괴물 투수, 유흥업소 마담과 투샷 파문! 에르메스 명품 논란 이어...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-29T00:09:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/108/0003498586"
     },
     {
-     "title": "'솔로라서2' 조윤희, 딸이 '윤희야'-이동건은 이동차로 불러",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-28T23:02:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97597"
+     "title": "'10승 투수 없이 우승' 삼성, 내년엔 선발야구로 승부",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T23:12:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/055/0001413817"
+    },
+    {
+     "title": "10승 투수 없이 우승한 삼성, 내년엔 최강 '선발야구' 시동",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-28T23:00:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/001/0016524560"
     }
    ]
   },
@@ -169,13 +201,45 @@
      "link": "https://m.entertain.naver.com/article/055/0001413813"
     }
    ]
+  },
+  {
+   "keyword": "아침마당 윤다훈 소문난 시상식",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-28T23:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'아침마당' 송일국 \"세 쌍둥이 전원 180cm 넘어, 나와 옷 같이 입는다\"",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-29T00:04:00.000Z",
+     "link": "http://www.joynews24.com/view/9992783"
+    },
+    {
+     "title": "'61세' 윤다훈, 리프팅 고백…안면거상은 부인 \"얼굴 찢은 적 없다\" (아...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-28T23:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094052"
+    },
+    {
+     "title": "'아침마당' 김효진 \"조혜련과 서경석 짝사랑, 우리에게 관심도 없었다\"",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-28T23:42:00.000Z",
+     "link": "http://www.joynews24.com/view/9992773"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 487,
-  "matched": 217,
-  "avgLeadMin": 1684,
+  "flagged": 485,
+  "matched": 214,
+  "avgLeadMin": 1666,
   "recent": [
    {
     "keyword": "이재명 대통령 발언",
