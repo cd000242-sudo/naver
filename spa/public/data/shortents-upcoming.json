@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T18:36:59.945Z",
+ "builtAt": "2026-12-29T18:47:04.431Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "ai",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T17:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "류승룡X박해준 '정가네', 겨울 녹일 뜨거운 가족애… AI시대에 건네는 ...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-29T18:44:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946092"
+    },
+    {
+     "title": "머스크·올트먼·아모데이, 내년 2월 美 의회 청문회…민주당 AI 규제 첫...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T18:37:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000046"
+    },
+    {
+     "title": "[전망 2027·피지컬AI 리포트①] 스마트 로봇 540억달러 전망…현대차·...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-29T18:32:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026122919511754842bd56fbc3c_1"
+    }
+   ]
+  },
   {
    "keyword": "학생들 대법원장 탄핵 규탄",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 9,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T17:09:00.000Z",
+   "articles90": 19,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-29T17:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "제주대 총학생회장 탄핵‥출석 579명 중 441명 찬성",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-29T18:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545214?sid=102"
+    },
     {
      "title": "계명대·국립경국대 曺탄핵 규탄 결의",
      "press": "kbmaeil.com",
@@ -34,44 +71,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-29T18:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016526697?sid=102"
-    },
-    {
-     "title": "조희대 탄핵소추 규탄안 가결에 박수",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T18:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000045"
-    }
-   ]
-  },
-  {
-   "keyword": "ai",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-29T17:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[전망 2027·피지컬AI 리포트①] 스마트 로봇 540억달러 전망…현대차·...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-29T18:32:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026122919511754842bd56fbc3c_1"
-    },
-    {
-     "title": "KAIST 자율주행 AI, 엔비디아 국제대회 혁신상…개발 5단계를 직접 설계...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-29T18:12:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187506"
-    },
-    {
-     "title": "House Committee Lists Five Tech CEOs as Witnesses for AI Hearing",
-     "press": "econotimes.com",
-     "publishedAt": "2026-12-29T18:10:00.000Z",
-     "link": "https://econotimes.com/House-Committee-Lists-Five-Tech-CEOs-as-Witnesses-for-AI-Hearing-1790544"
     }
    ]
   }
