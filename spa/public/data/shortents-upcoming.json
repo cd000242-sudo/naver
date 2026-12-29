@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T05:26:02.962Z",
+ "builtAt": "2026-12-29T05:36:05.684Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,116 +8,157 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 6,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "선관위 특검 수사 연장",
+   "keyword": "소득세 과표 물가연동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 33,
+   "recent20": 6,
+   "press": 27,
+   "firstArticleAt": "2026-12-29T05:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "직장인 '스텔스 증세' 손본다…소득세 하위 2개구간 과표 상향(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T05:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009370358?sid=101"
+    },
+    {
+     "title": "靑, 소득세 과표 구간 6~7% 상향·식대 비과세 월 25만원 추진",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-29T05:30:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100474"
+    },
+    {
+     "title": "소득세 과표구간 상향…연봉 5000만원이면 세금 10만원 감소",
+     "press": "donga.com",
+     "publishedAt": "2026-12-29T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773166?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "안보현 1억 기부",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 27,
+   "recent20": 5,
+   "press": 26,
+   "firstArticleAt": "2026-12-29T04:32:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "안보현, 소아암·희귀질환 아동 의료비 지원 1억 원 기부",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-29T05:34:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110587568449"
+    },
+    {
+     "title": "안보현, 2년 연속 1억 원 기부…뒤늦게 주목받은 10년 선행",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-29T05:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001313053"
+    },
+    {
+     "title": "안보현, 소아암·희귀질환 어린이 위해 1억원 기부..2년 연속 나눔 실천",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-29T05:24:00.000Z",
+     "link": "http://www.breaknews.com/1264986"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 가짜뉴스 대응 주문",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-29T04:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 대통령 \"반사회적 가짜뉴스 범정부 대응\" 지시...행안부 중심 종합대...",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-29T05:32:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62709"
+    },
+    {
+     "title": "이 대통령, 한준호에 첫 업무지시…\"계곡정비 일자리·가짜뉴스 대응\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-29T05:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984682?sid=100"
+    },
+    {
+     "title": "李 \"반사회적 가짜뉴스에 본격대응\"…한준호에 \"챙겨봐달라\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-29T05:04:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793385"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 쿠바 공습 규탄",
    "sources": [
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T04:06:00.000Z",
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T04:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "선관위 특검, 수사 기간 2차 연장 승인...내년 2월 3일까지 수사",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-29T05:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018132?sid=102"
+     "title": "美 쿠바 공습 뒤엔 코발트?…홍콩 매체 ‘광물 동기설’ 주목",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-29T05:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575908?sid=104"
     },
     {
-     "title": "구속영장 14건 기각·기소 1명…선관위 특검, 마지막 연장에도 \"30일 더...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-29T05:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145270?sid=102"
-    },
-    {
-     "title": "선관위 특검, 수사 기간 2차 연장…내년 2월 3일까지",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-29T05:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000660375?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "예산 화학공장 폭발 사망 1명",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T04:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충남 예산 폭발 화재… 화학공장서 1명 사망 2명 전신 화상",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-29T05:20:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089001"
-    },
-    {
-     "title": "충남 예산 화학공장 폭발 화재...1명 사망·2명 중상, 추가 수색 중",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-29T05:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453435?sid=102"
-    },
-    {
-     "title": "예산 화학 공장서 폭발 후 화재…1명 사망, 2명 중상",
-     "press": "news1.kr",
+     "title": "美 쿠바 공습에도 증시 충격 제한적…반도체는 中 대응 주목",
+     "press": "fnnews.com",
      "publishedAt": "2026-12-29T05:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009370279?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "쿠바 대통령 반응",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-29T04:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
+     "link": "https://n.news.naver.com/mnews/article/014/0005626006?sid=101"
+    },
     {
      "title": "[美 쿠바 공습] 이란 이어 쿠바까지…트럼프발 군사행동에 부담 커진 韓...",
      "press": "ajunews.com",
      "publishedAt": "2026-12-29T05:14:00.000Z",
      "link": "https://www.ajunews.com/view/20261229100631890"
-    },
-    {
-     "title": "'美 쿠바 공습' 트럼프, 국제사회 반발 '역풍'",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-29T05:10:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036329"
-    },
-    {
-     "title": "[뉴스특보] 왜 지금 쿠바 때렸나…트럼프 공습 속내는?",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940824?sid=104"
     }
    ]
   },
   {
-   "keyword": "성착취 청소년 보호 강화",
+   "keyword": "성착취 청소년 보호 방안 발표",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 5,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2026-12-29T04:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘성북 청소년 살해’ 이후…성착취 확인 즉시 지원센터 연결",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-29T05:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003713155?sid=102"
+    },
     {
      "title": "청소년쉼터 퇴소 후에도 사후관리… 성착취 피해·가정 밖 청소년 보호...",
      "press": "edu.chosun.com",
@@ -129,22 +170,17 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-29T05:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002453440?sid=102"
-    },
-    {
-     "title": "성착취 피해 청소년·가해자 분리기간 확대 추진…쉼터 입소기간 상한은...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-29T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005862050?sid=102"
     }
    ]
   },
   {
-   "keyword": "김민석 헌법 좌담회 참석",
+   "keyword": "김민석 대표 헌법 좌담회 참석",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 6,
-   "recent20": 4,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-29T04:34:00.000Z",
    "exclusive": false,
@@ -169,14 +205,149 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014412408?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "의정부시",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T04:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "의정부시, 국제스케이트장 유치 본격화…\"46만 시민의 힘 모은다\"",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-29T05:22:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291325427400159"
+    },
+    {
+     "title": "김원기 의정부시장 \"국제스케이트장 유치 조건 이미 갖췄다\"",
+     "press": "joongboo.com",
+     "publishedAt": "2026-12-29T05:10:00.000Z",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363746463"
+    },
+    {
+     "title": "의정부시, 국제스케이트장 유치 총력전…서명운동 돌입",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T04:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224854?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "회사",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T05:26:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "경제단체 공적 예산, 수장 회사 제품으로?…목포상의 ‘김 선물’ 논란...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-29T05:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001894056?sid=102"
+    },
+    {
+     "title": "이한국 코오롱생명과학 대표, 회사 주식 2억원어치 첫 매입",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-29T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003501886?sid=105"
+    },
+    {
+     "title": "[속보] 동아쏘시오홀딩스 자회사 동아에스티 당뇨병 치료제 '슈가노바서...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-29T05:26:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639814"
+    }
+   ]
+  },
+  {
+   "keyword": "수수료",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T04:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "양산서 부동산 중개하고 수수료 받은 무자격 60대 송치",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T05:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224868?sid=102"
+    },
+    {
+     "title": "계절노동자 모집 경로와 수수료·대출 등 철저 조사하라",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014412253?sid=102"
+    },
+    {
+     "title": "폴카닷(DOT) 수수료 80% 공동 풀로…작성자 몫 20%",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-29T04:28:00.000Z",
+     "link": "http://coinreaders.com/281785"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 478,
-  "matched": 195,
-  "avgLeadMin": 1418,
+  "flagged": 484,
+  "matched": 201,
+  "avgLeadMin": 1381,
   "recent": [
+   {
+    "keyword": "계약결혼",
+    "hitKeyword": "옥순 윤광진 계약결혼",
+    "hitAt": "2026-12-29T14:30:00+09:00",
+    "leadMin": 290
+   },
+   {
+    "keyword": "이소라, 정오의 희망곡 DJ 복귀",
+    "hitKeyword": "이소라 정오의 희망곡 진행",
+    "hitAt": "2026-12-29T14:30:00+09:00",
+    "leadMin": 220
+   },
+   {
+    "keyword": "이소라 정오 DJ 복귀",
+    "hitKeyword": "이소라 정오의 희망곡 진행",
+    "hitAt": "2026-12-29T14:30:00+09:00",
+    "leadMin": 199
+   },
+   {
+    "keyword": "이 대통령 공공기관 이전",
+    "hitKeyword": "쿠바 대통령 군복 시위",
+    "hitAt": "2026-12-29T14:30:00+09:00",
+    "leadMin": 189
+   },
+   {
+    "keyword": "발언하는 이재명 대통령",
+    "hitKeyword": "쿠바 대통령 군복 시위",
+    "hitAt": "2026-12-29T14:30:00+09:00",
+    "leadMin": 115
+   },
+   {
+    "keyword": "쿠바 대통령 반응",
+    "hitKeyword": "쿠바 대통령 군복 시위",
+    "hitAt": "2026-12-29T14:30:00+09:00",
+    "leadMin": 24
+   },
    {
     "keyword": "이수근 첫째 아들 졸업",
     "hitKeyword": "이수근 아들 졸업",
@@ -200,42 +371,6 @@
     "hitKeyword": "OK저축은행 해체 발언",
     "hitAt": "2026-12-29T11:30:00+09:00",
     "leadMin": 60
-   },
-   {
-    "keyword": "황희찬 이달의 골",
-    "hitKeyword": "황희찬 이달의 골 수상",
-    "hitAt": "2026-12-29T11:30:00+09:00",
-    "leadMin": 50
-   },
-   {
-    "keyword": "KOVO, OK저축은행 입장 요구",
-    "hitKeyword": "OK저축은행 해체 발언",
-    "hitAt": "2026-12-29T11:30:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "서울대 대법원장 규탄 투표",
-    "hitKeyword": "서울대 등록 포기 최다",
-    "hitAt": "2026-12-29T11:00:00+09:00",
-    "leadMin": 8899
-   },
-   {
-    "keyword": "예금보험공사 이전 반대",
-    "hitKeyword": "한은 지방 이전 반대",
-    "hitAt": "2026-12-29T11:00:00+09:00",
-    "leadMin": 1278
-   },
-   {
-    "keyword": "한국은행 이전 반대",
-    "hitKeyword": "한은 지방 이전 반대",
-    "hitAt": "2026-12-29T11:00:00+09:00",
-    "leadMin": 1167
-   },
-   {
-    "keyword": "헌재 조희대 탄핵 진행",
-    "hitKeyword": "대학가 조희대 탄핵 규탄",
-    "hitAt": "2026-12-29T11:00:00+09:00",
-    "leadMin": 895
    }
   ]
  }
