@@ -749,6 +749,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/naver/apiClient.ts',
   'src/naver/apiCredentials.ts',
   'src/naver/apiEndpoints.ts',
+  'src/naver/documentLedger.ts',
   'src/naver/index.ts',
   'src/naver/searchLimits.ts',
   'src/naverBlogAutomation.ts',

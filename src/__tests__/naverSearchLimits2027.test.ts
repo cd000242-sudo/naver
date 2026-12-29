@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { callNaverSearch, resetNaverModeMemo } from '../naver/apiClient';
+import { callNaverDatalab, callNaverSearch, resetNaverModeMemo } from '../naver/apiClient';
 import { buildNaverSearchUrl, type NaverCredential } from '../naver/apiEndpoints';
 import { isTotalCapped, withinSearchLimits } from '../naver/searchLimits';
 
@@ -62,6 +62,22 @@ describe('NAVER search limits from 2027-01-25', () => {
     expect(await run()).toEqual(['h']);
     vi.setSystemTime(BEFORE);
     expect(await run()).toEqual(['h', 'h2']);
+  });
+
+  it('does not go to the key of the other kind for searches either; the trend service keeps doing so', async () => {
+    const run = async (call: typeof callNaverSearch | typeof callNaverDatalab, first: unknown) => {
+      let asked = 0;
+      const fetchImpl = async () => { asked += 1; return { ok: false, status: 429 }; };
+      await (call as (a: unknown, b: unknown, c?: unknown) => Promise<unknown>)(...(first === 'blog'
+        ? ['blog', { query: 'q' }, { credentials: [hub, legacy], fetchImpl }] as const
+        : [{}, { credentials: [hub, legacy], fetchImpl }] as const));
+      return asked;
+    };
+    vi.setSystemTime(AFTER);
+    expect(await run(callNaverSearch, 'blog')).toBe(1);
+    expect(await run(callNaverDatalab, null)).toBe(2);
+    vi.setSystemTime(BEFORE);
+    expect(await run(callNaverSearch, 'blog')).toBe(2);
   });
 
   it('puts the newest first for a caller that asked for it', async () => {

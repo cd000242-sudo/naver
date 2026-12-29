@@ -945,7 +945,7 @@ type KeywordCompetition = {
   competition: 'high' | 'medium' | 'low';
   difficulty: number;
   opportunity: number;
-  blogCount: number;
+  blogCount: number | null;
   newsCount: number;
   topBlogAuthority: 'high' | 'medium' | 'low';
   recommendation: 'excellent' | 'good' | 'moderate' | 'difficult' | 'avoid';

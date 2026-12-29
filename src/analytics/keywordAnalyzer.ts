@@ -1,5 +1,5 @@
 import axios from 'axios';
-import { callNaverSearch, isTotalCapped, resolveAllNaverCredentials } from '../naver/index.js';
+import { callNaverSearch, isTotalCapped, pastDocumentCount, resolveAllNaverCredentials, searchLimitsApply } from '../naver/index.js';
 import * as cheerio from 'cheerio';
 import { lookupSearchAdKeyword, searchAdCredentials } from '../agents/searchAdKeyword.js';
 import { getProxyUrl, isProxyEnabled } from '../crawler/utils/proxyManager.js';
@@ -13,7 +13,8 @@ export type KeywordCompetition = {
   competition: 'high' | 'medium' | 'low';
   difficulty: number; // 0-100 (낮을수록 쉬움)
   opportunity: number; // 0-100 (높을수록 좋은 기회)
-  blogCount: number;
+  /** null = not known. From 2027-01-25 NAVER stops counting at 200, so "few posts" may never be concluded from it. */
+  blogCount: number | null;
   newsCount: number;
   topBlogAuthority: 'high' | 'medium' | 'low';
   recommendation: 'excellent' | 'good' | 'moderate' | 'difficult' | 'avoid';
@@ -281,7 +282,7 @@ export class KeywordAnalyzer {
   // ✅ 네이버 광고 API 데이터 기반 난이도 계산 (현실적 수치)
   private calculateDifficultyWithAdData(
     adData: NonNullable<KeywordCompetition['naverAdData']>,
-    blogData: { totalCount: number; topAuthority: string },
+    blogData: { totalCount: number | null; topAuthority: string },
     newsData: { totalCount: number; isTrending: boolean }
   ): number {
     let difficulty = 0;
@@ -300,7 +301,8 @@ export class KeywordAnalyzer {
     else difficulty += 5;
     
     // 3. 블로그 수 기반 (25점)
-    if (blogData.totalCount > 500000) difficulty += 25;
+    if (blogData.totalCount === null) difficulty += 15; // not known: the middle step
+    else if (blogData.totalCount > 500000) difficulty += 25;
     else if (blogData.totalCount > 100000) difficulty += 20;
     else if (blogData.totalCount > 50000) difficulty += 15;
     else if (blogData.totalCount > 10000) difficulty += 10;
@@ -322,7 +324,7 @@ export class KeywordAnalyzer {
   private calculateOpportunityWithAdData(
     adData: NonNullable<KeywordCompetition['naverAdData']>,
     difficulty: number,
-    blogData: { totalCount: number }
+    blogData: { totalCount: number | null }
   ): number {
     const totalMonthlySearch = adData.monthlyPcQcCnt + adData.monthlyMobileQcCnt;
     
@@ -331,11 +333,13 @@ export class KeywordAnalyzer {
     
     // ✅ 블루오션 판단: 검색량 대비 블로그 수 비율
     // 검색량은 적당하고 블로그 수가 적으면 블루오션
-    const searchToBlogRatio = blogData.totalCount > 0 
+    const searchToBlogRatio = blogData.totalCount === null ? null : blogData.totalCount > 0 
       ? totalMonthlySearch / blogData.totalCount 
       : 0;
     
-    if (searchToBlogRatio >= 10) {
+    if (searchToBlogRatio === null) {
+      // Not known: neither a bonus nor a penalty.
+    } else if (searchToBlogRatio >= 10) {
       // 검색량 대비 블로그 수 매우 적음 = 좋은 기회
       opportunity += 20;
     } else if (searchToBlogRatio >= 5) {
@@ -368,7 +372,7 @@ export class KeywordAnalyzer {
 
   // ✅ 네이버 블로그 검색 결과 분석 (API 우선, 스크래핑 폴백)
   private async fetchBlogSearchResults(keyword: string): Promise<{
-    totalCount: number;
+    totalCount: number | null;
     topAuthority: 'high' | 'medium' | 'low';
     recentPostCount: number;
     avgInfluencer: number;
@@ -388,12 +392,11 @@ export class KeywordAnalyzer {
           { credentials, maxAttempts: Math.max(2, credentials.length), rotateOnQuota: true, timeoutMs: 10000 },
         );
         if (!result.ok) throw new Error(result.error ?? `네이버 검색 API 오류 (${result.status})`);
-        // From 2027-01-25 NAVER stops counting at 200, which would read as "hardly any competing posts".
-        if (isTotalCapped(result.data?.total)) throw new Error('글 수를 200까지만 알려 줘 검색 화면에서 셉니다');
         const response = { data: result.data };
 
         const data = response.data;
-        const totalCount = data.total || 0;
+        // From 2027-01-25 NAVER stops counting at 200, which would read as "hardly any competing posts".
+        const totalCount: number | null = isTotalCapped(data.total) ? await pastDocumentCount(keyword) : data.total || 0;
         let recentPostCount = 0;
         let influencerCount = 0;
 
@@ -417,7 +420,7 @@ export class KeywordAnalyzer {
         if (influencerCount >= 5) topAuthority = 'high';
         else if (influencerCount >= 2) topAuthority = 'medium';
 
-        console.log(`[KeywordAnalyzer] 블로그 검색 API 성공: ${keyword} (${totalCount.toLocaleString()}개)`);
+        console.log(`[KeywordAnalyzer] 블로그 검색 API 성공: ${keyword} (${totalCount === null ? '글 수 모름' : `${totalCount.toLocaleString()}개`})`);
         return { totalCount, topAuthority, recentPostCount, avgInfluencer: influencerCount };
       } catch (error) {
         console.warn(`[KeywordAnalyzer] 블로그 검색 API 실패, 스크래핑 시도:`, (error as Error).message);
@@ -433,7 +436,7 @@ export class KeywordAnalyzer {
       const $ = cheerio.load(response.data);
       
       // 총 검색 결과 수 추출 (여러 셀렉터 시도)
-      let totalCount = 0;
+      let totalCount: number | null = 0;
       const countSelectors = ['.title_num', '.sub_txt', '.result_num', '.total_number'];
       for (const selector of countSelectors) {
         const countText = $(selector).text();
@@ -447,7 +450,9 @@ export class KeywordAnalyzer {
       // 결과가 없으면 블로그 아이템 수로 추정
       if (totalCount === 0) {
         const blogItems = $('.total_wrap .bx, .api_subject_bx, .view_wrap').length;
-        if (blogItems > 0) {
+        // With no count from NAVER to fall back on, a guess would decide every word: say "not known" instead.
+        if (searchLimitsApply()) totalCount = null;
+        else if (blogItems > 0) {
           totalCount = blogItems * 10000; // 추정치
         }
       }
@@ -471,11 +476,11 @@ export class KeywordAnalyzer {
       if (influencerCount >= 5) topAuthority = 'high';
       else if (influencerCount >= 2) topAuthority = 'medium';
 
-      console.log(`[KeywordAnalyzer] 블로그 스크래핑 완료: ${keyword} (${totalCount.toLocaleString()}개)`);
+      console.log(`[KeywordAnalyzer] 블로그 스크래핑 완료: ${keyword} (${totalCount === null ? '글 수 모름' : `${totalCount.toLocaleString()}개`})`);
       return { totalCount, topAuthority, recentPostCount, avgInfluencer: influencerCount };
     } catch (error) {
       console.warn(`[KeywordAnalyzer] 블로그 검색 실패:`, (error as Error).message);
-      return { totalCount: 0, topAuthority: 'low', recentPostCount: 0, avgInfluencer: 0 };
+      return { totalCount: searchLimitsApply() ? null : 0, topAuthority: 'low', recentPostCount: 0, avgInfluencer: 0 };
     }
   }
 
@@ -546,10 +551,10 @@ export class KeywordAnalyzer {
 
   // ✅ 경쟁도 계산
   private calculateCompetition(
-    blogData: { totalCount: number; topAuthority: string; avgInfluencer: number },
+    blogData: { totalCount: number | null; topAuthority: string; avgInfluencer: number },
     newsData: { totalCount: number; isTrending: boolean }
   ): 'high' | 'medium' | 'low' {
-    const blogScore = blogData.totalCount > 100000 ? 3 : blogData.totalCount > 10000 ? 2 : 1;
+    const blogScore = blogData.totalCount === null ? 2 : blogData.totalCount > 100000 ? 3 : blogData.totalCount > 10000 ? 2 : 1;
     const authorityScore = blogData.topAuthority === 'high' ? 3 : blogData.topAuthority === 'medium' ? 2 : 1;
     const newsScore = newsData.isTrending ? 2 : 1;
     
@@ -562,9 +567,10 @@ export class KeywordAnalyzer {
 
   // ✅ 검색량 추정
   private estimateSearchVolume(
-    blogData: { totalCount: number },
+    blogData: { totalCount: number | null },
     newsData: { totalCount: number; isTrending: boolean }
   ): 'high' | 'medium' | 'low' {
+    if (blogData.totalCount === null) return newsData.isTrending ? 'high' : 'medium';
     const totalContent = blogData.totalCount + newsData.totalCount;
     
     if (totalContent > 500000 || newsData.isTrending) return 'high';
@@ -574,13 +580,14 @@ export class KeywordAnalyzer {
 
   // ✅ 난이도 계산 (0-100)
   private calculateDifficulty(
-    blogData: { totalCount: number; topAuthority: string; avgInfluencer: number },
+    blogData: { totalCount: number | null; topAuthority: string; avgInfluencer: number },
     competition: string
   ): number {
     let difficulty = 0;
     
     // 블로그 수 기반
-    if (blogData.totalCount > 100000) difficulty += 40;
+    if (blogData.totalCount === null) difficulty += 25; // not known: the middle step
+    else if (blogData.totalCount > 100000) difficulty += 40;
     else if (blogData.totalCount > 50000) difficulty += 30;
     else if (blogData.totalCount > 10000) difficulty += 20;
     else difficulty += 10;
@@ -630,7 +637,7 @@ export class KeywordAnalyzer {
 
   // ✅ 분석 이유 생성
   private generateReasons(
-    blogData: { totalCount: number; topAuthority: string; recentPostCount: number },
+    blogData: { totalCount: number | null; topAuthority: string; recentPostCount: number },
     newsData: { totalCount: number; isTrending: boolean },
     competition: string,
     searchVolume: string,
@@ -674,7 +681,9 @@ export class KeywordAnalyzer {
     }
     
     // 블로그 수 정보
-    if (blogData.totalCount > 0) {
+    if (blogData.totalCount === null) {
+      reasons.push('📝 블로그 글 수는 알 수 없습니다. 네이버가 2027년 1월 25일부터 200개까지만 알려 줍니다.');
+    } else if (blogData.totalCount > 0) {
       reasons.push(`📝 관련 블로그 글: ${blogData.totalCount.toLocaleString()}개`);
     }
     
@@ -730,6 +739,7 @@ export class KeywordAnalyzer {
           if (analysis.naverAdData) {
             monthlySearchVolume = analysis.naverAdData.monthlyPcQcCnt + analysis.naverAdData.monthlyMobileQcCnt;
           }
+          if (analysis.blogCount === null) continue; // not known is no proof of few posts
           const blogCount = analysis.blogCount || 0;
 
           if (monthlySearchVolume > 0) {
@@ -898,6 +908,7 @@ export class KeywordAnalyzer {
             monthlySearchVolume = analysis.naverAdData.monthlyPcQcCnt + analysis.naverAdData.monthlyMobileQcCnt;
           }
           
+          if (analysis.blogCount === null) continue; // not known is no proof of few posts
           const blogCount = analysis.blogCount || 0;
 
           // ✅ [v1.4.64] 통합 스코어링 함수 사용
@@ -993,6 +1004,7 @@ export class KeywordAnalyzer {
             const analysis = await this.analyzeKeyword(keyword);
             let vol = 0;
             if (analysis.naverAdData) vol = analysis.naverAdData.monthlyPcQcCnt + analysis.naverAdData.monthlyMobileQcCnt;
+            if (analysis.blogCount === null) continue;
             const bc = analysis.blogCount || 0;
             let s = 0;
             if (vol > 0) {
@@ -1464,6 +1476,7 @@ export class KeywordAnalyzer {
               searchVolume = analysis.naverAdData.monthlyPcQcCnt + analysis.naverAdData.monthlyMobileQcCnt;
             }
             
+            if (analysis.blogCount === null) continue; // not known is no proof of few posts
             const blogCount = analysis.blogCount || 0;
 
             // ✅ [v1.4.64] 통합 스코어링 함수 사용 — if-else 하드코딩 제거
@@ -1573,6 +1586,7 @@ export class KeywordAnalyzer {
                 searchVolume = analysis.naverAdData.monthlyPcQcCnt + analysis.naverAdData.monthlyMobileQcCnt;
               }
               
+              if (analysis.blogCount === null) continue; // not known is no proof of few posts
               const blogCount = analysis.blogCount || 0;
 
               // ✅ [v1.4.64] 통합 스코어링 함수 사용

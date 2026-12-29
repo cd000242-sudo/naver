@@ -193,8 +193,11 @@ async function callWithFailover<T>(
       // quota → another app of the same mode (opt-in), else the other mode once.
       // [2026-11-03] HUB and the developer-center key are separate apps: the owner's HUB key answered 429 to every
       //   search (11/1 the same key worked; the site's 15-min jobs share it) and the legacy key was never tried.
-      next = (options.rotateOnQuota && !searchLimitsApply() ? nextSameModeCandidate(ordered, used, cred.mode) : undefined)
-        ?? ordered.find((c) => c.mode !== cred.mode && !used.includes(c));
+      // From 2027-01-25 NAVER restricts using a second key to get past the daily limit of the search API.
+      next = endpoint !== 'datalab' && searchLimitsApply()
+        ? undefined
+        : (options.rotateOnQuota ? nextSameModeCandidate(ordered, used, cred.mode) : undefined)
+          ?? ordered.find((c) => c.mode !== cred.mode && !used.includes(c));
     } else {
       break;                                        // network/5xx → another key changes nothing
     }
