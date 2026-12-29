@@ -31,6 +31,8 @@ import {
     extractBrandProductInfo,
 } from './brandStore/brandStoreDom.js';
 import { selectDecisionUsefulReviewTexts } from '../utils/reviewTextSelection.js';
+import { type StoreFirstPageProduct, watchStoreFirstPage } from '../../storeFirstPage.js';
+import { collectionFromFirstPage, FIRST_PAGE_STRATEGY } from './brandStore/brandFirstPage.js';
 
 // Puppeteer는 동적 import로 가져옴 (Electron 환경 호환)
 let puppeteer: typeof import('puppeteer');
@@ -42,6 +44,8 @@ export class BrandStoreProvider extends BaseProvider {
         /brand\.naver\.com/i,
     ];
 
+    private firstPage: { pageUrl: string; read(): Promise<StoreFirstPageProduct | null> } | null = null;
+
     readonly strategies: CollectionStrategy[] = [
         {
             name: 'puppeteer-direct',
@@ -49,8 +53,13 @@ export class BrandStoreProvider extends BaseProvider {
             execute: (url, options) => this.puppeteerStrategy(url, options),
         },
         {
-            name: 'mobile-og-meta',
+            name: FIRST_PAGE_STRATEGY,
             priority: 2,
+            execute: (url) => this.firstPageStrategy(url),
+        },
+        {
+            name: 'mobile-og-meta',
+            priority: 3,
             execute: (url, options) => this.ogMetaStrategy(url, options),
         },
     ];
@@ -91,6 +100,8 @@ export class BrandStoreProvider extends BaseProvider {
             const pageUrl = url.replace('m.brand.naver.com', 'brand.naver.com');
             console.log(`[BrandStore:Playwright] 🌐 상품 페이지 이동: ${pageUrl.substring(0, 60)}...`);
 
+            const firstPage = watchStoreFirstPage(page);
+            this.firstPage = { pageUrl, read: () => firstPage.read(pageUrl) };
             const navSuccess = await navigateWithRetry(page, pageUrl);
             if (!navSuccess) {
                 await releasePage(page);
@@ -160,6 +171,8 @@ export class BrandStoreProvider extends BaseProvider {
             });
             const representativeImage = await page.evaluate(collectRepresentativeImageUrl).catch(() => '');
             if (representativeImage) addImg(representativeImage, 'main');
+            const firstPageImages = (await firstPage.read(pageUrl))?.images ?? [];
+            firstPageImages.forEach((imageUrl, index) => addImg(imageUrl, index === 0 && allImages.length === 0 ? 'main' : 'gallery'));
 
             // ═══════════════════════════════════════════════════
             // PHASE 0: 갤러리 썸네일 클릭 → 큰 이미지 추출
@@ -188,7 +201,7 @@ export class BrandStoreProvider extends BaseProvider {
                     if (directThumbUrls.length > 0) {
                         console.log(`[BrandStore:Playwright] ⚡ 공식 갤러리 썸네일 ${directThumbUrls.length}개 즉시 수집 (upscale)`);
                     }
-                    const shouldClickThumbnails = directThumbUrls.length < Math.min(3, thumbImgs.length);
+                    const shouldClickThumbnails = Math.max(directThumbUrls.length, firstPageImages.length) < Math.min(3, thumbImgs.length);
                     if (!shouldClickThumbnails) {
                         console.log('[BrandStore:Playwright] ⚡ 공식 갤러리 URL 확보 완료 → 느린 클릭 polling 생략');
                     } else {
@@ -461,6 +474,13 @@ export class BrandStoreProvider extends BaseProvider {
                 error: (error as Error).message,
             };
         }
+    }
+
+    /** The page already received by the strategy above. It opens nothing. */
+    private async firstPageStrategy(url: string): Promise<CollectionResult> {
+        const startTime = Date.now();
+        const received = this.firstPage?.pageUrl === url.replace('m.brand.naver.com', 'brand.naver.com') ? this.firstPage : null;
+        return collectionFromFirstPage(received ? await received.read() : null, Date.now() - startTime);
     }
 
     /**

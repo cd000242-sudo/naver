@@ -94,4 +94,4 @@
 //   내용: 클로드 엔진만 새 지시문을 쓰고 다른 엔진은 종전 그대로다. 사실 확인·법적 안전 규칙은 남아 있다.
 //   품질 게이트를 새로 켜는 변경은 아니다.
 export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256 =
-  '247465902d600e03339687bffc9e478cd560bb2820df745565fc8bc1eafc08b1' as const;
+  'e63e7b752a53050ec15a81145add3e98e8ecb792d11b6453b2274b591ec642dc' as const;

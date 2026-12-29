@@ -8,6 +8,7 @@ import { stripReviewOptionLabel } from '../content/reviewMaterialHygiene.js';
 import { looksLikeStoreErrorPage } from './storeCrawlSanity.js';
 import { StoreProductGoneError, waitForStoreProduct } from './storeProductGone.js';
 import { type StoreFirstPageProduct, watchStoreFirstPage } from './storeFirstPage.js';
+import { holdStoreRefusal, STORE_ANSWER_WAIT_MS } from './storeRefusalHold.js';
 import puppeteer from 'puppeteer-extra';
 import StealthPlugin from 'puppeteer-extra-plugin-stealth';
 import axios from 'axios';
@@ -731,8 +732,8 @@ export interface AffiliateProductInfo {
 }
 
 /**
- * [2026-12-29] The store page turned into "no such product". When its first page carried the product, that is the answer;
- * otherwise the product really is gone and the error goes on.
+ * [2026-12-29] NAVER refused the page's second product request, or the page turned into "no such product". When its first
+ * page carried the product, that is the answer; otherwise the product really is gone and the error goes on.
  */
 async function productFromFirstPage(
     reason: unknown,
@@ -742,7 +743,7 @@ async function productFromFirstPage(
 ): Promise<AffiliateProductInfo> {
     const product = reason instanceof StoreProductGoneError ? await firstPage.read(storeUrl) : null;
     if (!product) throw reason;
-    console.log(`[AffiliateCrawler] ✅ 화면은 「상품이 존재하지 않습니다」로 바뀌었지만 처음 온 페이지에 상품이 있음: "${product.name}" (${product.price.toLocaleString()}원, 이미지 ${product.images.length}장)`);
+    console.log(`[AffiliateCrawler] ✅ 네이버가 상품 재요청을 거절해 처음 온 페이지에서 읽음: "${product.name}" (${product.price.toLocaleString()}원, 이미지 ${product.images.length}장)`);
     return {
         name: product.name,
         price: product.price,
@@ -2564,6 +2565,7 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
         bcPage = await createPage();
         await warmup(bcPage);
         const firstPage = watchStoreFirstPage(bcPage);
+        const refusal = await holdStoreRefusal(bcPage, firstPage);
 
         console.log(`[AffiliateCrawler] 🌐 brandconnect 페이지 로딩...`);
         try {
@@ -2645,9 +2647,11 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
 
           // SPA 렌더링 대기
           try {
+            if (await refusal.refused(STORE_ANSWER_WAIT_MS)) throw new StoreProductGoneError();
             if (await waitForStoreProduct(bcPage, STORE_SELECTORS.waitFor, 8000) === 'timeout') {
               console.log('[AffiliateCrawler] ⚠️ 상품명 셀렉터 대기 타임아웃, 계속 진행');
             }
+            if (await refusal.refused(0)) throw new StoreProductGoneError();
           } catch (gone) {
             const product = await productFromFirstPage(gone, firstPage, resolvedUrl, rawUrl);
             await releasePage(bcPage);
@@ -3154,6 +3158,7 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
                 page = await createPage();
                 await warmup(page);
                 const firstPage = watchStoreFirstPage(page);
+                const refusal = await holdStoreRefusal(page, firstPage);
 
 
                 // ✅ [2026-02-01] 자연스러운 마우스 움직임 (베지어 곡선)
@@ -3189,11 +3194,13 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
                 // SPA 렌더링 대기 - 사용자 제공 셀렉터 사용
                 console.log('[AffiliateCrawler] ⏳ 상품 정보 렌더링 대기...');
                 try {
+                    if (await refusal.refused(STORE_ANSWER_WAIT_MS)) throw new StoreProductGoneError();
                     if (await waitForStoreProduct(page, 'h3.DCVBehA8ZB, .P2lBbUWPNi h3', 10000) === 'ready') {
                         console.log('[AffiliateCrawler] ✅ 상품명 셀렉터 발견!');
                     } else {
                         console.log('[AffiliateCrawler] ⚠️ 상품명 셀렉터 타임아웃');
                     }
+                    if (await refusal.refused(0)) throw new StoreProductGoneError();
                 } catch (gone) {
                     const product = await productFromFirstPage(gone, firstPage, resolvedUrl, resolvedUrl);
                     await releasePage(page);
