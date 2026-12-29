@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T14:05:15.382Z",
+ "builtAt": "2026-12-29T14:15:19.763Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "새해",
@@ -44,34 +44,34 @@
    ]
   },
   {
-   "keyword": "mbc",
+   "keyword": "정청래 김민석 징계 기각",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 18,
-   "recent20": 10,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T13:42:00.000Z",
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-29T12:52:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "김구라, 생방송서 신정환 이름 꺼냈다…'라스' 공로상에 소환 (MBC 연예대...",
-     "press": "xportsnews.com",
+     "title": "정청래, 김민석 징계 기각 작심 비판…\"면죄부 준 것\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-29T14:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414036?sid=100"
+    },
+    {
+     "title": "최민희 지역 간 정청래 \"김민석 면죄부 준 것…당 통합 지장\"",
+     "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-29T14:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094355"
+     "link": "https://n.news.naver.com/mnews/article/437/0000527956?sid=100"
     },
     {
-     "title": "주우재, 베스트 엔터테이너상…허경환 폭소 [MBC방송연예대상]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T14:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009371392"
-    },
-    {
-     "title": "주우재 “이제 나만 총각” 허경환 결혼 언급 유행어 발사 (MBC 방송연예...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-29T13:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001201262"
+     "title": "정청래, 김민석 징계 기각에 \"면죄부 준 것‥당내 통합에도 지장\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-29T13:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545196?sid=100"
     }
    ]
   },
@@ -81,62 +81,62 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 20,
+   "articles90": 18,
    "recent20": 3,
    "press": 12,
-   "firstArticleAt": "2026-12-29T12:42:00.000Z",
+   "firstArticleAt": "2026-12-29T12:49:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
+    {
+     "title": "[포토뉴스] 평창군시설관리공단, 2026년 지방공공기관 혁신경진대회 '혁...",
+     "press": "gw.newdaily.co.kr",
+     "publishedAt": "2026-12-29T14:12:00.000Z",
+     "link": "https://gw.newdaily.co.kr/site/data/html/2026/12/29/2026122950383.html"
+    },
+    {
+     "title": "경남도의회 2차 공공기관 이전 결정 강력 반발",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-29T14:10:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089090"
+    },
     {
      "title": "공공기관 빠져나가는 4곳 중 3곳은 與지역구… 의원들 속앓이",
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-29T14:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001894171?sid=100"
-    },
-    {
-     "title": "평택시, 공공·민간 건설현장 지역업체 참여 확대",
-     "press": "newstown.co.kr",
-     "publishedAt": "2026-12-29T13:49:00.000Z",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727107"
-    },
-    {
-     "title": "[공공기관 이전]경남 홀대에 성난 도민들 ′정부 규탄′",
-     "press": "mbcgn.kr",
-     "publishedAt": "2026-12-29T13:46:00.000Z",
-     "link": "https://mbcgn.kr/01_new/new01_view.asp?idx=413271"
     }
    ]
   },
   {
-   "keyword": "인하대 학생총회",
+   "keyword": "계명대 학생총회 대법원장 탄핵",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-29T12:36:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T12:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인하대 학생총회 개회…'曺탄핵 규탄 결의·시국선언' 등 3개 안건 상정",
+     "title": "'탄핵 반발' 전국 대학 20여 곳 총회...전국 의견수렴 진행",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-29T13:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453695?sid=102"
+    },
+    {
+     "title": "계명대 학생총회서 조 탄핵 규탄안 가결 99.5%[초유의 대법원장 탄핵]",
      "press": "fnnews.com",
-     "publishedAt": "2026-12-29T13:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626320?sid=102"
+     "publishedAt": "2026-12-29T13:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626315?sid=102"
     },
     {
-     "title": "인하대에서 열린 학생총회",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T13:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371386?sid=102"
-    },
-    {
-     "title": "한파 속 열리는 인하대 학생총회",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T13:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371385?sid=102"
+     "title": "“침묵하면 미래 없다”…계명대 ‘曺 탄핵 규탄’ 뒤 거리로 나섰다",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-29T13:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576012?sid=102"
     }
    ]
   },
@@ -145,10 +145,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T12:38:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-29T12:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -177,10 +177,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T12:38:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T12:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,17 +205,55 @@
    ]
   },
   {
+   "keyword": "MBC 방송연예대상 참석한",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T12:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김구라, 수상소감서 신정환 언급…천 회 앞둔 '라스' 공로상 [MBC 방송연...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-29T13:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413336"
+    },
+    {
+     "title": "김대호 'MBC의 집나간 아들'[엑's HD포토]",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-29T13:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094340"
+    },
+    {
+     "title": "[조이숏] 연예대상 참석한 역주행의 아이콘 베스티 #shorts",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-29T13:28:00.000Z",
+     "link": "http://www.joynews24.com/view/9993242"
+    }
+   ]
+  },
+  {
    "keyword": "압수수색",
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T12:38:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T12:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘세무냥이’ 여자친구 집 압수수색…‘공범’으로 지목",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-29T14:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843391?sid=102"
+    },
     {
      "title": "조석래 사망 의혹 영장심의위도 '불청구 적정'…경찰 추가 압수수색 제...",
      "press": "gokorea.kr",
@@ -227,12 +265,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-29T13:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012322548?sid=102"
-    },
-    {
-     "title": "산림사업 뇌물수수 혐의 영덕군청 압수수색",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T12:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322525?sid=102"
     }
    ]
   },
@@ -243,7 +275,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-29T12:54:00.000Z",
    "exclusive": false,
@@ -270,14 +302,78 @@
    ]
   },
   {
+   "keyword": "철도망",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T13:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국가철도망 21조 반영…경북도, 도로·철도사업 유공 시상",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-29T14:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795757"
+    },
+    {
+     "title": "성복임 도의원, \"신분당선 군포 연장, 국가철도망 추가검토 계기로 속도...",
+     "press": "joygm.com",
+     "publishedAt": "2026-12-29T13:18:00.000Z",
+     "link": "http://www.joygm.com/news/articleView.html?idxno=215763"
+    },
+    {
+     "title": "‘세종 연결선’ 등 국가철도망 구축계획 확정·고시",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T13:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322550?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "튀르키예 쿠바 망명 제안 부인",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T13:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "튀르키예 \"쿠바 지도부 망명 제안 받은 적 없다\"… 美 공습에 반대",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-29T14:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974368?sid=104"
+    },
+    {
+     "title": "튀르키예 \"쿠바 지도부 망명 제안 받은 적 없어\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T13:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004225044?sid=104"
+    },
+    {
+     "title": "튀르키예 \"美, 쿠바 지도부 망명 받아달라 요청한 적 없어\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T13:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371382?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "ai 데이터 센터",
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T12:38:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-29T12:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -304,7 +400,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 523,
+  "flagged": 526,
   "matched": 211,
   "avgLeadMin": 1056,
   "recent": [
