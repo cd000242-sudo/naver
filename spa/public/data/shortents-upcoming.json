@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T20:37:47.283Z",
+ "builtAt": "2026-12-29T20:47:51.646Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "ai",
    "sources": [
     "google"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T20:00:00.000Z",
-   "exclusive": false,
+   "articles90": 27,
+   "recent20": 8,
+   "press": 15,
+   "firstArticleAt": "2026-12-29T20:01:00.000Z",
+   "exclusive": true,
    "capped": true,
    "samples": [
     {
-     "title": "[2026 中 AI] 막힌 길 위에 세운 국산 생태계…반도체 자립의 '절반의 성...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-29T20:36:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026122917255067350c8c1c064d_1"
+     "title": "[핫이슈] 北 IT 인력, AI로 신분 위조해 日 업체 잠입…'노트북 농장' 정...",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-29T20:46:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95907"
     },
     {
-     "title": "“AI가 리만 가설 풀었다고 인간의 패배?…인간 지성의 확장”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T20:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432509?sid=105"
+     "title": "경복대 AID사업단, 'AI 자동화 공모전 최종 발표회·시상식' 열어…8개 ...",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-29T20:46:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733733"
     },
     {
-     "title": "AI 옥외광고 기업 드래프타입, 30억 규모 시리즈B 투자 유치",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-29T20:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697782?sid=101"
+     "title": "\"4개월이면 정수리 빽빽\" AI 가짜의사 활개",
+     "press": "dailymedi.com",
+     "publishedAt": "2026-12-29T20:46:00.000Z",
+     "link": "https://www.dailymedi.com/news/news_view.php?wr_id=944156"
     }
    ]
   },
   {
    "keyword": "조희대 탄핵 규탄",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 7,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T19:08:00.000Z",
+   "recent20": 8,
+   "press": 9,
+   "firstArticleAt": "2026-12-29T19:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "제주대 총학생회장 첫 탄핵…전국 대학 밤샘 규탄 결의 [초유의 대법원...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T20:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626343?sid=102"
+    },
+    {
+     "title": "충북대, 대법원장 탄핵소추 규탄 결의…후속 안건은 정족수 못 채워 12시...",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-29T20:42:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1519103"
+    },
     {
      "title": "'탄핵 규탄' 뺀 제주대 총학생회장 탄핵안 가결",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-29T20:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000941024?sid=102"
-    },
-    {
-     "title": "정족수 채우고도 2시간 더 토론…홍익대 '조희대 탄핵 규탄' 98.8% 찬성 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T20:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626341?sid=102"
-    },
-    {
-     "title": "자정 넘어 가까스로 문 연 서울교대 학생총회…'탄핵소추 규탄' 93% 찬성...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T20:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626342?sid=102"
     }
    ]
   }
