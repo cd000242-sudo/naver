@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T19:37:24.110Z",
+ "builtAt": "2026-12-29T19:47:28.428Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "ai",
    "sources": [
     "google"
    ],
-   "articles90": 36,
+   "articles90": 35,
    "recent20": 16,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T18:32:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-29T18:47:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "AI '빚의 역습'...빅테크 부도보험료 사상 최고",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-29T19:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000551988?sid=101"
+    },
+    {
+     "title": "구글 \"해커에 제미나이 AI 코드 탈취…모델 변조·데이터 접근 흔적은 없...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T19:41:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000047"
+    },
     {
      "title": "KAIST ‘자율주행 AI’ 엔비디아 대회서 혁신상",
      "press": "donga.com",
      "publishedAt": "2026-12-29T19:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003773379?sid=102"
-    },
-    {
-     "title": "“생각 먼저, AI는 그 다음”… 초중고 ‘AI 가이드’ 나와",
-     "press": "donga.com",
-     "publishedAt": "2026-12-29T19:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773377?sid=102"
-    },
-    {
-     "title": "AI 교육 속도… 5극3특 맞춰 ‘정주형 인재’ 양성",
-     "press": "donga.com",
-     "publishedAt": "2026-12-29T19:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773358?sid=102"
     }
    ]
   },
@@ -49,23 +49,23 @@
     "nate"
    ],
    "articles90": 13,
-   "recent20": 3,
+   "recent20": 2,
    "press": 7,
    "firstArticleAt": "2026-12-29T18:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경기 대학가도 '조희대 탄핵소추 규탄' 결의안 잇따라 가결(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T19:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371447?sid=102"
-    },
-    {
      "title": "탄핵 앞장서면 '공천 가점'·반대하면 '징계'… 김민석의 정면돌파",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-29T19:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000974388?sid=100"
+    },
+    {
+     "title": "경기 대학가도 '조희대 탄핵소추 규탄' 결의안 잇따라 가결(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T19:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371447?sid=102"
     },
     {
      "title": "한동대 학생들 캠퍼스 밖으로…31일 포항서 탄핵 규탄 행진",
@@ -74,11 +74,43 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003172020?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "쿠바, 美 공격 반대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T18:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 쿠바 공습에… 존재감 과시 루비오-침묵한 밴스 ‘엇갈린 행보’",
+     "press": "donga.com",
+     "publishedAt": "2026-12-29T19:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773414?sid=104"
+    },
+    {
+     "title": "우크라 “美의 쿠바 공습으로 푸틴 공세 대담해질 것”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-29T19:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773367?sid=104"
+    },
+    {
+     "title": "중·러 안보리서 미 규탄…서방 동맹들도 등 돌려 [美, 쿠바 공습]",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T19:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626335?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 538,
+  "flagged": 539,
   "matched": 211,
   "avgLeadMin": 658,
   "recent": [
