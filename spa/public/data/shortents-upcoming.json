@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-28T23:59:41.124Z",
+ "builtAt": "2026-12-29T00:09:44.875Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "쿠바 공습과 반도체 규제",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 55,
-   "recent20": 16,
-   "press": 48,
-   "firstArticleAt": "2026-12-28T22:31:00.000Z",
+   "articles90": 52,
+   "recent20": 8,
+   "press": 46,
+   "firstArticleAt": "2026-12-28T22:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,146 +43,87 @@
    ]
   },
   {
-   "keyword": "공공기관 이전",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 56,
-   "recent20": 14,
-   "press": 46,
-   "firstArticleAt": "2026-12-28T22:30:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "李 \"서울 사무실·주택 비라고 공공기관 이전하는 것\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-28T23:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001087677?sid=100"
-    },
-    {
-     "title": "공공기관 174곳 지방으로…일자리·자본 분산해 지역경제 키워야",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-28T23:56:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=132016"
-    },
-    {
-     "title": "대구 북구, 2차 공공기관 지방이전 유치 본격화…후보지 3곳 선정",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-28T23:56:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100203"
-    }
-   ]
-  },
-  {
-   "keyword": "황희찬 이달의 골",
+   "keyword": "트럼프 돈로주의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-28T22:30:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "황희찬, 샬케 데뷔골로 분데스리가 ‘이달의 골’ 수상",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-28T23:56:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/021/0002843126"
-    },
-    {
-     "title": "12경기 만에 데뷔골… 샬케 황희찬, 분데스리가 이달의 골 선정",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-28T23:56:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899099"
-    },
-    {
-     "title": "황희찬, 샬케 이적 후 첫 골로 분데스리가 '이달의 골' 수상",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-28T23:55:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100073"
-    }
-   ]
-  },
-  {
-   "keyword": "쿠바 교민 안전 확인",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-28T22:35:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-28T22:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "외교부 \"쿠바 교민 20여 명 모두 안전\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-28T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940713?sid=100"
+     "title": "트럼프의 쿠바 공습··· 정치적 '도박'이 부를 4대 시나리오",
+     "press": "greenpostkorea.co.kr",
+     "publishedAt": "2026-12-29T00:08:00.000Z",
+     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308497"
     },
     {
-     "title": "쿠바 현지 교민 20여명 모두 안전 확인…외교부, 출국 권고",
-     "press": "kado.net",
-     "publishedAt": "2026-12-28T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219565?sid=100"
+     "title": "전쟁 중독 트럼프…이란 이어 쿠바까지",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-28T23:54:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125093"
     },
     {
-     "title": "외교부, 美돌연 공습에 심야 회의…\"쿠바 교민 20여명 모두 안전\"",
-     "press": "view.asiae.co.kr",
+     "title": "선거 참패 아랑곳 않는 트럼프의 전쟁 본능…\"돈로주의 폭주\"",
+     "press": "news1.kr",
      "publishedAt": "2026-12-28T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005861804?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009369286?sid=104"
     }
    ]
   },
   {
-   "keyword": "CXMT 군사기업 제외",
+   "keyword": "美 쿠바 공습에 긴급회의 개최",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-28T22:46:00.000Z",
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-28T22:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "中 CXMT, 美 군사기업 명단서 제외…수출 규제와 별건",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-28T23:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002451186?sid=105"
-    },
-    {
-     "title": "美 국방부, 中 CXMT 블랙리스트서 제외⋯D램 경쟁 격화 우려",
+     "title": "美 쿠바 공습에 국제사회 우려·규탄…중·러, 안보리 긴급 소집 [美 쿠...",
      "press": "etoday.co.kr",
-     "publishedAt": "2026-12-28T23:08:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666110"
+     "publishedAt": "2026-12-28T23:58:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666153"
     },
     {
-     "title": "\"美, '中 D램 최대업체' CXMT 군사기업 명단서 제외\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-28T23:00:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036066"
+     "title": "中·러, 美 쿠바 공습에 공동 대응...유엔 안보리 긴급회의 소집",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-28T23:56:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573914"
+    },
+    {
+     "title": "美 쿠바 공습에...외교부 \"현지 교민 20여명 전원 안전 확인\"",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-28T23:52:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573911"
     }
    ]
   },
   {
    "keyword": "이동건",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-28T22:35:00.000Z",
+   "firstArticleAt": "2026-12-28T22:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'이동건과 이혼' 조윤희 \"재혼 원하지 않아…한 번으로 족해\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T00:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005461221"
+    },
     {
      "title": "조윤희, 이동건과 이혼했어도 결혼 추천…정작 재혼은 “한 번으로 족해...",
      "press": "sports.donga.com",
@@ -195,177 +135,107 @@
      "press": "mediafine.co.kr",
      "publishedAt": "2026-12-28T23:02:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97597"
-    },
-    {
-     "title": "‘이혼’ 조윤희, 결국 이동건과 결혼생활 입 열었다 “재혼 안해…한 ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-28T22:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659148"
     }
    ]
   },
   {
-   "keyword": "이수근 첫째 아들 졸업",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-28T22:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이수근 아들, 한림예고 졸업한다…\"일박이가 어느덧\"",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-28T23:22:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110581250431"
-    },
-    {
-     "title": "'아이돌 연습생 출신' 이수근 아들, 벌써 교복 벗는다…'일박이' 폭풍성...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-28T22:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004136713"
-    },
-    {
-     "title": "이수근 아들, 고등학교 졸업한다 \"일박이가 어느덧…\" [★한컷]",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-28T22:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058049"
-    }
-   ]
-  },
-  {
-   "keyword": "지드래곤 산타 변신",
+   "keyword": "법적 대응 예고",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-28T22:36:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-28T23:07:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "지드래곤, 산타 변신..스태프 전원에 '명품' 선물 \"PPL 아냐\" 통큰 플렉...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-28T23:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659159"
+     "title": "가해 예고에 가족 연락처 거래까지···하이브 아이돌 수난 [가요판]",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-28T23:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001157190"
     },
     {
-     "title": "지드래곤 '산타' 변신...스태프들에 '72만원' 이어폰 선물",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-28T23:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005461192"
+     "title": "에이티즈 측, 열애설 등 악성 루머에 강경 대응…\"합의·선처 없다\"[공식...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-28T23:26:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1798500174533408007"
     },
     {
-     "title": "지드래곤, 스태프 위해 통 큰 플렉스…명품 선물 건네며 \"PPL 아냐\"",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-28T22:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790831"
-    }
-   ]
-  },
-  {
-   "keyword": "영호, 옥순 폭로 후 여친 전화",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-28T22:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[전문]31기 옥순 \"영호 여친 사진 파묘..XX, XXX\" 욕설 분노[스타이슈]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-28T23:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498571"
-    },
-    {
-     "title": "31기 영호 \"현 여친 울면서 전화..옥순, 막무가내로 병원 찾아와\" 폭로 ...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-28T22:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498563"
-    },
-    {
-     "title": "옥순 폭로·현 여친 눈물까지…31기 영호, 결국 입열었다 \"부탁과 협박 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-28T22:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094037"
+     "title": "에이티즈 산, 열애설 즉각 부인…소속사 법적 대응 예고",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-28T23:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/055/0001413813"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 488,
-  "matched": 209,
-  "avgLeadMin": 1584,
+  "flagged": 487,
+  "matched": 217,
+  "avgLeadMin": 1684,
   "recent": [
    {
-    "keyword": "기업 체감경기 하락",
-    "hitKeyword": "기업 체감경기 하락",
-    "hitAt": "2026-12-29T08:30:00+09:00",
-    "leadMin": 111
+    "keyword": "이재명 대통령 발언",
+    "hitKeyword": "쿠바 대통령 대응",
+    "hitAt": "2026-12-29T09:00:00+09:00",
+    "leadMin": 9934
    },
    {
-    "keyword": "재건축",
-    "hitKeyword": "재건축 환수 재검토",
-    "hitAt": "2026-12-29T08:00:00+09:00",
-    "leadMin": 8528
+    "keyword": "이재명 대통령 국무회의",
+    "hitKeyword": "쿠바 대통령 대응",
+    "hitAt": "2026-12-29T09:00:00+09:00",
+    "leadMin": 9913
    },
    {
-    "keyword": "중국 SK하이닉스 협력",
-    "hitKeyword": "SK하이닉스 목표가 전망",
-    "hitAt": "2026-12-29T07:30:00+09:00",
-    "leadMin": 1078
+    "keyword": "이재명 대통령",
+    "hitKeyword": "쿠바 대통령 대응",
+    "hitAt": "2026-12-29T09:00:00+09:00",
+    "leadMin": 9807
    },
    {
-    "keyword": "안보리 긴급회의",
-    "hitKeyword": "쿠바 공습 안보리 회의",
-    "hitAt": "2026-12-29T07:30:00+09:00",
-    "leadMin": 21
+    "keyword": "이재명 대통령 임명장 수여",
+    "hitKeyword": "쿠바 대통령 대응",
+    "hitAt": "2026-12-29T09:00:00+09:00",
+    "leadMin": 1248
    },
    {
-    "keyword": "유엔 안보리 긴급회의",
-    "hitKeyword": "쿠바 공습 안보리 회의",
-    "hitAt": "2026-12-29T07:30:00+09:00",
-    "leadMin": 1
+    "keyword": "이재명 대통령 임명장",
+    "hitKeyword": "쿠바 대통령 대응",
+    "hitAt": "2026-12-29T09:00:00+09:00",
+    "leadMin": 1218
    },
    {
-    "keyword": "2026년 12월 29일 운세",
-    "hitKeyword": "12월 29일 운세",
-    "hitAt": "2026-12-29T07:00:00+09:00",
-    "leadMin": 11
+    "keyword": "쿠바 대통령",
+    "hitKeyword": "쿠바 대통령 대응",
+    "hitAt": "2026-12-29T09:00:00+09:00",
+    "leadMin": 926
    },
    {
-    "keyword": "조석래 회장 사망 의혹",
-    "hitKeyword": "조석래 사인 수사",
-    "hitAt": "2026-12-29T07:00:00+09:00",
-    "leadMin": 11
+    "keyword": "쿠바 대통령 침략 격퇴",
+    "hitKeyword": "쿠바 대통령 대응",
+    "hitAt": "2026-12-29T09:00:00+09:00",
+    "leadMin": 665
    },
    {
-    "keyword": "삼성",
-    "hitKeyword": "삼성 하이닉스 주가 전망",
-    "hitAt": "2026-12-29T06:30:00+09:00",
-    "leadMin": 333
+    "keyword": "쿠바 대통령, 제한적 타격 준비",
+    "hitKeyword": "쿠바 대통령 대응",
+    "hitAt": "2026-12-29T09:00:00+09:00",
+    "leadMin": 655
    },
    {
-    "keyword": "트럼프 쿠바 공격",
-    "hitKeyword": "쿠바 공격 환율 상승",
-    "hitAt": "2026-12-29T06:30:00+09:00",
-    "leadMin": 21
+    "keyword": "황희찬 이달의 골 수상",
+    "hitKeyword": "황희찬 이달의 골",
+    "hitAt": "2026-12-29T09:00:00+09:00",
+    "leadMin": 51
    },
    {
-    "keyword": "힌턴 AI 체르노빌 경고",
-    "hitKeyword": "AI 대부 재앙 경고",
-    "hitAt": "2026-12-29T06:00:00+09:00",
-    "leadMin": 988
+    "keyword": "옥순, 영호 공개 폭로 시작",
+    "hitKeyword": "31기 영호 옥순 폭로",
+    "hitAt": "2026-12-29T09:00:00+09:00",
+    "leadMin": 51
    }
   ]
  }
