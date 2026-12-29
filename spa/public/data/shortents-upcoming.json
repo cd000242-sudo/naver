@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T02:20:37.813Z",
+ "builtAt": "2026-12-29T02:30:41.807Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 88,
-   "recent20": 17,
-   "press": 76,
-   "firstArticleAt": "2026-12-29T00:54:00.000Z",
+   "articles90": 87,
+   "recent20": 13,
+   "press": 75,
+   "firstArticleAt": "2026-12-29T01:08:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "李대통령 \"조직 이기주의에 흔들려선 안돼\" 공공기관 이전 강행 의지",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-29T02:18:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83500"
+     "title": "\"장애물 많다\" 李 대통령 발언에…한동훈 \"장애물은 오직 민심\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-29T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005370862?sid=100"
     },
     {
-     "title": "李대통령 \"국민주권정부, 내년 핵심 국정과제는 국토균형발전\"",
-     "press": "efnews.co.kr",
-     "publishedAt": "2026-12-29T02:16:00.000Z",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=135140"
+     "title": "이재명 대통령의 '패싸움 소집'…국민과 제대로 한판? [박영국의 디스]",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T02:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171656?sid=100"
     },
     {
-     "title": "李대통령 \"국민 약속 지키는데 방해·장애물 너무 많아…'돌맹이' 도움...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-29T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005861958?sid=100"
+     "title": "이 대통령 '공공기관 지방 이전'…\"시대적 과업, 정부 역량 총집중 해야...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-29T02:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002397085?sid=100"
     }
    ]
   },
@@ -47,62 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 54,
-   "recent20": 8,
-   "press": 34,
-   "firstArticleAt": "2026-12-29T00:53:00.000Z",
+   "articles90": 55,
+   "recent20": 9,
+   "press": 35,
+   "firstArticleAt": "2026-12-29T01:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한 총리, 무안 참사 2주기 \"유해 제대로 수습 못해 사죄…책임 분명히\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369793?sid=100"
+     "title": "이 대통령, 여객기 참사 2주기 사죄…\"초기 부실수습 포함 철저히 규명...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940767?sid=100"
     },
     {
-     "title": "12·29 여객기 참사 2주기 기억식 거행",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T02:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261229000522"
-    },
-    {
-     "title": "\"2년의 기다림, 이제는 진실을\"…12·29 여객기 참사 2주기 기억식 엄수",
+     "title": "12·29 여객기 참사 유가족 \"대통령, 국가 책임 인정하고 사과하라\"",
      "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T02:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224800?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 총선 가점",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 31,
-   "recent20": 4,
-   "press": 30,
-   "firstArticleAt": "2026-12-29T00:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민석, 탄핵 추진 앞장선 의원에 총선 공천 가점 시사",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-29T02:14:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107763"
+     "publishedAt": "2026-12-29T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224807?sid=102"
     },
     {
-     "title": "김민석, 조희대 탄핵 앞장선 의원에 공천 가점 제안",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-29T02:14:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548645"
-    },
-    {
-     "title": "‘친문’ 임종석 “잘못 끼운 단추 풀어야”… 김민석, ‘탄핵 앞장’ ...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-29T02:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186569?sid=100"
+     "title": "179명이 가족 품 떠난 그날... ‘12·29 여객기 참사 2주기 기억식’",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-29T02:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018105?sid=102"
     }
    ]
   },
@@ -111,62 +79,126 @@
    "sources": [
     "google"
    ],
-   "articles90": 19,
+   "articles90": 21,
    "recent20": 6,
-   "press": 18,
-   "firstArticleAt": "2026-12-29T00:54:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-29T01:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강화군 고향사랑기부금 3억 원 돌파… 제도 시행 이후 역대 최고",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-29T02:18:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088961"
+     "title": "연천군청소년육성재단, 고향사랑기부금으로 수소전기버스 도입",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-29T02:26:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100846"
     },
     {
-     "title": "강화군, 고향사랑기부금 3억 원 돌파…‘기부에서 지역 성장으로’ 기금...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-29T02:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/382/0001313009?sid=102"
+     "title": "롯데멤버스, 고향사랑기부 혜택 확대…전남광주 동구 10만원 기부 시 15...",
+     "press": "seoultimes.news",
+     "publishedAt": "2026-12-29T02:22:00.000Z",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000104125"
     },
     {
-     "title": "이상설 엘에스공간정보 대표, 진천군 고향사랑기부금 300만원 기탁",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T02:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014411857?sid=102"
+     "title": "진안군, 연말 고향사랑기부 잇따라…기업·단체서 2365만원 기탁",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T02:19:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261229000527"
     }
    ]
   },
   {
-   "keyword": "KOVO, OK저축은행 입장 요구",
+   "keyword": "이소라 정오 DJ 복귀",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 3,
+   "articles90": 17,
+   "recent20": 4,
    "press": 16,
-   "firstArticleAt": "2026-12-29T00:52:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-29T01:01:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "OK저축은행 '구단 해체' 언급에 KOVO 공식 입장 요구",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-29T02:08:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011328"
+     "title": "이소라, '정오의 희망곡' 진행…MBC 라디오, 17년만 복귀",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-29T02:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133529"
     },
     {
-     "title": "프로배구 주말경기 안 늘리면 해체? … KOVO, OK저축은행에 공개 답변 요...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-29T02:08:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950100.html"
+     "title": "이소라, 17년 만에 MBC 라디오 복귀…‘정오의 희망곡’ DJ 맡는다",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-29T02:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000765031"
     },
     {
-     "title": "OK저축은행 '구단 해체' 발언 파장…배구연맹 \"공식 입장 밝혀라\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T02:08:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/422/0000940762"
+     "title": "가수 이소라, 17년 만에 MBC 라디오 디제이로",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-29T02:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838994?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "방학",
+   "sources": [
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T01:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경기도서관, 한국은행과 겨울방학 어린이 경제교육 진행",
+     "press": "ibabynews.com",
+     "publishedAt": "2026-12-29T02:28:00.000Z",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159145"
+    },
+    {
+     "title": "광명시, 초·중학생 겨울방학 디지털·메이킹 특강",
+     "press": "ibabynews.com",
+     "publishedAt": "2026-12-29T02:26:00.000Z",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159139"
+    },
+    {
+     "title": "시흥 남부권 도서관 6곳, 겨울방학 어린이 독서교실 진행",
+     "press": "ibabynews.com",
+     "publishedAt": "2026-12-29T02:26:00.000Z",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159141"
+    }
+   ]
+  },
+  {
+   "keyword": "셀트리온, 자가면역 신약 임상 1상 신청",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T01:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "셀트리온, 항암제 넘어 자가면역질환 신약 개발 확대..‘CT-P77’ 임상 1...",
+     "press": "kpenews.com",
+     "publishedAt": "2026-12-29T02:30:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4378028"
+    },
+    {
+     "title": "셀트리온, 자가면역질환 신약 'CT-P77' 韓·美 IND 제출",
+     "press": "medipana.com",
+     "publishedAt": "2026-12-29T02:12:00.000Z",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=425352"
+    },
+    {
+     "title": "셀트리온, ‘CT-P77’ 임상1상 신청…“신약 5종 구축”",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-29T02:10:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261229500315"
     }
    ]
   },
@@ -175,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T00:51:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T01:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -203,98 +235,98 @@
    ]
   },
   {
-   "keyword": "방학",
-   "sources": [
-    "google"
-   ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-29T00:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "방학1구역 재개발조합 추진위원회 예비신탁사(우선협상대상자) 선정 입...",
-     "press": "arunews.com",
-     "publishedAt": "2026-12-29T02:08:00.000Z",
-     "link": "https://www.arunews.com/news/articleView.html?idxno=71362"
-    },
-    {
-     "title": "성동구, 창의예술놀터 '겨울방학 프로그램' 운영… 유아동 예술 체험 확...",
-     "press": "cnbizm.com",
-     "publishedAt": "2026-12-29T02:06:00.000Z",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=326256"
-    },
-    {
-     "title": "겨울방학 앞둔 식음료업계, '성분·캐릭터' 앞세워 키즈 음료 시장 공략",
-     "press": "ftoday.co.kr",
-     "publishedAt": "2026-12-29T01:58:00.000Z",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=373074"
-    }
-   ]
-  },
-  {
-   "keyword": "한화시스템 AI 개발 착수",
+   "keyword": "구단 해체 공식 입장 요구",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T00:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한화시스템, ‘자율전투 AI’ 개발 착수",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-29T02:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697496?sid=101"
-    },
-    {
-     "title": "한화시스템, LLM 기반 국방 AI 개발 착수… 무인전력 자율협업 구현",
-     "press": "koreaittimes.com",
-     "publishedAt": "2026-12-29T01:50:00.000Z",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160608"
-    },
-    {
-     "title": "한화시스템, ‘자율전투 AI’ 개발 착수…유·무인 복합체계 고도화",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-29T01:50:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612291037173140ea14faf6f5_1"
-    }
-   ]
-  },
-  {
-   "keyword": "이소라 정오 DJ 복귀",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
+   "articles90": 11,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T00:58:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-29T01:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이소라, '정오의 희망곡' DJ 발탁…김신영 빈자리 채운다",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T01:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005461299"
+     "title": "OK저축은행 '구단 해체' 발언 파장…배구연맹 \"공식 입장 밝혀라\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T02:08:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/422/0000940762"
     },
     {
-     "title": "이소라, '정오의 희망곡' DJ 발탁…17년 만에 MBC 라디오 복귀",
+     "title": "OK저축은행 '구단 해체' 언급에 KOVO 공식 입장 요구",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-29T02:08:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011328"
+    },
+    {
+     "title": "프로배구 주말경기 안 늘리면 해체? … KOVO, OK저축은행에 공개 답변 요...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-29T02:08:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950100.html"
+    }
+   ]
+  },
+  {
+   "keyword": "옥순, 영호에 반박과 협박",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T01:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "31기 옥순, '전남친' 영호와 갈 데까지 가나…\"풀대출 개원 빚쟁이\" 또 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-29T02:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094092"
+    },
+    {
+     "title": "'나솔' 31기 옥순VS영호, 방송 끝났는데…점입가경 폭로전 [셀럽이슈]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-29T02:06:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1798506085533417010"
+    },
+    {
+     "title": "'나는 솔로' 31기 옥순·영호, 결별 3개월 만에 폭로전…금전 문제부터...",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-29T01:56:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468684"
+    }
+   ]
+  },
+  {
+   "keyword": "투자 전략",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-29T01:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대체투자 비중 높은 공제회 “지방이전 경쟁력 악화 직면”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002742759?sid=101"
+    },
+    {
+     "title": "NH벤처투자, 이수석號 출범...30년 금융 노하우로 모험자본 시장 승부수",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-29T02:12:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518684"
+    },
+    {
+     "title": "AI스타트업, 해외 빅테크와 사업 협력·투자 유치 성과",
      "press": "newsis.com",
-     "publishedAt": "2026-12-29T01:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014411757"
-    },
-    {
-     "title": "이소라, 17년 만에 MBC 라디오 복귀… ‘정오의 희망곡’ 새 DJ 발탁",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-29T01:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003548739"
+     "publishedAt": "2026-12-29T02:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014411813?sid=102"
     }
    ]
   },
@@ -329,77 +361,13 @@
      "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605616"
     }
    ]
-  },
-  {
-   "keyword": "국산 1세대 호위함 퇴역",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T01:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "46년 만에 막 내린 국산 1세대 호위함 시대",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-29T02:10:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325628&inflow=N"
-    },
-    {
-     "title": "국산 1세대 호위함 모두 퇴장‥부산함·청주함 34년 임무 마쳐",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-29T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545044?sid=100"
-    },
-    {
-     "title": "韓 영해 수호하던 국산 1세대 호위함 모두 퇴역",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T01:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009369719?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이종석 전 헌법재판소장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 26,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T00:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "취재진 질문 듣는 이종석 전 헌법재판소장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T01:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261229000311"
-    },
-    {
-     "title": "취재진 질문에 답하는 이종석 전 헌법재판소장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T01:15:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261229000303"
-    },
-    {
-     "title": "인사하는 이종석 전 헌법재판소장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T01:15:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261229000302"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 507,
-  "matched": 218,
-  "avgLeadMin": 1650,
+  "flagged": 498,
+  "matched": 212,
+  "avgLeadMin": 1633,
   "recent": [
    {
     "keyword": "경기도",
