@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T02:30:41.807Z",
+ "builtAt": "2026-12-29T03:35:23.992Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,372 +8,265 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "이 대통령 공공기관 이전",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 87,
-   "recent20": 13,
-   "press": 75,
-   "firstArticleAt": "2026-12-29T01:08:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "\"장애물 많다\" 李 대통령 발언에…한동훈 \"장애물은 오직 민심\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-29T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005370862?sid=100"
-    },
-    {
-     "title": "이재명 대통령의 '패싸움 소집'…국민과 제대로 한판? [박영국의 디스]",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-29T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171656?sid=100"
-    },
-    {
-     "title": "이 대통령 '공공기관 지방 이전'…\"시대적 과업, 정부 역량 총집중 해야...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-29T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002397085?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "12·29 여객기 참사 2주기",
+   "keyword": "트럼프 쿠바 군사행동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 55,
-   "recent20": 9,
-   "press": 35,
-   "firstArticleAt": "2026-12-29T01:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, 여객기 참사 2주기 사죄…\"초기 부실수습 포함 철저히 규명...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940767?sid=100"
-    },
-    {
-     "title": "12·29 여객기 참사 유가족 \"대통령, 국가 책임 인정하고 사과하라\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004224807?sid=102"
-    },
-    {
-     "title": "179명이 가족 품 떠난 그날... ‘12·29 여객기 참사 2주기 기억식’",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-29T02:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018105?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "고향사랑기부",
-   "sources": [
-    "google"
-   ],
-   "articles90": 21,
-   "recent20": 6,
-   "press": 19,
-   "firstArticleAt": "2026-12-29T01:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "연천군청소년육성재단, 고향사랑기부금으로 수소전기버스 도입",
-     "press": "eroun.net",
-     "publishedAt": "2026-12-29T02:26:00.000Z",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100846"
-    },
-    {
-     "title": "롯데멤버스, 고향사랑기부 혜택 확대…전남광주 동구 10만원 기부 시 15...",
-     "press": "seoultimes.news",
-     "publishedAt": "2026-12-29T02:22:00.000Z",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000104125"
-    },
-    {
-     "title": "진안군, 연말 고향사랑기부 잇따라…기업·단체서 2365만원 기탁",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T02:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261229000527"
-    }
-   ]
-  },
-  {
-   "keyword": "이소라 정오 DJ 복귀",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-29T01:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이소라, '정오의 희망곡' 진행…MBC 라디오, 17년만 복귀",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-29T02:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000133529"
-    },
-    {
-     "title": "이소라, 17년 만에 MBC 라디오 복귀…‘정오의 희망곡’ DJ 맡는다",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-29T02:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000765031"
-    },
-    {
-     "title": "가수 이소라, 17년 만에 MBC 라디오 디제이로",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-29T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838994?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "방학",
-   "sources": [
-    "google"
-   ],
-   "articles90": 17,
+   "articles90": 54,
    "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T01:04:00.000Z",
+   "press": 34,
+   "firstArticleAt": "2026-12-29T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경기도서관, 한국은행과 겨울방학 어린이 경제교육 진행",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-29T02:28:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159145"
+     "title": "쿠바 상황 일단락될까…일단은 안심한 亞 증시[Asia오전]",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T03:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461383?sid=104"
     },
     {
-     "title": "광명시, 초·중학생 겨울방학 디지털·메이킹 특강",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-29T02:26:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159139"
+     "title": "\"미국 쿠바 공습, 불법적인 침략 행위\" 진보당과 농민단체 비판",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-29T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002541020?sid=104"
     },
     {
-     "title": "시흥 남부권 도서관 6곳, 겨울방학 어린이 독서교실 진행",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-29T02:26:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159141"
+     "title": "\"너네 일이나 신경 써\"...트럼프 쿠바 공격 비판에 '발끈'",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-29T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453382?sid=104"
     }
    ]
   },
   {
-   "keyword": "셀트리온, 자가면역 신약 임상 1상 신청",
+   "keyword": "발언하는 이재명 대통령",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T01:15:00.000Z",
+   "articles90": 39,
+   "recent20": 5,
+   "press": 29,
+   "firstArticleAt": "2026-12-29T02:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "셀트리온, 항암제 넘어 자가면역질환 신약 개발 확대..‘CT-P77’ 임상 1...",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-29T02:30:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4378028"
+     "title": "오세훈 \"대통령, 반대하는 국민 장애물로 봐…시대착오적\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-29T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000566067?sid=102"
     },
     {
-     "title": "셀트리온, 자가면역질환 신약 'CT-P77' 韓·美 IND 제출",
-     "press": "medipana.com",
-     "publishedAt": "2026-12-29T02:12:00.000Z",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=425352"
+     "title": "李 대통령, 한준호에 '가짜뉴스' 대응 맡겼다",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-29T03:28:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950165.html"
     },
     {
-     "title": "셀트리온, ‘CT-P77’ 임상1상 신청…“신약 5종 구축”",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-29T02:10:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261229500315"
+     "title": "李대통령, 한은 겨냥 \"조직이기주의에 균형발전 흔들려선 안 돼\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-29T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002472441?sid=100"
     }
    ]
   },
   {
-   "keyword": "윤여정, 송강호·지드래곤 한솥밥",
+   "keyword": "청와대 대학총장 공문 가짜뉴스",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T01:02:00.000Z",
-   "exclusive": true,
+   "articles90": 23,
+   "recent20": 3,
+   "press": 23,
+   "firstArticleAt": "2026-12-29T02:15:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'오스카 배우' 윤여정, 송강호와 한솥밥…지드래곤 소속사 갤럭시行 [공...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-29T02:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001413268"
+     "title": "李대통령 \"가짜뉴스, 국가적 난제\"…행안부에 범정부 대책 지시",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-29T03:28:00.000Z",
+     "link": "https://www.ajunews.com/view/20261229114633314"
     },
     {
-     "title": "윤여정 전속계약, 갤럭시코퍼레이션서 송강호·지드래곤과 한솥밥",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-29T02:02:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855952"
+     "title": "靑, '학생총회 저지 공문' 지라시에 \"사실무근…엄정 대응\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-29T03:26:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174778"
     },
     {
-     "title": "'오스카 여왕' 윤여정, 지드래곤·송강호와 한솥밥…갤럭시코퍼레이션...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-29T01:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000502585"
+     "title": "청와대 \"'대학총장 학생총회 저지 공문' 받글 수사의뢰\"",
+     "press": "mediaus.co.kr",
+     "publishedAt": "2026-12-29T03:22:00.000Z",
+     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319847"
     }
    ]
   },
   {
-   "keyword": "구단 해체 공식 입장 요구",
+   "keyword": "성착취 청소년 보호",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 28,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T01:03:00.000Z",
-   "exclusive": true,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T03:00:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "OK저축은행 '구단 해체' 발언 파장…배구연맹 \"공식 입장 밝혀라\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T02:08:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/422/0000940762"
-    },
-    {
-     "title": "OK저축은행 '구단 해체' 언급에 KOVO 공식 입장 요구",
+     "title": "[포토]성착취 피해·가정 밖 청소년 보호 강화 방안 발표하는 윤세진 정...",
      "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-29T02:08:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011328"
+     "publishedAt": "2026-12-29T03:02:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011360"
     },
     {
-     "title": "프로배구 주말경기 안 늘리면 해체? … KOVO, OK저축은행에 공개 답변 요...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-29T02:08:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950100.html"
+     "title": "‘제2의 성북구 사건 막는다’…정부, 가정 밖 청소년 보호 강화",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432198?sid=102"
+    },
+    {
+     "title": "\"성착취 피해 확인 즉시 청소년센터 연계\" 법개정 추진",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004224826?sid=102"
     }
    ]
   },
   {
-   "keyword": "옥순, 영호에 반박과 협박",
+   "keyword": "원내 5당 헌법 좌담회",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 31,
+   "recent20": 10,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T02:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인사말하는 김준혁 조국혁신당 원내대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T03:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009369964?sid=100"
+    },
+    {
+     "title": "조희대 대법원장 탄핵심판 헌법 전문가 좌담회 자리한 김민석 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T03:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009369971?sid=100"
+    },
+    {
+     "title": "원내 5당 초청 헌법 전문가 좌담회",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T03:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009369969?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "31일 고속도로 개통",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T01:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "31기 옥순, '전남친' 영호와 갈 데까지 가나…\"풀대출 개원 빚쟁이\" 또 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T02:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094092"
-    },
-    {
-     "title": "'나솔' 31기 옥순VS영호, 방송 끝났는데…점입가경 폭로전 [셀럽이슈]",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-29T02:06:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1798506085533417010"
-    },
-    {
-     "title": "'나는 솔로' 31기 옥순·영호, 결별 3개월 만에 폭로전…금전 문제부터...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-29T01:56:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468684"
-    }
-   ]
-  },
-  {
-   "keyword": "투자 전략",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-29T01:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대체투자 비중 높은 공제회 “지방이전 경쟁력 악화 직면”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002742759?sid=101"
-    },
-    {
-     "title": "NH벤처투자, 이수석號 출범...30년 금융 노하우로 모험자본 시장 승부수",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-29T02:12:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518684"
-    },
-    {
-     "title": "AI스타트업, 해외 빅테크와 사업 협력·투자 유치 성과",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014411813?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "송가인",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
+   "articles90": 4,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T01:12:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-29T02:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "진진경, 송가인 ‘서울의 달’ 재해석..알고보니혼수상태 직접 프로듀싱",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-29T01:56:00.000Z",
-     "link": "http://www.breaknews.com/1264856"
+     "title": "강진∼광주 고속도로 개통 효과…관광객 59% 늘어",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T02:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016525246?sid=102"
     },
     {
-     "title": "송가인 생일 팬미팅 ‘메리 가인스 데이’, 순발력 보여준 MC 누구?",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-29T01:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001157233"
+     "title": "당진~청주 고속도로 인주~염치 구간 31일 개통…통행 9분 단축",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-29T02:18:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107764"
     },
     {
-     "title": "진진경, 송가인 원곡 '서울의 달' 리메이크…알고보니혼수상태와 협업",
-     "press": "stardailynews.co.kr",
-     "publishedAt": "2026-12-29T01:44:00.000Z",
-     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605616"
+     "title": "익산-평택고속도로와 경부고속도로 잇는다…당진-청주고속도로 인주∼...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-29T02:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186566?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "측면 수비수 장부성",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T02:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강원FC, 측면 수비수 장부성 영입",
+     "press": "chmbc.co.kr",
+     "publishedAt": "2026-12-29T02:56:00.000Z",
+     "link": "https://chmbc.co.kr/article/14207534"
+    },
+    {
+     "title": "강원FC, 수비수 장부성 영입.. 측면 공격력 강화",
+     "press": "chmbc.co.kr",
+     "publishedAt": "2026-12-29T02:56:00.000Z",
+     "link": "https://chmbc.co.kr/article/14207543"
+    },
+    {
+     "title": "강원FC, 김포서 35경기 뛴 수비수 장부성 영입",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-29T02:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795353"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 498,
-  "matched": 212,
-  "avgLeadMin": 1633,
+  "flagged": 487,
+  "matched": 207,
+  "avgLeadMin": 1527,
   "recent": [
    {
-    "keyword": "경기도",
-    "hitKeyword": "경기도교육청",
-    "hitAt": "2026-12-29T11:00:00+09:00",
-    "leadMin": 10002
+    "keyword": "12·29 여객기 참사 2주기",
+    "hitKeyword": "무안공항 2주기 기억식",
+    "hitAt": "2026-12-29T12:30:00+09:00",
+    "leadMin": 110
+   },
+   {
+    "keyword": "OK저축은행 구단 해체 발언 KOVO 공식 입장 요구",
+    "hitKeyword": "OK저축은행 해체 발언",
+    "hitAt": "2026-12-29T11:30:00+09:00",
+    "leadMin": 60
+   },
+   {
+    "keyword": "황희찬 이달의 골",
+    "hitKeyword": "황희찬 이달의 골 수상",
+    "hitAt": "2026-12-29T11:30:00+09:00",
+    "leadMin": 50
+   },
+   {
+    "keyword": "KOVO, OK저축은행 입장 요구",
+    "hitKeyword": "OK저축은행 해체 발언",
+    "hitAt": "2026-12-29T11:30:00+09:00",
+    "leadMin": 19
    },
    {
     "keyword": "서울대 대법원장 규탄 투표",
@@ -410,24 +303,6 @@
     "hitKeyword": "대학가 조희대 탄핵 규탄",
     "hitAt": "2026-12-29T11:00:00+09:00",
     "leadMin": 352
-   },
-   {
-    "keyword": "조희대 탄핵 반대",
-    "hitKeyword": "대학가 조희대 탄핵 규탄",
-    "hitAt": "2026-12-29T11:00:00+09:00",
-    "leadMin": 211
-   },
-   {
-    "keyword": "조희대 탄핵 규탄결의",
-    "hitKeyword": "대학가 조희대 탄핵 규탄",
-    "hitAt": "2026-12-29T11:00:00+09:00",
-    "leadMin": 171
-   },
-   {
-    "keyword": "한은 노조 지방 이전 반대",
-    "hitKeyword": "한은 지방 이전 반대",
-    "hitAt": "2026-12-29T11:00:00+09:00",
-    "leadMin": 50
    }
   ]
  }
