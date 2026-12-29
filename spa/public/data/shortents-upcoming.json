@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T15:15:43.033Z",
+ "builtAt": "2026-12-29T15:25:46.683Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 반대!",
+   "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 63,
-   "recent20": 18,
-   "press": 34,
-   "firstArticleAt": "2026-12-29T13:46:00.000Z",
+   "articles90": 65,
+   "recent20": 12,
+   "press": 33,
+   "firstArticleAt": "2026-12-29T13:56:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "충남대, 23년 만의 학생총회서 '대법원장 탄핵 규탄 결의안' 가결…95.4%...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-29T15:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003172014?sid=102"
+     "title": "진주교대 학생총회, 대법원장 탄핵 규탄안 94.9% 찬성으로 가결",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-29T15:24:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461821"
     },
     {
-     "title": "명지대·홍익대도 결의안 가결…전국 63곳서 \"조희대 탄핵 규탄\"(종합)",
+     "title": "국립경국대, 대법원장 탄핵소추 규탄 결의 가결…찬성 93.2%",
      "press": "newsis.com",
-     "publishedAt": "2026-12-29T15:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413638?sid=102"
+     "publishedAt": "2026-12-29T15:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413641?sid=102"
     },
     {
-     "title": "계명대·국립경국대 대법원장 탄핵소추 규탄 결의안 가결(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T15:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526674?sid=102"
+     "title": "홍익대·명지대 인문캠도 '曺탄핵 규탄' 가결…국민대 개회·찬반 토론...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T15:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626325?sid=102"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 19,
-   "recent20": 9,
-   "press": 16,
+   "articles90": 20,
+   "recent20": 4,
+   "press": 17,
    "firstArticleAt": "2026-12-29T13:56:00.000Z",
    "exclusive": true,
    "capped": true,
    "samples": [
+    {
+     "title": "해넘이 못보고 해돋이 구름 사이로...새해 첫날 강추위",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-29T15:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453719?sid=103"
+    },
     {
      "title": "2027 새해 해맞이 행사 잇따라 취소…한파·강풍 예보",
      "press": "topstarnews.net",
@@ -65,59 +71,59 @@
      "press": "sports.donga.com",
      "publishedAt": "2026-12-29T15:11:00.000Z",
      "link": "https://m.entertain.naver.com/article/382/0001313146"
-    },
-    {
-     "title": "새해 헬스장 샤워실 맨발로 다녔다면 이미 늦었다…사마귀는 '2~6개월 뒤...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-29T15:10:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856133"
     }
    ]
   },
   {
-   "keyword": "계명대 학생총회 대법원장 탄핵",
+   "keyword": "공공",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 13,
+   "articles90": 14,
    "recent20": 3,
    "press": 12,
-   "firstArticleAt": "2026-12-29T13:51:00.000Z",
+   "firstArticleAt": "2026-12-29T14:01:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "명지대·홍익대도 결의안 가결…전국 63곳서 \"조희대 탄핵 규탄\"(종합)",
-     "press": "newsis.com",
+     "title": "[사설] 공공기관 지방 이전, 당위만 앞세워선 성공할 수 없다",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-29T15:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576082?sid=110"
+    },
+    {
+     "title": "[우리동네 사건과 사고] 공공사업 금품수수 등 혐의…경기남부경찰, 지...",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-29T15:20:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726482"
+    },
+    {
+     "title": "민주당 경남 청년의원들 \"초당적 공공기관 유치협의체 세워 추가 이전 ...",
+     "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-29T15:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413638?sid=102"
-    },
-    {
-     "title": "계명대·국립경국대 대법원장 탄핵소추 규탄 결의안 가결(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T15:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526674?sid=102"
-    },
-    {
-     "title": "홍익대, '조희대 탄핵 규탄' 결의안 가결…98.8% 찬성",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-29T14:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414039?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/277/0005862268?sid=102"
     }
    ]
   },
   {
-   "keyword": "김진수 동상이몽2 출연",
+   "keyword": "김진수",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 19,
+   "recent20": 5,
+   "press": 10,
    "firstArticleAt": "2026-12-29T14:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김진수, ♥6살 연상 아내 향한 감동의 편지...\"희생 고마워, 사랑해\"(동...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-29T15:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094371"
+    },
     {
      "title": "'동상이몽2' 김진수, 3년만에 재출연",
      "press": "topstarnews.net",
@@ -125,48 +131,42 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313182"
     },
     {
-     "title": "'10년 각집살이 끝' 호화 서울집 공개…김진수, 자녀 놀이방이 키즈카페...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-29T15:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790992"
-    },
-    {
-     "title": "김진수♥김정아, '각집살이' 청산..키즈카페 뺨치는 서울집 공개[동상이...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-29T14:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498790"
+     "title": "‘FC서울’ 김진수, 시상식서 대형사고..수상소감 ♥아내 패싱 “왜 그...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-29T15:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659580"
     }
    ]
   },
   {
-   "keyword": "안영미 우수상 수상",
+   "keyword": "송치된 혐의",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T14:52:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T14:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'우수상' 김신영, 故 전유성 떠올리며 눈물 \"하늘서 보실 것\"[2026 MBC 연예...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-29T15:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498795"
+     "title": "[우리동네 사건과 사고] 공공사업 금품수수 등 혐의…경기남부경찰, 지...",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-29T15:20:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726482"
     },
     {
-     "title": "[MBC방송연예대상] 코드쿤스트·김신영, 우수상⋯'나혼자산다' 잔치",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-29T15:04:00.000Z",
-     "link": "http://www.joynews24.com/view/9993275"
+     "title": "‘신생아 학대 혐의’ 현직 해경·경찰 부부 송치… 남편 구속, 병원 신...",
+     "press": "ibabynews.com",
+     "publishedAt": "2026-12-29T14:52:00.000Z",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159203"
     },
     {
-     "title": "[MBC방송연예대상] 김신영, 우수상⋯\"故 전유성, 하늘에서 보고 있을 것...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-29T15:00:00.000Z",
-     "link": "http://www.joynews24.com/view/9993273"
+     "title": "'신생아 학대 혐의' 현직 경찰관 부부 송치",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T14:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000940986?sid=102"
     }
    ]
   },
@@ -175,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T13:46:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-29T14:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -201,43 +201,11 @@
      "link": "https://n.news.naver.com/mnews/article/469/0000974368?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "헌재, 국회에 보완 요구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T13:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] 재판관 회피 없이 시작 헌재 탄핵심판, 신속한 결정 내려라",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-29T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974377?sid=110"
-    },
-    {
-     "title": "헌재, 국회 측에 “조희대 탄핵소추 6개 사유 보완하라”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-29T15:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576066?sid=102"
-    },
-    {
-     "title": "\"소추 사유 보완·간부회의 목적 소명\"...양측에 '송곳' 질문",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-29T13:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453693?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 537,
+  "flagged": 539,
   "matched": 223,
   "avgLeadMin": 949,
   "recent": [
