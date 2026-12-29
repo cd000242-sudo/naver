@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T09:37:48.546Z",
+ "builtAt": "2026-12-29T09:47:55.054Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "조희대 탄핵심판 첫 변론준비기일",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 62,
-   "recent20": 11,
-   "press": 45,
-   "firstArticleAt": "2026-12-29T08:16:00.000Z",
+   "articles90": 60,
+   "recent20": 9,
+   "press": 44,
+   "firstArticleAt": "2026-12-29T08:20:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "曺 대법원장 탄핵심판 첫 변론준비기일…여야 여론전 총력",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-29T09:36:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=566341"
+     "title": "조희대 탄핵심판 130분 첫 공방…대법관 증인 채택 여부는 추후 결정 [세...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002743051?sid=102"
     },
     {
-     "title": "\"근거 없나\" \"왜 이재명만 예외인가\"…탄핵심판서 쏟아진 '송곳 질문'[영...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-29T09:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004225008?sid=102"
+     "title": "헌재, '송곳 검증'… 국회엔 소추사유 보완, 조희대 측엔 \"이재명 사건만...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-29T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974344?sid=102"
     },
     {
-     "title": "조희대 탄핵 정당성 강조한 범여권…與 내부선 ‘소통 부족’ 자성",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-29T09:32:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612290175?mtm_campaign=naver"
+     "title": "헌재, 曺탄핵심판서 양측에 소추사유·주장 보완 지시(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T09:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526560?sid=102"
     }
    ]
   },
@@ -50,10 +50,10 @@
     "nate",
     "daum"
    ],
-   "articles90": 22,
-   "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-29T08:11:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-29T08:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -82,24 +82,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-29T08:10:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-29T08:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국회, 파병 연장·일몰법 3건 처리…5건은 필버 변수",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-29T09:38:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=593643"
+    },
     {
      "title": "국회, 국군 파견연장 동의안·청년고용 일몰법 처리…국힘은 필리버스터...",
      "press": "gokorea.kr",
      "publishedAt": "2026-12-29T09:32:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=890895"
-    },
-    {
-     "title": "정점식 “일몰법 처리 지연 책임은 민주당에…탄핵 취소하면 필버 중단...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-29T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214706?sid=100"
     },
     {
      "title": "국힘 한발 물러섰지만…연말까지 필리버스터",
@@ -110,34 +110,66 @@
    ]
   },
   {
-   "keyword": "민생·일몰법안 연내처리 촉구",
+   "keyword": "성북 10대 살해 전 연인 송치",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 16,
    "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-29T08:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘성북 10대 살해’ 피의자 전 연인, 보복살인 교사 혐의 송치",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-29T09:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000372255?sid=102"
+    },
+    {
+     "title": "'10대 소녀 살해범' 전 연인, 보복살인 교사 혐의 송치",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-29T09:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000566318?sid=102"
+    },
+    {
+     "title": "'성북 10대 살해' 50대 전 연인, 보복살인 교사 혐의 송치",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T09:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461638?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "SSAFY 취업자 1만명 돌파",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 0,
    "press": 12,
    "firstArticleAt": "2026-12-29T08:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“민생 인질극” vs “민생 파탄 세력”…여야, 정면 충돌",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-29T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005784381?sid=100"
+     "title": "삼성전자, SSAFY 15기 수료… 누적 취업자 1만명 돌파",
+     "press": "ttlnews.com",
+     "publishedAt": "2026-12-29T09:20:00.000Z",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3176281"
     },
     {
-     "title": "한병도 \"민생 인질극\" vs 정점식 \"민생 파탄 세력\"…정면 충돌(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T09:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371145?sid=100"
+     "title": "삼성청년SW·AI아카데미, 누적 취업자 1만600명…피지컬 AI 시대 실전형...",
+     "press": "aitimes.kr",
+     "publishedAt": "2026-12-29T09:12:00.000Z",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43459"
     },
     {
-     "title": "국힘 필버에 범여도 비협조…일몰법 5건 연내 처리 불발 가능성(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T09:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526545?sid=100"
+     "title": "삼성 SSAFY, 출범 8년 만에 누적 취업자 1만명 돌파… 피지컬 AI 교육 강...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-29T09:10:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461716"
     }
    ]
   },
@@ -146,13 +178,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 1,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-29T08:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 세종 제2 집무실에 \"속도감 있게 진행해야\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-29T09:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453621?sid=100"
+    },
     {
      "title": "[속보] 이 대통령, 세종 제2집무실 조성 속도 주문…\"속도감 있는 진행...",
      "press": "kado.net",
@@ -164,57 +202,114 @@
      "press": "dt.co.kr",
      "publishedAt": "2026-12-29T09:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003066924?sid=100"
-    },
-    {
-     "title": "李대통령 \"세종 대통령 제2집무실, 속도감 있게 진행해 달라\"",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-29T09:04:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107783"
     }
    ]
   },
   {
-   "keyword": "오세훈 서울시장 명동 방문",
+   "keyword": "민생법안 연내 처리 촉구",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T08:11:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-29T08:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울 외국인 관광객 1760만명 시대…오세훈 \"관광 수혜 확대\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T09:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371161?sid=102"
+     "title": "국회, 파병 연장·일몰법 3건 처리…5건은 필버 변수",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-29T09:38:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=593643"
     },
     {
-     "title": "명동 공실률 50%→5%…오세훈 “관광 수혜 서울 전역으로”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T09:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432447?sid=100"
+     "title": "정점식 “일몰법 처리 지연 책임은 민주당에…탄핵 취소하면 필버 중단...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-29T09:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214706?sid=100"
     },
     {
-     "title": "[현장] 오세훈 서울시장 \"명동이 서울 '투어노믹스' 베이스캠프…상권 ...",
-     "press": "news.ifm.kr",
-     "publishedAt": "2026-12-29T08:48:00.000Z",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=488683"
+     "title": "與 \"일몰법 연내 처리해야\" 농성 돌입...野 \"입법 불발 책임 소수야당에...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T09:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626186?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "성착취 청소년 보호",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T08:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] 위기 청소년 보호 대책 강화, 보완점은 없나",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-29T09:40:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202377"
+    },
+    {
+     "title": "초기 대응부터 사후관리까지…위기청소년 보호 강화",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-29T09:40:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202360"
+    },
+    {
+     "title": "'성북구 10대 살해' 재발 막는다…성착취 가해자 분리 확대 검토",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-29T08:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001413975?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 계곡정비",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T08:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "野, “李대통령, 일생을 ‘가짜’로 살아온 거짓말쟁이 한준호를 장관에...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-29T09:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001241374?sid=100"
+    },
+    {
+     "title": "한준호에 가짜뉴스 대응 맡긴 李…국정 비판엔 “방해·장애물 너무 많...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-29T08:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697689?sid=100"
+    },
+    {
+     "title": "‘가짜 인생’ 비판받은 한준호, 가짜뉴스 대응 맡는다…李 대통령 직접...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-29T08:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000138708?sid=100"
     }
    ]
   },
   {
    "keyword": "계명대 학생총회 정족수 2032명",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-29T08:12:00.000Z",
+   "firstArticleAt": "2026-12-29T08:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -239,41 +334,41 @@
    ]
   },
   {
-   "keyword": "성착취 청소년 보호",
+   "keyword": "명동 찾은 오세훈 시장",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-29T08:23:00.000Z",
+   "firstArticleAt": "2026-12-29T08:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'성북구 10대 살해' 재발 막는다…성착취 가해자 분리 확대 검토",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-29T08:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001413975?sid=102"
+     "title": "서울 외국인 관광객 1760만명 시대…오세훈 \"관광 수혜 확대\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T09:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371161?sid=102"
     },
     {
-     "title": "15살 청소년 피살 후속 대책‥쉼터 입소 기간 상한 폐지 추진",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-29T08:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545138?sid=102"
+     "title": "명동 공실률 50%→5%…오세훈 “관광 수혜 서울 전역으로”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T09:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432447?sid=100"
     },
     {
-     "title": "청소년쉼터 퇴소 후 지원 '1년 이상'으로 확대…보호 공백 해소",
-     "press": "korea.kr",
-     "publishedAt": "2026-12-29T08:23:00.000Z",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978934&call_from=naver_news"
+     "title": "[현장] 오세훈 서울시장 \"명동이 서울 '투어노믹스' 베이스캠프…상권 ...",
+     "press": "news.ifm.kr",
+     "publishedAt": "2026-12-29T08:48:00.000Z",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=488683"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 495,
+  "flagged": 499,
   "matched": 199,
   "avgLeadMin": 1109,
   "recent": [
