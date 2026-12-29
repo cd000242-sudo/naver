@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T22:28:29.791Z",
+ "builtAt": "2026-12-29T22:38:33.147Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,91 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "김정은 트럼프 좋은 감정",
    "sources": [
     "daum"
    ],
-   "articles90": 36,
-   "recent20": 10,
-   "press": 27,
+   "articles90": 45,
+   "recent20": 12,
+   "press": 34,
    "firstArticleAt": "2026-12-29T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 “트럼프와 좋은 감정…美와 좋게 지내지 못할 이유 없다”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-29T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843419?sid=100"
+     "title": "김정은 \"트럼프에 좋은 감정\"…쿠바 침공엔 \"야만적 주권침해행위\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-29T22:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984769?sid=100"
     },
     {
-     "title": "김정은 \"트럼프에 아직도 좋은 감정… 한국은 가장 경계하고 배척할 대...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-29T22:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001414078?sid=100"
+     "title": "김정은 \"트럼프에 여전히 좋은 감정…韓은 무조건적 배척\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413800?sid=100"
     },
     {
-     "title": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-29T22:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545256?sid=100"
+     "title": "김정은 \"트럼프와 좋은 관계\"…핵보유국 인정·적대정책 철회 요구",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-29T22:34:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247464"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 쿠바 공습",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 52,
+   "recent20": 16,
+   "press": 33,
+   "firstArticleAt": "2026-12-29T21:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"트럼프, 쿠바 지도부 사살·생포까지 검토…루비오가 만류\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T22:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172054?sid=104"
+    },
+    {
+     "title": "미국인 10명 중 6명 공격 반대…절반 \"쿠바, 美 위협 아냐\" [美 쿠바 공습...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-29T22:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626364?sid=104"
+    },
+    {
+     "title": "[속보]트럼프 \"쿠바 드론, 美 국가안보 직접적 위협\"이라더니 실제론 '취...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-29T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165279?sid=104"
     }
    ]
   },
   {
    "keyword": "구글 제미나이 코드 유출",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
    "articles90": 24,
-   "recent20": 4,
+   "recent20": 3,
    "press": 23,
-   "firstArticleAt": "2026-12-29T21:03:00.000Z",
+   "firstArticleAt": "2026-12-29T21:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "구글, 제미나이 소스코드 탈취 충격…알파벳 281.75달러로 하락 마감",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T22:30:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856197"
+    },
     {
      "title": "구글도 뚫렸다…'제미나이 4' 코드 유출에 FBI 수사 착수",
      "press": "hankyung.com",
@@ -65,12 +104,6 @@
      "press": "ichannela.com",
      "publishedAt": "2026-12-29T22:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000372308?sid=104"
-    },
-    {
-     "title": "뉴욕증시, 국채금리 상승·제미나이 코드 해킹에 연이틀 하락",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-29T22:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214750?sid=104"
     }
    ]
   },
@@ -79,100 +112,134 @@
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 4,
+   "articles90": 22,
+   "recent20": 7,
    "press": 17,
-   "firstArticleAt": "2026-12-29T20:59:00.000Z",
+   "firstArticleAt": "2026-12-29T21:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "밤을 지새운 대학생들…가천대·한양대 에리카도 조희대 탄핵소추 규탄",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-29T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000138757?sid=102"
+     "title": "경기 대학가도 “탄핵 규탄”…가천대·한양대 에리카, 결의안 가결",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-29T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843423?sid=102"
     },
     {
-     "title": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-29T22:26:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247463"
+     "title": "홍익대·국민대·명지대, 조희대 탄핵 규탄 결의안 통과",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-29T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843421?sid=100"
     },
     {
-     "title": "계명대 학생총회서 대법원장 탄핵 규탄안 가결...찬성 99.5%",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-29T22:24:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439961"
-    }
-   ]
-  },
-  {
-   "keyword": "라울 카스트로 생포되느니",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T21:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“미국에 생포되느니 죽여달라”···‘쿠바 혁명 원로’ 라울 카스트...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-29T22:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003492086?sid=104"
-    },
-    {
-     "title": "카스트로 “미군에 생포되느니 죽여달라”⋯가족에 지시[美 쿠바 공격]",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-29T22:08:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666620"
-    },
-    {
-     "title": "라울 카스트로 “생포 위기땐 나를 죽여달라” 가족에 지시",
-     "press": "donga.com",
-     "publishedAt": "2026-12-29T22:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773428?sid=104"
+     "title": "인하대 학생총회서 ‘조희대 대법원장 탄핵소추 규탄’ 결의안 가결",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-29T22:28:00.000Z",
+     "link": "https://www.kyeongin.com/article/1777950"
     }
    ]
   },
   {
    "keyword": "경제",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 5,
-   "recent20": 4,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T22:06:00.000Z",
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T22:10:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "은평구, 사회연대경제 청년 일경험 우수사례 선정…서울 자치구 유일 4...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002743140?sid=102"
+    },
+    {
+     "title": "[KFT 모닝 브리프] 2026.12.30 — 오늘 꼭 알아야 할 국내외 경제뉴스",
+     "press": "fntimes.com",
+     "publishedAt": "2026-12-29T22:32:00.000Z",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612300708463679141825007d_18"
+    },
     {
      "title": "[분석] 최태원·류진·손경식 등 주요 경제단체장 2027년 신년사…AI 전...",
      "press": "greened.kr",
      "publishedAt": "2026-12-29T22:24:00.000Z",
      "link": "https://www.greened.kr/news/articleView.html?idxno=358992"
+    }
+   ]
+  },
+  {
+   "keyword": "한서희 하이 코리아 출연",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T22:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "마약으로 감옥 갔던 한서희 \"필로폰 투약 제일 후회해\" 눈물",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T22:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014413796"
     },
     {
-     "title": "[신년인터뷰] 김태석 부산 사하구청장 \"스마트산단 전환으로 지역경제 ...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T22:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526796?sid=102"
+     "title": "한서희 출연 '하이 코리아', 마약왕 박왕열 조카 섭외 비화",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-29T22:20:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97669"
     },
     {
-     "title": "[신년인터뷰] 변광용 거제시장 \"시민 일상 회복·민생 경제 활성화\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T22:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526810?sid=102"
+     "title": "탑과 마약했던 한서희 ‘하이 코리아’ 출연해 “딸이 망가지는 모습 보...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-29T22:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001201293"
+    }
+   ]
+  },
+  {
+   "keyword": "돌멩이 도움 요청",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T21:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'돌멩이' 언급한 이 대통령 \"장애물 너무 많다\"…'지방 이전' 지지층에...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-29T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984767?sid=100"
+    },
+    {
+     "title": "李 \"돌멩이 도움\" 호소에 중앙일보 정치부장 \"尹과 평행이론\"",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-29T22:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139507?sid=102"
+    },
+    {
+     "title": "돌멩이 거론하며 지지층 결집…한준호엔 가짜 뉴스 대응 주문",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T21:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322623?sid=100"
     }
    ]
   },
   {
    "keyword": "빡빡이 최시훈 이혼 후 근황",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
@@ -203,76 +270,74 @@
    ]
   },
   {
-   "keyword": "의사",
+   "keyword": "서인영 재혼 사진 공개",
    "sources": [
-    "google"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-29T21:46:00.000Z",
+   "firstArticleAt": "2026-12-29T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'현실판 이익준' 소아과 의사 유영명, '동상이몽2' 출연...\"진정한 히어...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T22:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094405"
+     "title": "서인영, 남편 공개-결혼식 배경 1억 꽃 대신 십자가",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-29T22:36:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97671"
     },
     {
-     "title": "\"세계 콩팥 전문가 14인으로 구성\" 국제신장학회, 한국인 의사 선임",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461732?sid=103"
+     "title": "'재혼' 서인영, 6세 연상 CEO 남편 얼굴 공개..소박한 결혼식 현장",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-29T22:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498827"
     },
     {
-     "title": "경북대·전북대·충남대병원 등 8곳 '지역의사 지원'",
-     "press": "dailymedi.com",
-     "publishedAt": "2026-12-29T21:46:00.000Z",
-     "link": "https://www.dailymedi.com/news/news_view.php?wr_id=944174"
-    }
-   ]
-  },
-  {
-   "keyword": "관세사 남편 AI 부정행위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T21:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세무사 수석 연인 이어‥관세사 수석 남편도 수사",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-29T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545243?sid=102"
-    },
-    {
-     "title": "“공범 없다”더니 여자친구 압수수색…관세사 수석은 남편까지?",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-29T21:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322638?sid=102"
-    },
-    {
-     "title": "관세사 수석 남편도 'AI 부정행위' 적발",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-29T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414068?sid=102"
+     "title": "'재혼' 서인영, CEO 남편 얼굴 전격 공개...본식 사진 속 간절한 기도",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-29T21:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004137005"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 553,
-  "matched": 229,
-  "avgLeadMin": 487,
+  "flagged": 556,
+  "matched": 233,
+  "avgLeadMin": 450,
   "recent": [
+   {
+    "keyword": "조석래 사망 의혹 영장심의",
+    "hitKeyword": "효성 조석래 사망 의혹 수사",
+    "hitAt": "2026-12-30T07:30:00+09:00",
+    "leadMin": 535
+   },
+   {
+    "keyword": "ai",
+    "hitKeyword": "관세사 시험 AI 의혹",
+    "hitAt": "2026-12-30T07:30:00+09:00",
+    "leadMin": 374
+   },
+   {
+    "keyword": "12월 30일 날씨 추위",
+    "hitKeyword": "12월 30일 띠별 운세",
+    "hitAt": "2026-12-30T07:30:00+09:00",
+    "leadMin": 62
+   },
+   {
+    "keyword": "라울 카스트로 생포되느니",
+    "hitKeyword": "카스트로 생포 거부",
+    "hitAt": "2026-12-30T07:30:00+09:00",
+    "leadMin": 2
+   },
+   {
+    "keyword": "관세사 남편 AI 부정행위",
+    "hitKeyword": "관세사 시험 AI 의혹",
+    "hitAt": "2026-12-30T07:30:00+09:00",
+    "leadMin": 2
+   },
    {
     "keyword": "쿠바 美 공습 반대",
     "hitKeyword": "쿠바 공습 명분 논란",
@@ -302,36 +367,6 @@
     "hitKeyword": "조희대 탄핵 규탄 결의",
     "hitAt": "2026-12-30T06:00:00+09:00",
     "leadMin": 904
-   },
-   {
-    "keyword": "조희대 탄핵 촉구 기자회견",
-    "hitKeyword": "조희대 탄핵 규탄 결의",
-    "hitAt": "2026-12-30T06:00:00+09:00",
-    "leadMin": 863
-   },
-   {
-    "keyword": "조희대 대법원장 첫 변론준비기일",
-    "hitKeyword": "조희대 탄핵 규탄 결의",
-    "hitAt": "2026-12-30T06:00:00+09:00",
-    "leadMin": 803
-   },
-   {
-    "keyword": "조희대 탄핵 심판 준비",
-    "hitKeyword": "조희대 탄핵 규탄 결의",
-    "hitAt": "2026-12-30T06:00:00+09:00",
-    "leadMin": 793
-   },
-   {
-    "keyword": "조희대 탄핵심판 변론준비기일",
-    "hitKeyword": "조희대 탄핵 규탄 결의",
-    "hitAt": "2026-12-30T06:00:00+09:00",
-    "leadMin": 732
-   },
-   {
-    "keyword": "조희대 탄핵심판 첫 변론준비기일",
-    "hitKeyword": "조희대 탄핵 규탄 결의",
-    "hitAt": "2026-12-30T06:00:00+09:00",
-    "leadMin": 722
    }
   ]
  }
