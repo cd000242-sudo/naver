@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T17:16:29.442Z",
+ "builtAt": "2026-12-29T17:26:33.057Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "ai",
+   "sources": [
+    "google"
+   ],
+   "articles90": 20,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-29T15:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AI 투자 열기 속 금리·지정학적 위험 경고…연준이 내년 증시 최대 변수...",
+     "press": "tokenpost.kr",
+     "publishedAt": "2026-12-29T17:22:00.000Z",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/461969"
+    },
+    {
+     "title": "[초점] 美 사상 최대 무역적자, AI 탓만은 아니다…증가분 절반은 수출...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-29T17:02:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026122923104637299a1f309431_1"
+    },
+    {
+     "title": "0G Investment Chief Links Crypto Outlook to AI Spending Returns",
+     "press": "econotimes.com",
+     "publishedAt": "2026-12-29T17:00:00.000Z",
+     "link": "https://econotimes.com/0G-Investment-Chief-Links-Crypto-Outlook-to-AI-Spending-Returns-1790532"
+    }
+   ]
+  },
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 35,
-   "recent20": 8,
-   "press": 21,
-   "firstArticleAt": "2026-12-29T15:50:00.000Z",
+   "articles90": 29,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-29T15:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인하대·충남대 등에서도 ‘조희대 탄핵소추 규탄’ 결의",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-29T17:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322608?sid=102"
+    },
     {
      "title": "충북대 학생 2천166명 찬성…조희대 탄핵소추 규탄 결의",
      "press": "cjb.co.kr",
@@ -34,44 +72,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-29T17:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003172018?sid=102"
-    },
-    {
-     "title": "홍익대 세종캠 曺 탄핵 반대 총회, 339명 참석… 정족수 미달",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T17:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413654?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "ai",
-   "sources": [
-    "google"
-   ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-29T15:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[초점] 美 사상 최대 무역적자, AI 탓만은 아니다…증가분 절반은 수출...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-29T17:02:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026122923104637299a1f309431_1"
-    },
-    {
-     "title": "AI 시대, 점 잇기보다 선 그릴 때[투데이 窓/신성규]",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T17:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461666?sid=110"
-    },
-    {
-     "title": "0G Investment Chief Links Crypto Outlook to AI Spending Returns",
-     "press": "econotimes.com",
-     "publishedAt": "2026-12-29T17:00:00.000Z",
-     "link": "https://econotimes.com/0G-Investment-Chief-Links-Crypto-Outlook-to-AI-Spending-Returns-1790532"
     }
    ]
   },
@@ -80,7 +80,7 @@
    "sources": [
     "daum"
    ],
-   "articles90": 20,
+   "articles90": 21,
    "recent20": 1,
    "press": 17,
    "firstArticleAt": "2026-12-29T16:00:00.000Z",
@@ -88,16 +88,16 @@
    "capped": false,
    "samples": [
     {
+     "title": "\"전현무 아닌 김연경이 대상\"…기안84 예측 적중했다, 이유는 끝내 '함구...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-29T17:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094384"
+    },
+    {
      "title": "김연경, '방송연예대상' 반전의 대상 수상 “모든 예능인들 존경”(종합...",
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-29T16:57:00.000Z",
      "link": "https://m.entertain.naver.com/article/437/0000527961"
-    },
-    {
-     "title": "\"이변의 주인공=김연경\" 생애 첫 대상 수상…'신연경2' 4관왕 돌풍[MBC 연...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-29T16:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000645896"
     },
     {
      "title": "하하, '올해의 예능인상' 수상에 깜짝 \"대상 후보인 거냐\" (방송연예대상...",
@@ -108,14 +108,46 @@
    ]
   },
   {
+   "keyword": "결혼 임신 이어",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T15:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "허경환 결혼 아내 향해 \"이제 축하해 줄 2명 생겼다\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-29T16:14:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796106"
+    },
+    {
+     "title": "허경환, 최우수상 수상에 오열 “이제 축하해줄 두 명 있어” 혼전임신...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-29T16:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001201276"
+    },
+    {
+     "title": "'결혼·2세' 허경환, '방송연예대상' 최우수상에 오열 “집에 2명 기다려...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-29T16:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000527960"
+    }
+   ]
+  },
+  {
    "keyword": "홍진경 최우수상 수상",
    "sources": [
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T15:47:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-29T16:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,8 +175,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 538,
-  "matched": 214,
-  "avgLeadMin": 758,
+  "matched": 213,
+  "avgLeadMin": 724,
   "recent": [
    {
     "keyword": "에이전틱 AI 개인정보 안내서",
