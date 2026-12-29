@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T20:57:55.142Z",
+ "builtAt": "2026-12-29T21:07:58.816Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "ai",
@@ -16,130 +16,162 @@
     "google"
    ],
    "articles90": 26,
-   "recent20": 10,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T20:02:00.000Z",
-   "exclusive": true,
+   "recent20": 26,
+   "press": 22,
+   "firstArticleAt": "2026-12-29T21:00:00.000Z",
+   "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "구글도 뚫렸다…제미나이 AI 코드 2종 유출",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T20:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432517?sid=101"
+     "title": "온베케이션, AI 비서 '피클'로 럭셔리 호텔 조회 서비스 추진",
+     "press": "platum.kr",
+     "publishedAt": "2026-12-29T21:06:00.000Z",
+     "link": "https://platum.kr/archives/302421"
     },
     {
-     "title": "[AI 대격변 2026] 엔비디아 GPU 독주에 균열…AI 반도체 경쟁 본격화",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-29T20:56:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004193"
+     "title": "한전KDN, '국민소통 청년 참여단' 활동 마무리…AI 활용 콘텐츠로 대국...",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-29T21:06:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733754"
     },
     {
-     "title": "'AI 둠스데이 온다'…생존가방 싸는 세계",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T20:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432513?sid=101"
+     "title": "뉴욕증시, AI 투자 불안에 3대 지수 동반 하락…나스닥 0.66% 밀려",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T21:06:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856173"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 규탄",
+   "keyword": "mbc 방송연예대상",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T19:30:00.000Z",
+   "articles90": 12,
+   "recent20": 7,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T19:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인하대·충남대·계명대 ‘방방곡곡’ “曺탄핵 규탄” 결의",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-29T20:56:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261230027449423"
+     "title": "배구여제 김연경, MBC 연예대상 수상‥대상 포함 5관왕 싹쓸이 [어제TV]",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-29T21:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001201283"
     },
     {
-     "title": "한밭대 '탄핵소추안 규탄' 학생총회 개회…한남대는 여전히 정족수 미달",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T20:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371490?sid=102"
+     "title": "“기분 째져”…★ 유리·주우재의 사생활 (‘MBC 방송연예대상’) [★말...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-29T21:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058260"
     },
     {
-     "title": "충북대, 1호 안건 '曺 탄핵소추 규탄안' 97.6%로 가결… 소집 12시간 6분...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-29T20:54:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461832"
+     "title": "하하, 100만원 회식비 당첨에 대상 후보까지 ‘겹경사’ [MBC 연예대상]",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-29T21:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001201281"
+    }
+   ]
+  },
+  {
+   "keyword": "수요일 영하 강추위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T20:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘날씨]출근길 영하 10도 이하 강추위..경기·강원 북부 '한파주의보...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-29T21:00:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/329452/?sc=Naver"
+    },
+    {
+     "title": "\"아침 영하 6도 강추위\"…전남광주, 출근길 안개·살얼음 주의",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-29T21:00:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100612"
+    },
+    {
+     "title": "아침 영하 11도…밤부터 제주 눈·비",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-29T20:56:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612300005"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 538,
-  "matched": 209,
-  "avgLeadMin": 590,
+  "flagged": 540,
+  "matched": 232,
+  "avgLeadMin": 587,
   "recent": [
    {
-    "keyword": "에이전틱 AI 개인정보 안내서",
-    "hitKeyword": "클로드 개인정보 수집 논란",
-    "hitAt": "2026-12-30T00:00:00+09:00",
-    "leadMin": 2148
+    "keyword": "대법원장 탄핵소추 규탄 결의",
+    "hitKeyword": "조희대 탄핵 규탄 결의",
+    "hitAt": "2026-12-30T06:00:00+09:00",
+    "leadMin": 1864
    },
    {
-    "keyword": "개인정보 유출 사고",
-    "hitKeyword": "클로드 개인정보 수집 논란",
-    "hitAt": "2026-12-30T00:00:00+09:00",
-    "leadMin": 1373
+    "keyword": "화사 30분 4억 개런티",
+    "hitKeyword": "화사 4억 출연료 반박",
+    "hitAt": "2026-12-30T06:00:00+09:00",
+    "leadMin": 1210
    },
    {
-    "keyword": "클로드",
-    "hitKeyword": "클로드 개인정보 수집 논란",
-    "hitAt": "2026-12-30T00:00:00+09:00",
-    "leadMin": 493
+    "keyword": "조희대 탄핵 촉구",
+    "hitKeyword": "조희대 탄핵 규탄 결의",
+    "hitAt": "2026-12-30T06:00:00+09:00",
+    "leadMin": 904
    },
    {
-    "keyword": "우크라이나 쿠바 공습 우려",
-    "hitKeyword": "미국 쿠바 공습",
-    "hitAt": "2026-12-30T00:00:00+09:00",
-    "leadMin": 105
+    "keyword": "조희대 탄핵 촉구 기자회견",
+    "hitKeyword": "조희대 탄핵 규탄 결의",
+    "hitAt": "2026-12-30T06:00:00+09:00",
+    "leadMin": 863
    },
    {
-    "keyword": "mbc",
-    "hitKeyword": "MBC 연예대상 개최",
-    "hitAt": "2026-12-30T00:00:00+09:00",
-    "leadMin": 55
+    "keyword": "조희대 대법원장 첫 변론준비기일",
+    "hitKeyword": "조희대 탄핵 규탄 결의",
+    "hitAt": "2026-12-30T06:00:00+09:00",
+    "leadMin": 803
    },
    {
-    "keyword": "이정규 감독 경질과 감사",
-    "hitKeyword": "광주FC 이정규 경질",
-    "hitAt": "2026-12-30T00:00:00+09:00",
-    "leadMin": 55
+    "keyword": "조희대 탄핵 심판 준비",
+    "hitKeyword": "조희대 탄핵 규탄 결의",
+    "hitAt": "2026-12-30T06:00:00+09:00",
+    "leadMin": 793
    },
    {
-    "keyword": "MBC 방송연예대상 참석한",
-    "hitKeyword": "MBC 연예대상 개최",
-    "hitAt": "2026-12-30T00:00:00+09:00",
-    "leadMin": 45
+    "keyword": "조희대 탄핵심판 변론준비기일",
+    "hitKeyword": "조희대 탄핵 규탄 결의",
+    "hitAt": "2026-12-30T06:00:00+09:00",
+    "leadMin": 732
    },
    {
-    "keyword": "KOVO 해체 OK저축은행",
-    "hitKeyword": "KOVO OK저축은행 갈등",
-    "hitAt": "2026-12-30T00:00:00+09:00",
-    "leadMin": 35
+    "keyword": "조희대 탄핵심판 첫 변론준비기일",
+    "hitKeyword": "조희대 탄핵 규탄 결의",
+    "hitAt": "2026-12-30T06:00:00+09:00",
+    "leadMin": 722
    },
    {
-    "keyword": "저축은행",
-    "hitKeyword": "KOVO OK저축은행 갈등",
-    "hitAt": "2026-12-30T00:00:00+09:00",
-    "leadMin": 25
+    "keyword": "성북 10대 살해 전 연인 송치",
+    "hitKeyword": "대구 10대 집단폭행",
+    "hitAt": "2026-12-30T06:00:00+09:00",
+    "leadMin": 672
    },
    {
-    "keyword": "방송",
-    "hitKeyword": "뮤직뱅크 일본 공연 방송",
-    "hitAt": "2026-12-30T00:00:00+09:00",
-    "leadMin": 4
+    "keyword": "헌재, 조희대 보완 요구",
+    "hitKeyword": "조희대 탄핵 규탄 결의",
+    "hitAt": "2026-12-30T06:00:00+09:00",
+    "leadMin": 455
    }
   ]
  }
