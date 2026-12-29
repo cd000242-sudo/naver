@@ -1,5 +1,7 @@
-import { LdbOffer } from '../components/products/LdbOffer';
+import LdbStoreCard from '../components/products/LdbStoreCard';
 import EbookOffer from '../components/store/EbookOffer';
+import FounderOffer from '../components/store/FounderOffer';
+import StoreQuestions from '../components/store/StoreQuestions';
 import { applyStoreOverrides } from '../lib/productCatalog';
 import { Fragment, useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
@@ -840,32 +842,7 @@ function buildCustomerKey(email: string): string {
                             <div><b><StoreIcon name="shield" size={16} />7일 환불</b><span>미사용 시 전액 환불</span></div>
                         </div>
                     )}
-                    /*
-                     * 값을 본 뒤 남는 물음 — FAQ·환불·계좌이체. 예전에는 이메일
-                     * 입력칸이 딸린 별도 결제 구역에 얹혀 있었는데, 그 구역 자체가
-                     * 상점과 겹쳐 사라졌다(결제는 이제 상점 결제창에서 끝난다).
-                     * 남길 값어치가 있는 것만 판 안으로 옮겼다.
-                     */
-                    notes={(
-                        <>
-                            <details className="st-faq">
-                                <summary>결제 전 자주 묻는 질문</summary>
-                                <div>
-                                    <p><b>LEWORD 월 구독은 어떻게 갱신하나요?</b><br />월 19,900원(부가세 포함)입니다. 카드 구독은 30일마다 자동결제되며, 계좌이체는 30일 이용권을 직접 입금해 수동 갱신합니다. 계좌에서 자동출금되지 않습니다.</p>
-                                    <p><b>결제 정보는 안전한가요?</b><br />토스페이먼츠 공식 PG 로 처리됩니다. 카드 정보는 저희 서버에 저장되지 않습니다.</p>
-                                    <p><b>환불이 정말 가능한가요?</b><br />라이선스 발급 후 7일 이내·서비스 미사용이면 전액 환불됩니다. 카카오톡 1:1 상담으로 바로 신청하실 수 있습니다.</p>
-                                    <p><b>사용법이 어렵지 않나요?</b><br />Better Life Naver와 Orbit은 설치한 뒤 키워드만 넣으면 글과 이미지, 발행까지 이어집니다. LEWORD는 설치 없이 웹에서 로그인만 하면 됩니다. 막히면 카카오톡 1:1 문의로 물어보세요.</p>
-                                </div>
-                            </details>
-                            <p className="st-note-line">
-                                라이선스 코드 발급 후 7일 이내, 서비스 미사용 시 전액 환불됩니다.{' '}
-                                <Link to="/refund">환불정책 보기 →</Link>
-                            </p>
-                            <p className="st-note-line">
-                                결제 진행 시 <Link to="/terms">이용약관</Link>과 <Link to="/privacy">개인정보처리방침</Link>에 동의하는 것으로 봅니다.
-                            </p>
-                        </>
-                    )}
+                    lead={<FounderOffer />}
                     onPick={handleStorePick}
                     onCardPay={(mail, consent) => {
                         // 창에서 받은 이메일을 아래 구역에도 채워 둔다 — 되돌아왔을 때 다시 안 적게.
@@ -874,9 +851,9 @@ function buildCustomerKey(email: string): string {
                     }}
                 />
                 </div>
+                <LdbStoreCard catalog={applyStoreOverrides(siteContent?.store?.products)} />
                 <EbookOffer catalog={applyStoreOverrides(siteContent?.store?.products)} />
-                <LdbOffer catalog={applyStoreOverrides(siteContent?.store?.products)} />
-
+                <StoreQuestions />
 
                 <style>{`
                     @keyframes shakePay{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}

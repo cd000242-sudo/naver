@@ -1,0 +1,21 @@
+.fo{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin:28px 0 8px;padding:clamp(22px,3.2vw,44px);border-radius:24px;background:#16202e;color:#fff;text-align:left;letter-spacing:-.025em;word-break:keep-all;overflow-wrap:anywhere;scroll-margin-top:96px}
+.fo *{box-sizing:border-box}
+.fo-flag{display:inline-flex;align-items:center;gap:10px;margin:0 0 14px;padding:6px 14px;border-radius:999px;background:#f5b40a;color:#1d1605;font-size:16px;font-weight:800;line-height:1.4}
+.fo-flag b{padding-left:10px;border-left:1px solid #1d160540;font-weight:800}
+.fo .fo-what h2{margin:0;font-size:clamp(27px,3.1vw,40px);font-weight:800;line-height:1.3;letter-spacing:-.045em;color:#fff}
+.fo ul{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.fo li{padding:6px 13px;border:1px solid #ffffff3d;border-radius:999px;font-size:15px;line-height:1.5;color:#e6ecf4}
+.fo-pay{padding:clamp(18px,2.2vw,28px);border-radius:18px;background:#fff;color:#17273e}
+.fo dl{margin:0}
+.fo dl>div{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 0 14px}
+.fo dl>div+div{padding:14px 0 18px;border-top:1px solid #dee5ef}
+.fo dt{font-size:17px;font-weight:750;line-height:1.45;color:#192d46}
+.fo dt span{display:block;font-size:14px;font-weight:500;color:#58687d}
+.fo dd{margin:0;white-space:nowrap;font-size:clamp(27px,2.8vw,36px);font-weight:800;line-height:1.2;letter-spacing:-.04em;color:#192d46;font-variant-numeric:tabular-nums}
+.fo dd i{margin-left:2px;font-size:17px;font-style:normal;font-weight:600}
+.fo button{display:block;width:100%;min-height:54px;padding:0 18px;border:0;border-radius:12px;background:#f5b40a;color:#1d1605;font:inherit;font-size:17px;font-weight:800;cursor:pointer}
+.fo button:hover:not(:disabled){background:#e4a500}
+.fo button:disabled{background:#e3e8ef;color:#58687d;cursor:not-allowed}
+.fo button:focus-visible{outline:3px solid #2856ae;outline-offset:3px}
+.fo-pay>p{margin:10px 0 0;font-size:14px;line-height:1.6;text-align:center;color:#58687d}
+@media(max-width:850px){.fo{grid-template-columns:minmax(0,1fr);gap:20px;border-radius:18px;padding:20px 16px}.fo ul{margin-top:14px}.fo li{font-size:14px;padding:5px 11px}}

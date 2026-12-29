@@ -34,7 +34,7 @@ function daysToSwitch(): number | null {
 export type StorePick = { id: string; name: string; amount: number; amountCard: number; desc: string };
 export type RecurringConsent = { productId: string; amount: number; version: 'trial-7d-30d-v1' | 'paid-30d-v1' };
 
-function ProductStore({ onPick, onCardPay, proof, bundleMedia, notes, trust, headingLevel = 2 }: {
+function ProductStore({ onPick, onCardPay, lead, proof, bundleMedia, notes, trust, headingLevel = 2 }: {
     onPick?: (pick: StorePick | null) => void;
     /** 결제창에서 카드를 고르면 이메일과 함께 부른다 — 결제 실행은 바깥이 맡는다. */
     onCardPay?: (email: string, consent?: RecurringConsent) => void;
@@ -46,6 +46,8 @@ function ProductStore({ onPick, onCardPay, proof, bundleMedia, notes, trust, hea
      * 페이지의 몫이다.
      */
     proof?: ReactNode;
+    /** Shown under the page title and above the term buttons, so those stay next to the shelf they change (올인원 100명 한정). */
+    lead?: ReactNode;
     /*
      * 올인원 카드 본문의 **빈 구멍**에 들어가는 것(사장님 지적 2026-08-23).
      * 기능 목록과 값 사이가 크게 비어 있었다 — 영상을 왼쪽 성과 칸에 끼워
@@ -176,6 +178,8 @@ function ProductStore({ onPick, onCardPay, proof, bundleMedia, notes, trust, hea
                 <p className="st-kicker">Leaders Pro</p>
                 <Heading><SplitWords text="필요한 것만 고르세요" /></Heading>
                 <p className="st-sub">하나만 써도 되고 묶어서 써도 됩니다. 담아 보시면 어느 쪽이 싼지 바로 보입니다.</p>
+
+                {lead}
 
                 <div className="st-terms" role="group" aria-label="이용 기간">
                     <SlidingInk className="lp-seg-ink" activeSelector="button.on" activeKey={term} />

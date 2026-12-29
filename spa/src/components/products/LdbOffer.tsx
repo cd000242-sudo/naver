@@ -1,6 +1,7 @@
 import {useState} from 'react';
 import {Link} from 'react-router-dom';
 import {PRODUCTS,TERMS,won,type Product} from '../../lib/productCatalog';
+import {FOUNDER} from '../../lib/founderOffer';
 import './LdbOffer.css';
 
 const formats=[
@@ -32,7 +33,7 @@ export function LdbShowcase({detail=false}:{detail?:boolean}){
             <div className="ldb-brand"><img src="/images/ldb-worker.svg" width="44" height="44" alt=""/>LDB 워커 <span>Chrome 확장 프로그램</span></div>
             <Heading>글 한 편과 사진으로<br/>카드뉴스부터 쇼츠까지</Heading>
             <p>AI와 나눈 대화에서 원고와 사진을 모아 정리하고, 블로그 글을 인스타그램 카드뉴스와 캡션, 짧은 영상으로 바꿔 보세요.</p>
-            <strong>현재 올인원 1년 이상 이용권에 포함</strong>
+            <strong>올인원 1년 이상 이용권과 100명 한정에 포함</strong>
             {detail?<><a href="#worker-tour">기능별 화면 ↓</a> <a href="#worker-studio-tools">스튜디오 12종 ↓</a> <a href="#ldb-terms">요금표 ↓</a></>:<Link to="/ldb-worker">LDB 워커 자세히 보기 →</Link>}
         </div>
         <WorkSample detail={detail}/>
@@ -44,7 +45,7 @@ export function LdbOffer({catalog=PRODUCTS,detail=false}:{catalog?:Product[];det
     return <section className="ldb-terms" id="ldb-terms" aria-label="LDB 워커 이용권과 요금">
         <div>
             <h3>LDB 워커 이용 조건</h3>
-            <p>현재 올인원 1년 이상 이용권으로 사용할 수 있습니다. 체험권과 1개월 이용권에는 포함되지 않습니다.</p>
+            <p>올인원 1년 이상 이용권과 100명 한정으로 사용할 수 있습니다. 체험권과 1개월 이용권에는 포함되지 않습니다.</p>
             {!detail&&<Link to="/ldb-worker">제품 소개 보기 →</Link>}
         </div>
         <div><table>
@@ -55,7 +56,7 @@ export function LdbOffer({catalog=PRODUCTS,detail=false}:{catalog?:Product[];det
                 const price=bundle?.prices[t.id];
                 return <tr key={t.id}><th scope="row">{t.label}</th><td>{included?'포함':'미포함'}</td>
                     <td>{!included?'—':price&&Number.isSafeInteger(price)&&price>0?won(price)+'원':'판매가 확인 필요'}</td></tr>;
-            })}</tbody>
+            })}<tr><th scope="row">100명 한정</th><td>포함</td><td>첫 결제 {won(FOUNDER.first)}원 · 이후 월 {won(FOUNDER.monthly)}원 (부가세 포함)</td></tr></tbody>
         </table>
         <small>워커 단독 가격은 별도로 공지되지 않았습니다.</small></div>
     </section>;

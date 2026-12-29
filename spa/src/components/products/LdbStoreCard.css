@@ -1,0 +1,23 @@
+.lsc{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(22px,3vw,44px);align-items:center;max-width:1360px;margin:32px auto 24px;padding:clamp(20px,3vw,42px);border:1px solid #d9dfeb;border-radius:24px;background:#fff;color:#17273e;text-align:left;line-height:1.65;letter-spacing:-.025em;word-break:keep-all;overflow-wrap:anywhere;scroll-margin-top:96px}
+.lsc *{box-sizing:border-box}
+.lsc-shot{display:block;overflow:hidden;border:1px solid #dee5ef;border-radius:16px}
+.lsc-shot img{display:block;width:100%;height:auto;transition:transform .35s ease}
+.lsc-shot:hover img{transform:scale(1.02)}
+.lsc-brand{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:0;font-size:19px;font-weight:800;color:#192d46}
+.lsc-brand span{font-size:15px;font-weight:500;color:#58687d}
+.lsc h2{margin:16px 0 0;font-size:clamp(25px,2.7vw,36px);font-weight:800;line-height:1.32;letter-spacing:-.045em;color:#192d46}
+.lsc-makes{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.lsc-makes li{padding:6px 13px;border-radius:999px;background:#eef3fa;font-size:15px;font-weight:600;line-height:1.5;color:#2b4262}
+.lsc-more{display:inline-block;margin-top:20px;font-size:16px;font-weight:700;color:#2856ae;text-decoration:underline;text-underline-offset:4px}
+.lsc-plans{grid-column:1/-1;padding-top:clamp(18px,2.4vw,28px);border-top:1px solid #dee5ef}
+.lsc-plans h3{margin:0 0 12px;font-size:19px;font-weight:800;line-height:1.4;color:#192d46}
+.lsc-plans ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.lsc-plans li{padding:18px 20px;border:1px solid #dee5ef;border-radius:16px;background:#f8fafc}
+.lsc-plans b{display:block;font-size:17px;font-weight:750;color:#192d46}
+.lsc-plans strong{display:block;font-size:29px;font-weight:800;line-height:1.35;letter-spacing:-.04em;color:#192d46;font-variant-numeric:tabular-nums}
+.lsc-plans i{margin-left:2px;font-size:16px;font-style:normal;font-weight:600}
+.lsc-plans span{font-size:15px;color:#58687d}
+.lsc-plans p{margin:14px 0 0;font-size:15px;color:#58687d}
+.lsc a:focus-visible{outline:3px solid #2856ae;outline-offset:3px;border-radius:6px}
+@media(max-width:850px){.lsc{grid-template-columns:minmax(0,1fr);padding:18px 14px;border-radius:18px}.lsc-plans li{padding:14px 16px}.lsc-plans strong{font-size:26px}}
+@media(prefers-reduced-motion:reduce){.lsc-shot img{transition:none}.lsc-shot:hover img{transform:none}}

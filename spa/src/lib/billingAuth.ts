@@ -1,5 +1,6 @@
 import { GAS_URL } from './siteOps';
 import type { RecurringConsent } from '../components/store/ProductStore';
+import type { FOUNDER } from './founderOffer';
 
 const TOSS_CLIENT_KEY = 'live_ck_mBZ1gQ4YVX9M4BDM7a0Rrl2KPoqN';
 // v2/standard — 원본 pricing.html과 동일 SDK URL. v1 은 API 시그니처가 다름.
@@ -45,10 +46,12 @@ export async function loadTossPayments() {
 }
 
 type BillingConsent = RecurringConsent | {
-    productId: string; amount: number; version: 'resume-30d-v1'; lookupToken: string; licenseCode: string;
+    productId: string; amount: number; version: typeof FOUNDER.consent;
+} | {
+    productId: string; amount: number; version: 'resume-30d-v1' | typeof FOUNDER.backConsent; lookupToken: string; licenseCode: string;
 };
 
-function requestBillingIntent(customerKey: string, email: string, consent: BillingConsent): Promise<string> {
+function requestBillingIntent(customerKey: string, email: string, consent: BillingConsent, onRefused?: (reason: string) => void): Promise<string> {
     return new Promise(resolve => {
         const callback = '__billingIntent_' + crypto.randomUUID().replace(/-/g, '');
         const callbacks = window as unknown as Record<string, unknown>;
@@ -60,14 +63,15 @@ function requestBillingIntent(customerKey: string, email: string, consent: Billi
             script.remove();
             resolve(intent);
         }
-        callbacks[callback] = (reply: { ok?: boolean; intent?: string }) => {
+        callbacks[callback] = (reply: { ok?: boolean; intent?: string; error?: string }) => {
+            if (reply?.ok !== true && reply?.error) onRefused?.(String(reply.error));
             finish(reply?.ok === true && typeof reply.intent === 'string' && /^[a-f0-9]{64}$/.test(reply.intent) ? reply.intent : '');
         };
         const params = new URLSearchParams({
             action: 'billing-intent', customerKey, email, product: consent.productId,
             amount: String(consent.amount), consent: consent.version, callback,
         });
-        if (consent.version === 'resume-30d-v1') {
+        if ('lookupToken' in consent) {
             params.set('lookupToken', consent.lookupToken);
             params.set('licenseCode', consent.licenseCode);
         }
@@ -77,8 +81,8 @@ function requestBillingIntent(customerKey: string, email: string, consent: Billi
     });
 }
 
-export async function prepareBillingAuth(customerKey: string, email: string, orderId: string, orderName: string, consent: BillingConsent) {
-    const intent = await requestBillingIntent(customerKey, email, consent);
+export async function prepareBillingAuth(customerKey: string, email: string, orderId: string, orderName: string, consent: BillingConsent, onRefused?: (reason: string) => void) {
+    const intent = await requestBillingIntent(customerKey, email, consent, onRefused);
     if (!intent) return null;
     const origin = window.location.origin;
     const query = new URLSearchParams({ email, productId: consent.productId, amount: String(consent.amount), orderName,

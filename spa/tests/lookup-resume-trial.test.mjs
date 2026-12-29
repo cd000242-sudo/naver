@@ -40,6 +40,7 @@ function checkout(row, registration = { ok: true, intent }, lookupToken = token)
             if (name === 'react/jsx-runtime') return require(name);
             if (name.endsWith('/billingAuth')) return load('lib/billingAuth.ts');
             if (name.endsWith('/siteOps')) return { GAS_URL:'https://example.test/exec' };
+            if (name.endsWith('/founderOffer')) return load('lib/founderOffer.ts');
             if (name.endsWith('/tokens')) return { light:{}, lightRadius:{}, motion:{}, type:{} };
             if (name.includes('/components/')) return { default: () => null };
             throw new Error('Unexpected dependency: ' + name);
@@ -122,4 +123,21 @@ test('editing the verified email invalidates the offer and a rejected intent nev
     assert.equal(page.requests.length, 0);
     page.draw()['lookup-email'].onChange({target:{value:'another@example.test'}});
     assert.equal(page.draw().checkbox, undefined);
+});
+
+test('100명 한정: a member who already paid the first payment comes back for the monthly price only', async () => {
+    const row = {...expired, productId: 'store:all100-monthly@ALL', productName: '올인원 100명 한정 정기구독', amount: 20000, resumeEligible: false, founderBack: true, lastPaymentAt: '2026-12-29', cancelledAt: '2027-01-02'};
+    for (const patch of [{founderBack: false}, {founderBack: undefined}, {amount: 250000}, {licenseCode: ''}, {productId: 'store:all-monthly@ALL'}]) {
+        const refused = checkout({...row, ...patch});
+        assert.equal((await refused.verify()).checkbox, undefined, JSON.stringify(patch));
+    }
+    const page = checkout(row);
+    const first = await page.verify();
+    assert.match(first.text, /월 구독료만 내고 이어서/);
+    assert.match(first.text, /20,000원/);
+    assert.doesNotMatch(first.text, /250,000|무료 체험/);
+    first.checkbox.onChange({target: {checked: true}});
+    await page.draw().pay.onClick();
+    assert.equal(page.requests.length, 1);
+    for (const [key, value] of Object.entries({consent: 'founder-back-20000-v1', product: 'all100-monthly', amount: '20000', lookupToken: token, licenseCode: row.licenseCode})) assert.equal(page.intents[0].get(key), value, key);
 });

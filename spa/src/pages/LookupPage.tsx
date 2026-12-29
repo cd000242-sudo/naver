@@ -3,6 +3,7 @@ import { generateOrderId, loadTossPayments, prepareBillingAuth } from '../lib/bi
 import SplitWords from '../components/motion/SplitWords';
 import { light, lightRadius, motion, type } from '../styles/tokens';
 import PurchaseNextSteps from '../components/store/PurchaseNextSteps';
+import { FOUNDER } from '../lib/founderOffer';
 
 /**
  * 주문 조회 — payment-page/lookup.html 마이그.
@@ -23,6 +24,8 @@ interface Subscription {
     createdAt: string;
     lastPaymentAt: string;
     resumeEligible?: boolean;
+    /** 100명 한정: the first payment was made before, so only the monthly price is charged to start again. */
+    founderBack?: boolean;
     cancelledAt: string;
 }
 
@@ -85,6 +88,9 @@ async function copyText(text: string) {
 type VerifiedLookup = { email: string; token: string };
 
 function resumableProduct(sub: Subscription, verified: VerifiedLookup | null, email: string) {
+    if (sub.founderBack === true && sub.productId === FOUNDER.rowId) {
+        return verified?.token && email.trim() === verified.email && sub.licenseCode?.trim() && sub.amount === FOUNDER.monthly ? FOUNDER.productId : null;
+    }
     if (!verified?.token || email.trim() !== verified.email || sub.resumeEligible !== true ||
         sub.status !== 'expired' || sub.lastPaymentAt !== '' || sub.cancelledAt !== '' ||
         !sub.licenseCode?.trim() || !Number.isSafeInteger(sub.amount) || sub.amount <= 0) return null;
@@ -204,7 +210,7 @@ function LookupPage() {
         try {
             const customerKey = 'LP' + crypto.randomUUID().replace(/-/g, '');
             const auth = await prepareBillingAuth(customerKey, verifiedLookup.email, generateOrderId(), sub.productName, {
-                productId, amount: sub.amount, version: 'resume-30d-v1',
+                productId, amount: sub.amount, version: productId === FOUNDER.productId ? FOUNDER.backConsent : 'resume-30d-v1',
                 lookupToken: verifiedLookup.token, licenseCode: sub.licenseCode,
             });
             if (lookupEpoch.current !== epoch) return;
@@ -384,7 +390,9 @@ function LookupPage() {
                     <div style={{ marginTop: 24 }}>
                         <h2 style={{ fontSize: type.body, color: light.text, fontWeight: 600 }}>정기구독</h2>
                         {subscriptions.map((sub) => {
-                            const canResume = !!resumableProduct(sub, verifiedLookup, email);
+                            const resumeId = resumableProduct(sub, verifiedLookup, email);
+                            const canResume = !!resumeId;
+                            const isFounder = resumeId === FOUNDER.productId;
                             const price = sub.amount?.toLocaleString('ko-KR') + '원';
                             const isActive = sub.status === 'active';
                             const isCancelled = sub.status === 'cancelled';
@@ -412,9 +420,11 @@ function LookupPage() {
                                     )}
                                     {canResume && (
                                         <section style={{ borderTop: '1px solid ' + light.line, paddingTop: 16 }}>
-                                            <h3 style={{ margin: 0, color: light.text, fontSize: type.body }}>무료 체험이 끝났습니다</h3>
+                                            <h3 style={{ margin: 0, color: light.text, fontSize: type.body }}>{isFounder ? '월 구독료만 내고 이어서 쓰실 수 있습니다' : '무료 체험이 끝났습니다'}</h3>
                                             <p style={{ color: light.textSecondary, lineHeight: 1.6, fontSize: type.small }}>
-                                                무료 체험 없이 지금부터 30일 유료 구독을 시작할 수 있습니다. 카드 등록과 첫 결제가 끝나면 새 코드를 앱에 등록해 주세요.
+                                                {isFounder
+                                                    ? '첫 결제는 다시 내지 않습니다. 지금부터 30일 구독이 시작되고, 결제가 끝나면 받은 새 코드를 앱에 등록해 주세요.'
+                                                    : '무료 체험 없이 지금부터 30일 유료 구독을 시작할 수 있습니다. 카드 등록과 첫 결제가 끝나면 새 코드를 앱에 등록해 주세요.'}
                                             </p>
                                             <label style={{ display: 'flex', gap: 10, lineHeight: 1.6, fontSize: type.small }}>
                                                 <input type="checkbox" checked={checkedTrial === sub} disabled={resuming}

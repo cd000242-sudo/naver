@@ -283,7 +283,7 @@
         const isEbook = (id) => id === 'ebookhome' || id === 'ebookai';
         function purchasedIds(productId) {
             const key = String(productId || '');
-            if (key.startsWith('all-in-one-')) return ['all'];
+            if (key.startsWith('all-in-one-') || key === 'all100-monthly') return ['all'];
             const m = key.match(/^([a-z0-9_]+(?:\+[a-z0-9_]+)*)-(monthly|yearly|lifetime|quarterly)$/);
             return m ? m[1].split('+') : [];
         }
@@ -643,7 +643,8 @@
 
         // ===== 즉시 첫 결제 완료 화면 =====
         function renderSubscriptionSuccess(result) {
-            const resuming = getParams().consent === 'resume-30d-v1';
+            const founderBack = getParams().consent === 'founder-back-20000-v1';
+            const resuming = getParams().consent === 'resume-30d-v1' || founderBack;
             const product = result.product || '월 구독';
             document.getElementById('success-headline').textContent = product + ' 결제 완료';
             document.getElementById('success-subtitle').textContent = '첫 결제가 완료되었습니다. 지금부터 30일 동안 이용할 수 있습니다.';
@@ -653,13 +654,18 @@
             const amountLabel = Number.isSafeInteger(amount) && amount > 0
                 ? amount.toLocaleString('ko-KR') + '원 (부가세 포함)' : '주문 조회에서 확인';
             const notice = document.getElementById('subscription-notice');
-            notice.textContent = '결제 금액 ' + amountLabel + ' · 30일마다 같은 금액이 자동결제됩니다. 다음 결제일 ' + dateLabel + '. 다음 결제에 성공하면 위 코드의 이용 기간이 30일 연장됩니다. 해지해도 결제한 기간은 유지됩니다.';
+            // 100명 한정: today's payment is larger than the monthly one, so the two are told apart.
+            const paidToday = Number(result.paidToday);
+            const split = Number.isSafeInteger(paidToday) && paidToday > 0 && paidToday !== amount;
+            notice.textContent = (split
+                ? '오늘 결제 금액 ' + paidToday.toLocaleString('ko-KR') + '원 (부가세 포함 · 첫 30일 포함) · 다음부터 30일마다 ' + amountLabel + '이 자동결제됩니다. 다음 결제일 '
+                : '결제 금액 ' + amountLabel + ' · 30일마다 같은 금액이 자동결제됩니다. 다음 결제일 ') + dateLabel + '. 다음 결제에 성공하면 위 코드의 이용 기간이 30일 연장됩니다. 해지해도 결제한 기간은 유지됩니다.';
             notice.classList.remove('hidden');
             document.getElementById('subscription-manage').classList.remove('hidden');
             showSubscriptionCode(result);
             if (resuming) {
                 document.getElementById('license-code-label').textContent = product + ' 새 라이선스 코드';
-                document.getElementById('license-usage').textContent = '지금 앱의 라이선스 등록 화면에서 위 새 코드를 등록하세요. 만료된 체험 코드는 사용할 수 없습니다.';
+                document.getElementById('license-usage').textContent = '지금 앱의 라이선스 등록 화면에서 위 새 코드를 등록하세요. ' + (founderBack ? '전에 쓰던 코드는 더 이상 쓰지 않습니다.' : '만료된 체험 코드는 사용할 수 없습니다.');
             }
         }
 
@@ -673,14 +679,15 @@
                 const trialProduct = /^(naver|orbit|all)-monthly$/.test(params.productId || '');
                 const isTrial = trialProduct && params.consent === 'trial-7d-30d-v1';
                 const isResume = trialProduct && params.consent === 'resume-30d-v1';
-                const isSubscription = isResume || (params.productId === 'leword-monthly' && params.consent === 'paid-30d-v1');
+                const isFounder = params.productId === 'all100-monthly' && ['founder-250000-20000-v1', 'founder-back-20000-v1'].includes(params.consent);
+                const isSubscription = isResume || isFounder || (params.productId === 'leword-monthly' && params.consent === 'paid-30d-v1');
                 if ((!isSubscription && !isTrial) || !/^[a-f0-9]{64}$/.test(params.intent || '')) {
                     showError('자동결제 동의 정보가 없거나 만료되었습니다. 주문 조회에서 등록 여부를 확인한 뒤 상점에서 다시 진행해 주세요.', '자동결제 동의 확인 필요');
                     return;
                 }
                 const renderSuccess = isSubscription ? renderSubscriptionSuccess : renderTrialSuccess;
                 // authKey는 일회성이므로 성공 결과만 보관한다. 체험 결과와 구독 결과는 섞지 않는다.
-                const guardKey = (isResume ? 'lp_resume_' : isSubscription ? 'lp_subscription_' : 'lp_trial_') + params.intent;
+                const guardKey = (isFounder ? 'lp_founder_' : isResume ? 'lp_resume_' : isSubscription ? 'lp_subscription_' : 'lp_trial_') + params.intent;
                 let cached = null;
                 try { cached = JSON.parse(sessionStorage.getItem(guardKey) || 'null'); } catch (e) { cached = null; }
                 if (cached && cached.ok && cached.code) {

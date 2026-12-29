@@ -26,5 +26,5 @@ test('제품 소개와 상세는 이용 조건과 예시를 제공하고 설치�
  for(const s of ['LDB 워커','Chrome','쇼츠','카드뉴스','캡션','1년 이상','/ldb-worker-privacy/','원고','사용 예시'])assert.ok(detail.includes(s),s);
  assert.doesNotMatch(detail,/href="\/(?:bank-order|pricing|download)|무료 체험하기|결제하기/);
  assert.match(render(LdbShowcase,{}),/href="\/ldb-worker"/);
- for(const page of ['PricingPage','ProductsPage'])assert.ok(readFileSync(new URL('../src/pages/'+page+'.tsx',import.meta.url),'utf8').includes('<LdbOffer'));
+ for(const [page,part] of [['PricingPage','<LdbStoreCard'],['ProductsPage','<LdbOffer']])assert.ok(readFileSync(new URL('../src/pages/'+page+'.tsx',import.meta.url),'utf8').includes(part),page);
 });
