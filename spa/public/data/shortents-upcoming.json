@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T21:28:06.924Z",
+ "builtAt": "2026-12-29T21:38:10.422Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,102 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
+  {
+   "keyword": "구글 제미나이 코드 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 8,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T20:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴욕증시] 국채 금리 급등·제미나이 코드 해킹…3대 지수 이틀째 하락",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-29T21:36:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612300632219417e250e8e188_1"
+    },
+    {
+     "title": "구글도 뚫렸다 ... 성탄절 해킹에 제미나이 코드 유출",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-29T21:36:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050017.html"
+    },
+    {
+     "title": "구글도 뚫렸다…해킹에 '제미나이 4' 2종 코드 털려",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-29T21:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003502093?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "군 적금 신용점수 가점 추진",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "군 적금 꼬박꼬박 부으면 신용점수 오른다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432520?sid=101"
+    },
+    {
+     "title": "군 적금 꾸준히 부으면 신용점수도 오른다…별도 신청 없이 가점 추진",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002743110?sid=101"
+    },
+    {
+     "title": "\"장병내일준비적금 꾸준히 납입하면 신용점수 오른다\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172025?sid=101"
+    }
+   ]
+  },
   {
    "keyword": "mbc 방송연예대상",
    "sources": [
     "google",
     "daum"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T20:02:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T20:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'MBC 10번째 대상 불발' 유재석 예상 적중..김연경, 강호동 잇는 스포츠...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-29T21:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659607"
+     "title": "김연경 MBC 연예대상 대상 수상-체육인 대세 증명",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-29T21:34:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97663"
     },
     {
-     "title": "유재석·전현무 제쳤다…김연경, 女운동선수 최초 MBC 연예대상",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-29T21:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576117?sid=103"
+     "title": "신인상 1년 만에 대상… 김연경, MBC 예능 역사 새로 썼다(종합)",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-29T21:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006432531"
     },
     {
-     "title": "배구여제 김연경, MBC 연예대상 수상‥대상 포함 5관왕 싹쓸이 [어제TV]",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-29T21:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001201283"
-    }
-   ]
-  },
-  {
-   "keyword": "쿠바, 美 공습 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T20:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[美 쿠바 공습]\"근거 뭐냐\" 안보리 15개국 중 13개국 규탄·우려(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T21:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413753?sid=104"
-    },
-    {
-     "title": "안보리서 美 꾸짖은 좌파 교수… 왈츠 “쿠바였으면 당신은 이미 감옥”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-29T21:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018288?sid=104"
-    },
-    {
-     "title": "쿠바 공습 후폭풍…유엔서 美·쿠바 정면 충돌",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T21:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941041?sid=104"
+     "title": "하하 \"♥별 아니었으면 객사\"·허경환 오열…트로피 앞 사랑 고백 [MBC 연...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-29T21:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094401"
     }
    ]
   },
@@ -80,10 +112,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T20:00:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-29T20:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,44 +140,56 @@
    ]
   },
   {
-   "keyword": "12월 30일 날씨 추위",
+   "keyword": "정미년",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-29T20:00:00.000Z",
+   "firstArticleAt": "2026-12-29T20:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘 날씨] 12월 30일 아침 추위…제주 오후부터 비·눈",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-29T21:20:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=433444"
+     "title": "55년생 식품업계 양띠 총수 신동빈·담철곤·김호연·윤홍근 정미년 키...",
+     "press": "consumernews.co.kr",
+     "publishedAt": "2026-12-29T21:10:00.000Z",
+     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771541"
     },
     {
-     "title": "[사찰 날씨] 12월 30일(음 11.22) 본사 25곳 모두 영하 출발, 월정사 -13도...",
-     "press": "bulkyo21.com",
-     "publishedAt": "2026-12-29T20:24:00.000Z",
-     "link": "http://www.bulkyo21.com/news/articleView.html?idxno=66067"
+     "title": "정미년 첫 정기세일 포문…신세계百, 체험·특가 승부",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-29T21:02:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/50047"
     },
     {
-     "title": "[기상속보]오늘날씨 출근길 전국 영하권 추위 서울 낮 5도 제주산지 밤...",
-     "press": "public25.com",
-     "publishedAt": "2026-12-29T20:00:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=61222"
+     "title": "부여군, 성흥산서 2027년 새해 첫 일출…희망찬 정미년 맞이",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-29T20:22:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036541"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 543,
-  "matched": 232,
-  "avgLeadMin": 587,
+  "flagged": 545,
+  "matched": 233,
+  "avgLeadMin": 551,
   "recent": [
+   {
+    "keyword": "쿠바 美 공습 반대",
+    "hitKeyword": "쿠바 공습 명분 논란",
+    "hitAt": "2026-12-30T06:30:00+09:00",
+    "leadMin": 12
+   },
+   {
+    "keyword": "쿠바, 美 공습 반대",
+    "hitKeyword": "쿠바 공습 명분 논란",
+    "hitAt": "2026-12-30T06:30:00+09:00",
+    "leadMin": 2
+   },
    {
     "keyword": "대법원장 탄핵소추 규탄 결의",
     "hitKeyword": "조희대 탄핵 규탄 결의",
@@ -193,18 +237,6 @@
     "hitKeyword": "조희대 탄핵 규탄 결의",
     "hitAt": "2026-12-30T06:00:00+09:00",
     "leadMin": 722
-   },
-   {
-    "keyword": "성북 10대 살해 전 연인 송치",
-    "hitKeyword": "대구 10대 집단폭행",
-    "hitAt": "2026-12-30T06:00:00+09:00",
-    "leadMin": 672
-   },
-   {
-    "keyword": "헌재, 조희대 보완 요구",
-    "hitKeyword": "조희대 탄핵 규탄 결의",
-    "hitAt": "2026-12-30T06:00:00+09:00",
-    "leadMin": 455
    }
   ]
  }
