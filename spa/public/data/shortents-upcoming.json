@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T07:26:56.761Z",
+ "builtAt": "2026-12-29T07:37:02.462Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,131 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "포천~철원 고속도로 예타 통과",
+   "keyword": "국회 본회의 통과",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 33,
-   "recent20": 10,
-   "press": 27,
-   "firstArticleAt": "2026-12-29T05:58:00.000Z",
+   "articles90": 61,
+   "recent20": 18,
+   "press": 40,
+   "firstArticleAt": "2026-12-29T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "포천시, 한탄강 관광 산업과 기업유치 활성화 본격화되나...포천~철원 고...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-29T07:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003171872?sid=102"
+     "title": "파병 부대 파견연장 동의안 국회 통과",
+     "press": "kookbang.dema.mil.kr",
+     "publishedAt": "2026-12-29T07:34:00.000Z",
+     "link": "https://kookbang.dema.mil.kr/newsWeb/20261230/3/ATCE_CTGR_0010010000/view.do"
     },
     {
-     "title": "포천~철원 고속도로 예타 통과…철원군 숙원사업 해결 청신호",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-29T07:24:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100409"
+     "title": "국군파견 연장안·일몰법 3건 국회 통과…국힘, 일부 법안 '필버'",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-29T07:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000566244?sid=100"
     },
     {
-     "title": "포천~철원 고속도로 예타 통과…총사업비 1조3,394억원",
-     "press": "engdaily.com",
-     "publishedAt": "2026-12-29T07:18:00.000Z",
-     "link": "http://www.engdaily.com/news/articleView.html?idxno=24235"
+     "title": "국힘은 ‘필버’, 범여권은 ‘파병 반발’…마지막 본회의 대치",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-29T07:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003066881?sid=100"
     }
    ]
   },
   {
-   "keyword": "정은경 장관, 돌봄 지원 발표",
+   "keyword": "코스피 5200선 회복",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 0,
-   "press": 16,
-   "firstArticleAt": "2026-12-29T05:58:00.000Z",
+   "articles90": 32,
+   "recent20": 9,
+   "press": 30,
+   "firstArticleAt": "2026-12-29T06:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "30년까지 113만명에 ‘통합돌봄’…내년 재가임종·방문영양 시동",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-29T07:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003575942?sid=102"
+     "title": "[포토] 코스피, 5200선 회복",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-29T07:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003066879?sid=101"
     },
     {
-     "title": "2030년까지 노인·장애인 113만명 통합돌봄···살던 집에서 임종 지원",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-29T06:58:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163783"
+     "title": "“2조원 넘게 팔던 개미가 돌아왔다”…코스피 5200선 회복·코스닥 3% 급...",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-29T07:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002253655?sid=101"
     },
     {
-     "title": "2030년까지 113만명 통합돌봄… 지역 간 돌봄 격차 줄인다",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-12-29T06:56:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929534"
+     "title": "[증시 프리즘] 코스피 5200선 회복, 코스닥도 3.27% 급등 마감...美 쿠바...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-29T07:24:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10170"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 대법원장 첫 변론준비기일",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 51,
+   "recent20": 22,
+   "press": 16,
+   "firstArticleAt": "2026-12-29T07:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘삼권분립’ 놓고 충돌한 曺탄핵심판…조희대 측 “사법권 침해” 직격",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-29T07:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862174?sid=102"
+    },
+    {
+     "title": "헌재 \"대법원장 탄핵소추 6개 사유 모두 보완하라\"",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-29T07:34:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369645"
+    },
+    {
+     "title": "국민 반발 속 헌정사 첫 대법원장 탄핵심판 개시",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T07:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003171878?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "쿠바 대통령 반응",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T06:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "코스피, 쿠바 공습에도 상승 마감…“향후 미·중 관계가 변수”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-29T07:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002839070?sid=101"
+    },
+    {
+     "title": "쿠바 폭격엔 침묵, 파병은 더 멀리",
+     "press": "newscham.net",
+     "publishedAt": "2026-12-29T07:24:00.000Z",
+     "link": "https://newscham.net/130366/"
+    },
+    {
+     "title": "미국, 쿠바 타격에 지정학 긴장 고조…방산주 다시 들썩이나",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-29T07:22:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518877"
     }
    ]
   },
@@ -79,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-29T05:57:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T06:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,46 +172,81 @@
    ]
   },
   {
-   "keyword": "쿠바 대통령 반응",
+   "keyword": "홈플러스 사태 기소는 김병주 제외",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T06:01:00.000Z",
-   "exclusive": true,
+   "articles90": 10,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T06:15:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "쿠바 폭격엔 침묵, 파병은 더 멀리",
-     "press": "newscham.net",
-     "publishedAt": "2026-12-29T07:24:00.000Z",
-     "link": "https://newscham.net/130366/"
+     "title": "'홈플러스 사태' MBK 부회장 등 7명 기소…홈플러스 \"M&A·정상화 전념\"",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-29T07:30:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201082"
     },
     {
-     "title": "미국, 쿠바 타격에 지정학 긴장 고조…방산주 다시 들썩이나",
-     "press": "pinpointnews.co.kr",
+     "title": "1.5조원 사기 ‘홈플러스 사태’ 김병주 무혐의…부회장 등 7명 기소",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-29T07:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003575958?sid=102"
+    },
+    {
+     "title": "‘홈플러스 사태’ MBK 임원 7명 재판행…김병주 불기소에 노조 반발",
+     "press": "segyebiz.com",
      "publishedAt": "2026-12-29T07:22:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518877"
-    },
-    {
-     "title": "美 쿠바 공습에 둘로 갈라진 중남미... 유럽은 일제히 비판",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-29T07:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974291?sid=104"
+     "link": "http://www.segyebiz.com/newsView/20261229513831?OutUrl=naver"
     }
    ]
   },
   {
-   "keyword": "안보현 소아암 기부",
+   "keyword": "술",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 12,
+   "articles90": 10,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T05:57:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-29T06:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "하리수, 모임 끊은 이유 \"술 마시면 남자 목소리라고\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-29T07:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332820"
+    },
+    {
+     "title": "식품진흥원, 술 품질인증기관 지정…우리술 경쟁력 강화",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T07:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526262?sid=101"
+    },
+    {
+     "title": "식품진흥원, 국립농산물품질관리인증원으로터 '술 품질인증기관' 지정받...",
+     "press": "foodnews.co.kr",
+     "publishedAt": "2026-12-29T07:14:00.000Z",
+     "link": "http://www.foodnews.co.kr/news/articleView.html?idxno=121610"
+    }
+   ]
+  },
+  {
+   "keyword": "안보현, 소아암 아동에 1억 기부",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-29T06:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -163,53 +263,26 @@
      "link": "https://www.mediapen.com/news/view/1147766"
     },
     {
-     "title": "안보현 1억 기부…선한 영향력",
-     "press": "maxmovie.com",
-     "publishedAt": "2026-12-29T06:50:00.000Z",
-     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503688"
-    }
-   ]
-  },
-  {
-   "keyword": "이예원 아너 가입",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-29T06:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이예원, 아너 소사이어티 전국 4044호 가입…첫 우승 이은 꾸준한 나눔",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-29T06:56:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856013"
-    },
-    {
-     "title": "받은 사랑 되돌려준 이예원, 아너 소사이어티 4044호 회원 가입",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-29T06:13:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/005/0001894071"
-    },
-    {
-     "title": "프로골퍼 이예원, 사랑의열매 '아너 소사이어티' 가입",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-29T06:04:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036379"
+     "title": "마음도 훈훈하네…환아 치료 위해 1억원 쾌척한 '남자 연예인'",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-29T06:54:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1187378"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 474,
-  "matched": 199,
-  "avgLeadMin": 1195,
+  "flagged": 471,
+  "matched": 196,
+  "avgLeadMin": 1169,
   "recent": [
+   {
+    "keyword": "성빈",
+    "hitKeyword": "성빈 대학 4곳 합격",
+    "hitAt": "2026-12-29T16:30:00+09:00",
+    "leadMin": 340
+   },
    {
     "keyword": "전북대 규탄 결의",
     "hitKeyword": "서강대 전북대 화답",
@@ -263,12 +336,6 @@
     "hitKeyword": "승헌쓰 1억 기부",
     "hitAt": "2026-12-29T15:30:00+09:00",
     "leadMin": 1507
-   },
-   {
-    "keyword": "공유, 소아암 환아에 1억 기부",
-    "hitKeyword": "승헌쓰 1억 기부",
-    "hitAt": "2026-12-29T15:30:00+09:00",
-    "leadMin": 1467
    }
   ]
  }
