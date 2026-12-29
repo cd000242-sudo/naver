@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T16:46:18.394Z",
+ "builtAt": "2026-12-29T16:56:21.884Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 36,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-29T15:18:00.000Z",
+   "articles90": 32,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-29T15:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "AI 아이돌 데뷔 예능 ‘데뷔 못하면 데이터 삭제됩니다’ 30일 공개",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-29T16:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001157367"
+    },
     {
      "title": "[취재수첩] 공포영화보다 더 무서운 'AI 계급사회'",
      "press": "hankyung.com",
@@ -33,12 +39,6 @@
      "press": "apnews.kr",
      "publishedAt": "2026-12-29T16:38:00.000Z",
      "link": "https://www.apnews.kr/news/articleView.html?idxno=3054741"
-    },
-    {
-     "title": "경복대 AID사업단, P-AI Automation 공모 성료…8개 팀 수상",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-29T16:36:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261230026069397"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-29T15:19:00.000Z",
+   "articles90": 30,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-29T15:33:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "탄핵당한 제주대 총학생회장…조희대 탄핵 '규탄' 뺀 결의문 논란",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T16:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371431?sid=102"
+    },
     {
      "title": "명지대·홍익대, 조희대 탄핵소추 규탄 결의…찬성률 95.2%·98.8%",
      "press": "gukjenews.com",
@@ -65,12 +71,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-29T16:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003172016?sid=102"
-    },
-    {
-     "title": "인하대·충남대 등 전국 대학서 '조희대 탄핵소추 규탄' 결의",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T16:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526688?sid=102"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 27,
-   "recent20": 11,
+   "articles90": 25,
+   "recent20": 3,
    "press": 18,
-   "firstArticleAt": "2026-12-29T15:26:00.000Z",
+   "firstArticleAt": "2026-12-29T15:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,7 +112,7 @@
     "daum"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-12-29T15:38:00.000Z",
    "exclusive": false,
@@ -135,39 +135,6 @@
      "press": "mhnse.com",
      "publishedAt": "2026-12-29T16:02:00.000Z",
      "link": "https://m.entertain.naver.com/article/445/0000502817"
-    }
-   ]
-  },
-  {
-   "keyword": "김진수",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T15:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "동상이몽2, 김진수♥김정아",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-29T15:38:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612300002"
-    },
-    {
-     "title": "'동상이몽2' 축구선수 김진수, 손흥민 가면 장난 실패 후 반전 영상편지",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-29T15:26:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793462"
-    },
-    {
-     "title": "'식비 250만원' 김정아, ♥김진수 우승에 또 통 큰 내조[동상이몽2][★밤...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-29T15:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498799"
     }
    ]
   }
