@@ -29,57 +29,36 @@
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "계명대 학생총회 대법원장 탄핵",
-          "title": "계명대 학생총회 대법원장 탄핵",
-          "rawKeyword": "계명대 학생총회 대법원장 탄핵",
+          "keyword": "대법원장 탄핵 반대",
+          "title": "대법원장 탄핵 반대",
+          "rawKeyword": "대법원장 탄핵 반대",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
           "expansions": [
-            "대법원장 탄핵",
-            "계명대학교",
-            "계명대 입학처",
-            "계명대 동산병원",
-            "계명대 교수학습",
-            "계명대 수시등급",
-            "계명대 에드워드",
-            "계명대 추합"
+            "대법원장 탄핵 반대 서명",
+            "대법원장 탄핵 반대 이유",
+            "대법원장 탄핵 반대 청원",
+            "대법원장 탄핵 반대 시위",
+            "대법원장 탄핵 반대 집회",
+            "대법원장 탄핵 반대 서명운동",
+            "대법원장 탄핵 반대 대학",
+            "대법원장 탄핵 반대 대학교"
           ],
-          "expansionSeed": "계명대"
+          "expansionSeed": "대법원장 탄핵 반대"
         },
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "MBC 연예대상 3MC 출격",
-          "title": "MBC 연예대상 3MC 출격",
-          "rawKeyword": "MBC 연예대상 3MC 출격",
+          "keyword": "광주FC 이정규 해임",
+          "title": "광주FC 이정규 해임",
+          "rawKeyword": "광주FC 이정규 해임",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
           "expansions": [
-            "mbc 연예대상",
-            "MBC every1 편성표",
-            "출격 뜻",
-            "출격하다",
-            "출격대기",
-            "출격하다뜻",
-            "출격캡틴로봇",
-            "출격 준비 완료"
-          ],
-          "expansionSeed": "MBC"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "광주FC 이정규 감독 해임",
-          "title": "광주FC 이정규 감독 해임",
-          "rawKeyword": "광주FC 이정규 감독 해임",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "이정규 감독",
             "이정규 목사",
+            "이정규 감독",
             "참치왕이정규",
             "이정규내과",
             "이정규내과 대구",
@@ -90,13 +69,13 @@
           "expansionSeed": "이정규"
         },
         {
-          "id": "naver-5",
-          "rank": 5,
+          "id": "naver-4",
+          "rank": 4,
           "keyword": "설현 나락",
           "title": "설현",
           "rawKeyword": "설현",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 97,
           "source": "naver",
           "expansions": [
             "설현 나무위키",
@@ -111,55 +90,13 @@
           "expansionSeed": "설현"
         },
         {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "고속철도 세종 연결선 반영",
-          "title": "고속철도 세종 연결선 반영",
-          "rawKeyword": "고속철도 세종 연결선 반영",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "고속철도",
-            "대만 고속철도",
-            "고속철도 노선",
-            "남부내륙고속철도",
-            "대만 고속철도 예매",
-            "서울역 고속철도",
-            "달빛고속철도",
-            "고속철도 예매"
-          ],
-          "expansionSeed": "고속철"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "외국인 개인정보 유출",
-          "title": "외국인 개인정보 유출",
-          "rawKeyword": "외국인 개인정보 유출",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "개인정보유출",
-            "외국인등록증",
-            "외국인 영어로",
-            "외국인 선물",
-            "외국인 대출",
-            "외국인 노동자",
-            "대한외국인",
-            "외국인청"
-          ],
-          "expansionSeed": "외국인"
-        },
-        {
-          "id": "naver-8",
-          "rank": 8,
+          "id": "naver-5",
+          "rank": 5,
           "keyword": "12월 30일 날씨 추위",
           "title": "12월 30일 날씨 추위",
           "rawKeyword": "12월 30일 날씨 추위",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 96,
           "source": "naver",
           "expansions": [
             "12월 날씨",
@@ -174,46 +111,109 @@
           "expansionSeed": "12월"
         },
         {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "예멘 후티 사우디 공격",
+          "title": "예멘 후티 사우디 공격",
+          "rawKeyword": "예멘 후티 사우디 공격",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "예멘 후티 반군",
+            "사우디 후티",
+            "사우디 후티반군",
+            "후티 사우디",
+            "예멘 수도",
+            "예멘 내전",
+            "예멘 모카 마타리",
+            "예멘 여행"
+          ],
+          "expansionSeed": "예멘"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "정관장 LG相手 3연승",
+          "title": "정관장 LG相手 3연승",
+          "rawKeyword": "정관장 LG相手 3연승",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "정관장 배구단",
+            "정관장 에브리타임",
+            "정관장 홍삼",
+            "정관장 활기력",
+            "정관장 농구",
+            "정관장 홍삼정",
+            "정관장 화애락",
+            "정관장몰"
+          ],
+          "expansionSeed": "정관장"
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
+          "keyword": "노인 장애인 통합돌봄",
+          "title": "노인 장애인 통합돌봄",
+          "rawKeyword": "노인 장애인 통합돌봄",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "naver",
+          "expansions": [
+            "장애인활동지원사",
+            "장애인고용공단",
+            "장애인 일자리",
+            "장애인연금",
+            "장애인활동지원",
+            "장애인 등급",
+            "장애인 혜택",
+            "장애인 채용"
+          ],
+          "expansionSeed": "장애인"
+        },
+        {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "김정아 김진수와 집 공개",
-          "title": "김정아 김진수와 집 공개",
-          "rawKeyword": "김정아 김진수와 집 공개",
+          "keyword": "종합 부동산 세",
+          "title": "종합 부동산 세",
+          "rawKeyword": "종합 부동산 세",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "김정아 번역가",
-            "김정아 박사",
-            "김정아 배우",
-            "김정아소아과",
-            "김진수 김정아",
-            "김정아 원사",
-            "김정암내과",
-            "김정안"
+            "종합부동산세 납부일",
+            "종합부동산세",
+            "종합부동산세 세율",
+            "종합부동산세 조회",
+            "종합부동산세 계산기",
+            "종합부동산세 납부",
+            "종합부동산세법",
+            "종합부동산세율"
           ],
-          "expansionSeed": "김정아"
+          "expansionSeed": "종합 부동산 세"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "식약처 AI 광고 적발",
-          "title": "식약처 AI 광고 적발",
-          "rawKeyword": "식약처 AI 광고 적발",
+          "keyword": "줄지어 입장하는 학생들",
+          "title": "줄지어 입장하는 학생들",
+          "rawKeyword": "줄지어 입장하는 학생들",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "AI 수능 적발",
-            "식약처 채용",
-            "식약처 신고",
-            "식약처장",
-            "렌시스 식약처",
-            "식약처 위치",
-            "식약처 공무원",
-            "적발 뜻"
+            "줄지어 뜻",
+            "줄지어니 뜻",
+            "줄지어 상여 꿈",
+            "줄지어가는 소꿈",
+            "학생들 시국선언",
+            "학생들 시위",
+            "일립예고 학생들",
+            "학생들 시위 이유"
           ],
-          "expansionSeed": "식약처"
+          "expansionSeed": "줄지어"
         }
       ]
     },
@@ -440,42 +440,44 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "MBC 연예대상",
-          "title": "MBC 연예대상",
-          "rawKeyword": "MBC 연예대상",
+          "keyword": "조희대 탄핵 규탄",
+          "title": "조희대 탄핵 규탄",
+          "rawKeyword": "조희대 탄핵 규탄",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "mbc 연예대상",
-            "2026 mbc 연예대상 후보",
-            "2026 mbc 연예대상",
-            "mbc 연예대상 후보",
-            "mbc 연예대상 방청",
-            "mbc 연예대상 투표",
-            "2025 mbc 연예대상",
-            "2023 mbc 연예대상"
+            "조희대 탄핵 규탄",
+            "조희대 탄핵 이유",
+            "조희대 탄핵",
+            "조희대 탄핵 반대",
+            "조희대 탄핵 가결",
+            "탄핵규탄 뜻",
+            "탄핵규탄",
+            "탄핵소추 규탄 뜻"
           ],
-          "expansionSeed": "MBC 연예대상"
+          "expansionSeed": "조희대"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "대법원장 탄핵 규탄",
-          "title": "대법원장 탄핵 규탄",
-          "rawKeyword": "대법원장 탄핵 규탄",
+          "keyword": "김연경 대상",
+          "title": "김연경 대상",
+          "rawKeyword": "김연경 대상",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "대법원장 탄핵 규탄 뜻",
-            "대법원장 탄핵 규탄 이유",
-            "대법원장 탄핵 규탄 대학생 수",
-            "대법원장 탄핵 규탄 결의안 뜻",
-            "대법원장탄핵 규탄 장소",
-            "대법원장 탄핵규탄대회 장소"
+            "신인감독 김연경2",
+            "신인감독 김연경",
+            "김연경 나무위키",
+            "김연경 연봉",
+            "김연경 포지션",
+            "신인감독 김연경 ott",
+            "김연경 mbti",
+            "김연경 배구"
           ],
-          "expansionSeed": "대법원장 탄핵 규탄"
+          "expansionSeed": "김연경"
         },
         {
           "id": "nate-3",
@@ -522,23 +524,23 @@
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "정관장 LG 3연승",
-          "title": "정관장 LG 3연승",
-          "rawKeyword": "정관장 LG 3연승",
+          "keyword": "줄지어 입장하는 학생들",
+          "title": "줄지어 입장하는 학생들",
+          "rawKeyword": "줄지어 입장하는 학생들",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "정관장 배구단",
-            "정관장 에브리타임",
-            "정관장 홍삼",
-            "정관장 활기력",
-            "정관장 농구",
-            "정관장 홍삼정",
-            "정관장 화애락",
-            "정관장몰"
+            "줄지어 뜻",
+            "줄지어니 뜻",
+            "줄지어 상여 꿈",
+            "줄지어가는 소꿈",
+            "학생들 시국선언",
+            "학생들 시위",
+            "일립예고 학생들",
+            "학생들 시위 이유"
           ],
-          "expansionSeed": "정관장"
+          "expansionSeed": "줄지어"
         }
       ]
     },
@@ -1644,8 +1646,8 @@
             "유재석 갤러리"
           ],
           "expansionSeed": "유재석",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-29T16:28:29.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919273682041_1.jpg",
           "insight": {
@@ -1677,7 +1679,7 @@
               "유재석 10번째 대상 불발..'신인감독2' 김연경, 대상 영예 \"말 안 되는 순간\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T19:09:49.586Z"
+            "collectedAt": "2026-12-29T20:24:10.562Z"
           }
         },
         {
@@ -1702,8 +1704,8 @@
             "복싱 핸드랩"
           ],
           "expansionSeed": "김연경",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-29T16:06:33.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919270329696_1.jpg",
           "insight": {
@@ -1737,7 +1739,7 @@
               "\"김연경, 복싱 배워 주먹 세져\"..'신인감독2' 올해의 예능 프로그램"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T19:09:49.586Z"
+            "collectedAt": "2026-12-29T20:24:10.562Z"
           }
         },
         {
@@ -1762,8 +1764,8 @@
             "오로지짬뽕"
           ],
           "expansionSeed": "오로지",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-29T16:01:17.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123000522847214_1.jpg",
           "insight": {
@@ -1797,7 +1799,7 @@
               "영호 위장결별 인정해놓고..31기 옥순 \"오로지 사실, 속시원\" 마이웨이"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T19:09:49.586Z"
+            "collectedAt": "2026-12-29T20:24:10.562Z"
           }
         },
         {
@@ -1822,8 +1824,8 @@
             "최시훈 나무위키"
           ],
           "expansionSeed": "최시훈",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-29T16:00:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123000210195453_1.jpg",
           "insight": {
@@ -1857,7 +1859,7 @@
               "\"빡빡이\" 최시훈, 에일리와 이혼 후 첫 근황..머리 확 잘랐다"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T19:09:49.586Z"
+            "collectedAt": "2026-12-29T20:24:10.562Z"
           }
         },
         {
@@ -1882,8 +1884,8 @@
             "오열 영화"
           ],
           "expansionSeed": "함께",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-29T15:59:46.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919265537805_1.jpg",
           "insight": {
@@ -1917,7 +1919,7 @@
               "\"함께 축하해 줄 두 명\"..허경환, ♥예비신부 언급하며 오열"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T19:09:49.586Z"
+            "collectedAt": "2026-12-29T20:24:10.562Z"
           }
         },
         {
@@ -1942,8 +1944,8 @@
             "에어부산"
           ],
           "expansionSeed": "강레오",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-29T15:55:05.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123000343617382_1.jpg",
           "insight": {
@@ -1977,7 +1979,7 @@
               "강레오, 부산 77년 만두 맛집 찾고 감탄..\"연복이 형 만두보다 맛있어\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T19:09:49.586Z"
+            "collectedAt": "2026-12-29T20:24:10.562Z"
           }
         },
         {
@@ -2002,8 +2004,8 @@
             "홍진영 잘가라"
           ],
           "expansionSeed": "홍진영",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-29T15:48:17.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123000443076271_1.jpg",
           "insight": {
@@ -2037,7 +2039,7 @@
               "'본업 컴백' 홍진영 맞아? 뭔가 달라진 외모, 볼륨감은 그대로네"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T19:09:49.586Z"
+            "collectedAt": "2026-12-29T20:24:10.562Z"
           }
         },
         {
@@ -2062,8 +2064,8 @@
             "구성환 영화"
           ],
           "expansionSeed": "구성환",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-29T15:45:35.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122919265245227_1.jpg",
           "insight": {
@@ -2097,7 +2099,7 @@
               "구성환, 꽃분이 생각에 울컥..\"전현무와 통화, 말없이 울어\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T19:09:49.586Z"
+            "collectedAt": "2026-12-29T20:24:10.562Z"
           }
         },
         {
@@ -2122,8 +2124,8 @@
             "천천히 강렬"
           ],
           "expansionSeed": "천천히",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-29T15:27:46.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026123000113533592_1.jpg",
           "insight": {
@@ -2157,7 +2159,7 @@
               "'천천히 강렬하게' 설현, 민희로 무대 섰다..'별이 떨어지네' 라이브 영상 공개"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T19:09:49.586Z"
+            "collectedAt": "2026-12-29T20:24:10.562Z"
           }
         },
         {
@@ -2182,8 +2184,8 @@
             "김정아 원사"
           ],
           "expansionSeed": "김정아",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "4시간 전",
+          "agoMinutes": 240,
           "publishedLabel": "2026-12-29T15:26:15.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122923372994963_1.jpg",
           "insight": {
@@ -2217,11 +2219,11 @@
               "'식비 250만원' 김정아, ♥김진수 우승에 또 통 큰 내조"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-29T19:09:49.586Z"
+            "collectedAt": "2026-12-29T20:24:10.562Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-29T19:11:52.911Z"
+  "updatedAt": "2026-12-29T20:26:14.951Z"
 }
