@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T19:17:16.859Z",
+ "builtAt": "2026-12-29T19:27:20.475Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "ai",
    "sources": [
     "google"
    ],
-   "articles90": 26,
-   "recent20": 15,
+   "articles90": 27,
+   "recent20": 8,
    "press": 14,
-   "firstArticleAt": "2026-12-29T17:50:00.000Z",
+   "firstArticleAt": "2026-12-29T18:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"제일 싼 걸로 사줘\"…AI가 장 보는 시대, 쿠팡은 막고 G마켓은 열었다",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-29T19:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461699?sid=101"
+     "title": "\"빅테크 스스로 감시하던 시대 끝\"…美하원, AI 5개사 청문회",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-29T19:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000551982?sid=101"
+    },
+    {
+     "title": "Brokers Debate AI Trading Safeguards as Crypto Exchanges Compete",
+     "press": "econotimes.com",
+     "publishedAt": "2026-12-29T19:20:00.000Z",
+     "link": "https://econotimes.com/Brokers-Debate-AI-Trading-Safeguards-as-Crypto-Exchanges-Compete-1790561"
     },
     {
      "title": "20년 vs 2년 기자, 취재계획·기사검수 AI에 맡겼더니…",
      "press": "mt.co.kr",
      "publishedAt": "2026-12-29T19:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005461698?sid=102"
-    },
-    {
-     "title": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-29T19:10:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451788"
     }
    ]
   },
@@ -48,12 +48,18 @@
     "nate"
    ],
    "articles90": 12,
-   "recent20": 2,
+   "recent20": 3,
    "press": 6,
-   "firstArticleAt": "2026-12-29T17:48:00.000Z",
+   "firstArticleAt": "2026-12-29T18:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한동대 학생들 캠퍼스 밖으로…31일 포항서 탄핵 규탄 행진",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-29T19:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172020?sid=102"
+    },
     {
      "title": "국민의힘 장동혁·정점식, 대법원장 탄핵 및 인사·특검 공세",
      "press": "breaknews.com",
@@ -65,12 +71,6 @@
      "press": "tournews21.com",
      "publishedAt": "2026-12-29T19:08:00.000Z",
      "link": "https://www.tournews21.com/news/articleView.html?idxno=151353"
-    },
-    {
-     "title": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T18:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526697?sid=102"
     }
    ]
   }
