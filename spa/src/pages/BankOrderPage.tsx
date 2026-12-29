@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import SplitWords from '../components/motion/SplitWords';
 import { useSearchParams } from 'react-router-dom';
 import { getScheduledAmount, isNormalPricingActive, PRICING_SWITCH_AT_MS } from '../lib/pricingSchedule';
-import { applyStoreOverrides, isTaxIncludedPrice, normalPriceOf, TERMS, won, type Product, type TermId } from '../lib/productCatalog';
+import { applyStoreOverrides, isTaxIncludedPrice, normalPriceOf, termLabelOf, TERMS, won, type Product, type TermId } from '../lib/productCatalog';
 import { fetchSiteContent } from '../lib/siteOps';
 import { purchaseGuide } from '../lib/purchaseGuide.mjs';
 import PurchaseNextSteps from '../components/store/PurchaseNextSteps';
@@ -85,12 +85,13 @@ function readCartOrder(params: URLSearchParams, catalog: Product[]): { id: strin
         const event = product.prices[term] || 0;
         return sum + (normal ? normalPriceOf(event) : event);
     }, 0);
-    const termLabel = TERMS.find((item) => item.id === term)?.label || '';
+    // One label closes the whole cart; a cart that mixes books and apps keeps the word of the apps.
+    const termLabel = termLabelOf(picked.find((product) => product.kind !== 'ebook') || picked[0], term);
     return {
         // The same id the card payment sends (ids joined by +, then the term): the server checks the amount and issues by it.
         id: `${picked.map((product) => product.id).join('+')}-${term}`,
         label: `${picked.map((product) => product.name).join(' · ')} ${termLabel}`,
-        names: picked.map((product) => `${product.name} ${termLabel}`),
+        names: picked.map((product) => `${product.name} ${termLabelOf(product, term)}`),
         amount,
         monthly: term === 'monthly',
         taxNote: picked.every((product) => isTaxIncludedPrice(product, term)) ? '부가세 포함' : picked.some((product) => isTaxIncludedPrice(product, term)) ? 'LEWORD 월 구독 부가세 포함 · 나머지 별도' : '부가세 별도',
@@ -457,7 +458,7 @@ function ResultView({ info, copyLicense, licCopyLabel }: { info: ResultInfo; cop
                     {status === 'pending' && '주문이 접수되었습니다!'}
                 </h1>
                 <div style={{ color: light.textSecondary, fontSize: type.body, lineHeight: 1.7 }}>
-                    {status === 'approved' && <>아래 All in one 라이선스 코드를 사용해주세요.<br />이메일로도 발송되었습니다.</>}
+                    {status === 'approved' && <>아래 코드를 사용해주세요.<br />이메일로도 발송되었습니다.</>}
                     {status === 'rejected' && '문의 사항이 있으시면 아래 연락처로 연락주세요.'}
                     {status === 'pending' && <>아래 계좌로 입금해주세요.<br />입금 확인 후 <strong>라이선스 코드</strong>가 이메일로 발송됩니다.<br /><span style={{ display: 'inline-block', marginTop: 8, color: light.textMuted, fontSize: type.meta }}>이 페이지는 자동으로 상태가 갱신됩니다.</span></>}
                 </div>
@@ -500,7 +501,7 @@ function ResultView({ info, copyLicense, licCopyLabel }: { info: ResultInfo; cop
                         {/* A cart gets one licence per product (the server joins them with a comma): one row and one copy button each. */}
                         {String(code).split(/\s*,\s*/).filter(Boolean).map((one, index, all) => (
                             <div key={one} style={{ marginTop: index ? 12 : 0 }}>
-                                {all.length > 1 && <div style={{ color: light.textSecondary, fontSize: type.meta, marginBottom: 4 }}>{(info.product || '').replace(/\s(1개월|3개월|1년|영구제)$/, '').split(' · ')[index] || ''}</div>}
+                                {all.length > 1 && <div style={{ color: light.textSecondary, fontSize: type.meta, marginBottom: 4 }}>{(info.product || '').replace(/\s(1개월|3개월|1년|영구제|평생 소장)$/, '').split(' · ')[index] || ''}</div>}
                                 <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
                                     <input readOnly value={one} style={{ ...inputBase, flex: 1, minWidth: 0, fontFamily: 'monospace', fontWeight: 600, letterSpacing: 0.5 }} />
                                     <button onClick={() => copyLicense(one)} style={{ minHeight: 48, padding: '0 20px', background: light.accent, color: light.onAccent, border: 'none', borderRadius: lightRadius.control, fontWeight: 600, cursor: 'pointer', fontSize: type.small, whiteSpace: 'nowrap' }}>{licCopyLabel}</button>

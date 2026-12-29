@@ -1,0 +1,24 @@
+.eb{box-sizing:border-box;max-width:1360px;margin:24px auto;padding:clamp(20px,3vw,42px);border:1px solid #d9dfeb;border-radius:24px;background:#fff;color:#17273e;text-align:left;line-height:1.65;letter-spacing:-.025em;word-break:keep-all;overflow-wrap:anywhere;scroll-margin-top:96px}
+.eb *{box-sizing:border-box}
+.eb header h2{margin:0 0 6px;font-size:26px;font-weight:800;line-height:1.35;color:#192d46}
+.eb header p{margin:0 0 22px;font-size:16px;color:#42556c}
+.eb header a{color:#2856ae;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.eb-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.eb-grid article{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:24px;align-items:center;padding:20px;border:1px solid #dee5ef;border-radius:18px;background:#f8fafc}
+.eb-grid img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 10px 24px -10px #10243f80}
+.eb-grid h3{margin:0;font-size:21px;font-weight:800;line-height:1.35;color:#192d46}
+.eb-grid p{margin:0}
+.eb-price{margin-top:8px!important;font-size:18px;color:#192d46;font-variant-numeric:tabular-nums}
+.eb-price b{font-size:36px;font-weight:800;letter-spacing:-.04em;line-height:1.2;margin-right:2px}
+.eb-tax{font-size:15px;color:#58687d;font-variant-numeric:tabular-nums}
+.eb-line{margin-top:10px!important;font-size:16px;color:#42556c}
+.eb-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.eb-actions :is(button,a){display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;border:1px solid #c3cede;border-radius:12px;background:#fff;color:#192d46;font:inherit;font-size:16px;font-weight:750;text-decoration:none;cursor:pointer}
+.eb-actions button{flex:1 1 130px;background:#16202e;border-color:#16202e;color:#fff}
+.eb-actions button:hover{background:#000}
+.eb-actions a:hover{background:#eef3fa}
+.eb-actions :is(button,a):focus-visible{outline:3px solid #2856ae;outline-offset:3px}
+@media(max-width:1080px){.eb-grid article{grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:18px}}
+@media(max-width:850px){.eb-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.eb{padding:18px 14px;border-radius:18px}.eb-grid article{grid-template-columns:104px minmax(0,1fr);gap:14px;padding:14px;align-items:start}.eb-grid h3{font-size:18px}.eb-price b{font-size:29px}.eb-line,.eb-tax{font-size:14px}.eb-actions{gap:8px}.eb-actions :is(button,a){min-height:46px;padding:0 10px;font-size:15px}.eb-actions button{flex-basis:88px}}
+.st-pay-term a{color:#2856ae;font-weight:700;text-decoration:underline;text-underline-offset:3px}

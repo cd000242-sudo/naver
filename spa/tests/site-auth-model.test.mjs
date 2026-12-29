@@ -67,10 +67,10 @@ test('validateSignup follows the server rules (id 2-50, password 6-100, nickname
 test('the license-code notice is exactly the agreed sentence, with the two phrases emphasised', () => {
     assert.equal(
         REGISTER_NOTICE_TEXT,
-        '사이트에서는 올인원·LEWORD 코드만 등록할 수 있어요. 네이버 자동화·Orbit 등 다른 제품 코드는 그 앱에서 등록해 주세요.',
+        '사이트에서는 올인원·LEWORD·전자책 코드만 등록할 수 있어요. 네이버 자동화·Orbit 등 다른 제품 코드는 그 앱에서 등록해 주세요.',
     );
     assert.equal(REGISTER_NOTICE_PARTS.map((part) => part.text).join(''), REGISTER_NOTICE_TEXT);
-    assert.deepEqual(REGISTER_NOTICE_PARTS.filter((part) => part.bold).map((part) => part.text), ['올인원·LEWORD 코드만', '그 앱에서']);
+    assert.deepEqual(REGISTER_NOTICE_PARTS.filter((part) => part.bold).map((part) => part.text), ['올인원·LEWORD·전자책 코드만', '그 앱에서']);
 });
 
 test('a code of another product says which app to use', () => {

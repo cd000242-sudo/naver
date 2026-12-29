@@ -42,6 +42,7 @@ function RefundPage() {
                 <li>라이선스 코드를 <strong>활성화·사용·공유하지 않은 경우</strong></li>
             </ul>
             <p>모든 상품(1개월권·3개월권·1년권·영구제)에 <strong>동일하게 7일 전액환불</strong>이 적용됩니다.</p>
+            <p>유료 전자책은 <strong>코드를 계정에 등록하기 전</strong>이면 7일 이내 전액 환불됩니다. 코드를 등록해 책이 열린 뒤에는 이미 이용한 것으로 보아 환불되지 않으니, 구매 전에 <Link to="/classroom?tab=ebooks#paid" style={link}>맛보기</Link>로 먼저 확인해 주세요.</p>
 
             <h2 style={h2}>제3조 (환불이 제한되는 경우)</h2>
             <p>디지털 라이선스의 특성상, 다음의 경우에는 전액 환불이 제한될 수 있습니다.</p>
@@ -86,6 +87,7 @@ function RefundPage() {
                     <tr><td style={td}>3개월권</td><td style={td}>결제일로부터 90일</td><td style={td}>7일 이내 (미사용 시)</td></tr>
                     <tr><td style={td}>1년권</td><td style={td}>결제일로부터 365일</td><td style={td}>7일 이내 (미사용 시)</td></tr>
                     <tr><td style={td}>영구제</td><td style={td}>무기한</td><td style={td}>7일 이내 (미사용 시)</td></tr>
+                    <tr><td style={td}>유료 전자책</td><td style={td}>무기한</td><td style={td}>7일 이내 (코드 등록 전)</td></tr>
                 </tbody>
             </table>
 

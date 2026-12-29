@@ -84,10 +84,10 @@
                 <!-- [2026-10-07] 설치 파일 · 다운로드 비밀번호 · LEWORD 사용법 — 사장님 "구매하면 다운로드 바로가기랑 비밀번호 알려 주는지" -->
                 <div id="purchase-next"
                     style="background: rgba(201,168,76,0.06); border: 1px solid rgba(201,168,76,0.22); border-radius: var(--radius-sm); padding: 16px; margin-bottom: 24px; text-align: center;">
-                    <p style="font-size: 0.9rem; color: var(--gold-primary); font-weight: 700; margin-bottom: 10px;">📥 설치 파일 받기</p>
+                    <p id="purchase-next-title" style="font-size: 0.9rem; color: var(--gold-primary); font-weight: 700; margin-bottom: 10px;">📥 설치 파일 받기</p>
                     <a id="download-link" href="/download" target="_blank" rel="noreferrer"
                         style="display: block; padding: 12px; border-radius: 10px; background: var(--gold-gradient); color: #0a0a0f; font-weight: 700; font-size: 0.92rem; text-decoration: none; margin-bottom: 8px;">다운로드 페이지 열기</a>
-                    <p style="font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 0;">다운로드 비밀번호:
+                    <p id="download-password" style="font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 0;">다운로드 비밀번호:
                         <strong style="color: #fff; background: rgba(201,168,76,0.3); padding: 2px 8px; border-radius: 4px;">1645</strong></p>
                     <a id="guide-link" class="hidden" href="https://app.notion.com/p/LEWORD-77c9b1f8e6824ed7b8e70c5d1926dcf8" target="_blank" rel="noreferrer"
                         style="display: block; margin-top: 12px; padding: 11px; border-radius: 10px; border: 1px solid var(--success); color: var(--success); font-weight: 700; font-size: 0.88rem; text-decoration: none;">📘 LEWORD 사용법 보기(노션)</a>
@@ -115,16 +115,16 @@
                 <!-- ✅ 유료 커뮤니티 입장 -->
                 <div
                     style="margin-top: 20px; padding: 20px; background: linear-gradient(135deg, rgba(201,168,76,0.06), rgba(201,168,76,0.02)); border: 1px solid rgba(201,168,76,0.2); border-radius: var(--radius-sm);">
-                    <p style="font-size: 0.9rem; font-weight: 700; color: var(--gold-primary); margin-bottom: 6px;">🎉 Pro 커뮤니티에
+                    <p id="pro-room-title" style="font-size: 0.9rem; font-weight: 700; color: var(--gold-primary); margin-bottom: 6px;">🎉 Pro 커뮤니티에
                         오신 것을 환영합니다!</p>
-                    <p
+                    <p id="pro-room-text"
                         style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px;">
                         아래 버튼으로 유료 사용자 전용 단톡방에 입장하세요.<br>
                         입장 비밀번호: <strong
                             style="color: #fff; background: rgba(201,168,76,0.3); padding: 2px 8px; border-radius: 4px;">1645</strong>
                     </p>
                     <div style="display: flex; flex-direction: column; gap: 10px;">
-                        <a href="https://open.kakao.com/o/g4NRKlwh" target="_blank" rel="noreferrer"
+                        <a id="pro-room-link" href="https://open.kakao.com/o/g4NRKlwh" target="_blank" rel="noreferrer"
                             style="display: block; padding: 14px; text-align: center; border-radius: 12px; background: var(--gold-gradient); color: #0a0a0f; font-weight: 700; font-size: 0.95rem; text-decoration: none; transition: all 0.2s; box-shadow: 0 4px 15px rgba(201,168,76,0.3);"
                             onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 25px rgba(201,168,76,0.4)'"
                             onmouseout="this.style.transform='';this.style.boxShadow='0 4px 15px rgba(201,168,76,0.3)'">
@@ -279,7 +279,8 @@
 
         // ===== [2026-10-07] 산 제품에 맞춘 안내 — 다운로드 바로가기 · 코드 이름 · 사용법 · LEWORD 노션 =====
         // productId: 상점 'naver+leword-yearly' 꼴 · 예전 'all-in-one-yearly' · 'leword-monthly'.
-        const PURCHASE_NAMES = { naver: 'Better Life Naver', orbit: 'Leadernam Orbit', leword: 'LEWORD', all: 'All in one' };
+        const PURCHASE_NAMES = { naver: 'Better Life Naver', orbit: 'Leadernam Orbit', leword: 'LEWORD', all: 'All in one', ebookhome: '전자책 홈판 실전편', ebookai: '전자책 AI 브리핑 완성편' };
+        const isEbook = (id) => id === 'ebookhome' || id === 'ebookai';
         function purchasedIds(productId) {
             const key = String(productId || '');
             if (key.startsWith('all-in-one-')) return ['all'];
@@ -288,6 +289,7 @@
         }
         function applyPurchaseInfo(productId) {
             const ids = purchasedIds(productId);
+            if (ids.length > 0 && ids.every(isEbook)) return applyEbookInfo(ids);
             const single = ids.length === 1 ? ids[0] : '';
             const link = document.getElementById('download-link');
             if (link && ['naver', 'orbit', 'leword'].includes(single)) link.href = '/download?product=' + single;
@@ -309,6 +311,24 @@
             }
         }
 
+        // [2026-12-29] 전자책은 설치할 것이 없다 — 강의실에서 코드를 등록하면 열린다.
+        function applyEbookInfo(ids) {
+            const name = ids.map((id) => PURCHASE_NAMES[id]).join(' · ');
+            const set = (id, value) => { const el = document.getElementById(id); if (el) el.textContent = value; };
+            const link = document.getElementById('download-link');
+            if (link) { link.href = '/classroom?tab=ebooks#paid'; link.textContent = '강의실에서 책 열기'; }
+            // Neither the installer password nor the app users' chat room belongs to a book.
+            for (const id of ['download-password', 'pro-room-title', 'pro-room-text', 'pro-room-link']) {
+                const el = document.getElementById(id);
+                if (el) el.classList.add('hidden');
+            }
+            set('purchase-next-title', '📖 책 열기');
+            set('license-code-label', name + ' 코드');
+            set('success-headline', '전자책 구매 완료!');
+            set('success-subtitle', '아래 코드를 한 번 등록하면 책이 열립니다.');
+            set('license-usage', '강의실 → 전자책에서 로그인하고(처음이면 회원가입) 위 코드를 등록하세요. 한 번 등록하면 다음부터는 로그인만 하면 됩니다.');
+        }
+
         // ===== 코드 표시 =====
         function showCode(code, product, sendEmail = true) {
             // [2026-11-24] 여러 제품 묶음은 제품마다 코드가 한 장씩 나온다(서버가 쉼표로 이어 보낸다).
@@ -328,7 +348,7 @@
             document.getElementById('error-section').classList.add('hidden');
             document.getElementById('code-section').classList.remove('hidden');
             applyPurchaseInfo(getParams().productId || '');
-            if (many) {
+            if (many && !purchasedIds(getParams().productId || '').every(isEbook)) {
                 document.getElementById('license-code-label').textContent = '라이선스 코드 (제품마다 1장)';
                 document.getElementById('license-usage').textContent = '제품마다 코드가 따로입니다. 각 앱의 라이선스 등록 화면에 그 제품 이름 옆의 코드를 입력하세요. 같은 코드가 제품별 메일로도 갔습니다.';
                 const headline = document.getElementById('success-headline');

@@ -171,7 +171,7 @@ export type RegisterOutcome =
     | { ok: false; code: string; message: string; productName?: string };
 
 /**
- * Register an all-in-one or LEWORD code on the logged-in account. The password is asked again (the server needs it
+ * Register an all-in-one, LEWORD or e-book code on the logged-in account. The password is asked again (the server needs it
  * to bind the code to this account). A code of another product is refused with the app's name. On success the
  * profile is refreshed (role becomes licensed) and LEWORD is opened with the same login.
  */

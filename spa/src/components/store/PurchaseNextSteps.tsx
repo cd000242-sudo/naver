@@ -20,11 +20,11 @@ export default function PurchaseNextSteps({ product, compact = false }: { produc
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 12 }}>
                 <a href={guide.downloadHref} target="_blank" rel="noreferrer"
                     style={{ ...linkBase, background: light.btn, color: light.onBtn }}>
-                    설치 파일 받기
+                    {guide.ebook ? '강의실에서 책 열기' : '설치 파일 받기'}
                 </a>
-                <span style={{ color: light.textSecondary, fontSize: type.small }}>
+                {!guide.ebook && <span style={{ color: light.textSecondary, fontSize: type.small }}>
                     다운로드 비밀번호 <strong style={{ color: light.text, background: light.surface, border: `1px solid ${light.line}`, padding: '4px 8px', borderRadius: 6, fontWeight: 600, fontVariantNumeric: 'tabular-nums' }}>{DOWNLOAD_PASSWORD}</strong>
-                </span>
+                </span>}
             </div>
             {guide.showGuide && (
                 <a href={LEWORD_GUIDE_URL} target="_blank" rel="noreferrer"

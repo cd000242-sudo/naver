@@ -103,12 +103,15 @@ test('Google Flow 영상 제작은 웹 강의실과 워커 소개에 노출하�
   assert.doesNotMatch(html,/Google Flow|flow-trigger|flow\.google\.com/);
  }
 });
-test('유료 강의와 전자책은 예약이나 판매 없이 분리된다',()=>{
+// [2026-12-29 owner] The two paid books are sold: the tab may point to the store, but no order or payment starts here.
+test('유료 강의는 예약이나 판매가 없고, 전자책은 구매 화면으로 보내기만 한다',()=>{
  for(const [tab,label] of [['paid','유료 강의'],['ebooks','전자책']]){
   const html=page('/classroom?tab='+tab);
   if(tab==='paid')assert.match(html,/유료 강의 준비 중/);
   else assert.doesNotMatch(html,/준비 중/);
   assert.ok(html.includes(label));
-  assert.doesNotMatch(html,/youtube-nocookie|<iframe|\/bank-order|결제하기|구매하기/);
+  assert.doesNotMatch(html,/youtube-nocookie|<iframe|\/bank-order|결제하기/);
+  if(tab==='paid')assert.doesNotMatch(html,/구매하기/);
+  else assert.deepEqual([...html.matchAll(/<a[^>]*href="([^"]*)"[^>]*>구매하기</g)].map(m=>m[1]),['/pricing#ebooks','/pricing#ebooks']);
  }
 });

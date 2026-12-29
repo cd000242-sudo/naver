@@ -2,6 +2,8 @@ import {useEffect,useRef,useState} from 'react';
 import {Link,useLocation,useNavigate} from 'react-router-dom';
 import {courses,lessons,locate,readProgress,timeLabel,videoSource,type Lesson,type Selection} from '../lib/classroom.mjs';
 import {EDITION,ebooks,type Ebook} from '../lib/classroomEbooks';
+import PaidEbooks,{PAID_ANCHOR} from '../components/classroom/PaidEbooks';
+import {paidBooks} from '../lib/paidEbooks';
 import {ClassroomArt} from './ClassroomArt';
 import './ClassroomMotion.css';
 import './ClassroomPage.css';
@@ -253,6 +255,17 @@ function BookCard({book}:{book:Ebook}){
         </div>
     </article>;
 }
+function Books(){
+    return <>
+        <nav className="cr-shelves" aria-label="책 종류">
+            <a href="#free-books">무료 책 {ebooks.length}권</a>
+            <a href={'#'+PAID_ANCHOR}>실전 책 {paidBooks.length}권</a>
+        </nav>
+        <h2 className="cr-shelf-title" id="free-books">무료 책</h2>
+        {ebooks.map(book=><BookCard key={book.id} book={book}/>)}
+        <PaidEbooks/>
+    </>;
+}
 function PaidCourses(){
     return <section className="cr-upcoming">
         <Icon name="course"/>
@@ -290,6 +303,6 @@ export default function ClassroomPage(){
         </header>
         {tab==='free'&&<Classes selection={selection} done={done} setDone={setDone}/>}
         {tab==='paid'&&<PaidCourses/>}
-        {tab==='ebooks'&&ebooks.map(book=><BookCard key={book.id} book={book}/>)}
+        {tab==='ebooks'&&<Books/>}
     </div>;
 }

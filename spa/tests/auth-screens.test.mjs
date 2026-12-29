@@ -110,7 +110,7 @@ test('LEWORD view for a community-only member: needs a license, buy button to /p
     const buy = tags(html, 'a').find((tag) => attr(tag, 'href') === '/pricing');
     assert.ok(buy, 'buy button links to /pricing');
     assert.match(html, /구매하기/);
-    assert.match(text, /사이트에서는 올인원·LEWORD 코드만 등록할 수 있어요\. 네이버 자동화·Orbit 등 다른 제품 코드는 그 앱에서 등록해 주세요\./);
+    assert.match(text, /사이트에서는 올인원·LEWORD·전자책 코드만 등록할 수 있어요\. 네이버 자동화·Orbit 등 다른 제품 코드는 그 앱에서 등록해 주세요\./);
     assert.equal((html.match(/<strong>/g) || []).length, 2, 'the two phrases are emphasised');
     assert.deepEqual(tags(html, 'input').map((tag) => attr(tag, 'type')), ['text', 'password']);
     assert.match(html, /<button[^>]*type="submit"[^>]*>코드 등록하기<\/button>/);

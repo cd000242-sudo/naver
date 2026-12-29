@@ -87,7 +87,7 @@ export function validateOptionalEmail(value) {
 /** Shown above the license-code field (agreed wording). `bold` parts are rendered as <strong>. */
 export const REGISTER_NOTICE_PARTS = Object.freeze([
     Object.freeze({ text: '사이트에서는 ' }),
-    Object.freeze({ text: '올인원·LEWORD 코드만', bold: true }),
+    Object.freeze({ text: '올인원·LEWORD·전자책 코드만', bold: true }),
     Object.freeze({ text: ' 등록할 수 있어요. 네이버 자동화·Orbit 등 다른 제품 코드는 ' }),
     Object.freeze({ text: '그 앱에서', bold: true }),
     Object.freeze({ text: ' 등록해 주세요.' }),

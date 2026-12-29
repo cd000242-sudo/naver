@@ -52,6 +52,8 @@ export type Product = {
     trial?: { limits: string[]; download: string; size?: string };
     /** 묶음 상품인가 — 올인원 하나뿐이지만 규칙으로 둔다. */
     bundle?: boolean;
+    /** [2026-12-29] A paid e-book: sold in its own section (EbookOffer), never as a card of the app store. */
+    kind?: 'ebook';
     status: 'on' | 'off';
 };
 
@@ -116,8 +118,39 @@ export const PRODUCTS: Product[] = [
         accent: '#ffd88a',
         glyph: '★',
         prices: { monthly: 50000, yearly: 500000, lifetime: 2000000 },
-        features: ['Better Life Naver 이용', 'Leadernam Orbit 이용', 'LEWORD 이용', '앞으로 나올 제품 포함', '1:1 우선 지원'],
+        features: ['Better Life Naver 이용', 'Leadernam Orbit 이용', 'LEWORD 이용', '유료 전자책 2권', '앞으로 나올 제품 포함', '1:1 우선 지원'],
         bundle: true,
+        status: 'on',
+    },
+    // [2026-12-29 owner] Two paid books: bought once, read in the classroom. The server sells and checks the same ids and prices.
+    {
+        id: 'ebookhome',
+        name: '전자책 홈판 실전편',
+        tagline: '여덟 화 193쪽 · 지시문 포함',
+        summary: '홈판 인기 글 1,090편을 재 본 결과로 다음 한 편을 바꿉니다.',
+        licensePlatform: 'EBOOK_HOME',
+        image: '/ebooks/homefeed-pro-2027.jpg',
+        detail: '/ebooks/homefeed-pro-2027-preview.pdf',
+        accent: '#d8572a',
+        glyph: '▤',
+        prices: { lifetime: 39000 },
+        features: [],
+        kind: 'ebook',
+        status: 'on',
+    },
+    {
+        id: 'ebookai',
+        name: '전자책 AI 브리핑 완성편',
+        tagline: '79쪽 · 질문 99개 포함',
+        summary: '네이버 AI의 답에 실린 블로그 글 1,240편을 뜯어 보고 썼습니다.',
+        licensePlatform: 'EBOOK_AI',
+        image: '/ebooks/ai-briefing-2027.jpg',
+        detail: '/ebooks/ai-briefing-2027-preview.pdf',
+        accent: '#0f7d65',
+        glyph: '▤',
+        prices: { lifetime: 29000 },
+        features: [],
+        kind: 'ebook',
         status: 'on',
     },
 ];
@@ -187,8 +220,16 @@ export function applyStoreOverrides(
     });
 }
 
-/** 팔고 있는 제품만. status 하나로 상점에서 뺀다. */
-export const sellableProducts = (list: Product[] = PRODUCTS) => list.filter((product) => product.status === 'on');
+/** 팔고 있는 제품만. status 하나로 상점에서 뺀다. 전자책은 제 자리(ebookProducts)에서 따로 판다. */
+export const sellableProducts = (list: Product[] = PRODUCTS) => list.filter((product) => product.status === 'on' && product.kind !== 'ebook');
+
+/** The paid e-books on sale: one price each, bought once and kept. */
+export const ebookProducts = (list: Product[] = PRODUCTS) =>
+    list.filter((product) => product.kind === 'ebook' && product.status === 'on' && Boolean(product.prices.lifetime));
+
+/** The word for a term next to a product name: a book is not a "permanent licence", it is yours to keep. */
+export const termLabelOf = (product: Product, term: TermId): string =>
+    (product.kind === 'ebook' ? '평생 소장' : TERMS.find((item) => item.id === term)?.label || '');
 
 /** 묶음이 아닌 것들 — 개별 합계를 낼 때 쓴다. */
 export const singleProducts = (list: Product[] = PRODUCTS) => sellableProducts(list).filter((product) => !product.bundle);

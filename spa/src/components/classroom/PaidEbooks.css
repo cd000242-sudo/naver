@@ -1,0 +1,44 @@
+.cr-shelves {display:flex;gap:10px;margin:0 0 22px}
+.cr-shelves a {display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1px solid #b3c5bb;border-radius:12px;background:#fffdf8;color:#18493c;font-size:16px;font-weight:720}
+.cr-shelves a:hover {background:#e7f1e9}
+.cr-shelf-title {font-size:26px;font-weight:830;letter-spacing:-.045em;margin:0 0 14px;scroll-margin-top:100px}
+.pe {margin-top:58px;scroll-margin-top:92px}
+.pe>header h2 {font-size:26px;font-weight:830;letter-spacing:-.045em}
+.pe>header p {margin:8px 0 18px;color:var(--cr-dim);font-size:16px;line-height:1.65}
+.pe-access {margin:0 0 22px;padding:18px 22px;border:1px solid var(--cr-line);border-radius:16px;background:#fffdf8;font-size:16px;line-height:1.65}
+.pe-access.is-open {background:#e7f3ea;border-color:#bfdcc8}
+.pe-access>div {display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.classroom .pe-access>div>:is(a,button) {display:inline-flex;align-items:center;justify-content:center;min-height:50px;min-width:124px;padding:0 20px;border:1px solid #b3c5bb;border-radius:12px;color:#18493c;font-size:16px;font-weight:740}
+.classroom .pe-access>div>.is-main {background:var(--cr-green);border-color:transparent;color:#fff}
+.pe-access details+p,.pe-access p+details {margin-top:12px}
+.pe summary {display:inline-flex;align-items:center;min-height:44px;cursor:pointer;font-weight:720;color:var(--cr-green);text-decoration:underline;text-underline-offset:4px}
+.pe summary:focus-visible {outline:3px solid #078362;outline-offset:4px}
+.lp.pe-register {min-height:0;padding:12px 0 4px;background:none;max-width:560px}
+.lp.pe-register .lp-btn-dark {background:var(--lp-btn);color:var(--lp-on-btn);border-radius:12px;font-size:17px;font-weight:800}
+.pe-book .cr-book-copy {padding-block:34px}
+.pe-book .cr-book-copy h2 {font-size:clamp(28px,2.9vw,40px);margin:14px 0 14px}
+.pe-book h3 {margin:20px 0 2px;font-size:16px;font-weight:760;color:#0c3436}
+.pe-book .cr-book-actions .pe-buy {background:var(--cr-green);border-color:transparent;color:#fff}
+.pe-book .cr-book-actions .pe-buy:hover {background:#07583f}
+.pe-contents {margin-top:12px}
+.pe-contents ol {list-style:none;margin:4px 0 0;padding:0}
+.pe-contents li {padding:7px 0;border-top:1px solid var(--cr-line);font-size:15px;line-height:1.55}
+.pe-files {list-style:none;margin:0;padding:0}
+.pe-files li {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;padding:9px 0;border-top:1px solid var(--cr-line)}
+.pe-file {flex:1 1 220px;min-width:0;font-size:16px;line-height:1.45}
+.pe-file b {font-weight:680}
+.pe-file small {margin-left:8px;color:var(--cr-dim);font-size:14px;white-space:nowrap}
+.classroom .pe-files button,.pe-ready a {display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:82px;padding:0 14px;border:1px solid #b3c5bb;border-radius:10px;color:#18493c;font-size:15px;font-weight:720}
+.classroom .pe-files button:hover,.pe-ready a:hover {background:#e7f1e9}
+.pe-files button:disabled {opacity:.6;cursor:wait}
+.pe-ready {display:flex;gap:8px}
+.pe-ready a:first-child {background:var(--cr-green);border-color:transparent;color:#fff}
+.pe-ready a:first-child:hover {background:#07583f}
+.pe-files li p {flex-basis:100%;margin:0;color:#a03a24;font-size:15px}
+.pe-book .cr-book-copy .pe-hint {margin-top:14px;color:var(--cr-dim);font-size:14px}
+@media(max-width:715px){
+    .cr-shelves a {flex:1;justify-content:center;padding:0 8px;font-size:15px}
+    .pe {margin-top:40px}
+    .pe-access {padding:16px}
+    .pe-access>div>:is(a,button) {flex:1}
+}

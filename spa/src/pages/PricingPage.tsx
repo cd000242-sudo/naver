@@ -1,4 +1,5 @@
 import { LdbOffer } from '../components/products/LdbOffer';
+import EbookOffer from '../components/store/EbookOffer';
 import { applyStoreOverrides } from '../lib/productCatalog';
 import { Fragment, useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
@@ -873,6 +874,7 @@ function buildCustomerKey(email: string): string {
                     }}
                 />
                 </div>
+                <EbookOffer catalog={applyStoreOverrides(siteContent?.store?.products)} />
                 <LdbOffer catalog={applyStoreOverrides(siteContent?.store?.products)} />
 
 

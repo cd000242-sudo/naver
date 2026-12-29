@@ -11,7 +11,7 @@ type Props = {
 };
 
 /**
- * License-code registration for the logged-in account. The site accepts all-in-one and LEWORD codes only;
+ * License-code registration for the logged-in account. The site accepts all-in-one, LEWORD and e-book codes only;
  * the notice above the field says so, and a code of another product is answered with that product's app name.
  * The password is asked again because the server binds the code with it; it is sent once and never kept.
  */
