@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T15:25:46.683Z",
+ "builtAt": "2026-12-29T15:35:50.354Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 65,
-   "recent20": 12,
-   "press": 33,
-   "firstArticleAt": "2026-12-29T13:56:00.000Z",
-   "exclusive": true,
+   "articles90": 63,
+   "recent20": 6,
+   "press": 31,
+   "firstArticleAt": "2026-12-29T14:07:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "진주교대 학생총회, 대법원장 탄핵 규탄안 94.9% 찬성으로 가결",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-29T15:24:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461821"
+     "title": "진주교대, '조희대 탄핵소추 규탄 결의안' 가결(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371422?sid=102"
     },
     {
-     "title": "국립경국대, 대법원장 탄핵소추 규탄 결의 가결…찬성 93.2%",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T15:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413641?sid=102"
+     "title": "한양대 에리카, '조희대 탄핵 규탄' 결의안 가결",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526678?sid=102"
     },
     {
-     "title": "홍익대·명지대 인문캠도 '曺탄핵 규탄' 가결…국민대 개회·찬반 토론...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T15:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626325?sid=102"
+     "title": "계명대·경국대서도 '조희대 탄핵 규탄 결의안' 가결(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371423?sid=102"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 20,
-   "recent20": 4,
+   "articles90": 19,
+   "recent20": 2,
    "press": 17,
-   "firstArticleAt": "2026-12-29T13:56:00.000Z",
+   "firstArticleAt": "2026-12-29T14:24:00.000Z",
    "exclusive": true,
    "capped": true,
    "samples": [
+    {
+     "title": "항암제 ‘키트루다 피하주사’ 새해부터 건보 적용",
+     "press": "donga.com",
+     "publishedAt": "2026-12-29T15:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773301?sid=101"
+    },
+    {
+     "title": "불황에 무너진 골목상권 새해에는 살아나길",
+     "press": "kwangju.co.kr",
+     "publishedAt": "2026-12-29T15:26:00.000Z",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1798557600806764074"
+    },
     {
      "title": "해넘이 못보고 해돋이 구름 사이로...새해 첫날 강추위",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-29T15:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002453719?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "김신영 우수상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-29T14:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김신영, 우수상 수상 울컥 “작년에 故 전유성 공로상 대리수상‥보고...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-29T15:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001201275"
     },
     {
-     "title": "2027 새해 해맞이 행사 잇따라 취소…한파·강풍 예보",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-29T15:14:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313179"
+     "title": "'우수상' 김신영, 故 전유성 언급에 눈물..하차한 '정오의 희망곡'도 외...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-29T15:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005659584"
     },
     {
-     "title": "김재중, 팬콘서트 대신 단독콘서트…새해 생일 팬들과 함께",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-29T15:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001313146"
+     "title": "김신영 \"스스로 의구심 있었다…故전유성, 하늘에서 지켜보실 것\" 울컥...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-29T15:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000645885"
     }
    ]
   },
@@ -79,133 +111,102 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T14:01:00.000Z",
+   "articles90": 13,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T14:15:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "강원랜드 사회공헌재단, 삼척의료원과 공공보건의료 협력 강화 ··· 퇴...",
+     "press": "gw.newdaily.co.kr",
+     "publishedAt": "2026-12-29T15:32:00.000Z",
+     "link": "https://gw.newdaily.co.kr/site/data/html/2026/12/30/2026123050003.html"
+    },
+    {
+     "title": "‘우리 단지 들어오지마’ 못하게 공공보행통로 상시개방 명문화",
+     "press": "donga.com",
+     "publishedAt": "2026-12-29T15:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773297?sid=101"
+    },
     {
      "title": "[사설] 공공기관 지방 이전, 당위만 앞세워선 성공할 수 없다",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-29T15:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003576082?sid=110"
-    },
-    {
-     "title": "[우리동네 사건과 사고] 공공사업 금품수수 등 혐의…경기남부경찰, 지...",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-29T15:20:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726482"
-    },
-    {
-     "title": "민주당 경남 청년의원들 \"초당적 공공기관 유치협의체 세워 추가 이전 ...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-29T15:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005862268?sid=102"
     }
    ]
   },
   {
    "keyword": "김진수",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 19,
-   "recent20": 5,
-   "press": 10,
+   "articles90": 21,
+   "recent20": 3,
+   "press": 11,
    "firstArticleAt": "2026-12-29T14:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'동상이몽2' 축구선수 김진수, 손흥민 가면 장난 실패 후 반전 영상편지",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-29T15:26:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793462"
+    },
+    {
+     "title": "'식비 250만원' 김정아, ♥김진수 우승에 또 통 큰 내조[동상이몽2][★밤...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-29T15:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003498799"
+    },
+    {
      "title": "김진수, ♥6살 연상 아내 향한 감동의 편지...\"희생 고마워, 사랑해\"(동...",
      "press": "xportsnews.com",
      "publishedAt": "2026-12-29T15:23:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002094371"
-    },
-    {
-     "title": "'동상이몽2' 김진수, 3년만에 재출연",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-29T15:12:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313182"
-    },
-    {
-     "title": "‘FC서울’ 김진수, 시상식서 대형사고..수상소감 ♥아내 패싱 “왜 그...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-29T15:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659580"
     }
    ]
   },
   {
-   "keyword": "송치된 혐의",
+   "keyword": "전현무 방송연예대상 사과",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T14:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[우리동네 사건과 사고] 공공사업 금품수수 등 혐의…경기남부경찰, 지...",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-29T15:20:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726482"
-    },
-    {
-     "title": "‘신생아 학대 혐의’ 현직 해경·경찰 부부 송치… 남편 구속, 병원 신...",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-29T14:52:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159203"
-    },
-    {
-     "title": "'신생아 학대 혐의' 현직 경찰관 부부 송치",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T14:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000940986?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "튀르키예 쿠바 망명 제안 부인",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
+   "articles90": 7,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T14:12:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-29T14:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "튀르키예 \"美 쿠바 공습 원칙적 반대\"…쿠바 지도부 망명 제안설도 일축...",
-     "press": "fnnews.com",
+     "title": "전현무 \"좋은 예능인은 아니었던 것 같아…다 내 잘못\" 사과",
+     "press": "enews.imbc.com",
      "publishedAt": "2026-12-29T14:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626322?sid=104"
+     "link": "https://m.entertain.naver.com/article/408/0000332899"
     },
     {
-     "title": "[美 쿠바 공습] 튀르키예 \"공격 반대\"…쿠바 지도부 망명 제안설 부인",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T14:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413604?sid=104"
+     "title": "전현무, '올해의 예능인상' 받고 90도 사과…\"좋은 예능인 되겠다\"[셀럽...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-29T14:30:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1798554484533453010"
     },
     {
-     "title": "튀르키예 \"쿠바 지도부 망명 제안 받은 적 없다\"… 美 공습에 반대",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-29T14:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974368?sid=104"
+     "title": "“좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-29T14:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/016/0002743102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 539,
+  "flagged": 540,
   "matched": 223,
   "avgLeadMin": 949,
   "recent": [
