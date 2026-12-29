@@ -40,6 +40,7 @@ import { getChromiumExecutablePath } from './browserUtils.js';
 import { extractLabeledPrice, formatPriceOrEmpty, hasValidPrice, parsePrice } from './services/priceNormalizer.js';
 import { validateProductInfo } from './schemas/productInfoSchema.js';
 import { buildShoppingEvidenceSnapshot, type ShoppingEvidenceSnapshot } from './content/shoppingEvidenceSource.js';
+import { buildCoupangSource, requireCoupangProductName, splitCoupangLinks } from './crawler/coupangLink.js';
 import {
   buildReviewSamplingPageUrls,
   collectGenericReviewTextCandidates,
@@ -7153,6 +7154,32 @@ export async function assembleContentSource(input: SourceAssemblyInput): Promise
   const naverClientId = input.naverClientId || process.env.NAVER_CLIENT_ID;
   const naverClientSecret = input.naverClientSecret || process.env.NAVER_CLIENT_SECRET;
   const hasNaverApi = naverSearchAvailable(naverClientId, naverClientSecret);
+
+  // [2026-12-29] Coupang closes its product page to the app, so its link is never opened (crawler/coupangLink).
+  const { coupang: coupangLinks, others: otherLinks } = splitCoupangLinks(rssUrlInput);
+  if (coupangLinks.length > 0 && !otherLinks) {
+    return buildCoupangSource({
+      url: coupangLinks[0],
+      name: requireCoupangProductName({
+        keywords: input.keywords,
+        titles: [(input as any).manualTitleOverride, (input as any).title, baseText],
+        personalExperience: input.personalExperience,
+      }),
+      personalExperience: input.personalExperience,
+      draftText: draft,
+      generator: input.generator,
+      articleType: input.articleType,
+      targetAge: input.targetAge,
+    }, {
+      research: (source, keyword) => withProductResearch(source, 'affiliate', naverClientId, naverClientSecret, keyword),
+      comparison: buildCompetitorComparisonSection,
+      canSearch: hasNaverApi,
+    });
+  }
+  if (coupangLinks.length > 0) {
+    rssUrlInput = otherLinks;
+    warnings.push('쿠팡 링크는 앱에서 열리지 않아 함께 넣은 다른 링크로 자료를 모읍니다.');
+  }
 
   // ✅ [2026-03-15 FIX] naver.me, brandconnect.naver.com 단축 URL도 스마트스토어로 간주
   // 단축 URL이면 isNaverStoreUrl=false가 되어 검색 API 폴백 차단이 전부 우회되는 치명적 버그 수정

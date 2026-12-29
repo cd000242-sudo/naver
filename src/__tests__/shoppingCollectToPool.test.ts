@@ -1,4 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import { isCoupangLink } from '../crawler/coupangLink';
 import { readFileSync } from 'fs';
 import { join } from 'path';
 import { resolveShoppingRepresentativeReference } from '../image/shoppingReferenceGeneration.js';
@@ -150,7 +151,10 @@ describe('isShoppingCollectUrl — same criterion as the main collector', () => 
     expect(SHOPPING_COLLECT_SHORT_URL_PATTERN.source).toBe(short![1]);
     const detect = main.slice(main.indexOf('const isBrandStore'), main.indexOf('let images: string[]'));
     const hosts = [...detect.matchAll(/url\.includes\('([^']+)'\)/g)].map((m) => m[1]);
-    expect(hosts).toEqual([...SHOPPING_COLLECT_HOST_MARKERS]);
+    // [2026-12-29] Coupang has its own answer before any page is opened (crawler/coupangLink).
+    const coupang = SHOPPING_COLLECT_HOST_MARKERS.filter((host) => isCoupangLink(`https://${host}/x`));
+    expect(coupang).toEqual(['coupang.com', 'coupa.ng']);
+    expect([...hosts, ...coupang]).toEqual([...SHOPPING_COLLECT_HOST_MARKERS]);
   });
 });
 

@@ -575,6 +575,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/contentVoiceProfile.ts',
   'src/crawler/adultVerificationPolicy.ts',
   'src/crawler/advancedAutomator.ts',
+  'src/crawler/coupangLink.ts',
   'src/crawler/crawlCancel.ts',
   'src/crawler/crawlerBrowser.ts',
   'src/crawler/issueHarness/researchPhotos.ts',

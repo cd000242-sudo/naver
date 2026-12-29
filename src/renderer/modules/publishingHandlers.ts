@@ -949,6 +949,7 @@ export async function handleFullAutoPublish(): Promise<void> {
             ? '⚠️ 제품 이미지 수집 실패 - 대표 이미지가 없어 쇼핑 AI 생성을 중단합니다'
             : '⚠️ 제품 이미지 수집 실패 - 수집 이미지 모드이므로 AI로 대체하지 않습니다');
           appendLog('⚠️ 제품 이미지 수집 실패 - 다른 이미지 엔진으로 대체하지 않습니다');
+          if (collectResult?.requiresCoupangApi && collectResult.message) modal.addLog(`ℹ️ ${collectResult.message}`);
         }
       } catch (collectError) {
         console.error('[FullAutoPublish] 제품 이미지 수집 오류:', collectError);

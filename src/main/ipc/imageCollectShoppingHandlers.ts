@@ -1,5 +1,5 @@
 // src/main/ipc/imageCollectShoppingHandlers.ts
-// 쇼핑몰(브랜드스토어/스마트스토어/쿠팡) 이미지 수집 IPC 핸들러
+// 쇼핑몰(브랜드스토어/스마트스토어) 이미지 수집 IPC 핸들러 — 쿠팡은 열지 않고 안내만
 // [v2.10.253] main.ts에서 분리 — god-file 압축 12단계.
 //
 // 분리 1개 핸들러:
@@ -11,6 +11,7 @@ import { validateLicenseAndQuota, isFreeTierUser } from '../utils/authUtils.js';
 import { consume as consumeQuota } from '../../quotaManager.js';
 import { filterDuplicateAndLowQualityImages } from '../utils/imageFilters.js';
 import { upscaleUrl } from '../../crawler/shopping/utils/imageUrlUtils.js';
+import { COUPANG_IMAGES_REFUSED_MESSAGE, isCoupangLink } from '../../crawler/coupangLink.js';
 
 /**
  * [2026-08-06] 목표 장수 — 소제목 3~5개 + 대표 1장 + 여유분.
@@ -36,7 +37,7 @@ export function registerImageCollectShoppingHandlers(): void {
             const SHORT_URL_PATTERNS = /naver\.me\/|brandconnect\.naver\.com\/|link\.coupang\.com\/|coupa\.ng\/|bit\.ly\/|goo\.gl\/|t\.ly\/|tinyurl\.com\//;
             const MAX_RESOLVE_HOPS = 3; // naver.me → brandconnect → brand.naver.com 같은 다단계 redirect 대응
             let hopCount = 0;
-            while (SHORT_URL_PATTERNS.test(url) && hopCount < MAX_RESOLVE_HOPS) {
+            while (SHORT_URL_PATTERNS.test(url) && !isCoupangLink(url) && hopCount < MAX_RESOLVE_HOPS) {
                 const { resolveShortUrl } = await import('../../sourceAssembler.js');
                 try {
                     const resolved = await resolveShortUrl(url);
@@ -58,7 +59,18 @@ export function registerImageCollectShoppingHandlers(): void {
             const isBrandStore = url.includes('brand.naver.com');
             const isSmartStore = url.includes('smartstore.naver.com');
             const isBrandConnect = url.includes('brandconnect.naver.com');
-            const isCoupang = url.includes('coupang.com') || url.includes('coupa.ng');
+
+            // [2026-12-29] Coupang closes its product page to the app: the same answer as always, without knocking.
+            if (isCoupangLink(url)) {
+                console.warn('[Main] 쿠팡 링크 — 상품 페이지를 열지 않고 안내합니다.');
+                return {
+                    success: false,
+                    message: COUPANG_IMAGES_REFUSED_MESSAGE,
+                    isErrorPage: true,
+                    requiresCoupangApi: true,
+                    resolvedUrl: url,
+                };
+            }
 
             let images: string[] = [];
             let title = '';
@@ -186,9 +198,9 @@ export function registerImageCollectShoppingHandlers(): void {
                         console.warn(`[Main] ⚠️ 브랜드스토어 폴백 크롤링 오류:`, (fallbackErr as Error).message);
                     }
                 }
-            } else if (isSmartStore || isCoupang || isBrandConnect) {
-                // ✅ 스마트스토어/쿠팡: 새 모듈화된 크롤러 사용
-                console.log(`[Main] 🏪 ${isSmartStore || isBrandConnect ? '스마트스토어' : '쿠팡'} 감지 → 새 크롤러 사용`);
+            } else if (isSmartStore || isBrandConnect) {
+                // ✅ 스마트스토어: 새 모듈화된 크롤러 사용
+                console.log('[Main] 🏪 스마트스토어 감지 → 새 크롤러 사용');
                 const { collectShoppingImages } = await import('../../crawler/shopping/index.js');
 
                 // [2026-08-06] 브랜드스토어와 동일 정책 — 추가 → 상세 → 리뷰 단계적 폴백.
@@ -201,23 +213,6 @@ export function registerImageCollectShoppingHandlers(): void {
                     targetImageCount: TARGET_IMAGE_COUNT,
                     useCache: true,
                 });
-
-                const isCoupangBlocked = isCoupang && (
-                    result.isErrorPage ||
-                    /Access Denied|You don't have permission|403/i.test(String(result.error || ''))
-                );
-                if (isCoupangBlocked) {
-                    const message = '쿠팡은 현재 공개 상품 페이지가 Access Denied로 차단되어 이미지 자동수집이 안정적으로 동작하지 않습니다. 쿠팡 파트너스 API 승인 키가 있거나, 네이버 쇼핑/브랜드스토어처럼 공식 갤러리를 제공하는 링크를 사용해야 안정적으로 수집할 수 있습니다.';
-                    console.error('[Main] 쿠팡 이미지 수집 제한:', result.error || message);
-                    return {
-                        success: false,
-                        message,
-                        isErrorPage: true,
-                        requiresCoupangApi: true,
-                        diagnostics: result.diagnostics,
-                        resolvedUrl: result.resolvedUrl || url,
-                    };
-                }
 
                 if (result.isErrorPage) {
                     console.error('[Main] ❌ 에러 페이지 감지:', result.error);
