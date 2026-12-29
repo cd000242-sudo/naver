@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T23:08:44.423Z",
+ "builtAt": "2026-12-29T23:18:48.356Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 46,
+   "articles90": 43,
    "recent20": 6,
-   "press": 38,
-   "firstArticleAt": "2026-12-29T21:40:00.000Z",
+   "press": 37,
+   "firstArticleAt": "2026-12-29T21:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 “트럼프에 좋은 감정·韓 무조건 배척”…1월 ICBM 추가 전력화",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-29T23:04:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612300017?mtm_campaign=naver"
+     "title": "김정은 \"美 적대정책 철회시 못지낼 것 없어…韓은 철저히 배척\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-29T23:12:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036562"
     },
     {
-     "title": "김정은 \"美트럼프에 아직도 좋은 감정…韓은 배척·무시할 대상\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-29T23:02:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793504"
+     "title": "김정은 \"ICBM 3곳에 전개...내년 1월 이동식 추가 운용\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-29T23:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453798?sid=100"
     },
     {
-     "title": "김정은 \"트럼프에 아직 좋은 감정\"…한국엔 \"철저한 무시 원칙\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-29T22:54:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100748"
+     "title": "김정은 \"트럼프에 아직 좋은 감정…韓은 '철저한 무시' 원칙\"",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-29T23:08:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899570"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 9,
-   "press": 26,
-   "firstArticleAt": "2026-12-29T21:39:00.000Z",
+   "articles90": 25,
+   "recent20": 7,
+   "press": 24,
+   "firstArticleAt": "2026-12-29T21:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "구글 해킹에 메모리 둔화 우려까지...나스닥 0.61%↓ [뉴욕증시]",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-29T23:18:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036558"
+    },
     {
      "title": "구글 ‘제미나이’ 코드 털렸다…AI 핵심 ‘가중치’도 유출됐나",
      "press": "biz.heraldcorp.com",
@@ -65,44 +71,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-29T23:05:00.000Z",
      "link": "https://www.newspim.com/news/view/20261230000090"
-    },
-    {
-     "title": "구글도 해킹에 당했다... 차세대 AI모델 코드 유출[글로벌AI브리핑]",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626377?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 파병연장안 가결 비판",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-29T22:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청해부대 작전구역 넓히자 이란 반발…“한국, 결정에 책임져야”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T23:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743153?sid=104"
-    },
-    {
-     "title": "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941063?sid=104"
-    },
-    {
-     "title": "이란, 한국 파병연장안 가결에 “근시안적 결정 책임지게 될 것”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-29T22:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002839144?sid=104"
     }
    ]
   },
@@ -112,13 +80,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-12-29T21:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'이병헌♥' 이민정, 3세 딸 비행기에서 울고불고…\"피해 드려서 죄송\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T23:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009371629"
+    },
     {
      "title": "비행기 소란에 결국 고개 숙였다…'이병헌♥' 이민정, \"울고불고 헬이어...",
      "press": "tenasia.co.kr",
@@ -130,12 +104,70 @@
      "press": "segye.com",
      "publishedAt": "2026-12-29T22:39:00.000Z",
      "link": "https://m.entertain.naver.com/article/022/0004186830"
+    }
+   ]
+  },
+  {
+   "keyword": "북한, 최고인민회의 개최",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T22:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北, 최고인민회의 개최…간부 인사 단행·내년도 예산 채택",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T23:12:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000068"
     },
     {
-     "title": "이병헌♥이민정도 이코노미석 탄다…딸 울음에 \"스미마셍\" 진땀 뺀 가족...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-29T22:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659622"
+     "title": "北, 28~29일 최고인민회의 개최…상임위원장에 주창일",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T23:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413852?sid=100"
+    },
+    {
+     "title": "북한, 최고인민회의 제15기 제2차 회의 개최",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526849?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "농협",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T22:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "은행들 이익 늘자 성과급도 껑충…신한 최대 520% 전망·NH농협 500만원 ...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-29T23:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018295?sid=101"
+    },
+    {
+     "title": "농협, 강호동 회장 겨울 재해현장 방문...하나로유통 흡수합병 추진",
+     "press": "wsobi.com",
+     "publishedAt": "2026-12-29T23:12:00.000Z",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400981"
+    },
+    {
+     "title": "NH농협캐피탈, 양재영 신임 대표이사 선임",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-29T22:56:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100630"
     }
    ]
   },
@@ -144,10 +176,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T21:40:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-29T22:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,74 +204,9 @@
    ]
   },
   {
-   "keyword": "안영미 라디오 우수상 수상",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T21:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "안영미 MBC 라디오 우수상 수상 '역시 빅 마우스'",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-29T22:58:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97675"
-    },
-    {
-     "title": "단 한 마디도 없이…'2026 MBC 연예대상' 수상 직후 그냥 퇴장한 '남자 ...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-29T22:56:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187514"
-    },
-    {
-     "title": "김연경 대상·김민 수상소감 '패싱'→전현무 90도 사과…웃고 울컥한 'M...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-29T22:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004137007"
-    }
-   ]
-  },
-  {
-   "keyword": "북한, 최고인민회의 개최",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T21:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북한, 최고인민회의 제15기 제2차 회의 개최",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T22:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526849?sid=100"
-    },
-    {
-     "title": "북한, 최고인민회의 개최…김정은 시정연설",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T22:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526822?sid=100"
-    },
-    {
-     "title": "[전문] 대미·대남 입장 밝힌 김정은 北최고인민회의 시정연설",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T22:11:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000060"
-    }
-   ]
-  },
-  {
    "keyword": "예금",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
@@ -267,45 +234,13 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003172042?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "서인영 재혼식 사진 공개",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T21:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서인영, 십자가 앞 단아한 웨딩드레스 자태…결혼식 현장 공개 [★한컷...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-29T22:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058262"
-    },
-    {
-     "title": "서인영 재혼 남편 공개-결혼식 배경 1억 꽃 대신 십자가",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-29T22:36:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97671"
-    },
-    {
-     "title": "'재혼' 서인영, CEO 남편 얼굴 전격 공개...본식 사진 속 간절한 기도",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-29T21:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004137005"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 563,
-  "matched": 239,
-  "avgLeadMin": 417,
+  "flagged": 557,
+  "matched": 236,
+  "avgLeadMin": 421,
   "recent": [
    {
     "keyword": "기술",
