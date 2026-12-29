@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-29T23:28:51.921Z",
+ "builtAt": "2026-12-29T23:38:55.351Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,167 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "김정은 트럼프 적대정책",
+   "keyword": "11월 생산 증가",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 43,
-   "recent20": 5,
-   "press": 39,
-   "firstArticleAt": "2026-12-29T22:02:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은 \"트럼프엔 좋은 감정…한국은 무조건 배척\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-29T23:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941069?sid=100"
-    },
-    {
-     "title": "김정은 “적대정책 철회하면 美와 좋게 지낼 것…韓은 철저한 무시”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-29T23:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697832?sid=100"
-    },
-    {
-     "title": "김정은 \"철저한 무시로 한국 다룰 것\"",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-29T23:18:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240690"
-    }
-   ]
-  },
-  {
-   "keyword": "구글 제미나이 코드 유출",
-   "sources": [
-    "signal.bz",
     "daum"
    ],
-   "articles90": 23,
-   "recent20": 1,
-   "press": 23,
-   "firstArticleAt": "2026-12-29T21:59:00.000Z",
+   "articles90": 40,
+   "recent20": 10,
+   "press": 35,
+   "firstArticleAt": "2026-12-29T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "구글 해킹에 메모리 둔화 우려까지...나스닥 0.61%↓ [뉴욕증시]",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-29T23:18:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036558"
+     "title": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스(2보)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T23:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413893?sid=101"
     },
     {
-     "title": "구글 ‘제미나이’ 코드 털렸다…AI 핵심 ‘가중치’도 유출됐나",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T23:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743154?sid=104"
+     "title": "부산 제조업 생산 8개월째 증가…소비·건설투자 부진은 여전",
+     "press": "busan.com",
+     "publishedAt": "2026-12-29T23:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001414080?sid=101"
     },
     {
-     "title": "[미국 특징주] 사이버보안 '구글 제미나이 유출' 소식에 재차 뜀박질",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T23:05:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000090"
+     "title": "[속보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자도 1.3%↓",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-29T23:30:00.000Z",
+     "link": "https://magazine.hankyung.com/job-joy/article/202612309907d"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 트럼프에 좋은 감정 유지",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 32,
+   "recent20": 4,
+   "press": 32,
+   "firstArticleAt": "2026-12-29T22:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척해야\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-29T23:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461749?sid=100"
+    },
+    {
+     "title": "北김정은 \"트럼프에 아직도 좋은 감정\"… ICBM 앞세워 핵보유국 인정 압...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-29T23:30:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050040.html"
+    },
+    {
+     "title": "김정은 \"올해 ICBM 전개, 내년 신규배치…완벽한 핵 태세 갱신\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-29T23:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004225081?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김연경 MBC 방송연예대상 대상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 42,
+   "recent20": 8,
+   "press": 29,
+   "firstArticleAt": "2026-12-29T22:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "코트 평정한 김연경, 예능까지 접수…MBC 연예대상 영예",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-29T23:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004479457"
+    },
+    {
+     "title": "'배구 여제' 김연경, MBC 연예대상 '대상'... 강호동 이후 18년 만의 선수...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-29T23:34:00.000Z",
+     "link": "https://www.insight.co.kr/news/587929"
+    },
+    {
+     "title": "김연경 대상, '30년 지기' 김수지 진작 알고 있었나…미리 영상 ON",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-29T23:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791027"
+    }
+   ]
+  },
+  {
+   "keyword": "엄지성 1골 1도움",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 19,
+   "recent20": 6,
+   "press": 19,
+   "firstArticleAt": "2026-12-29T22:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'韓 축구에 이런 재능이 또 있었다!' 폭풍 질주→23m 환상 발리골 엄지성...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-29T23:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/477/0000645911"
+    },
+    {
+     "title": "엄지성 1골 1도움 해냈지만…스완지, 추가시간 동점골 내줘 QPR와 2-2 무...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-29T23:36:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1187540"
+    },
+    {
+     "title": "'수비수 3명 농락→환상 발리골' 엄지성, 英 무대 제대로 찢었다! 12월에...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-29T23:33:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/109/0005659636"
+    }
+   ]
+  },
+  {
+   "keyword": "필라델피아 반도체 지수",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-29T22:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘 증시 전망]올해 마지막 거래일…반도체주 부담",
+     "press": "kjdaily.com",
+     "publishedAt": "2026-12-29T23:38:00.000Z",
+     "link": "https://www.kjdaily.com/article.php?aid=1798587351696730276"
+    },
+    {
+     "title": "올해 마지막 거래일 코스피…美 반도체주 급락에 긴장",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-29T23:38:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261230500029"
+    },
+    {
+     "title": "구글 해킹 당하고 국채금리 5.1% 겨눠 반도체주 하락",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-29T23:34:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56554"
     }
    ]
   },
@@ -80,13 +177,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T22:08:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-29T22:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이란, 청해부대 작전구역 확대에 강력 반발…\"한국 정부 책임져야\"",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-29T23:38:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899585"
+    },
     {
      "title": "이란, 파병연장안 가결에 \"韓, 근시안적 결정 책임져야\"",
      "press": "getnews.co.kr",
@@ -98,54 +201,177 @@
      "press": "insight.co.kr",
      "publishedAt": "2026-12-29T23:22:00.000Z",
      "link": "https://www.insight.co.kr/news/587924"
-    },
-    {
-     "title": "청해부대 작전구역 넓히자 이란 반발…“한국, 결정에 책임져야”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T23:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743153?sid=104"
     }
    ]
   },
   {
-   "keyword": "필라델피아 반도체 지수",
+   "keyword": "이란 청해부대 파병연장 반발",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T22:02:00.000Z",
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-29T22:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "올해 마지막 거래일 반도체 약세…프리마켓서 삼전닉스 2%대 하락 [마켓...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-29T23:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697834?sid=101"
+     "title": "이란, 청해부대 작전구역 확대에 강력 반발... \"한국 정부, 결과에 책임...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-29T23:22:00.000Z",
+     "link": "https://www.insight.co.kr/news/587924"
     },
     {
-     "title": "뉴욕증시 3대 지수 일제히 하락…필라델피아 반도체 1.9%↓ [투자360]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-29T23:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743155?sid=101"
+     "title": "이란, 한국 콕 집어 “근시안적 결정, 책임지게 될 것”···청해부대 작...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-29T23:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003492093?sid=104"
     },
     {
-     "title": "삼전·SK하닉, 프리마켓서 2%대 동반 하락…美반도체 약세 여파",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413847?sid=101"
+     "title": "“청해부대 작전구역 확대, 책임지게 될 것”…이란, 한국에 반발",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-29T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001894247?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "배준호",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T22:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "드디어 터진 배준호 시즌 ‘첫 골’…스토크시티도 브리스틀 3-0 제압",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-29T23:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/468/0001290798"
+    },
+    {
+     "title": "해 넘기지 않았다… 배준호, 기다리던 마수걸이포가 결승골로",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-29T23:32:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/396/0000765109"
+    },
+    {
+     "title": "엄지성, '1골 1도움' 4연속 공격포인트…배준호, 시즌 첫 골",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-29T23:28:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/055/0001414106"
+    }
+   ]
+  },
+  {
+   "keyword": "하하 시상식 대상 후보",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-29T22:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'배구 여제' 김연경, MBC 연예대상 '대상'... 강호동 이후 18년 만의 선수...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-29T23:34:00.000Z",
+     "link": "https://www.insight.co.kr/news/587929"
+    },
+    {
+     "title": "김연경, '2026 MBC 방송연예대상' 대상…여성 운동선수 최초",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T23:25:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000103"
+    },
+    {
+     "title": "김연경, 신인상 1년 만에 'MBC 방송연예대상' 대상…김민 소감 패스→허...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-29T23:18:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110601369611"
+    }
+   ]
+  },
+  {
+   "keyword": "농협",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-29T22:56:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'8대금융 캐피탈 최하위' 농협캐피탈, 양재영의 반전 카드는",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-29T23:38:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726503"
+    },
+    {
+     "title": "김철회 부사장, NH농협손보 차기 대표에 내정",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-29T23:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371663?sid=101"
+    },
+    {
+     "title": "NH농협손해보험 차기 대표에 김철회 부사장 내정",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-29T23:36:00.000Z",
+     "link": "https://www.ajunews.com/view/20261230083308779"
+    }
+   ]
+  },
+  {
+   "keyword": "sbs 연예대상",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-29T22:24:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "불참 선언은 농담이었다…이서진 오늘 밤 SBS 연예대상 대상 후보로 선...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T23:28:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856207"
+    },
+    {
+     "title": "유재석이냐 이서진이냐…시즌제 살린 2人, 오늘(30일) 'SBS 연예대상' 격...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-29T23:26:00.000Z",
+     "link": "http://www.joynews24.com/view/9993311"
+    },
+    {
+     "title": "유재석, '대상' 불발에도 김연경 이겼다…MBC 연예대상 꺾고 최고 시청...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-29T23:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791025"
     }
    ]
   },
   {
    "keyword": "김민 묵언소감 이유는?",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 2,
    "press": 7,
    "firstArticleAt": "2026-12-29T22:21:00.000Z",
    "exclusive": false,
@@ -168,134 +394,6 @@
      "press": "insight.co.kr",
      "publishedAt": "2026-12-29T23:12:00.000Z",
      "link": "https://www.insight.co.kr/news/587920"
-    }
-   ]
-  },
-  {
-   "keyword": "이병헌 이민정 딸 울음",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-29T22:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'이병헌♥' 이민정, 3세 딸 비행기에서 울고불고…\"피해 드려서 죄송\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T23:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009371629"
-    },
-    {
-     "title": "비행기 소란에 결국 고개 숙였다…'이병헌♥' 이민정, \"울고불고 헬이어...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-29T23:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791020"
-    },
-    {
-     "title": "이민정, 딸 서이 비행기서 울음 터지자 승객들에 사과 “피해를 드려 죄...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-29T22:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004186830"
-    }
-   ]
-  },
-  {
-   "keyword": "북한 최고인민회의 개최",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T22:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北, 최고인민회의 개최…간부 인사 단행·내년도 예산 채택",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-29T23:12:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000068"
-    },
-    {
-     "title": "北, 28~29일 최고인민회의 개최…상임위원장에 주창일",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-29T23:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014413852?sid=100"
-    },
-    {
-     "title": "북한, 최고인민회의 제15기 제2차 회의 개최",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-29T22:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016526849?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "예금",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "저축은행 특별계정 1년 연장…금융권 예금보험료로 잔여 부실 정리",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-29T23:22:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899577"
-    },
-    {
-     "title": "증자 재원 활용처는 '예금'…한화에어로, 투자 부담에 차입금 증가 '골...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-29T23:00:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231764"
-    },
-    {
-     "title": "[Tech Insight] 은행들, 구체적 활용 사례 없이 토큰화 예금판 뛰어들고...",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-29T22:06:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726119"
-    }
-   ]
-  },
-  {
-   "keyword": "농협",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T22:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "은행들 이익 늘자 성과급도 껑충…신한 최대 520% 전망·NH농협 500만원 ...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-29T23:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018295?sid=101"
-    },
-    {
-     "title": "농협, 강호동 회장 겨울 재해현장 방문...하나로유통 흡수합병 추진",
-     "press": "wsobi.com",
-     "publishedAt": "2026-12-29T23:12:00.000Z",
-     "link": "https://www.wsobi.com/news/articleView.html?idxno=400981"
-    },
-    {
-     "title": "NH농협캐피탈, 양재영 신임 대표이사 선임",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-29T22:56:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100630"
     }
    ]
   },
@@ -332,44 +430,81 @@
    ]
   },
   {
-   "keyword": "운세",
+   "keyword": "북한 최고인민회의 개최",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 5,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-29T22:02:00.000Z",
+   "firstArticleAt": "2026-12-29T22:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘의 띠별 운세] 2026년 12월 30일 수요일",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-29T23:04:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=774023"
+     "title": "北, 최고인민회의 개최…간부 인사 단행·내년도 예산 채택",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-29T23:12:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000068"
     },
     {
-     "title": "2026년 12월 30일, 오늘의 띠별 운세 [인포그래픽]",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-29T23:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251687"
+     "title": "北, 28~29일 최고인민회의 개최…상임위원장에 주창일",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-29T23:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014413852?sid=100"
     },
     {
-     "title": "[오늘의 운세] 12월 30일 水(음력 11월 22일) 띠별 운세",
-     "press": "fntimes.com",
-     "publishedAt": "2026-12-29T22:02:00.000Z",
-     "link": "https://www.fntimes.com/html/view.php?ud=202612300653157255c1c16452b0_18"
+     "title": "북한, 최고인민회의 제15기 제2차 회의 개최",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-29T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016526849?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 560,
-  "matched": 236,
-  "avgLeadMin": 421,
+  "flagged": 566,
+  "matched": 241,
+  "avgLeadMin": 417,
   "recent": [
+   {
+    "keyword": "충남대 학생총회 탄핵 규탄안",
+    "hitKeyword": "충남대 학생총회 규탄 결의",
+    "hitAt": "2026-12-30T08:30:00+09:00",
+    "leadMin": 514
+   },
+   {
+    "keyword": "계명대 학생총회 대법원장 탄핵",
+    "hitKeyword": "충남대 학생총회 규탄 결의",
+    "hitAt": "2026-12-30T08:30:00+09:00",
+    "leadMin": 504
+   },
+   {
+    "keyword": "구글 제미나이 코드 유출",
+    "hitKeyword": "구글 제미나이 코드 도난",
+    "hitAt": "2026-12-30T08:30:00+09:00",
+    "leadMin": 112
+   },
+   {
+    "keyword": "서인영 재혼 사진 공개",
+    "hitKeyword": "서인영 웨딩드레스 공개",
+    "hitAt": "2026-12-30T08:30:00+09:00",
+    "leadMin": 51
+   },
+   {
+    "keyword": "이병헌 이민정 딸 울음",
+    "hitKeyword": "이병헌 가족 여행",
+    "hitAt": "2026-12-30T08:30:00+09:00",
+    "leadMin": 41
+   },
+   {
+    "keyword": "서인영 재혼식 사진 공개",
+    "hitKeyword": "서인영 웨딩드레스 공개",
+    "hitAt": "2026-12-30T08:30:00+09:00",
+    "leadMin": 21
+   },
    {
     "keyword": "기술",
     "hitKeyword": "뉴욕증시 기술주 약세",
@@ -393,42 +528,6 @@
     "hitKeyword": "뉴욕증시 기술주 약세",
     "hitAt": "2026-12-30T08:00:00+09:00",
     "leadMin": 42
-   },
-   {
-    "keyword": "미국 쿠바 공습",
-    "hitKeyword": "미국 쿠바 공습 반대",
-    "hitAt": "2026-12-30T08:00:00+09:00",
-    "leadMin": 21
-   },
-   {
-    "keyword": "한서희 하이 코리아 출연",
-    "hitKeyword": "한서희 필로폰 투약 후회",
-    "hitAt": "2026-12-30T08:00:00+09:00",
-    "leadMin": 21
-   },
-   {
-    "keyword": "엄지성",
-    "hitKeyword": "엄지성 시즌 7호골",
-    "hitAt": "2026-12-30T08:00:00+09:00",
-    "leadMin": 1
-   },
-   {
-    "keyword": "조석래 사망 의혹 영장심의",
-    "hitKeyword": "효성 조석래 사망 의혹 수사",
-    "hitAt": "2026-12-30T07:30:00+09:00",
-    "leadMin": 535
-   },
-   {
-    "keyword": "ai",
-    "hitKeyword": "관세사 시험 AI 의혹",
-    "hitAt": "2026-12-30T07:30:00+09:00",
-    "leadMin": 374
-   },
-   {
-    "keyword": "12월 30일 날씨 추위",
-    "hitKeyword": "12월 30일 띠별 운세",
-    "hitAt": "2026-12-30T07:30:00+09:00",
-    "leadMin": 62
    }
   ]
  }
