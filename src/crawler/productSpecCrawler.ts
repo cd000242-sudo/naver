@@ -7,6 +7,7 @@ import { dropRegulatorySpecLines } from './specLineFilter.js';
 import { stripReviewOptionLabel } from '../content/reviewMaterialHygiene.js';
 import { looksLikeStoreErrorPage } from './storeCrawlSanity.js';
 import { StoreProductGoneError, waitForStoreProduct } from './storeProductGone.js';
+import { type StoreFirstPageProduct, watchStoreFirstPage } from './storeFirstPage.js';
 import puppeteer from 'puppeteer-extra';
 import StealthPlugin from 'puppeteer-extra-plugin-stealth';
 import axios from 'axios';
@@ -725,6 +726,38 @@ export interface AffiliateProductInfo {
     reviewTexts?: string[];
     reviewCount?: number;
     rating?: string;
+    /** The maker's brand as the store page states it, not the store's address name. */
+    brand?: string;
+}
+
+/**
+ * [2026-12-29] The store page turned into "no such product". When its first page carried the product, that is the answer;
+ * otherwise the product really is gone and the error goes on.
+ */
+async function productFromFirstPage(
+    reason: unknown,
+    firstPage: { read(url: string): Promise<StoreFirstPageProduct | null> },
+    storeUrl: string,
+    detailUrl: string,
+): Promise<AffiliateProductInfo> {
+    const product = reason instanceof StoreProductGoneError ? await firstPage.read(storeUrl) : null;
+    if (!product) throw reason;
+    console.log(`[AffiliateCrawler] ✅ 화면은 「상품이 존재하지 않습니다」로 바뀌었지만 처음 온 페이지에 상품이 있음: "${product.name}" (${product.price.toLocaleString()}원, 이미지 ${product.images.length}장)`);
+    return {
+        name: product.name,
+        price: product.price,
+        stock: 1,
+        options: [],
+        detailUrl,
+        mainImage: product.images[0] || null,
+        galleryImages: product.images,
+        detailImages: [],
+        description: product.description,
+        reviewTexts: [],
+        reviewCount: product.reviewCount,
+        rating: product.rating,
+        brand: product.brand,
+    };
 }
 
 /**
@@ -2530,6 +2563,7 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
         const { createPage, releasePage, warmup } = await import('./crawlerBrowser.js');
         bcPage = await createPage();
         await warmup(bcPage);
+        const firstPage = watchStoreFirstPage(bcPage);
 
         console.log(`[AffiliateCrawler] 🌐 brandconnect 페이지 로딩...`);
         try {
@@ -2610,8 +2644,14 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
           console.log(`[AffiliateCrawler] 📦 스토어 페이지에서 상품 정보 크롤링...`);
 
           // SPA 렌더링 대기
-          if (await waitForStoreProduct(bcPage, STORE_SELECTORS.waitFor, 8000) === 'timeout') {
-            console.log('[AffiliateCrawler] ⚠️ 상품명 셀렉터 대기 타임아웃, 계속 진행');
+          try {
+            if (await waitForStoreProduct(bcPage, STORE_SELECTORS.waitFor, 8000) === 'timeout') {
+              console.log('[AffiliateCrawler] ⚠️ 상품명 셀렉터 대기 타임아웃, 계속 진행');
+            }
+          } catch (gone) {
+            const product = await productFromFirstPage(gone, firstPage, resolvedUrl, rawUrl);
+            await releasePage(bcPage);
+            return product;
           }
 
           // [2026-09-03 라이브] 스토어가 429 에러 페이지("[에러] 에러페이지 - 시스템오류")를 주는데도 계속 진행해
@@ -3113,7 +3153,7 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
                 const { createPage, releasePage, warmup, navigateWithRetry } = await import('./crawlerBrowser.js');
                 page = await createPage();
                 await warmup(page);
-
+                const firstPage = watchStoreFirstPage(page);
 
 
                 // ✅ [2026-02-01] 자연스러운 마우스 움직임 (베지어 곡선)
@@ -3148,10 +3188,16 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
 
                 // SPA 렌더링 대기 - 사용자 제공 셀렉터 사용
                 console.log('[AffiliateCrawler] ⏳ 상품 정보 렌더링 대기...');
-                if (await waitForStoreProduct(page, 'h3.DCVBehA8ZB, .P2lBbUWPNi h3', 10000) === 'ready') {
-                    console.log('[AffiliateCrawler] ✅ 상품명 셀렉터 발견!');
-                } else {
-                    console.log('[AffiliateCrawler] ⚠️ 상품명 셀렉터 타임아웃');
+                try {
+                    if (await waitForStoreProduct(page, 'h3.DCVBehA8ZB, .P2lBbUWPNi h3', 10000) === 'ready') {
+                        console.log('[AffiliateCrawler] ✅ 상품명 셀렉터 발견!');
+                    } else {
+                        console.log('[AffiliateCrawler] ⚠️ 상품명 셀렉터 타임아웃');
+                    }
+                } catch (gone) {
+                    const product = await productFromFirstPage(gone, firstPage, resolvedUrl, resolvedUrl);
+                    await releasePage(page);
+                    return product;
                 }
 
                 // ✅ 자연스러운 마우스 움직임으로 인간처럼 행동

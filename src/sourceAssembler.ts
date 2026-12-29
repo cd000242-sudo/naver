@@ -6682,7 +6682,7 @@ async function fetchSingleSource(
             const productName = productInfo.name;
             const priceNum = parsePrice(productInfo.price);
             const priceLine = priceNum !== null ? `가격: ${priceNum.toLocaleString()}원\n` : '';
-            const brand = storeName;
+            const brand = productInfo.brand || storeName;
             const productDescription = productInfo.description || '';
 
             console.log(`[fetchSingleSource] 🎯 정확한 상품 매칭: "${productName}" (${priceNum !== null ? priceNum.toLocaleString() + '원' : '가격 미수집'})`);
@@ -7188,7 +7188,7 @@ export async function assembleContentSource(input: SourceAssemblyInput): Promise
           const productName = productInfo.name;
           const priceNum = parsePrice(productInfo.price);
           const priceLine = priceNum !== null ? `가격: ${priceNum.toLocaleString()}원\n` : '';
-          const brand = storeName;
+          const brand = productInfo.brand || storeName;
           const category = 'shopping'; // crawlFromAffiliateLink는 카테고리 정보 없음
 
           console.log(`   🎯 직접 API 수집 성공: "${productName}" (${priceNum !== null ? priceNum.toLocaleString() + '원' : '가격 미수집'})`);
@@ -7270,19 +7270,20 @@ ${reviewSection}
               const retryPriceNum = parsePrice(retryInfo.price);
               const retryPriceLine = retryPriceNum !== null ? `가격: ${retryPriceNum.toLocaleString()}원\n` : '';
               const retryDesc = retryInfo.description || '';
+              const retryBrand = retryInfo.brand || storeName;
               console.log(`   🎯 재시도 성공: "${retryName}" (${retryPriceNum !== null ? retryPriceNum.toLocaleString() + '원' : '가격 미수집'})`);
               const retryReviews = Array.isArray(retryInfo.reviewTexts) ? retryInfo.reviewTexts : [];
               const retrySource: ContentSource = {
                 sourceType: 'custom_text',
                 url: rssUrlInput,
                 title: retryName,
-                rawText: `\n상품명: ${retryName}\n${retryPriceLine}브랜드: ${storeName}\n판매처: 네이버 스마트스토어\n\n=== 제품 상세 정보 ===\n${retryDesc}\n${retryReviews.length > 0 ? `\n=== 실제 구매자 리뷰 (발췌) ===\n${retryReviews.map((r, i) => `${i + 1}. ${r}`).join('\n')}\n` : await buildCompetitorComparisonSection(retryName)}`,
+                rawText: `\n상품명: ${retryName}\n${retryPriceLine}브랜드: ${retryBrand}\n판매처: 네이버 스마트스토어\n\n=== 제품 상세 정보 ===\n${retryDesc}\n${retryReviews.length > 0 ? `\n=== 실제 구매자 리뷰 (발췌) ===\n${retryReviews.map((r, i) => `${i + 1}. ${r}`).join('\n')}\n` : await buildCompetitorComparisonSection(retryName)}`,
                 productPrice: retryPriceNum !== null ? `${retryPriceNum.toLocaleString()}원` : undefined,
                 productSpec: retryDesc.length >= 80 ? retryDesc : undefined,
                 productReviews: retryReviews.length > 0 ? retryReviews : undefined,
                 crawledTime: new Date().toISOString(),
                 categoryHint: 'shopping_review',
-                metadata: { keywords: [retryName, storeName].filter(Boolean), productInfo: { name: retryName, price: retryPriceNum ?? 0, brand: storeName, description: retryDesc } },
+                metadata: { keywords: [retryName, retryBrand].filter(Boolean), productInfo: { name: retryName, price: retryPriceNum ?? 0, brand: retryBrand, description: retryDesc } },
                 generator: input.generator ?? 'gemini',
                 articleType: (input as any).articleType || 'shopping_review',
                 targetTraffic: 'viral',
@@ -7315,19 +7316,20 @@ ${reviewSection}
             const retryPriceNum = parsePrice(retryInfo.price);
             const retryPriceLine = retryPriceNum !== null ? `가격: ${retryPriceNum.toLocaleString()}원\n` : '';
             const retryDesc = retryInfo.description || '';
+            const retryBrand = retryInfo.brand || storeName;
             const retryReviews = Array.isArray(retryInfo.reviewTexts) ? retryInfo.reviewTexts : [];
             console.log(`   🎯 재시도 성공: "${retryName}" (${retryPriceNum !== null ? retryPriceNum.toLocaleString() + '원' : '가격 미수집'})`);
             const retrySource: ContentSource = {
               sourceType: 'custom_text',
               url: rssUrlInput,
               title: retryName,
-              rawText: `\n상품명: ${retryName}\n${retryPriceLine}브랜드: ${storeName}\n판매처: 네이버 스마트스토어\n\n=== 제품 상세 정보 ===\n${retryDesc}\n${retryReviews.length > 0 ? `\n=== 실제 구매자 리뷰 (발췌) ===\n${retryReviews.map((r, i) => `${i + 1}. ${r}`).join('\n')}\n` : ''}`,
+              rawText: `\n상품명: ${retryName}\n${retryPriceLine}브랜드: ${retryBrand}\n판매처: 네이버 스마트스토어\n\n=== 제품 상세 정보 ===\n${retryDesc}\n${retryReviews.length > 0 ? `\n=== 실제 구매자 리뷰 (발췌) ===\n${retryReviews.map((r, i) => `${i + 1}. ${r}`).join('\n')}\n` : ''}`,
               productPrice: retryPriceNum !== null ? `${retryPriceNum.toLocaleString()}원` : undefined,
               productSpec: retryDesc.length >= 80 ? retryDesc : undefined,
               productReviews: retryReviews.length > 0 ? retryReviews : undefined,
               crawledTime: new Date().toISOString(),
               categoryHint: 'shopping_review',
-              metadata: { keywords: [retryName, storeName].filter(Boolean), productInfo: { name: retryName, price: retryPriceNum, brand: storeName, description: retryDesc } },
+              metadata: { keywords: [retryName, retryBrand].filter(Boolean), productInfo: { name: retryName, price: retryPriceNum, brand: retryBrand, description: retryDesc } },
               generator: input.generator ?? 'gemini',
               articleType: (input as any).articleType || 'shopping_review',
               targetTraffic: 'viral',

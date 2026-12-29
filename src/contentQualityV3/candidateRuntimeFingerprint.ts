@@ -598,6 +598,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/crawler/smartCrawler.ts',
   'src/crawler/specLineFilter.ts',
   'src/crawler/storeCrawlSanity.ts',
+  'src/crawler/storeFirstPage.ts',
   'src/crawler/storeProductGone.ts',
   'src/crawler/textResearch/askAgainWhenBusy.ts',
   'src/crawler/textResearch/linkSupplement.ts',
