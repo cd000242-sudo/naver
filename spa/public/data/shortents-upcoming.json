@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T06:31:48.254Z",
+ "builtAt": "2026-12-30T06:41:51.637Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "이정현 검찰총장 후보 지명",
    "sources": [
     "daum"
    ],
-   "articles90": 83,
-   "recent20": 40,
-   "press": 70,
-   "firstArticleAt": "2026-12-30T06:01:00.000Z",
+   "articles90": 84,
+   "recent20": 36,
+   "press": 64,
+   "firstArticleAt": "2026-12-30T06:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 검찰총장 후보에 이정현 지명…대표적 '공안통' [현장영상]",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-30T06:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984846?sid=102"
+     "title": "초대 공소청 이끌 검찰총장 후보에 이정현...수사·기소 분리 안착 과제",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-30T06:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626709?sid=102"
     },
     {
-     "title": "李 정부 첫 검찰총장 후보에 이정현…초대 공소청 수장 '낙점'",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-30T06:30:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174873"
+     "title": "李대통령, 검찰총장 후보자로 이정현 공소청 차장 지명",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-30T06:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004225329?sid=100"
     },
     {
-     "title": "李대통령, 첫 검찰총장에 이정현 지명⋯“공소청 정착 적임자”(종합)",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-30T06:30:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2667004"
+     "title": "이 대통령, 초대 공소청 이끌 검찰총장 후보자에 이정현 지명",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-30T06:38:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107811"
+    }
+   ]
+  },
+  {
+   "keyword": "전주 얼굴 없는 천사 27년 기부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-30T05:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "올해도 어김없이…노송동 '얼굴 없는 천사'",
+     "press": "news.skbroadband.com",
+     "publishedAt": "2026-12-30T06:40:00.000Z",
+     "link": "https://news.skbroadband.com/news/articleView.html?idxno=247356"
+    },
+    {
+     "title": "27년째 이어진 기적…전주 '얼굴 없는 천사', 올해도 9천만 원 쾌척",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-30T06:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000138843?sid=102"
+    },
+    {
+     "title": "5만 원권 1800장에 돼지저금통까지…전주 ‘얼굴 없는 천사’ 올해도 몰...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-30T06:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000372366?sid=102"
     }
    ]
   },
   {
    "keyword": "이수정 교수 해임",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-30T05:04:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-30T05:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,79 +108,110 @@
    ]
   },
   {
-   "keyword": "추미애",
+   "keyword": "석탄발전 노동자 고용안정",
    "sources": [
-    "google"
+    "signal.bz"
    ],
    "articles90": 17,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-30T05:02:00.000Z",
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-30T05:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-30T06:18:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95963"
+     "title": "[초점] 기후부-노동부-관계기관, 석탄발전 노동자 고용안정 힘 모은다",
+     "press": "energydaily.co.kr",
+     "publishedAt": "2026-12-30T06:38:00.000Z",
+     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206710"
     },
     {
-     "title": "공소청, '군 휴가 특혜 의혹’ 추미애·아들 무혐의… “증거 불충분”",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-30T06:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000143088?sid=102"
+     "title": "기후부-고노부, 석탄발전 노동자 고용 안정 '맞손'",
+     "press": "todayenergy.kr",
+     "publishedAt": "2026-12-30T06:32:00.000Z",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307744"
     },
     {
-     "title": "‘군무이탈 및 방조’ 아들·추미애 모두 무혐의",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-30T06:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165310?sid=100"
+     "title": "내년 석탄발전 7기 폐지…정부·발전5사, 노동자 고용안정 공동 대응",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-30T06:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003502388?sid=100"
     }
    ]
   },
   {
-   "keyword": "전주 얼굴 없는 천사 27년째 기부",
+   "keyword": "미국 쿠바 공습 유엔",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-30T05:03:00.000Z",
+   "articles90": 19,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-30T05:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "27년째 이어진 '얼굴 없는 천사'의 기부 전화... 직원들은 곧바로 정체 ...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-30T06:24:00.000Z",
-     "link": "https://www.insight.co.kr/news/588019"
+     "title": "쿠바 공습 뒤 유엔서 맞붙은 미·쿠바…미국의 ‘유엔 결의 이중잣대’",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-30T06:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003492191?sid=104"
     },
     {
-     "title": "올해도 찾아온 '전주 얼굴 없는 천사'…27년째 끊임 없는 나눔",
-     "press": "jeollailbo.com",
-     "publishedAt": "2026-12-30T06:00:00.000Z",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=821317"
+     "title": "“유리할 때만 전쟁 반대하나” 젤렌스키의 일침…美 쿠바 공습에 “관...",
+     "press": "nownews.seoul.co.kr",
+     "publishedAt": "2026-12-30T06:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003713558?sid=104"
     },
     {
-     "title": "전주 노송동 '얼굴 없는 천사' 올해도 왔다",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-30T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169713?sid=102"
+     "title": "유엔 안보리, 트럼프 쿠바 공습에 '외톨이' 됐다 : 동맹국과 적대국, 함...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-30T06:30:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/263373"
+    }
+   ]
+  },
+  {
+   "keyword": "추미애",
+   "sources": [
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-30T05:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공소청, ‘군무이탈·방조’ 추미애·아들 모두 무혐의 결론",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-30T06:38:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612300177?mtm_campaign=naver"
+    },
+    {
+     "title": "추미애 아들의 '군 휴가 특혜 의혹' 6년 만 무혐의 결론 : 국힘의 끈질긴...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-30T06:36:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/263377"
+    },
+    {
+     "title": "김용민 \"한동훈 장관 시절 재수사 추미애 아들 또 무혐의…너무 오래 걸...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-30T06:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048681?sid=100"
     }
    ]
   },
   {
    "keyword": "과징금",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-30T05:10:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-30T05:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,46 +236,46 @@
    ]
   },
   {
-   "keyword": "노란우산 개인정보 추가 유출",
+   "keyword": "김보경 17년 마침표",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-30T05:03:00.000Z",
-   "exclusive": false,
+   "articles90": 14,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-30T05:20:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "노란우산 개인정보 추가 유출…상담내역도 포함",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-30T06:14:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=433737"
+     "title": "[공식발표] '굿바이 레전드' 김보경 현역 은퇴... FC안양 끝으로 17년 선...",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-12-30T06:19:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/436/0000116191"
     },
     {
-     "title": "주민번호 뒷자리 안전하다던 노란우산…건강 상담내역까지 유출",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-30T06:12:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221688"
+     "title": "런던올림픽 銅→EPL 입성→K리그 MVP까지...김보경, 17년 현역 생활에 마...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-30T06:11:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004479590"
     },
     {
-     "title": "노란우산 해킹 피해 더 컸다…여권정보·사업장 매출도 유출",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-30T06:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145368?sid=101"
+     "title": "'런던 동메달·K리그 MVP' 김보경, 정든 그라운드 떠난다…FC안양서 현역...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-30T06:09:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/079/0004225312"
     }
    ]
   },
   {
-   "keyword": "하츠웨이브 하기와 사생활 무관",
+   "keyword": "하츠웨이브 하기와 사생활 의혹 무관",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 7,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-30T05:02:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-30T05:12:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -236,67 +300,34 @@
    ]
   },
   {
-   "keyword": "성심당 손가락 절단 사고",
+   "keyword": "부모",
    "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-30T05:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "성심당 직원 손가락 절단 사고에... 민주노총 \"특별노동감독 촉구\"",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-30T06:26:00.000Z",
-     "link": "https://www.insight.co.kr/news/588030"
-    },
-    {
-     "title": "‘웬일?’ 교황도 칭찬한 ‘착한 빵집’ 성심당에 닥친 비극…손가락 절...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-30T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843599?sid=102"
-    },
-    {
-     "title": "성심당 노동자 손가락 절단 사고에 민주노총 \"특별노동감독 실시해야\"",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-30T06:15:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=329304"
-    }
-   ]
-  },
-  {
-   "keyword": "공형진 법인, 건보료 체납 후 폐업 예정",
-   "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-30T05:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-30T05:46:00.000Z",
+   "exclusive": true,
+   "capped": true,
    "samples": [
     {
-     "title": "공형진 법인, 건보료 18개월 체납 \"분할 납부 후 폐업\"",
-     "press": "joynews24.com",
+     "title": "[공식] '25세' 전소미, 부모님 가업 이어받는다…알고보니 연어 식당 운...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-30T06:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791110"
+    },
+    {
+     "title": "성동비전포럼, 마장동 한부모가정에 장학금 나눔...나눔과 봉사",
+     "press": "gukjenews.com",
      "publishedAt": "2026-12-30T06:28:00.000Z",
-     "link": "http://www.joynews24.com/view/9993632"
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796770"
     },
     {
-     "title": "공형진 측, 법인 건보료 '1015만원 체납' 인정 \"완납 후 폐업 절차 진행...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-30T06:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000645969"
-    },
-    {
-     "title": "공형진, 건보료 1015만원 체납 “분할 납부 중”",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-30T05:58:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612300195"
+     "title": "2027년 세금 大개편! 국민연금 받는 부모님도 공제? [연금절세 따라잡기...",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-30T06:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000552134?sid=101"
     }
    ]
   },
@@ -306,13 +337,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 14,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-30T05:02:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-30T05:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "부산 여야, 산업은행 본점 이전 무산 책임 공방",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-30T06:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016528372?sid=100"
+    },
     {
      "title": "[포토] 지방 이전 규탄하는 한국은행 노조",
      "press": "newscj.com",
@@ -324,24 +361,19 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-30T06:10:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3461980"
-    },
-    {
-     "title": "[포토] 한국은행 이전 반대 목소리 높이는 노조",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-30T06:08:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461978"
     }
    ]
   },
   {
    "keyword": "2026 mbc 방송연예대상",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 1,
+   "articles90": 5,
+   "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-30T05:10:00.000Z",
+   "firstArticleAt": "2026-12-30T05:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -368,7 +400,6 @@
   {
    "keyword": "판결",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
@@ -397,105 +428,73 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005862661?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "김설현",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-30T05:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김설현·신현빈·강유석, ‘디 어워즈 2027’ 시상자 합류..1월 16일 개최",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-30T06:06:00.000Z",
-     "link": "http://www.breaknews.com/1265487"
-    },
-    {
-     "title": "‘디 어워즈 2027’, 2차 시상자 공개…김설현·신현빈 등 12명 합류",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-30T05:24:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666938"
-    },
-    {
-     "title": "[★말말말] 드라마 밖에서도 빛났다 송혜교·김설현의 패션 센스",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-30T05:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/427/0000045024"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 663,
-  "matched": 281,
-  "avgLeadMin": 272,
+  "flagged": 669,
+  "matched": 290,
+  "avgLeadMin": 300,
   "recent": [
+   {
+    "keyword": "이재명 공공기관 이전",
+    "hitKeyword": "공공기관 AI 민원 지침",
+    "hitAt": "2026-12-30T15:30:00+09:00",
+    "leadMin": 1850
+   },
+   {
+    "keyword": "공공기관 이전",
+    "hitKeyword": "공공기관 AI 민원 지침",
+    "hitAt": "2026-12-30T15:30:00+09:00",
+    "leadMin": 1830
+   },
+   {
+    "keyword": "서울 사무실 주택 비라고 공공기관 이전",
+    "hitKeyword": "공공기관 AI 민원 지침",
+    "hitAt": "2026-12-30T15:30:00+09:00",
+    "leadMin": 1780
+   },
+   {
+    "keyword": "공공기관",
+    "hitKeyword": "공공기관 AI 민원 지침",
+    "hitAt": "2026-12-30T15:30:00+09:00",
+    "leadMin": 1464
+   },
+   {
+    "keyword": "공공기관 2차 이전 반대 집회",
+    "hitKeyword": "공공기관 AI 민원 지침",
+    "hitAt": "2026-12-30T15:30:00+09:00",
+    "leadMin": 1343
+   },
+   {
+    "keyword": "공공기관 이전 철회 촉구",
+    "hitKeyword": "공공기관 AI 민원 지침",
+    "hitAt": "2026-12-30T15:30:00+09:00",
+    "leadMin": 1333
+   },
+   {
+    "keyword": "공공",
+    "hitKeyword": "공공기관 AI 민원 지침",
+    "hitAt": "2026-12-30T15:30:00+09:00",
+    "leadMin": 995
+   },
+   {
+    "keyword": "OK저축은행 부오리넨 감독 선임",
+    "hitKeyword": "서울 이랜드 감독 선임",
+    "hitAt": "2026-12-30T15:30:00+09:00",
+    "leadMin": 109
+   },
+   {
+    "keyword": "성심당 손가락 절단 사고",
+    "hitKeyword": "성심당 성형기 사고",
+    "hitAt": "2026-12-30T15:30:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "성과급",
     "hitKeyword": "은행권 성과급 지급",
     "hitAt": "2026-12-30T15:00:00+09:00",
     "leadMin": 139
-   },
-   {
-    "keyword": "미국 쿠바 공습 반대 여론",
-    "hitKeyword": "쿠바 공습 스토브",
-    "hitAt": "2026-12-30T15:00:00+09:00",
-    "leadMin": 49
-   },
-   {
-    "keyword": "김정은 쿠바 공습 비난",
-    "hitKeyword": "쿠바 공습 스토브",
-    "hitAt": "2026-12-30T15:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "베스티 연애 무단 유통 피해",
-    "hitKeyword": "베스티 음원 무단유통",
-    "hitAt": "2026-12-30T14:30:00+09:00",
-    "leadMin": 180
-   },
-   {
-    "keyword": "베스티 음원 무단 유통",
-    "hitKeyword": "베스티 음원 무단유통",
-    "hitAt": "2026-12-30T14:30:00+09:00",
-    "leadMin": 170
-   },
-   {
-    "keyword": "베스티 해외 음원 유통 대응",
-    "hitKeyword": "베스티 음원 무단유통",
-    "hitAt": "2026-12-30T14:30:00+09:00",
-    "leadMin": 150
-   },
-   {
-    "keyword": "베스티, 연애의 조건 무단 유통 대응",
-    "hitKeyword": "베스티 음원 무단유통",
-    "hitAt": "2026-12-30T14:30:00+09:00",
-    "leadMin": 140
-   },
-   {
-    "keyword": "베스티 연애유통 법적 대응",
-    "hitKeyword": "베스티 음원 무단유통",
-    "hitAt": "2026-12-30T14:30:00+09:00",
-    "leadMin": 120
-   },
-   {
-    "keyword": "베스티 해외 무단 유통 대응",
-    "hitKeyword": "베스티 음원 무단유통",
-    "hitAt": "2026-12-30T14:30:00+09:00",
-    "leadMin": 99
-   },
-   {
-    "keyword": "베스티 음원 무단 유통 대응",
-    "hitKeyword": "베스티 음원 무단유통",
-    "hitAt": "2026-12-30T14:30:00+09:00",
-    "leadMin": 89
    }
   ]
  }
