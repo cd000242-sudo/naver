@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T02:19:59.080Z",
+ "builtAt": "2026-12-30T02:30:02.527Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 24,
  "candidates": [
   {
+   "keyword": "SM 전속계약 종료",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 50,
+   "recent20": 6,
+   "press": 46,
+   "firstArticleAt": "2026-12-30T01:06:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SM, 첸·백현·시우민 전속계약 종료 공식화... \"내년 1월부터 엑소 멤버...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-30T02:24:00.000Z",
+     "link": "https://www.insight.co.kr/news/587980"
+    },
+    {
+     "title": "엑소-첸백시, 1월7일 SM과 계약 종료…“명칭·이미지 사용불가”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-30T02:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/021/0002843504"
+    },
+    {
+     "title": "[TOP이슈] 엑소 6인 체제로…첸백시 탈퇴→SM과 3년 분쟁 끝",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-30T02:22:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313500"
+    }
+   ]
+  },
+  {
    "keyword": "조희대 탄핵심판",
    "sources": [
     "daum"
    ],
-   "articles90": 55,
-   "recent20": 19,
-   "press": 42,
-   "firstArticleAt": "2026-12-30T01:25:00.000Z",
+   "articles90": 52,
+   "recent20": 8,
+   "press": 41,
+   "firstArticleAt": "2026-12-30T01:29:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "[여의도 브리핑] 박근혜 무속인, 김건희 줄리, 조희대는?... 네거티브 주...",
+     "press": "lawtv.kr",
+     "publishedAt": "2026-12-30T02:20:00.000Z",
+     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61861"
+    },
+    {
+     "title": "김의겸 \"조희대 탄핵 인용 확신? 그렇게까지는 자신 없어\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-30T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545303?sid=100"
+    },
     {
      "title": "[속보] 김의겸, 조희대 탄핵 인용 확신 묻자 \"그렇게까진 자신 없어\"",
      "press": "daejonilbo.com",
      "publishedAt": "2026-12-30T02:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/656/0000196999?sid=100"
-    },
-    {
-     "title": "첫 변준기일 이튿날에도 ‘정면충돌’…조희대 측·국회 소추단 장외 설...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-30T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005862529?sid=102"
-    },
-    {
-     "title": "조희대 측 \"소추권 남용 각하\" 재확인‥본안 심리 가능성 열어둬",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-30T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545302?sid=102"
     }
    ]
   },
@@ -47,141 +79,51 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 4,
+   "articles90": 28,
+   "recent20": 3,
    "press": 26,
-   "firstArticleAt": "2026-12-30T00:50:00.000Z",
+   "firstArticleAt": "2026-12-30T01:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은 \"트럼프에 여전히 좋은 감정…한국은 배척\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-30T02:24:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548780"
+    },
+    {
+     "title": "김정은 \"트럼프에 아직도 좋은 감정…한국, 무조건 배척 대상\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-30T02:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000566492?sid=100"
+    },
     {
      "title": "김정은, 트럼프에 손짓하며 美에 공 넘겨…북미 정상회담 가능할까",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-30T02:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016527540?sid=100"
-    },
-    {
-     "title": "김정은 \"미 적대정책 철회시 못지낼 것 없어…한은 철저히 배척\"",
-     "press": "tbs.seoul.kr",
-     "publishedAt": "2026-12-30T02:10:00.000Z",
-     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=9&idx_800=3539090&seq_800=20531999"
-    },
-    {
-     "title": "트럼프, 쿠바 공격 \"매우 성공적, 계속할 것…국무장관, 쿠바와 매일 매...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-30T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626520?sid=104"
     }
    ]
   },
   {
-   "keyword": "마지막 거래일 하락",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-30T00:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "日 증시, 올해 마지막 거래일에 혼조 출발…美반도체 약세 부담",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-30T02:16:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451881"
-    },
-    {
-     "title": "[개장 시황] 코스피, 반도체 한파에 1.49% 하락 개장해 5,100선 후퇴…코...",
-     "press": "businesskorea.co.kr",
-     "publishedAt": "2026-12-30T02:08:00.000Z",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284951"
-    },
-    {
-     "title": "SK하이닉스, 폐장일 111만 7,000원으로 밀려…장중 3.46% 하락",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-30T02:02:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856229"
-    }
-   ]
-  },
-  {
-   "keyword": "총학생회",
-   "sources": [
-    "google"
-   ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-30T00:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[톺아보기]'曺탄핵 규탄 반대' 제주대 총학생회장 결국탄핵...與오영훈...",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-30T02:16:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333807"
-    },
-    {
-     "title": "조희대 탄핵에 ‘규탄’ 뺀 총학생회장, 되레 탄핵당했다",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-30T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432707?sid=102"
-    },
-    {
-     "title": "제주대, 학생총회 표결로 '총학생회장' 탄핵... \"결의 안에 '규탄' 단어...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-30T02:06:00.000Z",
-     "link": "https://www.insight.co.kr/news/587944"
-    }
-   ]
-  },
-  {
-   "keyword": "홈플러스 김병주 불기소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-30T00:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "구속영장 청구하고도 김병주 불기소…오락가락 수사에 공소청 신뢰도↓...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-30T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003713471?sid=102"
-    },
-    {
-     "title": "서울중앙공소청 김병주 MBK 회장 불기소…홈플러스 피해자들, 항고장 제...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-30T02:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743303?sid=102"
-    },
-    {
-     "title": "홈플러스 전단채 피해자들, 김병주 불기소에 반발…항고장 제출",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-30T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002253746?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 이랜드, 토다 감독 선임",
+   "keyword": "서울 이랜드, 일본인 감독 선임",
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 18,
+   "articles90": 25,
+   "recent20": 2,
+   "press": 25,
    "firstArticleAt": "2026-12-30T01:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이랜드, 도다 감독 선임…K리그 첫 일본인 사령탑",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-30T02:14:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/028/0002839168"
+    },
     {
      "title": "서울 이랜드, 토다 감독 선임…K리그 첫 일본인 사령탑",
      "press": "sidae.com",
@@ -193,12 +135,71 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-30T02:08:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796396"
+    }
+   ]
+  },
+  {
+   "keyword": "홈플러스 김병주 불기소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 34,
+   "recent20": 5,
+   "press": 21,
+   "firstArticleAt": "2026-12-30T01:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "홈플러스 전단채 투자자들, 김병주 MBK 회장 불기소 처분에 항고",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-30T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214851?sid=102"
     },
     {
-     "title": "[오피셜]'K리그 역사상 최초의 일본인 감독 탄생' 서울 이랜드, 토다 미...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-30T02:04:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/076/0004479529"
+     "title": "[이슈]홈플러스 피해자들 \"김병주 MBK 회장, 법정 세워달라\"…법적 공방...",
+     "press": "smarttimes.co.kr",
+     "publishedAt": "2026-12-30T02:26:00.000Z",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51831"
+    },
+    {
+     "title": "“12대 1 기소 권고에도 김병주 불기소”…홈플러스 피해자들 항고",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-30T02:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002253751?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "마지막 거래일 하락",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-30T01:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "올해 마지막 거래일...코스피, 반도체주 약세에 5150선 등락",
+     "press": "kado.net",
+     "publishedAt": "2026-12-30T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219824?sid=101"
+    },
+    {
+     "title": "코스피, `마지막 거래일` 1％대 하락중…코스닥 강세",
+     "press": "tbs.seoul.kr",
+     "publishedAt": "2026-12-30T02:26:00.000Z",
+     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=6&idx_800=3539091&seq_800=20532000"
+    },
+    {
+     "title": "하나증권 \"폐장일 코스피 5221선 분수령…12월 하락 시 1월 코스닥·낙폭...",
+     "press": "widedaily.com",
+     "publishedAt": "2026-12-30T02:24:00.000Z",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=307074"
     }
    ]
   },
@@ -208,94 +209,62 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 18,
-   "recent20": 5,
+   "articles90": 19,
+   "recent20": 6,
    "press": 17,
-   "firstArticleAt": "2026-12-30T00:54:00.000Z",
+   "firstArticleAt": "2026-12-30T01:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이란, 청해부대 작전구역 확대에 \"위험한 선택엔 대가\" 경고",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-30T02:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124750?sid=104"
+     "title": "\"트럼프, 작년 이스라엘서 '쿠바가 이란에 드론 제공' 첩보 받아\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-30T02:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974462?sid=104"
     },
     {
-     "title": "우리 배 지키려 청해부대 작전 반경 2배로…이란, 한국에 경고한 이유 ...",
-     "press": "nownews.seoul.co.kr",
-     "publishedAt": "2026-12-30T02:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003713470?sid=104"
+     "title": "이란, 청해부대 작전구역 확대 반발…\"결과에 책임져야\"",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-30T02:20:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127874"
     },
     {
-     "title": "美·이란 협상 교착 속 밴스, 이스라엘 회동…트럼프는 \"합의 코앞\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-30T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005862511?sid=104"
+     "title": "미, 이란전 개전 직전 주한미군 의료진까지 차출...\"공습 2시간 전 통보...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-30T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453900?sid=104"
     }
    ]
   },
   {
-   "keyword": "SM 엑소 멤버 아니다",
+   "keyword": "민관합동 금융권 1차 회의",
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-30T01:06:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엑소 '첸백시' 결국 팀 떠난다…SM \"더 이상 멤버 아냐\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-30T02:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/654/0000219820"
-    },
-    {
-     "title": "첸·백현·시우민, 결국 엑소 탈퇴…SM “멤버 목록서 제외”",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-30T02:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000765119"
-    },
-    {
-     "title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-30T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000660559?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "연세대 AI 부정행위 20대 구속",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-30T00:50:00.000Z",
+   "articles90": 19,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-12-30T01:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, 연세대 편입시험서 ‘AI 커닝’ 남성 구속영장 신청",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-30T02:16:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612300083?mtm_campaign=naver"
+     "title": "AI 계좌이체·금융상품 추천 실증 추진…내년 금융권 단계적 도입",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-30T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000552070?sid=101"
     },
     {
-     "title": "연세대 편입시험서 AI로 답안 쓴 20대 남성...경찰, 구속영장",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-30T01:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453872?sid=102"
+     "title": "민관합동 금융권 AX추진단 1차 회의, 발언하는 신진창 부위원장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-30T02:14:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000589"
     },
     {
-     "title": "다리 사이에 휴대폰 놓고 AI 커닝… 연대 편입학 응시생 구속 기로",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-30T01:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974447?sid=102"
+     "title": "민관합동 금융권 AX 추진단 1차 회의",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-30T02:14:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000586"
     }
    ]
   },
@@ -305,7 +274,7 @@
     "nate"
    ],
    "articles90": 33,
-   "recent20": 3,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-30T01:09:00.000Z",
    "exclusive": false,
@@ -332,15 +301,47 @@
    ]
   },
   {
+   "keyword": "동구",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-30T01:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대전 동구, 지방세 전자송달·자동납부 함께 신청하면 1600원 공제",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-30T02:24:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796426"
+    },
+    {
+     "title": "대전 동구, 지방세 전자송달·자동납부 세액공제 확대",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T02:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372322?sid=102"
+    },
+    {
+     "title": "[부산은 오늘] 부산시·부산진구·부산동구",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-30T02:10:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174837"
+    }
+   ]
+  },
+  {
    "keyword": "경유",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-30T00:51:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-30T01:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -365,34 +366,66 @@
    ]
   },
   {
-   "keyword": "동구",
+   "keyword": "베스티 연애 무단 유통 피해",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-30T01:29:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-30T01:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[부산은 오늘] 부산시·부산진구·부산동구",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-30T02:10:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174837"
+     "title": "13년 만에 역주행인데…베스티, 해외 플랫폼 ‘무단 유통’ 피해",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-30T02:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/021/0002843502"
     },
     {
-     "title": "울산 동구, 2027년 바뀌는 대중교통제도 현장 안내 시작",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-30T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001894279?sid=102"
+     "title": "13년만에 역주행 베스티 “해외 플랫폼이 음원 무단유통” 피해 호소",
+     "press": "donga.com",
+     "publishedAt": "2026-12-30T02:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773456?sid=103"
     },
     {
-     "title": "[신년사] 이지애 동구의회 의장, 통합시대 자치권 수호·민생 의정 강화",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-30T01:40:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522457"
+     "title": "[전문] 베스티, 역주행 열풍에 날벼락…'연애의 조건' 음원 무단 유통에...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-30T01:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094440"
+    }
+   ]
+  },
+  {
+   "keyword": "연세대 AI 부정행위 20대 구속",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-30T01:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경찰, 연세대 편입시험서 ‘AI 커닝’ 남성 구속영장 신청",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-30T02:16:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612300083?mtm_campaign=naver"
+    },
+    {
+     "title": "연세대 편입시험서 AI로 답안 쓴 20대 남성...경찰, 구속영장",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-30T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453872?sid=102"
+    },
+    {
+     "title": "다리 사이에 휴대폰 놓고 AI 커닝… 연대 편입학 응시생 구속 기로",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-30T01:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974447?sid=102"
     }
    ]
   },
@@ -401,10 +434,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 10,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-30T00:50:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-30T01:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -431,9 +464,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 588,
-  "matched": 249,
-  "avgLeadMin": 305,
+  "flagged": 591,
+  "matched": 248,
+  "avgLeadMin": 306,
   "recent": [
    {
     "keyword": "전현무 방송연예대상 사과",
