@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T01:29:38.807Z",
+ "builtAt": "2026-12-30T01:39:42.228Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,32 +13,33 @@
   {
    "keyword": "마지막 거래일 하락",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 72,
-   "recent20": 5,
+   "articles90": 66,
+   "recent20": 7,
    "press": 58,
-   "firstArticleAt": "2026-12-30T00:05:00.000Z",
+   "firstArticleAt": "2026-12-30T00:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피, 올해 마지막 거래일 1% 하락···5150선 기록",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-30T01:28:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733798"
+     "title": "[오늘의 증시] 코스피 1.38% 하락·코스닥 0.97% 상승…올해 마지막 거래...",
+     "press": "job-post.co.kr",
+     "publishedAt": "2026-12-30T01:36:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=248504"
     },
     {
-     "title": "美 금리·반도체 충격에 코스피 1%대 하락…올해 증시 오늘 폐장",
-     "press": "mstoday.co.kr",
-     "publishedAt": "2026-12-30T01:24:00.000Z",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200924"
+     "title": "코스피, '마지막 거래일' 휘청 5,100선 밀려…삼전·닉스 3%대 하락",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-30T01:32:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95949"
     },
     {
-     "title": "2026년 증시 마지막 거래일…한국경제TV, 1월 3일 ‘2027 증시 지도’ 특...",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-30T01:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001277960?sid=101"
+     "title": "코스피, 올해 마지막 거래일 1.6%대 하락…반도체주 약세",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-30T01:30:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92513"
     }
    ]
   },
@@ -47,13 +48,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 53,
-   "recent20": 8,
-   "press": 53,
-   "firstArticleAt": "2026-12-30T00:00:00.000Z",
+   "articles90": 44,
+   "recent20": 5,
+   "press": 44,
+   "firstArticleAt": "2026-12-30T00:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성전자, CES 2027서 게이밍 모니터 ‘오디세이’ 6종 공개",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-30T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214827?sid=105"
+    },
     {
      "title": "삼성전자, 49인치 360Hz OLED 모니터 공개",
      "press": "thelec.kr",
@@ -65,12 +72,6 @@
      "press": "globale.co.kr",
      "publishedAt": "2026-12-30T01:24:00.000Z",
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42537"
-    },
-    {
-     "title": "삼성전자, CES 2027서 차세대 오디세이 게이밍 모니터 6종 공개",
-     "press": "socialvalue.kr",
-     "publishedAt": "2026-12-30T01:24:00.000Z",
-     "link": "https://www.socialvalue.kr/news/view/1065576018071758"
     }
    ]
   },
@@ -80,29 +81,29 @@
     "google"
    ],
    "articles90": 48,
-   "recent20": 11,
-   "press": 34,
-   "firstArticleAt": "2026-12-30T00:02:00.000Z",
+   "recent20": 8,
+   "press": 33,
+   "firstArticleAt": "2026-12-30T00:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "최고인민회의 대의원들과 기념촬영 하는 김정은",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T01:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372054?sid=100"
+     "title": "김정은 \"아직도 트럼프에 좋은 감정...韓은 철저히 배척\" 外 [오늘의 주...",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-30T01:38:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252558"
     },
     {
-     "title": "최고인민회의서 시정연설하는 김정은",
+     "title": "김정은, 최고인민회의 대의원들과 기념촬영",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527261?sid=100"
+     "publishedAt": "2026-12-30T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016527343?sid=100"
     },
     {
-     "title": "[1조 달러의 한국, 김정은은 무엇이 두려운가(상)] 김정은은 왜 한국을...",
-     "press": "the-today.com",
-     "publishedAt": "2026-12-30T01:22:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95921"
+     "title": "김정은이 꺼낸 '지하배치형 ICBM'…北, 전략핵 운용체계 재편하나",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T01:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372078?sid=100"
     }
    ]
   },
@@ -112,109 +113,117 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 30,
-   "recent20": 6,
-   "press": 30,
-   "firstArticleAt": "2026-12-30T00:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "11월 산업생산 0.6%↑…소매판매·설비투자 두 달째 감소",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-30T01:24:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83522"
-    },
-    {
-     "title": "11월 산업생산 0.6% ↑…소매판매 두 달째 감소",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-30T01:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941103?sid=101"
-    },
-    {
-     "title": "11월 소비 두 달 연속 뒷걸음질…대형마트·백화점 '한파'",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-30T01:18:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104138"
-    }
-   ]
-  },
-  {
-   "keyword": "현대차 기아 엔진결함 합의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 26,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-30T00:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대차·기아 美 50개 주와 엔진결함 1065억 원 합의",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-30T01:26:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368230"
-    },
-    {
-     "title": "현대차·기아, 美 엔진결함 조사 8000만달러에 합의",
-     "press": "newskr.kr",
-     "publishedAt": "2026-12-30T01:22:00.000Z",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=109404"
-    },
-    {
-     "title": "현대車·기아, 美50개주·워싱턴DC와 '엔진결함' 1천억원 합의",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-30T01:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626480?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "총학생회",
-   "sources": [
-    "google"
-   ],
-   "articles90": 23,
+   "articles90": 28,
    "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-30T00:01:00.000Z",
+   "press": 28,
+   "firstArticleAt": "2026-12-30T00:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "제주대 총학생회장 탄핵됐다...'曺 탄핵규탄' 누락 역풍",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-30T01:24:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329496/?sc=Naver"
+     "title": "생산 반등했지만 소비·투자 두달째 감소…고금리·고물가에 닫히는 지...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T01:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372117?sid=101"
     },
     {
-     "title": "제주대 총학생회장 탄핵 가결…임기 하루 앞두고 퇴진",
-     "press": "jejumaeil.net",
-     "publishedAt": "2026-12-30T01:18:00.000Z",
-     "link": "https://www.jejumaeil.net/news/articleView.html?idxno=408234"
+     "title": "11월 모든 상품 판매, 6년 9개월만에 두달 연속 감소",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-30T01:32:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240699"
     },
     {
-     "title": "대법원장 탄핵 ‘규탄’ 뺀 제주대 총학생회장 사상 첫 탄핵",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-30T01:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003066989?sid=102"
+     "title": "11월 생산·건설은 늘었는데… 소비는 두 달째 감소",
+     "press": "kmaeil.com",
+     "publishedAt": "2026-12-30T01:32:00.000Z",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663799"
+    }
+   ]
+  },
+  {
+   "keyword": "AI 에이전트 금융거래 실증",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 27,
+   "recent20": 6,
+   "press": 25,
+   "firstArticleAt": "2026-12-30T01:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AI 이체·결제 내년 1분기 실증…쇼핑 AI는 카드번호 접근 제한",
+     "press": "raonnews.com",
+     "publishedAt": "2026-12-30T01:38:00.000Z",
+     "link": "https://www.raonnews.com/news/article.html?no=64033"
+    },
+    {
+     "title": "AI 에이전트 금융거래 실증, 내년 1분기 추진…계좌이체·결제부터 시작",
+     "press": "rapportian.com",
+     "publishedAt": "2026-12-30T01:36:00.000Z",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=244239"
+    },
+    {
+     "title": "AI가 계좌이체·보험 가입까지…금융시장 대전환 예고",
+     "press": "mstoday.co.kr",
+     "publishedAt": "2026-12-30T01:34:00.000Z",
+     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200926"
+    }
+   ]
+  },
+  {
+   "keyword": "대전 선화동 화재",
+   "sources": [
+    "signal.bz",
+    "daum"
+   ],
+   "articles90": 24,
+   "recent20": 7,
+   "press": 20,
+   "firstArticleAt": "2026-12-30T00:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대전 선화동 중고가전 매장서 화재…요양병원 환자 180명 긴급 대피",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-30T01:38:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=880505"
+    },
+    {
+     "title": "대전 선화동 상가 화재…옆 건물 요양병원 180명 대피",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-30T01:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002839162?sid=102"
+    },
+    {
+     "title": "[속보] 대전 선화동서 화재…요양병원 환자 180명 '긴급 대피'",
+     "press": "bzeronews.com",
+     "publishedAt": "2026-12-30T01:32:00.000Z",
+     "link": "https://www.bzeronews.com/news/articleView.html?idxno=827417"
     }
    ]
   },
   {
    "keyword": "이란",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-30T00:16:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-30T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이란, 韓 청해부대 작전구역 확대 반발…\"근시안적 결정\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-30T01:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000566441?sid=104"
+    },
     {
      "title": "호르무즈서 잇단 선박 피격…이란 혁명수비대 “유조선 3척 기뢰 충돌로...",
      "press": "joongang.co.kr",
@@ -226,44 +235,38 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-30T01:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004225140?sid=104"
-    },
-    {
-     "title": "\"이란이 쿠바에 드론 제공\" 이스라엘 첩보, 결정적 계기일까",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-30T01:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461802?sid=104"
     }
    ]
   },
   {
-   "keyword": "네오위즈 피망 개인정보 유출",
+   "keyword": "홈플러스 김병주 불기소",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-30T00:01:00.000Z",
+   "articles90": 23,
+   "recent20": 17,
+   "press": 13,
+   "firstArticleAt": "2026-12-30T00:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "네오위즈 '피망' 해킹 피해…회원 5만7000명 정보 유출",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-30T01:20:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036706"
+     "title": "홈플러스 투자 피해자들, '12대1' 기소 권고 외면한 공소청에 항고...\"기...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-30T01:38:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=208206"
     },
     {
-     "title": "네오위즈도 해킹 피해…게임 포털 '피망' 회원 5만7000명 정보 유출",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-30T01:20:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519140"
+     "title": "김병주 MBK 회장 '불기소' 불복…전단채 피해자 항고장 제출",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T01:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372118?sid=102"
     },
     {
-     "title": "네오위즈 게임 포털 '피망' 해킹…5만7000명 개인정보 유출",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-30T01:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003502193?sid=105"
+     "title": "홈플러스 단기사채 피해자 김병주 불기소 처분에 항고",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-30T01:36:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368234"
     }
    ]
   },
@@ -272,10 +275,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-30T00:05:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-30T00:11:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -300,34 +303,34 @@
    ]
   },
   {
-   "keyword": "연세대 AI 커닝 구속영장",
+   "keyword": "동구",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-30T00:16:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-30T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, 연세대 편입시험서 'AI 커닝' 20대 남성 구속영장 신청",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-30T01:14:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163845"
+     "title": "전남광주 동구, AI 미래산업·민생경제 중심 조직개편…공무원 19명 증원",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-30T01:34:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99330"
     },
     {
-     "title": "'다리 사이 폰으로 커닝' 연세대 편입시험 AI 부정행위 20대 男 구속기로",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-30T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003172117?sid=102"
+     "title": "임택 전남광주 동구청장, 'AI 대전환' 드라이브…신산업정책과 신설",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-30T01:29:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000484"
     },
     {
-     "title": "다리 사이 폰으로 'AI 커닝'…연세대 편입 수험생 구속기로",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-30T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169646?sid=102"
+     "title": "대구 동구, 2027 정미년 새해맞이 '동구 해맞이 행사' 개최",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-30T00:44:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127833"
     }
    ]
   },
@@ -337,7 +340,7 @@
     "daum"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-30T00:22:00.000Z",
    "exclusive": false,
@@ -364,6 +367,38 @@
    ]
   },
   {
+   "keyword": "나영석",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-30T00:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "은퇴작 예고한 ‘50세’ 나영석, 결국 건강 적신호…“우울증·번아웃 ...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-30T01:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001290863"
+    },
+    {
+     "title": "“곰국 끓이듯” 콘텐츠 시장 어렵다더니..나영석, 고민 많았나 ‘우울...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-30T01:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003816585"
+    },
+    {
+     "title": "나영석 PD, 번아웃 고백… \"심각하게 병원 갈 생각 중\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-30T00:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000974432"
+    }
+   ]
+  },
+  {
    "keyword": "민생 법안 밤샘 농성",
    "sources": [
     "nate"
@@ -382,10 +417,10 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014414152?sid=100"
     },
     {
-     "title": "국민의힘 필리버스터 중단 촉구 농성하는 한병도 원내대표",
+     "title": "민생법안 처리 촉구 농성하는 한병도 원내대표",
      "press": "vop.co.kr",
      "publishedAt": "2026-12-30T00:54:00.000Z",
-     "link": "https://vop.co.kr/A00001698394.html"
+     "link": "https://vop.co.kr/A00001698392.html"
     },
     {
      "title": "민생·일몰법 연내 처리 로텐더홀 농성하는 한병도",
@@ -394,47 +429,62 @@
      "link": "https://vop.co.kr/A00001698393.html"
     }
    ]
-  },
-  {
-   "keyword": "동구",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-30T00:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대구 동구, 2027 정미년 새해맞이 '동구 해맞이 행사' 개최",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-30T00:44:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127833"
-    },
-    {
-     "title": "주민 손으로 밝힌 골목길…부산 동구 범일동 '빛의 골목' 조성",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-30T00:26:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=158915"
-    },
-    {
-     "title": "[송·신년사] 임택 동구청장, AI·바이오·문화 융합... 자치권 확보 나...",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-30T00:24:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522402"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 580,
-  "matched": 239,
-  "avgLeadMin": 331,
+  "flagged": 583,
+  "matched": 247,
+  "avgLeadMin": 334,
   "recent": [
+   {
+    "keyword": "이스라엘",
+    "hitKeyword": "이스라엘 쿠바 첩보 전달",
+    "hitAt": "2026-12-30T10:30:00+09:00",
+    "leadMin": 2406
+   },
+   {
+    "keyword": "정관장 LG 역전승",
+    "hitKeyword": "정관장 LG 역전승",
+    "hitAt": "2026-12-30T10:30:00+09:00",
+    "leadMin": 735
+   },
+   {
+    "keyword": "유재석 결혼식 하객 2천명 아비규환",
+    "hitKeyword": "하정우 차정원 결혼식",
+    "hitAt": "2026-12-30T10:30:00+09:00",
+    "leadMin": 101
+   },
+   {
+    "keyword": "제주대 총학생회장 탄핵",
+    "hitKeyword": "제주대 총학생회장 탄핵 가결",
+    "hitAt": "2026-12-30T10:30:00+09:00",
+    "leadMin": 71
+   },
+   {
+    "keyword": "트럼프 쿠바 이란드론 첩보",
+    "hitKeyword": "이스라엘 쿠바 첩보 전달",
+    "hitAt": "2026-12-30T10:30:00+09:00",
+    "leadMin": 51
+   },
+   {
+    "keyword": "총학생회",
+    "hitKeyword": "제주대 총학생회장 탄핵 가결",
+    "hitAt": "2026-12-30T10:30:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "연세대 AI 커닝 20대 구속",
+    "hitKeyword": "연세대 AI 부정행위 영장",
+    "hitAt": "2026-12-30T10:30:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "연세대 AI 커닝 구속영장",
+    "hitKeyword": "연세대 AI 부정행위 영장",
+    "hitAt": "2026-12-30T10:30:00+09:00",
+    "leadMin": 0
+   },
    {
     "keyword": "앤서니 데이비스",
     "hitKeyword": "골든스테이트 데이비스 영입",
@@ -446,54 +496,6 @@
     "hitKeyword": "에일리 최시훈 이혼 후 근황",
     "hitAt": "2026-12-30T09:30:00+09:00",
     "leadMin": 122
-   },
-   {
-    "keyword": "11월 생산 증가",
-    "hitKeyword": "11월 소매판매 감소",
-    "hitAt": "2026-12-30T09:30:00+09:00",
-    "leadMin": 51
-   },
-   {
-    "keyword": "11월 생산 0.6%↑ 소비 감소",
-    "hitKeyword": "11월 소매판매 감소",
-    "hitAt": "2026-12-30T09:30:00+09:00",
-    "leadMin": 41
-   },
-   {
-    "keyword": "최시훈, 에일리 이혼 후 변화",
-    "hitKeyword": "에일리 최시훈 이혼 후 근황",
-    "hitAt": "2026-12-30T09:30:00+09:00",
-    "leadMin": 41
-   },
-   {
-    "keyword": "박병은 내년 3월 결혼한다",
-    "hitKeyword": "박병은 연하 연인 결혼",
-    "hitAt": "2026-12-30T09:30:00+09:00",
-    "leadMin": 1
-   },
-   {
-    "keyword": "쿠바 공습과 반도체 규제",
-    "hitKeyword": "뉴욕증시 반도체 약세",
-    "hitAt": "2026-12-30T09:00:00+09:00",
-    "leadMin": 1471
-   },
-   {
-    "keyword": "SSAFY 취업자 1만명 돌파",
-    "hitKeyword": "삼성 SSAFY 취업 돌파",
-    "hitAt": "2026-12-30T09:00:00+09:00",
-    "leadMin": 852
-   },
-   {
-    "keyword": "필라델피아 반도체 지수",
-    "hitKeyword": "뉴욕증시 반도체 약세",
-    "hitAt": "2026-12-30T09:00:00+09:00",
-    "leadMin": 31
-   },
-   {
-    "keyword": "김연경 MBC 방송연예대상 대상",
-    "hitKeyword": "김연경 연예대상 수상",
-    "hitAt": "2026-12-30T09:00:00+09:00",
-    "leadMin": 21
    }
   ]
  }
