@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T05:41:29.777Z",
+ "builtAt": "2026-12-30T05:51:33.653Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,29 +17,29 @@
     "google"
    ],
    "articles90": 26,
-   "recent20": 3,
+   "recent20": 2,
    "press": 26,
-   "firstArticleAt": "2026-12-30T04:12:00.000Z",
+   "firstArticleAt": "2026-12-30T04:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "추미애, 경기남부광역철도 추진 공로로 감사장 받아…철도사업 후속 절...",
+     "press": "ilyo.co.kr",
+     "publishedAt": "2026-12-30T05:46:00.000Z",
+     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514319"
+    },
+    {
+     "title": "추미애 아들 군무이탈 의혹·추 지사 방조 혐의 모두 무혐의",
+     "press": "kado.net",
+     "publishedAt": "2026-12-30T05:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219844?sid=102"
+    },
     {
      "title": "공소청, 추미애·아들 군 특혜 의혹 무혐의 처분",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-30T05:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000941182?sid=102"
-    },
-    {
-     "title": "'군 휴가 특혜 의혹' 추미애 아들 무혐의 처분",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-30T05:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984835?sid=102"
-    },
-    {
-     "title": "공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-30T05:24:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329510/?sc=Naver"
     }
    ]
   },
@@ -48,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-30T04:14:00.000Z",
+   "articles90": 23,
+   "recent20": 3,
+   "press": 23,
+   "firstArticleAt": "2026-12-30T04:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,10 +80,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-12-30T04:12:00.000Z",
+   "articles90": 23,
+   "recent20": 1,
+   "press": 22,
+   "firstArticleAt": "2026-12-30T04:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -115,10 +115,16 @@
    "articles90": 15,
    "recent20": 4,
    "press": 14,
-   "firstArticleAt": "2026-12-30T04:19:00.000Z",
+   "firstArticleAt": "2026-12-30T04:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "공형진 법인, 건보료 1015만원 체납…“분할 납부 후 폐업 예정”",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-30T05:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003549002"
+    },
     {
      "title": "공형진, 건보료 체납 논란 해명 “사업 중단 후 법인 정리 못 해”",
      "press": "sportsworldi.com",
@@ -130,12 +136,6 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-30T05:36:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001201407"
-    },
-    {
-     "title": "공형진 법인, '건보료 18개월치' 1015만원 밀렸다…\"분할 납부 후 폐업 ...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T05:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014415185"
     }
    ]
   },
@@ -144,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
    "firstArticleAt": "2026-12-30T04:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "홈플러스 피해자들, '김병주 쏙 빼고 기소' 공소청에 뿔 났다",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-30T05:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002472698?sid=102"
+    },
     {
      "title": "김병주 불기소에 홈플러스 피해자들 반격",
      "press": "00news.co.kr",
@@ -162,12 +168,6 @@
      "press": "chosun.com",
      "publishedAt": "2026-12-30T05:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004018355?sid=102"
-    },
-    {
-     "title": "[르포] 기약 없이 홈플러스에 남아 버티는 상인들",
-     "press": "kpinews.kr",
-     "publishedAt": "2026-12-30T05:13:00.000Z",
-     "link": "https://www.kpinews.kr/newsView/1065599489668783"
     }
    ]
   },
@@ -177,10 +177,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-30T04:19:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-30T04:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,52 +205,19 @@
    ]
   },
   {
-   "keyword": "김설현",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-30T04:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘디 어워즈 2027’, 2차 시상자 공개…김설현·신현빈 등 12명 합류",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-30T05:24:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666938"
-    },
-    {
-     "title": "[★말말말] 드라마 밖에서도 빛났다 송혜교·김설현의 패션 센스",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-30T05:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/427/0000045024"
-    },
-    {
-     "title": "송혜교·공유와 호흡 맞추더니…김설현, 독서 모임만 무려 3개 \"하루하루...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-30T05:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791086"
-    }
-   ]
-  },
-  {
    "keyword": "아이와 흉기 위협한 여성",
    "sources": [
     "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-30T04:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“아이 있는데, 칼 내려놔”…외도 의심해 남편 흉기로 위협한 30대女",
+     "title": "“아이 있는데 칼 내려놔”…전화 속 목소리가 흉기난동 막았다",
      "press": "donga.com",
      "publishedAt": "2026-12-30T05:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003773492?sid=102"
@@ -302,6 +269,39 @@
    ]
   },
   {
+   "keyword": "김설현",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-30T04:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘디 어워즈 2027’, 2차 시상자 공개…김설현·신현빈 등 12명 합류",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-30T05:24:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666938"
+    },
+    {
+     "title": "[★말말말] 드라마 밖에서도 빛났다 송혜교·김설현의 패션 센스",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-30T05:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/427/0000045024"
+    },
+    {
+     "title": "송혜교·공유와 호흡 맞추더니…김설현, 독서 모임만 무려 3개 \"하루하루...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-30T05:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791086"
+    }
+   ]
+  },
+  {
    "keyword": "판결",
    "sources": [
     "google"
@@ -311,7 +311,7 @@
    "press": 3,
    "firstArticleAt": "2026-12-30T04:24:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
      "title": "포스코 불법파견 판결 5개월 지났는데 \"3분의 1은 직고용 이행 없어\"",
@@ -339,12 +339,18 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-30T04:13:00.000Z",
+   "firstArticleAt": "2026-12-30T04:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "추신수 부부, 한부모 가정에 5천만 원 기부",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-30T05:47:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/422/0000941195"
+    },
     {
      "title": "추신수-하원미 부부, 한부모 가정에 5000만 원 전달",
      "press": "nocutnews.co.kr",
@@ -356,12 +362,6 @@
      "press": "kihoilbo.co.kr",
      "publishedAt": "2026-12-30T04:30:00.000Z",
      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045667"
-    },
-    {
-     "title": "“힘들다고 꿈까지 작게 만들지 않길”…추신수·하원미 부부, 한부모가...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-30T04:13:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/021/0002843582"
     }
    ]
   }
