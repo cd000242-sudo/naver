@@ -41,6 +41,32 @@ test.afterAll(async () => {
 
 test.setTimeout(120_000);
 
+// [owner 2026-12-31] "글생성할때 이미지 자동 수집 체크박스가 왜갑자기 없어졋니": it was shown on homefeed only.
+test('사진 자동 수집 칸이 처음 화면(SEO)부터 쇼핑 커넥트를 뺀 모든 모드에서 보인다', async () => {
+  await mainWindow.evaluate(() => {
+    (document.querySelector('.tab-button[data-tab="unified"]') as HTMLElement).click();
+    (document.querySelector('.publish-flow-card[data-flow="app"]') as HTMLElement).click();
+    (window as any).switchGenerationTab('keyword');
+    (window as any)._businessInfo = { name: '확인용 업체' }; // keeps the shop form from opening over the page
+  });
+  const box = mainWindow.locator('#semi-auto-collect-images-on-generate-container');
+  await expect(mainWindow.locator('#unified-content-mode')).toHaveValue('seo');
+  await expect(box).toBeVisible();
+  for (const name of ['homefeed', 'mate', 'custom', 'business', 'seo']) {
+    await mainWindow.locator(`.content-mode-btn[data-mode="${name}"]`).evaluate((el: HTMLElement) => el.click());
+    await expect(mainWindow.locator('#unified-content-mode')).toHaveValue(name);
+    await expect(box, name).toBeVisible();
+    if (shotDir) await mainWindow.locator('#tab-content-keyword').screenshot({ path: path.join(shotDir, `photo-box-${name}.png`) });
+  }
+  // The button stays locked until a review category is picked; the lock is not what this checks.
+  await mainWindow.locator('.content-mode-btn[data-mode="affiliate"]').evaluate((el: HTMLButtonElement) => { el.disabled = false; el.click(); });
+  await expect(mainWindow.locator('#unified-content-mode')).toHaveValue('affiliate');
+  await expect(box).toBeHidden();
+  await mainWindow.locator('.content-mode-btn[data-mode="seo"]').evaluate((el: HTMLElement) => el.click());
+  await expect(box).toBeVisible();
+  await mainWindow.evaluate(() => { delete (window as any)._businessInfo; });
+});
+
 test('주소로 글을 만들면 묻는 창 없이 이어서 사진까지 채운다', async () => {
   const jpeg = await sharp({ create: { width: 960, height: 540, channels: 3, background: '#1d4ed8' } }).jpeg().toBuffer();
   await expect.poll(() => app.evaluate(() => 1).catch(() => 0), { timeout: 15_000 }).toBe(1);

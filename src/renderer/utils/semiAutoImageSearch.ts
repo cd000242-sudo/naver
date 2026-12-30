@@ -26,6 +26,12 @@ const URL_CHECKBOX_ID = `${CHECKBOX_ID}-url`;
 const SEMI_AUTO_IMAGE_STORAGE_KEY = 'semiAutoCollectImagesOnGenerate';
 const LOG_PREFIX = '[SemiAutoImageCollect]';
 
+const writingMode = (): string => (document.getElementById('unified-content-mode') as HTMLInputElement | null)?.value || 'seo';
+
+/** A shop's own article keeps its own choice: a box ticked for other articles must not bring strangers' work photos into it. */
+const autoCollectStorageKey = (): string =>
+    writingMode() === 'business' ? `${SEMI_AUTO_IMAGE_STORAGE_KEY}Business` : SEMI_AUTO_IMAGE_STORAGE_KEY;
+
 // ─── 가드 함수 ─────────────────────────────────────────
 
 /**
@@ -86,10 +92,10 @@ export async function collectKeywordHomefeedPhotos(input: KeywordPhotoRequest, a
     hide: () => void;
 }): Promise<void> {
     const keyword = input.keyword.trim();
-    if (!input.analyzed || !keyword || input.contentMode !== 'homefeed') return;
+    if (!input.analyzed || !keyword || input.contentMode === 'affiliate') return;
     if ((window as any)._contentGenerationCancelled || (window as any).currentStructuredContent !== input.content) return;
-    const mode = document.getElementById('unified-content-mode') as HTMLInputElement | null;
-    if (mode?.value !== 'homefeed' || !shouldRunAutoImageSearch(input.suppressModal, true)) return;
+    // The box belongs to the mode on screen; a mode switched while writing says nothing about this article.
+    if (writingMode() !== input.contentMode || !shouldRunAutoImageSearch(input.suppressModal, true)) return;
     // A stale heading analysis can return without throwing after a paste or a new draft.
     const slots = new Set(Array.from(document.querySelectorAll<HTMLElement>('#prompts-container .prompt-item'),
         el => el.dataset.headingTitle?.trim()));
@@ -367,7 +373,8 @@ export async function runAutoImageSearch(
 
 /**
  * "글 생성 후 사진 자동 수집·배치" box in front of both generate buttons (keyword and, since 2026-12-27, address).
- * Hidden outside homefeed and in shopping connect mode; the choice is kept in localStorage.
+ * Hidden in shopping connect mode only. [2026-12-31] It had been tied to homefeed since 12/19 and so was missing on the
+ * mode the app starts with; the collector itself works for every kind of article. The choice is kept in localStorage.
  */
 export function injectAutoCollectCheckboxUI(): void {
     if (document.getElementById(CHECKBOX_ID)) return;
@@ -376,7 +383,8 @@ export function injectAutoCollectCheckboxUI(): void {
         { id: URL_CHECKBOX_ID, button: document.querySelector('#tab-content-url #generate-from-url-btn'), gap: '1rem 0' },
     ];
     if (!places[0].button) return;
-    const saved = localStorage.getItem(SEMI_AUTO_IMAGE_STORAGE_KEY) === 'true';
+    const readSaved = () => localStorage.getItem(autoCollectStorageKey()) === 'true';
+    const saved = readSaved();
     const containers = places.flatMap(({ id, button, gap }) => {
         if (!button || document.getElementById(id)) return [];
         const container = buildAutoCollectBox(id, saved, gap);
@@ -386,15 +394,16 @@ export function injectAutoCollectCheckboxUI(): void {
     const boxes = containers.map(container => container.querySelector('input') as HTMLInputElement);
     boxes.forEach(box => box.addEventListener('change', () => {
         boxes.forEach(other => { other.checked = box.checked; });
-        localStorage.setItem(SEMI_AUTO_IMAGE_STORAGE_KEY, String(box.checked));
+        localStorage.setItem(autoCollectStorageKey(), String(box.checked));
         console.log(`${LOG_PREFIX} 체크박스 변경: ${box.checked}`);
     }));
 
     // 쇼핑커넥트 모드에서는 숨김 (기존 수집 로직 존재)
     const updateVisibility = () => {
-        const mode = document.getElementById('unified-content-mode') as HTMLInputElement | null;
-        const shown = mode?.value === 'homefeed' && !isShoppingConnectModeActive();
+        const shown = !isShoppingConnectModeActive();
         containers.forEach(container => { container.style.display = shown ? 'flex' : 'none'; });
+        const checked = readSaved();
+        boxes.forEach(box => { box.checked = checked; });
     };
 
     updateVisibility();

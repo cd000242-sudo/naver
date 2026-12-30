@@ -11,6 +11,7 @@ vi.mock('../renderer/utils/shoppingConnectUtils.js', () => ({
 
 const getBox = () => document.querySelector<HTMLInputElement>('#semi-auto-collect-images-on-generate')!;
 const mode = () => document.querySelector<HTMLInputElement>('#unified-content-mode')!;
+const setMode = (name: string) => { mode().value = name; mode().dispatchEvent(new Event('change')); };
 const article = { selectedTitle: '우승 뒤 첫 인터뷰', headings: [{ title: '선수단의 반응' }] };
 const run = vi.fn(async () => 2);
 const log = vi.fn();
@@ -34,7 +35,7 @@ beforeEach(() => {
   injectAutoCollectCheckboxUI();
 });
 
-describe('홈판 키워드 사진 자동 배치', () => {
+describe('글 생성 뒤 사진 자동 배치', () => {
   it('필드 입력이 정규화해 교체한 원고를 즉시 고정하고 소제목 분석 후에도 같은 참조를 사용한다', async () => {
     const source = readFileSync('src/renderer/modules/contentGeneration.ts', 'utf8');
     const flow = source.slice(source.indexOf('export async function generateContentFromKeywords('));
@@ -57,17 +58,40 @@ describe('홈판 키워드 사진 자동 배치', () => {
     await start();
     expect(run).not.toHaveBeenCalled();
   });
-  it('선택을 기억하고 다른 모드에서는 감춘다', async () => {
+  // [owner 2026-12-31] The box had been tied to homefeed, so it was gone on the mode the app starts with (SEO).
+  it.each(['seo', 'homefeed', 'mate', 'custom', 'business'])('%s 모드에서도 칸이 보인다', name => {
+    setMode(name);
+    expect(getBox().parentElement?.style.display).toBe('flex');
+  });
+  it('선택을 기억하고 쇼핑 커넥트에서만 감춘다', async () => {
     getBox().click();
     getBox().parentElement!.remove();
     injectAutoCollectCheckboxUI();
     expect(getBox().checked).toBe(true);
-    mode().value = 'seo';
-    mode().dispatchEvent(new Event('change'));
+    setMode('affiliate');
     expect(getBox().parentElement?.style.display).toBe('none');
-    mode().value = 'homefeed';
-    mode().dispatchEvent(new Event('change'));
+    setMode('seo');
     expect(getBox().parentElement?.style.display).toBe('flex');
+    expect(getBox().checked).toBe(true);
+  });
+  it('업체 홍보는 따로 기억한다 — 다른 글에서 켜 두어도 남의 사진이 섞이지 않게 꺼진 채 시작한다', async () => {
+    getBox().click();
+    setMode('business');
+    expect(getBox().checked).toBe(false);
+    await start({ contentMode: 'business' });
+    expect(run).not.toHaveBeenCalled();
+    getBox().click();
+    await start({ contentMode: 'business' });
+    expect(run).toHaveBeenCalledOnce();
+    getBox().click();
+    setMode('homefeed');
+    expect(getBox().checked).toBe(true);
+  });
+  it.each(['seo', 'mate', 'custom'])('%s 글도 켜 두면 사진까지 이어서 채운다', async name => {
+    setMode(name);
+    getBox().click();
+    await start({ contentMode: name });
+    expect(run).toHaveBeenCalledOnce();
   });
   it('주소로 생성 버튼 앞에도 같은 칸이 있고 어느 쪽을 눌러도 둘이 같이 바뀐다', async () => {
     const urlBox = () => document.querySelector<HTMLInputElement>('#semi-auto-collect-images-on-generate-url')!;
@@ -80,8 +104,9 @@ describe('홈판 키워드 사진 자동 배치', () => {
     expect(run).toHaveBeenCalledOnce();
     getBox().click();
     expect(urlBox().checked).toBe(false);
-    mode().value = 'seo';
-    mode().dispatchEvent(new Event('change'));
+    setMode('seo');
+    expect(urlBox().parentElement?.style.display).toBe('flex');
+    setMode('affiliate');
     expect(urlBox().parentElement?.style.display).toBe('none');
   });
   it('주소로 만든 글도 완성된 원고를 고정해 같은 수집으로 넘긴다', () => {
@@ -108,8 +133,8 @@ describe('홈판 키워드 사진 자동 배치', () => {
     Object.assign(window, { currentStructuredContent: { ...article } });
     expect(guard()).toBe(false);
   });
-  it.each([{ suppressModal: true }, { contentMode: 'seo' }, { analyzed: false }, { keyword: '  ' }])(
-    '자동화, 타 모드, 분석 실패, 검색어 없음에서는 수집하지 않는다 %o', async extra => {
+  it.each([{ suppressModal: true }, { contentMode: 'affiliate' }, { analyzed: false }, { keyword: '  ' }])(
+    '자동화, 쇼핑 글, 분석 실패, 검색어 없음에서는 수집하지 않는다 %o', async extra => {
       getBox().click();
       await start(extra);
       expect(run).not.toHaveBeenCalled();
