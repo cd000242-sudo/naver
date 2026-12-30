@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T02:50:10.498Z",
+ "builtAt": "2026-12-30T03:00:16.536Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "조희대 탄핵심판",
    "sources": [
     "daum"
    ],
-   "articles90": 53,
-   "recent20": 8,
-   "press": 39,
-   "firstArticleAt": "2026-12-30T01:40:00.000Z",
+   "articles90": 48,
+   "recent20": 9,
+   "press": 38,
+   "firstArticleAt": "2026-12-30T01:44:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "조희대 측 “소추권 남용으로 각하”…민주 “진실 규명 방해 전략”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-30T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000372338?sid=102"
+     "title": "조희대 측 \"탄핵소추 주된 목적은 재판 불만…나머지는 잔가지\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-30T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000145340?sid=102"
     },
     {
-     "title": "\"확인 못 해줘\" 조희대 측 반복에‥훅 들어온 정계선 질문 [현장영상]",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-30T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545312?sid=102"
+     "title": "조희대 탄핵소추단인 김의겸이 한 말 \"저는 사실 그렇게까지는...\"",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-30T02:58:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1187657"
     },
     {
-     "title": "조희대 측 \"소추권 남용 주장 계속...자료확보 제한적\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-30T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453920?sid=102"
+     "title": "헌재 첫 심리 하루 만에...국회 소추단 김의겸 \"조희대 탄핵 인용, 그렇...",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-30T02:56:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197186"
     }
    ]
   },
   {
-   "keyword": "베스티 음원 무단 유통",
+   "keyword": "백현 엑소 계약 종료",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 35,
-   "recent20": 4,
-   "press": 33,
-   "firstArticleAt": "2026-12-30T01:21:00.000Z",
+   "articles90": 29,
+   "recent20": 3,
+   "press": 27,
+   "firstArticleAt": "2026-12-30T01:34:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "첸·백현·시우민, 결국 팀 떠난다...SM \"더 이상 엑소 멤버 아냐\"",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-30T02:58:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62761"
+    },
+    {
+     "title": "첸백시, 2027년 1월 엑소 탈퇴…팀은 6인 체제 재편",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-30T02:56:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252568"
+    },
+    {
+     "title": "이름도 못 쓴다…SM, 첸백시와 결별 공식화 \"내년 1월 8일부터 엑소 멤버...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-30T02:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000502909"
+    }
+   ]
+  },
+  {
+   "keyword": "베스티 해외 음원 유통 대응",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 2,
+   "press": 27,
+   "firstArticleAt": "2026-12-30T01:33:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -75,34 +107,34 @@
    ]
   },
   {
-   "keyword": "백현 엑소 계약 종료",
+   "keyword": "홈플러스 김병주 불기소",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 34,
+   "articles90": 27,
    "recent20": 2,
-   "press": 31,
-   "firstArticleAt": "2026-12-30T01:21:00.000Z",
-   "exclusive": true,
+   "press": 18,
+   "firstArticleAt": "2026-12-30T01:34:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "SM \"첸백시, 내년 1월7일 계약 종료…엑소 '6인 완전체'로 재편\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T02:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014414625"
+     "title": "\"왜 김병주만 책임 벗어나나\"…홈플러스 피해자들, 불기소 처분에 항고",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-30T02:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000145342?sid=102"
     },
     {
-     "title": "\"첸백시 사용불가\" 첸·백현·시우민, SM과 결국 '남남'…엑소와도 결별...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-30T02:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000645941"
+     "title": "홈플러스 피해자들, MBK 김병주 불기소에 항고",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-30T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453924?sid=102"
     },
     {
-     "title": "\"더 이상 엑소 멤버 아냐\"… 첸백시, 결국 SM과 완전 이별한다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-30T02:30:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187622"
+     "title": "홈플러스 피해자들, 김병주 MBK 회장 불기소에 항고…\"수용 불가\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-30T02:40:00.000Z",
+     "link": "https://www.ajunews.com/view/20261230111515654"
     }
    ]
   },
@@ -111,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
+   "articles90": 18,
    "recent20": 2,
-   "press": 23,
-   "firstArticleAt": "2026-12-30T01:21:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-30T01:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,108 +171,12 @@
    ]
   },
   {
-   "keyword": "홈플러스 김병주 불기소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-30T01:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "홈플러스 피해자들, MBK 김병주 불기소에 항고",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-30T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453924?sid=102"
-    },
-    {
-     "title": "홈플러스 피해자들, 김병주 MBK 회장 불기소에 항고…\"수용 불가\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-30T02:40:00.000Z",
-     "link": "https://www.ajunews.com/view/20261230111515654"
-    },
-    {
-     "title": "[속보] 홈플러스 전단채 피해자들, 김병주 MBK 회장 불기소 처분에 항고",
-     "press": "kado.net",
-     "publishedAt": "2026-12-30T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219828?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 공천 가점 발언",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 21,
-   "recent20": 8,
-   "press": 18,
-   "firstArticleAt": "2026-12-30T01:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "점입가경 민주당 내홍…상벌 꺼내든 김민석, 커지는 반발 목소리",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372378?sid=100"
-    },
-    {
-     "title": "국민의힘, 김민석 ‘탄핵 가점’에 “헌정 파괴를 공천 장사로 전락시켜...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-30T02:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322878?sid=100"
-    },
-    {
-     "title": "김동아, ‘曺탄핵 공천 가점’ 논란에 “어려운 일 맡은 의원들 격려 차...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-30T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743376?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이란",
-   "sources": [
-    "google"
-   ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-30T01:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"트럼프, 이스라엘서 '쿠바에 이란드론' 첩보받아\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-30T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941130?sid=104"
-    },
-    {
-     "title": "이란 “청해부대 작전구역 확대, 국제법 위반” 한국 정부에 경고",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-30T02:38:00.000Z",
-     "link": "https://vop.co.kr/A00001698403.html"
-    },
-    {
-     "title": "이란 혁명수비대 '호르무즈서 유조선 3척 기뢰 폭발'…UKMTO도 피격 보고",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-30T02:32:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890956"
-    }
-   ]
-  },
-  {
    "keyword": "중환자실 적정성 평가",
    "sources": [
     "signal.bz"
    ],
    "articles90": 14,
-   "recent20": 1,
+   "recent20": 0,
    "press": 14,
    "firstArticleAt": "2026-12-30T01:52:00.000Z",
    "exclusive": false,
@@ -271,13 +207,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 12,
+   "articles90": 22,
+   "recent20": 1,
+   "press": 13,
    "firstArticleAt": "2026-12-30T01:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토] 대학생들과 인사하는 장동혁 대표",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-30T02:54:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461945"
+    },
     {
      "title": "국힘 \"대학생 목소리에서 법치 회복 길 찾겠다\" … 시국선언 대학생들과...",
      "press": "newdaily.co.kr",
@@ -289,12 +231,38 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-30T02:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000566503?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "루비오 카스트로 통화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-30T01:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "루비오 \"왜 쿠바만 국민이 지도자 못 뽑나\"…공습 목표는 '민주주의'",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-30T02:56:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908588"
     },
     {
-     "title": "시국선언 대학생들과 좌담회 갖는 장동혁 대표",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527584?sid=100"
+     "title": "‘미국, 쿠바와 여전히 합의 원해’…루비오, 카스트로 손자와 통화",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-30T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002839183?sid=104"
+    },
+    {
+     "title": "[美 쿠바 공습]루비오, 카스트로 손자와 접촉…정권 교체 협상 모색",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-30T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014414667?sid=104"
     }
    ]
   },
@@ -304,13 +272,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-30T01:27:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-30T01:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한성숙 총리 \"세종 이전 직원에 분양주택 6만 2000호 공급\"",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-30T02:50:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899743"
+    },
     {
      "title": "\"이 동네엔 언제 집 지어지나\"… 한 총리, 한눈에 보는 주택공급 상황판...",
      "press": "hankookilbo.com",
@@ -322,83 +296,13 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-30T02:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009372264?sid=100"
-    },
-    {
-     "title": "韓총리, 매매 하향 안정에도 전월세 불안 경계…내년 주택공급 속도전 ...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-30T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003067001?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "경유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-30T01:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "1월부터 전주 ↔ 서울 시외버스 국민연금공단 경유",
-     "press": "jmbc.co.kr",
-     "publishedAt": "2026-12-30T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/659/0000050004?sid=102"
-    },
-    {
-     "title": "작년 자동차검사 5대 중 1대 '부적합'…화물·경유차 비율 높아",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-30T02:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000566481?sid=103"
-    },
-    {
-     "title": "트랙터용 면세 경유 1000ℓ 사면 최대 17만6200원 지원",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-30T02:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666647"
-    }
-   ]
-  },
-  {
-   "keyword": "루비오 카스트로 통화",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-30T01:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "루비오, 쿠바 공습 직후 '숨은 실세' 카스트로 손자와 비밀통화...\"협상...",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-30T02:18:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197176"
-    },
-    {
-     "title": "\"루비오, 쿠바공습 직후 카스트로 손자와 통화…협상 압박\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-30T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626530?sid=104"
-    },
-    {
-     "title": "쿠바 공습 직후 카스트로 손자에 전화한 루비오…“협상 불응하면 다시...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-30T02:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576157?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 595,
+  "flagged": 596,
   "matched": 248,
   "avgLeadMin": 306,
   "recent": [
