@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T06:21:44.744Z",
+ "builtAt": "2026-12-30T06:31:48.254Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 20,
  "candidates": [
   {
+   "keyword": "이정현 검찰총장 후보 지명",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 83,
+   "recent20": 40,
+   "press": 70,
+   "firstArticleAt": "2026-12-30T06:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, 검찰총장 후보에 이정현 지명…대표적 '공안통' [현장영상]",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-30T06:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984846?sid=102"
+    },
+    {
+     "title": "李 정부 첫 검찰총장 후보에 이정현…초대 공소청 수장 '낙점'",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-30T06:30:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174873"
+    },
+    {
+     "title": "李대통령, 첫 검찰총장에 이정현 지명⋯“공소청 정착 적임자”(종합)",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-30T06:30:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2667004"
+    }
+   ]
+  },
+  {
    "keyword": "이수정 교수 해임",
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 7,
-   "press": 20,
-   "firstArticleAt": "2026-12-30T04:53:00.000Z",
+   "articles90": 20,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-30T05:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘이재명 아들 군면제’ 허위글 올린 이수정 경기대 교수 해임",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-30T06:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322990?sid=102"
+    },
+    {
+     "title": "이재명 아들 병역 허위 글 올린 이수정…경기대 교수직 해임",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-30T06:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862682?sid=102"
+    },
     {
      "title": "경기대, ‘이재명 두 아들 군 면제’ 허위 글 이수정 교수 해임…이 교...",
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-30T06:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003713554?sid=102"
-    },
-    {
-     "title": "‘李 아들 군 면제’ 가짜뉴스 게시 이수정 교수 경기대서 해임",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-30T06:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743501?sid=102"
-    },
-    {
-     "title": "이수정 해임 통보… 경기대 '품위 손상' 사유로 31일 자 처분",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-30T06:12:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089227"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-30T04:52:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-30T05:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,14 +107,79 @@
    ]
   },
   {
+   "keyword": "전주 얼굴 없는 천사 27년째 기부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-30T05:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "27년째 이어진 '얼굴 없는 천사'의 기부 전화... 직원들은 곧바로 정체 ...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-30T06:24:00.000Z",
+     "link": "https://www.insight.co.kr/news/588019"
+    },
+    {
+     "title": "올해도 찾아온 '전주 얼굴 없는 천사'…27년째 끊임 없는 나눔",
+     "press": "jeollailbo.com",
+     "publishedAt": "2026-12-30T06:00:00.000Z",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=821317"
+    },
+    {
+     "title": "전주 노송동 '얼굴 없는 천사' 올해도 왔다",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-30T05:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001169713?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "과징금",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-30T05:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[GC녹십자, 백신 명가의 책임下] 잇단 과징금·자진회수…흔들리는 내부...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-30T06:30:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574311"
+    },
+    {
+     "title": "화장품 할인율 부풀린 업체 6곳, 과징금 15억 8천만 원",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-30T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545361?sid=101"
+    },
+    {
+     "title": "'할인율 뻥튀기' 달바글로벌·엘오케이 등 화장품 6개사, 과징금 16억원...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-30T06:20:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=208235"
+    }
+   ]
+  },
+  {
    "keyword": "노란우산 개인정보 추가 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-30T04:54:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-30T05:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,79 +204,14 @@
    ]
   },
   {
-   "keyword": "전주 얼굴 없는 천사 기부",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-30T05:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전주 ‘얼굴 없는 천사’ 올해도 찾아와…27년간 12억 원 넘게 기부",
-     "press": "news.mtn.co.kr",
-     "publishedAt": "2026-12-30T06:16:00.000Z",
-     "link": "https://news.mtn.co.kr/article/2026123014263926449"
-    },
-    {
-     "title": "올해도 찾아온 '전주 얼굴 없는 천사'…27년째 끊임 없는 나눔",
-     "press": "jeollailbo.com",
-     "publishedAt": "2026-12-30T06:00:00.000Z",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=821317"
-    },
-    {
-     "title": "전주 노송동 '얼굴 없는 천사' 올해도 왔다",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-30T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169713?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "과징금",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-30T04:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'할인율 뻥튀기' 달바글로벌·엘오케이 등 화장품 6개사, 과징금 16억원...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-30T06:20:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=208235"
-    },
-    {
-     "title": "화장품 할인율 부풀린 '달바' 등 6개사에 과징금 16억원",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-30T06:14:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83535"
-    },
-    {
-     "title": "'할인율 뻥튀기' 달바·닥터지 등 6개사, 15.8억 과징금 제재",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-30T05:56:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733851"
-    }
-   ]
-  },
-  {
    "keyword": "하츠웨이브 하기와 사생활 무관",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 12,
    "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-30T04:55:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-30T05:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -210,12 +242,18 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 4,
+   "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-12-30T04:58:00.000Z",
+   "firstArticleAt": "2026-12-30T05:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "성심당 직원 손가락 절단 사고에... 민주노총 \"특별노동감독 촉구\"",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-30T06:26:00.000Z",
+     "link": "https://www.insight.co.kr/news/588030"
+    },
     {
      "title": "‘웬일?’ 교황도 칭찬한 ‘착한 빵집’ 성심당에 닥친 비극…손가락 절...",
      "press": "munhwa.com",
@@ -227,12 +265,38 @@
      "press": "ppss.kr",
      "publishedAt": "2026-12-30T06:15:00.000Z",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=329304"
+    }
+   ]
+  },
+  {
+   "keyword": "공형진 법인, 건보료 체납 후 폐업 예정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-30T05:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공형진 법인, 건보료 18개월 체납 \"분할 납부 후 폐업\"",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-30T06:28:00.000Z",
+     "link": "http://www.joynews24.com/view/9993632"
     },
     {
-     "title": "안전협약 넉 달 만에 손가락 절단 사고…성심당 안전관리 도마 위",
-     "press": "cctoday.co.kr",
-     "publishedAt": "2026-12-30T06:08:00.000Z",
-     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2243067"
+     "title": "공형진 측, 법인 건보료 '1015만원 체납' 인정 \"완납 후 폐업 절차 진행...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-30T06:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000645969"
+    },
+    {
+     "title": "공형진, 건보료 1015만원 체납 “분할 납부 중”",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-30T05:58:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612300195"
     }
    ]
   },
@@ -242,10 +306,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 8,
-   "press": 7,
-   "firstArticleAt": "2026-12-30T04:56:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-30T05:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -262,74 +326,42 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3461980"
     },
     {
-     "title": "[포토] 한국은행 노조, 지방 이전 반대",
+     "title": "[포토] 한국은행 이전 반대 목소리 높이는 노조",
      "press": "newscj.com",
      "publishedAt": "2026-12-30T06:08:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461985"
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461978"
     }
    ]
   },
   {
-   "keyword": "공형진 법인, 건보료 체납 후 폐업 예정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-30T05:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공형진 측, 법인 건보료 '1015만원 체납' 인정 \"완납 후 폐업 절차 진행...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-30T06:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000645969"
-    },
-    {
-     "title": "공형진, 건보료 1015만원 체납 “분할 납부 중”",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-30T05:58:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612300195"
-    },
-    {
-     "title": "공형진 법인, 건보료 1015만원 체납…“분할 납부 후 폐업 예정”",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-30T05:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003549002"
-    }
-   ]
-  },
-  {
-   "keyword": "김설현",
+   "keyword": "2026 mbc 방송연예대상",
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 6,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-30T05:00:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-30T05:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김설현·신현빈·강유석, ‘디 어워즈 2027’ 시상자 합류..1월 16일 개최",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-30T06:06:00.000Z",
-     "link": "http://www.breaknews.com/1265487"
+     "title": "전현무·기안84·김연경까지…5년간 MBC 대상 받은 ‘개그맨’은 유재석...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-30T06:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001290953"
     },
     {
-     "title": "‘디 어워즈 2027’, 2차 시상자 공개…김설현·신현빈 등 12명 합류",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-30T05:24:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666938"
+     "title": "허경환, 결혼·2세·최우수상…2026년 전성기 제대로 맞았다 [이슈&톡]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-30T05:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058317"
     },
     {
-     "title": "[★말말말] 드라마 밖에서도 빛났다 송혜교·김설현의 패션 센스",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-30T05:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/427/0000045024"
+     "title": "A2O LITE, 데뷔 2개월 만에 방송연예대상 접수",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-30T05:56:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612300174"
     }
    ]
   },
@@ -340,7 +372,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-30T05:34:00.000Z",
    "exclusive": false,
@@ -365,11 +397,43 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005862661?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "김설현",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-30T05:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김설현·신현빈·강유석, ‘디 어워즈 2027’ 시상자 합류..1월 16일 개최",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-30T06:06:00.000Z",
+     "link": "http://www.breaknews.com/1265487"
+    },
+    {
+     "title": "‘디 어워즈 2027’, 2차 시상자 공개…김설현·신현빈 등 12명 합류",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-30T05:24:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666938"
+    },
+    {
+     "title": "[★말말말] 드라마 밖에서도 빛났다 송혜교·김설현의 패션 센스",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-30T05:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/427/0000045024"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 660,
+  "flagged": 663,
   "matched": 281,
   "avgLeadMin": 272,
   "recent": [
