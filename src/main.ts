@@ -10481,7 +10481,7 @@ app.whenReady().then(async () => {
                     sanitizedScheduledStructuredContent?.[CONTENT_QUALITY_V3_REQUIRED_FIELD],
                   [CONTENT_QUALITY_V3_PUBLISH_HANDOFF_FIELD]:
                     sanitizedScheduledStructuredContent?.[CONTENT_QUALITY_V3_PUBLISH_HANDOFF_FIELD],
-                  businessInfo: postData.businessInfo,
+                  businessInfo: postData.businessInfo ?? post.businessInfo,
                   contentPolicyContext: postData.contentPolicyContext
                     || postData.structuredContent?.contentPolicyContext,
                   _contentPolicyManualReviewApproved:

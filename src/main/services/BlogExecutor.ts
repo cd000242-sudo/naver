@@ -683,6 +683,8 @@ export async function executePublishing(
             thumbnailPath: payload.thumbnailPath,
             affiliateLink: payload.affiliateLink,
             contentMode: payload.contentMode,
+            // [2026-12-30] This list dropped the shop form, so no article ever got its contact card.
+            businessInfo: payload.businessInfo,
             toneStyle: payload.toneStyle,
             blogId: payload.blogId,
             categoryId: payload.categoryId,

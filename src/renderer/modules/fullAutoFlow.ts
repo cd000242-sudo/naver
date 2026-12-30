@@ -4022,7 +4022,8 @@ async function executeBlogPublishing(structuredContent, generatedImages, formDat
         contentMode: formData.contentMode || 'seo',
         affiliateLink: formData.affiliateLink,
         // [2026-06-12] 업체홍보 문의 표 이미지용 — 발행 단계에 연락 채널 전달
-        businessInfo: formData.contentMode === 'business' ? (window._businessInfo || undefined) : undefined,
+        // [2026-12-30] An article from photos of the shop's own work or flyer ends with the same card.
+        businessInfo: isBusinessPost ? (window._businessInfo || undefined) : undefined,
         contentPolicyContext,
         ctaType: formData.ctaType,
         previousPostCandidate: formData.previousPostCandidate,

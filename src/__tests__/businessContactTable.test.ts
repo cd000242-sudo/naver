@@ -1,34 +1,128 @@
-import { describe, expect, it } from 'vitest';
-import fs from 'fs';
-import path from 'path';
+import fs from 'node:fs';
+import path from 'node:path';
+import { describe, expect, it, vi } from 'vitest';
+import { insertBusinessCard } from '../automation/businessCardTail';
+import { resolveNaverRunOptions } from '../automation/runOptionsPolicy';
+import { businessCardHtml, businessCardOf, phoneWithDashes } from '../image/businessCard';
+import { snapshotScheduledPublication } from '../main/services/previousPostBoundary';
 
 /**
- * 업체홍보 문의 안내 표 이미지 계약 (2026-06-12 사용자 요청):
- * 연락 채널을 표 이미지로 깔끔하게 정리해 글 하단에 자동 삽입 — 문의 전환 유도.
+ * [2026-06-12 → 2026-12-30] The shop's contact table at the end of its article, drawn like a business card.
+ * The first version of this file only looked for words in the sources and stayed green while two hand-over steps dropped the shop form,
+ * so no published article ever had the table.
  */
-const read = (...seg: string[]): string => fs.readFileSync(path.join(process.cwd(), ...seg), 'utf-8');
+const SHOP = {
+  name: '한결타일', phone: '01012345678', kakao: 'hankyeol_tile', address: '부산 해운대구 좌동순환로 123', hours: '08:00 ~ 20:00',
+  region: '부산, 울산', serviceArea: 'regional', industry: '타일 시공', researchUrl: 'https://www.hankyeoltile.co.kr/',
+};
+const read = (...parts: string[]): string => fs.readFileSync(path.join(process.cwd(), 'src', ...parts), 'utf8').replace(/\r\n/g, '\n');
 
-describe('업체홍보 문의 안내 표 (2026-06-12)', () => {
-  it('tableImageGenerator가 문의 표 생성기를 내보낸다', () => {
-    const src = read('src', 'image', 'tableImageGenerator.ts');
-    expect(src).toContain('export async function generateContactTableImage');
-    expect(src).toContain('문의 안내');
+describe('the card', () => {
+  it('shows what the owner typed, the phone number first and largest', () => {
+    const card = businessCardOf(SHOP)!;
+    expect(card.name).toBe('한결타일');
+    expect(card.line).toBe('타일 시공 · 부산, 울산');
+    expect(card.rows.map(({ label, value }) => `${label} ${value}`)).toEqual([
+      '전화 010-1234-5678', '카카오톡 hankyeol_tile', '운영시간 08:00 ~ 20:00', '주소 부산 해운대구 좌동순환로 123', '홈페이지 hankyeoltile.co.kr',
+    ]);
+    expect(card.rows.filter((row) => row.main).map((row) => row.label)).toEqual(['전화']);
   });
 
-  it('editorHelpers가 business 모드 마지막 섹션에서 문의 표를 삽입한다', () => {
-    const src = read('src', 'automation', 'editorHelpers.ts');
-    expect(src).toContain('isBusinessPromoMode');
-    expect(src).toContain('generateContactTableImage');
-    expect(src).toContain('문의 표 생성 실패(발행 계속)');
+  it('leaves out every empty field and never fills one in', () => {
+    const card = businessCardOf({ name: '새봄누수', phone: '051-000-1234', address: ' ', hours: undefined, serviceArea: 'nationwide', region: '서울' })!;
+    expect(card.rows).toHaveLength(1);
+    expect(card.line).toBe('');
   });
 
-  it('fullAutoFlow가 business 모드에서 businessInfo를 발행 옵션에 전달한다', () => {
-    const src = read('src', 'renderer', 'modules', 'fullAutoFlow.ts');
-    expect(src).toMatch(/businessInfo: formData\.contentMode === 'business'/);
+  it('is not made without a way to reach the shop', () => {
+    for (const info of [undefined, null, 'x', {}, { name: '한결타일', address: '부산' }]) expect(businessCardOf(info)).toBeNull();
   });
 
-  it('자동화 옵션 인터페이스에 businessInfo 필드가 있다', () => {
-    const src = read('src', 'naverBlogAutomation.ts');
-    expect((src.match(/businessInfo\?: Record<string, any>/g) || []).length).toBeGreaterThanOrEqual(2);
+  it('puts KakaoTalk in large letters only when there is no phone and it fits on one line', () => {
+    const mainOf = (info: object): string[] => businessCardOf(info)!.rows.filter((row) => row.main).map((row) => row.label);
+    expect(mainOf({ name: 'A', kakao: 'shop_id' })).toEqual(['카카오톡']);
+    expect(mainOf({ name: 'A', kakao: 'https://open.kakao.com/o/sAbCdEfG' })).toEqual([]);
+    expect(businessCardOf({ name: 'A', kakao: 'https://open.kakao.com/o/sAbCdEfG' })!.rows[0].value).toBe('open.kakao.com/o/sAbCdEfG');
+  });
+
+  it.each([
+    ['01012345678', '010-1234-5678'], ['0212345678', '02-1234-5678'], ['021234567', '02-123-4567'], ['0510001234', '051-000-1234'],
+    ['15881234', '1588-1234'], ['050712345678', '0507-1234-5678'], ['010 1234 5678', '010 1234 5678'], ['12345', '12345'],
+  ])('writes the phone number %s as %s', (typed, shown) => expect(phoneWithDashes(typed)).toBe(shown));
+
+  it('keeps the colour of a shop from article to article', () => {
+    expect(businessCardOf(SHOP)!.color).toBe(businessCardOf({ ...SHOP, phone: '0510001234' })!.color);
+  });
+
+  it('is a table and does not let typed text become markup', () => {
+    const html = businessCardHtml(businessCardOf({ name: '<b>타일</b>', phone: '01012345678', address: '"3층" & 옥상' })!);
+    expect(html).toContain('<table>');
+    expect(html).toContain('&lt;b&gt;타일&lt;/b&gt;');
+    expect(html).toContain('&quot;3층&quot; &amp; 옥상');
+    expect(html).not.toContain('<b>');
+    expect(html).not.toContain('SPECIFICATION');
+  });
+});
+
+describe('putting it in', () => {
+  function editor() {
+    const steps: string[] = [];
+    return {
+      steps,
+      self: { log: (line: string) => { steps.push(line); }, delay: async () => undefined, insertBase64ImageAtCursor: vi.fn(async (file: string) => { steps.push(`그림 ${file}`); }) },
+      page: { keyboard: { press: vi.fn(async () => undefined) } },
+    };
+  }
+
+  it('draws the card and puts it at the cursor', async () => {
+    const { self, page } = editor();
+    const draw = vi.fn(async () => 'card.png');
+    expect(await insertBusinessCard(self, page, { businessInfo: SHOP }, {}, draw)).toBe(true);
+    expect(draw).toHaveBeenCalledWith(expect.objectContaining({ name: '한결타일' }));
+    expect(self.insertBase64ImageAtCursor).toHaveBeenCalledWith('card.png');
+  });
+
+  it('touches no other article and no strict text-only one', async () => {
+    const { self, page } = editor();
+    const draw = vi.fn(async () => 'card.png');
+    expect(await insertBusinessCard(self, page, {}, {}, draw)).toBe(false);
+    expect(await insertBusinessCard(self, page, { businessInfo: SHOP }, { _contentQualityV3Required: true }, draw)).toBe(false);
+    expect(await insertBusinessCard(self, page, { businessInfo: { name: '이름만' } }, {}, draw)).toBe(false);
+    expect(draw).not.toHaveBeenCalled();
+    expect(page.keyboard.press).not.toHaveBeenCalled();
+  });
+
+  it('never stops the article when the card cannot be drawn', async () => {
+    const { self, page, steps } = editor();
+    expect(await insertBusinessCard(self, page, { businessInfo: SHOP }, {}, async () => { throw new Error('브라우저 없음'); })).toBe(false);
+    expect(steps.join('\n')).toContain('발행은 계속');
+    expect(page.keyboard.press).not.toHaveBeenCalled();
+  });
+
+  it('stands under the closing words, before links and hashtags', () => {
+    const source = read('automation', 'editorHelpers.ts');
+    const at = source.indexOf('await insertBusinessCard(');
+    expect(at).toBeGreaterThan(source.indexOf("kind: 'conclusion'"));
+    expect(at).toBeLessThan(source.indexOf('const tailPlan = planEditorTail('));
+  });
+});
+
+describe('the shop form on its way to the editor', () => {
+  it('survives the last option step', () => {
+    const resolved = resolveNaverRunOptions({
+      runOptions: { title: '제목', content: '본문입니다.', contentMode: 'business', businessInfo: SHOP } as never, defaults: {}, log: vi.fn(),
+    });
+    expect(resolved.businessInfo).toEqual(SHOP);
+  });
+
+  it('is kept with a post that waits in the app for its time', () => {
+    expect(snapshotScheduledPublication({ blogId: 'a', businessInfo: SHOP }).businessInfo).toEqual(SHOP);
+    expect(snapshotScheduledPublication({ blogId: 'a' })).toEqual({ blogId: 'a' });
+    expect(read('main.ts')).toContain('businessInfo: postData.businessInfo ?? post.businessInfo');
+  });
+
+  it('is handed over by the screens that publish (the steps after them: businessCardHandoff1230.test.ts)', () => {
+    expect(read('renderer', 'modules', 'fullAutoFlow.ts')).toContain('businessInfo: isBusinessPost ? (window._businessInfo || undefined) : undefined,');
+    expect(read('renderer', 'modules', 'multiAccountManager.ts')).toMatch(/businessInfo: queueItem\.contentMode === 'business' \? \(queueItem\.businessInfo/);
   });
 });

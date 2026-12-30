@@ -213,6 +213,7 @@ export function resolveNaverRunOptions(input: ResolveNaverRunOptionsInput): Reco
     affiliateLink: runOptions.affiliateLink?.trim(),
     useAffiliateVideo: runOptions.useAffiliateVideo ?? false,
     contentMode: runOptions.contentMode,
+    businessInfo: runOptions.businessInfo,
     useAiImage: runOptions.useAiImage,
     createProductThumbnail:
       runOptions.createProductThumbnail ||

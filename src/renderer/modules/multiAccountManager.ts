@@ -4149,6 +4149,8 @@ async function initMultiAccountPublishModal() {
                         // [2026-11-25] Same OR this item's image generation uses (thumbnailTextInclude above).
                         includeThumbnailText: queueItem.includeThumbnailText === true || itemPipelineCfg.image.thumbnailTextInclude === true,
                         contentMode: queueItem.contentMode,
+                        // [2026-12-30] The contact card at the end of a shop's article.
+                        businessInfo: queueItem.contentMode === 'business' ? (queueItem.businessInfo || queueItem?.formData?.businessInfo) : undefined,
                         affiliateLink: queueItem.affiliateLink,
                         videoOption: queueItem.videoOption,
                         // [NAVER FULL AUTO] Text-only / "이미지 없음" is forwarded, so main never generates a full

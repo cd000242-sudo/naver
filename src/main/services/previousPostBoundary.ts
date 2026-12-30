@@ -17,6 +17,8 @@ export interface ScheduledPublicationSnapshot {
   previousPostCandidate?: PreviousPostCandidate;
   previousPostSelection?: 'auto' | 'manual';
   previousPostRequestedUrl?: string;
+  /** The shop form as it was when the article was queued: its contact card stands at the end. */
+  businessInfo?: Record<string, unknown>;
 }
 
 /** Only runtime-confirmed category identity can become published history. */
@@ -40,7 +42,7 @@ export function snapshotScheduledPublication(input: ScheduledPublicationSnapshot
   const keys: Array<keyof ScheduledPublicationSnapshot> = [
     'blogId', 'categoryId', 'categoryName', 'ctaType', 'ctaUrl', 'ctaLink', 'ctaText', 'ctas',
     'ctaPosition', 'skipCta', 'previousPostUrl', 'previousPostTitle', 'previousPostCandidate',
-    'previousPostSelection', 'previousPostRequestedUrl',
+    'previousPostSelection', 'previousPostRequestedUrl', 'businessInfo',
   ];
   return Object.fromEntries(keys.filter(key => input[key] !== undefined).map(key => [key,
     Array.isArray(input[key]) ? input[key].map((value: any) => ({ ...value }))
