@@ -4,20 +4,24 @@
  * One person keeps one way of ending a sentence: in 208 ranked homefeed posts the main ending covers 84 lines in 100, in ours 64. The
  * instruction itself had asked for the mixture, so "~거든요" stood in 21 of our 24 articles against one ranked post in five, and blind
  * judges tied articles on eight subjects to one hand by that word alone. The limits below are what nine ranked posts in ten stay under.
+ *
+ * 2026-12-30: measured again on 960 ranked posts, sentence by sentence. "84 in 100" was the whole "~요" family; inside it people move
+ * between 어요, 죠, 는데요 and 더라고요. The limits of those follow the new count and grow with the article (they are per 30 lines).
  */
 const TAIL = String.raw`[\s.!?~…ㅋㅎㅠㅜㄷ;,^]*$`;
 
-interface Habit { readonly name: string; readonly pattern: RegExp; readonly kept: number; readonly advice: string }
+interface Habit { readonly name: string; readonly pattern: RegExp; readonly kept: number; readonly advice: string; /** The limit is for 30 lines and grows with a longer article. */ readonly grows?: true }
 
 const SPEAK_PLAIN = '나머지는 이 글에서 제일 많이 쓴 말끝으로 바꾼다. 줄의 뜻은 그대로 둔다(말맛)';
 const HABITS: readonly Habit[] = [
-  { name: '"~거든요"', pattern: /거든요/u, kept: 1, advice: SPEAK_PLAIN },
-  { name: '"~고요"로 끊은 줄', pattern: new RegExp(`[가-힣]고요${TAIL}`, 'u'), kept: 3, advice: SPEAK_PLAIN },
+  { name: '"~거든요"', pattern: /거든요/u, kept: 2, advice: SPEAK_PLAIN, grows: true },
+  { name: '"~고요"로 끊은 줄', pattern: new RegExp(`(?<!더라)(?<=[가-힣])고요${TAIL}`, 'u'), kept: 3, advice: SPEAK_PLAIN, grows: true },
+  { name: '"~잖아요"', pattern: new RegExp(`잖아요${TAIL}`, 'u'), kept: 3, advice: SPEAK_PLAIN, grows: true },
   { name: '"~거예요"', pattern: new RegExp(`거예요${TAIL}`, 'u'), kept: 1, advice: SPEAK_PLAIN },
-  { name: '"~는데요"로 끊은 줄', pattern: new RegExp(`데요${TAIL}`, 'u'), kept: 4, advice: SPEAK_PLAIN },
-  { name: '"~네요"', pattern: new RegExp(`네요${TAIL}`, 'u'), kept: 4, advice: SPEAK_PLAIN },
-  { name: '"~죠"', pattern: new RegExp(`죠${TAIL}`, 'u'), kept: 5, advice: SPEAK_PLAIN },
-  { name: '"~더라고요"', pattern: new RegExp(`더라[고구]요${TAIL}`, 'u'), kept: 3, advice: SPEAK_PLAIN },
+  { name: '"~는데요"로 끊은 줄', pattern: new RegExp(`데요${TAIL}`, 'u'), kept: 5, advice: SPEAK_PLAIN, grows: true },
+  { name: '"~네요"', pattern: new RegExp(`네요${TAIL}`, 'u'), kept: 4, advice: SPEAK_PLAIN, grows: true },
+  { name: '"~죠"', pattern: new RegExp(`죠${TAIL}`, 'u'), kept: 6, advice: SPEAK_PLAIN, grows: true },
+  { name: '"~더라고요"', pattern: new RegExp(`더라[고구]요${TAIL}`, 'u'), kept: 5, advice: SPEAK_PLAIN, grows: true },
   { name: '"그런데", "근데"로 뒤집는 줄', pattern: /^(?:그런데|근데)(?=[\s,])/u, kept: 4, advice: '나머지는 그 말만 떼고 그냥 이어 말한다(말맛)' },
   // Allowing an open question made "I am not sure" the new closing line: five times in the first two articles (2026-12-26).
   { name: '"잘 모르겠다"', pattern: /모르겠(?:습니다|어요|네요|다|음|고|는데)/u, kept: 1, advice: '나머지는 그 말을 빼고 앞줄에서 그냥 다음 이야기로 간다(말맛)' },
@@ -32,6 +36,7 @@ const HABITS: readonly Habit[] = [
 ];
 const DATE = /\d+월\s*\d+일/gu;
 const DATES_KEPT = 4;
+const LIMIT_LINES = 30;
 const LINES_SHOWN = 7;
 
 const spoken = (line: string): string => line.replace(/["“][^"”]*["”]/gu, '');
@@ -46,7 +51,8 @@ const relayRuns = (lines: readonly string[]): string[] => lines.filter((line, i)
 /** Hints for the desk; empty when the article stays inside what people do. Words inside quotation marks are somebody else's and never count. */
 export function findHabitHints(article: string): string[] {
   const lines = String(article || '').split('\n').map((line) => line.trim()).filter((line) => line && !/^[#|]/u.test(line));
-  const habits = HABITS.flatMap(({ name, pattern, kept, advice }) => {
+  const habits = HABITS.flatMap(({ name, pattern, kept: base, advice, grows }) => {
+    const kept = grows ? Math.max(base, Math.round((base * lines.length) / LIMIT_LINES)) : base;
     const hits = lines.filter((line) => pattern.test(spoken(line)));
     return hits.length > kept ? [`${name}: ${hits.length}번 나온다. ${kept === 1 ? '하나만' : `${kept}번까지만`} 두고 ${advice}: ${shown(hits)}`] : [];
   });

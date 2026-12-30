@@ -14,7 +14,7 @@ import { normalizeInferAndWritePayload } from '../imageNarrative/inferAndWriteIn
 import { SENTENCE_ENDING_SEPARATOR, initSentenceEndingControl, sentenceEndingSelectId, splitToneAndEnding, toneAndEndingLabel } from '../renderer/modules/sentenceEndingControl';
 
 const MODES = ['homefeed', 'affiliate', 'seo', 'mate', 'business', 'custom'] as const;
-const ENDINGS: readonly SentenceEnding[] = ['haeyo', 'hamnida', 'da'];
+const ENDINGS: readonly SentenceEnding[] = ['mix', 'haeyo', 'hamnida', 'da'];
 const tailLine = (prompt: string): string => prompt.split('\n').find((line) => line.startsWith('말끝: ')) ?? '';
 
 describe('말투 값 속의 말끝', () => {
@@ -51,8 +51,8 @@ describe('새 글쓰기 지시문', () => {
   const make = (mode: typeof MODES[number], toneStyle: string, sentenceEnding?: string, categoryHint = '연예'): string =>
     buildCompactPromptFromSource({ rawText: '자료 '.repeat(100), toneStyle, sentenceEnding, categoryHint, metadata: { keywords: ['찾는 말'] } }, mode, { keyword: '찾는 말' });
 
-  it('고른 말끝만 받는다 (모든 모드 × 세 말끝)', () => {
-    const own: Record<SentenceEnding, RegExp> = { haeyo: /^말끝: ~어요/u, hamnida: /^말끝: ~습니다/u, da: /^말끝: ~다 로/u };
+  it('고른 말끝만 받는다 (모든 모드 × 네 말끝)', () => {
+    const own: Record<SentenceEnding, RegExp> = { mix: /^말끝: ~(?:어요 와 ~습니다|습니다 와 ~(?:어요|는데요)) /u, haeyo: /^말끝: ~어요/u, hamnida: /^말끝: ~습니다/u, da: /^말끝: ~다 로/u };
     for (const mode of MODES) for (const ending of ENDINGS) expect(tailLine(make(mode, 'friendly', ending)), `${mode} ${ending}`).toMatch(own[ending]);
   });
 
@@ -109,7 +109,7 @@ describe('말끝 세기와 편집장', () => {
     const plain = '값이 올랐다\n그래도 샀다\n잘 썼습니다';
     expect(findEndingHints(plain, 'da')[0]).toContain('잘 썼습니다');
     expect(findEndingHints('값이 올랐다\n그래도 샀다', 'da')).toEqual([]);
-    expect(findEndingHints(`${'값이 올랐어요\n'.repeat(20)}모르겠다`, 'haeyo')).toEqual([]);
+    expect(findEndingHints(`${'값이 올랐어요\n그래서 샀죠\n'.repeat(10)}모르겠다`, 'haeyo')).toEqual([]);
     const desk = buildDeskPrompt({ mode: 'homefeed', article: plain, material: '자료', today: '2026년 12월 27일', ending: 'da' });
     expect(desk).toContain('이 글의 말끝은 "~다"인데');
     expect(desk).toContain('새로 쓰거나 고치는 줄의 말끝은 "~다"로 맞춘다');

@@ -181,7 +181,7 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
     policy.recent,
     batchTitlesBlock(input.previousTitles, policy.recent),
     structureBlock(input.structureGuideBlock),
-    ownRules ? input.sentenceEnding && endingLine(ending, endingCards(ending, input.mode)[0]) : buildShapeBlock(input.mode, seed, summaryTable, ending),
+    ownRules ? input.sentenceEnding && endingLine(ending, endingCards(ending, input.mode)[0]) : buildShapeBlock(input.mode, seed, summaryTable, ending, Boolean(input.sentenceEnding)),
     homefeed && !clean(input.confirmedTitle) && buildTitleShapeBlock(seed, String(input.rawText || ''), policy.recent, input.previousTitles),
     // A searched-for post sees the result page in its study block; without one, the collected titles have to do.
     (homefeed || (info && !input.study?.screen)) && buildUsedAnglesBlock(input.rawText, screenTitles(input.study)),

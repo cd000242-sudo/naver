@@ -8,12 +8,13 @@
 export const SENTENCE_ENDING_SEPARATOR = '+';
 const SENTENCE_ENDING_TONE_SELECTS = ['unified-tone-style', 'continuous-tone-style-select', 'continuous-modal-tone-style', 'ma-setting-tone'] as const;
 const SENTENCE_ENDING_CHOICES: ReadonlyArray<readonly [value: string, label: string]> = [
-  ['', '알아서 — 존댓말로, 분야에 맞게'],
+  ['', '알아서 — 글마다 다른 한 사람의 존댓말'],
+  ['mix', '섞어서 — ~했어요 · ~습니다 · ~잖아요?'],
   ['haeyo', '~해요 — 말하듯 편하게'],
   ['hamnida', '~습니다 — 차분하고 반듯하게'],
   ['da', '~다 (평서체) — 혼자 적듯이'],
 ];
-const SENTENCE_ENDING_SHORT: Readonly<Record<string, string>> = { haeyo: '~해요', hamnida: '~습니다', da: '~다' };
+const SENTENCE_ENDING_SHORT: Readonly<Record<string, string>> = { mix: '섞어서', haeyo: '~해요', hamnida: '~습니다', da: '~다' };
 
 export const sentenceEndingSelectId = (toneSelectId: string): string => `${toneSelectId}-ending`;
 

@@ -64,7 +64,7 @@ export function buildAddPrompt(lines: readonly PhotoLine[], missing: readonly Mi
 [쓰는 법]
 - 빠진 것마다 한 문장, 길어야 두 문장. 앞 문장에서 이어지는 말로 연다.
 - [사실]에 있는 것만 쓴다. 새 숫자, 새 일을 보태지 않는다.
-- 손님 옆에서 말하듯 쓴다. "다만"으로 열지 않는다. 말끝은 ${ending} 로 맞춘다.
+- 손님 옆에서 말하듯 쓴다. "다만"으로 열지 않는다. ${ending}.
 
 [글]
 ${lines.map(({ key, text }) => `<${key}>\n${text}`).join('\n')}

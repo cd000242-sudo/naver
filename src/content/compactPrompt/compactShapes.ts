@@ -8,7 +8,7 @@
  * material, or its own when none does.
  */
 import type { SentenceEnding } from '../sentenceEnding.js';
-import { endingCards, endingLine } from './compactEndings.js';
+import { endingCards, endingLine, wordCards, wordLine } from './compactEndings.js';
 import { INFO_DECK } from './compactInfoShapes.js';
 import { isInfoMode, type CompactMode } from './compactOutput.js';
 
@@ -119,7 +119,7 @@ function deal(cards: readonly string[], seed: string): string[] {
 
 const numbered = (cards: readonly string[]): string => cards.map((card, index) => `${'①②③'[index]} ${card}`).join('\n');
 
-export function buildShapeBlock(mode: CompactMode, seed: string, priceInTable = false, ending: SentenceEnding = 'haeyo'): string {
+export function buildShapeBlock(mode: CompactMode, seed: string, priceInTable = false, ending: SentenceEnding = 'haeyo', endingPicked = true): string {
   const deck = mode === 'affiliate' ? SHOPPING : isInfoMode(mode) ? INFO_DECK : HOMEFEED;
   // A business post closes on its contact lines and does not laugh at its own customers.
   const business = mode === 'business';
@@ -130,5 +130,5 @@ export function buildShapeBlock(mode: CompactMode, seed: string, priceInTable = 
 ${numbered(deal(deck.shapes, `${seed}|s`))}
 여는 법: ${deal(deck.openings, `${seed}|o`).join(' / ')}${business ? '' : `\n맺는 법: ${deal(deck.endings, `${seed}|e`).join(' / ')}`}
 길이 나누기: ${deal(deck.flows, `${seed}|f`)[0]}
-${mode === 'affiliate' ? '글쓴이가 보이는 만큼' : '글쓴이의 결(글에는 적지 않는다)'}: ${deal(deck.voices, `${seed}|v`)[0]}${deck.laughs && !business ? `\n웃는 법: ${deal(deck.laughs, `${seed}|l`)[0]}` : ''}${deck.heads ? `\n소제목 결: ${deal(deck.heads, `${seed}|h`)[0]}` : ''}\n줄 모양: ${deal(deck.lines, `${seed}|n`)[0]}\n${endingLine(ending, deal(endingCards(ending, mode), `${seed}|t`)[0])}${deck.picks ? `\n골라 주는 말: ${deal(deck.picks, `${seed}|p`).join(' / ')}` : ''}${deck.titles ? `\n제목 후보 셋(하나에 하나씩): ${deal(deck.titles, `${seed}|t2`).join(' / ')}` : ''}${price ? `\n${price}` : ''}`;
+${mode === 'affiliate' ? '글쓴이가 보이는 만큼' : '글쓴이의 결(글에는 적지 않는다)'}: ${deal(deck.voices, `${seed}|v`)[0]}${deck.laughs && !business ? `\n웃는 법: ${deal(deck.laughs, `${seed}|l`)[0]}` : ''}${deck.heads ? `\n소제목 결: ${deal(deck.heads, `${seed}|h`)[0]}` : ''}\n줄 모양: ${deal(deck.lines, `${seed}|n`)[0]}\n${endingLine(ending, deal(endingCards(ending, mode, endingPicked), `${seed}|t`)[0])}\n${wordLine(deal(wordCards(mode), `${seed}|w`)[0])}${deck.picks ? `\n골라 주는 말: ${deal(deck.picks, `${seed}|p`).join(' / ')}` : ''}${deck.titles ? `\n제목 후보 셋(하나에 하나씩): ${deal(deck.titles, `${seed}|t2`).join(' / ')}` : ''}${price ? `\n${price}` : ''}`;
 }

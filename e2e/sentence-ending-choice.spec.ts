@@ -34,7 +34,7 @@ test.afterAll(async () => {
 test.setTimeout(120_000);
 
 test('말투 칸 네 곳에 말끝 칸이 있고, 말투를 바꿔도 고른 말끝은 남는다', async () => {
-  for (const id of TONES) await expect(mainWindow.locator(`#${id}-ending option`), id).toHaveCount(4);
+  for (const id of TONES) await expect(mainWindow.locator(`#${id}-ending option`), id).toHaveCount(5);
   const values = await mainWindow.evaluate((ids) => ids.map((id) => {
     const tone = document.getElementById(id) as HTMLSelectElement;
     const ending = document.getElementById(`${id}-ending`) as HTMLSelectElement;
@@ -51,6 +51,24 @@ test('말투 칸 네 곳에 말끝 칸이 있고, 말투를 바꿔도 고른 말
     expect(both).toMatch(/^[a-z_]+\+da$/);
     expect(after).not.toContain('+');
   }
+});
+
+test('"섞어서"를 고르면 대기열 이름에도 보이고, 값으로 되돌려진다', async () => {
+  const seen = await mainWindow.evaluate(() => {
+    const tone = document.getElementById('unified-tone-style') as HTMLSelectElement;
+    const ending = document.getElementById('unified-tone-style-ending') as HTMLSelectElement;
+    ending.value = 'mix';
+    const value = tone.value;
+    const label = ending.selectedOptions[0]?.textContent ?? '';
+    tone.value = 'friendly';
+    const cleared = ending.value;
+    tone.value = value;
+    const restored = ending.value;
+    tone.value = 'friendly';
+    return { value, label, cleared, restored };
+  });
+  expect(seen).toMatchObject({ value: 'friendly+mix', cleared: '', restored: 'mix' });
+  expect(seen.label).toContain('~잖아요');
 });
 
 test('고른 말끝이 글쓰기까지 그대로 간다', async () => {

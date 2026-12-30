@@ -7,7 +7,7 @@
  */
 import { businessFacts } from '../../content/compactPrompt/compactBusinessFacts.js';
 import type { BusinessInfoPromptInput } from '../../content/businessInfoPromptBlock.js';
-import { endingName, resolveSentenceEnding, type SentenceEnding } from '../../content/sentenceEnding.js';
+import { endingLineRule, endingToKeep, type SentenceEnding } from '../../content/sentenceEnding.js';
 import { hasImageNarrativeContext } from '../context.js';
 import { isBusinessMode } from '../sceneModes.js';
 import type { ImageNarrativeContext, NarrativePlan } from '../types.js';
@@ -18,6 +18,7 @@ import { findBorrowed, findCaptions, findMissingNotes, findMissingVoice, findOpe
 import { photoNumbers, type PlacedArticle } from './photoPlacement.js';
 import { describePhoto, koreanDate } from './photoPrompt.js';
 import type { PhotoStudy } from './photoStudy.js';
+import { findFlatLines } from './photoTails.js';
 import { findEchoes, findMissingOffers, findOutsidePrices, findPhotoTells, sayWe, withoutLectures, withoutMeta, type PhotoLine, type PhotoTell } from './photoTells.js';
 
 const ROUNDS = 2;
@@ -115,7 +116,7 @@ export async function polishPhotoDraft(first: PhotoDraft, plan: NarrativePlan, o
   const business = isBusinessMode(plan.mode);
   const own = factsOf(plan, options);
   const facts = [own, study?.material].filter(Boolean).join('\n\n');
-  const ending = endingName(resolveSentenceEnding({ chosen: options.sentenceEnding, toneStyle: options.toneStyle }));
+  const ending = endingLineRule(endingToKeep({ chosen: options.sentenceEnding, article: linesOf(first).map(({ text }) => text).join('\n'), toneStyle: options.toneStyle }));
   // The camera's own words are in the facts; a line that is nothing else has to be written.
   const borrowed = first.article.sections.flatMap((section, s) => section.paragraphs.flatMap(({ imageRef }, p) =>
     (imageRef && first.article.borrowed.includes(imageRef) ? [{ key: `${s + 1}-${p + 1}`, why: '빠뜨린 사진이라 설명문만 있다. 이 사진 밑에 놓일 글을 한두 문장으로 쓴다' }] : [])));
@@ -123,7 +124,7 @@ export async function polishPhotoDraft(first: PhotoDraft, plan: NarrativePlan, o
   let draft = business ? { ...first, conclusion: keepContact(first.conclusion, shop) } : first;
   try {
     for (let round = 0; round < ROUNDS; round += 1) {
-      const tells = joinTells([...(round === 0 ? borrowed : []), ...findTells(draft, plan, options, study, own)]);
+      const tells = joinTells([...(round === 0 ? [...borrowed, ...findFlatLines(linesOf(draft), options.sentenceEnding)] : []), ...findTells(draft, plan, options, study, own)]);
       if (tells.length === 0) break;
       const { article } = draft;
       const mended = await mendPhotoLines({ lines: linesOf(draft), tells, facts, ending, business, ask, refuse: (line) => findOutside([line], plan, options, study, own, article).length > 0 || (business && findWeakClosing([line], factsWithoutCaptions(plan, options)).length > 0) });

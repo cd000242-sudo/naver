@@ -10,7 +10,7 @@ import { join } from 'path';
 import { resolveBusinessIndustry } from '../../content/businessIndustryDetector.js';
 import type { BusinessInfoPromptInput } from '../../content/businessInfoPromptBlock.js';
 import { COMPACT_BUSINESS_LAW, COMPACT_BUSINESS_TITLE } from '../../content/compactPrompt/compactBusinessRules.js';
-import { endingCards, endingLine } from '../../content/compactPrompt/compactEndings.js';
+import { endingCards, endingLine, wordCards, wordLine } from '../../content/compactPrompt/compactEndings.js';
 import { buildEndingFinalBlock, resolveSentenceEnding, type SentenceEnding } from '../../content/sentenceEnding.js';
 import { formatImageNarrativeContext, hasImageNarrativeContext } from '../context.js';
 import { isBusinessMode, stageName } from '../sceneModes.js';
@@ -135,14 +135,16 @@ function voiceLine(context: ImageNarrativeContext | undefined): string {
 export function buildPhotoPrompt(plan: NarrativePlan, options: PhotoPromptOptions = {}): string {
   const business = isBusinessMode(plan.mode);
   const ending = resolveSentenceEnding({ chosen: options.sentenceEnding, toneStyle: options.toneStyle });
-  const cards = endingCards(ending, business ? 'business' : 'homefeed');
-  const card = cards[Math.floor((options.random ?? Math.random)() * cards.length)] ?? cards[0] ?? '';
+  const place = business ? 'business' : 'photo';
+  const pick = (cards: readonly string[]): string => cards[Math.floor((options.random ?? Math.random)() * cards.length)] ?? cards[0] ?? '';
+  const card = pick(endingCards(ending, place, Boolean(options.sentenceEnding)));
   const noNotes = !business && !hasImageNarrativeContext(options.context);
   const facts = [
     '[이번 글]',
     `- 종류: ${MODE_NAMES[plan.mode]}`,
     `- 오늘: ${koreanDate(options.now ?? new Date())}`,
     `- ${endingLine(ending, card)}`,
+    `- ${wordLine(pick(wordCards(place)))}`,
     options.toneStyle === 'casual' ? '- 고른 말투: 편하게. 친한 사람에게 말하듯 쓴다.' : '',
     business && options.study?.questions.length ? '- 길이: 우리가 한 일에 손님 물음의 답까지 이어 말하니 사진마다 세 문장에서 여섯 문장이 된다. 그래도 없는 일을 지어 채우지는 않는다.' : options.targetChars ? `- 길이: 사진마다 두세 문장으로 풀면 대개 맞는다. 많아야 ${options.targetChars}자 안팎. 없는 일을 지어 채우지는 않는다.` : '',
     noNotes ? '- 글쓴이가 적어 준 재료가 없다. 겪은 일(맛, 기다림, 같이 간 사람, 가게 된 까닭)은 하나도 짓지 않고 눈으로 확인되는 것만 짧게 말한다.' : '',

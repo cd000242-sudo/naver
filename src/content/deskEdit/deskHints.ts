@@ -7,12 +7,9 @@ import type { DeskMode } from './deskPrompt.js';
 import { findShopTells, withoutStory } from './deskShopTells.js';
 import { findMachineTells } from './deskTells.js';
 
-/** Ending → how many of it a whole article can carry before it is heard as a tic. */
+/** Ending → how many of it a whole article can carry before it is heard as a tic. The other endings are counted in deskHabits.ts. */
 const ENDING_LIMITS: ReadonlyArray<readonly [name: string, ending: RegExp, limit: number]> = [
   ['~거든요', /거든요$/, 3],
-  ['~더라고요', /더라고요$/, 2],
-  ['~잖아요', /잖아요$/, 2],
-  ['~네요', /네요$/, 4],
   ['~셈이죠', /셈(?:이죠|이네요|이에요|입니다|이고요|이라)$/, 2],
 ];
 /** "They say …": what someone else told, read out. A shopping article carries a few besides the one buyer's story, not more. */

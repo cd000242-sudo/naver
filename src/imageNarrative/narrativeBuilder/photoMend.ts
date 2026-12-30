@@ -12,6 +12,7 @@ export interface PhotoMendInput {
   readonly tells: readonly PhotoTell[];
   /** Notes, photo descriptions, printed words and shop form: everything that may be said. */
   readonly facts: string;
+  /** How the new line ends, as a whole sentence (endingLineRule). */
   readonly ending: string;
   readonly business: boolean;
   readonly ask: (prompt: string) => Promise<string>;
@@ -34,7 +35,7 @@ export function buildMendPrompt(input: PhotoMendInput): string {
 - 쓸 수 있는 사실은 [사실]에 있는 것뿐이다. 새 숫자, 새 일, 새 느낌을 보태지 않는다.
 - 이유에 적힌 버릇을 없애고 앞뒤 줄과 이어지는 말로 다시 쓴다. 새로 할 말이 없으면 그 사진에서 눈에 띄는 것 하나만 짧게 말한다.
 - [글]의 다른 줄에 이미 나온 일은 다시 쓰지 않는다.
-- 말끝은 ${input.ending} 로 맞춘다. 빈 줄은 넣지 않는다.
+- ${input.ending}. 빈 줄은 넣지 않는다.
 
 [글]
 ${input.lines.map(({ key, text }) => `<${key}>${why.has(key) ? ' ★고칠 줄' : ''}\n${text}`).join('\n')}

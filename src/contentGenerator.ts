@@ -489,7 +489,8 @@ import { PartialResponseError } from './jsonParser.js';
 import { STRUCTURED_CONTENT_SCHEMA, assertResponseComplete, describeCompleteness, writerStopReason } from './content/structuredResponseContract.js';
 import { describeIntegrity, evaluatePipelineIntegrity } from './content/pipelineIntegrityGate.js';
 import { findProbe, rememberProbe, rememberWriting } from './content/rivalRewrite/recentWriting.js';
-import { buildEndingFinalBlock, resolveSentenceEnding, withSentenceEnding, type SentenceEnding } from './content/sentenceEnding.js';
+import { buildEndingFinalBlock, withSentenceEnding, type SentenceEnding } from './content/sentenceEnding.js';
+import { keptEnding } from './content/deskEdit/keptEnding.js';
 import { withInstructionTitle } from './content/instructionTitle.js';
 import { takePhotoNotes } from './content/photoNotes.js';
 import { maybeRunQualityLoop } from './quality/critique/generatorHook.js';
@@ -9838,7 +9839,7 @@ async function generateStructuredContentWithRun(
         keyword: getPrimaryKeywordFromSource(source) || '',
         searched: deskMode === 'homefeed' && source.homefeedSeo === true,
         rivals: screenTitles(source.searchStudy),
-        ending: resolveSentenceEnding({ chosen: source.sentenceEnding, toneStyle: source.toneStyle, category: source.categoryHint }),
+        ending: keptEnding(source, reviewed),
         titleLocked: Boolean(resolveKeywordAsTitleValue(source) || normalizeManualTitleOverride((source as any).manualTitleOverride)),
         timeoutMs: deskTimeoutMs,
         resolveCall: async () => {
@@ -9864,7 +9865,7 @@ async function generateStructuredContentWithRun(
         keyword: getPrimaryKeywordFromSource(source) || '',
         study: source.searchStudy,
         today: `${now.getFullYear()}년 ${now.getMonth() + 1}월 ${now.getDate()}일`,
-        ending: resolveSentenceEnding({ chosen: source.sentenceEnding, toneStyle: source.toneStyle, category: source.categoryHint }),
+        ending: keptEnding(source, reviewed),
         timeoutMs: passTimeoutMs({ provider: selectedProvider, startedAt, wantedMs: READER_GATE_TIMEOUT_MS }),
         search: searchWith({ mode: deskMode, credentials: await loadSearchCredentials() }, console.log),
         resolveCall: async () => {
@@ -9947,7 +9948,7 @@ async function prepareRivalRewrite(finished: StructuredContent, source: ContentS
   try {
     const mode = String(source.contentMode || 'seo');
     const context = deskContextFromSource(source, deskMode ?? 'seo');
-    rememberWriting(finished, { ...context, mode, ending: resolveSentenceEnding({ chosen: source.sentenceEnding, toneStyle: source.toneStyle, category: source.categoryHint }) });
+    rememberWriting(finished, { ...context, mode, ending: keptEnding(source, finished) });
     const shown = (finished.quality as { serpBenchmark?: { keyword?: string } } | undefined)?.serpBenchmark;
     const { finishedBenchmark, sheetOf } = await import('./content/rivalRewrite/rivalScore.js');
     const report = shown?.keyword ? findProbe(shown.keyword, sheetOf(mode)) : null;
