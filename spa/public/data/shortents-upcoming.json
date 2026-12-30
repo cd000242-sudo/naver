@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T02:09:54.978Z",
+ "builtAt": "2026-12-30T02:19:59.080Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "첸백시 전속계약 종료",
+   "keyword": "조희대 탄핵심판",
    "sources": [
     "daum"
    ],
-   "articles90": 41,
-   "recent20": 7,
-   "press": 35,
-   "firstArticleAt": "2026-12-30T01:06:00.000Z",
-   "exclusive": true,
+   "articles90": 55,
+   "recent20": 19,
+   "press": 42,
+   "firstArticleAt": "2026-12-30T01:25:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[속보] 김의겸, 조희대 탄핵 인용 확신 묻자 \"그렇게까진 자신 없어\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-30T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196999?sid=100"
+    },
+    {
+     "title": "첫 변준기일 이튿날에도 ‘정면충돌’…조희대 측·국회 소추단 장외 설...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-30T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862529?sid=102"
+    },
+    {
+     "title": "조희대 측 \"소추권 남용 각하\" 재확인‥본안 심리 가능성 열어둬",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-30T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545302?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 트럼프 적대정책",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 30,
+   "recent20": 4,
+   "press": 26,
+   "firstArticleAt": "2026-12-30T00:50:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "첸백시 전속계약 종료-엑소 이름·로고·콘텐츠 사용 끝",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-30T02:06:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97690"
+     "title": "김정은, 트럼프에 손짓하며 美에 공 넘겨…북미 정상회담 가능할까",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-30T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016527540?sid=100"
     },
     {
-     "title": "첸백시, 결국 엑소서 OUT…\"내년 1월 8일부터 멤버 아냐\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-30T02:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/015/0005371345"
+     "title": "김정은 \"미 적대정책 철회시 못지낼 것 없어…한은 철저히 배척\"",
+     "press": "tbs.seoul.kr",
+     "publishedAt": "2026-12-30T02:10:00.000Z",
+     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=9&idx_800=3539090&seq_800=20531999"
     },
     {
-     "title": "“이름 쓰지마” 첸백시, EXO와 5,388일 서사 끝…팀명·백현 SNS까지 ‘...",
-     "press": "sportsseoul.com",
+     "title": "트럼프, 쿠바 공격 \"매우 성공적, 계속할 것…국무장관, 쿠바와 매일 매...",
+     "press": "fnnews.com",
      "publishedAt": "2026-12-30T02:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001290883"
+     "link": "https://n.news.naver.com/mnews/article/014/0005626520?sid=104"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 3,
-   "press": 29,
-   "firstArticleAt": "2026-12-30T00:42:00.000Z",
+   "articles90": 23,
+   "recent20": 4,
+   "press": 22,
+   "firstArticleAt": "2026-12-30T00:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "日 증시, 올해 마지막 거래일에 혼조 출발…美반도체 약세 부담",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-30T02:16:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451881"
+    },
     {
      "title": "[개장 시황] 코스피, 반도체 한파에 1.49% 하락 개장해 5,100선 후퇴…코...",
      "press": "businesskorea.co.kr",
@@ -65,76 +103,6 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-30T02:02:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=856229"
-    },
-    {
-     "title": "삼성전자, 폐장일 17만 6,500원으로 후퇴…장중 2.54% 하락",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-30T02:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856228"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 트럼프 적대정책",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 31,
-   "recent20": 6,
-   "press": 27,
-   "firstArticleAt": "2026-12-30T00:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 쿠바 공격 \"매우 성공적, 계속할 것…국무장관, 쿠바와 매일 매...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-30T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626520?sid=104"
-    },
-    {
-     "title": "트럼프, 다시 꺼낸 '화염과 분노'…북미 관계에도 촉각",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-30T02:00:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127868"
-    },
-    {
-     "title": "김정은 \"아직도 트럼프에 대해 좋은 감정\"…적대시 철회 땐 북미 개선 시...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-30T01:58:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890946"
-    }
-   ]
-  },
-  {
-   "keyword": "김의겸 조희대 탄핵 인용",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 24,
-   "recent20": 13,
-   "press": 24,
-   "firstArticleAt": "2026-12-30T00:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "탄핵소추단 김의겸 “조희대 탄핵 인용? 그렇게까진 자신 없어”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-30T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000372333?sid=100"
-    },
-    {
-     "title": "'조희대 탄핵' 소추위원 與 김의겸에게 헌재 인용 가능성 물었더니…\"그...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-30T02:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124747?sid=100"
-    },
-    {
-     "title": "김의겸 “조희대 탄핵 인용, 자신은 없어…각하 가능성도”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-30T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743293?sid=100"
     }
    ]
   },
@@ -143,63 +111,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 22,
-   "recent20": 5,
-   "press": 22,
-   "firstArticleAt": "2026-12-30T00:41:00.000Z",
+   "articles90": 21,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-12-30T00:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[톺아보기]'曺탄핵 규탄 반대' 제주대 총학생회장 결국탄핵...與오영훈...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-30T02:16:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333807"
+    },
+    {
+     "title": "조희대 탄핵에 ‘규탄’ 뺀 총학생회장, 되레 탄핵당했다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-30T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432707?sid=102"
+    },
     {
      "title": "제주대, 학생총회 표결로 '총학생회장' 탄핵... \"결의 안에 '규탄' 단어...",
      "press": "insight.co.kr",
      "publishedAt": "2026-12-30T02:06:00.000Z",
      "link": "https://www.insight.co.kr/news/587944"
-    },
-    {
-     "title": "제주대 총학생회장 사상 첫 탄핵…‘조희대 탄핵 규탄’ 결의안 논란 역...",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-30T01:56:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261230506480?OutUrl=naver"
-    },
-    {
-     "title": "'민주당과 유착 의혹' 휩싸인 제주대 총학생회장, 사상 첫 탄핵",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-30T01:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145327?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이란",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-30T00:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美·이란 협상 교착 속 밴스, 이스라엘 회동…트럼프는 \"합의 코앞\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-30T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005862511?sid=104"
-    },
-    {
-     "title": "이란 '한국, 근시안적 결정 책임져야'…청해부대 파병연장 가결에 반발",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-30T02:02:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890948"
-    },
-    {
-     "title": "이란 \"한국, 근시안적 결정…결과에 책임지게 될 것\"",
-     "press": "kpinews.kr",
-     "publishedAt": "2026-12-30T02:00:00.000Z",
-     "link": "https://www.kpinews.kr/newsView/1065577781437437"
     }
    ]
   },
@@ -208,30 +143,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 2,
-   "press": 18,
+   "articles90": 33,
+   "recent20": 4,
+   "press": 20,
    "firstArticleAt": "2026-12-30T00:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "구속영장 청구하고도 김병주 불기소…오락가락 수사에 공소청 신뢰도↓...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-30T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003713471?sid=102"
+    },
+    {
+     "title": "서울중앙공소청 김병주 MBK 회장 불기소…홈플러스 피해자들, 항고장 제...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-30T02:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002743303?sid=102"
+    },
+    {
      "title": "홈플러스 전단채 피해자들, 김병주 불기소에 반발…항고장 제출",
      "press": "ddaily.co.kr",
      "publishedAt": "2026-12-30T02:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/138/0002253746?sid=101"
-    },
-    {
-     "title": "홈플러스 피해자들, MBK 김병주 불기소에 항고",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-30T02:06:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548773"
-    },
-    {
-     "title": "홈플러스 피해자들 \"MBK 김병주 법정 세워달라\"…불기소에 항고(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T01:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527425?sid=102"
     }
    ]
   },
@@ -240,24 +175,24 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 18,
    "recent20": 4,
-   "press": 17,
+   "press": 18,
    "firstArticleAt": "2026-12-30T01:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "서울 이랜드, 토다 감독 선임…K리그 첫 일본인 사령탑",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-30T02:13:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/417/0001169669"
+    },
+    {
      "title": "서울 이랜드, J리그서 10년 넘게 지도한 토다 미츠히로 감독 선임",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-30T02:08:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796396"
-    },
-    {
-     "title": "이번엔 꼭 승격한다…서울 이랜드, 일본인 토다 감독 선임",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-30T02:04:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946121"
     },
     {
      "title": "[오피셜]'K리그 역사상 최초의 일본인 감독 탄생' 서울 이랜드, 토다 미...",
@@ -268,34 +203,67 @@
    ]
   },
   {
+   "keyword": "이란",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 18,
+   "recent20": 5,
+   "press": 17,
+   "firstArticleAt": "2026-12-30T00:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이란, 청해부대 작전구역 확대에 \"위험한 선택엔 대가\" 경고",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-30T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124750?sid=104"
+    },
+    {
+     "title": "우리 배 지키려 청해부대 작전 반경 2배로…이란, 한국에 경고한 이유 ...",
+     "press": "nownews.seoul.co.kr",
+     "publishedAt": "2026-12-30T02:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003713470?sid=104"
+    },
+    {
+     "title": "美·이란 협상 교착 속 밴스, 이스라엘 회동…트럼프는 \"합의 코앞\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-30T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862511?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "SM 엑소 멤버 아니다",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 15,
+   "articles90": 18,
+   "recent20": 4,
+   "press": 17,
    "firstArticleAt": "2026-12-30T01:06:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "엑소 9인 체제 막 내린다...첸·백현·시우민 탈퇴",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-30T02:02:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=774049"
+     "title": "엑소 '첸백시' 결국 팀 떠난다…SM \"더 이상 멤버 아냐\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-30T02:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/654/0000219820"
     },
     {
-     "title": "“내년 1월 8일부터 엑소 아냐”…첸백시, 결국 SM과 3년 갈등 끝 15년 만...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-30T01:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003548968"
+     "title": "첸·백현·시우민, 결국 엑소 탈퇴…SM “멤버 목록서 제외”",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-30T02:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000765119"
     },
     {
-     "title": "첸·백현·시우민, 결국 엑소 떠난다…SM “다음달 7일부터 계약 종료, ...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-30T01:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003492115?sid=103"
+     "title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-30T02:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000660559?sid=103"
     }
    ]
   },
@@ -305,12 +273,18 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 0,
+   "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-30T00:42:00.000Z",
+   "firstArticleAt": "2026-12-30T00:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰, 연세대 편입시험서 ‘AI 커닝’ 남성 구속영장 신청",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-30T02:16:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612300083?mtm_campaign=naver"
+    },
     {
      "title": "연세대 편입시험서 AI로 답안 쓴 20대 남성...경찰, 구속영장",
      "press": "ytn.co.kr",
@@ -322,12 +296,6 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-30T01:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000974447?sid=102"
-    },
-    {
-     "title": "연세대 편입시험서 AI로 부정행위…경찰, 20대男 구속영장 신청",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-30T01:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626498?sid=102"
     }
    ]
   },
@@ -337,7 +305,7 @@
     "nate"
    ],
    "articles90": 33,
-   "recent20": 4,
+   "recent20": 3,
    "press": 8,
    "firstArticleAt": "2026-12-30T01:09:00.000Z",
    "exclusive": false,
@@ -370,12 +338,18 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 4,
+   "recent20": 3,
    "press": 8,
-   "firstArticleAt": "2026-12-30T00:42:00.000Z",
+   "firstArticleAt": "2026-12-30T00:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "1월부터 전주 ↔ 서울 시외버스 국민연금공단 경유",
+     "press": "jmbc.co.kr",
+     "publishedAt": "2026-12-30T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/659/0000050004?sid=102"
+    },
     {
      "title": "작년 자동차검사 5대 중 1대 '부적합'…화물·경유차 비율 높아",
      "press": "news.tf.co.kr",
@@ -387,12 +361,6 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-30T02:02:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2666647"
-    },
-    {
-     "title": "전주→서울 시외버스, 내년부터 국민연금공단 경유한다",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T01:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014414432?sid=102"
     }
    ]
   },
@@ -402,12 +370,18 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-30T00:44:00.000Z",
+   "firstArticleAt": "2026-12-30T01:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[부산은 오늘] 부산시·부산진구·부산동구",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-30T02:10:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174837"
+    },
     {
      "title": "울산 동구, 2027년 바뀌는 대중교통제도 현장 안내 시작",
      "press": "kmib.co.kr",
@@ -419,12 +393,6 @@
      "press": "newsworker.co.kr",
      "publishedAt": "2026-12-30T01:40:00.000Z",
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522457"
-    },
-    {
-     "title": "전남광주 동구, AI 미래산업·민생경제 중심 조직개편…공무원 19명 증원",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-30T01:34:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99330"
     }
    ]
   },
@@ -433,30 +401,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 12,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-30T00:41:00.000Z",
+   "firstArticleAt": "2026-12-30T00:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법무법인 사무실 출근하는 이종석 전 헌재소장",
+     "title": "이종석 전 헌재소장 출근길",
      "press": "news1.kr",
      "publishedAt": "2026-12-30T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372046?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009372048?sid=102"
+    },
+    {
+     "title": "사무실 출근하는 이종석 전 헌재소장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372049?sid=102"
     },
     {
      "title": "'조희대 탄핵심판' 관련 질문 답하는 이종석 전 헌재소장",
      "press": "news1.kr",
      "publishedAt": "2026-12-30T01:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009372047?sid=102"
-    },
-    {
-     "title": "이종석 전 헌재소장 출근길",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372048?sid=102"
     }
    ]
   }
@@ -464,8 +432,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 588,
-  "matched": 250,
-  "avgLeadMin": 304,
+  "matched": 249,
+  "avgLeadMin": 305,
   "recent": [
    {
     "keyword": "전현무 방송연예대상 사과",
