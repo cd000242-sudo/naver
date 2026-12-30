@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T03:30:27.670Z",
+ "builtAt": "2026-12-30T03:40:31.285Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,34 @@
  "measured": 22,
  "candidates": [
   {
-   "keyword": "두나무",
+   "keyword": "네이버 두나무 결합 불허",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 87,
-   "recent20": 14,
-   "press": 53,
+   "articles90": 97,
+   "recent20": 27,
+   "press": 65,
    "firstArticleAt": "2026-12-30T03:00:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "공정위, 네이버·두나무 결합 불허…미래 시장 독점 우려까지 따졌다",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-30T03:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000115108?sid=101"
+     "title": "네이버파이낸셜-두나무 기업결합 불허…\"미치는 영향 최소화 노력\"",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-30T03:38:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1440163"
     },
     {
-     "title": "네이버파이낸셜-두나무 기업결합 불허…\"독점력 남용 우려 중대\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-30T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000197002?sid=101"
+     "title": "네이버·두나무 \"공정위 기업결합 불허 유감…후속 조치 취할 예정\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T03:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372516?sid=105"
     },
     {
-     "title": "[속보]네이버 \"두나무 기업결합 불허 깊은 유감…후속 조치 취할 예정\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-30T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005862596?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "박나래, 갑질 의혹 없음",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 24,
-   "recent20": 7,
-   "press": 21,
-   "firstArticleAt": "2026-12-30T02:06:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박나래 ‘매니저 갑질 의혹’ 대반전…공소청 ‘혐의 없음’ 처분",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-30T03:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743405?sid=102"
-    },
-    {
-     "title": "'매니저 갑질 의혹' 박나래, 증거불충분으로 무혐의… 미등록 기획사 운...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-30T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001414118?sid=102"
-    },
-    {
-     "title": "[공식] 박나래 측 \"복귀 계획은 아직\"…매니저 '갑질 의혹' 벗었지만 신...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-30T03:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094460"
+     "title": "네이버·두나무 \"공정위 기업결합 불허 결정에 깊은 유감\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-30T03:38:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451910"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-30T02:03:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-12-30T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보]“李대통령과 두 아들 모두 병역 면제”⋯허위글 올린 이수정 경...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-30T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001241553?sid=102"
+    },
     {
      "title": "'이재명 아들 군 면제' 허위 글 이수정, 경기대 교수 해임",
      "press": "ytn.co.kr",
@@ -97,44 +71,6 @@
      "press": "womennews.co.kr",
      "publishedAt": "2026-12-30T03:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/310/0000143085?sid=102"
-    },
-    {
-     "title": "[속보] '이재명 아들 병역면제' 허위글 이수정, 경기대 교수에서 해임된...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-30T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002472642?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "베스티 연애유통 법적 대응",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-30T02:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "베스티 측 \"'연애의 조건' 음원 해외 무단유통 정황…법적대응\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527762?sid=103"
-    },
-    {
-     "title": "베스티, 13년만 역주행인데…'연애의 조건' 해외 무단 유통",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-30T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005371368?sid=103"
-    },
-    {
-     "title": "베스티 측 \"해외 음원 무단 유통 정황 확인, 법적 대응 예정\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-30T03:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332987"
     }
    ]
   },
@@ -143,46 +79,51 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 1,
+   "articles90": 19,
+   "recent20": 2,
    "press": 16,
-   "firstArticleAt": "2026-12-30T02:02:00.000Z",
+   "firstArticleAt": "2026-12-30T02:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美의 쿠바 공격 명분, 말이 되나…하나하나 뜯어보자 [최종일의 월드 뷰...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372512?sid=110"
+    },
+    {
+     "title": "[뉴스초점] 김정은 '쿠바 공습' 비판…\"트럼프엔 좋은 감정\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-30T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941145?sid=104"
+    },
     {
      "title": "[美 쿠바 공습]멕시코 대통령 \"중재 의향 전달\"…쿠바 관리 망명 허용 검...",
      "press": "newsis.com",
      "publishedAt": "2026-12-30T03:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014414803?sid=104"
-    },
-    {
-     "title": "美 “쿠바, 카리브해의 후티 되도록 방관안해”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-30T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843561?sid=104"
-    },
-    {
-     "title": "유엔서 미-중러 정면 충돌…“신 식민주의”·“훈계 거부”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-30T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322895?sid=104"
     }
    ]
   },
   {
    "keyword": "홈플러스",
    "sources": [
-    "google",
-    "daum"
+    "google"
    ],
-   "articles90": 17,
-   "recent20": 1,
+   "articles90": 16,
+   "recent20": 2,
    "press": 15,
-   "firstArticleAt": "2026-12-30T02:09:00.000Z",
+   "firstArticleAt": "2026-12-30T02:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "홈플러스 매각 '시간과의 싸움'…더와이즈 자금조달 난항에 청산 우려",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-30T03:36:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666856"
+    },
     {
      "title": "공소청 MBK 김병주 불기소에...홈플러스 피해자들 항고 \"수용 못해\"",
      "press": "joseilbo.com",
@@ -194,12 +135,70 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-30T03:06:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796507"
+    }
+   ]
+  },
+  {
+   "keyword": "베스티 연애유통 법적 대응",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-30T02:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "13년 만의 역주행으로 잘나가던 베스티 “법적 대응하겠다”…무슨 일",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-30T03:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003713492?sid=103"
     },
     {
-     "title": "'홈플러스 사태' 피해자들 \"MBK 김병주 법정 세워달라\"‥불기소에 항고",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-30T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545317?sid=102"
+     "title": "베스티, 13년만 역주행인데…'연애의 조건' 해외 무단 유통",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-30T03:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005371368?sid=103"
+    },
+    {
+     "title": "베스티 측 \"'연애의 조건' 음원 해외 무단유통 정황…법적대응\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-30T03:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016527762?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "청와대 김정은 시정연설",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 6,
+   "press": 13,
+   "firstArticleAt": "2026-12-30T02:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "청와대 \"북미대화 이른 시일 내 이뤄지도록 노력\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-30T03:38:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796559"
+    },
+    {
+     "title": "靑, 김정은 대미 유화 메시지에 \"북미대화 조속히 이뤄지도록 외교적 노...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-30T03:38:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451911"
+    },
+    {
+     "title": "靑, 김정은 시정연설에 \"북미대화 조속히 이뤄지도록 노력 지속\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-30T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626572?sid=100"
     }
    ]
   },
@@ -208,10 +207,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 11,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-30T02:01:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-30T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,204 +235,88 @@
    ]
   },
   {
-   "keyword": "도수치료 급여 기준 완화",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-30T02:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "도수치료 급여기준 완화…수술·골절·소아 사경 환자 연 최대 48회 인정",
-     "press": "rapportian.com",
-     "publishedAt": "2026-12-30T03:04:00.000Z",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=244257"
-    },
-    {
-     "title": "도수치료 관리급여 기준 완화...수술·골절 발생 시 연 최대 48회 인정",
-     "press": "bosa.co.kr",
-     "publishedAt": "2026-12-30T03:04:00.000Z",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020097"
-    },
-    {
-     "title": "허리 도수치료 24회 받고 어깨질환 생기면?…국민 반발에도 \"초과분 비...",
-     "press": "medigatenews.com",
-     "publishedAt": "2026-12-30T02:54:00.000Z",
-     "link": "https://www.medigatenews.com/news/1852793707"
-    }
-   ]
-  },
-  {
-   "keyword": "대학생들과 장동혁 대표",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-30T02:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 대학생들과 인사하는 장동혁 대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-30T02:54:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461945"
-    },
-    {
-     "title": "국힘 \"대학생 목소리에서 법치 회복 길 찾겠다\" … 시국선언 대학생들과...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-30T02:38:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050124.html"
-    },
-    {
-     "title": "시국선언 대학생들 만난 장동혁 대표 [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-30T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000566503?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "대법원장 탄핵소추단 간담회",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 0,
+   "articles90": 13,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-30T02:09:00.000Z",
+   "firstArticleAt": "2026-12-30T02:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "탄핵소추단 \"曺측, 재판 관련 답 거부…사법부 수장 자세 맞나\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-30T03:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016527808?sid=102"
+    },
+    {
+     "title": "탄핵소추단 \"曺측, 거의 묵비권…감사원 문건에 대법원장 나와\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-30T03:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016527800?sid=100"
+    },
     {
      "title": "국회 탄핵소추단 “증인 32명 모두 채택해야”…3월 이후 선고 가능성도",
      "press": "kukinews.com",
      "publishedAt": "2026-12-30T02:58:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612300097?mtm_campaign=naver"
-    },
-    {
-     "title": "탄핵소추단 \"소추권 남용 판단 안 나올 것…감사원 문건 추가 공개\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T02:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372395?sid=100"
-    },
-    {
-     "title": "[전격시사] 대법원장 탄핵 정국 여야, 일몰법안 처리 대치 (이용우) “민...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-30T02:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322881?sid=100"
     }
    ]
   },
   {
-   "keyword": "한성숙 총리 주택 회의",
+   "keyword": "성과급",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-30T02:01:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-30T02:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한성숙 총리 \"세종 이전 직원에 분양주택 6만 2000호 공급\"",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-30T02:50:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899743"
+     "title": "신한은행 성과급 최대 520% 전망…농협 '200%+500만원' 확정",
+     "press": "press9.kr",
+     "publishedAt": "2026-12-30T03:32:00.000Z",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=91236"
     },
     {
-     "title": "한 총리 “주택시장 매매 하향 안정에도 전월세 불안”…내년 속도전 주...",
+     "title": "신한은행, 경영성과급 최대 520% 전망…내년 2분기부터 영업시간 단축",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-30T03:21:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751945"
+    },
+    {
+     "title": "신한은행, 520% ‘역대 최대’ 성과급…영업시간도 단축",
      "press": "kukinews.com",
-     "publishedAt": "2026-12-30T02:42:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612300094?mtm_campaign=naver"
-    },
-    {
-     "title": "\"이 동네엔 언제 집 지어지나\"… 한 총리, 한눈에 보는 주택공급 상황판...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-30T02:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974459?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "주택 신속공급 점검회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-30T02:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한성숙 총리 \"세종 이전 직원에 분양주택 6만 2000호 공급\"",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-30T02:50:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899743"
-    },
-    {
-     "title": "\"이 동네엔 언제 집 지어지나\"… 한 총리, 한눈에 보는 주택공급 상황판...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-30T02:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000974459?sid=100"
-    },
-    {
-     "title": "한 총리 \"주택공급은 국민과의 약속…내년 실질적 공급 성과 내야\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372264?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "첸 계약 종료",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-30T02:06:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SM \"첸백시, 내년 1월7일 계약 종료…엑소 '6인 완전체'로 재편\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T02:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014414625"
-    },
-    {
-     "title": "SM, 첸·백현·시우민 전속계약 종료 공식화... \"내년 1월부터 엑소 멤버...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-30T02:24:00.000Z",
-     "link": "https://www.insight.co.kr/news/587980"
-    },
-    {
-     "title": "엑소-첸백시, 1월7일 SM과 계약 종료…“명칭·이미지 사용불가”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-30T02:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/021/0002843504"
+     "publishedAt": "2026-12-30T02:44:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612300069?mtm_campaign=naver"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 602,
-  "matched": 251,
-  "avgLeadMin": 276,
+  "flagged": 605,
+  "matched": 253,
+  "avgLeadMin": 274,
   "recent": [
+   {
+    "keyword": "출연료",
+    "hitKeyword": "화사 출연료 공개",
+    "hitAt": "2026-12-30T12:30:00+09:00",
+    "leadMin": 211
+   },
+   {
+    "keyword": "추미애 아들 무혐의",
+    "hitKeyword": "박나래 갑질 무혐의",
+    "hitAt": "2026-12-30T12:30:00+09:00",
+    "leadMin": 10
+   },
    {
     "keyword": "mbc 방송연예대상",
     "hitKeyword": "김연경 MBC 대상",
@@ -481,18 +364,6 @@
     "hitKeyword": "제주대 총학생회장 탄핵",
     "hitAt": "2026-12-30T11:30:00+09:00",
     "leadMin": 20
-   },
-   {
-    "keyword": "전현무 방송연예대상 사과",
-    "hitKeyword": "전현무 연예대상 사과",
-    "hitAt": "2026-12-30T11:00:00+09:00",
-    "leadMin": 685
-   },
-   {
-    "keyword": "화재",
-    "hitKeyword": "선화동 화재",
-    "hitAt": "2026-12-30T11:00:00+09:00",
-    "leadMin": 101
    }
   ]
  }
