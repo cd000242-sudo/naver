@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T06:11:40.382Z",
+ "builtAt": "2026-12-30T06:21:44.744Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,55 @@
  "measured": 20,
  "candidates": [
   {
+   "keyword": "이수정 교수 해임",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 21,
+   "recent20": 7,
+   "press": 20,
+   "firstArticleAt": "2026-12-30T04:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경기대, ‘이재명 두 아들 군 면제’ 허위 글 이수정 교수 해임…이 교...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-30T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003713554?sid=102"
+    },
+    {
+     "title": "‘李 아들 군 면제’ 가짜뉴스 게시 이수정 교수 경기대서 해임",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-30T06:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002743501?sid=102"
+    },
+    {
+     "title": "이수정 해임 통보… 경기대 '품위 손상' 사유로 31일 자 처분",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-30T06:12:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089227"
+    }
+   ]
+  },
+  {
    "keyword": "추미애",
    "sources": [
     "google"
    ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-30T04:45:00.000Z",
+   "articles90": 20,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-30T04:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-30T06:18:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95963"
+    },
     {
      "title": "공소청, '군 휴가 특혜 의혹’ 추미애·아들 무혐의… “증거 불충분”",
      "press": "womennews.co.kr",
@@ -33,12 +71,103 @@
      "press": "kookje.co.kr",
      "publishedAt": "2026-12-30T06:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000165310?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "노란우산 개인정보 추가 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-30T04:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "노란우산 개인정보 추가 유출…상담내역도 포함",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-30T06:14:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=433737"
     },
     {
-     "title": "'군 휴가 미복귀 의혹' 추미애 모자…재수사 끝에 또 무혐의",
-     "press": "straightnews.co.kr",
+     "title": "주민번호 뒷자리 안전하다던 노란우산…건강 상담내역까지 유출",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-30T06:12:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221688"
+    },
+    {
+     "title": "노란우산 해킹 피해 더 컸다…여권정보·사업장 매출도 유출",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-30T06:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000145368?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "전주 얼굴 없는 천사 기부",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 17,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-30T05:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전주 ‘얼굴 없는 천사’ 올해도 찾아와…27년간 12억 원 넘게 기부",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-30T06:16:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026123014263926449"
+    },
+    {
+     "title": "올해도 찾아온 '전주 얼굴 없는 천사'…27년째 끊임 없는 나눔",
+     "press": "jeollailbo.com",
+     "publishedAt": "2026-12-30T06:00:00.000Z",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=821317"
+    },
+    {
+     "title": "전주 노송동 '얼굴 없는 천사' 올해도 왔다",
+     "press": "sidae.com",
      "publishedAt": "2026-12-30T05:56:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318938"
+     "link": "https://n.news.naver.com/mnews/article/417/0001169713?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "과징금",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-30T04:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'할인율 뻥튀기' 달바글로벌·엘오케이 등 화장품 6개사, 과징금 16억원...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-30T06:20:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=208235"
+    },
+    {
+     "title": "화장품 할인율 부풀린 '달바' 등 6개사에 과징금 16억원",
+     "press": "newsfc.co.kr",
+     "publishedAt": "2026-12-30T06:14:00.000Z",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83535"
+    },
+    {
+     "title": "'할인율 뻥튀기' 달바·닥터지 등 6개사, 15.8억 과징금 제재",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-30T05:56:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733851"
     }
    ]
   },
@@ -47,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-30T04:43:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-30T04:55:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -75,142 +204,79 @@
    ]
   },
   {
-   "keyword": "전주 얼굴 없는 천사 기부",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-30T04:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "올해도 찾아온 '전주 얼굴 없는 천사'…27년째 끊임 없는 나눔",
-     "press": "jeollailbo.com",
-     "publishedAt": "2026-12-30T06:00:00.000Z",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=821317"
-    },
-    {
-     "title": "전주 노송동 '얼굴 없는 천사' 올해도 왔다",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-30T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169713?sid=102"
-    },
-    {
-     "title": "27년간 소리소문 없이…전주 ‘얼굴 없는 천사’ 올해도 9000만원 놓고 가",
-     "press": "segye.com",
-     "publishedAt": "2026-12-30T05:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186925?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "노란우산 개인정보 추가 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-30T04:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "노란우산 해킹 피해 더 컸다…여권정보·사업장 매출도 유출",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-30T06:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145368?sid=101"
-    },
-    {
-     "title": "노란우산, 정보 유출 내용 추가 확인…주민번호·여권번호까지 털렸다",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-30T06:00:00.000Z",
-     "link": "https://www.ajunews.com/view/20261230141558179"
-    },
-    {
-     "title": "노란우산 개인정보 유출 범위 확대... 주민번호·여권번호·상담내역까...",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-30T05:54:00.000Z",
-     "link": "https://vop.co.kr/A00001698406.html"
-    }
-   ]
-  },
-  {
-   "keyword": "과징금",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-30T04:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'할인율 뻥튀기' 달바·닥터지 등 6개사, 15.8억 과징금 제재",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-30T05:56:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733851"
-    },
-    {
-     "title": "달바글로벌 등 6곳 할인율 부풀려…과징금 15.8억",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-30T05:52:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325797&inflow=N"
-    },
-    {
-     "title": "달바 등 6곳 '가짜 할인' 적발…과징금 15.8억 철퇴",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-30T05:48:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634340"
-    }
-   ]
-  },
-  {
    "keyword": "성심당 손가락 절단 사고",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-30T04:43:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-30T04:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘웬일?’ 교황도 칭찬한 ‘착한 빵집’ 성심당에 닥친 비극…손가락 절...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-30T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843599?sid=102"
+    },
+    {
+     "title": "성심당 노동자 손가락 절단 사고에 민주노총 \"특별노동감독 실시해야\"",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-30T06:15:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=329304"
+    },
     {
      "title": "안전협약 넉 달 만에 손가락 절단 사고…성심당 안전관리 도마 위",
      "press": "cctoday.co.kr",
      "publishedAt": "2026-12-30T06:08:00.000Z",
      "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2243067"
-    },
-    {
-     "title": "성심당 사고에....민주노총 \"연말 대목 부담, 노동자에게 전가됐는지 확...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-30T06:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528046?sid=102"
-    },
-    {
-     "title": "성심당 \"보호장치 탈착 중 발생\"…직원 손가락 절단 사고",
-     "press": "mhj21.com",
-     "publishedAt": "2026-12-30T05:56:00.000Z",
-     "link": "https://www.mhj21.com/news/articleView.html?idxno=255590"
     }
    ]
   },
   {
-   "keyword": "공형진, 건보료 체납 후 폐업",
+   "keyword": "한국은행 이전 반대",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 8,
+   "press": 7,
+   "firstArticleAt": "2026-12-30T04:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 지방 이전 규탄하는 한국은행 노조",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-30T06:14:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462019"
+    },
+    {
+     "title": "[포토] 한국은행 로비에 울려 퍼진 이전 반대 구호",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-30T06:10:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461980"
+    },
+    {
+     "title": "[포토] 한국은행 노조, 지방 이전 반대",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-30T06:08:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461985"
+    }
+   ]
+  },
+  {
+   "keyword": "공형진 법인, 건보료 체납 후 폐업 예정",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-30T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -236,79 +302,14 @@
    ]
   },
   {
-   "keyword": "남편 흉기 위협 30대 여성 체포",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-30T04:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"외도 의심돼\" 흉기로 남편 위협한 30대 아내...과거에도 가정폭력 전력",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-30T06:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124764?sid=102"
-    },
-    {
-     "title": "“아이 있는데 칼 내려놔”…전화 속 목소리가 흉기난동 막았다",
-     "press": "donga.com",
-     "publishedAt": "2026-12-30T05:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773492?sid=102"
-    },
-    {
-     "title": "아이도 있는데… 흉기로 남편 위협한 30대 여성 체포",
-     "press": "busan.com",
-     "publishedAt": "2026-12-30T05:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001414136?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한국은행 이전 반대",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 11,
-   "press": 7,
-   "firstArticleAt": "2026-12-30T04:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 한국은행 로비에 울려 퍼진 이전 반대 구호",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-30T06:10:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461980"
-    },
-    {
-     "title": "[포토] 한국은행 노조, 지방 이전 반대",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-30T06:08:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461985"
-    },
-    {
-     "title": "[포토] 한국은행 이전 반대 목소리 높이는 노조",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-30T06:08:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461978"
-    }
-   ]
-  },
-  {
    "keyword": "김설현",
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-30T04:42:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-30T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -343,7 +344,7 @@
    "press": 3,
    "firstArticleAt": "2026-12-30T05:34:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
      "title": "\"동서울노회, 대법 확정판결 짓밟아\"…오정현 목사 원로 추대 규탄",
@@ -368,7 +369,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 658,
+  "flagged": 660,
   "matched": 281,
   "avgLeadMin": 272,
   "recent": [
