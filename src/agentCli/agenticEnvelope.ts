@@ -60,6 +60,13 @@ const MODE_FOCUS: Record<string, string> = {
    - 본문이 실제 이미지/장면과 일관되는가 (없는 사실을 지어내지 않음)
    - 독자가 보고 있는 사진을 말로 다시 설명한 줄이 없는가 (보이는 것 말고 그때 일을 말한다)
    - 재료에 없는 맛·냄새·소리·느낌을 지어 붙이지 않았는가`,
+  shopPhoto: `이 글은 업체가 자기 현장 사진으로 쓰는 글입니다. 같은 일을 겪는 손님이 되어 처음부터 읽으며 다음을 특히 끌어올리세요.
+   - 첫 두 줄에서 "우리 집 이야기네" 싶은가, 그리고 어떻게 됐는지가 아직 남아 있는가
+   - 읽다가 나가고 싶어지는 줄(안내문, 뻔한 주의, 앞말 되풀이)이 하나라도 있는가 — 있으면 빼거나 방금 벌어진 일에 붙인다
+   - 짐작과 다른 사실, 왜 쉬운 길로 가지 않았는지가 드러나는가
+   - 덜 해도 되는 경우, 부르기 전에 집에서 볼 것, 견적에서 물어볼 것이 한 줄씩 있는가 — 없으면 겁나서 전화하지 않는다
+   - 끝에서 무엇을 말해 주면 되는지, 그러면 무엇을 들을 수 있는지가 분명한가
+   - 없는 사실, 없는 약속, 사진을 다시 설명한 줄이 0건인가`,
 };
 
 /** Normalize the app's mode label to a MODE_FOCUS key, or undefined when there is no match. */
@@ -69,6 +76,7 @@ function resolveModeKey(mode?: string): string | undefined {
   if (m === 'homefeed') return 'homefeed';
   if (m === 'seo') return 'seo';
   if (m === 'affiliate' || m === 'shopping') return 'affiliate';
+  if (m === 'shop-photo') return 'shopPhoto';
   if (m === 'photo' || m === 'image-narrative' || m === 'image') return 'photo';
   return undefined;
 }

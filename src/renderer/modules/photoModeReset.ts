@@ -23,6 +23,11 @@ const PHOTO_CONTEXT_FIELD_IDS = [
   'image-narrative-context-people',
   'image-narrative-context-place',
   'image-narrative-context-occasion',
+  'image-narrative-context-said',
+  'image-narrative-context-hard',
+  'image-narrative-context-after',
+  'image-narrative-context-less',
+  'image-narrative-context-paid',
   'image-narrative-context-notes',
   'image-narrative-search-word',
 ] as const;

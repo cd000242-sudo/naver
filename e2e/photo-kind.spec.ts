@@ -55,11 +55,18 @@ test('the shop form button shows for a shop\'s photos only', async () => {
   await expect(shop).toBeHidden();
   await expect(word).toBeHidden();
   await expect(notes).not.toHaveText(/이 일에서 겪은 것/u);
+  const [said, day] = [page.locator('#image-narrative-context-said'), page.locator('#image-narrative-context-time')];
+  await expect(said).toBeHidden();
+  await expect(day).toBeVisible();
   await kind.selectOption('work');
   await expect(shop).toBeVisible();
   await expect(word).toBeVisible();
   await expect(notes).toHaveText(/이 일에서 겪은 것/u);
-  if (process.env.SHOT_DIR) { await kind.scrollIntoViewIfNeeded(); await page.screenshot({ path: `${process.env.SHOT_DIR}/photo-kind.png` }); }
+  await expect(said).toBeVisible();
+  for (const id of ['hard', 'after', 'less', 'paid']) await expect(page.locator(`#image-narrative-context-${id}`)).toBeVisible();
+  await expect(page.locator('#image-narrative-context-place')).toHaveAttribute('placeholder', /아파트/u);
+  await expect(day).toBeHidden();
+  if (process.env.SHOT_DIR) { await kind.scrollIntoViewIfNeeded(); await page.screenshot({ path: `${process.env.SHOT_DIR}/photo-kind.png` }); await page.locator('#image-narrative-context-paid').scrollIntoViewIfNeeded(); await page.screenshot({ path: `${process.env.SHOT_DIR}/photo-kind-2.png` }); }
   await shop.click();
   await expect(page.locator('#business-global-modal')).toBeVisible();
   await page.locator('#business-global-modal-cancel').click();
@@ -80,6 +87,7 @@ test('the first step only looks, says what it saw, and the article puts each pho
   await page.locator('#image-narrative-file-input').setInputFiles(files.map((data, k) => ({ name: `job${k + 1}.png`, mimeType: 'image/png', buffer: Buffer.from(data, 'base64') })));
   await expect(page.locator('#image-narrative-thumbnail-grid img')).toHaveCount(3);
   await page.locator('#image-narrative-search-word').evaluate((input: HTMLInputElement) => { input.value = '욕실 방수공사 기간'; });
+  await page.locator('#image-narrative-context-said').evaluate((input: HTMLInputElement) => { input.value = '아랫집에서 물 샌다고 난리예요'; });
   await page.locator('#image-narrative-infer-btn').click();
   await expect(page.locator('#image-narrative-kind option[value=""]')).toHaveText('알아서 (우리 시공·작업)');
   await expect(page.locator('#image-narrative-business-info-btn')).toBeAttached();
@@ -90,7 +98,7 @@ test('the first step only looks, says what it saw, and the article puts each pho
   await expect.poll(async () => (await asked()).length).toBe(2);
   const second = (await asked())[1];
   expect(second.planOnly).toBeUndefined();
-  expect(second).toMatchObject({ businessInfo: { name: '한결타일' }, searchWord: '욕실 방수공사 기간', plan: { mode: 'work' } });
+  expect(second).toMatchObject({ businessInfo: { name: '한결타일' }, searchWord: '욕실 방수공사 기간', context: { customerSaid: '아랫집에서 물 샌다고 난리예요' }, plan: { mode: 'work' } });
   await expect.poll(() => page.evaluate(() => (window as any).currentStructuredContent?.photoKind)).toBe('work');
   const placed = await page.evaluate(() => { const manager = (window as any).ImageManager; return ['걷어내고 보니', '새 타일을 깔고'].map((heading) => manager.getImages(heading).length); });
   expect(placed).toEqual([2, 1]);

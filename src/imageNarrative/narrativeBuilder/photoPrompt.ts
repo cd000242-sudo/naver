@@ -7,13 +7,16 @@
  */
 import { access, readFile } from 'fs/promises';
 import { join } from 'path';
-import { buildBusinessInfoBlock, type BusinessInfoPromptInput } from '../../content/businessInfoPromptBlock.js';
+import { resolveBusinessIndustry } from '../../content/businessIndustryDetector.js';
+import type { BusinessInfoPromptInput } from '../../content/businessInfoPromptBlock.js';
 import { COMPACT_BUSINESS_LAW, COMPACT_BUSINESS_TITLE } from '../../content/compactPrompt/compactBusinessRules.js';
 import { endingCards, endingLine } from '../../content/compactPrompt/compactEndings.js';
 import { buildEndingFinalBlock, resolveSentenceEnding, type SentenceEnding } from '../../content/sentenceEnding.js';
 import { formatImageNarrativeContext, hasImageNarrativeContext } from '../context.js';
 import { isBusinessMode, stageName } from '../sceneModes.js';
 import type { ImageNarrativeContext, InferenceMode, InferenceResponse, NarrativePlan } from '../types.js';
+import { businessFacts } from '../../content/compactPrompt/compactBusinessFacts.js';
+import { closingBlock } from './photoClosing.js';
 import { isUnknownPlace, photoNumbers } from './photoPlacement.js';
 import { photoStudyBlock, type PhotoStudy } from './photoStudy.js';
 
@@ -94,15 +97,39 @@ function photoList(plan: NarrativePlan, numbers: ReadonlyMap<string, number>, pl
 
 /** Said last, where it is not forgotten: photos of unknown places are not one place. */
 function splitLine(plan: NarrativePlan, numbers: ReadonlyMap<string, number>, place = ''): string {
-  if (isBusinessMode(plan.mode)) return '';
+  if (isBusinessMode(plan.mode)) return plan.orderedResults.length < 4 ? '' : `[소제목 나누기]\n사진이 ${plan.orderedResults.length}장이다. 사진이 든 section 을 둘 이상으로 나눈다. 소제목은 그 대목에서 벌어진 일이나 손님이 묻는 말이다.`;
   const lost = plan.sections.filter((section) => isUnknownPlace(plan, section.imageRefs, place)).map((section) => section.imageRefs.map((id) => numbers.get(id)).join(', '));
   return lost.length === 0 ? '' : `[소제목 나누기]\n사진 ${lost.join(' / 사진 ')}번은 어디서 찍었는지 모른다. 사진 설명과 재료를 보고 곳이나 하던 일이 바뀌는 자리마다 새 section 을 시작한다. 바다, 온천, 폭포처럼 다른 곳을 한 소제목에 넣지 않는다. 사진 차례는 바꾸지 않는다.`;
 }
 
+function voiceOf(info: BusinessInfoPromptInput): string {
+  if (info.blogOwner === 'agency') return '대행 블로그. "저희", "제가"를 쓰지 않고, 이 업체가 한 일을 전하는 사람으로 쓴다';
+  const industry = resolveBusinessIndustry(info.industry, info.name, info.extra);
+  return industry === 'medical' || industry === 'professional' ? '업체 본인이되 차분하게 안내한다. 손님 이야기와 체험담은 쓰지 않는다' : '업체 본인';
+}
+
+/**
+ * The shop form as facts. The block of the keyword posts (businessInfoPromptBlock.ts) was used here first, and its orders came along: a last
+ * heading "문의 시 확인", the shop's name in the title, the regions spread over the text (measured 2026-12-30).
+ */
 function shopBlock(plan: NarrativePlan, info: BusinessInfoPromptInput | undefined): string {
   if (!isBusinessMode(plan.mode)) return '';
-  const block = buildBusinessInfoBlock(info).trim();
-  return block || '[업체 정보]\n적어 준 것이 없다. 업체 이름, 전화, 주소, 지역은 사진 속 [글자]나 재료에 있을 때만 쓴다. 비어 있다는 말도 하지 않는다. 글 시점은 업체 본인이다.';
+  const facts = businessFacts(info);
+  if (!info || !facts) return '[업체 정보]\n적어 준 것이 없다. 업체 이름, 전화, 주소, 지역은 사진 속 [글자]나 재료에 있을 때만 쓴다. 비어 있다는 말도 하지 않는다. 글 시점은 업체 본인이다.';
+  return [
+    facts,
+    `글 시점: ${voiceOf(info)}`,
+    info.serviceArea === 'nationwide' && '서비스 지역: 전국. 제목에 지역 이름을 넣지 않는다',
+    info.promoTarget === 'product' && '홍보하는 것: 업체가 파는 상품. 업체는 물어볼 곳으로 짧게 나온다',
+    info.promoAngle && `이번 글에서 힘줄 것: ${info.promoAngle}`,
+  ].filter(Boolean).join('\n');
+}
+
+/** Said last: the customer's own words are what a writer drops first. */
+function voiceLine(context: ImageNarrativeContext | undefined): string {
+  const { customerSaid, customerAfter } = context ?? {};
+  const rows = [customerSaid && `- 도입 첫 줄에 따옴표로: ${customerSaid}`, customerAfter && `- 끝난 뒤 이야기의 마지막에 따옴표로: ${customerAfter}`].filter(Boolean);
+  return rows.length > 0 ? `[빠지면 안 되는 손님의 말]\n${rows.join('\n')}` : '';
 }
 
 export function buildPhotoPrompt(plan: NarrativePlan, options: PhotoPromptOptions = {}): string {
@@ -126,6 +153,8 @@ export function buildPhotoPrompt(plan: NarrativePlan, options: PhotoPromptOption
     shopBlock(plan, options.businessInfo),
     photoList(plan, photoNumbers(plan, options.photoOrder), options.context?.place),
     business ? photoStudyBlock(options.study) : '',
+    business ? closingBlock([options.context?.notes, businessFacts(options.businessInfo), ...plan.orderedResults.map(({ result }) => result.visible_text)].filter(Boolean).join('\n')) : '',
+    business ? voiceLine(options.context) : '',
     splitLine(plan, photoNumbers(plan, options.photoOrder), options.context?.place),
     buildEndingFinalBlock(options.sentenceEnding),
     'JSON 하나만 출력한다.',

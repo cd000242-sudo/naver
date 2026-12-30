@@ -1603,11 +1603,15 @@
                                     🧭 사진 참고 정보
                                 </label>
                                 <div class="image-narrative-context-grid">
-                                    <label class="image-narrative-context-field">
+                                    <label class="image-narrative-context-field" data-photo-kind="job" hidden>
+                                        <span>손님이 처음 한 말</span>
+                                        <input type="text" id="image-narrative-context-said" maxlength="300" placeholder="예: 아랫집에서 물 샌다고 난리예요" />
+                                    </label>
+                                    <label class="image-narrative-context-field" data-photo-kind="day">
                                         <span>시간</span>
                                         <input type="text" id="image-narrative-context-time" maxlength="120" placeholder="예: 토요일 오후" />
                                     </label>
-                                    <label class="image-narrative-context-field">
+                                    <label class="image-narrative-context-field" data-photo-kind="day">
                                         <span>주요 인물</span>
                                         <input type="text" id="image-narrative-context-people" maxlength="180" placeholder="예: 엄마와 아이" />
                                     </label>
@@ -1615,7 +1619,23 @@
                                         <span>장소</span>
                                         <input type="text" id="image-narrative-context-place" maxlength="180" placeholder="예: 강릉 바다" />
                                     </label>
-                                    <label class="image-narrative-context-field">
+                                    <label class="image-narrative-context-field" data-photo-kind="job" hidden>
+                                        <span>제일 애먹은 것 · 그렇게 한 까닭</span>
+                                        <input type="text" id="image-narrative-context-hard" maxlength="300" placeholder="예: 덜 마르면 또 새서 하루 더 말렸음" />
+                                    </label>
+                                    <label class="image-narrative-context-field" data-photo-kind="job" hidden>
+                                        <span>끝나고 손님이 한 말</span>
+                                        <input type="text" id="image-narrative-context-after" maxlength="300" placeholder="예: 이제 안방도 뜨끈하다고 함" />
+                                    </label>
+                                    <label class="image-narrative-context-field" data-photo-kind="job" hidden>
+                                        <span>이런 집은 안 해도 돼요</span>
+                                        <input type="text" id="image-narrative-context-less" maxlength="300" placeholder="예: 옆 타일이 안 들떴으면 배수구 둘레만 뜯어도 됨" />
+                                    </label>
+                                    <label class="image-narrative-context-field" data-photo-kind="job" hidden>
+                                        <span>든 돈 (공개해도 될 때만)</span>
+                                        <input type="text" id="image-narrative-context-paid" maxlength="120" placeholder="예: 바닥 철거까지 120만 원" />
+                                    </label>
+                                    <label class="image-narrative-context-field" data-photo-kind="day">
                                         <span>상황</span>
                                         <input type="text" id="image-narrative-context-occasion" maxlength="180" placeholder="예: 가족 여행" />
                                     </label>

@@ -83,6 +83,16 @@ export interface ImageNarrativeContext {
   readonly place?: string;
   /** Situation, event, or purpose, e.g. "가족 여행". */
   readonly occasion?: string;
+  /** Shop photos: the customer's own words when they called. */
+  readonly customerSaid?: string;
+  /** Shop photos: what was hard, and why it was done this way. */
+  readonly hardPart?: string;
+  /** Shop photos: what the customer said afterwards. */
+  readonly customerAfter?: string;
+  /** Shop photos: which house does not need this job, or less of it. */
+  readonly lessNeeded?: string;
+  /** Shop photos: the price, when the shop wants it known. */
+  readonly paid?: string;
   /** Additional memo for chronology, intent, or details. */
   readonly notes?: string;
 }

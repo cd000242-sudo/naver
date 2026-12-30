@@ -538,7 +538,7 @@ function _showReadKind(kind?: InferenceMode): void {
 /** A shop is asked for the job, everybody else for the day. */
 const PHOTO_WORK_NOTES = {
   label: '이 일에서 겪은 것 · 손님이 한 말',
-  placeholder: '사진 번호로 적어 주세요. 예: 1번은 줄눈이 다 떨어져 있던 바닥. 뜯어 보니 방수층이 갈라져 있었음. 방수를 두 번 칠하고 하루 말림. 총 3일 걸림. 손님이 아랫집에 미안해서 잠을 못 잤다고 함. 비슷한 집이 많아서 꼭 알려 주고 싶은 것도 적어 주세요.',
+  placeholder: '사진 번호로 적어 주세요. 예: 1번은 줄눈이 다 떨어져 있던 바닥. 뜯어 보니 방수층이 갈라져 있었음. 방수를 두 번 칠하고 하루 말림. 총 3일 걸림. 원인을 어떻게 찾았는지, 끝나고 나아졌는지, 비슷한 집에 꼭 알려 주고 싶은 것도 적어 주세요.',
 } as const;
 let _photoDayNotes: { readonly label: string; readonly placeholder: string } | null = null;
 
@@ -551,6 +551,13 @@ function _fitNotesToKind(): void {
   const shown = picked === 'work' || picked === 'promo' ? PHOTO_WORK_NOTES : _photoDayNotes;
   label.textContent = shown.label;
   notes.placeholder = shown.placeholder;
+  const place = document.getElementById('image-narrative-context-place') as HTMLInputElement | null;
+  if (place) place.placeholder = picked === 'work' ? '예: 부산 해운대구 아파트' : '예: 강릉 바다';
+  // A job is asked for in its own boxes; a box that is already filled in never disappears.
+  for (const box of document.querySelectorAll<HTMLElement>('.image-narrative-context-field[data-photo-kind]')) {
+    const isFilled = Boolean(box.querySelector('input')?.value.trim());
+    box.hidden = !isFilled && (box.dataset.photoKind === 'job') !== (picked === 'work');
+  }
 }
 
 /** From the shop mode straight to the place where the shop's own photos go in. */
@@ -577,6 +584,11 @@ function _readPhotoContext(): ImageNarrativeContext | undefined {
     mainPeople: _readFormField('image-narrative-context-people'),
     place: _readFormField('image-narrative-context-place'),
     occasion: _readFormField('image-narrative-context-occasion'),
+    customerSaid: _readFormField('image-narrative-context-said'),
+    hardPart: _readFormField('image-narrative-context-hard'),
+    customerAfter: _readFormField('image-narrative-context-after'),
+    lessNeeded: _readFormField('image-narrative-context-less'),
+    paid: _readFormField('image-narrative-context-paid'),
     notes: _readFormField('image-narrative-context-notes'),
   };
   return Object.values(context).some(Boolean) ? context : undefined;

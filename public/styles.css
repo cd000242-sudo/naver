@@ -3979,6 +3979,9 @@ select option {
   gap: 0.25rem;
   min-width: 0;
 }
+.image-narrative-context-field[hidden] {
+  display: none;
+}
 .image-narrative-context-field--full {
   margin-top: 0.55rem;
 }

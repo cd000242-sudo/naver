@@ -23,6 +23,7 @@ import type { SentenceEnding } from '../../content/sentenceEnding.js';
 import { isBusinessMode } from '../sceneModes.js';
 import { photoNumbers, placeByGroups, placeByWriter, toPlanSections, type DraftSection, type PlacedArticle } from './photoPlacement.js';
 import { factsOf, polishPhotoDraft } from './photoPolish.js';
+import { withoutTrailingName } from './photoTells.js';
 import { buildPhotoPrompt, koreanDate, loadPhotoRules } from './photoPrompt.js';
 import type { PhotoStudy, PhotoStudyInput } from './photoStudy.js';
 
@@ -64,6 +65,9 @@ export interface BuilderOptions {
 // AI provider dispatch
 // ---------------------------------------------------------------------------
 
+/** What the engine is told to be hard on while it drafts (agenticEnvelope.ts). */
+type DraftLoop = 'photo' | 'shop-photo' | 'none';
+
 async function callProvider(
   systemPrompt: string,
   userPrompt: string,
@@ -71,8 +75,8 @@ async function callProvider(
   textModel?: string,
   signal?: AbortSignal,
   agentProductPolicyContext?: AgentProductPolicyContext,
-  /** A repair of a few lines needs no drafting loop around it. */
-  plain = false,
+  /** 'none': a repair of a few lines needs no drafting loop around it. */
+  loop: DraftLoop = 'photo',
 ): Promise<string> {
   const fullPrompt = systemPrompt ? `${systemPrompt}\n\n---\n\n${userPrompt}` : userPrompt;
 
@@ -82,13 +86,13 @@ async function callProvider(
     case 'openai':
       return callOpenAIProvider(fullPrompt, signal);
     case 'claude':
-      return callClaudeProvider(fullPrompt, textModel, signal, plain);
+      return callClaudeProvider(fullPrompt, textModel, signal, loop);
     case 'agent-codex':
     case 'agent-claude':
     case 'agent-gemini':
       // 에이전트 모드 — 사용자 본인 구독 CLI로 글 작성 (공유 agentCli 서비스, 중복 구현 금지).
       // silent 폴백 금지: 실패는 AgentCliError 그대로 throw.
-      return callAgentProvider(provider, fullPrompt, signal, agentProductPolicyContext, plain);
+      return callAgentProvider(provider, fullPrompt, signal, agentProductPolicyContext, loop);
     default:
       // gemini (default branch)
       return callGeminiProvider(fullPrompt, signal);
@@ -100,7 +104,7 @@ async function callAgentProvider(
   prompt: string,
   signal?: AbortSignal,
   agentProductPolicyContext?: AgentProductPolicyContext,
-  plain = false,
+  loop: DraftLoop = 'photo',
 ): Promise<string> {
   const { generateWithAgent } = await import('../../agentCli/index.js');
   const { wrapAsAgenticTask, AGENTIC_TIMEOUT_MS } = await import('../../agentCli/agenticEnvelope.js');
@@ -111,7 +115,7 @@ async function callAgentProvider(
   const result = await generateWithAgent(
     {
       provider: cliProvider,
-      prompt: plain ? prompt : wrapAsAgenticTask(prompt, 'photo'),
+      prompt: loop === 'none' ? prompt : wrapAsAgenticTask(prompt, loop),
       timeoutMs: AGENTIC_TIMEOUT_MS,
       signal,
     },
@@ -186,7 +190,7 @@ async function callClaudeProvider(
   prompt: string,
   textModel?: string,
   signal?: AbortSignal,
-  plain = false,
+  loop: DraftLoop = 'photo',
 ): Promise<string> {
   const apiKey = process.env.CLAUDE_API_KEY?.trim() || process.env.ANTHROPIC_API_KEY?.trim();
   if (!apiKey) throw new Error('[NarrativeBuilder] 환경설정에서 Claude API 키를 등록해 주세요.');
@@ -201,7 +205,7 @@ async function callClaudeProvider(
     {
       model,
       max_tokens: 16384,
-      messages: [{ role: 'user', content: plain ? prompt : wrapAsAgenticTask(prompt, 'photo') }],
+      messages: [{ role: 'user', content: loop === 'none' ? prompt : wrapAsAgenticTask(prompt, loop) }],
     },
     { signal },
   );
@@ -423,7 +427,7 @@ export interface PlacedNarrative {
 
 /** One short question to the chosen engine, without the drafting loop. */
 const askPlainly = (options: BuilderOptions) => (prompt: string): Promise<string> =>
-  callProvider('', prompt, options.provider ?? 'gemini', options.textModel, options.signal, options.agentProductPolicyContext, true);
+  callProvider('', prompt, options.provider ?? 'gemini', options.textModel, options.signal, options.agentProductPolicyContext, 'none');
 
 /**
  * Writes the article and says where every photo stands.
@@ -444,12 +448,14 @@ export async function buildPlacedNarrative(
     options.textModel,
     options.signal,
     options.agentProductPolicyContext,
+    isBusinessMode(plan.mode) ? 'shop-photo' : 'photo',
   );
   if (!rawResponse || !rawResponse.trim()) {
     throw new Error('[NarrativeBuilder] AI provider returned empty response.');
   }
 
-  const draft = parseNarrativeJson(rawResponse);
+  const answer = parseNarrativeJson(rawResponse);
+  const draft = isBusinessMode(plan.mode) && answer.title ? { ...answer, title: withoutTrailingName(String(answer.title).trim(), options.businessInfo?.name) } : answer;
   const written = Array.isArray(draft.sections) ? draft.sections : [];
   const numbers = photoNumbers(plan, options.photoOrder);
   const placed = isBusinessMode(plan.mode) ? placeByWriter(written, plan, numbers) : placeByGroups(written, plan, numbers, options.context?.place);

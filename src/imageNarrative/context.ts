@@ -6,6 +6,11 @@ const CONTEXT_LIMITS = {
   mainPeople: 180,
   place: 180,
   occasion: 180,
+  customerSaid: 300,
+  hardPart: 300,
+  customerAfter: 300,
+  lessNeeded: 300,
+  paid: 120,
   /*
    * [2026-09-09] 1000 -> 2000 -> 5000.
    *
@@ -26,6 +31,11 @@ const CONTEXT_LABELS: Array<readonly [keyof ImageNarrativeContext, string]> = [
   ['mainPeople', '주요 인물'],
   ['place', '장소'],
   ['occasion', '상황'],
+  ['customerSaid', '손님이 처음 한 말'],
+  ['hardPart', '제일 애먹은 것과 그렇게 한 까닭'],
+  ['customerAfter', '끝나고 손님이 한 말'],
+  ['lessNeeded', '안 해도 되는 경우'],
+  ['paid', '든 돈(공개해도 되는 값)'],
   ['notes', '상황·요청 내용'],
 ];
 
@@ -60,6 +70,11 @@ export function normalizeImageNarrativeContext(
     mainPeople: scrubSecrets(readContextString(value, 'mainPeople'), 'mainPeople'),
     place: scrubSecrets(readContextString(value, 'place'), 'place'),
     occasion: scrubSecrets(readContextString(value, 'occasion'), 'occasion'),
+    customerSaid: scrubSecrets(readContextString(value, 'customerSaid'), 'customerSaid'),
+    hardPart: scrubSecrets(readContextString(value, 'hardPart'), 'hardPart'),
+    customerAfter: scrubSecrets(readContextString(value, 'customerAfter'), 'customerAfter'),
+    lessNeeded: scrubSecrets(readContextString(value, 'lessNeeded'), 'lessNeeded'),
+    paid: scrubSecrets(readContextString(value, 'paid'), 'paid'),
     notes: scrubSecrets(readContextString(value, 'notes'), 'notes'),
   };
 

@@ -26,7 +26,11 @@ const SENSES = /향긋|(?:고소한|구수한|은은한)\s*(?:냄새|향)|냄새
 const SALES = /최선을\s*다하|꼼꼼[하히한]|정성(?:껏|을\s*다|스럽)|믿고\s*맡|만족도|만족하실|완벽[하히]|새롭게\s*(?:탄생|태어)|탈바꿈|고급스러|최고의|최상의|프리미엄|노하우|고객님의|환골탈태/u;
 /** A shop reading out its own flyer as if it were somebody else's. */
 const READS_OUT = /적혀\s*있|(?:안내|표시|기재)(?:돼|되어|하고)\s*있|(?:가격표|전단|안내문)(?:에는|에\s|를\s*보|을\s*보)/u;
-const HOLLOW = /(?:달라질|다를)\s*수\s*있|(?:확인|상담|문의)(?:해\s*보|하)(?:는|시는)\s*(?:것이|게|쪽이)\s*(?:좋|나)|수월(?:해|합|하)|도움이\s*(?:돼|되|될)/u;
+const HOLLOW = /(?:달라질|다를)\s*수\s*있|살펴볼\s*수\s*있|(?:확인|상담|문의)(?:해\s*보|하)(?:는|시는)\s*(?:것이|게|쪽이|편이)\s*(?:좋|나)|(?:않는|두는|하는|보는)\s*편이\s*(?:좋|나)|수월(?:해|합|하)|도움이\s*(?:돼|되|될)/u;
+/** A leaflet in the middle of the story: true of every house, so it is about nobody's. */
+const LECTURE = /(?:하는|보는|있는)\s*방법(?:이|도)\s*있|확인할\s*(?:항목|부분|점)|함께\s*(?:확인|살펴)/u;
+/** The request's own words in the article: "재료에 나온 범위에서 말씀드릴 수 있어요" (measured 2026-12-30). */
+const META = /재료(?:에|에는|에서)\s*(?:나온|나와|적힌|적혀)|글쓴이가\s*적|(?:제공|입력)(?:된|해\s*주신)\s*(?:정보|자료|재료|내용)|\[(?:사실|업체 정보|글자|마무리)[^\]]*\]|찾아본\s*답/u;
 /** The one sentence the medical law asks for says "다를 수 있어" itself. */
 const LAW_LINE = /의료광고법/u;
 const ADVICE_END = /(?:추천(?:해요|드려요|합니다|드립니다|드리고)|방문해\s*보(?:세요|시)|가\s*보(?:세요|시길)|들러\s*보(?:세요|시)|느껴\s*보(?:세요|시))/u;
@@ -36,6 +40,7 @@ const ACTING = /^(?:와|우와|헐|대박)(?=[\s,.!~])|멈칫|눈을\s*의심|�
 const SEEN = /사진(?:에|에는|에서|에서는)\s[^.\n]{1,60}보(?:여요|입니다|이네요|이죠|여서|였어요|였습니다)|[가-힣](?:이|가|도)\s*(?:잘\s*)?보(?:여요|입니다|이네요|이죠|였어요|였습니다)/u;
 
 const RULES: readonly Rule[] = [
+  { pattern: META, why: '글을 부탁할 때 쓴 말이 글에 섞였다. 그 문장을 뺀다' },
   { pattern: PICTURE_TALK, why: '사진을 말로 다시 설명한다. 보이는 것 말고 그때 일이나 달라진 점을 바로 말한다' },
   { pattern: GUIDE_TALK, why: '안내문 말투다. 글쓴이가 본 것, 한 것으로 말한다', only: 'personal' },
   { pattern: STOCK, why: '어느 글에나 붙는 분위기 말이다. 빼고 사실로만 말한다' },
@@ -44,6 +49,7 @@ const RULES: readonly Rule[] = [
   { pattern: SEEN, why: '손님도 보고 있는 것을 읽어 준다. 거기서 무엇이 문제였고 무엇을 했는지로 말한다', only: 'business' },
   { pattern: SALES, why: '홍보 문구다. 눈에 보이는 차이나 손님에게 달라지는 점으로 바꾼다', only: 'business' },
   { pattern: READS_OUT, why: '우리 전단인데 남의 것을 읽어 주듯 말한다. 값과 날짜를 바로 말한다', only: 'business' },
+  { pattern: LECTURE, why: '이야기를 끊는 안내문이다. 방금 이 집에서 벌어진 일에 붙여 "~면 ~예요" 한 문장으로 말하거나, 그 문장을 뺀다', only: 'business' },
   { pattern: HOLLOW, why: '알맹이 없는 말이다. 적힌 사실로 바꾸고, 바꿀 것이 없으면 그 문장을 뺀다', only: 'business' },
 ];
 /** A guess from looks is a guess, not a taste: "바삭해 보여요". */
@@ -55,6 +61,21 @@ const isTheirs = (hit: string, facts: string): boolean => {
   const word = hit.replace(/\s+/gu, '');
   return facts.includes(word) || (word.length >= 3 && facts.includes(word.slice(0, 3)));
 };
+
+/** What two rounds of repair left in: gone, when the line says something without it. */
+export function withoutLectures(text: string, facts: string): string {
+  const own = facts.replace(/\s+/gu, '');
+  const isLecture = (sentence: string): boolean => [LECTURE, HOLLOW].some((pattern) => { const hit = pattern.exec(sentence); return Boolean(hit) && !isTheirs(hit![0], own); }) && !LAW_LINE.test(sentence);
+  const kept = text.split('\n').map((row) => row.split(/(?<=[.!?])\s+/u).filter((sentence) => !isLecture(sentence)).join(' ')).filter(Boolean);
+  return kept.length > 0 ? kept.join('\n') : text;
+}
+
+/** Never the reader's business, whatever kind of post it is. */
+export function withoutMeta(text: string): string {
+  if (!META.test(text)) return text;
+  const kept = text.split('\n').map((row) => row.split(/(?<=[.!?])\s+/u).filter((sentence) => !META.test(sentence)).join(' ')).filter(Boolean);
+  return kept.length > 0 ? kept.join('\n') : text;
+}
 
 export function findPhotoTells(lines: readonly PhotoLine[], facts: string, business: boolean): PhotoTell[] {
   const own = facts.replace(/\s+/gu, '');
@@ -128,6 +149,13 @@ export function sayWe(text: string, name: string | undefined): string {
   if (own.length < 2) return text;
   const subject = new RegExp(`(?:저희\\s+)?${own.replace(/[.*+?^${}()|[\]\\]/gu, '\\$&')}(은|는|이|가|에서는|에서)(?=\\s)`, 'gu');
   return text.replace(subject, (_match, particle: string) => (/[은는]$/u.test(particle) ? '저희는' : '저희가'));
+}
+
+/** "부산 욕실 방수공사, 바닥을 다 걷은 까닭 한결타일": a name hung on the end of a title that is whole without it. */
+export function withoutTrailingName(title: string, name: string | undefined): string {
+  const own = String(name ?? '').trim();
+  const cut = own.length >= 2 && title.endsWith(own) ? title.slice(0, -own.length).replace(/[\s,|·:\-–—]+$/u, '') : title;
+  return cut.length >= 15 ? cut : title;
 }
 
 /** Lines that say again what an earlier line said, or close the way an earlier one closed. */

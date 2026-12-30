@@ -43,6 +43,16 @@ describe('사진 글 부탁문', () => {
     expect(buildPhotoPrompt(plan('promo', [{ visible_text: '연말 행사 / 20% 할인' }, {}, {}]))).toContain('[글자] 연말 행사 / 20% 할인');
   });
 
+  it('업체 정보는 적힌 사실만 넘긴다: 키워드 글의 지시(문의 시 확인, 업체명 제목 1회)는 따라오지 않는다', () => {
+    const text = buildPhotoPrompt(JOB, { businessInfo: { ...SHOP, serviceArea: 'nationwide', blogOwner: 'agency', promoAngle: '빠른 마감' }, context: { customerSaid: '물 샌다고 또 올라왔어요', customerAfter: '볼 낯이 생겼다' } });
+    expect(text).not.toMatch(/문의 시 확인|제목 1회|골고루 분산|입력 안 됨/u);
+    expect(text).toContain('글 시점: 대행 블로그');
+    expect(text).toContain('제목에 지역 이름을 넣지 않는다');
+    expect(text).toContain('이번 글에서 힘줄 것: 빠른 마감');
+    expect(text).toMatch(/\[빠지면 안 되는 손님의 말\]\n- 도입 첫 줄에 따옴표로: 물 샌다고 또 올라왔어요\n- .*볼 낯이 생겼다/u);
+    expect(buildPhotoPrompt(JOB, { businessInfo: { name: '바른치과', industry: '치과', phone: '02-123-4567' } })).toContain('체험담은 쓰지 않는다');
+  });
+
   it('업체 정보가 비었으면 지어내지 말라고 하고, 개인 글에는 업체 정보를 넘기지 않는다', () => {
     expect(buildPhotoPrompt(JOB)).toContain('적어 준 것이 없다');
     expect(buildPhotoPrompt(plan('daily', [{}, {}, {}]), { businessInfo: SHOP })).not.toContain('한결타일');
@@ -90,18 +100,22 @@ describe('사진 글 한 편이 만들어지는 길', () => {
   });
 
   it('빠뜨린 사진을 제자리에 넣고, 홍보 문구와 함께 그 줄만 다시 쓰게 한다', async () => {
-    answers.push(draft, JSON.stringify({ lines: [{ id: '1-2', text: '바닥을 걷어내고 말리던 중입니다.' }, { id: '1-3', text: '모서리까지 줄눈을 새로 넣었습니다.' }, { id: '1-1', text: '건드리면 안 되는 줄' }] }));
+    answers.push(draft, JSON.stringify({ lines: [{ id: '1-2', text: '바닥을 걷어내고 말리던 중입니다.' }, { id: '1-3', text: '모서리까지 줄눈을 새로 넣었습니다.' }, { id: '1-1', text: '건드리면 안 되는 줄' }, { id: 'end', text: '바닥을 밟을 때 덜컥거리면 언제부터 그랬는지 전화로 말해 주세요.' }] }));
+    answers.push(JSON.stringify({ add: [{ n: 1, text: '견적은 어디까지 뜯는 값인지 먼저 물어보세요.' }] }));
     const { buildPlacedNarrative } = await import('../imageNarrative/narrativeBuilder/builder');
     const { content, sections } = await buildPlacedNarrative(JOB, { businessInfo: SHOP, provider: 'gemini' });
-    expect(asked).toHaveLength(2);
+    expect(asked).toHaveLength(3);
+    expect(asked[2]).toContain('견적을 받을 때 어느 업체에나 물어볼 것');
     expect(asked[1]).toContain('★고칠 줄');
     // The repair goes out as it is, without the drafting loop around it.
     expect(asked[1]?.startsWith('아래는 사진과 함께 올라갈')).toBe(true);
     expect(sections[0]?.imageRefs).toEqual(['p1', 'p2', 'p3']);
-    expect(content.headings[0]?.summary).toBe('줄눈이 다 벌어져 있었습니다.\n\n바닥을 걷어내고 말리던 중입니다.\n\n모서리까지 줄눈을 새로 넣었습니다.');
+    expect(content.headings[0]?.summary).toBe('줄눈이 다 벌어져 있었습니다.\n\n바닥을 걷어내고 말리던 중입니다.\n\n모서리까지 줄눈을 새로 넣었습니다. 견적은 어디까지 뜯는 값인지 먼저 물어보세요.');
     expect(content.headings[0]?.title).toBe(sections[0]?.heading);
     expect(content.bodyPlain).toContain('모서리까지 줄눈을 새로 넣었습니다.');
     expect(content.bodyPlain).not.toContain('꼼꼼하게');
+    // The phone number is put back whatever the engine wrote.
+    expect(content.conclusion).toMatch(/언제부터 그랬는지 전화로 말해 주세요\.\n.*010-1234-5678$/u);
   });
 
   it('다시 쓰기가 실패해도 이미 쓴 글은 그대로 나온다', async () => {
