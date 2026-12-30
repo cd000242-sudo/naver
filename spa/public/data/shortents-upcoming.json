@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T01:09:30.911Z",
+ "builtAt": "2026-12-30T01:19:35.265Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,94 @@
    "sources": [
     "nate"
    ],
-   "articles90": 42,
-   "recent20": 7,
-   "press": 42,
-   "firstArticleAt": "2026-12-29T23:40:00.000Z",
+   "articles90": 39,
+   "recent20": 6,
+   "press": 39,
+   "firstArticleAt": "2026-12-29T23:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자, 차세대 오디세이 공개 … 게이밍 모니터 주사율 720Hz 지원",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-30T01:08:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050080.html"
+     "title": "4K로 360Hz, FHD로 680Hz… 삼성전자, 새 게이밍 모니터 공개",
+     "press": "ilovepc.co.kr",
+     "publishedAt": "2026-12-30T01:12:00.000Z",
+     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61815"
+    },
+    {
+     "title": "삼성전자, CES 2027서 2027년형 '오디세이 게이밍 모니터' 6종 공개",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-30T01:12:00.000Z",
+     "link": "http://www.breaknews.com/1265334"
     },
     {
      "title": "삼성전자, CES 2027서 차세대 오디세이 게이밍 모니터 공개...49형·32형 ...",
      "press": "thebigdata.co.kr",
      "publishedAt": "2026-12-30T01:08:00.000Z",
      "link": "https://www.thebigdata.co.kr/view.php?ud=2026123009140732140ecbf9426b_23"
+    }
+   ]
+  },
+  {
+   "keyword": "11월 생산 0.6%↓ 소비 감소",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 36,
+   "recent20": 7,
+   "press": 35,
+   "firstArticleAt": "2026-12-29T23:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "11월 소비 두 달 연속 뒷걸음질…대형마트·백화점 '한파'",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-30T01:18:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104138"
     },
     {
-     "title": "삼성전자, 2027년형 오디세이 게이밍 모니터 6종 공개",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-30T01:04:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318884"
+     "title": "11월 산업생산 0.6% ↑…소매판매 두 달째 감소",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-30T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941103?sid=101"
+    },
+    {
+     "title": "11월 산업생산 0.6% 반등…소비·설비투자는 두 달 연속 감소",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-30T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003502191?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은",
+   "sources": [
+    "google"
+   ],
+   "articles90": 47,
+   "recent20": 9,
+   "press": 34,
+   "firstArticleAt": "2026-12-29T23:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 최고인민회의서 시정연설…\"트럼프 여전히 좋은 감정\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-30T01:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014414193?sid=100"
+    },
+    {
+     "title": "'험악한 시대'라는 김정은 정세인식…핵보유·중러와 밀착 선택",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-30T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016527204?sid=100"
+    },
+    {
+     "title": "김정은 \"트럼프에 대한 내 반응? 좋은 감정 가지고 있어…한국은 무조건...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-30T01:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002472609?sid=100"
     }
    ]
   },
@@ -47,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 9,
-   "press": 36,
-   "firstArticleAt": "2026-12-29T23:40:00.000Z",
+   "articles90": 35,
+   "recent20": 2,
+   "press": 34,
+   "firstArticleAt": "2026-12-29T23:51:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "50세에 새신랑된다…3세 연하 연인과 결혼하는 연기파 배우",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-30T01:12:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1187544"
+    },
     {
      "title": "‘가족계획’ 박병은, 새신랑 된다…3월 비연예인 연인과 결혼식",
      "press": "khan.co.kr",
@@ -65,76 +135,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-30T00:59:00.000Z",
      "link": "https://m.entertain.naver.com/article/008/0005461794"
-    },
-    {
-     "title": "박병은, 내년 3월 비연예인 연인과 결혼",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-30T00:58:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313377"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은",
-   "sources": [
-    "google"
-   ],
-   "articles90": 44,
-   "recent20": 7,
-   "press": 32,
-   "firstArticleAt": "2026-12-29T23:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"트럼프에 좋은 감정, 한국은 무조건 배척\"…김정은 '통미봉남' 노골화",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-30T01:06:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325767&inflow=N"
-    },
-    {
-     "title": "북한 김정은, \"트럼프 대통령에 좋은 감정\"",
-     "press": "newstown.co.kr",
-     "publishedAt": "2026-12-30T01:03:00.000Z",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727147"
-    },
-    {
-     "title": "트럼프엔 “좋은 감정”, 韓엔 “무시”…김정은의 이중 메시지",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-30T01:02:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261230500082"
-    }
-   ]
-  },
-  {
-   "keyword": "11월 0.6% 감소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 32,
-   "recent20": 3,
-   "press": 31,
-   "firstArticleAt": "2026-12-29T23:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "숙박음식업 한파·소비↓...투자도 두 달째 감소",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-30T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453853?sid=101"
-    },
-    {
-     "title": "11월 산업생산 0.6% 반등…소비·설비투자는 뒷걸음",
-     "press": "nextdaily.co.kr",
-     "publishedAt": "2026-12-30T00:52:00.000Z",
-     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256462"
-    },
-    {
-     "title": "대졸 신입 채용 기업 70.6%…채용 문 열렸지만 인원은 줄었다",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-12-30T00:52:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94617"
     }
    ]
   },
@@ -143,30 +143,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
+   "articles90": 24,
    "recent20": 5,
-   "press": 28,
-   "firstArticleAt": "2026-12-29T23:42:00.000Z",
+   "press": 24,
+   "firstArticleAt": "2026-12-29T23:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대차·기아, 미국 50개 주정부와 8천만 달러에 합의",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-30T01:14:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127847"
+    },
+    {
+     "title": "“결함 숨기고 시간 끌었다”? 현대차·기아 美서 1066억 합의",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-30T01:10:00.000Z",
+     "link": "https://www.viva100.com/article/20261230500347"
+    },
     {
      "title": "현대차·기아, 美 엔진 결함 리콜 지연 분쟁…1065억원에 합의",
      "press": "asiatime.co.kr",
      "publishedAt": "2026-12-30T01:08:00.000Z",
      "link": "https://www.asiatime.co.kr/article/20261230500084"
-    },
-    {
-     "title": "현대차·기아, 美 엔진 결함 분쟁 1000억대 합의…“위법 인정 아냐”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-30T01:08:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612300053?mtm_campaign=naver"
-    },
-    {
-     "title": "현대차·기아, 엔진 이상 문제로 미 50개 주와 1000억 합의",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-30T01:02:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=647210"
     }
    ]
   },
@@ -175,30 +175,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 24,
+   "articles90": 23,
    "recent20": 6,
-   "press": 23,
-   "firstArticleAt": "2026-12-29T23:46:00.000Z",
+   "press": 22,
+   "firstArticleAt": "2026-12-29T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "제주대 총학생회장 탄핵 가결…임기 하루 앞두고 퇴진",
+     "press": "jejumaeil.net",
+     "publishedAt": "2026-12-30T01:18:00.000Z",
+     "link": "https://www.jejumaeil.net/news/articleView.html?idxno=408234"
+    },
+    {
+     "title": "탄핵 결의안에 ‘규탄’ 뺐다가…제주대 총학생회장, 되레 탄핵",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-30T01:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000372323?sid=102"
+    },
     {
      "title": "'조희대 탄핵 규탄' 나선 제주대생들, 총학생회장 탄핵...임기 하루 남기...",
      "press": "wikileaks-kr.org",
      "publishedAt": "2026-12-30T01:04:00.000Z",
      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197162"
+    }
+   ]
+  },
+  {
+   "keyword": "이란",
+   "sources": [
+    "google"
+   ],
+   "articles90": 21,
+   "recent20": 7,
+   "press": 17,
+   "firstArticleAt": "2026-12-30T00:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"이란이 쿠바에 드론 제공\" 이스라엘 첩보, 결정적 계기일까",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-30T01:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461802?sid=104"
     },
     {
-     "title": "\"총회 공정성 훼손\"...제주대 총학생회장 사상 첫 탄핵",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-30T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124742?sid=102"
+     "title": "미 의회조사국, 올해 한미관계 긴장 평가…대미투자·이란전 영향",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-30T01:07:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100825"
     },
     {
-     "title": "제주대 총학생회장 사상 첫 탄핵…학생 579명 중 441명 찬성",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-30T01:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252546"
+     "title": "트럼프, 이스라엘 첩보 믿고 쿠바 때렸나…'이란의 드론 제공설'",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-30T01:07:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000273"
     }
    ]
   },
@@ -207,10 +239,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-29T23:44:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T23:50:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -235,98 +267,66 @@
    ]
   },
   {
-   "keyword": "연세대 AI 커닝 20대 구속",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T23:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "다리 사이 폰으로 'AI 커닝'…연세대 편입 수험생 구속기로",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-30T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169646?sid=102"
-    },
-    {
-     "title": "경찰, 연세대 편입시험서 AI 커닝한 20대 男 구속영장",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-30T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697866?sid=102"
-    },
-    {
-     "title": "다리 사이로 AI 커닝…연세대 편입 시험서 딱 걸렸다",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-30T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005371291?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "네오위즈 피망 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 8,
+   "articles90": 11,
+   "recent20": 4,
+   "press": 10,
    "firstArticleAt": "2026-12-29T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "네오위즈 게임포털 '피망'서 5만7천명 정보유출...18일 늑장 공지 '눈총...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-30T01:18:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=208205"
+    },
+    {
+     "title": "네오위즈 피망 해킹…클라우드 접근 키 악용해 개인정보 유출, 탈퇴회원...",
+     "press": "dailysecu.com",
+     "publishedAt": "2026-12-30T01:10:00.000Z",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210594"
+    },
+    {
      "title": "네오위즈 게임 포털 ‘피망’ 해킹…회원 5만6926명 정보 유출",
      "press": "sentv.co.kr",
      "publishedAt": "2026-12-30T01:06:00.000Z",
      "link": "https://www.sentv.co.kr/article/view/sentv202612300056"
-    },
-    {
-     "title": "네오위즈 게임 포털 ‘피망’ 해킹...회원 5만7천명 개인정보 유출",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-30T01:04:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74946"
-    },
-    {
-     "title": "게임 포털 피망, 회원 5만6926명 개인정보 유출…회원번호·연계정보",
-     "press": "kado.net",
-     "publishedAt": "2026-12-30T00:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219808?sid=102"
     }
    ]
   },
   {
-   "keyword": "트럼프 쿠바 이란드론 첩보",
+   "keyword": "연세대 AI 커닝 20대 구속",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
+   "articles90": 9,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T23:48:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-29T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 이스라엘 첩보 믿고 쿠바 때렸나…'이란의 드론 제공설'",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-30T01:07:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261230000273"
+     "title": "경찰, 연세대 편입시험서 'AI 커닝' 20대 남성 구속영장 신청",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-30T01:14:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163845"
     },
     {
-     "title": "[美 쿠바 공습] \"트럼프, 작년 이스라엘서 쿠바 드론 위협 첩보 받아\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-30T00:44:00.000Z",
-     "link": "https://www.ajunews.com/view/20261230093502033"
+     "title": "'다리 사이 폰으로 커닝' 연세대 편입시험 AI 부정행위 20대 男 구속기로",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-30T00:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172117?sid=102"
     },
     {
-     "title": "이스라엘 \"쿠바, 이란 드론으로 트럼프 자택 공격할 수도\" 첩보",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-30T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432610?sid=104"
+     "title": "다리 사이 폰으로 'AI 커닝'…연세대 편입 수험생 구속기로",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-30T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001169646?sid=102"
     }
    ]
   },
@@ -335,10 +335,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 4,
+   "articles90": 7,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-29T23:42:00.000Z",
+   "firstArticleAt": "2026-12-30T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -368,7 +368,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-29T23:50:00.000Z",
    "exclusive": false,
@@ -430,7 +430,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 576,
+  "flagged": 577,
   "matched": 239,
   "avgLeadMin": 331,
   "recent": [
