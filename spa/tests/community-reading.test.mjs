@@ -102,6 +102,10 @@ test('공지사항: newest versions, buttons with counts, rows under their dates
     assert.match(html, /Orbit 최신<\/small><span><b>v3\.1<\/b>/);
     assert.match(html, /aria-pressed="true">전체 <em>3<\/em>/);
     assert.equal(count(html, /class="rd-day"/g), 2);
+    assert.match(html, /등록일<\/span><span>구분<\/span><span>버전<\/span><span>공지 제목/);
+    assert.match(html, /class="rd-about" data-kind="orbit">Orbit<\/span><span class="rd-version">v3\.1/);
+    assert.equal(count(html, /class="rd-version"/g), 3);
+    assert.doesNotMatch(draw({ board: 'notice', feed: { status: 'ready' } }, []), /공지 제목/);
     assert.match(html, /자료 1개 받기/);
     assert.match(html, /<em class="rd-must">중요<\/em>/);
     assert.doesNotMatch(html, /<img src="?x/);

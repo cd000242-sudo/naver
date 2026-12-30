@@ -8,12 +8,13 @@ import { warmPost } from '../../../lib/publishedPost';
 import { useBoardArchive } from '../../../lib/useBoardArchive';
 import type { Feed } from '../../../lib/useBoardFeed';
 import { LocalState, Skeleton } from '../PostList';
+import { ShellIcon } from '../../ShellIcons';
 import NewsBoard from './NewsBoard';
 import NoticeBoard from './NoticeBoard';
 
 const HEADS: Record<string, { title: string; note: string }> = {
     news: { title: '최근 소식', note: '블로그 하는 분께 필요한 AI · 네이버 · 구글 소식만 골라 정리합니다' },
-    notice: { title: '공지사항', note: '내가 쓰는 프로그램만 골라 보세요' },
+    notice: { title: '공지사항', note: '' },
 };
 /** Newest posts whose text is fetched while the reader is still looking at the titles. */
 const WARM = 3;
@@ -58,11 +59,11 @@ function ReadingList({ board, page, feed, hrefOf, actions = null, moderator = fa
     const failed = feed.status === 'error';
     const waiting = rows.length === 0 && !failed && (feed.status === 'loading' || archive.state === 'loading');
     return (
-        <div className="rd-list" onClickCapture={keepPlace}>
+        <div className="rd-list" data-board={board} onClickCapture={keepPlace}>
             <header className="rd-head">
                 <div>
-                    <h1>{head.title}</h1>
-                    <p>{head.note}</p>
+                    <h1>{board === 'notice' && <span className="rd-speaker"><ShellIcon name="megaphone" size={29} /></span>}{head.title}</h1>
+                    {head.note && <p>{head.note}</p>}
                 </div>
                 <div className="cm-head-actions">{actions}</div>
             </header>
