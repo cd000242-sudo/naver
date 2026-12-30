@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T01:39:42.228Z",
+ "builtAt": "2026-12-30T01:49:46.715Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "마지막 거래일 하락",
@@ -16,10 +16,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 66,
-   "recent20": 7,
-   "press": 58,
-   "firstArticleAt": "2026-12-30T00:14:00.000Z",
+   "articles90": 56,
+   "recent20": 3,
+   "press": 50,
+   "firstArticleAt": "2026-12-30T00:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,30 +48,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 44,
-   "recent20": 5,
-   "press": 44,
-   "firstArticleAt": "2026-12-30T00:10:00.000Z",
+   "articles90": 42,
+   "recent20": 8,
+   "press": 42,
+   "firstArticleAt": "2026-12-30T00:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자, CES 2027서 게이밍 모니터 ‘오디세이’ 6종 공개",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-30T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214827?sid=105"
+     "title": "삼성전자, 내달 4일 차세대 '오디세이 게이밍 모니터' 6종 공개",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-30T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/076/0004479520?sid=101"
     },
     {
-     "title": "삼성전자, 49인치 360Hz OLED 모니터 공개",
-     "press": "thelec.kr",
-     "publishedAt": "2026-12-30T01:28:00.000Z",
-     "link": "https://www.thelec.kr/news/articleView.html?idxno=67593"
+     "title": "[산업계 동향] 삼성전자ㆍLG전자ㆍ고려아연 (12.30)",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-30T01:46:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=807317"
     },
     {
-     "title": "삼성전자, CES서 차세대 오디세이 게이밍 모니터 6종 공개",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-30T01:24:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42537"
+     "title": "삼성전자, 최대 720Hz 게이밍 모니터 공개…프리미엄 시장 공략",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-30T01:44:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577190913449"
     }
    ]
   },
@@ -83,92 +83,91 @@
    "articles90": 48,
    "recent20": 8,
    "press": 33,
-   "firstArticleAt": "2026-12-30T00:12:00.000Z",
+   "firstArticleAt": "2026-12-30T00:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 \"아직도 트럼프에 좋은 감정...韓은 철저히 배척\" 外 [오늘의 주...",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-30T01:38:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252558"
+     "title": "[인사이트 뉴스] 김정은 \"트럼프에 아직 좋은 감정\"…한국엔 \"철저한 무...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-30T01:48:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10205"
     },
     {
-     "title": "김정은, 최고인민회의 대의원들과 기념촬영",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T01:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527343?sid=100"
+     "title": "김정은 \"트럼프에 좋은 감정⋯한국은 무조건 배척\"",
+     "press": "news.cpbc.co.kr",
+     "publishedAt": "2026-12-30T01:48:00.000Z",
+     "link": "https://news.cpbc.co.kr/article/1178085?division=NAVER"
     },
     {
-     "title": "김정은이 꺼낸 '지하배치형 ICBM'…北, 전략핵 운용체계 재편하나",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T01:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372078?sid=100"
+     "title": "김정은, 쿠바 공격 맹비난 트럼프에게는 \"좋은 감정\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-30T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862486?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "첸백시 전속계약 종료",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 34,
+   "recent20": 9,
+   "press": 31,
+   "firstArticleAt": "2026-12-30T01:06:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SM \"첸백시, 내년부터 엑소 멤버 아냐… 명칭·음원 사용 불가\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-30T01:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000974454"
+    },
+    {
+     "title": "엑소 첸백시, 내년 1월 7일 SM과 계약 종료…팀 떠난다",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-30T01:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001894273?sid=103"
+    },
+    {
+     "title": "SM “백현·첸·시우민, 더 이상 엑소 멤버 아니다”..1월 7일 계약 종료",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-30T01:42:00.000Z",
+     "link": "http://www.breaknews.com/1265372"
     }
    ]
   },
   {
    "keyword": "11월 0.6% 감소",
    "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 28,
-   "firstArticleAt": "2026-12-30T00:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "생산 반등했지만 소비·투자 두달째 감소…고금리·고물가에 닫히는 지...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T01:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372117?sid=101"
-    },
-    {
-     "title": "11월 모든 상품 판매, 6년 9개월만에 두달 연속 감소",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-30T01:32:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240699"
-    },
-    {
-     "title": "11월 생산·건설은 늘었는데… 소비는 두 달째 감소",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-30T01:32:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663799"
-    }
-   ]
-  },
-  {
-   "keyword": "AI 에이전트 금융거래 실증",
-   "sources": [
-    "daum"
+    "signal.bz"
    ],
    "articles90": 27,
-   "recent20": 6,
-   "press": 25,
-   "firstArticleAt": "2026-12-30T01:00:00.000Z",
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-30T00:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 이체·결제 내년 1분기 실증…쇼핑 AI는 카드번호 접근 제한",
-     "press": "raonnews.com",
-     "publishedAt": "2026-12-30T01:38:00.000Z",
-     "link": "https://www.raonnews.com/news/article.html?no=64033"
+     "title": "소비·투자 두 달째 동반 감소...11월 산업생산 0.6%↑",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-30T01:44:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107803"
     },
     {
-     "title": "AI 에이전트 금융거래 실증, 내년 1분기 추진…계좌이체·결제부터 시작",
-     "press": "rapportian.com",
-     "publishedAt": "2026-12-30T01:36:00.000Z",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=244239"
+     "title": "고물가·고금리에 얼어붙은 소비…설비투자도 두달째 감소(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-30T01:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016527373?sid=101"
     },
     {
-     "title": "AI가 계좌이체·보험 가입까지…금융시장 대전환 예고",
-     "press": "mstoday.co.kr",
-     "publishedAt": "2026-12-30T01:34:00.000Z",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200926"
+     "title": "11월 산업생산 0.6% 반등에도 소비·설비투자 동반 감소",
+     "press": "factin.co.kr",
+     "publishedAt": "2026-12-30T01:40:00.000Z",
+     "link": "https://www.factin.co.kr/news/articleView.html?idxno=7641"
     }
    ]
   },
@@ -178,30 +177,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 24,
-   "recent20": 7,
-   "press": 20,
+   "articles90": 28,
+   "recent20": 9,
+   "press": 24,
    "firstArticleAt": "2026-12-30T00:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대전 선화동 중고가전 매장서 화재…요양병원 환자 180명 긴급 대피",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-30T01:38:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=880505"
+     "title": "대전 상가서 검은 연기 치솟아…요양병원 환자 180명 대피",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-30T01:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432674?sid=102"
     },
     {
-     "title": "대전 선화동 상가 화재…옆 건물 요양병원 180명 대피",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-30T01:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002839162?sid=102"
+     "title": "대전 선화동 건물서 화재…인근 요양병원 환자 180명 긴급대피",
+     "press": "kado.net",
+     "publishedAt": "2026-12-30T01:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219814?sid=102"
     },
     {
-     "title": "[속보] 대전 선화동서 화재…요양병원 환자 180명 '긴급 대피'",
-     "press": "bzeronews.com",
-     "publishedAt": "2026-12-30T01:32:00.000Z",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=827417"
+     "title": "대전 중구 건물 화재 진화 중…인근 요양병원 환자 180명 대피",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-30T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414134?sid=102"
     }
    ]
   },
@@ -211,10 +210,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-30T00:24:00.000Z",
+   "articles90": 21,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-30T00:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -243,62 +242,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 17,
-   "press": 13,
+   "articles90": 28,
+   "recent20": 15,
+   "press": 16,
    "firstArticleAt": "2026-12-30T00:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "홈플러스 투자 피해자들, '12대1' 기소 권고 외면한 공소청에 항고...\"기...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-30T01:38:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=208206"
+     "title": "홈플러스 단기사채 피해자들, '김병주 불기소'에 항고…\"수용 불가\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-30T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014414372?sid=102"
     },
     {
-     "title": "김병주 MBK 회장 '불기소' 불복…전단채 피해자 항고장 제출",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T01:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372118?sid=102"
+     "title": "'홈플러스 사태' 김병주 회장 불기소…피해자 항고장 제출",
+     "press": "ftoday.co.kr",
+     "publishedAt": "2026-12-30T01:42:00.000Z",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=373171"
     },
     {
-     "title": "홈플러스 단기사채 피해자 김병주 불기소 처분에 항고",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-30T01:36:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368234"
-    }
-   ]
-  },
-  {
-   "keyword": "우주소녀 설아 전속계약",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-30T00:11:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우주소녀 설아, PMG 코리아와 전속계약…티파니 영과 한솥밥",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T01:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009371970"
-    },
-    {
-     "title": "설아, 15년 인연 뒤 새 출발…티파니 영 소속사에 둥지",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-30T00:52:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634256"
-    },
-    {
-     "title": "우주소녀 설아, PMG 코리아와 전속계약 체결…새로운 도약 예고",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-30T00:32:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639995"
+     "title": "12대 1 기소 권고 외면한 공소청…MBK 김병주 불기소 논란 증폭",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-30T01:40:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125197"
     }
    ]
   },
@@ -307,13 +274,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 2,
    "press": 5,
    "firstArticleAt": "2026-12-30T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[신년사] 이지애 동구의회 의장, 통합시대 자치권 수호·민생 의정 강화",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-30T01:40:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522457"
+    },
     {
      "title": "전남광주 동구, AI 미래산업·민생경제 중심 조직개편…공무원 19명 증원",
      "press": "thefairnews.co.kr",
@@ -325,44 +298,38 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-30T01:29:00.000Z",
      "link": "https://www.newspim.com/news/view/20261230000484"
-    },
-    {
-     "title": "대구 동구, 2027 정미년 새해맞이 '동구 해맞이 행사' 개최",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-30T00:44:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127833"
     }
    ]
   },
   {
-   "keyword": "서울교대 탄핵소추 규탄",
+   "keyword": "경유",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
+   "articles90": 5,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-30T00:22:00.000Z",
+   "firstArticleAt": "2026-12-30T00:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "홍익대·명지대·국민대도 '대법원장 탄핵 규탄' 결의",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-30T01:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000566423?sid=102"
+     "title": "전주대~서울남부 시외버스, 국민연금공단 경유 '신설'",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-30T01:47:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000524"
     },
     {
-     "title": "'탄핵 규탄' 결의안 채택 대학 72곳...오늘 30곳 열려",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-30T00:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453840?sid=102"
+     "title": "전주대∼서울 시외버스, 내달 11일부터 국민연금공단 경유",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-30T01:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016527290?sid=102"
     },
     {
-     "title": "선배 비판한 홍익대, 타임어택 성공한 인하대…밤새 커진 대학가 규탄 ...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-30T00:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697867?sid=102"
+     "title": "작년 자동차 검사 5대 중 1대 부적합…화물·경유차 적합률 낮아",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-30T01:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016527184?sid=101"
     }
    ]
   },
@@ -397,45 +364,13 @@
      "link": "https://m.entertain.naver.com/article/469/0000974432"
     }
    ]
-  },
-  {
-   "keyword": "민생 법안 밤샘 농성",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-30T00:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "與 \"국힘 필리버스터는 민생 방해…일몰 법안 처리 협조해야\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014414152?sid=100"
-    },
-    {
-     "title": "민생법안 처리 촉구 농성하는 한병도 원내대표",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-30T00:54:00.000Z",
-     "link": "https://vop.co.kr/A00001698392.html"
-    },
-    {
-     "title": "민생·일몰법 연내 처리 로텐더홀 농성하는 한병도",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-30T00:54:00.000Z",
-     "link": "https://vop.co.kr/A00001698393.html"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 583,
-  "matched": 247,
-  "avgLeadMin": 334,
+  "matched": 245,
+  "avgLeadMin": 307,
   "recent": [
    {
     "keyword": "이스라엘",
