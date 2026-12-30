@@ -59,10 +59,10 @@ export async function blogProfileBuildForm(account: BlogProfileFormAccount, done
     : '아직 설정이 없습니다. 지금은 계정 기본값(말투 · 카테고리 · 키워드)으로 글을 씁니다. 독자와 주제만 넣어도 시작할 수 있어요.';
   form.append(blogProfileEl('div', 'font-size:0.82rem;line-height:1.6;color:var(--text-muted,#cbd5e1);margin-bottom:0.8rem;', head));
   if ((reply as { blogKnown?: boolean }).blogKnown === false) {
-    form.append(blogProfileEl('div', 'font-size:0.84rem;color:#fcd34d;margin-bottom:0.8rem;', '이 계정의 블로그 주소 칸에 이름만 있습니다. [수정]에서 blog.naver.com/아이디 주소를 넣어야 설정과 성과를 이 블로그에 연결할 수 있어요(로그인 아이디와 블로그 주소가 다를 수 있습니다).'));
+    form.append(blogProfileEl('div', 'font-size:0.84rem;color:var(--nv-amber);margin-bottom:0.8rem;', '이 계정의 블로그 주소 칸에 이름만 있습니다. [수정]에서 blog.naver.com/아이디 주소를 넣어야 설정과 성과를 이 블로그에 연결할 수 있어요(로그인 아이디와 블로그 주소가 다를 수 있습니다).'));
   }
   if (reply.warning === 'BLOG_PROFILE_BINDING_MISMATCH') {
-    form.append(blogProfileEl('div', 'font-size:0.84rem;color:#fcd34d;margin-bottom:0.8rem;', '저장된 설정은 다른 블로그 주소로 만든 것이라 지금은 쓰지 않습니다. 이 블로그에 맞게 다시 저장해 주세요.'));
+    form.append(blogProfileEl('div', 'font-size:0.84rem;color:var(--nv-amber);margin-bottom:0.8rem;', '저장된 설정은 다른 블로그 주소로 만든 것이라 지금은 쓰지 않습니다. 이 블로그에 맞게 다시 저장해 주세요.'));
   }
 
   const intentBox = blogProfileEl('fieldset', 'border:1px solid rgba(148,163,184,0.3);border-radius:8px;padding:0.5rem 0.7rem;margin:0 0 0.8rem;');

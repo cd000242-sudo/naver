@@ -30,8 +30,8 @@ function blogPerformanceRender(target: HTMLElement, summary: BlogPerformanceSumm
   for (const w of windows) {
     const line = `${BLOG_PERFORMANCE_WINDOW_TEXT[w.window] || w.window}: 측정 ${w.measured}편 · 미수집 ${w.missing}편 · 조회수 중앙값 ${w.medianPv ?? '—'} · 홈판 유입 중앙값 ${w.medianHomefeed ?? '—'}`;
     target.append(blogPerformanceEl('div', 'margin-bottom:0.25rem;', line));
-    if (w.top[0]) target.append(blogPerformanceEl('div', 'margin-left:0.8rem;color:#6ee7b7;', `잘된 글: ${w.top[0].title} (${w.top[0].pv})`));
-    if (w.low[0]) target.append(blogPerformanceEl('div', 'margin-left:0.8rem;color:#fcd34d;margin-bottom:0.3rem;', `약한 글: ${w.low[0].title} (${w.low[0].pv})`));
+    if (w.top[0]) target.append(blogPerformanceEl('div', 'margin-left:0.8rem;color:var(--nv-green-text);', `잘된 글: ${w.top[0].title} (${w.top[0].pv})`));
+    if (w.low[0]) target.append(blogPerformanceEl('div', 'margin-left:0.8rem;color:var(--nv-amber);margin-bottom:0.3rem;', `약한 글: ${w.low[0].title} (${w.low[0].pv})`));
   }
   for (const caveat of summary.digest?.caveats || []) target.append(blogPerformanceEl('div', 'font-size:0.76rem;color:var(--text-muted,#94a3b8);', `· ${caveat}`));
 }

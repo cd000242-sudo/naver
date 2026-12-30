@@ -19,7 +19,7 @@ const ACCOUNT_CONNECT_STATUS_TIMEOUT_MS = 5_000;
 const ACCOUNT_CONNECT_GUIDE = '비밀번호는 앱이 입력하지 않습니다. 열린 크롬 창에서 직접 로그인하세요. 로그인은 이 PC의 계정 전용 크롬에 저장돼 다음 발행 때 그대로 씁니다.';
 const ACCOUNT_CONNECT_EMPTY_KEY = '네이버 아이디를 먼저 입력해주세요.';
 const ACCOUNT_CONNECT_TONES: Record<AccountConnectTone, string> = {
-  ok: 'color:#6ee7b7;background:rgba(16,185,129,0.15);', warn: 'color:#fcd34d;background:rgba(245,158,11,0.18);', unknown: 'color:#cbd5e1;background:rgba(148,163,184,0.18);',
+  ok: 'color:var(--nv-green-text);background:rgba(16,185,129,0.15);', warn: 'color:var(--nv-amber);background:rgba(245,158,11,0.18);', unknown: 'color:#cbd5e1;background:rgba(148,163,184,0.18);',
 };
 const ACCOUNT_CONNECT_LABELS: Record<string, { text: string; tone: AccountConnectTone }> = {
   'login-required': { text: '로그인 필요', tone: 'warn' }, challenge: { text: '본인확인 필요', tone: 'warn' },

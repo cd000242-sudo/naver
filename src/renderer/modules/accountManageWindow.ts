@@ -29,7 +29,7 @@ const ACCOUNT_MANAGE_STATUS_TIMEOUT_MS = 5_000;
 // The stop codes the in-place pause panel can resolve (its own copy table); any other stop gets no [풀기].
 const ACCOUNT_MANAGE_STOP_CODES = new Set(['LOGIN_REQUIRED', 'LOGIN_CHALLENGE', 'ACCOUNT_PROTECTED', 'NETWORK_WAIT', 'ACCOUNT_MISMATCH', 'PUBLISH_OUTCOME_UNKNOWN']);
 const ACCOUNT_MANAGE_BUTTON_IDS = ['main-manage-accounts-btn', 'ma-manage-accounts-inline'];
-const ACCOUNT_MANAGE_TONES = { ok: 'color:#6ee7b7;background:rgba(16,185,129,0.15);', stop: 'color:#fcd34d;background:rgba(245,158,11,0.18);', unknown: 'color:#cbd5e1;background:rgba(148,163,184,0.18);' };
+const ACCOUNT_MANAGE_TONES = { ok: 'color:var(--nv-green-text);background:rgba(16,185,129,0.15);', stop: 'color:var(--nv-amber);background:rgba(245,158,11,0.18);', unknown: 'color:#cbd5e1;background:rgba(148,163,184,0.18);' };
 const ACCOUNT_MANAGE_FOCUSABLE = 'button:not([disabled]), input:not([disabled]), a[href]';
 const ACCOUNT_MANAGE_INTRO = '저장된 발행 계정의 별명, 블로그 주소, 네이버 아이디, 비밀번호를 고치거나 계정을 삭제합니다.';
 

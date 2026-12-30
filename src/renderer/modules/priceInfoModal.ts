@@ -2088,15 +2088,15 @@ async function refreshApiCostDashboard(): Promise<void> {
     let html = '';
 
     // 헤더: 총 비용 요약
-    html += `<div style="background:linear-gradient(135deg,rgba(30,34,55,0.98),rgba(25,20,50,0.98));border:1px solid rgba(147,51,234,0.3);border-radius:12px;padding:14px 16px;margin-bottom:12px;">`;
+    html += `<div style="background:var(--nv-sunken);border:1px solid var(--nv-line);border-radius:12px;padding:14px 16px;margin-bottom:12px;">`;
     html += `<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">`;
-    html += `<span style="font-size:0.85rem;font-weight:700;color:#e2e8f0;">📊 통합 API 비용 대시보드</span>`;
-    html += `<button id="api-cost-refresh-btn" style="padding:2px 8px;border-radius:4px;border:1px solid rgba(255,255,255,0.2);background:rgba(255,255,255,0.08);color:#94a3b8;font-size:0.7rem;cursor:pointer;" title="새로고침">🔄</button>`;
+    html += `<span style="font-size:0.85rem;font-weight:700;color:var(--nv-ink);">📊 통합 API 비용 대시보드</span>`;
+    html += `<button id="api-cost-refresh-btn" style="padding:2px 8px;border-radius:4px;border:1px solid rgba(255,255,255,0.2);background:rgba(255,255,255,0.08);color:var(--nv-ink-3);font-size:0.7rem;cursor:pointer;" title="새로고침">🔄</button>`;
     html += `</div>`;
     html += `<div style="text-align:center;">`;
-    const costColor = totalCost > 10 ? '#ef4444' : totalCost > 5 ? '#f59e0b' : '#22c55e';
+    const costColor = totalCost > 10 ? 'var(--nv-red)' : totalCost > 5 ? 'var(--nv-amber)' : 'var(--nv-green-text)';
     html += `<div style="font-size:1.8rem;font-weight:800;color:${costColor};letter-spacing:-1px;">${fmtCost(totalCost)}</div>`;
-    html += `<div style="font-size:0.72rem;color:#94a3b8;">총 ${totalCalls.toLocaleString()}회 호출 | ${activeProviders.filter(p => p.usage.totalCalls > 0).length}개 제공자 활성</div>`;
+    html += `<div style="font-size:0.72rem;color:var(--nv-ink-3);">총 ${totalCalls.toLocaleString()}회 호출 | ${activeProviders.filter(p => p.usage.totalCalls > 0).length}개 제공자 활성</div>`;
     html += `</div>`;
     html += `</div>`;
 
@@ -2112,11 +2112,11 @@ async function refreshApiCostDashboard(): Promise<void> {
       html += `<div style="background:rgba(255,255,255,0.04);border:1px solid ${borderCol};border-radius:8px;padding:8px 10px;opacity:${opacity};">`;
       html += `<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">`;
       html += `<span style="font-size:0.75rem;font-weight:600;color:${meta.color};">${meta.icon} ${meta.label}</span>`;
-      html += `<span style="font-size:0.82rem;font-weight:700;color:#e2e8f0;">${fmtCost(cost)}</span>`;
+      html += `<span style="font-size:0.82rem;font-weight:700;color:var(--nv-ink);">${fmtCost(cost)}</span>`;
       html += `</div>`;
 
       // 상세 정보
-      html += `<div style="font-size:0.68rem;color:#94a3b8;line-height:1.4;">`;
+      html += `<div style="font-size:0.68rem;color:var(--nv-ink-3);line-height:1.4;">`;
       if (calls > 0) {
         html += `${calls.toLocaleString()}회 호출`;
         if (meta.type === 'text') {
@@ -2135,8 +2135,8 @@ async function refreshApiCostDashboard(): Promise<void> {
 
     // 하단: 안내 + 전체 초기화
     html += `<div style="display:flex;justify-content:space-between;align-items:center;">`;
-    html += `<div style="font-size:0.68rem;color:#64748b;line-height:1.4;">⚠️ 앱 실행 중 추적된 <b>추정치</b>입니다.</div>`;
-    html += `<button id="api-cost-reset-all-btn" style="padding:2px 10px;border-radius:4px;border:1px solid rgba(239,68,68,0.3);background:rgba(239,68,68,0.1);color:#fca5a5;font-size:0.7rem;cursor:pointer;">🔄 전체 초기화</button>`;
+    html += `<div style="font-size:0.68rem;color:var(--nv-ink-3);line-height:1.4;">⚠️ 앱 실행 중 추적된 <b>추정치</b>입니다.</div>`;
+    html += `<button id="api-cost-reset-all-btn" style="padding:2px 10px;border-radius:4px;border:1px solid rgba(239,68,68,0.3);background:rgba(239,68,68,0.1);color:var(--nv-red);font-size:0.7rem;cursor:pointer;">🔄 전체 초기화</button>`;
     html += `</div>`;
 
     container.innerHTML = html;
@@ -2152,6 +2152,6 @@ async function refreshApiCostDashboard(): Promise<void> {
       } catch { toastManager.error('초기화 실패'); }
     });
   } catch (err: any) {
-    container.innerHTML = `<div style="text-align:center;padding:12px;color:#fca5a5;font-size:0.82rem;">❌ 오류: ${err?.message || '알 수 없는 오류'}</div>`;
+    container.innerHTML = `<div style="text-align:center;padding:12px;color:var(--nv-red);font-size:0.82rem;">❌ 오류: ${err?.message || '알 수 없는 오류'}</div>`;
   }
 }

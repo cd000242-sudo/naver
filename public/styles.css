@@ -3906,7 +3906,7 @@ select option {
 /* User photo context */
 .image-narrative-context-section {
   padding: 0.75rem;
-  background: rgba(15, 23, 42, 0.28);
+  background: var(--nv-sunken);
   border: 1px solid rgba(148, 163, 184, 0.18);
   border-radius: var(--radius-sm);
 }

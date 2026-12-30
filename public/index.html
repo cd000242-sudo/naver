@@ -1054,10 +1054,10 @@
 
                         <!-- [2026-05-27] 개인 프롬프트 작성 모달 -->
                         <div id="custom-prompt-modal" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.7); z-index: 10050; justify-content: center; align-items: center; backdrop-filter: blur(4px);">
-                            <div style="max-width: 720px; width: 92%; max-height: 88vh; display: flex; flex-direction: column; background: linear-gradient(165deg, #1a1a2e 0%, #16213e 100%); border: 2px solid rgba(99, 102, 241, 0.5); border-radius: 16px; box-shadow: 0 25px 60px rgba(0,0,0,0.6);">
+                            <div style="max-width: 720px; width: 92%; max-height: 88vh; display: flex; flex-direction: column; background: var(--nv-card); border: 1px solid var(--nv-line); color: var(--nv-ink); border-radius: 16px; box-shadow: 0 25px 60px rgba(0,0,0,0.6);">
                                 <div style="padding: 1.25rem 1.5rem; border-bottom: 1px solid rgba(99, 102, 241, 0.2); display: flex; justify-content: space-between; align-items: center;">
-                                    <h3 style="margin: 0; font-size: 1.1rem; font-weight: 700; color: #c7d2fe; display: flex; align-items: center; gap: 0.5rem;">
-                                        🎯 개인 프롬프트 작성 — <span id="custom-prompt-modal-mode-label" style="color: #818cf8;">SEO</span> 모드
+                                    <h3 style="margin: 0; font-size: 1.1rem; font-weight: 700; color: var(--nv-ink); display: flex; align-items: center; gap: 0.5rem;">
+                                        🎯 개인 프롬프트 작성 — <span id="custom-prompt-modal-mode-label" style="color: var(--nv-select-ink);">SEO</span> 모드
                                     </h3>
                                     <button type="button" id="custom-prompt-modal-close" style="background: none; border: none; color: #9ca3af; font-size: 1.5rem; cursor: pointer; padding: 0 0.25rem;">×</button>
                                 </div>
@@ -1067,7 +1067,7 @@
                                     </p>
                                     <textarea id="custom-prompt-modal-input"
                                         placeholder="예: '1인 가구 30대 직장인이 다이슨 V15를 1년 사용한 후기. 단점 위주로 솔직하게 쓰고, 가격 부담을 강조하되 결론은 만족도 위주로 마무리. 본문 1800자, 소제목 5개, 친근한 톤.'"
-                                        style="width: 100%; min-height: 320px; padding: 1rem; background: #0f172a; border: 2px solid rgba(99, 102, 241, 0.3); border-radius: 8px; color: #e2e8f0; font-size: 0.9rem; resize: vertical; font-family: inherit; line-height: 1.6;"></textarea>
+                                        style="width: 100%; min-height: 320px; padding: 1rem; background: var(--nv-card); border: 1px solid var(--nv-line); border-radius: 8px; color: var(--nv-ink); font-size: 0.9rem; resize: vertical; font-family: inherit; line-height: 1.6;"></textarea>
                                     <div style="margin-top: 0.5rem; display: flex; justify-content: space-between; font-size: 0.72rem; color: #94a3b8;">
                                         <span id="custom-prompt-modal-count">0자</span>
                                         <span>💡 productInfo/businessInfo는 user 메시지에 자동 첨부됩니다.</span>
@@ -2689,7 +2689,7 @@
                                     style="min-width:0; height:40px; padding:0 0.7rem; border:1px solid var(--border-medium); border-radius:6px; background:var(--bg-primary); color:var(--text-strong);">
                             </label>
                             <button type="button" id="content-policy-verify-test-btn"
-                                style="height:40px; padding:0 1rem; border:1px solid #3b82f6; border-radius:6px; background:rgba(59,130,246,.12); color:#60a5fa; font-weight:800; cursor:pointer;">노출 검증</button>
+                                style="height:40px; padding:0 1rem; border:1px solid #3b82f6; border-radius:6px; background:rgba(59,130,246,.12); color:var(--nv-blue); font-weight:800; cursor:pointer;">노출 검증</button>
                         </div>
                         <div id="content-policy-test-status" style="min-height:20px; margin-bottom:0.8rem; color:var(--text-muted); font-size:0.82rem;"></div>
                         <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:0.75rem; align-items:center;">
@@ -3652,7 +3652,7 @@
                                             저장하기</strong> 버튼 클릭!</p>
                                     <div
                                         style="margin-top: 0.75rem; padding: 0.75rem; background: #f3e8ff; border-radius: 6px; border-left: 3px solid #8b5cf6;">
-                                        <p style="margin: 0; font-size: 0.9rem; color: #6b21a8;"><strong>⚡ 10초
+                                        <p style="margin: 0; font-size: 0.9rem; color: var(--nv-select-ink);"><strong>⚡ 10초
                                                 안에</strong> 모든 소제목에 이미지 자동 수집 + 저장 완료!</p>
                                     </div>
                                 </div>
@@ -5513,7 +5513,7 @@
                                 <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
                                     <span style="font-size: 1.5rem;">🇰🇷</span>
                                     <div>
-                                        <h4 style="color: #03c75a; margin: 0; font-size: 1rem; font-weight: 700;">네이버
+                                        <h4 style="color: var(--nv-green-text); margin: 0; font-size: 1rem; font-weight: 700;">네이버
                                             API (검색 + 광고)</h4>
                                         <p style="color: var(--text-muted); margin: 0.15rem 0 0 0; font-size: 0.75rem;">
                                             크롤링 강화 + 키워드 검색량 조회</p>
@@ -5550,7 +5550,7 @@
                                     <div
                                         style="flex: 1; min-width: 280px; background: rgba(3, 199, 90, 0.08); padding: 1rem; border-radius: 8px; border: 1px solid rgba(3, 199, 90, 0.3);">
                                         <div
-                                            style="font-size: 0.85rem; font-weight: 600; color: #03c75a; margin-bottom: 0.5rem;">
+                                            style="font-size: 0.85rem; font-weight: 600; color: var(--nv-green-text); margin-bottom: 0.5rem;">
                                             🔍 검색 API</div>
                                         <div style="display: flex; flex-direction: column; gap: 0.4rem;">
                                             <input type="text" id="naver-client-id" placeholder="Client ID"
@@ -5559,7 +5559,7 @@
                                                 style="width: 100%; background: var(--bg-secondary); border: 1px solid #03c75a; color: var(--text-strong); padding: 0.5rem; border-radius: 4px; font-size: 0.85rem;">
                                         </div>
                                     <div style="margin-top: 0.55rem; padding-top: 0.55rem; border-top: 1px dashed rgba(3, 199, 90, 0.35);">
-                                        <div style="font-size: 0.75rem; font-weight: 600; color: #03c75a; margin-bottom: 0.35rem;">
+                                        <div style="font-size: 0.75rem; font-weight: 600; color: var(--nv-green-text); margin-bottom: 0.35rem;">
                                             🆕 API HUB 키 (네이버클라우드)</div>
                                         <div style="display: flex; flex-direction: column; gap: 0.4rem;">
                                             <input type="text" id="naver-hub-client-id" placeholder="API HUB Client ID"
@@ -5584,7 +5584,7 @@
                                     <div
                                         style="flex: 1; min-width: 280px; background: rgba(6, 182, 212, 0.08); padding: 1rem; border-radius: 8px; border: 1px solid rgba(6, 182, 212, 0.3);">
                                         <div
-                                            style="font-size: 0.85rem; font-weight: 600; color: #06b6d4; margin-bottom: 0.5rem;">
+                                            style="font-size: 0.85rem; font-weight: 600; color: var(--nv-blue); margin-bottom: 0.5rem;">
                                             📊 광고 API (키워드)</div>
                                         <div style="display: flex; flex-direction: column; gap: 0.4rem;">
                                             <input type="text" id="naver-ad-api-key" placeholder="API Key"
@@ -5790,7 +5790,7 @@
                                                 style="font-weight: 800; color: #15803d; font-size: 1.05rem; margin-bottom: 0.35rem; display: flex; align-items: center; justify-content: space-between;">
                                                 <span>⚖️ GPT-6.1 Terra</span>
                                                 <span
-                                                    style="background: linear-gradient(135deg, #4ade80, #22c55e); color: white; font-size: 0.75rem; padding: 2px 10px; border-radius: 999px; font-weight: 700; box-shadow: 0 2px 4px rgba(34, 197, 94, 0.3);">⚖️ 균형</span>
+                                                    style="background: var(--nv-fill); color: white; font-size: 0.75rem; padding: 2px 10px; border-radius: 999px; font-weight: 700; box-shadow: 0 2px 4px rgba(34, 197, 94, 0.3);">⚖️ 균형</span>
                                             </div>
                                             <div style="font-size: 0.9rem; color: #166534; line-height: 1.4;">
                                                 균형 잡힌 품질 · 안정적 · 가격 대비 성능 우수</div>
@@ -6207,7 +6207,7 @@
 
                             <!-- 🆓 ImageFX (Imagen 3.5) — 무료 -->
                             <div style="background: rgba(16, 185, 129, 0.08); padding: 0.875rem; border-radius: 10px; border-left: 4px solid #34d399;">
-                                <div style="font-weight: 700; color: #059669; margin-bottom: 0.35rem; font-size: 0.95rem;">✨ ImageFX (Imagen 3.5) <span style="font-size: 10px; background: #34d399; color: white; padding: 1px 6px; border-radius: 8px; font-weight: 700;">무료</span></div>
+                                <div style="font-weight: 700; color: #059669; margin-bottom: 0.35rem; font-size: 0.95rem;">✨ ImageFX (Imagen 3.5) <span style="font-size: 10px; background: var(--nv-fill); color: white; padding: 1px 6px; border-radius: 8px; font-weight: 700;">무료</span></div>
                                 <div style="font-size: 0.8rem; color: #1f2937; line-height: 1.7;">
                                     • <strong>₩0/장</strong> (Google 계정 기본 쿼터, 일 1,000장)<br>
                                     • Google 로그인 + AdsPower 프로필 지원<br>
@@ -6352,7 +6352,7 @@
                 <!-- ✅ [2026-01-27] 이미지 경로 저장 버튼 -->
                 <div style="margin-top: 1.5rem; border-top: 2px solid var(--border-gold); padding-top: 1.25rem;">
                     <button type="button" id="image-path-save-btn"
-                        style="width: 100%; padding: 1rem; background-color: #D4AF37; background-image: linear-gradient(135deg, var(--primary, #D4AF37), #FFD700); color: #1a1a1a; border: none; border-radius: 10px; font-weight: 700; font-size: 1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 0.5rem; box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3); transition: all 0.2s;">
+                        style="width: 100%; padding: 1rem; background: var(--nv-fill); color: #FFFFFF; border: none; border-radius: 10px; font-weight: 700; font-size: 1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 0.5rem; box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3); transition: all 0.2s;">
                         💾 이미지 경로 저장
                     </button>
                 </div>
@@ -6824,7 +6824,7 @@
                     style="color: var(--text-gold); margin: 0; font-size: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">
                     🔄 연속 발행 모드
                     <span
-                        style="font-size: 0.8rem; background: linear-gradient(135deg, #3b82f6, #2563eb); color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; padding: 0.25rem 0.75rem; border-radius: 20px; font-weight: 700; white-space: nowrap;">네이버 예약발행</span>
+                        style="font-size: 0.8rem; background: var(--nv-fill); color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; padding: 0.25rem 0.75rem; border-radius: 20px; font-weight: 700; white-space: nowrap;">네이버 예약발행</span>
                 </h2>
                 <p style="color: var(--text-muted); margin: 0.5rem 0 0 0; font-size: 0.9rem;">URL 또는 키워드를 입력하고
                     큐에
@@ -8048,7 +8048,7 @@
     <div id="continuous-progress-modal" class="modal-backdrop"
         style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.85); z-index: 30000; align-items: center; justify-content: center; backdrop-filter: blur(12px);">
         <div class="modal-panel"
-            style="background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.95)); border-radius: 20px; padding: 1rem; max-width: 500px; width: 92%; max-height: 85vh; overflow-y: auto; border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); text-align: center; color: white;">
+            style="background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.95)); border-radius: 20px; padding: 1rem; max-width: 500px; width: 92%; max-height: 85vh; overflow-y: auto; border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); text-align: center; color: var(--nv-ink);">
 
             <!-- 상단 헤더 -->
             <div style="margin-bottom: 0.75rem;">
@@ -8088,15 +8088,15 @@
                 <div style="margin-top: 1rem; display: flex; justify-content: center; gap: 2rem;">
                     <div style="text-align: center;">
                         <div style="color: #94a3b8; font-size: 0.8rem; margin-bottom: 0.25rem;">전체 항목</div>
-                        <div id="cp-total-count" style="font-size: 1.1rem; font-weight: 700;">0</div>
+                        <div id="cp-total-count" style="font-size: 1.1rem; font-weight: 700; color: var(--nv-ink);">0</div>
                     </div>
                     <div style="text-align: center;">
                         <div style="color: #10b981; font-size: 0.8rem; margin-bottom: 0.25rem;">완료</div>
-                        <div id="cp-success-count" style="font-size: 1.1rem; font-weight: 700;">0</div>
+                        <div id="cp-success-count" style="font-size: 1.1rem; font-weight: 700; color: var(--nv-ink);">0</div>
                     </div>
                     <div style="text-align: center;">
                         <div style="color: #f43f5e; font-size: 0.8rem; margin-bottom: 0.25rem;">실패</div>
-                        <div id="cp-fail-count" style="font-size: 1.1rem; font-weight: 700;">0</div>
+                        <div id="cp-fail-count" style="font-size: 1.1rem; font-weight: 700; color: var(--nv-ink);">0</div>
                     </div>
                 </div>
             </div>
@@ -10269,7 +10269,7 @@
                     style="position: absolute; top: 12px; right: 12px; z-index: 10; width: 32px; height: 32px; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.3); border-radius: 50%; color: white; font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center;">✕</button>
                 <!-- 헤더 -->
                 <div id="progress-header"
-                    style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 1.5rem 2rem; text-align: center;">
+                    style="background: var(--nv-sunken); padding: 1.5rem 2rem; text-align: center;">
                     <div id="progress-icon"
                         style="font-size: 3rem; margin-bottom: 0.5rem; animation: bounce 1s infinite;">
                         🚀</div>
@@ -10488,7 +10488,7 @@
         <div id="ma-publish-progress-modal" aria-hidden="true"
             style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 10010; background: rgba(0,0,0,0.5); backdrop-filter: blur(4px); align-items: center; justify-content: center;">
             <div class="ma-modal-content"
-                style="position: relative; max-width: 650px; width: 90%; background: linear-gradient(145deg, #0f172a, #1e293b); border: 2px solid rgba(16, 185, 129, 0.5); border-radius: 20px; overflow: hidden; box-shadow: 0 25px 80px rgba(0,0,0,0.6); max-height: 90vh; overflow-y: auto;">
+                style="position: relative; max-width: 650px; width: 90%; background: var(--nv-card); border: 1px solid var(--nv-line); border-radius: 20px; overflow: hidden; box-shadow: 0 25px 80px rgba(0,0,0,0.6); max-height: 90vh; overflow-y: auto;">
 
                 <!-- 닫기 버튼 -->
                 <button id="ma-progress-minimize-btn"
@@ -10550,7 +10550,7 @@
                             </div>
                             <div style="flex: 1;">
                                 <div id="ma-task-account"
-                                    style="font-size: 0.9rem; font-weight: 700; color: #f1f5f9; margin-bottom: 0.1rem;">
+                                    style="font-size: 0.9rem; font-weight: 700; color: var(--nv-ink); margin-bottom: 0.1rem;">
                                     준비 중...</div>
                                 <div id="ma-task-step" style="font-size: 0.75rem; color: #10b981;">대기열 확인 중
                                 </div>
@@ -10655,7 +10655,7 @@
                         <span>⏹️</span> 중지
                     </button>
                     <button id="ma-progress-close-btn"
-                        style="display: none; padding: 0.7rem 1.5rem; background: rgba(255,255,255,0.1); color: #f1f5f9; border: 1px solid rgba(255,255,255,0.2); border-radius: 12px; cursor: pointer; font-weight: 600; font-size: 0.9rem; transition: all 0.2s;">
+                        style="display: none; padding: 0.7rem 1.5rem; background: var(--nv-card); border: 1px solid var(--nv-line); color: var(--nv-ink-2); border-radius: 12px; cursor: pointer; font-weight: 600; font-size: 0.9rem; transition: all 0.2s;">
                         닫기
                     </button>
                 </div>
@@ -11270,26 +11270,26 @@
                     </div>
                     <div>
                         <h2
-                            style="margin: 0; font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; color: #f8fafc;">
+                            style="margin: 0; font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; color: var(--nv-ink);">
                             사용 가이드</h2>
                         <p
-                            style="margin: 0.2rem 0 0 0; font-size: 0.78rem; color: rgba(255,255,255,0.4); letter-spacing: 0.03em;">
+                            style="margin: 0.2rem 0 0 0; font-size: 0.78rem; color: var(--nv-ink-3); letter-spacing: 0.03em;">
                             리소스 · 커뮤니티 · 바로가기</p>
                     </div>
                 </div>
                 <button type="button" id="tools-hub-close"
-                    style="width: 36px; height: 36px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.04); color: rgba(255,255,255,0.5); font-size: 1.1rem; cursor: pointer; transition: all 0.25s cubic-bezier(0.4,0,0.2,1); display: flex; align-items: center; justify-content: center;">✕</button>
+                    style="width: 36px; height: 36px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.04); color: var(--nv-ink-3); font-size: 1.1rem; cursor: pointer; transition: all 0.25s cubic-bezier(0.4,0,0.2,1); display: flex; align-items: center; justify-content: center;">✕</button>
             </div>
 
             <!-- 탭 바 (Pill Style) -->
             <div style="position: relative; z-index: 2; padding: 0 2rem 1rem; display: flex; gap: 0.5rem;">
                 <button type="button" class="tools-hub-tab active" data-tools-tab="guide"
-                    style="padding: 0.6rem 1.5rem; background: transparent; border: 1px solid transparent; border-radius: 100px; color: rgba(255,255,255,0.5); font-weight: 600; font-size: 0.82rem; cursor: pointer; transition: all 0.3s cubic-bezier(0.4,0,0.2,1); display: flex; align-items: center; gap: 0.4rem; letter-spacing: 0.01em;">
+                    style="padding: 0.6rem 1.5rem; background: transparent; border: 1px solid transparent; border-radius: 100px; color: var(--nv-ink-3); font-weight: 600; font-size: 0.82rem; cursor: pointer; transition: all 0.3s cubic-bezier(0.4,0,0.2,1); display: flex; align-items: center; gap: 0.4rem; letter-spacing: 0.01em;">
                     📚 사용 가이드
                 </button>
                 <button type="button" class="tools-hub-tab"
                     onclick="window.api.openExternalUrl('https://www.youtube.com/playlist?list=PL5ci4Gqmio0dE7HMEkA8cF-o16epvswig'); return false;"
-                    style="padding: 0.6rem 1.5rem; background: transparent; border: 1px solid transparent; border-radius: 100px; color: rgba(255,255,255,0.5); font-weight: 600; font-size: 0.82rem; cursor: pointer; transition: all 0.3s cubic-bezier(0.4,0,0.2,1); display: flex; align-items: center; gap: 0.4rem; letter-spacing: 0.01em;">
+                    style="padding: 0.6rem 1.5rem; background: transparent; border: 1px solid transparent; border-radius: 100px; color: var(--nv-ink-3); font-weight: 600; font-size: 0.82rem; cursor: pointer; transition: all 0.3s cubic-bezier(0.4,0,0.2,1); display: flex; align-items: center; gap: 0.4rem; letter-spacing: 0.01em;">
                     🎬 사용법 영상
                     <span style="font-size: 0.7rem; opacity: 0.6;">↗</span>
                 </button>
@@ -11312,7 +11312,7 @@
                                 style="width: 3px; height: 16px; background: linear-gradient(180deg, #d4af37, #f59e0b); border-radius: 2px;">
                             </div>
                             <span
-                                style="font-size: 0.75rem; font-weight: 700; color: rgba(212,175,55,0.8); text-transform: uppercase; letter-spacing: 0.08em;">리소스</span>
+                                style="font-size: 0.75rem; font-weight: 700; color: var(--nv-amber); text-transform: uppercase; letter-spacing: 0.08em;">리소스</span>
                         </div>
                         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem;">
 
@@ -11355,7 +11355,7 @@
                                 style="width: 3px; height: 16px; background: linear-gradient(180deg, #8b5cf6, #6366f1); border-radius: 2px;">
                             </div>
                             <span
-                                style="font-size: 0.75rem; font-weight: 700; color: rgba(139,92,246,0.8); text-transform: uppercase; letter-spacing: 0.08em;">커뮤니티</span>
+                                style="font-size: 0.75rem; font-weight: 700; color: var(--nv-select-ink); text-transform: uppercase; letter-spacing: 0.08em;">커뮤니티</span>
                         </div>
                         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem;">
 
@@ -11398,7 +11398,7 @@
                                 style="width: 3px; height: 16px; background: linear-gradient(180deg, #ef4444, #f97316); border-radius: 2px;">
                             </div>
                             <span
-                                style="font-size: 0.75rem; font-weight: 700; color: rgba(239,68,68,0.9); text-transform: uppercase; letter-spacing: 0.08em;">🔥 독보적 도구</span>
+                                style="font-size: 0.75rem; font-weight: 700; color: var(--nv-red); text-transform: uppercase; letter-spacing: 0.08em;">🔥 독보적 도구</span>
                         </div>
                         <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem;">
 
@@ -11441,7 +11441,7 @@
                                 style="width: 3px; height: 16px; background: linear-gradient(180deg, #d4af37, #b8860b); border-radius: 2px;">
                             </div>
                             <span
-                                style="font-size: 0.75rem; font-weight: 700; color: rgba(212,175,55,0.8); text-transform: uppercase; letter-spacing: 0.08em;">바로가기</span>
+                                style="font-size: 0.75rem; font-weight: 700; color: var(--nv-amber); text-transform: uppercase; letter-spacing: 0.08em;">바로가기</span>
                         </div>
                         <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem;">
 
@@ -11507,28 +11507,28 @@
                 <div style="display:flex;align-items:center;gap:1rem;">
                     <div style="width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#ef4444,#dc2626);display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:0 4px 15px rgba(239,68,68,0.3);">🛒</div>
                     <div>
-                        <h2 style="margin:0;font-size:1.35rem;font-weight:800;letter-spacing:-0.02em;color:#f8fafc;">베스트 상품 수집기</h2>
-                        <p style="margin:0.2rem 0 0 0;font-size:0.78rem;color:rgba(255,255,255,0.4);letter-spacing:0.03em;">
+                        <h2 style="margin:0;font-size:1.35rem;font-weight:800;letter-spacing:-0.02em;color: var(--nv-ink);">베스트 상품 수집기</h2>
+                        <p style="margin:0.2rem 0 0 0;font-size:0.78rem;color: var(--nv-ink-3);letter-spacing:0.03em;">
                             매일 바뀌는 인기상품 · 실시간 수집 · 원클릭 글 생성</p>
                     </div>
                 </div>
                 <button type="button" id="best-product-close"
                     onclick="document.getElementById('best-product-modal').style.display='none';"
-                    style="width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,0.08);background:rgba(255,255,255,0.04);color:rgba(255,255,255,0.5);font-size:1.1rem;cursor:pointer;transition:all 0.25s;display:flex;align-items:center;justify-content:center;">✕</button>
+                    style="width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,0.08);background:rgba(255,255,255,0.04);color: var(--nv-ink-3);font-size:1.1rem;cursor:pointer;transition:all 0.25s;display:flex;align-items:center;justify-content:center;">✕</button>
             </div>
 
             <!-- 컨트롤 바 -->
             <div style="position:relative;z-index:2;padding:0 2rem 1rem;display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;flex-shrink:0;">
                 <!-- 플랫폼 선택 -->
                 <select id="best-product-platform"
-                    style="padding:0.6rem 1.2rem;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:12px;color:#f8fafc;font-size:0.85rem;cursor:pointer;outline:none;min-width:140px;">
+                    style="padding:0.6rem 1.2rem;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:12px;color: var(--nv-ink);font-size:0.85rem;cursor:pointer;outline:none;min-width:140px;">
                     <option value="coupang" style="background:#1a1a2e;">🛒 쿠팡</option>
                     <option value="naver" style="background:#1a1a2e;">🔍 네이버 쇼핑</option>
                 </select>
 
                 <!-- 카테고리 선택 -->
                 <select id="best-product-category"
-                    style="padding:0.6rem 1.2rem;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:12px;color:#f8fafc;font-size:0.85rem;cursor:pointer;outline:none;min-width:160px;">
+                    style="padding:0.6rem 1.2rem;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:12px;color: var(--nv-ink);font-size:0.85rem;cursor:pointer;outline:none;min-width:160px;">
                     <option value="all" style="background:#1a1a2e;">🏆 전체 베스트</option>
                     <option value="electronics" style="background:#1a1a2e;">📱 가전·디지털</option>
                     <option value="fashion" style="background:#1a1a2e;">👗 패션의류</option>
@@ -11549,12 +11549,12 @@
 
                 <!-- 캐시 초기화 -->
                 <button type="button" id="best-product-clear-cache-btn"
-                    style="padding:0.6rem 1rem;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;color:rgba(255,255,255,0.5);font-size:0.8rem;cursor:pointer;transition:all 0.3s;"
+                    style="padding:0.6rem 1rem;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;color: var(--nv-ink-3);font-size:0.8rem;cursor:pointer;transition:all 0.3s;"
                     title="캐시된 데이터 초기화 (최신 데이터 다시 가져오기)">🔄 새로고침</button>
 
                 <!-- AdsPower 토글 -->
                 <div style="margin-left:auto;display:flex;align-items:center;gap:0.5rem;">
-                    <span style="font-size:0.75rem;color:rgba(255,255,255,0.4);">🌐 AdsPower</span>
+                    <span style="font-size:0.75rem;color: var(--nv-ink-3);">🌐 AdsPower</span>
                     <label style="position:relative;display:inline-block;width:42px;height:22px;cursor:pointer;">
                         <input type="checkbox" id="best-product-adspower-toggle"
                             style="opacity:0;width:0;height:0;"
@@ -11567,22 +11567,22 @@
 
             <!-- AdsPower 장점 안내 배너 -->
             <div id="adspower-benefit-bar" style="display:none;margin:0 2rem;padding:0.6rem 1rem;background:linear-gradient(135deg,rgba(34,197,94,0.08),rgba(59,130,246,0.06));border:1px solid rgba(34,197,94,0.15);border-radius:12px;gap:1rem;align-items:center;flex-shrink:0;">
-                <div style="font-size:0.8rem;color:rgba(255,255,255,0.7);line-height:1.5;flex:1;">
-                    <strong style="color:#22c55e;">✅ AdsPower 모드 활성</strong> —
-                    <span style="color:rgba(255,255,255,0.5);">
+                <div style="font-size:0.8rem;color: var(--nv-ink-3);line-height:1.5;flex:1;">
+                    <strong style="color: var(--nv-green-text);">✅ AdsPower 모드 활성</strong> —
+                    <span style="color: var(--nv-ink-3);">
                         🛡️ 브라우저 지문 마스킹 · 🔒 IP 차단 방지 · 📷 이미지 100% 수집 · 🚫 CAPTCHA 우회
                     </span>
                 </div>
-                <div style="font-size:0.65rem;color:rgba(255,255,255,0.3);white-space:nowrap;">
-                    미설치? <a href="#" onclick="window.api?.openExternalUrlDirect?.('https://www.adspower.com/download');return false;" style="color:rgba(59,130,246,0.7);text-decoration:underline;">무료 다운로드 →</a>
+                <div style="font-size:0.65rem;color: var(--nv-ink-3);white-space:nowrap;">
+                    미설치? <a href="#" onclick="window.api?.openExternalUrlDirect?.('https://www.adspower.com/download');return false;" style="color: var(--nv-blue);text-decoration:underline;">무료 다운로드 →</a>
                 </div>
             </div>
 
             <!-- 미사용 시 장점 비교 -->
             <div id="adspower-off-hint" style="margin:0 2rem;padding:0.5rem 1rem;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.05);border-radius:12px;display:flex;gap:1rem;align-items:center;flex-shrink:0;">
-                <div style="font-size:0.75rem;color:rgba(255,255,255,0.35);line-height:1.5;">
+                <div style="font-size:0.75rem;color: var(--nv-ink-3);line-height:1.5;">
                     ⚡ <strong>일반 모드</strong> — HTTP 요청으로 수집 (빠르지만 차단 가능) ·
-                    <span style="color:rgba(239,68,68,0.6);">AdsPower 켜면</span>: 지문 마스킹 + 이미지 완벽 수집 + 차단 면역
+                    <span style="color: var(--nv-red);">AdsPower 켜면</span>: 지문 마스킹 + 이미지 완벽 수집 + 차단 면역
                 </div>
             </div>
 
@@ -11594,22 +11594,22 @@
                 <!-- 초기 상태 -->
                 <div id="best-product-empty" style="text-align:center;padding:3rem 1rem;">
                     <div style="font-size:3rem;margin-bottom:1rem;">🛒</div>
-                    <h3 style="margin:0 0 0.5rem;font-size:1.1rem;font-weight:700;color:#f8fafc;">오늘 가장 핫한 상품을 찾아보세요</h3>
-                    <p style="margin:0;font-size:0.85rem;color:rgba(255,255,255,0.4);line-height:1.6;">
-                        플랫폼과 카테고리를 선택한 후 <strong style="color:#ef4444;">"오늘의 베스트 수집"</strong> 버튼을 클릭하세요.<br>
+                    <h3 style="margin:0 0 0.5rem;font-size:1.1rem;font-weight:700;color: var(--nv-ink);">오늘 가장 핫한 상품을 찾아보세요</h3>
+                    <p style="margin:0;font-size:0.85rem;color: var(--nv-ink-3);line-height:1.6;">
+                        플랫폼과 카테고리를 선택한 후 <strong style="color: var(--nv-red);">"오늘의 베스트 수집"</strong> 버튼을 클릭하세요.<br>
                         매일 바뀌는 실시간 인기상품을 자동으로 수집합니다.
                     </p>
                     <div style="margin-top:1.5rem;display:flex;justify-content:center;gap:1rem;">
-                        <div style="padding:0.6rem 1rem;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.15);border-radius:10px;font-size:0.75rem;color:rgba(239,68,68,0.8);">🛒 쿠팡 베스트셀러</div>
-                        <div style="padding:0.6rem 1rem;background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.15);border-radius:10px;font-size:0.75rem;color:rgba(16,185,129,0.8);">🔍 네이버 인기상품</div>
+                        <div style="padding:0.6rem 1rem;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.15);border-radius:10px;font-size:0.75rem;color: var(--nv-red);">🛒 쿠팡 베스트셀러</div>
+                        <div style="padding:0.6rem 1rem;background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.15);border-radius:10px;font-size:0.75rem;color: var(--nv-green-text);">🔍 네이버 인기상품</div>
                     </div>
                 </div>
 
                 <!-- 로딩 상태 -->
                 <div id="best-product-loading" style="display:none;text-align:center;padding:3rem 1rem;">
                     <div class="best-product-spinner"></div>
-                    <p style="margin:1rem 0 0;font-size:0.9rem;color:rgba(255,255,255,0.6);">베스트 상품 수집 중...</p>
-                    <p id="best-product-loading-detail" style="margin:0.3rem 0 0;font-size:0.75rem;color:rgba(255,255,255,0.3);">잠시만 기다려주세요</p>
+                    <p style="margin:1rem 0 0;font-size:0.9rem;color: var(--nv-ink-3);">베스트 상품 수집 중...</p>
+                    <p id="best-product-loading-detail" style="margin:0.3rem 0 0;font-size:0.75rem;color: var(--nv-ink-3);">잠시만 기다려주세요</p>
                 </div>
 
                 <!-- 상품 그리드 -->
@@ -11675,7 +11675,7 @@
         .bp-card-name {
             font-size: 0.82rem;
             font-weight: 600;
-            color: #f1f5f9;
+            color: var(--nv-ink);
             line-height: 1.4;
             display: -webkit-box;
             -webkit-line-clamp: 2;
@@ -11687,14 +11687,14 @@
         .bp-card-price {
             font-size: 1rem;
             font-weight: 800;
-            color: #ef4444;
+            color: var(--nv-red);
             margin-bottom: 0.6rem;
         }
         .bp-card-meta {
             display: flex;
             gap: 0.5rem;
             font-size: 0.7rem;
-            color: rgba(255,255,255,0.4);
+            color: var(--nv-ink-3);
         }
         .bp-card-actions {
             padding: 0.6rem 1rem 0.9rem;
@@ -11719,7 +11719,7 @@
         .bp-action-open {
             background: rgba(255,255,255,0.06);
             border: 1px solid rgba(255,255,255,0.08);
-            color: rgba(255,255,255,0.7);
+            color: var(--nv-ink-3);
         }
         .bp-action-open:hover { background: rgba(255,255,255,0.1); }
 
@@ -11737,10 +11737,10 @@
         }
         .bp-summary-item {
             font-size: 0.78rem;
-            color: rgba(255,255,255,0.6);
+            color: var(--nv-ink-3);
         }
         .bp-summary-item strong {
-            color: #f8fafc;
+            color: var(--nv-ink);
             font-weight: 700;
         }
     </style>
@@ -11818,21 +11818,21 @@
         #tools-hub-modal .tools-hub-tab.active {
             background: linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(212, 175, 55, 0.06)) !important;
             border-color: rgba(212, 175, 55, 0.3) !important;
-            color: #d4af37 !important;
+            color: var(--nv-amber) !important;
             box-shadow: 0 0 20px rgba(212, 175, 55, 0.08);
         }
 
         #tools-hub-modal .tools-hub-tab:hover:not(.active) {
             background: rgba(255, 255, 255, 0.05) !important;
             border-color: rgba(255, 255, 255, 0.12) !important;
-            color: rgba(255, 255, 255, 0.75) !important;
+            color: var(--nv-ink-3) !important;
         }
 
         /* Close button */
         #tools-hub-close:hover {
             background: rgba(239, 68, 68, 0.12) !important;
             border-color: rgba(239, 68, 68, 0.3) !important;
-            color: #f87171 !important;
+            color: var(--nv-red) !important;
             transform: rotate(90deg);
         }
 
@@ -11883,19 +11883,19 @@
         .tools-hub-card-title {
             font-size: 0.88rem;
             font-weight: 700;
-            color: #e2e8f0;
+            color: var(--nv-ink);
             line-height: 1.3;
         }
 
         .tools-hub-card-desc {
             font-size: 0.75rem;
-            color: rgba(255, 255, 255, 0.4);
+            color: var(--nv-ink-3);
             margin-top: 0.15rem;
         }
 
         .tools-hub-card-arrow {
             font-size: 0.85rem;
-            color: rgba(255, 255, 255, 0.15);
+            color: var(--nv-ink-3);
             transition: all 0.3s;
             margin-left: auto;
         }
@@ -11946,13 +11946,13 @@
         .tools-hub-shortcut-label {
             font-size: 0.8rem;
             font-weight: 700;
-            color: var(--sc-accent, #e2e8f0);
+            color: var(--nv-ink);
             line-height: 1.2;
         }
 
         .tools-hub-shortcut-sub {
             font-size: 0.68rem;
-            color: rgba(255, 255, 255, 0.35);
+            color: var(--nv-ink-3);
             line-height: 1.2;
         }
 
@@ -12129,7 +12129,7 @@
                 <div id="help-content-mate" class="help-content-section" style="display: none;">
                     <div
                         style="padding: 1.5rem; background: rgba(20, 184, 166, 0.1); border-radius: 12px; border: 1px solid rgba(20, 184, 166, 0.3); margin-bottom: 1rem;">
-                        <h3 style="color: #14b8a6; margin: 0 0 1rem 0; font-size: 1.1rem;">🏅 네이버 메이트 모드란?</h3>
+                        <h3 style="color: var(--nv-green-text); margin: 0 0 1rem 0; font-size: 1.1rem;">🏅 네이버 메이트 모드란?</h3>
                         <p style="color: var(--text-strong); margin: 0 0 1rem 0; line-height: 1.7;">
                             <strong>AI 브리핑 인용과 주제 전문성</strong>을 목표로 하는 답변형 글을 생성합니다.<br>
                             검색 노출뿐 아니라 한 주제에 대한 신뢰도, 최신성, 이용자 반응까지 고려합니다.
@@ -12486,7 +12486,7 @@
                 <label style="display:flex; align-items:center; gap:0.4rem; font-size:0.85rem; color:var(--text-muted); cursor:pointer;">
                     <input type="checkbox" id="notice-dont-show-today"> 오늘 하루 안 보기
                 </label>
-                <button type="button" id="notice-confirm-btn" style="padding:0.6rem 1.8rem; background:linear-gradient(135deg,#D4AF37,#FFD700); color:#1a1a1a; border:none; border-radius:8px; font-weight:800; cursor:pointer;">확인</button>
+                <button type="button" id="notice-confirm-btn" style="padding:0.6rem 1.8rem; background:var(--nv-fill); color:#FFFFFF; border:none; border-radius:8px; font-weight:800; cursor:pointer;">확인</button>
             </div>
         </div>
     </div>
@@ -12495,7 +12495,7 @@
     <div id="admin-modal" class="modal-backdrop" aria-hidden="true" style="display:none; z-index:20021; align-items:center; justify-content:center;">
         <div class="modal-panel" style="max-width:720px; width:94%; max-height:88vh; overflow-y:auto; background:linear-gradient(135deg,#1a1a2e,#16213e); border:2px solid #8b5cf6; border-radius:20px; padding:1.8rem; color:var(--text-strong);">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
-                <h3 style="margin:0; color:#c4b5fd; font-size:1.3rem;">⚙️ 관리자 모드</h3>
+                <h3 style="margin:0; color: var(--nv-select-ink); font-size:1.3rem;">⚙️ 관리자 모드</h3>
                 <button type="button" id="admin-close-btn" style="background:none; border:none; color:var(--text-muted); font-size:1.8rem; cursor:pointer;">×</button>
             </div>
             <div id="admin-gate">
@@ -12504,10 +12504,10 @@
                     <input type="password" id="admin-password-input" placeholder="비밀번호" style="flex:1; padding:0.7rem; border-radius:8px; border:1px solid var(--border-medium); background:var(--bg-primary); color:var(--text-strong);">
                     <button type="button" id="admin-unlock-btn" style="padding:0.7rem 1.2rem; background:#8b5cf6; color:#fff; border:none; border-radius:8px; font-weight:700; cursor:pointer;">잠금 해제</button>
                 </div>
-                <div id="admin-gate-error" style="color:#fca5a5; font-size:0.82rem; margin-top:0.5rem; display:none;">비밀번호가 올바르지 않습니다.</div>
+                <div id="admin-gate-error" style="color: var(--nv-red); font-size:0.82rem; margin-top:0.5rem; display:none;">비밀번호가 올바르지 않습니다.</div>
             </div>
             <div id="admin-editor" style="display:none;">
-                <h4 style="color:#a78bfa; margin:0.5rem 0;">📢 공지 내용</h4>
+                <h4 style="color:var(--nv-select-ink); margin:0.5rem 0;">📢 공지 내용</h4>
                 <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:0.5rem;" id="notice-toolbar">
                     <button type="button" data-cmd="bold" style="padding:0.35rem 0.7rem; background:var(--bg-tertiary); color:var(--text-strong); border:1px solid var(--border-medium); border-radius:6px; cursor:pointer; font-size:0.8rem; font-weight:700;">굵게</button>
                     <select id="notice-fontsize" style="padding:0.35rem 0.5rem; background:var(--bg-tertiary); color:var(--text-strong); border:1px solid var(--border-medium); border-radius:6px; cursor:pointer; font-size:0.8rem;"><option value="3">보통</option><option value="5">크게</option><option value="6">더 크게</option><option value="7">최대</option></select>
@@ -12517,7 +12517,7 @@
                     <input type="file" id="notice-img-input" accept="image/*" style="display:none;">
                 </div>
                 <div id="notice-editor" contenteditable="true" style="min-height:140px; padding:0.9rem; border:1px solid var(--border-medium); border-radius:8px; background:var(--bg-primary); color:var(--text-strong); font-size:1rem; line-height:1.7; overflow-y:auto; max-height:240px;"></div>
-                <h4 style="color:#a78bfa; margin:1.2rem 0 0.5rem;">❓ 자주 묻는 질문 (FAQ)</h4>
+                <h4 style="color:var(--nv-select-ink); margin:1.2rem 0 0.5rem;">❓ 자주 묻는 질문 (FAQ)</h4>
                 <div id="admin-faq-list"></div>
                 <button type="button" id="admin-faq-add" style="margin-top:0.5rem; padding:0.5rem 1rem; background:var(--bg-tertiary); color:var(--text-strong); border:1px solid var(--border-medium); border-radius:8px; cursor:pointer; font-size:0.85rem;">+ FAQ 추가</button>
                 <div style="margin-top:1.5rem; text-align:right;">
@@ -12545,11 +12545,11 @@
 
                 <!-- 🤖 에이전트 모드 소개 (최상단 — 비용표보다 먼저) -->
                 <div style="margin-bottom: 2rem; padding: 1.2rem; background: linear-gradient(135deg, rgba(16,185,129,0.12), rgba(52,211,153,0.05)); border: 2px solid #10b981; border-radius: 12px;">
-                    <h4 style="margin: 0 0 0.5rem 0; color: #6ee7b7; font-size: 1.15rem;">🤖 먼저 보세요 — Codex 에이전트 모드</h4>
+                    <h4 style="margin: 0 0 0.5rem 0; color: var(--nv-green-text); font-size: 1.15rem;">🤖 먼저 보세요 — Codex 에이전트 모드</h4>
                     <p style="margin: 0; color: #e5e7eb; font-size: 0.92rem; line-height: 1.65;">
                         별도 OpenAI API 키 대신 <strong>본인의 ChatGPT 플랜 한도·크레딧</strong>으로 Codex CLI 글생성을 사용합니다.
                         플랜·작업 규모·현재 한도에 따라 사용 가능량과 추가 크레딧 비용이 달라질 수 있습니다. (글 전용 — 이미지는 아래 이미지 엔진 사용)<br>
-                        <span style="color: #a7f3d0; font-size: 0.85rem;">💡 Claude Code는 본인의 로컬 CLI 로그인·구독 상태를 사용합니다. 각 공급자의 이용약관과 사용 한도를 준수해 주세요.</span>
+                        <span style="color: var(--nv-green-text); font-size: 0.85rem;">💡 Claude Code는 본인의 로컬 CLI 로그인·구독 상태를 사용합니다. 각 공급자의 이용약관과 사용 한도를 준수해 주세요.</span>
                     </p>
                 </div>
 
@@ -12641,7 +12641,7 @@
 
                         <!-- Claude 계열 -->
                         <tr style="border-bottom: 1px solid rgba(255,255,255,0.05); background: rgba(244, 114, 182, 0.10);">
-                            <td style="padding: 0.7rem; font-weight: bold; color: #f472b6;">💜 Claude Haiku 5.5 <span style="font-size: 0.7rem; background: rgba(244, 114, 182, 0.25); color: #fce4ec; padding: 0.1rem 0.4rem; border-radius: 4px;">[★현재 기본값]</span></td>
+                            <td style="padding: 0.7rem; font-weight: bold; color: #f472b6;">💜 Claude Haiku 5.5 <span style="font-size: 0.7rem; background: rgba(244, 114, 182, 0.25); color: var(--nv-pink); padding: 0.1rem 0.4rem; border-radius: 4px;">[★현재 기본값]</span></td>
                             <td style="padding: 0.7rem; text-align: right; color: #94a3b8;">없음</td>
                             <td style="padding: 0.7rem; text-align: right; color: #fca5a5;">₩6</td>
                             <td style="padding: 0.7rem; text-align: right; color: #fbbf24;">₩4</td>
@@ -12834,7 +12834,7 @@
                     </tbody>
                 </table>
                 </div>
-                <div style="margin-bottom: 1.5rem; padding: 0.7rem 0.9rem; background: rgba(59,130,246,0.08); border-left: 3px solid #3b82f6; border-radius: 4px; font-size: 0.8rem; color: #bfdbfe; line-height: 1.6;">
+                <div style="margin-bottom: 1.5rem; padding: 0.7rem 0.9rem; background: rgba(59,130,246,0.08); border-left: 3px solid #3b82f6; border-radius: 4px; font-size: 0.8rem; color: var(--nv-blue); line-height: 1.6;">
                     💡 <b>글+이미지 합산 예시</b> (Gemini Flash 글 ₩26 + 나노바나나3 1K 출력 7장 약 ₩322) = <b>약 ₩348/편 (입력·사고 토큰 비용 별도)</b>.
                     무료 조합(Gemini 무료 쿼터 글 + Flow/Dropshot 이미지)이면 <b>사실상 ₩0/편</b>도 가능합니다.
                 </div>
@@ -12865,7 +12865,7 @@
                                 <a href="https://one.google.com/about/google-ai-plans/" target="_blank" style="color: #fbbf24; font-weight: bold; text-decoration: underline;">[AI Pro 구독하기 →]</a>
                             </div>
                         </div>
-                        <div style="margin-top: 0.6rem; padding: 0.6rem 0.7rem; background: rgba(239, 68, 68, 0.08); border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 6px; font-size: 0.76rem; color: #fecaca; line-height: 1.6;">
+                        <div style="margin-top: 0.6rem; padding: 0.6rem 0.7rem; background: rgba(239, 68, 68, 0.08); border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 6px; font-size: 0.76rem; color: var(--nv-red); line-height: 1.6;">
                             ⚠️ <b>Flow가 안 되나요?</b><br>
                             ① 먼저 <b>제미나이(Google AI) 구독이 Plus(Pro) 이상</b>인지 확인하세요. 무료 계정은 막히기 쉽습니다.<br>
                             ② 다른 엔진(덕트테이프·나노바나나3·Dropshot)으로 직접 바꿔서 쓰세요. 앱이 알아서 엔진을 바꾸지는 않습니다.
@@ -12883,7 +12883,7 @@
                             <li><strong style="color: #4ade80;">방식</strong>: UI 자동화 (로그인 필요)</li>
                             <li><strong style="color: #fbbf24;">구독료</strong>: 월 74,000~99,000원 (사이트 별도 결제)</li>
                         </ul>
-                        <div style="margin-top: 0.5rem; padding: 0.5rem 0.7rem; background: rgba(52, 211, 153, 0.12); border-radius: 6px; font-size: 0.75rem; color: #a7f3d0;">
+                        <div style="margin-top: 0.5rem; padding: 0.5rem 0.7rem; background: rgba(52, 211, 153, 0.12); border-radius: 6px; font-size: 0.75rem; color: var(--nv-green-text);">
                             ⭐ <b>대량 발행 시 가장 경제적</b> (장수 무관 정액)
                         </div>
                     </div>
@@ -12918,7 +12918,7 @@
                             <li style="margin-top: 0.5rem; color: #4ade80; font-weight: bold; background: rgba(34, 197, 94, 0.15); padding: 0.25rem 0.5rem; border-radius: 4px; display: inline-block;">
                                 공급자별 플랜·크레딧·쿼터 정책 적용</li>
                         </ul>
-                        <div style="margin-top: 0.8rem; font-size: 0.8rem; color: #a7f3d0; background: rgba(16, 185, 129, 0.1); padding: 0.6rem; border-radius: 6px; line-height: 1.5;">
+                        <div style="margin-top: 0.8rem; font-size: 0.8rem; color: var(--nv-green-text); background: rgba(16, 185, 129, 0.1); padding: 0.6rem; border-radius: 6px; line-height: 1.5;">
                             💡 정확한 사용 가능량과 추가 비용은 각 공급자의 현재 플랜 화면에서 확인하세요.
                         </div>
                     </div>
@@ -13090,7 +13090,7 @@
 
             <div class="modal-content" style="max-height: 60vh; overflow-y: auto;">
                 <div id="legacy-notice-content-v2"
-                    style="color: var(--text-white); line-height: 1.8; white-space: pre-wrap; font-size: 1rem;">
+                    style="color: var(--nv-ink); line-height: 1.8; white-space: pre-wrap; font-size: 1rem;">
                     공지사항 내용을 불러오고 있습니다...
                 </div>
             </div>
@@ -13139,13 +13139,13 @@
     <script defer src="ai-hook-modal.js"></script>
 
     <!-- ✅ [v1.4.28] 업체 홍보 모드 — 글로벌 입력 모달 (어디서 선택해도 동일 모달) -->
-    <div id="business-global-modal" style="display: none; position: fixed; inset: 0; z-index: 999999; background: rgba(0,0,0,0.7); align-items: center; justify-content: center; padding: 1rem; backdrop-filter: blur(4px);">
-        <div style="width: min(680px, 95vw); max-height: 90vh; overflow-y: auto; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border: 2px solid #fbbf24; border-radius: 16px; padding: 1.5rem; box-shadow: 0 25px 50px rgba(0,0,0,0.6);">
+    <div id="business-global-modal" style="display: none; position: fixed; inset: 0; z-index: 999999; background: var(--nv-scrim); align-items: center; justify-content: center; padding: 1rem; backdrop-filter: blur(4px);">
+        <div style="width: min(680px, 95vw); max-height: 90vh; overflow-y: auto; background: var(--nv-card); border: 1px solid var(--nv-line); color: var(--nv-ink); border-radius: 16px; padding: 1.5rem; box-shadow: 0 25px 50px rgba(0,0,0,0.6);">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; padding-bottom: 0.75rem; border-bottom: 2px solid rgba(251, 191, 36, 0.3);">
                 <h3 style="margin: 0; color: #fbbf24; font-size: 1.2rem; display: flex; align-items: center; gap: 0.5rem;">
                     🏢 업체 정보 입력 (필수)
                 </h3>
-                <button type="button" id="business-global-modal-close" style="background: none; border: none; color: #fff; font-size: 1.6rem; cursor: pointer; line-height: 1;">×</button>
+                <button type="button" id="business-global-modal-close" style="background: none; border: none; color: var(--nv-ink-3); font-size: 1.6rem; cursor: pointer; line-height: 1;">×</button>
             </div>
 
             <p style="margin: 0 0 1rem 0; font-size: 0.85rem; color: #fde68a; line-height: 1.5;">
@@ -13172,42 +13172,42 @@
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-bottom: 0.6rem;">
                 <div>
                     <label style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">📛 업체명 *</label>
-                    <input type="text" id="bgm-name" placeholder="예: ABC인테리어" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid #374151; border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
+                    <input type="text" id="bgm-name" placeholder="예: ABC인테리어" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
                 </div>
                 <div>
                     <label style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">🏷️ 업종 (선택)</label>
-                    <input type="text" id="bgm-industry" maxlength="40" placeholder="예: 고깃집, 치과" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid #374151; border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
+                    <input type="text" id="bgm-industry" maxlength="40" placeholder="예: 고깃집, 치과" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
                 </div>
                 <div>
                     <label style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">📞 전화번호 *</label>
-                    <input type="text" id="bgm-phone" placeholder="예: 051-123-4567" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid #374151; border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
+                    <input type="text" id="bgm-phone" placeholder="예: 051-123-4567" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
                 </div>
                 <div>
                     <label style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">💬 카카오톡 (ID/링크)</label>
-                    <input type="text" id="bgm-kakao" placeholder="예: abc_interior" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid #374151; border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
+                    <input type="text" id="bgm-kakao" placeholder="예: abc_interior" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
                 </div>
                 <div>
                     <label style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">🗺️ 서비스 지역</label>
-                    <input type="text" id="bgm-region" placeholder="예: 부산, 울산 / 강남, 송파" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid #374151; border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
+                    <input type="text" id="bgm-region" placeholder="예: 부산, 울산 / 강남, 송파" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
                 </div>
                 <div>
                     <label style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">📍 사무소 주소 (선택)</label>
-                    <input type="text" id="bgm-address" placeholder="예: 부산광역시 해운대구 ○○로 123" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid #374151; border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
+                    <input type="text" id="bgm-address" placeholder="예: 부산광역시 해운대구 ○○로 123" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
                 </div>
                 <div>
                     <label style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">🕐 영업시간 (선택)</label>
-                    <input type="text" id="bgm-hours" placeholder="예: 09:00~19:00, 주말 휴무" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid #374151; border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
+                    <input type="text" id="bgm-hours" placeholder="예: 09:00~19:00, 주말 휴무" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
                 </div>
             </div>
             <div style="margin-bottom: 0.75rem;">
                 <label style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">✨ 특징/경력/자격증</label>
-                <textarea id="bgm-extra" placeholder="예: 대표 메뉴 · 가격, 예약 방법, 주차, 휴무일, 경력 (적은 것만 글에 씁니다)" rows="3" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid #374151; border-radius: 6px; color: #fff; font-size: 0.9rem; resize: vertical; box-sizing: border-box; font-family: inherit;"></textarea>
+                <textarea id="bgm-extra" placeholder="예: 대표 메뉴 · 가격, 예약 방법, 주차, 휴무일, 경력 (적은 것만 글에 씁니다)" rows="3" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; resize: vertical; box-sizing: border-box; font-family: inherit;"></textarea>
             </div>
 
             <!-- [2026-11-05] 손님이 자주 묻는 것 · 실제 진행 방식 — 비워도 된다. 적은 범위 안에서만 글이 답한다. -->
             <div style="margin-bottom: 0.75rem;">
                 <label style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">❓ 손님이 자주 묻는 것 · 실제 진행 방식 (선택)</label>
-                <textarea id="bgm-faq" maxlength="2000" placeholder="한 줄에 하나씩&#10;예: 예약 없이 가도 되나요? 평일은 가능, 주말은 전화 예약" rows="3" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid #374151; border-radius: 6px; color: #fff; font-size: 0.9rem; resize: vertical; box-sizing: border-box; font-family: inherit;"></textarea>
+                <textarea id="bgm-faq" maxlength="2000" placeholder="한 줄에 하나씩&#10;예: 예약 없이 가도 되나요? 평일은 가능, 주말은 전화 예약" rows="3" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; resize: vertical; box-sizing: border-box; font-family: inherit;"></textarea>
             </div>
 
             <!-- [2026-11-05] 블로그 주인 — 대행이면 운영자 시점(저희 · 제가)을 쓰지 않고 공정위 문구를 기본으로 켠다. -->
@@ -13243,7 +13243,7 @@
             <!-- [2026-06-12] 심층 리서치 URL -->
             <div style="margin-bottom: 0.75rem;">
                 <label style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">🔍 심층 리서치 URL (홈페이지/상품 페이지, 선택)</label>
-                <input type="text" id="bgm-research-url" placeholder="예: https://내업체.imweb.me/shop/?idx=14" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid #374151; border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
+                <input type="text" id="bgm-research-url" placeholder="예: https://내업체.imweb.me/shop/?idx=14" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
                 <p style="margin: 0.3rem 0 0 0; font-size: 0.68rem; color: #9ca3af;">💡 키워드 발행 시 이 페이지의 실제 정보(가격/조건/혜택)를 자동 수집해 글 재료로 사용합니다. 자료 URL을 따로 입력하면 그쪽이 우선됩니다.</p>
             </div>
 
@@ -13259,7 +13259,7 @@
 
             <!-- 버튼 -->
             <div style="display: flex; gap: 0.6rem; justify-content: flex-end; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.1);">
-                <button type="button" id="business-global-modal-cancel" style="padding: 0.7rem 1.2rem; background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 0.9rem;">취소</button>
+                <button type="button" id="business-global-modal-cancel" style="padding: 0.7rem 1.2rem; background: var(--nv-card); border: 1px solid var(--nv-line); color: var(--nv-ink-2); border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 0.9rem;">취소</button>
                 <button type="button" id="business-global-modal-save" style="padding: 0.7rem 1.5rem; background: linear-gradient(135deg, #fbbf24, #f59e0b); color: #1f2937; border: none; border-radius: 8px; font-weight: 800; cursor: pointer; font-size: 0.9rem; box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3);">💾 저장하고 계속</button>
             </div>
         </div>
@@ -13267,10 +13267,10 @@
 
     <!-- [v2.10.155] 종료 시 좀비 정리 진행 모달 — main.ts cleanup IPC로 표시 -->
     <div id="cleanup-modal" style="display: none; position: fixed; inset: 0; z-index: 200000; background: rgba(0,0,0,0.75); backdrop-filter: blur(4px); align-items: center; justify-content: center;">
-        <div style="background: linear-gradient(135deg, #1f2937, #111827); border: 2px solid #10b981; border-radius: 16px; padding: 2.5rem 3rem; min-width: 380px; max-width: 500px; box-shadow: 0 20px 60px rgba(16, 185, 129, 0.3); text-align: center;">
+        <div style="background: var(--nv-card); border: 1px solid var(--nv-line); color: var(--nv-ink); border-radius: 16px; padding: 2.5rem 3rem; min-width: 380px; max-width: 500px; box-shadow: 0 20px 60px rgba(16, 185, 129, 0.3); text-align: center;">
             <div style="font-size: 3rem; margin-bottom: 1rem; animation: pulse 1.5s ease-in-out infinite;">🧹</div>
             <div id="cleanup-modal-title" style="color: #10b981; font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem;">기존 좀비 프로세스를 정리하는 중...</div>
-            <div id="cleanup-modal-message" style="color: rgba(255,255,255,0.8); font-size: 0.95rem; margin-bottom: 1.5rem; min-height: 1.3rem;">잠시만 기다려주세요</div>
+            <div id="cleanup-modal-message" style="color: var(--nv-ink-3); font-size: 0.95rem; margin-bottom: 1.5rem; min-height: 1.3rem;">잠시만 기다려주세요</div>
             <div style="height: 4px; background: rgba(16, 185, 129, 0.2); border-radius: 2px; overflow: hidden;">
                 <div id="cleanup-modal-progress" style="height: 100%; background: linear-gradient(90deg, #10b981, #34d399); width: 0%; transition: width 0.3s ease; box-shadow: 0 0 10px #10b981;"></div>
             </div>
@@ -13279,14 +13279,14 @@
 
     <!-- [v2.10.170] 페러프레이징/글 생성 진행 모달 -->
     <div id="generation-modal" style="display: none; position: fixed; inset: 0; z-index: 200001; background: rgba(0,0,0,0.75); backdrop-filter: blur(4px); align-items: center; justify-content: center;">
-        <div style="background: linear-gradient(135deg, #1f2937, #111827); border: 2px solid #fbbf24; border-radius: 16px; padding: 2.5rem 3rem; min-width: 420px; max-width: 560px; box-shadow: 0 20px 60px rgba(251, 191, 36, 0.3); text-align: center;">
+        <div style="background: var(--nv-card); border: 1px solid var(--nv-line); color: var(--nv-ink); border-radius: 16px; padding: 2.5rem 3rem; min-width: 420px; max-width: 560px; box-shadow: 0 20px 60px rgba(251, 191, 36, 0.3); text-align: center;">
             <div style="font-size: 3rem; margin-bottom: 1rem; animation: pulse 1.5s ease-in-out infinite;">✨</div>
             <div id="generation-modal-title" style="color: #fbbf24; font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem;">글 생성 중...</div>
-            <div id="generation-modal-message" style="color: rgba(255,255,255,0.85); font-size: 0.95rem; margin-bottom: 1.5rem; min-height: 2.6rem; line-height: 1.4;">AI가 글을 분석하고 작성하는 중입니다</div>
+            <div id="generation-modal-message" style="color: var(--nv-ink-3); font-size: 0.95rem; margin-bottom: 1.5rem; min-height: 2.6rem; line-height: 1.4;">AI가 글을 분석하고 작성하는 중입니다</div>
             <div style="height: 6px; background: rgba(251, 191, 36, 0.15); border-radius: 3px; overflow: hidden; margin-bottom: 0.8rem;">
                 <div id="generation-modal-progress" style="height: 100%; background: linear-gradient(90deg, #fbbf24, #f59e0b); width: 0%; transition: width 0.4s ease; box-shadow: 0 0 12px #fbbf24;"></div>
             </div>
-            <div id="generation-modal-percent" style="color: rgba(251, 191, 36, 0.85); font-size: 0.85rem; font-weight: 600;">0%</div>
+            <div id="generation-modal-percent" style="color: var(--nv-amber); font-size: 0.85rem; font-weight: 600;">0%</div>
         </div>
     </div>
     <style>

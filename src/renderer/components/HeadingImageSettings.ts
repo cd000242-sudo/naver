@@ -872,10 +872,10 @@ export function createHeadingImageModal(): void {
           </div>
 
           <!-- ✅ [2026-03-23] 내 폴더 선택 시 부족 이미지 처리 옵션 -->
-          <div id="local-folder-fallback-options" style="display: none; margin-bottom: 16px; padding: 14px 16px; border-radius: 12px; background: linear-gradient(135deg, #1e1e2e 0%, #2a2a3e 100%); border: 1px solid rgba(99,102,241,0.3);">
+          <div id="local-folder-fallback-options" style="display: none; margin-bottom: 16px; padding: 14px 16px; border-radius: 12px; background: var(--nv-sunken); border: 1px solid var(--nv-line);">
             <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px;">
               <span style="font-size: 1.1rem;">📂</span>
-              <span style="font-weight: 600; color: #a5b4fc; font-size: 13px;">폴더 이미지 부족 시 처리</span>
+              <span style="font-weight: 600; color: var(--nv-select-ink); font-size: 13px;">폴더 이미지 부족 시 처리</span>
             </div>
             <label style="display: flex; align-items: center; gap: 10px; padding: 10px 12px; margin-bottom: 6px; border-radius: 8px; cursor: pointer; transition: background 0.2s; background: rgba(255,255,255,0.04);" onmouseover="this.style.background='rgba(99,102,241,0.15)'" onmouseout="this.style.background='rgba(255,255,255,0.04)'">
               <input type="radio" name="local-folder-fallback" value="skip" checked style="accent-color: #6366f1; width: 16px; height: 16px;">
@@ -892,7 +892,7 @@ export function createHeadingImageModal(): void {
               </div>
             </label>
             <div id="local-folder-fallback-engine-wrap" style="display: none; margin-top: 8px; padding: 10px 12px; border-radius: 8px; background: rgba(99,102,241,0.08); border: 1px dashed rgba(99,102,241,0.3);">
-              <div style="font-size: 11px; color: #a5b4fc; margin-bottom: 6px; font-weight: 600;">🎨 부족분 생성에 사용할 AI 엔진</div>
+              <div style="font-size: 11px; color: var(--nv-select-ink); margin-bottom: 6px; font-weight: 600;">🎨 부족분 생성에 사용할 AI 엔진</div>
               <select id="local-folder-fallback-engine" style="width: 100%; padding: 8px 10px; border-radius: 6px; background: #1e1e2e; color: #e2e8f0; border: 1px solid rgba(99,102,241,0.3); font-size: 12px; cursor: pointer;">
                 <option value="nano-banana-2" selected>나노바나나3 (1K 출력 약 ₩46/장, Nano Banana 3)</option>
                 <option value="openai-image">덕트테이프 (gpt-image-2.6 Sunburst / Flare)</option>
@@ -2416,7 +2416,7 @@ export function createHeadingImageModal(): void {
     `;
 
     subModal.innerHTML = `
-      <div style="max-width: 520px; width: 95%; max-height: 85vh; overflow-y: auto; padding: 24px; border-radius: 20px; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); box-shadow: 0 25px 50px rgba(0,0,0,0.5); border: 2px solid #22c55e;">
+      <div style="max-width: 520px; width: 95%; max-height: 85vh; overflow-y: auto; padding: 24px; border-radius: 20px; background: var(--nv-card); color: var(--nv-ink); box-shadow: 0 25px 50px rgba(0,0,0,0.5); border: 1px solid var(--nv-line);">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
           <h4 style="margin: 0; font-size: 18px; font-weight: 700; color: #22c55e; display: flex; align-items: center; gap: 8px;">
             <span>🎨</span> 이미지 생성 모델 상세 설정
@@ -2677,7 +2677,7 @@ function showOpenAiTierWarningModal(reason: 'precheck' | 'rate-limit-hit' = 'pre
   `;
   modal.innerHTML = `
     <div style="max-width: 560px; width: 92%; max-height: 88vh; overflow-y: auto;
-                background: linear-gradient(165deg, #1f1d2e 0%, #16161f 100%);
+                background: var(--nv-card); color: var(--nv-ink);
                 border: 2px solid #ef4444; border-radius: 16px;
                 box-shadow: 0 25px 60px rgba(0,0,0,0.7); padding: 1.5rem 1.75rem;">
       <h3 style="margin: 0 0 1rem 0; font-size: 1.15rem; font-weight: 800; color: #fca5a5; display: flex; align-items: center; gap: 0.5rem;">
@@ -2703,7 +2703,7 @@ function showOpenAiTierWarningModal(reason: 'precheck' | 'rate-limit-hit' = 'pre
       </div>
       <div style="background: rgba(34, 197, 94, 0.08); border: 1px solid rgba(34, 197, 94, 0.3); border-radius: 8px; padding: 0.85rem 1rem; margin-bottom: 1.25rem;">
         <div style="font-weight: 700; color: #86efac; font-size: 0.85rem; margin-bottom: 0.5rem;">💡 초보 사용자 추천 엔진</div>
-        <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.78rem; color: #d1fae5; line-height: 1.7;">
+        <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.78rem; color: var(--nv-ink-2); line-height: 1.7;">
           <li><b>Nano Banana 3</b> (Nano Banana 3) — 1K 출력 약 ₩46/장, API 유료, 한글 네이티브</li>
           <li><b>ImageFX</b> — Google Labs 실험 엔진 (계정/IP 제한 가능)</li>
         </ul>
@@ -2925,10 +2925,10 @@ export async function openImageQuotaDashboard(): Promise<void> {
 
   const container = document.createElement('div');
   container.style.cssText = `
-    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    background: var(--nv-card);
     border-radius: 20px; padding: 32px; width: 680px; max-width: 90vw;
     box-shadow: 0 25px 50px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.1);
-    color: #e0e0e0;
+    color: var(--nv-ink);
   `;
 
   // 헤더
