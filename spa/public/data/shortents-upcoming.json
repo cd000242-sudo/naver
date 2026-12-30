@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T04:31:03.137Z",
+ "builtAt": "2026-12-30T04:41:06.671Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,53 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 22,
  "candidates": [
-  {
-   "keyword": "네이버 두나무 결합 불허",
-   "sources": [
-    "nate",
-    "daum"
-   ],
-   "articles90": 99,
-   "recent20": 40,
-   "press": 82,
-   "firstArticleAt": "2026-12-30T03:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[삐딱경제] 네이버·두나무 기업결합 좌초 '날벼락'...독과점 우려가 발...",
-     "press": "nongaek.com",
-     "publishedAt": "2026-12-30T04:30:00.000Z",
-     "link": "http://www.nongaek.com/news/articleView.html?idxno=98093"
-    },
-    {
-     "title": "네이버파이낸셜·두나무 기업결합 불발",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-30T04:30:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325786&inflow=N"
-    },
-    {
-     "title": "공정위 네이버-두나무 기업결합 불허…네이버 하락 전환 [이런국장 저런...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-30T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697981?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "공소청 군무이탈 추미애",
    "sources": [
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 8,
-   "press": 21,
-   "firstArticleAt": "2026-12-30T03:02:00.000Z",
+   "articles90": 18,
+   "recent20": 7,
+   "press": 18,
+   "firstArticleAt": "2026-12-30T03:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "추미애 경기도지사 아들 군무이탈·추미애 지사 군무이탈방조 '무혐의'...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-30T04:32:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247518"
+    },
     {
      "title": "‘군 휴가 특혜 의혹’ 추미애·아들, 재수사 끝에 또 무혐의",
      "press": "segye.com",
@@ -66,76 +39,6 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-30T04:28:00.000Z",
      "link": "https://www.ajunews.com/view/20261230132016966"
-    },
-    {
-     "title": "'군무이탈 및 방조' 아들·추미애…공소청, 모두 무혐의 결론",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-30T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003172309?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 쿠바 공습 유엔",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-30T03:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정부, 美 쿠바 공습에 첫 입장…“평화적 해결바라”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-30T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743431?sid=100"
-    },
-    {
-     "title": "쿠바 공습에 영·프도 미국에 반기",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-30T04:04:00.000Z",
-     "link": "https://www.naeil.com/news/read/614119?ref=naver"
-    },
-    {
-     "title": "젤렌스키 \"쿠바 연대하는 러시아, 위선적…세계가 외면 말아야\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-30T04:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000566552?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "베스티 해외 무단 유통 대응",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-30T03:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "베스티, ‘연애의 조건’ 등 음원 해외 무단 유통 “깊은 유감”..법적...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-30T04:30:00.000Z",
-     "link": "http://www.breaknews.com/1265431"
-    },
-    {
-     "title": "베스티 '연애의 조건' 해외 무단유통 정황…\"법적 대응\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-30T04:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/422/0000941146"
-    },
-    {
-     "title": "베스티, 해외 음원 무단 유통 정황 포착…법적 대응 검토",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-30T04:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000765127"
     }
    ]
   },
@@ -145,12 +48,18 @@
     "daum"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-30T03:08:00.000Z",
+   "firstArticleAt": "2026-12-30T03:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[센터엔터] 김연경, 여성 운동선수 최초 MBC 연예대상 外",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-30T04:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000941159"
+    },
     {
      "title": "김원훈·곽범·이선민, MBC 연예대상 인기상…이선민은 2관왕",
      "press": "tvdaily.co.kr",
@@ -162,24 +71,179 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-30T04:05:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002094466"
+    }
+   ]
+  },
+  {
+   "keyword": "국회 탄핵소추단 의원 발언",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 5,
+   "press": 8,
+   "firstArticleAt": "2026-12-30T03:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 탄핵소추단 \"曺 측 답변, 묵비권 수준…격려금 추가 문건 공개할...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-30T04:30:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=736021"
     },
     {
-     "title": "기안84, MBC 연예대상 참석 10번째…\"'나혼산' 힘닿는 데까지\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T03:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014414857"
+     "title": "김의겸, 曺탄핵 인용 \"그렇게까지는 자신 없다\" 발언 사과…\"웃음으로 ...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-30T04:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048608?sid=100"
+    },
+    {
+     "title": "국회 탄핵소추단 \"감사원 문건에 대법원장 명시…曺측, 묵비권 수준\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-30T04:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000145348?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "아이유 KBS 부적격",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-30T03:22:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "아이유, 타이틀곡 KBS 방송 부적격 판정…타격감은 제로[종합]",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-30T04:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004479562"
+    },
+    {
+     "title": "아이유·이무진·오브더블루, KBS 방송 부적격 판정",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-30T04:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000566569"
+    },
+    {
+     "title": "아이유 신곡 ‘굿 걸 레시피’, KBS 방송 부적격…욕설·비속어 사용",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-30T04:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666895"
+    }
+   ]
+  },
+  {
+   "keyword": "이수정",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-30T03:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'이재명 아들 군 면제' 거짓글 이수정 교수직 해임.. 이 \"불복, 법적 대...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-30T04:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000088863?sid=102"
+    },
+    {
+     "title": "'이재명 아들 군 면제' 허위 글 올린 野 이수정, 경기대 교수직도 해임",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-30T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003502281?sid=100"
+    },
+    {
+     "title": "''李대통령 아들 병역 면제' 이수정 교수 해임…대법원 판단 앞두고 중...",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-30T04:18:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318920"
+    }
+   ]
+  },
+  {
+   "keyword": "정점식 원내대표 기자간담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-30T03:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정점식 \"한준호가 가짜뉴스 단속? 안희정에 성폭력 예방, 김경수에 댓글...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-30T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172317?sid=100"
+    },
+    {
+     "title": "정점식 \"민주, 야당 필리버스터 통해 일몰법 폐지 유도\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-30T04:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453978?sid=100"
+    },
+    {
+     "title": "정점식 \"李정부·여당, 지지율 회복에 일몰법 제물로 바쳐\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-30T04:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000660575?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "OK저축은행 부오리넨 감독 선임",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-30T03:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'한일 배구 경험' 부오리넨, OK저축은행 새 사령탑",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-30T04:25:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/422/0000941153"
+    },
+    {
+     "title": "OK저축은행, 핀란드 출신 캐스퍼 부오리넨 감독 선임",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-30T04:02:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/468/0001290910"
+    },
+    {
+     "title": "OK저축은행, 대한항공 코치 출신 부오리넨 감독 선임",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-30T04:00:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/119/0003172300"
     }
    ]
   },
   {
    "keyword": "퇴직",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 8,
+   "articles90": 4,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-30T03:02:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-30T03:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,204 +268,45 @@
    ]
   },
   {
-   "keyword": "탄핵소추 취소 결의안 촉구",
+   "keyword": "인천발 ktx",
    "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-30T03:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘 \"曺 탄핵취소 결의안 의결 위해 법사위 열어달라\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-30T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626600?sid=100"
-    },
-    {
-     "title": "국힘 법사위원 \"與, 전체회의 소집해 曺탄핵 취소 결의안 상정하고 전원...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T04:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014414885?sid=100"
-    },
-    {
-     "title": "[포토] 국민의힘 법사위원들 '조희대 대법원장 탄핵소추 취소결의안 법...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-30T03:46:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011867"
-    }
-   ]
-  },
-  {
-   "keyword": "아이유 KBS 부적격",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-30T03:22:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이유 신곡 ‘굿 걸 레시피’, KBS 방송 부적격…욕설·비속어 사용",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-30T04:22:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666895"
-    },
-    {
-     "title": "아이유, 5년 9개월 만의 정규앨범 변수…타이틀곡 KBS서 못 듣는다",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-30T04:08:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62767"
-    },
-    {
-     "title": "아이유, 컴백 전 '날벼락'..타이틀곡 \"욕설·저속한 표현\" KBS 심의 '부적...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-30T03:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659722"
-    }
-   ]
-  },
-  {
-   "keyword": "홈플러스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-30T03:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "홈플러스 피해자들, MBK 김병주 불기소에 항고…\"용납 못해\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-30T04:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941151?sid=102"
-    },
-    {
-     "title": "MBK 김병주 불기소에 홈플러스 전단채 피해자들 항고",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-30T03:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576197?sid=102"
-    },
-    {
-     "title": "홈플러스 매각 '시간과의 싸움'…더와이즈 자금조달 난항에 청산 우려",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-30T03:36:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666856"
-    }
-   ]
-  },
-  {
-   "keyword": "이승엽",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-30T04:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'국민타자' 이승엽, 군인 밥값 대신 결제한 사연은?",
-     "press": "dgmbc.com",
-     "publishedAt": "2026-12-30T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/657/0000059206?sid=102"
-    },
-    {
-     "title": "군인 밥값 8만원 대신 낸 이승엽…박수받을 사람은 또 있었다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-30T04:24:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187644"
-    },
-    {
-     "title": "군인 밥값 몰래 계산한 남성, 이승엽이었다…“군대 간 아들 생각에”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-30T04:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743435?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "기자간담회 정점식 원내대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-30T03:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정점식 \"李정부·여당, 지지율 회복에 일몰법 제물로 바쳐\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-30T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000660575?sid=100"
-    },
-    {
-     "title": "정점식 \"정부여당, 지지율 회복 위해 일몰법 제물로 바쳐\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527848?sid=100"
-    },
-    {
-     "title": "정점식 \"이 정권의 이름은 나 몰라라 정권…책임이라는 개념 없어\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014414819?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "전북경찰청",
-   "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-30T04:02:00.000Z",
+   "firstArticleAt": "2026-12-30T03:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "출장 숙소서 동료 경찰관 폭행…전북경찰청 공무원 감찰 조사",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372595?sid=102"
+     "title": "인천시 GTX-D·E부터 공항 KTX까지… 전국 잇는 철도·도로망 확정",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-30T04:36:00.000Z",
+     "link": "https://www.viva100.com/article/20261230500600"
     },
     {
-     "title": "출장 함께 간 경찰관 폭행 전북경찰청 공무원 감찰조사",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014414884?sid=102"
+     "title": "강남·강북에선 GTX로, 지방에선 KTX로…인천이 가까워진다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-30T03:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003713493?sid=100"
     },
     {
-     "title": "전북경찰청, 같은 부서 경찰관 폭행한 일반직 공무원 감찰",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T04:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527853?sid=102"
+     "title": "인천 GTX-D·E·KTX 공항 연장 국가철도망 반영…영종~강화 고속도로 추...",
+     "press": "greened.kr",
+     "publishedAt": "2026-12-30T03:41:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=359044"
     }
    ]
   },
   {
    "keyword": "대학생들과 장동혁 대표",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-30T03:36:00.000Z",
    "exclusive": false,
@@ -424,70 +329,6 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-30T04:08:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796597"
-    }
-   ]
-  },
-  {
-   "keyword": "김이탁 차관 주택공급 브리핑",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-30T03:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "태릉CC 주택공급 관련 질문받는 김이탁 차관",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527812?sid=101"
-    },
-    {
-     "title": "김이탁 국토부 차관 주택공급계획 브리핑",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372469?sid=101"
-    },
-    {
-     "title": "브리핑장 들어서는 김이탁 국토부 차관",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372459?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "주택 신속공급 점검회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-30T03:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한성숙 총리 “내년은 주택 공급 성과 체감하는 해 돼야”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-30T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001894303?sid=100"
-    },
-    {
-     "title": "\"올해는 기반 마련, 내년은 성과\"…한성숙 총리, 주택공급 속도전 주문",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-30T03:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003172298?sid=100"
-    },
-    {
-     "title": "韓 총리 \"주택 공급은 국민과의 약속…전월세 시장 안정에도 각별한 관...",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-30T03:40:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174863"
     }
    ]
   },
@@ -526,10 +367,40 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 625,
-  "matched": 259,
-  "avgLeadMin": 285,
+  "flagged": 629,
+  "matched": 264,
+  "avgLeadMin": 281,
   "recent": [
+   {
+    "keyword": "두나무",
+    "hitKeyword": "네이버 두나무 결합 불허",
+    "hitAt": "2026-12-30T13:30:00+09:00",
+    "leadMin": 80
+   },
+   {
+    "keyword": "태릉CC 세계유산평가 완료",
+    "hitKeyword": "태릉CC 주택 개발 추진",
+    "hitAt": "2026-12-30T13:30:00+09:00",
+    "leadMin": 80
+   },
+   {
+    "keyword": "미국 쿠바 공습 유엔",
+    "hitKeyword": "미국 쿠바 시설 폭격",
+    "hitAt": "2026-12-30T13:30:00+09:00",
+    "leadMin": 80
+   },
+   {
+    "keyword": "네이버 두나무 결합 불허",
+    "hitKeyword": "네이버 두나무 결합 불허",
+    "hitAt": "2026-12-30T13:30:00+09:00",
+    "leadMin": 49
+   },
+   {
+    "keyword": "네이버 두나무 기업결합 불허",
+    "hitKeyword": "네이버 두나무 결합 불허",
+    "hitAt": "2026-12-30T13:30:00+09:00",
+    "leadMin": 39
+   },
    {
     "keyword": "독일 레버쿠젠 아파트 붕괴",
     "hitKeyword": "청주 아파트 공사장 화재",
@@ -559,36 +430,6 @@
     "hitKeyword": "박나래 갑질 무혐의",
     "hitAt": "2026-12-30T13:00:00+09:00",
     "leadMin": 30
-   },
-   {
-    "keyword": "청주 아파트 화재 고립 4명",
-    "hitKeyword": "청주 아파트 공사장 화재",
-    "hitAt": "2026-12-30T13:00:00+09:00",
-    "leadMin": 30
-   },
-   {
-    "keyword": "출연료",
-    "hitKeyword": "화사 출연료 공개",
-    "hitAt": "2026-12-30T12:30:00+09:00",
-    "leadMin": 211
-   },
-   {
-    "keyword": "추미애 아들 무혐의",
-    "hitKeyword": "박나래 갑질 무혐의",
-    "hitAt": "2026-12-30T12:30:00+09:00",
-    "leadMin": 10
-   },
-   {
-    "keyword": "mbc 방송연예대상",
-    "hitKeyword": "김연경 MBC 대상",
-    "hitAt": "2026-12-30T12:00:00+09:00",
-    "leadMin": 352
-   },
-   {
-    "keyword": "손태진, MBC 방송연예대상 수상",
-    "hitKeyword": "김연경 MBC 대상",
-    "hitAt": "2026-12-30T12:00:00+09:00",
-    "leadMin": 191
    }
   ]
  }
