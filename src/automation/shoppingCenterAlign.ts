@@ -1,6 +1,6 @@
 // src/automation/shoppingCenterAlign.ts
 // Shopping-mode posts: photos, link cards and the banner block (divider, hook line, link line) go to the centre.
-// Owner request 2026-11-25. The body paragraphs stay left (owner decision 2026-09-02).
+// Owner request 2026-11-25. Body paragraphs are aligned by paragraphAlign.ts.
 // Same route as previousPostCardAlign: the editor ignores scripted clicks on its align buttons, so the alignment is
 // written into the editor's own document data and read back. Nothing here can stop a publish: when the editor API is
 // missing, the data and the screen disagree, or the read-back fails, the post simply stays as it was.

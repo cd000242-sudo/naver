@@ -999,6 +999,9 @@ contextBridge.exposeInMainWorld('api', {
   openCoupangPage: (link: string): Promise<{ success: boolean; message?: string }> => ipcRenderer.invoke('coupang:open', link),
   waitCoupangPage: (link: string): Promise<{ ok: boolean; stopped?: string; name?: string; price?: string; questions?: number; reviews?: number }> => ipcRenderer.invoke('coupang:wait', link),
   stopCoupangWait: (): Promise<void> => ipcRenderer.invoke('coupang:stop'),
+  // [2026-12-30] 업체 정보: 저장 버튼을 누르면 파일로 남고, 앱이 켜질 때 불러온다.
+  loadBusinessProfile: (): Promise<{ name?: string } | null> => ipcRenderer.invoke('business-profile:load'),
+  saveBusinessProfile: (info: unknown): Promise<{ success: boolean; message?: string }> => ipcRenderer.invoke('business-profile:save', info),
   // ✅ [100점 개선] AI 이미지 검색어 최적화 API
   optimizeImageSearchQuery: (title: string, heading: string): Promise<{
     success: boolean;
@@ -1466,6 +1469,7 @@ contextBridge.exposeInMainWorld('api', {
     manualTitle?: string;
     planOnly?: boolean;
     businessInfo?: unknown;
+    searchWord?: string;
     requestId?: string;
   }): Promise<{ success: boolean; cancelled?: boolean; plan?: any; content?: any; imageMap?: Record<string, any[]>; message?: string }> =>
     ipcRenderer.invoke('vision:infer-and-write', payload),

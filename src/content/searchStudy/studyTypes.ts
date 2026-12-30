@@ -3,6 +3,7 @@
  * make people come to my post - without anybody having to step in").
  */
 import type { SearchScreen } from '../../crawler/searchScreen/screenTypes.js';
+import type { CitedStudy } from '../citedAnswers/citedStudy.js';
 
 export interface StudyGap {
   /** What the reader still wants to know after the result page. For a homefeed post: the thing nobody has put in a title yet. */
@@ -22,6 +23,8 @@ export interface SearchStudy {
   readonly gaps: readonly StudyGap[];
   /** Where the AI answer and the material disagree, if they do. */
   readonly conflict: string;
+  /** Mate posts only: the posts the AI answer quotes and what each of their answers lacks. */
+  readonly cited?: CitedStudy;
 }
 
 /** The study's answer as the engine gives it, before anything was looked up. */

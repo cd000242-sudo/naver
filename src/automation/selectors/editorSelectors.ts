@@ -211,7 +211,7 @@ export const EDITOR_SELECTORS: SelectorMap<EditorSelectorKey> = {
     ],
     '가운데 정렬 옵션 (드롭다운 펼친 후)',
   ),
-  // [2026-09-02 사장님] 문단은 왼쪽 정렬이 기본 — 5/27 의 가운데 정렬 요청을 되돌린다
+  // 문단 정렬의 기본은 automation/paragraphAlign.ts 가 정한다 (2026-12-30 부터 가운데)
   alignLeftButton: entry(
     'button.se-toolbar-option-align-left-button',
     [

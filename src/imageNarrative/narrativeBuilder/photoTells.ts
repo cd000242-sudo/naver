@@ -32,12 +32,16 @@ const LAW_LINE = /의료광고법/u;
 const ADVICE_END = /(?:추천(?:해요|드려요|합니다|드립니다|드리고)|방문해\s*보(?:세요|시)|가\s*보(?:세요|시길)|들러\s*보(?:세요|시)|느껴\s*보(?:세요|시))/u;
 const ACTING = /^(?:와|우와|헐|대박)(?=[\s,.!~])|멈칫|눈을\s*의심|감탄(?:이|사가)?\s*절로|절로\s*감탄/u;
 
+/** "회색 타일과 흰색 줄눈이 보여요": the customer is looking at it. */
+const SEEN = /사진(?:에|에는|에서|에서는)\s[^.\n]{1,60}보(?:여요|입니다|이네요|이죠|여서|였어요|였습니다)|[가-힣](?:이|가|도)\s*(?:잘\s*)?보(?:여요|입니다|이네요|이죠|였어요|였습니다)/u;
+
 const RULES: readonly Rule[] = [
   { pattern: PICTURE_TALK, why: '사진을 말로 다시 설명한다. 보이는 것 말고 그때 일이나 달라진 점을 바로 말한다' },
   { pattern: GUIDE_TALK, why: '안내문 말투다. 글쓴이가 본 것, 한 것으로 말한다', only: 'personal' },
   { pattern: STOCK, why: '어느 글에나 붙는 분위기 말이다. 빼고 사실로만 말한다' },
   { pattern: SENSES, why: '글쓴이가 적지 않은 맛 · 냄새 · 소리 · 촉감이다. 뺀다', only: 'personal' },
   { pattern: LABEL, why: '사진에 이름표를 붙인 문장이다. 그 사진에서 할 말로 바로 들어간다', only: 'business' },
+  { pattern: SEEN, why: '손님도 보고 있는 것을 읽어 준다. 거기서 무엇이 문제였고 무엇을 했는지로 말한다', only: 'business' },
   { pattern: SALES, why: '홍보 문구다. 눈에 보이는 차이나 손님에게 달라지는 점으로 바꾼다', only: 'business' },
   { pattern: READS_OUT, why: '우리 전단인데 남의 것을 읽어 주듯 말한다. 값과 날짜를 바로 말한다', only: 'business' },
   { pattern: HOLLOW, why: '알맹이 없는 말이다. 적힌 사실로 바꾸고, 바꿀 것이 없으면 그 문장을 뺀다', only: 'business' },
@@ -89,17 +93,41 @@ export function findMissingOffers(photos: readonly PrintedPhoto[], article: stri
   });
 }
 
+const PRICE = /(?:\d[\d,.]*\s*억\s*)?(?:\d[\d,.]*\s*만\s*)?(?:\d[\d,.]*\s*천?\s*)?원/gu;
+const plain = (digits: string | undefined): number => Number(String(digits ?? '').replace(/[,.]+$|,/gu, '')) || 0;
+/** "3만 5천 원", "35,000원" and "3.5만원" are one price. */
+function wonOf(price: string): number {
+  const [, eok, man, rest, thousand] = /^(?:(\d[\d,.]*)\s*억\s*)?(?:(\d[\d,.]*)\s*만\s*)?(?:(\d[\d,.]*)\s*(천)?\s*)?원$/u.exec(price.trim()) ?? [];
+  return Math.round(plain(eok) * 100_000_000 + plain(man) * 10_000 + plain(rest) * (thousand ? 1_000 : 1));
+}
+/** Somebody official says it, by name: a subsidy, a fine, a public survey. */
+const NAMED_SOURCE = /소비자원|정부|지자체|공단|공사(?:가|는|에서)|협회|기준으로|따르면|[가-힣]{2,}(?:부|청|시청|구청|군청)(?:가|는|이|은|에서|의)\s|지원금|과태료/u;
+
+/** A price nobody of the shop gave: looked-up posts are full of other firms' prices, and here they would read as an offer. */
+export function findOutsidePrices(lines: readonly PhotoLine[], own: string): PhotoTell[] {
+  // A price list may say "40" under "단위: 만 원", so a bare number counts as any of its readings.
+  const ours = new Set([...(own.match(PRICE) ?? []).map(wonOf), ...(own.match(/\d[\d,.]*/gu) ?? []).flatMap((n) => [1, 1_000, 10_000].map((unit) => Math.round(plain(n) * unit)))]);
+  return lines.flatMap(({ key, text }) => {
+    const outside = text.split(/(?<=[.!?])\s+|\n/u).filter((sentence) => !NAMED_SOURCE.test(sentence))
+      .flatMap((sentence) => sentence.match(PRICE) ?? []).filter((price) => { const won = wonOf(price); return won > 0 && !ours.has(won); });
+    return outside.length > 0 ? [{ key, why: `우리가 적어 준 값이 아니다 ("${outside[0]?.trim()}"). 손님이 우리 값으로 읽는다. 값은 빼고 무엇에 따라 값이 달라지는지만 말한다` }] : [];
+  });
+}
+
 const wordsOf = (text: string): readonly string[] => text.replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/u).filter(Boolean);
 const runsOf = (words: readonly string[], size: number): readonly string[] => words.slice(0, Math.max(0, words.length - size + 1)).map((_, k) => words.slice(k, k + size).join(' '));
 /** The last two words of every sentence: "기억에 남아요" closing three photos is what gives a machine away. */
 const closingsOf = (text: string): readonly string[] => text.split(/[.!?\n]+/u).map((sentence) => wordsOf(sentence).slice(-2)).filter((pair) => pair.length === 2 && pair.every((word) => word.length > 1)).map((pair) => pair.join(' '));
 
-/** "한결타일은 ~했어요" in the shop's own blog reads as somebody else's report. */
-export function findOwnName(lines: readonly PhotoLine[], name: string | undefined): PhotoTell[] {
+/**
+ * "한결타일은 ~했어요" in the shop's own blog reads as somebody else's report. Asked to rewrite it, the engine kept the name in the opening
+ * twice (2026-12-30), and nothing but the subject has to change, so code changes it.
+ */
+export function sayWe(text: string, name: string | undefined): string {
   const own = String(name ?? '').trim();
-  if (own.length < 2) return [];
-  const subject = new RegExp(`${own.replace(/[.*+?^${}()|[\]\\]/gu, '\\$&')}(?:은|는|이|가|에서는|에서)\\s`, 'u');
-  return lines.filter(({ text }) => subject.test(text)).map(({ key }) => ({ key, why: '업체 본인 글인데 업체 이름을 주어로 남 말하듯 한다. "저희"라고 하거나 주어를 뺀다' }));
+  if (own.length < 2) return text;
+  const subject = new RegExp(`(?:저희\\s+)?${own.replace(/[.*+?^${}()|[\]\\]/gu, '\\$&')}(은|는|이|가|에서는|에서)(?=\\s)`, 'gu');
+  return text.replace(subject, (_match, particle: string) => (/[은는]$/u.test(particle) ? '저희는' : '저희가'));
 }
 
 /** Lines that say again what an earlier line said, or close the way an earlier one closed. */

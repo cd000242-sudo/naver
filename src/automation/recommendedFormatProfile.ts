@@ -15,7 +15,7 @@
  *   closingQuestionColor needs the coloured-phrase paste route, which replaces pastel highlights, so it is
  *   ignored when emphasis is 'highlight'.
  *
- * alignment is recorded only (it already matches the app: left). bodyFontSize is applied to the introduction,
+ * alignment is recorded only: the app centres paragraphs by the owner's decision (paragraphAlign.ts). bodyFontSize is applied to the introduction,
  * the section bodies and the conclusion; it must be a size the NAVER editor offers (11/13/15/16/19/24/28/30).
  * bodyTextColor is applied to the pasted body paragraphs and the blank lines between them: 'default' = the editor's
  * own text colour, or '#rrggbb'. Any other value reads as the app's old brown (resolveBodyTextColor below).

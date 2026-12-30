@@ -87,7 +87,7 @@ export function buildReaderPrompts(input: GateReaderInput): readonly string[] {
   return input.mode === 'mate' ? [searcher(input), wellRead(input), answerMaker(input)] : [searcher(input), wellRead(input)];
 }
 
-const NOTE = /^[-*\d.\s]*\**(나감|붙듦|댓글|남은 물음|묻힘|답|못 믿음|여기서만|떼어 온 문장)\**\s*[:：]\s*(\S.*)$/u;
+const NOTE = /^[-*\d.\s]*\**(나감|붙듦|댓글|남은 물음|묻힘|답|못 믿음|여기서만|떼어 온 문장|진 물음)\**\s*[:：]\s*(\S.*)$/u;
 
 export interface ReaderNotes {
   /** Every readable line of the answer, ready for the editor. */

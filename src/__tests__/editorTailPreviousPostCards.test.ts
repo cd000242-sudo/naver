@@ -99,7 +99,7 @@ describe('insertPreviousPostTailBlock with three cards', () => {
     expect(typed).toEqual([PREVIOUS_POST_SEPARATOR,'hook line']);
     expect(placed).toEqual([A,B,C]);
     expect(choices.at(0)).toBe('center');
-    expect(choices.at(-1)).toBe('left');
+    expect(choices.at(-1)).toBe('center');
     expect(self.removeBareUrlTextAfterLinkCard).not.toHaveBeenCalled();
     expect(self.waitForLinkCard).not.toHaveBeenCalled();
     expect(self.alignPreviousPostCards).not.toHaveBeenCalled();

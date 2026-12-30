@@ -385,6 +385,7 @@ import { gsWireSelectRow, gsLoadModelFromConfig } from './modules/gensparkLoginU
 import { collectEngineWireSelect } from './modules/imageCollectEngineConsent.js';
 import { bindSerpRewriteButton, serpRewriteButtonHtml } from './modules/serpRewrite.js';
 import { initCoupangGrab } from './modules/coupangGrab.js';
+import { initBusinessProfile, keepBusinessProfile } from './modules/businessProfile.js';
 import { initImageLibrary, loadLibraryImages, useLibraryImage, switchToTab, generateFavoritesContent, generateTemplatesContent, getEnhancedTemplates } from './modules/contentPreviewAndLibrary.js';
 declare let thumbnailBackgroundImage: string | null;
 declare let thumbnailBackgroundDataUrl: string | null;
@@ -7806,10 +7807,7 @@ function initUnifiedModeSelection(): void {
       faq: get('bgm-faq'),
       blogOwner: (document.getElementById('bgm-blog-owner-agency') as HTMLInputElement | null)?.checked ? 'agency' : 'owner',
     };
-    console.log('[BusinessGlobalModal] ✅ 업체 정보 저장:', (window as any)._businessInfo);
-    if ((window as any).toastManager) {
-      (window as any).toastManager.success('✅ 업체 정보 저장 완료');
-    }
+    void keepBusinessProfile((window as any)._businessInfo);
     closeBusinessGlobalModal();
   });
 
@@ -11007,6 +11005,7 @@ initPlacePicker();
 initLewordBoardPicker();
 initTodayHomeBoard();
 initCoupangGrab();
+void initBusinessProfile();
 (window as any).readPickedPlace = readPickedPlace;
 (window as any).readPickedPlaces = readPickedPlaces;
 // [2026-09-09] publishingHandlers 의 풀오토 발행 경로에서도 발행 후 초기화를 부를 수 있게 연다.

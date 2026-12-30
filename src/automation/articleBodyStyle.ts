@@ -12,7 +12,7 @@
  * (a way back if the recommended format misbehaves); 'mix', an empty value and an unknown value read as 'recommended'.
  * Shopping (affiliate) posts always stay classic — their underline quotation 4 is a separate decision.
  *
- * Line breaking and left alignment are unchanged in every format (richTextPaste flow mode).
+ * Line breaking is the same in every format (richTextPaste flow mode); paragraph alignment lives in paragraphAlign.ts.
  * The state is per post and replaced, never mutated, when a budget is spent.
  */
 import { activeRecommendedFormatProfile } from './formatProfileRemote.js';

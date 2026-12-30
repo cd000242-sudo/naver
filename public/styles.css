@@ -3950,6 +3950,24 @@ select option {
 .image-narrative-kind-row:is([data-read-kind="work"], [data-read-kind="promo"]):has(option[value=""]:checked) button {
   display: inline-block;
 }
+/* [2026-12-30] What customers type: a shop's photos only. */
+.image-narrative-search-row {
+  display: none;
+  margin-bottom: 1rem;
+}
+.image-narrative-kind-row:has(option[value="work"]:checked, option[value="promo"]:checked) + .image-narrative-search-row,
+.image-narrative-kind-row:is([data-read-kind="work"], [data-read-kind="promo"]):has(option[value=""]:checked) + .image-narrative-search-row {
+  display: block;
+}
+.image-narrative-search-row input {
+  width: 100%;
+  padding: 0.875rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-medium);
+  background: var(--bg-primary);
+  color: var(--text-strong);
+  font-size: 0.95rem;
+}
 .image-narrative-context-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

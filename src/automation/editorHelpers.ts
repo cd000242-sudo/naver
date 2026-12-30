@@ -28,6 +28,7 @@ import { stripBoundaryHeading, headingLineBoundary } from './structuredHeadingCl
 import { findHeadingLine, findHeadingTitle } from '../content/headingLine.js';
 import { BODY_STYLE_ENV_KEY, BODY_EMPHASIS_ENV_KEY, normalizeBodyEmphasis, bodyFontSizeFor, bodyTextColorFor, consumeRichUsage, createArticleFormatState, describeArticleFormat, richPasteOptionsFor, subheadingQuotationStyleFor, withFormatStage } from './articleBodyStyle.js';
 import { insertDividerForFormat } from './modernEditorSteps.js';
+import { PARAGRAPH_ALIGN, PARAGRAPH_ALIGN_LABEL } from './paragraphAlign.js';
 import { planTypingFallback, splitFallbackParagraphs, sliceParagraphFromNormalizedOffset, readEditorBodyText } from './typingFallbackPlan.js';
 import { stripCtaArtifactsFromBody } from './bodyArtifactCleanup.js';
 import {
@@ -2939,7 +2940,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
 
     // [2026-11-25 owner] Shopping mode: photos, link cards and the banner block (divider, hook line) go to the centre.
     //   Runs last, after every block is typed, because it rewrites the editor document (the caret is not needed after it).
-    //   Body paragraphs keep the left alignment decided on 2026-09-02.
+    //   Body paragraphs are aligned by paragraphAlign.ts, not here.
     //   [2026-11-25 hotfix] Off by default: the same document rewrite blanked the editor in live runs (editorDocumentRewriteGate).
     if (isEditorDocumentRewriteEnabled() && resolved.affiliateLink && typeof self.alignShoppingPostCenter === 'function') {
       try { await self.alignShoppingPostCenter(); } catch { /* layout only: never blocks the publish */ }
@@ -3266,8 +3267,7 @@ export async function insertFtcDisclosureStyled(self: any, page: any, text: stri
 }
 
 // [2026-05-27] 에디터 진입 직후 테블릿 화면 모드 + 가운데 정렬 자동 적용 (사용자 명시 요청)
-// [2026-09-02 사장님] "중앙정렬 말고 좌측정렬로" — 정렬 단계만 왼쪽으로 되돌린다. 화면 모드 단계는 그대로.
-//   함수 이름은 호출처(naverBlogAutomation·editorHelpers 1-0단계)를 건드리지 않으려 유지한다.
+// [2026-12-30 사장님] 문단 정렬은 다시 가운데 — 값은 paragraphAlign.ts 한 곳에 있다.
 // 셀렉터 실패 시 무시 (본문 작성 흐름 차단 금지)
 export async function setupMobileViewAndCenterAlign(self: any): Promise<void> {
   const frame = await self.getAttachedFrame();
@@ -3362,7 +3362,7 @@ export async function setupMobileViewAndCenterAlign(self: any): Promise<void> {
     self.log(`⚠️ 모바일 화면 전환 실패 (무시): ${(e as Error).message}`);
   }
 
-  // 2. 정렬 드롭다운 → 왼쪽 정렬 (2026-09-02 사장님 결정 — 에디터 기본값이지만 직전 상태가 남을 수 있어 명시로 누른다)
+  // 2. 정렬 드롭다운 → 문단 정렬 (paragraphAlign.ts — 직전 글의 정렬이 남을 수 있어 명시로 누른다)
   try {
     const alignBtn = await findElement(frame, SELECTORS.editor.alignDropdownButton, 'alignDropdownButton');
     if (!alignBtn) {
@@ -3371,17 +3371,19 @@ export async function setupMobileViewAndCenterAlign(self: any): Promise<void> {
     }
     await alignBtn.click();
     await self.delay(200);
-    const leftBtn = await findElement(frame, SELECTORS.editor.alignLeftButton, 'alignLeftButton');
-    if (leftBtn) {
-      await leftBtn.click();
-      self.log('📍 왼쪽 정렬 활성화');
+    const optionBtn = PARAGRAPH_ALIGN === 'center'
+      ? await findElement(frame, SELECTORS.editor.alignCenterButton, 'alignCenterButton')
+      : await findElement(frame, SELECTORS.editor.alignLeftButton, 'alignLeftButton');
+    if (optionBtn) {
+      await optionBtn.click();
+      self.log(`📍 ${PARAGRAPH_ALIGN_LABEL} 활성화`);
       await self.delay(200);
     } else {
-      self.log('ℹ️ 왼쪽 정렬 버튼 미발견 → 드롭다운 닫기 시도');
+      self.log(`ℹ️ ${PARAGRAPH_ALIGN_LABEL} 버튼 미발견 → 드롭다운 닫기 시도`);
       try { await alignBtn.click(); } catch { /* ignore */ }
     }
   } catch (e) {
-    self.log(`⚠️ 왼쪽 정렬 설정 실패 (무시): ${(e as Error).message}`);
+    self.log(`⚠️ ${PARAGRAPH_ALIGN_LABEL} 설정 실패 (무시): ${(e as Error).message}`);
   }
 }
 

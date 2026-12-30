@@ -15,6 +15,8 @@ export interface PhotoMendInput {
   readonly ending: string;
   readonly business: boolean;
   readonly ask: (prompt: string) => Promise<string>;
+  /** An answer that must not be taken whatever else is right with it. */
+  readonly refuse?: (line: PhotoLine) => boolean;
 }
 
 const GROWTH = 1.5;
@@ -62,7 +64,7 @@ function isTaken(before: string, after: string, input: PhotoMendInput, key: stri
   const grows = input.tells.some((tell) => tell.key === key && tell.grow);
   if (after.length < MIN_CHARS || after.length > Math.max(grows ? GROWN_LINE : SHORT_LINE, before.length * GROWTH)) return false;
   const known = new Set([...numbersOf(before), ...numbersOf(input.facts)]);
-  if (numbersOf(after).some((n) => !known.has(n))) return false;
+  if (numbersOf(after).some((n) => !known.has(n)) || input.refuse?.({ key, text: after })) return false;
   return findPhotoTells([{ key, text: after }], input.facts, input.business).length === 0;
 }
 

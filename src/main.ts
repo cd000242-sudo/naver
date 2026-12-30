@@ -4811,6 +4811,9 @@ import { registerLewordShelfHandlers } from './main/ipc/lewordShelfHandlers.js';
 registerLewordShelfHandlers();
 import { registerCoupangPageHandlers } from './main/ipc/coupangPageHandlers.js';
 registerCoupangPageHandlers();
+// [2026-12-30] 업체 정보: 앱을 껐다 켜도, 새 버전을 깔아도 남는다
+import { registerBusinessProfileHandlers } from './main/ipc/businessProfileHandlers.js';
+registerBusinessProfileHandlers();
 // [v2.10.242] file:* 8개 IPC 핸들러 — main.ts에서 main/ipc/fileHandlers.ts 로 분리
 import { registerFileHandlers } from './main/ipc/fileHandlers.js';
 registerFileHandlers();
@@ -11024,6 +11027,7 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
   plan?: unknown;
   reviewEdits?: unknown;
   manualTitle?: string;
+  searchWord?: string;
   requestId?: string;
 }) => {
   // Photo-mode inference can take minutes; the renderer's stop button aborts it via
@@ -11038,6 +11042,7 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
     const { buildPlacedNarrative } = await import('./imageNarrative/narrativeBuilder/builder.js');
     const { mapInferencesToImageMap } = await import('./imageNarrative/placement/inferenceImageMapper.js');
     const { applyReviewEditsToPlan } = await import('./imageNarrative/reviewEdits.js');
+    const { createPhotoResearch } = await import('./imageNarrative/photoResearch.js');
 
     const normalized = normalizeInferAndWritePayload(payload);
     console.log(`[Main] vision:infer-and-write images=${normalized.images.length}`);
@@ -11137,6 +11142,7 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
       sentenceEnding: normalized.sentenceEnding,
       context: normalized.context,
       businessInfo: normalized.businessInfo,
+      research: createPhotoResearch(normalized.searchWord),
       photoOrder: normalized.images.map((img) => img.imageId),
       agentProductPolicyContext: productPolicyContext,
       signal: inferSignal,

@@ -176,7 +176,7 @@ export function extractBodyFromHtml(html: string): string {
   return text;
 }
 
-async function fetchPostBody(url: string, timeoutMs: number = 8000): Promise<string> {
+export async function fetchPostBody(url: string, timeoutMs: number = 8000): Promise<string> {
   const normalizedUrl = normalizeNaverBlogUrl(url) ?? url;
   const response = await axios.get(normalizedUrl, {
     timeout: timeoutMs,

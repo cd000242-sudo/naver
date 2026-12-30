@@ -4,7 +4,7 @@
  * Responsibilities:
  *   1. Ask the engine for the article (what it is told: photoPrompt.ts)
  *   2. Put every photo and its words in place (photoPlacement.ts)
- *   3. Have the lines that read as a machine's written again (photoTells.ts, photoMend.ts)
+ *   3. Have the lines that read as a machine's written again (photoPolish.ts)
  *   4. Return the StructuredContent together with where each photo stands
  */
 
@@ -18,15 +18,13 @@ import type {
 } from '../types.js';
 import type { StructuredContent } from '../../contentGenerator.js';
 import type { AgentProductPolicyContext } from '../../agentCli/productPolicy.js';
-import { businessFacts } from '../../content/compactPrompt/compactBusinessFacts.js';
 import type { BusinessInfoPromptInput } from '../../content/businessInfoPromptBlock.js';
-import { endingName, resolveSentenceEnding, type SentenceEnding } from '../../content/sentenceEnding.js';
-import { hasImageNarrativeContext } from '../context.js';
+import type { SentenceEnding } from '../../content/sentenceEnding.js';
 import { isBusinessMode } from '../sceneModes.js';
-import { mendPhotoLines } from './photoMend.js';
 import { photoNumbers, placeByGroups, placeByWriter, toPlanSections, type DraftSection, type PlacedArticle } from './photoPlacement.js';
-import { buildPhotoPrompt, describePhoto, koreanDate, loadPhotoRules } from './photoPrompt.js';
-import { findEchoes, findMissingOffers, findOwnName, findPhotoTells, type PhotoLine, type PhotoTell } from './photoTells.js';
+import { factsOf, polishPhotoDraft } from './photoPolish.js';
+import { buildPhotoPrompt, koreanDate, loadPhotoRules } from './photoPrompt.js';
+import type { PhotoStudy, PhotoStudyInput } from './photoStudy.js';
 
 // ---------------------------------------------------------------------------
 // Builder options
@@ -52,6 +50,8 @@ export interface BuilderOptions {
   readonly context?: ImageNarrativeContext;
   /** The saved shop form, used for work and promotional photos only. */
   readonly businessInfo?: BusinessInfoPromptInput;
+  /** Looks up what customers want to know (photoStudy.ts); asked for work and promotional photos only. */
+  readonly research?: (input: Omit<PhotoStudyInput, 'word'>) => Promise<PhotoStudy | null>;
   /** Photo ids in the order of the screen, so that "3번" in the notes means the same photo here. */
   readonly photoOrder?: readonly string[];
   /** AbortSignal to cancel a long-running generation. */
@@ -421,73 +421,9 @@ export interface PlacedNarrative {
   readonly sections: readonly NarrativeSection[];
 }
 
-/** The article line by line, in the words the repair call speaks: "2-1" is the first photo under the second heading. */
-function linesOf(parsed: NarrativeJsonResponse, article: PlacedArticle): PhotoLine[] {
-  const body = article.sections.flatMap((section, s) => section.paragraphs.map(({ text }, p) => ({ key: `${s + 1}-${p + 1}`, text })));
-  return [{ key: 'intro', text: sanitizePlainText(parsed.introduction) }, ...body, { key: 'end', text: sanitizePlainText(parsed.conclusion) }].filter(({ text }) => text);
-}
-
-/** Everything the article may say, for the check and for the repair. */
-function factsOf(plan: NarrativePlan, options: BuilderOptions): string {
-  const numbers = photoNumbers(plan, options.photoOrder);
-  const notes = hasImageNarrativeContext(options.context) ? Object.values(options.context).filter(Boolean).join('\n') : '';
-  return [notes, isBusinessMode(plan.mode) ? businessFacts(options.businessInfo) : '', ...plan.orderedResults.map((item) => describePhoto(item, numbers.get(item.imageId)))].filter(Boolean).join('\n');
-}
-
-async function mendArticle(
-  parsed: NarrativeJsonResponse,
-  article: PlacedArticle,
-  plan: NarrativePlan,
-  options: BuilderOptions,
-): Promise<{ readonly parsed: NarrativeJsonResponse; readonly article: PlacedArticle }> {
-  const business = isBusinessMode(plan.mode);
-  const facts = factsOf(plan, options);
-  const lines = linesOf(parsed, article);
-  // The camera's own words are in the facts; a line that is nothing else has to be written.
-  const borrowed = article.sections.flatMap((section, s) => section.paragraphs.flatMap(({ imageRef }, p) =>
-    (imageRef && article.borrowed.includes(imageRef) ? [{ key: `${s + 1}-${p + 1}`, why: '빠뜨린 사진이라 설명문만 있다. 이 사진 밑에 놓일 글을 한두 문장으로 쓴다' }] : [])));
-  const given = factsWithoutCaptions(plan, options);
-  const tells = joinTells([...borrowed, ...findPhotoTells(lines, given, business), ...findEchoes(lines.filter(({ key }) => key !== 'end' || !business), given), ...(business ? missingOffers(lines, article, plan) : []), ...(business && options.businessInfo?.blogOwner !== 'agency' ? findOwnName(lines.filter(({ key }) => key !== 'end'), options.businessInfo?.name) : [])]);
-  if (tells.length === 0) return { parsed, article };
-  try {
-    const ask = (prompt: string): Promise<string> => callProvider('', prompt, options.provider ?? 'gemini', options.textModel, options.signal, options.agentProductPolicyContext, true);
-    const ending = endingName(resolveSentenceEnding({ chosen: options.sentenceEnding, toneStyle: options.toneStyle }));
-    const mended = await mendPhotoLines({ lines, tells, facts, ending, business, ask });
-    console.log(`[NarrativeBuilder] 어색한 줄 ${tells.length}곳 가운데 ${mended.size}곳을 다시 썼습니다.`);
-    return {
-      parsed: { ...parsed, introduction: mended.get('intro') ?? parsed.introduction, conclusion: mended.get('end') ?? parsed.conclusion },
-      article: { ...article, sections: article.sections.map((section, s) => ({ ...section, paragraphs: section.paragraphs.map((paragraph, p) => ({ ...paragraph, text: mended.get(`${s + 1}-${p + 1}`) ?? paragraph.text })) })) },
-    };
-  } catch (error) {
-    if (options.signal?.aborted) throw error;
-    // The article is already written; a failed polish must not cost it.
-    console.warn(`[NarrativeBuilder] 다듬기를 건너뜁니다(글은 그대로): ${(error as Error).message}`);
-    return { parsed, article };
-  }
-}
-
-/** One line, one entry, with every reason it was found for. */
-function joinTells(tells: readonly PhotoTell[]): PhotoTell[] {
-  const keys = [...new Set(tells.map(({ key }) => key))];
-  return keys.map((key) => {
-    const own = tells.filter((tell) => tell.key === key);
-    return { key, why: own.map(({ why }) => why).join('. '), ...(own.some(({ grow }) => grow) ? { grow: true } : {}) };
-  });
-}
-
-function missingOffers(lines: readonly PhotoLine[], article: PlacedArticle, plan: NarrativePlan): PhotoTell[] {
-  const printed = article.sections.flatMap((section, s) => section.paragraphs.flatMap(({ imageRef }, p) => {
-    const words = plan.orderedResults.find((item) => item.imageId === imageRef)?.result.visible_text;
-    return words ? [{ key: `${s + 1}-${p + 1}`, printed: words }] : [];
-  }));
-  return findMissingOffers(printed, lines.map(({ text }) => text).join('\n'), koreanDate(new Date()));
-}
-
-/** Notes, shop form and printed words only: a caption of the vision step is no licence to write "~하는 모습". */
-function factsWithoutCaptions(plan: NarrativePlan, options: BuilderOptions): string {
-  const notes = hasImageNarrativeContext(options.context) ? Object.values(options.context).filter(Boolean).join(' ') : '';
-  return [notes, isBusinessMode(plan.mode) ? businessFacts(options.businessInfo) : '', ...plan.orderedResults.map((item) => item.result.visible_text ?? '')].join(' ');
-}
+/** One short question to the chosen engine, without the drafting loop. */
+const askPlainly = (options: BuilderOptions) => (prompt: string): Promise<string> =>
+  callProvider('', prompt, options.provider ?? 'gemini', options.textModel, options.signal, options.agentProductPolicyContext, true);
 
 /**
  * Writes the article and says where every photo stands.
@@ -498,9 +434,12 @@ export async function buildPlacedNarrative(
   plan: NarrativePlan,
   options: BuilderOptions = {},
 ): Promise<PlacedNarrative> {
+  const study = isBusinessMode(plan.mode) && options.research
+    ? await options.research({ facts: factsOf(plan, options), businessInfo: options.businessInfo, today: koreanDate(new Date()), ask: askPlainly(options) }) : null;
+  if (options.signal?.aborted) throw options.signal.reason ?? new Error('Aborted');
   const rawResponse = await callProvider(
     await loadPhotoRules(plan.mode),
-    buildPhotoPrompt(plan, options),
+    buildPhotoPrompt(plan, { ...options, study }),
     options.provider ?? 'gemini',
     options.textModel,
     options.signal,
@@ -514,8 +453,8 @@ export async function buildPlacedNarrative(
   const written = Array.isArray(draft.sections) ? draft.sections : [];
   const numbers = photoNumbers(plan, options.photoOrder);
   const placed = isBusinessMode(plan.mode) ? placeByWriter(written, plan, numbers) : placeByGroups(written, plan, numbers, options.context?.place);
-  const { parsed, article } = await mendArticle(draft, placed, plan, options);
-  return { content: toStructuredContent(parsed, plan, article), sections: toPlanSections(article) };
+  const { article, introduction, conclusion } = await polishPhotoDraft({ introduction: sanitizePlainText(draft.introduction), conclusion: sanitizePlainText(draft.conclusion), article: placed }, plan, options, study, askPlainly(options));
+  return { content: toStructuredContent({ ...draft, introduction, conclusion }, plan, article), sections: toPlanSections(article) };
 }
 
 /** The article alone, for callers that keep their own photo places. */

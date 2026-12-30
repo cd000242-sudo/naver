@@ -9,6 +9,7 @@
  * Pull quote: NAVER quotation 1, typed through the existing quotation subtitle routine.
  */
 import type { Frame, Page } from 'puppeteer';
+import { PARAGRAPH_ALIGN_STYLE } from './paragraphAlign.js';
 import { buildTypingStyleResetHtml, pasteRichHtmlAtCursor } from './richTextPaste.js';
 import { normalizeEditorSubtitleText } from './editorWriterTextSemantics.js';
 import { MODERN_ACCENT_COLOR, consumePullQuote, dividerEnabledFor, type ArticleFormatState } from './articleBodyStyle.js';
@@ -34,7 +35,7 @@ export function buildModernSubtitleHtml(
   fontSizePx: number,
 ): { html: string; plainText: string } {
   const paragraph = [
-    'text-align:left',
+    PARAGRAPH_ALIGN_STYLE,
     'margin:0 auto 14px',
     'max-width:520px',
     'line-height:1.5',

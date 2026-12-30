@@ -151,7 +151,7 @@ describe('body text colour: the real paste HTML', () => {
   ])('%s: the paste is exactly what it was, brown included', (_name, state) => {
     const result = paste(BODY, state);
     expect(result.html).toBe(paste(BODY, state, false).html);
-    expect(result.html).toContain(`text-align:left;color:${BROWN};background-color:#ffffff;word-break:keep-all`);
+    expect(result.html).toContain(`text-align:center;color:${BROWN};background-color:#ffffff;word-break:keep-all`);
     expect(result.html).not.toContain('color:#000000');
   });
 
@@ -159,7 +159,7 @@ describe('body text colour: the real paste HTML', () => {
     const plain = buildMobileRichHtml(BODY, { ...themes });
     const explicit = buildMobileRichHtml(BODY, { ...themes, bodyTextColor: bodyTextColorFor(null) });
     expect(explicit.html).toBe(plain.html);
-    expect(plain.html).toContain(`text-align:left;color:${BROWN};background-color:#ffffff;word-break:keep-all`);
+    expect(plain.html).toContain(`text-align:center;color:${BROWN};background-color:#ffffff;word-break:keep-all`);
     expect(plain.html).not.toContain('color:#000000');
   });
 

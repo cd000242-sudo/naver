@@ -13,6 +13,7 @@ import type { ModernRichFormat } from './articleBodyStyle.js';
 import type { BodyTextColor } from './recommendedFormatProfile.js';
 import { renderModernParagraph, type ModernParagraphTools } from './modernInlineFormat.js';
 import { mergeLabelValueRuns, tightenLabelValueRuns } from './labelValueLines.js';
+import { PARAGRAPH_ALIGN, PARAGRAPH_ALIGN_STYLE } from './paragraphAlign.js';
 
 export interface MobileRichHtmlOptions {
   maxChunkChars?: number;
@@ -770,7 +771,7 @@ export function buildTypingStyleResetHtml(): string {
     'line-height:1.95',
     'margin:0 auto 18px',
     'max-width:520px',
-    'text-align:left',
+    PARAGRAPH_ALIGN_STYLE,
     'font-weight:400',
     'color:#5f4b45',
     'background-color:#ffffff',
@@ -1813,10 +1814,10 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
   const headingTheme = options.headingTheme ?? fallbackThemes().headingTheme;
   const enableToc = options.toc === true;
   const boxedHeadings = options.boxedHeadings !== false;
-  // [2026-09-02 사장님 결정] "문단정리 중앙정렬 말고 좌측정렬로." 붙여넣기 문단의 기본을 왼쪽으로 —
-  //   에디터 진입 정렬(editorHelpers)만 바꿔서는 여기서 박는 text-align:center 가 이긴다. 가운데는 명시할 때만.
-  //   소제목 상자·표 셀·목차 같은 장식은 그대로다 — 문단 이야기다.
-  const centerAlign = options.centerAlign === true;
+  // Paragraph alignment comes from paragraphAlign.ts (centre since 2026-12-30). The alignment written here beats the
+  // button pressed when the editor opens, so both must read the same value. Tables, heading boxes and the TOC keep
+  // their own alignment. An explicit true / false still wins.
+  const centerAlign = options.centerAlign ?? PARAGRAPH_ALIGN === 'center';
   const flowParagraphs = options.flowParagraphs !== false;
 
   if (!normalized) {

@@ -100,6 +100,8 @@ export function initImageNarrativeMode(): void {
   initImageNarrativeUpload();
   initImageNarrativeReview();
   document.getElementById('image-narrative-business-info-btn')?.addEventListener('click', () => (window as any).openBusinessGlobalModal?.());
+  document.getElementById('image-narrative-kind')?.addEventListener('change', _fitNotesToKind);
+  document.getElementById('open-work-photos-btn')?.addEventListener('click', _openWorkPhotos);
   _bindInferButton();
   _bindReviewGenerateEvent();
 }
@@ -374,6 +376,7 @@ async function _handlePublish(reviewEdits?: unknown, generateOnly = false): Prom
       mode: _readPhotoKind(),
       context,
       manualTitle,
+      searchWord: _readFormField('image-narrative-search-word'),
       plan: _modeState.plan ?? undefined,
       reviewEdits: edits,
     },
@@ -529,6 +532,36 @@ function _showReadKind(kind?: InferenceMode): void {
   row.dataset.readKind = kind ?? '';
   const name = kind ? document.querySelector(`#image-narrative-kind option[value="${kind}"]`)?.textContent : '';
   auto.textContent = name ? `알아서 (${name})` : '알아서';
+  _fitNotesToKind();
+}
+
+/** A shop is asked for the job, everybody else for the day. */
+const PHOTO_WORK_NOTES = {
+  label: '이 일에서 겪은 것 · 손님이 한 말',
+  placeholder: '사진 번호로 적어 주세요. 예: 1번은 줄눈이 다 떨어져 있던 바닥. 뜯어 보니 방수층이 갈라져 있었음. 방수를 두 번 칠하고 하루 말림. 총 3일 걸림. 손님이 아랫집에 미안해서 잠을 못 잤다고 함. 비슷한 집이 많아서 꼭 알려 주고 싶은 것도 적어 주세요.',
+} as const;
+let _photoDayNotes: { readonly label: string; readonly placeholder: string } | null = null;
+
+function _fitNotesToKind(): void {
+  const label = document.getElementById('image-narrative-notes-label');
+  const notes = document.getElementById('image-narrative-context-notes') as HTMLTextAreaElement | null;
+  if (!label || !notes) return;
+  _photoDayNotes ??= { label: label.textContent ?? '', placeholder: notes.placeholder };
+  const picked = _readFormField('image-narrative-kind') ?? document.getElementById('image-narrative-kind-row')?.dataset.readKind;
+  const shown = picked === 'work' || picked === 'promo' ? PHOTO_WORK_NOTES : _photoDayNotes;
+  label.textContent = shown.label;
+  notes.placeholder = shown.placeholder;
+}
+
+/** From the shop mode straight to the place where the shop's own photos go in. */
+function _openWorkPhotos(): void {
+  (window as any).switchGenerationTab?.('image');
+  const kind = document.getElementById('image-narrative-kind') as HTMLSelectElement | null;
+  if (kind && kind.value !== 'promo') {
+    kind.value = 'work';
+    kind.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+  document.getElementById('content-generation-tabs')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 function _readTargetChars(): number | undefined {

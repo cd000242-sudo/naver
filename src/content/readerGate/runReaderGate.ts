@@ -5,8 +5,10 @@
  * person a list of things to fix.
  */
 import type { StructuredContent } from '../../contentGenerator';
+import { buildDuel, duelNotes, readDuel } from '../citedAnswers/citedDuel.js';
 import { createGuardContext, parseDeskReply, squash, type DeskEdit } from '../deskEdit/deskPatch.js';
 import { failureReason } from '../deskEdit/passTime.js';
+import { copiesRival } from '../rivalRewrite/rivalRead.js';
 import { lookUpGaps, type StudyDeps } from '../searchStudy/searchStudy.js';
 import type { SearchStudy } from '../searchStudy/studyTypes.js';
 import type { SentenceEnding } from '../sentenceEnding.js';
@@ -98,11 +100,17 @@ export async function runReaderGate(input: ReaderGateInput): Promise<ReaderGateR
     const keyword = String(input.keyword ?? '').trim();
     const { study } = input;
     log(mode === 'homefeed' ? '첫 화면을 넘기는 사람 눈으로 다 쓴 글을 읽는 중' : '검색해서 들어온 사람 눈으로 다 쓴 글을 읽는 중');
-    const read = (await Promise.all(buildReaderPrompts({
+    const rivals = mode === 'mate' ? study?.cited?.posts ?? [] : [];
+    const duel = rivals.length > 0 ? buildDuel({ keyword, questions: (study?.cited?.answers ?? []).map(({ question }) => question), title: article.title, body: article.visible, posts: rivals }) : null;
+    const duelled = duel ? ask(duel.prompt).then((reply) => readDuel(reply, duel, article.visible)) : Promise.resolve([]);
+    const readers = (await Promise.all(buildReaderPrompts({
       mode, article: article.visible, keyword, reader: study?.reader, told: study?.told,
       questions: [...(study?.gaps ?? []).filter((gap) => gap.answer !== 'open').map((gap) => gap.question), ...(study?.screen?.related ?? [])],
     }).map(async (prompt) => parseReaderNotes(await ask(prompt))))).filter((notes): notes is ReaderNotes => notes !== null);
-    if (read.length === 0) return keep('failed', '읽은 사람의 답을 받지 못함');
+    if (readers.length === 0) return keep('failed', '읽은 사람의 답을 받지 못함');
+    const rounds = await duelled;
+    if (rounds.length > 0) log(`AI 브리핑에 뽑힌 글 ${rivals.length}편과 이름을 가리고 견줌 — 물음 ${rounds.length}개 가운데 우리 문장이 나은 것 ${rounds.filter(({ won }) => won).length}개`);
+    const read = rounds.length > 0 ? [...readers, { lines: duelNotes(rounds), left: [], held: rounds.filter(({ won }) => won).map(({ sentence }) => sentence), open: [] }] : readers;
     for (const line of read.flatMap((notes) => notes.lines)) log(oneLine(line, 120));
 
     const questions = openQuestions(read, LOOK_UPS[mode]);
@@ -118,7 +126,8 @@ export async function runReaderGate(input: ReaderGateInput): Promise<ReaderGateR
     const base = createGuardContext(mode, material, article.visible, input.memo);
     // A feed reader's exit line may simply go. In a post people search for, a dull line can carry the condition somebody needs.
     const guard = mode === 'homefeed' ? { ...base, removable: [...base.removable, ...read.flatMap((notes) => notes.left).map(squash)] } : base;
-    const checked = checkEdits(article, parsed.filter((edit) => sparesHeldLines(edit, held)).slice(0, MAX_GATE_EDITS), guard);
+    const known = rivals.length > 0 ? `${material}\n${article.visible}` : '';
+    const checked = checkEdits(article, parsed.filter((edit) => sparesHeldLines(edit, held) && !(rivals.length > 0 && copiesRival(edit.replace, rivals, known))).slice(0, MAX_GATE_EDITS), guard);
     if (checked.skipped.length > 0) log(`쓰지 않은 고침 ${checked.skipped.length}개: ${checked.skipped.join(', ')}`);
     const { text, placed } = markPlaces(article, checked.used);
     if (placed.length === 0) return keep('kept', '고칠 곳이 없어 지금 글 그대로');

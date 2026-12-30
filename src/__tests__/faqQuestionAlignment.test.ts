@@ -28,8 +28,8 @@ function expectFaqAlignment(html: string, alignment: 'left' | 'center'): void {
 }
 
 describe('FAQ questions follow body alignment', () => {
-  it('defaults both questions and answers to left alignment', () => {
-    expectFaqAlignment(buildMobileRichHtml(FAQ, { highlight: false }).html, 'left');
+  it('defaults both questions and answers to the centre (2026-12-30)', () => {
+    expectFaqAlignment(buildMobileRichHtml(FAQ, { highlight: false }).html, 'center');
   });
 
   it('honors explicit left alignment for questions and answers', () => {
@@ -40,8 +40,8 @@ describe('FAQ questions follow body alignment', () => {
     expectFaqAlignment(buildMobileRichHtml(FAQ, { highlight: false, centerAlign: true }).html, 'center');
   });
 
-  it('shows the same left-aligned questions in the paste preview', () => {
-    expectFaqAlignment(buildPastePreviewHtml(FAQ), 'left');
+  it('shows the same centred questions in the paste preview', () => {
+    expectFaqAlignment(buildPastePreviewHtml(FAQ), 'center');
   });
 
   it('does not change deliberate centered section-heading decoration', () => {
@@ -49,6 +49,6 @@ describe('FAQ questions follow body alignment', () => {
     const heading = paragraphsContaining(html, /질문 모음/)
       .find(paragraph => paragraph.includes('data-rich-heading="true"'));
     expect(heading).toContain('text-align:center');
-    expectFaqAlignment(html, 'left');
+    expectFaqAlignment(html, 'center');
   });
 });

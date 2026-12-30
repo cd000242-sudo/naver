@@ -438,6 +438,12 @@ try {
       filePath: path.join(projectRoot, 'dist', 'automation', 'labelValueLines.js'),
     },
     {
+      // [2026-12-30] richTextPaste(렌더러 번들)가 문단 정렬 값(PARAGRAPH_ALIGN)을 import 한다.
+      //   import 0 인 순수 파일, 최상위 이름은 PARAGRAPH_ALIGN 접두로 유일.
+      label: 'automation/paragraphAlign.js',
+      filePath: path.join(projectRoot, 'dist', 'automation', 'paragraphAlign.js'),
+    },
+    {
       // [2026-08-26] 붙여넣기 줄바꿈 미리보기 — fullAutoFlow 가 값으로 가져온다.
       //   미리보기와 발행 결과가 갈리지 않도록 같은 함수를 쓴다.
       label: 'automation/richTextPaste.js',
@@ -745,6 +751,8 @@ try {
     'serpRewrite.js',
     // [2026-12-30] 쿠팡 화면 가져오기. 식별자 coupangGrab / COUPANG_GRAB_ 접두사
     'coupangGrab.js',
+    // [2026-12-30] 저장해 둔 업체 정보 불러오기. 식별자 businessProfile / BUSINESS_PROFILE_ 접두사
+    'businessProfile.js',
     'todayHomeView.js',
     'todayHomeBlogCategories.js',
     'todayHomeImages.js',

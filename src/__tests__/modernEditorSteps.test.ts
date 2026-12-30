@@ -26,14 +26,14 @@ function fakeSelf(style: 'homefeed' | 'affiliate' = 'homefeed') {
 }
 
 describe('buildModernSubtitleHtml', () => {
-  it('pastes a left-aligned coloured bold paragraph followed by a typing-style reset', () => {
+  it('pastes a centred coloured bold paragraph followed by a typing-style reset', () => {
     const { html, plainText } = buildModernSubtitleHtml('민낯으로 <마주한> 변화', MODERN_ACCENT_COLOR, 28);
     expect(plainText).toBe('민낯으로 <마주한> 변화');
     expect(html).toContain(`color:${MODERN_ACCENT_COLOR}`);
     expect(html).toContain('font-size:28px');
     expect(html).toContain('font-weight:700');
-    expect(html).toContain('text-align:left');
-    expect(html).not.toContain('text-align:center');
+    expect(html).toContain('text-align:center');
+    expect(html).not.toContain('text-align:left');
     expect(html).toContain('민낯으로 &lt;마주한&gt; 변화');
     expect(html).toContain('data-rich-style-reset="true"');
   });

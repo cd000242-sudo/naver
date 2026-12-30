@@ -8,6 +8,7 @@ import { refocusPreviousPostTail, runPreviousPostCardsLayoutHook } from './previ
 import { alignActive, blankTailAfterCard, finishCardTail, formatTailCard, needsAddressRecovery, insertPreviewDialog, readCardTail, resolveTailCard, waitForTailCard } from './previousPostNative.js';
 import { parsePreviousPostUrl } from '../shared/previousPostPolicy.js';
 import { placeNativeTailCard } from './tailNativeCard.js';
+import { PARAGRAPH_ALIGN, PARAGRAPH_ALIGN_LABEL } from './paragraphAlign.js';
 
 function emitTailDebug(stage: string, payload: Record<string, unknown>): void {
   try {
@@ -146,8 +147,8 @@ export async function insertPreviousPostTailBlock(
 
   const cardReady = multiCard ? placedUrls.length > 0 : lastCardReady;
   if (cardReady) await runPreviousPostCardsLayoutHook(self, page, placedUrls);
-  if (editor && await editor.evaluate(blankTailAfterCard) && !await alignActive(editor,'left',controls)) {
-    self.log('   ⚠️ 다음 문단 왼쪽 정렬 버튼이 보이지 않습니다.');
+  if (editor && await editor.evaluate(blankTailAfterCard) && !await alignActive(editor,PARAGRAPH_ALIGN,controls)) {
+    self.log(`   ⚠️ 다음 문단 ${PARAGRAPH_ALIGN_LABEL} 버튼이 보이지 않습니다.`);
   }
   if (!cardReady) {
     emitTailDebug('previous-post-tail-refocus-skipped', {

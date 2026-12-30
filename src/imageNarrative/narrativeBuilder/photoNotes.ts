@@ -1,0 +1,78 @@
+/**
+ * What the words under a shop's photos have to carry (2026-12-30).
+ *
+ * "방수 두번 칠하고 하루 말림" stood in the notes, the rules said "leave out nothing", and the article left it out all the same; a customer's
+ * question had its answer in the request and was met with a caption of the picture. Code looks for four things: something the shop
+ * went through that nobody is told, a question left without its answer, a line that only repeats what the camera saw, and one that repeats
+ * the sentence of the post the answer was found in.
+ */
+import { squash } from '../../content/deskEdit/deskPatch.js';
+import type { CustomerQuestion } from './photoStudy.js';
+import type { PhotoLine, PhotoTell } from './photoTells.js';
+
+/** A wish about the writing, not something that happened. */
+const WISH = /(?:주세요|주십시오|줘요?|바랍니다|바람|부탁(?:드려요|드립니다|해요?)?|말\s*것|넣기|빼기)\s*$/u;
+const TOLD = 0.5;
+const ANSWERED = 0.4;
+const CAPTION = 0.7;
+const COPIED = 0.7;
+/** More would turn a photo post into a list of questions. */
+const ANSWERS_ADDED = 2;
+
+/** Beginnings of the words: Korean endings change ("말림", "말렸어요"), the first two syllables mostly stay. */
+const stemsOf = (text: string): readonly string[] => [...new Set(text.replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/u).filter((word) => word.length >= 2).map((word) => /^\d+[가-힣]?/u.exec(word)?.[0] ?? word.slice(0, 2)))];
+const shareOf = (stems: readonly string[], text: string): number => { const said = squash(text); return stems.length === 0 ? 0 : stems.filter((stem) => said.includes(stem)).length / stems.length; };
+const bodyOf = (lines: readonly PhotoLine[]): readonly PhotoLine[] => lines.filter(({ key }) => /^\d+-\d+$/u.test(key));
+/** The line that already talks about it most; of two, the later: notes tell the work after the damage. */
+const homeOf = (stems: readonly string[], body: readonly PhotoLine[]): PhotoLine => body.reduce((best, next) => (shareOf(stems, next.text) >= shareOf(stems, best.text) ? next : best));
+
+export function findMissingNotes(notes: string | undefined, lines: readonly PhotoLine[]): PhotoTell[] {
+  const body = bodyOf(lines);
+  if (body.length === 0) return [];
+  const article = lines.map(({ text }) => text).join('\n');
+  return String(notes ?? '').split(/[.!?\n]+/u).map((part) => part.trim()).flatMap((note) => {
+    const stems = stemsOf(note);
+    if (stems.length < 2 || WISH.test(note) || shareOf(stems, article) >= TOLD) return [];
+    return [{ key: homeOf(stems, body).key, grow: true, why: `글쓴이가 겪었다고 적어 준 일이 글에 빠졌다: "${note}". 이 줄에서 우리가 한 일로 이어 말한다` }];
+  });
+}
+
+export function findOpenQuestions(questions: readonly CustomerQuestion[], lines: readonly PhotoLine[]): PhotoTell[] {
+  const body = bodyOf(lines);
+  if (body.length === 0) return [];
+  const article = lines.map(({ text }) => text).join('\n');
+  return questions.flatMap(({ question, common }) => {
+    const [answer] = common;
+    if (!answer || common.some((said) => shareOf(stemsOf(said), article) >= ANSWERED)) return [];
+    return [{ key: homeOf(stemsOf(`${question} ${answer}`), body).key, grow: true, why: `손님 물음에 답이 없다: ${question} 이 줄의 이야기에 이어서 두 문장 안쪽으로 답한다. 쓸 답: "${answer}" 그대로 옮기지 않고 손님에게 말하듯 푼다` }];
+  }).slice(0, ANSWERS_ADDED);
+}
+
+const sentencesOf = (text: string): readonly string[] => text.split(/(?<=[.!?])\s+|\n/u).map((part) => part.trim()).filter(Boolean);
+
+/** Another blogger's sentence with a new ending. */
+export function findBorrowed(questions: readonly CustomerQuestion[], lines: readonly PhotoLine[]): PhotoTell[] {
+  const answers = questions.flatMap(({ common }) => common);
+  return lines.flatMap(({ key, text }) => {
+    const same = sentencesOf(text).find((sentence) => { const stems = stemsOf(sentence); return stems.length >= 5 && answers.some((answer) => shareOf(stems, answer) >= COPIED); });
+    return same ? [{ key, why: `다른 글의 문장을 끝만 바꿔 옮겼다 ("${same.slice(0, 40)}"). 뜻만 남기고, 손님 집에서 어떻게 되는지로 우리 말로 짧게 다시 말한다` }] : [];
+  });
+}
+
+const PLAINLY_SEEN = /보(?:여요|입니다|이네요|이죠|였어요|였습니다)[.!]?$|(?:흩어져|놓여|드러나|깔려|칠해져|덮여)\s*있(?:어요|습니다|네요|었어요|었습니다)[.!]?$/u;
+
+/** The line without its sentences that only describe the picture; the line itself when nothing else would remain. */
+export function withoutCaptions({ key, text }: PhotoLine, seen: ReadonlyMap<string, string>, notes: string | undefined): string {
+  if (!seen.has(key)) return text;
+  const kept = text.split('\n').map((row) => sentencesOf(row).filter((sentence) => !(PLAINLY_SEEN.test(sentence) && shareOf(stemsOf(sentence), String(notes ?? '')) < TOLD)).join(' ')).filter(Boolean);
+  return kept.length > 0 ? kept.join('\n') : text;
+}
+
+/** `seen`: what the camera saw in the photo above each line. */
+export function findCaptions(lines: readonly PhotoLine[], seen: ReadonlyMap<string, string>, notes: string | undefined): PhotoTell[] {
+  return lines.flatMap(({ key, text }) => {
+    const description = seen.get(key);
+    const copied = description ? sentencesOf(text).find((sentence) => { const stems = stemsOf(sentence); return stems.length >= 4 && shareOf(stems, description) >= CAPTION && shareOf(stems, String(notes ?? '')) < TOLD; }) : undefined;
+    return copied ? [{ key, grow: true, why: `손님도 보고 있는 사진을 말로 옮겼다 ("${copied.trim().slice(0, 40)}"). 거기서 무엇이 문제였는지, 왜 그렇게 했는지, 손님 집에서는 무엇을 보면 되는지로 바꾼다` }] : [];
+  });
+}

@@ -987,6 +987,7 @@
                                 <strong>🏢 업체 홍보 모드:</strong> 시공/철거/인테리어/전문서비스/지역매장 업체의 견적·문의 유도 글을 생성합니다. 8가지 강조 각도(가격/사례/A/S/속도/무료/전문/친절/트렌드)를 매번 다르게 적용하여 같은 업체로 반복 발행해도 다른 글이 나옵니다. 광고법 준수 + 의료광고법 자동 경고.
                             
                                 <button type="button" id="open-business-info-btn" style="margin-top: 0.6rem; padding: 0.5rem 1rem; background: linear-gradient(135deg, #f59e0b, #ea580c); color: white; border: none; border-radius: 8px; font-size: 0.82rem; font-weight: 700; cursor: pointer;">🏢 업체 정보 설정 열기 (홍보 대상·리서치 URL 포함)</button>
+                                <button type="button" id="open-work-photos-btn" style="margin: 0.6rem 0 0 0.4rem; padding: 0.5rem 1rem; background: var(--bg-primary); color: var(--text-strong); border: 1px solid var(--border-medium); border-radius: 8px; font-size: 0.82rem; font-weight: 700; cursor: pointer;">📸 내 시공 사진으로 쓰기</button>
 </div>
                         </div>
 
@@ -1588,6 +1589,10 @@
                                     </select>
                                     <button type="button" id="image-narrative-business-info-btn">🏢 업체 정보 적기</button>
                                 </div>
+                                <div class="image-narrative-search-row">
+                                    <label class="image-narrative-context-title" for="image-narrative-search-word">🔎 손님이 검색할 말</label>
+                                    <input type="text" id="image-narrative-search-word" maxlength="40" placeholder="예: 욕실 줄눈 곰팡이 (비우면 사진을 보고 정합니다)" />
+                                </div>
                                 <label class="image-narrative-context-title" for="image-narrative-manual-title">
                                     📝 원하는 제목
                                 </label>
@@ -1616,7 +1621,7 @@
                                     </label>
                                 </div>
                                 <label class="image-narrative-context-field image-narrative-context-field--full">
-                                    <span>상황 · 글에 꼭 나왔으면 하는 내용</span>
+                                    <span id="image-narrative-notes-label">상황 · 글에 꼭 나왔으면 하는 내용</span>
                                     <textarea id="image-narrative-context-notes" maxlength="5000" rows="14" placeholder="사진 번호(썸네일 왼쪽 위 숫자)로 상황을 묶어서 적어주세요. 예: 1~4번은 호텔 도착, 5~8번은 저녁 식사. 글에 꼭 넣고 싶은 문장이나 정보도 자유롭게 적어주세요."></textarea>
                                 </label>
                             </div>

@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { findEchoes, findMissingOffers, findOwnName, findPhotoTells } from '../imageNarrative/narrativeBuilder/photoTells';
+import { findEchoes, findMissingOffers, findPhotoTells, sayWe } from '../imageNarrative/narrativeBuilder/photoTells';
 import { buildMendPrompt, mendPhotoLines, type PhotoMendInput } from '../imageNarrative/narrativeBuilder/photoMend';
 
 const keys = (text: string, facts = '', business = false, key = '1-1'): number => findPhotoTells([{ key, text }], facts, business).length;
@@ -53,11 +53,12 @@ describe('사진 글에서 기계 티가 나는 줄 찾기', () => {
     expect(echo('바닥 둘레가 젖어 있었음', '벽도 젖어 있었음')).toEqual([]);
   });
 
-  it('업체 본인 글에서 업체 이름을 남 말하듯 쓰면 찾는다', () => {
-    const named = (text: string): number => findOwnName([{ key: '1-1', text }], '한결타일(주)').length;
-    expect(named('한결타일(주)은 바닥을 뜯었어요.')).toBe(1);
-    expect(named('저희 한결타일(주)입니다.')).toBe(0);
-    expect(findOwnName([{ key: '1-1', text: '집은 넓어요.' }], '')).toEqual([]);
+  it('업체 본인 글에서 업체 이름을 남 말하듯 쓰면 저희로 바꾼다', () => {
+    const said = (text: string): string => sayWe(text, '한결타일(주)');
+    expect(said('한결타일(주)은 바닥을 뜯었어요.')).toBe('저희는 바닥을 뜯었어요.');
+    expect(said('연락을 받고 저희 한결타일(주)이 다녀왔어요.')).toBe('연락을 받고 저희가 다녀왔어요.');
+    expect(said('저희 한결타일(주)입니다.')).toBe('저희 한결타일(주)입니다.');
+    expect(sayWe('집은 넓어요.', '')).toBe('집은 넓어요.');
   });
 
   it('권하는 말로 닫는 마무리와, 되풀이되는 놀란 척을 찾는다', () => {

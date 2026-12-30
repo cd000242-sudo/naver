@@ -8,6 +8,7 @@
 import type { Frame, Page } from 'puppeteer';
 import { safeKeyboardType } from './typingUtils.js';
 import { refocusPreviousPostTail } from './previousPostTailHelpers.js';
+import { PARAGRAPH_ALIGN } from './paragraphAlign.js';
 import {
   alignActive, blankTailAfterCard, formatTailCard, insertPreviewDialog, needsAddressRecovery, readCardTail, waitForTailCard,
 } from './previousPostNative.js';
@@ -51,6 +52,6 @@ export async function placeNativeTailCard({ self, page, frame, hook, url }: Nati
     self.log('   ⚠️ 링크 카드가 제한 시간 안에 나타나지 않아 주소를 그대로 둡니다.');
   }
   await refocusPreviousPostTail(self, page);
-  if (await frame.evaluate(blankTailAfterCard)) await alignActive(frame, 'left', controls);
+  if (await frame.evaluate(blankTailAfterCard)) await alignActive(frame, PARAGRAPH_ALIGN, controls);
   return ready;
 }

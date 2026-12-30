@@ -72,8 +72,9 @@ export async function studySource<T extends StudySource>(source: T, wiring: Stud
       request: requestOf(source, mode),
     }, {
       readScreen: (word) => readSearchScreen(word, log),
-      ask: route ? (prompt) => route.callModel(prompt, { maxTokens: ASK_MAX_TOKENS, timeoutMs: route.subscription ? ASK_SUBSCRIPTION_MS : ASK_API_MS, signal: wiring.signal }) : null,
+      ask: route ? (prompt, maxTokens = ASK_MAX_TOKENS) => route.callModel(prompt, { maxTokens, timeoutMs: route.subscription ? ASK_SUBSCRIPTION_MS : ASK_API_MS, signal: wiring.signal }) : null,
       search: searchWith(wiring, log),
+      readBody: async (url) => (await import('../../analytics/serpProbe.js')).fetchPostBody(url),
       log,
     });
     log(`[빈자리 조사] 끝 — ${Math.round((Date.now() - startedAt) / 1000)}초, 더 넣은 자료 ${extraMaterial.length}자`);

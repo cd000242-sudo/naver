@@ -15,6 +15,7 @@ import { formatImageNarrativeContext, hasImageNarrativeContext } from '../contex
 import { isBusinessMode, stageName } from '../sceneModes.js';
 import type { ImageNarrativeContext, InferenceMode, InferenceResponse, NarrativePlan } from '../types.js';
 import { isUnknownPlace, photoNumbers } from './photoPlacement.js';
+import { photoStudyBlock, type PhotoStudy } from './photoStudy.js';
 
 const PROMPT_DIRS: readonly string[] = [
   join(__dirname, '..', '..', '..', 'src', 'prompts', 'imageNarrative'),
@@ -36,6 +37,8 @@ export interface PhotoPromptOptions {
   readonly context?: ImageNarrativeContext;
   /** The saved shop form; read for work and promotional photos only. */
   readonly businessInfo?: BusinessInfoPromptInput;
+  /** What customers of this shop look for; work and promotional photos only. */
+  readonly study?: PhotoStudy | null;
   /** Photo ids in the order of the screen: the notes say "3번". */
   readonly photoOrder?: readonly string[];
   readonly now?: Date;
@@ -114,7 +117,7 @@ export function buildPhotoPrompt(plan: NarrativePlan, options: PhotoPromptOption
     `- 오늘: ${koreanDate(options.now ?? new Date())}`,
     `- ${endingLine(ending, card)}`,
     options.toneStyle === 'casual' ? '- 고른 말투: 편하게. 친한 사람에게 말하듯 쓴다.' : '',
-    options.targetChars ? `- 길이: 사진마다 두세 문장으로 풀면 대개 맞는다. 많아야 ${options.targetChars}자 안팎. 없는 일을 지어 채우지는 않는다.` : '',
+    business && options.study?.questions.length ? '- 길이: 우리가 한 일에 손님 물음의 답까지 이어 말하니 사진마다 세 문장에서 여섯 문장이 된다. 그래도 없는 일을 지어 채우지는 않는다.' : options.targetChars ? `- 길이: 사진마다 두세 문장으로 풀면 대개 맞는다. 많아야 ${options.targetChars}자 안팎. 없는 일을 지어 채우지는 않는다.` : '',
     noNotes ? '- 글쓴이가 적어 준 재료가 없다. 겪은 일(맛, 기다림, 같이 간 사람, 가게 된 까닭)은 하나도 짓지 않고 눈으로 확인되는 것만 짧게 말한다.' : '',
   ].filter(Boolean).join('\n');
   return [
@@ -122,6 +125,7 @@ export function buildPhotoPrompt(plan: NarrativePlan, options: PhotoPromptOption
     formatImageNarrativeContext(options.context),
     shopBlock(plan, options.businessInfo),
     photoList(plan, photoNumbers(plan, options.photoOrder), options.context?.place),
+    business ? photoStudyBlock(options.study) : '',
     splitLine(plan, photoNumbers(plan, options.photoOrder), options.context?.place),
     buildEndingFinalBlock(options.sentenceEnding),
     'JSON 하나만 출력한다.',

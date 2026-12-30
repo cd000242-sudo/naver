@@ -4231,6 +4231,7 @@ async function publishWithImageNarrative(formData) {
             context: formData.imageNarrative?.context,
             // Used only when the photos are a shop's own work or flyer.
             businessInfo: window._businessInfo || undefined,
+            searchWord: formData.imageNarrative?.searchWord,
             manualTitle: manualTitleOverride,
             plan: formData.imageNarrative?.plan,
             reviewEdits: formData.imageNarrative?.reviewEdits,

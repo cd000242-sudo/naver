@@ -32,6 +32,8 @@ export interface NormalizedInferAndWritePayload {
   readonly planOnly?: boolean;
   /** The saved shop form. Used for work and promotional photos only. */
   readonly businessInfo?: BusinessInfoPromptInput;
+  /** What customers type; '' = named from the photos. Used for work and promotional photos only. */
+  readonly searchWord?: string;
 }
 
 const MIN_IMAGES = 3;
@@ -77,6 +79,7 @@ export function normalizeInferAndWritePayload(
     reviewEdits: normalizeReviewEdits(payload['reviewEdits']),
     ...(payload['planOnly'] === true ? { planOnly: true } : {}),
     ...normalizeBusinessInfo(payload['businessInfo']),
+    searchWord: readString(payload, 'searchWord')?.replace(/\s+/g, ' ').slice(0, 40),
   };
 }
 
@@ -201,16 +204,16 @@ const BUSINESS_FIELDS: ReadonlyArray<keyof BusinessInfoPromptInput> = [
 function normalizeBusinessInfo(value: unknown): { readonly businessInfo?: BusinessInfoPromptInput } {
   if (!isRecord(value)) return {};
   const businessInfo: BusinessInfoPromptInput = Object.fromEntries(
-    BUSINESS_FIELDS.flatMap((key) => { const text = readString(value, key); return text ? [[key, text]] : []; }),
+    BUSINESS_FIELDS.flatMap((key) => { const text = readString(value, key, 4000); return text ? [[key, text]] : []; }),
   );
   return businessInfo.name || businessInfo.industry ? { businessInfo } : {};
 }
 
-function readString(obj: Record<string, unknown>, key: string): string | undefined {
+function readString(obj: Record<string, unknown>, key: string, max = 1500): string | undefined {
   const value = obj[key];
   if (typeof value !== 'string') return undefined;
   const trimmed = value.trim();
-  return trimmed ? trimmed.slice(0, 1500) : undefined;
+  return trimmed ? trimmed.slice(0, max) : undefined;
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {

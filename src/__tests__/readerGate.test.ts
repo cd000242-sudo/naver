@@ -137,6 +137,26 @@ describe('독자 심사', () => {
     for (const prompt of [...seo, ...mate, ...buildReaderPrompts({ ...base, mode: 'homefeed' })]) expect(prompt).not.toMatch(/점수|확률|상위\s*노출|순위/u);
   });
 
+  it('메이트 글은 AI 브리핑에 뽑힌 글과 이름을 가리고 견주고, 진 물음은 고칠 거리로 넘기되 그 문장은 못 베끼게 한다', async () => {
+    const BEST = '논 결혼식은 하객이 앉을 볏짚과 비를 피할 천막을 미리 마련해야 치를 수 있습니다';
+    const cited = { posts: [{ title: '논 결혼식 준비', body: `${BEST}. `.repeat(10) }], answers: [{ question: '논 결혼식은 무엇을 준비하나요?', best: BEST, missing: '값이 없다', answer: 'part' as const }] };
+    const study = { screen: null, reader: '', told: [], gaps: [], conflict: '', cited };
+    const duel = (prompt: string): string | null => { const other = /\[글 (\d)\] 논 결혼식 준비/u.exec(prompt)?.[1]; return other ? `물음 1 | 글 ${other} | ${BEST} | 준비할 것이 다 있다` : null; };
+    let repair = '';
+    const run = play({
+      read: (prompt) => duel(prompt) ?? NOTES,
+      mend: (prompt) => { repair = prompt; return [LOOKED_UP, block('알맹이', '비가 올까 봐 전날까지 마음을 졸였다고 하네요', BEST, BEST)].join('\n'); },
+    }, { mode: 'mate', study });
+    const { content: next } = await run.result;
+    expect(run.logs.join('\n')).toContain('뽑힌 글 1편과 이름을 가리고 견줌 — 물음 1개 가운데 우리 문장이 나은 것 0개');
+    expect(repair).toContain(`진 물음: 논 결혼식은 무엇을 준비하나요? | 다른 글의 이 문장이 뽑혔다: "${BEST}"`);
+    expect(textOf(next)).toContain('삼십 년 동안 직접 지어 온 논');
+    expect(textOf(next)).not.toContain('천막을 미리 마련해야');
+    const plain = play({}, { mode: 'seo', study });
+    await plain.result;
+    expect(plain.logs.join('\n')).not.toContain('이름을 가리고 견줌');
+  });
+
   it('읽은 사람의 답에서 줄과 찾을 말을 가려 읽는다', () => {
     const notes = parseReaderNotes('**나감**: "첫째 줄이 지루했다" | 까닭\n- 둘째 줄도 지루했다 | 까닭\n붙듦: 없음\n남은 물음: 어디서 떼는지 | 등본 발급\n남은 물음: 없음')!;
     expect(notes.left).toEqual(['첫째 줄이 지루했다', '둘째 줄도 지루했다']);

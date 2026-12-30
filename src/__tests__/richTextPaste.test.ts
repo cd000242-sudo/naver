@@ -28,9 +28,9 @@ describe('buildMobileRichHtml', () => {
     const contentParagraphs = (result.html.match(/<p[^>]*style=/g) || []).length
       - (result.html.match(/data-rich-spacer/g) || []).length;
     expect(contentParagraphs).toBe(result.paragraphCount);
-    // [2026-09-02 사장님 결정] 문단 기본은 왼쪽 정렬. 가운데는 centerAlign:true 를 명시할 때만.
-    expect(result.html).toContain('text-align:left');
-    expect(result.html).not.toMatch(/<p[^>]*text-align:center/);
+    // [2026-12-30 사장님 결정] 문단 기본은 가운데 정렬 (paragraphAlign.ts). 9/2 의 왼쪽 정렬을 되돌린다.
+    expect(result.html).toContain('text-align:center');
+    expect(result.html).not.toMatch(/<p[^>]*text-align:left/);
     expect(result.html).toContain('max-width:520px');
   });
 

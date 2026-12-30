@@ -24,6 +24,7 @@ const PHOTO_CONTEXT_FIELD_IDS = [
   'image-narrative-context-place',
   'image-narrative-context-occasion',
   'image-narrative-context-notes',
+  'image-narrative-search-word',
 ] as const;
 
 function clearFieldValue(id: string): void {

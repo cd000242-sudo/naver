@@ -4,7 +4,7 @@
  * Nothing here depends on a class name: NAVER renames them every few months. An article is a link to a page that is not a home page, its
  * title is the first readable text of that link and its snippet the next longer one. Ads, shopping, clips and pictures are left out.
  */
-import type { RawScreenBlock, ScreenPlace, ScreenPost, SearchScreen } from './screenTypes.js';
+import type { CitedLink, RawScreenBlock, ScreenPlace, ScreenPost, SearchScreen } from './screenTypes.js';
 
 const MAX_POSTS = 16;
 const MAX_RELATED = 12;
@@ -62,8 +62,32 @@ function postsOf(block: RawScreenBlock): ScreenPost[] {
   });
 }
 
+const ADVERT_HOST = /^(?:ader|adcr)\.naver\.com$/iu;
+const SOURCE_KIND = /^(?:네이버\s*(?:블로그|카페|뉴스|지식백과|지식iN|포스트)|YouTube|[\d.,]+\s*[만천]?\s*인용)$/u;
+const linkLines = (raw: string): string[] => raw.split('\n').map(clean).filter(Boolean);
+
+/** Text of the adverts that stand inside the answer box. */
+const advertLines = (block: RawScreenBlock): ReadonlySet<string> => new Set(block.links.flatMap(([href, raw]) => {
+  try { return ADVERT_HOST.test(new URL(href).hostname) ? linkLines(raw) : []; } catch { return []; }
+}));
+
+/** The sources of the answer: name, kind of page and title stand on lines of their own inside one link. */
+export function citedOf(block: RawScreenBlock): CitedLink[] {
+  const byPage = new Map<string, CitedLink>();
+  for (const [href, raw] of block.links) {
+    let url: URL;
+    try { url = new URL(href); } catch { continue; }
+    if (!/^https?:$/u.test(url.protocol) || SKIPPED_HOST.test(url.hostname)) continue;
+    const place = placeOf(url);
+    const title = linkLines(raw).slice(1).filter((line) => !SOURCE_KIND.test(line)).pop();
+    const key = `${url.hostname}${url.pathname}${url.searchParams.get('logNo') ?? ''}`;
+    if (place !== 'video' && isArticle(url, place) && title && !byPage.has(key)) byPage.set(key, { title, url: href });
+  }
+  return [...byPage.values()];
+}
+
 /** The answer itself. The box repeats the names and titles of its sources above and below; those are cut. */
-export function briefingLines(text: string): string[] {
+export function briefingLines(text: string, adverts: ReadonlySet<string> = new Set()): string[] {
   const lines = text.split('\n').map(clean).filter(Boolean);
   const end = lines.findIndex((line) => BRIEFING_END.test(line));
   const body = end > 0 ? lines.slice(0, end) : lines;
@@ -72,7 +96,8 @@ export function briefingLines(text: string): string[] {
   return body
     .filter((line, index) => !BRIEFING_CHROME.test(line) && !sourceNames.has(line) && !/^\+\d+$/u.test(body[index + 1] ?? '')
       && !/^네이버\s*(?:블로그|카페|뉴스)$/u.test(body[index + 1] ?? ''))
-    .filter((line) => line.length >= 6)
+    // An advert is led in by a question of its own ("… 찾고 계신가요?").
+    .filter((line) => line.length >= 6 && !adverts.has(line) && !(adverts.size > 0 && /찾고\s*계신가요\?$/u.test(line)))
     .slice(0, MAX_BRIEFING_LINES);
 }
 
@@ -85,11 +110,15 @@ function relatedOf(block: RawScreenBlock, keyword: string): string[] {
 
 export function parseSearchScreen(keyword: string, blocks: readonly RawScreenBlock[]): SearchScreen {
   let briefing: string[] = [];
+  let cited: CitedLink[] = [];
   let related: string[] = [];
   const posts: ScreenPost[] = [];
   for (const block of blocks) {
     const text = block.text.replace(NEW_WINDOW, ' ').trim();
-    if (/^AI\s*브리핑/u.test(text)) { briefing = briefing.length ? briefing : briefingLines(block.text); continue; }
+    if (/^AI\s*브리핑/u.test(text)) {
+      if (briefing.length === 0) [briefing, cited] = [briefingLines(block.text, advertLines(block)), citedOf(block)];
+      continue;
+    }
     if (RELATED_BLOCK.test(text)) { related = related.length ? related : relatedOf(block, keyword); continue; }
     if (SKIPPED_BLOCK.test(text)) continue;
     posts.push(...postsOf(block));
@@ -101,7 +130,7 @@ export function parseSearchScreen(keyword: string, blocks: readonly RawScreenBlo
     seen.add(key);
     return true;
   });
-  return { keyword, briefing, posts: unique.slice(0, MAX_POSTS), related };
+  return { keyword, briefing, ...(cited.length > 0 ? { cited } : {}), posts: unique.slice(0, MAX_POSTS), related };
 }
 
 export const isEmptyScreen = (screen: SearchScreen): boolean => screen.briefing.length === 0 && screen.posts.length === 0 && screen.related.length === 0;

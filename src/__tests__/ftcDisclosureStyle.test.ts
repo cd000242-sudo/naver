@@ -22,12 +22,12 @@ describe('공정위 문구 서식', () => {
     expect(src).toMatch(/buildFtcDisclosureHtml[^]*?\$\{buildTypingStyleResetHtml\(\)\}`;/u);
     const reset = buildTypingStyleResetHtml();
     expect(reset).toContain('data-rich-style-reset="true"');
-    expect(reset).toContain('text-align:left');
+    expect(reset).toContain('text-align:center');
     expect(reset).toContain('font-weight:400');
     expect(reset).toContain('color:#5f4b45');
     expect(reset).toContain('font-size:15px');
     expect(reset).toContain('\u200b');
-    expect(reset).not.toMatch(/text-align:center|#ff0000|19px/u);
+    expect(reset).not.toMatch(/#ff0000|19px/u);
   });
 
   it('꼬리 타이핑(구분선·다음 글·해시태그) 앞에서도 서식을 리셋한다', () => {
