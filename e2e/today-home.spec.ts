@@ -185,3 +185,29 @@ test('changing the writing mode keeps the category that was chosen', async () =>
   await page.waitForTimeout(300);
   expect(await page.evaluate(() => (document.getElementById('unified-article-type') as HTMLSelectElement).selectedOptions[0]?.textContent?.trim())).toBe('스포츠');
 });
+
+// [2026-12-30] "오른쪽 공간 비는데 꽉채우세요": 292px stayed empty even with the tools folded away.
+test('folded tools leave no empty strip: the board reaches the right edge at every width', async () => {
+  const gaps = async (): Promise<{ board: number; card: number; columns: number }> => page.evaluate(() => {
+    const list = document.getElementById('today-home-list')!.getBoundingClientRect();
+    const cards = Array.from(document.querySelectorAll('.today-home-card')).map((el) => el.getBoundingClientRect());
+    const top = Math.min(...cards.map((r) => r.top));
+    const row = cards.filter((r) => Math.abs(r.top - top) < 4);
+    return { board: Math.round(document.documentElement.clientWidth - list.right), card: Math.round(list.right - Math.max(...row.map((r) => r.right))), columns: row.length };
+  });
+  await page.locator('.tab-button[data-tab="main"]').click();
+  await page.locator('.today-home-tab[data-group="스포츠·게임"]').click();
+  await page.locator('#right-toolbar-toggle').click();
+  await expect(page.locator('#right-toolbar-toggle')).toHaveText('도구 펼치기 ‹');
+  for (const [width, columns] of [[960, 2], [1280, 3], [1600, 4]] as const) {
+    await app.evaluate(({ BrowserWindow }, size) => BrowserWindow.getAllWindows().forEach((win) => win.setContentSize(size, 720)), width);
+    // The window frame adds a few pixels on Windows.
+    await expect.poll(() => page.evaluate((size) => Math.abs(innerWidth - size) < 24, width)).toBe(true);
+    const now = await gaps();
+    expect(now.board, `${width}`).toBeLessThan(48);
+    expect(now.card, `${width}`).toBeLessThan(4);
+    expect(now.columns, `${width}`).toBeGreaterThanOrEqual(columns);
+    if (process.env.SHOT_DIR) await page.screenshot({ path: `${process.env.SHOT_DIR}/today-${width}.png` });
+  }
+  await page.locator('#right-toolbar-toggle').click();
+});
