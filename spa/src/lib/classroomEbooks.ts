@@ -2,6 +2,8 @@
 export type Ebook={
     id:string;
     kind:string;
+    /** Badge beside the kind; without it the book wears EDITION. */
+    edition?:string;
     title:[string,string];
     intro:string;
     /** Public file address without extension; the cover uses the same name with .jpg. */
@@ -34,6 +36,28 @@ export const ebooks:Ebook[]=[
         base:'/ebooks/homefeed-starter-revised',
         download:'홈판_무료입문편_2027년판.pdf',
         meta:'리더남 지음　·　41쪽　·　PDF 4.6 MB',
+        extras:[],
+    },
+    {
+        id:'shopping-shorts-lim',
+        kind:'쇼핑숏츠 무료 전자책',
+        edition:'2026년 11월 기준',
+        title:['쇼핑숏츠로','수익 만들기'],
+        intro:'짧은 영상으로 물건을 소개하고 수수료를 받고 싶다면 이 책입니다. 상품 고르기, 휴대폰으로 찍는 6컷, 첫 문구 30개, 광고 표시하는 법을 유튜브 · 인스타그램 · 틱톡 · 네이버 클립으로 나눠 따라 합니다. 90일 실행표도 들어 있습니다.',
+        base:'/ebooks/shopping-shorts-lim',
+        download:'리더스프로_임성화(부방장)_강사_쇼핑숏츠_전자책.pdf',
+        meta:'리더스프로 임성화(부방장) 강사　·　75쪽　·　PDF\u00a06.5\u00a0MB',
+        extras:[],
+    },
+    {
+        id:'instagram-affiliate-lim',
+        kind:'인스타그램 무료 전자책',
+        edition:'2026년 11월 기준',
+        title:['인스타그램 · 페이스북으로','제휴 수익 만들기'],
+        intro:'인스타그램을 처음 만드는 분도 화면을 보고 그대로 누르면 됩니다. 새 계정 만들기부터 소개글, 제휴 링크 거는 자리, 꼭 넣어야 하는 광고 문구, 계정이 잠기지 않는 첫 7일까지 실제 화면으로 보여 드립니다. 30일 실행표와 AI 프롬프트 5가지도 있습니다.',
+        base:'/ebooks/instagram-affiliate-lim',
+        download:'리더스프로_임성화(부방장)_강사_인스타그램_페이스북_제휴수익_전자책.pdf',
+        meta:'리더스프로 임성화(부방장) 강사　·　80쪽　·　PDF\u00a06.3\u00a0MB',
         extras:[],
     },
 ];

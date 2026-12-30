@@ -233,15 +233,15 @@ function Classes({selection,done,setDone}:{
     </>;
 }
 function BookCard({book}:{book:Ebook}){
-    const pdf=book.base+'.pdf',heading='cr-ebook-'+book.id;
+    const pdf=book.base+'.pdf',heading='cr-ebook-'+book.id,edition=book.edition??EDITION;
     return <article className="cr-ebook" aria-labelledby={heading}>
         <div className="cr-book-art">
-            <a href={pdf} target="_blank" rel="noopener" aria-label={book.kind+' '+EDITION+' PDF 새 탭에서 읽기'}>
+            <a href={pdf} target="_blank" rel="noopener" aria-label={book.kind+' '+edition+' PDF 새 탭에서 읽기'}>
                 <img src={book.base+'.jpg'} width="700" height="980" alt={book.title.join(' ')+' 표지'}/>
             </a>
         </div>
         <div className="cr-book-copy">
-            <div className="cr-edition"><Icon name="book"/>{book.kind} <span>{EDITION}</span></div>
+            <div className="cr-edition"><Icon name="book"/>{book.kind} <span>{edition}</span></div>
             <h2 id={heading}>{book.title[0]}<br/>{book.title[1]}</h2>
             <p>{book.intro}</p>
             <div className="cr-book-meta">{book.meta}</div>
