@@ -16,8 +16,8 @@ const books=[
  {pdf:'instagram-affiliate-lim.pdf',name:'리더스프로_임성화(부방장)_강사_인스타그램_페이스북_제휴수익_전자책.pdf',kind:/인스타그램 무료 전자책\s*2026년 11월 기준/},
 ];
 const published={
- 'ai-briefing-2027-preview.pdf':'29edc6080ed332ddad4b96d7631e7903cdd721247e0351c674624ccd29c7964e',
- 'homefeed-pro-2027-preview.pdf':'6810512b877ee8af92e7bcd0abb642f4290b09815ebc9a44652092eb29bdd876',
+ 'ai-briefing-2027-preview.pdf':'8fc99387eb17c12ae8be3904f615fb8bae1b95a10a1822d1a3904ba516bab81f',
+ 'homefeed-pro-2027-preview.pdf':'324f0d99a42589c2676af5ec7a680f62595bd6b2cd0e6a8c32c626595ed64f68',
  'homefeed-starter-revised.pdf':'ed5674f5d1224f33232e1bff75347fa7f44c4f6dccd264118a32ec566a3c2394',
  'instagram-affiliate-lim.pdf':'2ea220f80554ceaf04639bf40409a4dfc0ea4be488c2f6ece92e88eb03c241cd',
  'naver-blog-starter-2027-worksheets.pdf':'b22a02c7d592699b1da2d3f1dd7c62765d91c109e1695755b2689e663112e7eb',

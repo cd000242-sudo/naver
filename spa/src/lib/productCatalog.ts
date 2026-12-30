@@ -126,7 +126,7 @@ export const PRODUCTS: Product[] = [
     {
         id: 'ebookhome',
         name: '전자책 홈판 실전편',
-        tagline: '여덟 화 193쪽 · 지시문 포함',
+        tagline: '여덟 화 291쪽 · 실제 화면 따라 하기',
         summary: '홈판 인기 글 1,090편을 재 본 결과로 다음 한 편을 바꿉니다.',
         licensePlatform: 'EBOOK_HOME',
         image: '/ebooks/homefeed-pro-2027.jpg',
@@ -141,7 +141,7 @@ export const PRODUCTS: Product[] = [
     {
         id: 'ebookai',
         name: '전자책 AI 브리핑 완성편',
-        tagline: '79쪽 · 질문 99개 포함',
+        tagline: '96쪽 · 질문 99개 포함',
         summary: '네이버 AI의 답에 실린 블로그 글 1,240편을 뜯어 보고 썼습니다.',
         licensePlatform: 'EBOOK_AI',
         image: '/ebooks/ai-briefing-2027.jpg',
