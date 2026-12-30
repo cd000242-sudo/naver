@@ -1702,6 +1702,9 @@ function _writeToFile(level: string, msg: string): void {
   } catch { /* 파일 IO 실패는 무시 */ }
 }
 
+import { createScreenSender, isMemoryDeath, watchScreen, type ScreenGone } from './main/services/screenRecovery.js';
+const sendToLiveScreen = createScreenSender();
+
 function _forwardConsoleToRenderer(level: 'log' | 'warn' | 'error', args: any[]): void {
   // 메시지 직렬화 (한 번만)
   const msg = args.map(a => {
@@ -1719,8 +1722,8 @@ function _forwardConsoleToRenderer(level: 'log' | 'warn' | 'error', args: any[])
   // 2) 렌더러 DevTools로 전송 (가능하면)
   try {
     const win = mainWindow && !mainWindow.isDestroyed() ? mainWindow : BrowserWindow.getAllWindows()[0];
-    if (!win || win.isDestroyed()) return;
-    win.webContents.send('main:console', {
+    // [2026-12-30] A dead screen gets nothing: its failed send came back here as a new error, thousands of times per line.
+    sendToLiveScreen(win, 'main:console', {
       level,
       msg: sanitizeUserVisibleError(scrubbedMsg),
     });
@@ -2232,7 +2235,7 @@ function installConsoleForwarder(): void {
     _isForwarding = true;
     try {
       const msg = args.map(a => typeof a === 'string' ? a : String(a)).join(' ');
-      mainWindow.webContents.send('automation:log', sanitizeUserVisibleError(msg));
+      sendToLiveScreen(mainWindow, 'automation:log', sanitizeUserVisibleError(msg));
     } finally {
       _isForwarding = false;
     }
@@ -2312,6 +2315,27 @@ async function enforceBuildExpiry(): Promise<boolean> {
     app.quit();
   }
   return true;
+}
+
+function freeMemoryLine(): string {
+  const { free, swapFree } = process.getSystemMemoryInfo();
+  const gb = (kb: number): string => (kb / 1024 / 1024).toFixed(1);
+  return `남은 메모리 ${gb(free)}GB · 더 쓸 수 있는 가상 메모리 ${gb(swapFree)}GB`;
+}
+
+async function askToReopenScreen(details: ScreenGone): Promise<boolean> {
+  const { response } = await dialog.showMessageBox({
+    type: 'warning',
+    title: '화면이 꺼졌습니다',
+    message: isMemoryDeath(details) ? '컴퓨터 메모리가 모자라 화면을 띄우지 못했습니다.' : '화면이 거듭 꺼져 띄우지 못했습니다.',
+    detail: '안 쓰는 프로그램이나 인터넷 창을 몇 개 닫고 [다시 띄우기]를 눌러 주세요.',
+    buttons: ['다시 띄우기', '앱 끄기'],
+    defaultId: 0,
+    cancelId: 1,
+  });
+  if (response === 0) return true;
+  app.quit();
+  return false;
 }
 
 async function createWindow(): Promise<void> {
@@ -2482,6 +2506,13 @@ async function createWindow(): Promise<void> {
     console.log('[Main] Loading HTML from:', htmlPath);
     debugLog(`[Main] Loading HTML from: ${htmlPath}`);
     // [2026-12-28] A Korean path refused by loadFile, a window closed meanwhile and a reload in the middle are all told apart there.
+    watchScreen(mainWindow, {
+      log: (line) => console.warn(`[화면 되살리기] ${line}`),
+      afterRecovery: (line) => { setTimeout(() => sendToLiveScreen(mainWindow, 'log-message', line), 3000); },
+      askToRetry: askToReopenScreen,
+      isQuitting: () => Boolean((globalThis as any).isQuitting),
+      memoryLine: freeMemoryLine,
+    });
     if (await openMainPage(mainWindow, htmlPath, (line) => debugLog(`[Main] ${line}`)) === 'closed') return;
 
     // ✅ [리팩토링] ipcHelpers에 mainWindow 참조 설정
