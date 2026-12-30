@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T05:11:17.864Z",
+ "builtAt": "2026-12-30T05:21:22.758Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "네이버·두나무 결합 불허 유감",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 92,
-   "recent20": 22,
-   "press": 83,
-   "firstArticleAt": "2026-12-30T03:48:00.000Z",
+   "recent20": 15,
+   "press": 82,
+   "firstArticleAt": "2026-12-30T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "네이버 두나무 기업결합 불허…공정위 '조건부 승인' 뒤집은 결정적 이...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-30T05:10:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313667"
+     "title": "네이버-두나무, \"기업결합 불허에 깊은 유감\"…장외거래서 두나무 20% 넘...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-30T05:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000660599?sid=101"
     },
     {
-     "title": "공정위, 네이버·두나무 결합 불허…'AI·웹3 10조 투자' 구상에 급제동",
-     "press": "goodkyung.com",
-     "publishedAt": "2026-12-30T05:10:00.000Z",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294981"
+     "title": "네이버·두나무 \"기업결합 불허에 깊은 유감…사업 영향 최소화할 것\"",
+     "press": "paxetv.com",
+     "publishedAt": "2026-12-30T05:16:00.000Z",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=290628"
     },
     {
-     "title": "“네이버·두나무 합병 무산”…2조2000억 투자 금융사·소액주주 어쩌...",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-30T05:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002253771?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "하츠웨이브 하기와, 사생활 의혹 부인",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-12-30T03:56:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하츠웨이브 하기와, 사생활 의혹 부인에도 활동 잠시 멈춘다…소속사 \"...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-30T05:06:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1798606937533477007"
-    },
-    {
-     "title": "하츠웨이브 하기와 측 \"사생활 의혹과 전혀 무관\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T05:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014415076"
-    },
-    {
-     "title": "하츠웨이브 하기와 측 \"사생활 의혹 사실무근...큰 충격에 재정비 필요...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-30T05:04:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62770"
+     "title": "네이버·두나무 결합 불허…\"유통·결제·스테이블코인 시장 독점 우려...",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-30T05:14:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107808"
     }
    ]
   },
@@ -80,45 +47,51 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-30T03:48:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-30T04:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'이재명 아들 병역면제' 허위 글 올린 이수정 교수 해임",
+     "press": "kado.net",
+     "publishedAt": "2026-12-30T05:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219841?sid=102"
+    },
+    {
+     "title": "‘李 아들 군 면제’ 허위글 이수정, 경기대 교수직 해임",
+     "press": "segye.com",
+     "publishedAt": "2026-12-30T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004186913?sid=102"
+    },
     {
      "title": "'李대통령 아들 병역 허위 글' 이수정, 경기대 교수직 해임",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-30T05:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004225267?sid=102"
-    },
-    {
-     "title": "이수정 교수 해임…'李 아들 군면제 허위글' 대법 확정 전 징계",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-30T05:04:00.000Z",
-     "link": "https://www.ajunews.com/view/20261230135621104"
-    },
-    {
-     "title": "'이재명·아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-30T04:54:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329513/?sc=Naver"
     }
    ]
   },
   {
-   "keyword": "공형진 건보료 18개월 체납",
+   "keyword": "공형진 1015만원 건보료 체납",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
+   "articles90": 12,
+   "recent20": 2,
+   "press": 11,
    "firstArticleAt": "2026-12-30T04:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "공형진, 법인 건보료 체납 해명...\"운영 중단 후 정리 늦어져, 분할 납부...",
+     "press": "nc.press",
+     "publishedAt": "2026-12-30T05:18:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=634280"
+    },
     {
      "title": "공형진 대표 법인 ‘공씨네타운’, 건보료 18개월 체납…총액 1015만 원...",
      "press": "ichannela.com",
@@ -130,44 +103,70 @@
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-30T05:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001290930"
-    },
-    {
-     "title": "공형진 법인, 건보료 18개월치 밀렸다…1015만원 체납",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-30T04:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332998"
     }
    ]
   },
   {
-   "keyword": "정점식 원내대표 기자간담회",
+   "keyword": "하츠웨이브 하기와, 사생활 의혹 사실무근",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-30T04:23:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "하츠웨이브 하기와 사생활 의혹에 소속사 공식 입장... \"사실무근, 법적...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-30T05:12:00.000Z",
+     "link": "https://www.insight.co.kr/news/588000"
+    },
+    {
+     "title": "하츠웨이브 하기와 측 \"사생활 의혹 사실무근...큰 충격에 재정비 필요...",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-30T05:04:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62770"
+    },
+    {
+     "title": "하츠웨이브 하기와, 폭력·임신·낙태 사생활 의혹 무관",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-30T04:56:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97707"
+    }
+   ]
+  },
+  {
+   "keyword": "홈플러스 김병주 불기소 항고",
    "sources": [
     "nate"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-30T04:14:00.000Z",
+   "firstArticleAt": "2026-12-30T04:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정점식, 與에 \"무책임한 농성 접어라…YTN 약탈 본격 시작\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-30T05:06:00.000Z",
-     "link": "https://www.ajunews.com/view/20261230135525092"
+     "title": "[르포] 기약 없이 홈플러스에 남아 버티는 상인들",
+     "press": "kpinews.kr",
+     "publishedAt": "2026-12-30T05:13:00.000Z",
+     "link": "https://www.kpinews.kr/newsView/1065599489668783"
     },
     {
-     "title": "정점식 “조정식 의장·與, 야당 필버로 일몰법 폐지 유도”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-30T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743447?sid=100"
+     "title": "MBK 기소에 단전 위기까지...홈플러스 회생 '첩첩산중'",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-30T04:58:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149088"
     },
     {
-     "title": "정점식 “정부·여당, 지지율 회복 위해 일몰법안 제물로 바쳐”",
-     "press": "kukinews.com",
+     "title": "홈플러스 피해자 비대위, 김병주 불기소에 항고…“다른 잣대”",
+     "press": "sentv.co.kr",
      "publishedAt": "2026-12-30T04:54:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612300132?mtm_campaign=naver"
+     "link": "https://www.sentv.co.kr/article/view/sentv202612300095"
     }
    ]
   },
@@ -176,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-30T03:47:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-30T04:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -209,7 +208,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 2,
    "press": 5,
    "firstArticleAt": "2026-12-30T04:19:00.000Z",
    "exclusive": false,
@@ -236,49 +235,23 @@
    ]
   },
   {
-   "keyword": "퇴직",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-30T04:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충북교육청 퇴직 공무원 등 70명 훈포장 전수",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014415000?sid=102"
-    },
-    {
-     "title": "퇴직연금사업단·신한Premier추진단 신설…신한은행, 핵심 성장사업 추...",
-     "press": "newstnt.com",
-     "publishedAt": "2026-12-30T04:46:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=736440"
-    },
-    {
-     "title": "퇴직연금 평가, 수익률·유지율 중심으로…2028년 전체 순위 공개",
-     "press": "globalepic.co.kr",
-     "publishedAt": "2026-12-30T04:46:00.000Z",
-     "link": "https://www.globalepic.co.kr/view.php?ud=202612301341312717cc35ccc5c_29"
-    }
-   ]
-  },
-  {
    "keyword": "미국 쿠바 공습 반대 여론",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-30T04:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "中, 쿠바 사태 국제 여론 예의 주시...대만 반응 예측 [美, 쿠바 공습]",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-30T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626632?sid=104"
+    },
     {
      "title": "쿠바 때린 트럼프, 이란전보다 거센 역풍…국민 58% 반대, 마가 반발에 ...",
      "press": "joongang.co.kr",
@@ -290,12 +263,38 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-30T04:40:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1187689"
+    }
+   ]
+  },
+  {
+   "keyword": "OK저축은행 부오리넨 감독 선임",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-30T04:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "OK저축은행, 새 사령탑에 부오리넨 감독 선임",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-30T04:56:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011922"
     },
     {
-     "title": "“트럼프에 생포되느니 차라리 죽여달라”…쿠바 카스트로, 가족에 지시...",
-     "press": "nownews.seoul.co.kr",
+     "title": "'한일 배구 경험' 부오리넨, OK저축은행 새 사령탑",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-30T04:25:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/422/0000941153"
+    },
+    {
+     "title": "OK저축은행, 핀란드 출신 캐스퍼 부오리넨 감독 선임",
+     "press": "sportsseoul.com",
      "publishedAt": "2026-12-30T04:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003713494?sid=104"
+     "link": "https://m.sports.naver.com/volleyball/article/468/0001290910"
     }
    ]
   },
@@ -305,13 +304,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 2,
+   "press": 3,
    "firstArticleAt": "2026-12-30T04:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "EU, 양자컴퓨팅 판 키운다…공급망·상용화 총망라 '양자법' 승부수",
+     "press": "theguru.co.kr",
+     "publishedAt": "2026-12-30T05:16:00.000Z",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111703"
+    },
     {
      "title": "정부석 이와이엘 대표 \"모든 칩에 양자 심을 것\"",
      "press": "zdnet.co.kr",
@@ -319,23 +324,49 @@
      "link": "https://n.news.naver.com/mnews/article/092/0002451440?sid=105"
     },
     {
-     "title": "양자컴퓨터의 두뇌 QPU와 양자컴퓨터 모형",
+     "title": "국립과천과학관에서 만나는 표준연 개발 양자컴퓨터",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-30T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527872?sid=105"
+     "link": "https://n.news.naver.com/mnews/article/001/0016527875?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "추신수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-30T04:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "추신수-하원미 부부, 한부모 가정에 5000만 원 전달",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-30T05:18:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/079/0004225272"
     },
     {
-     "title": "국립과천과학관에서 만나는 양자컴퓨터",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527877?sid=105"
+     "title": "SSG랜더스 추신수 보좌역 부부, 한부모가정에 5천만 원 기부",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-30T04:30:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045667"
+    },
+    {
+     "title": "“힘들다고 꿈까지 작게 만들지 않길”…추신수·하원미 부부, 한부모가...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-30T04:13:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/021/0002843582"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 638,
+  "flagged": 642,
   "matched": 268,
   "avgLeadMin": 280,
   "recent": [
