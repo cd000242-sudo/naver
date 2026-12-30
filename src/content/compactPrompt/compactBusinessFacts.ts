@@ -10,6 +10,7 @@ import type { BusinessInfoPromptInput } from '../businessInfoPromptBlock.js';
 const FIELDS: ReadonlyArray<readonly [string, keyof BusinessInfoPromptInput]> = [
   ['업체명', 'name'], ['업종', 'industry'], ['전화', 'phone'], ['카카오톡', 'kakao'], ['주소', 'address'], ['영업시간', 'hours'],
   ['홈페이지', 'researchUrl'], ['서비스 지역', 'region'], ['특징과 경력', 'extra'], ['손님이 자주 묻는 것과 진행 방식', 'faq'],
+  ['값', 'price'], ['안 불러도 되는 경우', 'noCall'], ['부르기 전에 볼 것', 'checkFirst'], ['또 문제가 생기면', 'aftercare'],
 ];
 
 export function businessFacts(info: BusinessInfoPromptInput | null | undefined): string {

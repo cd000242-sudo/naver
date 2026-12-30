@@ -4,7 +4,7 @@ import path from 'node:path';
 import { describe, expect, it, vi } from 'vitest';
 import { createBusinessProfileStore, readBusinessProfile } from '../main/services/businessProfileStore';
 
-const SHOP = { name: '한결타일', phone: '051-000-1234', region: '부산', serviceArea: 'regional', faq: '예약 없이 되나요? 평일은 가능', industry: '타일 시공', blogOwner: 'agency', promoTarget: 'business' };
+const SHOP = { name: '한결타일', phone: '051-000-1234', region: '부산', serviceArea: 'regional', faq: '예약 없이 되나요? 평일은 가능', industry: '타일 시공', blogOwner: 'agency', promoTarget: 'business', price: '줄눈 15만 원부터', noCall: '실리콘만 떴으면 직접', checkFirst: '물 쓸 때만 새는지', aftercare: '1년 안이면 다시' };
 const folder = (): string => mkdtempSync(path.join(os.tmpdir(), 'bln-shop-'));
 
 describe('업체 정보 저장', () => {

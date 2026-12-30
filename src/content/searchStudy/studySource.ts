@@ -18,7 +18,7 @@ const ASK_MAX_TOKENS = 1_600;
 interface StudySource {
   readonly rawText?: string;
   readonly customPrompt?: string;
-  readonly businessInfo?: { readonly faq?: string; readonly extra?: string; readonly industry?: string } | null;
+  readonly businessInfo?: { readonly faq?: string; readonly extra?: string; readonly industry?: string; readonly price?: string; readonly noCall?: string; readonly checkFirst?: string; readonly aftercare?: string } | null;
   readonly searchStudy?: SearchStudy | null;
 }
 
@@ -50,7 +50,8 @@ export function searchWith(wiring: Pick<StudyWiring, 'mode' | 'credentials'>, lo
 }
 
 function requestOf(source: StudySource, mode: CompactMode): string {
-  const business = mode === 'business' ? [source.businessInfo?.industry, source.businessInfo?.extra, source.businessInfo?.faq].filter(Boolean).join('\n') : '';
+  const own = source.businessInfo;
+  const business = mode === 'business' ? [own?.industry, own?.extra, own?.faq, own?.price, own?.noCall, own?.checkFirst, own?.aftercare].filter(Boolean).join('\n') : '';
   return [userAuthoredPrompt(String(source.customPrompt ?? '').trim()), business].filter(Boolean).join('\n');
 }
 

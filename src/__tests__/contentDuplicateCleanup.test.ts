@@ -17,6 +17,20 @@ describe('contentDuplicateCleanup', () => {
     expect(result).not.toContain('두 번째 중복 내용입니다');
   });
 
+  it('a sentence that happens to contain a heading is left whole (2026-12-31 live: "주소는 전화: 032-...")', () => {
+    const body = [
+      '주소는 문의 시 확인하면 되니 차가운 방부터 적어 두세요.',
+      '문의 시 확인\n차가운 방의 수와 분배기 밸브 상태를 함께 전해 주세요.',
+      '주소는 문의 시 확인해 주세요.',
+      '전화: 032-123-4567',
+    ].join('\n\n');
+    expect(removeDuplicateHeadings(body, [{ title: '문의 시 확인' }])).toBe(body);
+    const short = '아쉬운 점\n소리가 조금 커요.\n\n아쉬운 점도 있지만 값을 생각하면 넘어갈 만해요.';
+    expect(removeDuplicateHeadings(short, [{ title: '아쉬운 점' }])).toBe(short);
+    const twice = '## 문의 시 확인\n방의 수를 전해 주세요.\n\n## 문의 시 확인\n같은 대목이 한 번 더 나온 것입니다.';
+    expect(removeDuplicateHeadings(twice, [{ title: '문의 시 확인' }])).toBe('## 문의 시 확인\n방의 수를 전해 주세요.');
+  });
+
   it('removes repeated closing paragraphs after the first one', () => {
     const result = removeDuplicateHeadings(
       [

@@ -7,6 +7,8 @@ import { closeElectronTestSession, createElectronTestProfile, openPublishTab, wa
  * alone: the form saved in the first run is there in the second, and the way from it to one's own photos works.
  */
 let profile: ElectronTestProfile;
+/** What a customer weighs before calling (2026-12-31). */
+const WEIGHED = [['#bgm-price', '줄눈 15만 원부터, 부가세 포함'], ['#bgm-no-call', '실리콘만 떴으면 직접 바르셔도 돼요'], ['#bgm-check-first', '물을 쓸 때만 새는지'], ['#bgm-aftercare', '1년 안에 또 새면 다시 봐 드려요']] as const;
 const start = async (): Promise<{ app: ElectronApplication; page: Page }> => {
   const app = await electron.launch({
     args: ['-r', path.join(__dirname, 'offscreenWindowHook.cjs'), path.join(__dirname, '..', 'dist', 'main.js')],
@@ -29,6 +31,9 @@ test('the shop form comes back after the app was closed, and leads to the photos
   await first.page.locator('#bgm-phone').fill('051-000-1234');
   await first.page.locator('#bgm-region').fill('부산');
   await first.page.locator('#bgm-extra').fill('욕실 · 현관 · 베란다 타일');
+  for (const [id, text] of WEIGHED) await first.page.locator(id).fill(text);
+  await first.page.locator('#bgm-price').scrollIntoViewIfNeeded();
+  await shot(first.page, 'shop-form-weighed');
   await first.page.locator('#business-global-modal-save').click();
   await expect(form).toBeHidden();
   await first.app.close();
@@ -44,6 +49,7 @@ test('the shop form comes back after the app was closed, and leads to the photos
     await page.locator('#open-business-info-btn').click();
     await expect(page.locator('#bgm-phone')).toHaveValue('051-000-1234');
     await expect(page.locator('#bgm-extra')).toHaveValue('욕실 · 현관 · 베란다 타일');
+    for (const [id, text] of WEIGHED) await expect(page.locator(id)).toHaveValue(text);
     await page.locator('#business-global-modal-cancel').click();
     const photos = page.locator('#open-work-photos-btn');
     await expect(photos).toBeVisible();

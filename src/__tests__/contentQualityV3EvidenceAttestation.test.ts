@@ -296,7 +296,7 @@ describe('Content Quality V3 evidence attestation', () => {
         // [2026-12-11] Nano Banana 3 모델 등록 (modelRegistry 한 파일 변경 확인).
         // 시청 경험 근거를 명시한 두 프롬프트 변경을 검토한 뒤 측정한 기준값.
         // [2026-12-25] 쇼핑 화자 "제가 골라 드릴게요" 배선(promptLoader)으로 재계산
-        '7336a78c7f27fb7896272cb4fcc50c0441942b09167416cc840e568bcffd9a61',
+        '148f60c7dfd44919001f5fa216073a1da793e95b6d352d0c9cf3268729b87aea',
       candidateRuntimeSha256: CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256,
     });
 

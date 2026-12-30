@@ -29,7 +29,7 @@ describe('시공 사진 글: 연락하고 싶어지는 마무리', () => {
 
   it('이런 문제가 있으면 달려간다고 부르고 아래로 문의 달라고 한다. 어디까지인지는 적어 준 대로만', () => {
     const shop = { name: '한결타일', industry: '욕실 타일', region: '부산, 김해' };
-    expect(inviteOf(shop, LANDLINE, true)).toEqual({ comes: true, line: '이런 문제로 고민이시면 저희가 부산 · 김해 어디든 달려갑니다. 아래로 편하게 문의 주세요.' });
+    expect(inviteOf(shop, LANDLINE, true)).toEqual({ comes: true, line: '이런 문제로 고민이시면 저희가 부산 · 김해 어디든 달려갑니다. 아래로 편하게 문의 주세요.', places: ['부산', '김해'] });
     expect(inviteOf({ ...shop, serviceArea: 'nationwide' }, LANDLINE, true)?.line).toContain('전국 어디든 달려갑니다');
     expect(inviteOf({ name: '한결' }, LANDLINE, true)?.line).toContain('저희가 직접 달려갑니다');
     expect(inviteOf({ ...shop, blogOwner: 'agency' }, LANDLINE, true)?.line).not.toContain('저희');
@@ -56,6 +56,18 @@ describe('시공 사진 글: 연락하고 싶어지는 마무리', () => {
     expect(withInvite(`아래로 문의 주세요.\n${ROW}`, invite)).toBe(`${invite?.line}\n${ROW}`);
     expect(withInvite(`언제부터 샜는지 말해 주세요. 아랫집에 물이 새서 고민이시면 한결타일로 편하게 문의해 주세요.\n${ROW}`, invite)).toBe(`언제부터 샜는지 말해 주세요. 아랫집에 물이 새서 고민이시면 저희가 부산 어디든 달려갑니다. 아래로 편하게 문의 주세요.\n${ROW}`);
     expect(closingBlock(LANDLINE, invite)).toContain('부산 어디든 달려갑니다');
+  });
+
+  it('업체가 적은 지역만 부른다: 울산 업체 글에 부산이 오면 울산으로, 지역이 빠지면 넣는다', () => {
+    const of = (info: object): ReturnType<typeof inviteOf> => inviteOf({ name: '한결타일', industry: '욕실 타일', ...info }, LANDLINE, true);
+    const wrong = `아랫집 연락 받고 막막하시면 부산 어디든 저희가 달려갑니다. 아래로 편하게 문의 주세요.\n${ROW}`;
+    const mended = (place: string): string => `아랫집 연락 받고 막막하시면 저희가 ${place} 어디든 달려갑니다. 아래로 편하게 문의 주세요.\n${ROW}`;
+    expect(withInvite(wrong, of({ region: '울산' }))).toBe(mended('울산'));
+    expect(withInvite(wrong, of({ region: '서울' }))).toBe(mended('서울'));
+    expect(withInvite(wrong, of({ region: '부산', serviceArea: 'nationwide' }))).toBe(mended('전국'));
+    expect(withInvite(wrong.replace('부산 어디든 ', ''), of({ region: '울산, 양산' }))).toBe(mended('울산 · 양산'));
+    const right = wrong.replace('부산', '울산이나 양산');
+    expect(withInvite(right, of({ region: '울산, 양산' }))).toBe(right);
   });
 
   it('무엇을 말해 줄지 뭉뚱그린 끝을 찾고, 제목 끝에 덜렁 붙은 업체 이름은 뗀다', () => {

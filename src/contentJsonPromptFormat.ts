@@ -35,6 +35,10 @@ type ContentJsonPromptSource = {
     promoAngleDirective?: string;
     industry?: string;
     faq?: string;
+    price?: string;
+    noCall?: string;
+    checkFirst?: string;
+    aftercare?: string;
     blogOwner?: string;
     researchUrl?: string;
   };

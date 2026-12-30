@@ -7724,6 +7724,11 @@ function initUnifiedModeSelection(): void {
     if (industryInput) industryInput.value = saved.industry || '';
     const faqInput = document.getElementById('bgm-faq') as HTMLTextAreaElement | null;
     if (faqInput) faqInput.value = saved.faq || '';
+    // [2026-12-31] What a customer weighs before calling
+    for (const [id, key] of [['bgm-price', 'price'], ['bgm-no-call', 'noCall'], ['bgm-check-first', 'checkFirst'], ['bgm-aftercare', 'aftercare']]) {
+      const weighedInput = document.getElementById(id) as HTMLTextAreaElement | null;
+      if (weighedInput) weighedInput.value = saved[key] || '';
+    }
     const ownerRadio = document.getElementById(saved.blogOwner === 'agency' ? 'bgm-blog-owner-agency' : 'bgm-blog-owner-owner') as HTMLInputElement | null;
     if (ownerRadio) ownerRadio.checked = true;
     modal.style.display = 'flex';
@@ -7805,6 +7810,10 @@ function initUnifiedModeSelection(): void {
       // [2026-11-05] 업종 · 손님이 자주 묻는 것/진행 방식 · 블로그 주인(대행이면 운영자 시점 금지 + 공정위 문구 기본 켬)
       industry: get('bgm-industry'),
       faq: get('bgm-faq'),
+      price: get('bgm-price'),
+      noCall: get('bgm-no-call'),
+      checkFirst: get('bgm-check-first'),
+      aftercare: get('bgm-aftercare'),
       blogOwner: (document.getElementById('bgm-blog-owner-agency') as HTMLInputElement | null)?.checked ? 'agency' : 'owner',
     };
     void keepBusinessProfile((window as any)._businessInfo);

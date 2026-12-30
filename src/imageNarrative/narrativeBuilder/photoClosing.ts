@@ -42,18 +42,19 @@ const WAY_LINES: Record<Way, string> = {
 const photoWays = (given: string): string => [MOBILE.test(given) && '문자', KAKAO.test(given) && '카카오톡'].filter(Boolean).join(', ');
 
 /** The line that pulls the reader in. Null when there is no way to reach the shop. */
-export interface Invite { readonly comes: boolean; readonly line: string }
+export interface Invite { readonly comes: boolean; readonly line: string; /** "울산", "전국": the places the owner wrote, and no others. */ readonly places?: readonly string[] }
 
 export function inviteOf(info: BusinessInfoPromptInput | undefined, given: string, workPhotos: boolean): Invite | null {
   if (contactWay(given) === 'none') return null;
   if (!visitsCustomers(info, workPhotos)) return { comes: false, line: '비슷한 일로 고민이시면 아래로 편하게 문의 주세요.' };
   const who = info?.blogOwner === 'agency' ? '' : '저희가 ';
-  return { comes: true, line: `이런 문제로 고민이시면 ${who}${visitArea(info) || '직접'} 달려갑니다. 아래로 편하게 문의 주세요.` };
+  const area = visitArea(info);
+  return { comes: true, line: `이런 문제로 고민이시면 ${who}${area || '직접'} 달려갑니다. 아래로 편하게 문의 주세요.`, places: area.replace(/\s*어디든$/u, '').split(' · ').filter(Boolean) };
 }
 
 const COMES = /(?:달려|찾아)\s?(?:가|갑|갈|간|뵙|뵐)/u;
 const ASK_BELOW = /아래[^\n]{0,30}(?:문의|연락|전화|남겨|보내|말씀)/u;
-const invites = (said: string, { comes }: Invite): boolean => ASK_BELOW.test(said) && (!comes || COMES.test(said));
+const invites = (said: string, { comes, places = [] }: Invite): boolean => ASK_BELOW.test(said) && (!comes || (COMES.test(said) && places.every((place) => said.includes(place))));
 
 export function closingBlock(given: string, invite: Invite | null = null): string {
   const way = contactWay(given);
@@ -93,10 +94,13 @@ const WHO_CALLS = /^[^.!?\n]{4,40}?(?:시라면|시면|다면)(?=[\s,])/u;
 export function withInvite(closing: string, invite: Invite | null): string {
   if (!invite || invites(closingWords(closing), invite)) return closing;
   const rows = closing.split('\n').map((row) => row.trim()).filter(Boolean);
-  const asks = (part: string): boolean => ASK_BELOW.test(part) || (WHO_CALLS.test(part) && part.includes('문의'));
+  const asks = (part: string): boolean => ASK_BELOW.test(part) || (WHO_CALLS.test(part) && (part.includes('문의') || COMES.test(part)));
   const asked = rows.findIndex((row) => !isContactRow(row) && sentencesOf(row).some(asks));
   if (asked >= 0) {
-    const mended = sentencesOf(rows[asked]).map((part) => (asks(part) ? invite.line.replace(/^.*?고민이시면/u, WHO_CALLS.exec(part)?.[0] ?? '$&') : part));
+    // "막막하시면 저희가 달려갑니다." "아래로 문의 주세요.": two sentences of one call become the one line.
+    const parts = sentencesOf(rows[asked]);
+    const first = parts.findIndex(asks);
+    const mended = parts.flatMap((part, i) => (i === first ? [invite.line.replace(/^.*?고민이시면/u, WHO_CALLS.exec(part)?.[0] ?? '$&')] : asks(part) ? [] : [part]));
     return rows.map((row, i) => (i === asked ? mended.join(' ') : row)).join('\n');
   }
   const at = rows.findIndex(isContactRow);

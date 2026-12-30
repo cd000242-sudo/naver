@@ -13,6 +13,9 @@ const BUSINESS_INFO_STRING_KEYS = Object.freeze([
   'region',
 ] as const);
 
+/** What the owner types in several lines. */
+const BUSINESS_LONG_KEYS = Object.freeze(['extra', 'faq', 'price', 'noCall', 'checkFirst', 'aftercare'] as const);
+
 const PHONE_PATTERN = /(?:0\d{1,2}[- ]?\d{3,4}[- ]?\d{4}|01\d[- ]?\d{3,4}[- ]?\d{4}|1[5-9]\d{2}[- ]?\d{4})/gu;
 const BUSINESS_STAT_PATTERN = /\d[\d,]*(?:\.\d+)?\s*(?:건|개월|개|명|년|평|만원|원|시간|일|회|%|퍼센트|점)/gu;
 const BANNED_ADVERTISING_PATTERNS = Object.freeze([
@@ -45,6 +48,10 @@ export interface ContentQualityV3BusinessInfoInput {
   readonly serviceArea?: unknown;
   readonly extra?: unknown;
   readonly faq?: unknown;
+  readonly price?: unknown;
+  readonly noCall?: unknown;
+  readonly checkFirst?: unknown;
+  readonly aftercare?: unknown;
 }
 
 export interface ContentQualityV3BusinessEvidenceInput {
@@ -62,6 +69,10 @@ export interface ContentQualityV3BusinessInfoSnapshot {
   readonly serviceArea?: 'nationwide' | 'regional';
   readonly extra?: string;
   readonly faq?: string;
+  readonly price?: string;
+  readonly noCall?: string;
+  readonly checkFirst?: string;
+  readonly aftercare?: string;
 }
 
 export interface ContentQualityV3BusinessEvidenceSnapshot {
@@ -112,14 +123,12 @@ export function snapshotContentQualityV3BusinessEvidence(
       BUSINESS_FIELD_MAX_CHARS,
     );
   }
-  businessInfo.extra = boundedString(
-    ownDataValue(rawBusinessInfo, 'extra'),
-    BUSINESS_EXTRA_MAX_CHARS,
-  );
-  businessInfo.faq = boundedString(
-    ownDataValue(rawBusinessInfo, 'faq'),
-    BUSINESS_EXTRA_MAX_CHARS,
-  );
+  for (const key of BUSINESS_LONG_KEYS) {
+    businessInfo[key] = boundedString(
+      ownDataValue(rawBusinessInfo, key),
+      BUSINESS_EXTRA_MAX_CHARS,
+    );
+  }
   const rawServiceArea = ownDataValue(rawBusinessInfo, 'serviceArea');
   const serviceArea = rawServiceArea === 'nationwide' || rawServiceArea === 'regional'
     ? rawServiceArea
@@ -216,8 +225,7 @@ function validateBusinessInfo(
     info.address,
     info.hours,
     info.region,
-    info.extra,
-    info.faq,
+    ...BUSINESS_LONG_KEYS.map(key => info[key]),
   ].filter((value): value is string => typeof value === 'string').join(' ');
   const unsupportedStats = [...new Set(allText.match(BUSINESS_STAT_PATTERN) ?? [])]
     .filter(stat => !trustedBusinessText.includes(stat.trim()))

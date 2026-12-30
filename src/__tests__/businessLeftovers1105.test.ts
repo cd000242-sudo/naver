@@ -33,8 +33,9 @@ describe('empty business fields', () => {
   });
 
   it('prints no mute line when every writer-side field is filled', () => {
+    // [2026-12-31] A shop that comes to the house does not send readers to ask for its address, so the address counts as one too.
     const block = buildBusinessInfoBlock({
-      ...base, researchUrl: 'https://example.com', industry: '욕실 리모델링', extra: '경력 12년', faq: '견적은 무료인가요?',
+      ...base, address: '경기 수원시 영통구 봉영로 0000', researchUrl: 'https://example.com', industry: '욕실 리모델링', extra: '경력 12년', faq: '견적은 무료인가요?',
     });
     expect(block).not.toContain('🔇');
   });

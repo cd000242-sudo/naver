@@ -15,8 +15,8 @@ const TRADES = /시공|인테리어|리모델링|도배|장판|타일|줄눈|방
 const BRINGS_IT = /자동차|차량|카센터|정비소|공업사|썬팅|세차|휴대폰|핸드폰|아이폰|노트북|컴퓨터|시계|신발|구두|가방|옷(?!장)|수선|세탁(?!기)|안경|악기/u;
 
 export function visitsCustomers(info: BusinessInfoPromptInput | null | undefined, workPhotos = false): boolean {
-  const [industry, name, extra, faq] = [info?.industry, info?.name, info?.extra, info?.faq].map((text) => String(text ?? '').trim());
-  if (SAYS_VISIT.test([industry, name, extra, faq].join(' '))) return true;
+  const [industry, name, ...told] = [info?.industry, info?.name, info?.extra, info?.faq, info?.price, info?.aftercare].map((text) => String(text ?? '').trim());
+  if (SAYS_VISIT.test([industry, name, ...told].join(' '))) return true;
   const trade = industry || name || '';
   if (BRINGS_IT.test(trade)) return false;
   if (TRADES.test(trade)) return true;

@@ -12,6 +12,7 @@
  *    contractors may, inside the memo; medical/professional stay informational.
  */
 import { resolveBusinessIndustry, type BusinessIndustry } from './businessIndustryDetector.js';
+import { visitsCustomers } from './businessVisit.js';
 
 export interface BusinessInfoPromptInput {
   name?: string;
@@ -29,6 +30,14 @@ export interface BusinessInfoPromptInput {
   industry?: string;
   /** 손님이 자주 묻는 것 · 실제 진행 방식 (여러 줄) */
   faq?: string;
+  /** The four things a customer weighs before calling (2026-12-31). What it costs, as the shop would say it on the phone. */
+  price?: string;
+  /** When there is no need to call at all. */
+  noCall?: string;
+  /** What to look at at home before calling. */
+  checkFirst?: string;
+  /** What the shop does when the trouble comes back. */
+  aftercare?: string;
   /** 'owner' = 업체 본인 블로그 (기본), 'agency' = 대행 블로그 */
   blogOwner?: string;
   /** 업체 홈페이지 (리서치 URL) */
@@ -37,6 +46,23 @@ export interface BusinessInfoPromptInput {
 
 function line(label: string, value: string | undefined): string {
   return value ? `${label}${value}` : '';
+}
+
+/** What a customer weighs before calling. An empty field is not mentioned: nobody promised anything there. */
+const WEIGHED: ReadonlyArray<readonly [keyof BusinessInfoPromptInput, string]> = [
+  ['price', '💰 값 (이 글의 일에 맞는 값만 적힌 그대로. 글 끝까지 아껴 두지 않고, 무엇까지 들어간 값인지 같이 말한다)'],
+  ['noCall', '🙅 안 불러도 되는 경우 (한 번은 꼭 말한다. 안 가 본 집 일이니 "~면"으로 말한다)'],
+  ['checkFirst', '👀 부르기 전에 볼 것 (무엇을 보고, 그러면 무엇인지까지 한 번에 말한다)'],
+  ['aftercare', '🔁 또 문제가 생기면 (적힌 만큼만 약속한다)'],
+];
+/** Prices of treatment and promises of a result are not for a clinic to advertise (COMPACT_BUSINESS_LAW). */
+const NOT_FOR_CLINICS: ReadonlySet<keyof BusinessInfoPromptInput> = new Set(['price', 'aftercare']);
+
+function buildWeighedLines(info: BusinessInfoPromptInput, industry: BusinessIndustry | null): string {
+  return WEIGHED
+    .filter(([key]) => info[key] && !(industry === 'medical' && NOT_FOR_CLINICS.has(key)))
+    .map(([key, label]) => `${label}:\n${String(info[key]).split('\n').map((l) => `   ${l}`).join('\n')}`)
+    .join('\n');
 }
 
 function firstRegionOf(region: string): string {
@@ -63,7 +89,7 @@ function buildAreaLines(info: BusinessInfoPromptInput, tail: string): string {
   return `🗺️ 서비스 지역: ${info.region}
    → 제목 맨 앞에 위 지역명 중 1개 필수 배치 (예: "${firstRegionOf(info.region)} ${tail}")
    → 본문에 위 지역명들을 골고루 분산 등장 (각 지역 최소 1회)
-   → 가격, 당일 방문, 경력 같은 수치는 특징/경력 또는 원본 텍스트에 실제 입력된 경우에만 사용
+   → 가격, 당일 방문, 경력 같은 수치는 업체 정보 칸이나 원본 텍스트에 실제 입력된 경우에만 사용
    → 입력 근거가 없으면 지역별 상담 가능 범위, 문의 전 확인사항, 방문 가능 여부 확인 절차를 설명
    → 다른 지역명(서울/강남 등) 임의 추가 절대 금지`;
 }
@@ -84,8 +110,11 @@ function buildVoiceLine(info: BusinessInfoPromptInput, industry: BusinessIndustr
 // [2026-11-05] Only fields a reader would ask about (address, hours) become "문의 시 확인" items. Listing writer-side
 //   fields there produced lines like "홈페이지 주소는 문의하실 때 확인해 주세요" — those are muted instead.
 function buildMissingLine(info: BusinessInfoPromptInput): string {
-  const askable = [!info.address && '주소', !info.hours && '영업시간'].filter(Boolean);
+  // [2026-12-31] Nobody looks for the address of a shop that comes to the house.
+  const comes = info.serviceArea === 'nationwide' || visitsCustomers(info);
+  const askable = [!info.address && !comes && '주소', !info.hours && '영업시간'].filter(Boolean);
   const muted = [
+    !info.address && comes && '주소',
     !info.researchUrl && '홈페이지',
     !info.industry && '업종',
     !info.extra && '특징·경력',
@@ -145,6 +174,7 @@ export function buildBusinessInfoBlock(
     buildAreaLines(info, tail),
     line('✨ 특징/경력: ', info.extra),
     faqLine,
+    buildWeighedLines(info, industry),
     buildVoiceLine(info, industry),
     buildMissingLine(info),
   ].filter(Boolean).join('\n');

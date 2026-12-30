@@ -2504,6 +2504,11 @@ export interface ContentSource {
     promoAngleDirective?: string; // 각도별 작성 지시
     industry?: string;   // [2026-11-05] 업종 (예: 고깃집, 치과)
     faq?: string;        // [2026-11-05] 손님이 자주 묻는 것 · 실제 진행 방식 (여러 줄)
+    // [2026-12-31] What a customer weighs before calling
+    price?: string;
+    noCall?: string;
+    checkFirst?: string;
+    aftercare?: string;
     blogOwner?: 'owner' | 'agency'; // [2026-11-05] 업체 본인 블로그 / 대행 블로그
   };
   images?: string[]; // ✅ 크롤링된 이미지 URL 목록 (Shopping Connect)
@@ -3544,6 +3549,10 @@ export function validateBusinessContent(content: StructuredContent, source: Cont
       info.region || '',
       info.extra || '',
       info.faq || '',
+      info.price || '',
+      info.noCall || '',
+      info.checkFirst || '',
+      info.aftercare || '',
     ].join(' ');
     const businessStats = allText.match(/\d[\d,]*(?:\.\d+)?\s*(?:건|개|년|개월|평|만원|원|시간|일|회|%|퍼센트|점)/g) || [];
     const unsupportedStats = Array.from(new Set(businessStats))

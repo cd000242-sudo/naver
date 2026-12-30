@@ -40,16 +40,18 @@ export function removeDuplicateHeadings(bodyPlain: string, headings: HeadingLike
     // "Cannot read properties of undefined (reading 'replace')" and killed the whole post.
     const headingTitle = typeof heading?.title === 'string' ? heading.title : '';
     if (!headingTitle.trim()) return;
-    const regex = new RegExp(headingTitle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g');
+    // [2026-12-31 live] A heading stands on a line of its own. Its words inside a sentence are the article: under the heading "문의 시 확인",
+    //   "주소는 문의 시 확인해 주세요." was cut to "주소는 " together with the rest of its paragraph.
+    const escapedTitle = headingTitle.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regex = new RegExp(`^[ \\t#*>-]*(?:\\d{1,2}[.)][ \\t]*)?${escapedTitle}[ \\t*:]*$`, 'gm');
     const matches = cleaned.match(regex);
 
     if (matches && matches.length > 1) {
       console.warn(`[중복 소제목 감지]"${headingTitle}"이(가) ${matches.length}번 반복됨.첫 번째만 유지합니다.`);
 
-      const firstIndex = cleaned.indexOf(headingTitle);
       let firstOccurrenceFound = false;
-      cleaned = cleaned.replace(regex, (match, offset) => {
-        if (!firstOccurrenceFound && offset === firstIndex) {
+      cleaned = cleaned.replace(regex, (match) => {
+        if (!firstOccurrenceFound) {
           firstOccurrenceFound = true;
           return match;
         }

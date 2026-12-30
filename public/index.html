@@ -13212,6 +13212,26 @@
                 <textarea id="bgm-faq" maxlength="2000" placeholder="한 줄에 하나씩&#10;예: 예약 없이 가도 되나요? 평일은 가능, 주말은 전화 예약" rows="3" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; resize: vertical; box-sizing: border-box; font-family: inherit;"></textarea>
             </div>
 
+            <!-- [2026-12-31] 손님이 부르기 전에 재는 네 가지 — 비워도 된다. 적은 것만 글에 나온다. -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-bottom: 0.75rem;">
+                <div>
+                    <label for="bgm-price" style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">💰 값 (선택)</label>
+                    <textarea id="bgm-price" maxlength="1000" placeholder="예: 욕실 줄눈 15만 원부터, 부가세 포함" rows="2" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; resize: vertical; box-sizing: border-box; font-family: inherit;"></textarea>
+                </div>
+                <div>
+                    <label for="bgm-no-call" style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">🙅 안 불러도 되는 경우 (선택)</label>
+                    <textarea id="bgm-no-call" maxlength="1000" placeholder="예: 배수구 둘레만 젖어 있으면 실리콘만 다시 바르세요" rows="2" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; resize: vertical; box-sizing: border-box; font-family: inherit;"></textarea>
+                </div>
+                <div>
+                    <label for="bgm-check-first" style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">👀 부르기 전에 볼 것 (선택)</label>
+                    <textarea id="bgm-check-first" maxlength="1000" placeholder="예: 물을 쓸 때만 새는지, 하루 종일 새는지" rows="2" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; resize: vertical; box-sizing: border-box; font-family: inherit;"></textarea>
+                </div>
+                <div>
+                    <label for="bgm-aftercare" style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">🔁 또 문제가 생기면 (선택)</label>
+                    <textarea id="bgm-aftercare" maxlength="1000" placeholder="예: 1년 안에 같은 곳이 또 새면 무료로 다시" rows="2" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; resize: vertical; box-sizing: border-box; font-family: inherit;"></textarea>
+                </div>
+            </div>
+
             <!-- [2026-11-05] 블로그 주인 — 대행이면 운영자 시점(저희 · 제가)을 쓰지 않고 공정위 문구를 기본으로 켠다. -->
             <div style="margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.9rem; flex-wrap: wrap;">
                 <span style="font-size: 0.75rem; color: #d1d5db; font-weight: 600;">✍️ 이 블로그는</span>

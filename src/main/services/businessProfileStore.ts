@@ -7,7 +7,7 @@ import { promises as fs } from 'node:fs';
 import path from 'node:path';
 
 const FILE_NAME = 'business-profile-v1.json';
-const TEXT_FIELDS = ['name', 'phone', 'kakao', 'address', 'hours', 'region', 'extra', 'researchUrl', 'industry', 'faq'] as const;
+const TEXT_FIELDS = ['name', 'phone', 'kakao', 'address', 'hours', 'region', 'extra', 'researchUrl', 'industry', 'faq', 'price', 'noCall', 'checkFirst', 'aftercare'] as const;
 /** Longer than any field of the form lets a person type. */
 const MAX_CHARS = 6_000;
 

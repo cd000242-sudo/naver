@@ -198,6 +198,7 @@ function normalizeReviewEdits(value: unknown): NarrativeReviewEditsById | undefi
 
 const BUSINESS_FIELDS: ReadonlyArray<keyof BusinessInfoPromptInput> = [
   'name', 'phone', 'kakao', 'address', 'hours', 'serviceArea', 'region', 'extra', 'promoTarget', 'industry', 'faq', 'blogOwner', 'researchUrl',
+  'price', 'noCall', 'checkFirst', 'aftercare',
 ];
 
 /** Text fields only; a form without a name or an industry is an empty form. */
