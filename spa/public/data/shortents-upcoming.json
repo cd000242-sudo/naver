@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T00:09:07.457Z",
+ "builtAt": "2026-12-30T00:19:11.521Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "11월 생산 증가",
+   "keyword": "11월 생산 0.6%↑ 소비 감소",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 60,
-   "recent20": 15,
-   "press": 47,
+   "articles90": 61,
+   "recent20": 9,
+   "press": 50,
    "firstArticleAt": "2026-12-29T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "11월 산업생산 0.6% 증가…소매판매 두 달 연속 감소",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-30T00:08:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97681"
+     "title": "11월 산업생산 0.6%↑···소매판매는 부진",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-30T00:16:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163816"
     },
     {
-     "title": "11월 산업활동 0.6%↑…소매판매 5개월째 전년비 감소",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-30T00:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001088076?sid=101"
+     "title": "[종합] 11월 산업생산 반등에도 소비·투자 두 달째 뒷걸음…내수 회복...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-30T00:16:00.000Z",
+     "link": "https://www.ajunews.com/view/20261230090903917"
     },
     {
-     "title": "울산 11월 생산·소비·건설수주 모두 감소",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-30T00:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697854?sid=102"
+     "title": "산업생산 한 달 만에 다시 증가…11월 0.6% 반등",
+     "press": "newscape.co.kr",
+     "publishedAt": "2026-12-30T00:16:00.000Z",
+     "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126841"
     }
    ]
   },
@@ -48,30 +48,190 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-29T22:43:00.000Z",
+   "articles90": 27,
+   "recent20": 7,
+   "press": 24,
+   "firstArticleAt": "2026-12-29T22:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴스초점] 美 공습명분 논란 확산…김정은 \"트럼프와 좋은 감정\"",
-     "press": "yonhapnewstv.co.kr",
+     "title": "김정은 \"트럼프에 여전히 좋은 감정… 한국은 무조건 배척\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-30T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196986?sid=104"
+    },
+    {
+     "title": "김정은, 트럼프엔 \"좋은 감정\"…한국엔 \"철저한 무시\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-30T00:18:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100762"
+    },
+    {
+     "title": "김정은 \"아직도 트럼프에 좋은 감정…ICBM 부대 내달 새로 가동\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-30T00:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016527024?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "제주대 총학생회장 탄핵",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 22,
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-12-29T22:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제주대 총학생회장 사상 첫 탄핵...학생 579명 중 441명 '찬성'",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-30T00:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172085?sid=102"
+    },
+    {
+     "title": "제주대 총학생회장 사상 첫 탄핵…'대법원장 탄핵 규탄' 총회 진행 논란",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-30T00:14:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107797"
+    },
+    {
+     "title": "제주대 총학생회장 사상 첫 탄핵…\"결의안에 '규탄' 빠졌다\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-30T00:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414112?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "20대 남성 구속영장",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-29T23:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "20대 남성 구속영장 신청... 연세대 편입시험서 생성형 AI 부정행위 적발",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-30T00:18:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97682"
+    },
+    {
+     "title": "연세대 편입시험도 ‘AI 커닝’ 적발… 20대 남성 구속영장",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-30T00:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001894254?sid=102"
+    },
+    {
+     "title": "경찰, 연세대 편입시험서 ‘AI 커닝’ 20대 남성 구속영장 신청",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-30T00:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214788?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "화재",
+   "sources": [
+    "google"
+   ],
+   "articles90": 21,
+   "recent20": 8,
+   "press": 19,
+   "firstArticleAt": "2026-12-29T23:22:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "현대차·기아, '엔진 화재' 관련 美 50개주·워싱턴DC와 합의…1000억 원...",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-30T00:18:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92497"
+    },
+    {
+     "title": "현대차·기아, '엔진 화재 위험' 리콜 지연 논란...美 50개주와 1065억원...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-30T00:18:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=208199"
+    },
+    {
+     "title": "전기차 휴대용 충전기 멀티탭 연결하면 화재 위험…30분 만에 연기",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T00:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009371786?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "현대차 기아 엔진결함 합의",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 18,
+   "recent20": 5,
+   "press": 18,
+   "firstArticleAt": "2026-12-29T22:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차·기아, '엔진 화재' 관련 美 50개주·워싱턴DC와 합의…1000억 원...",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-30T00:18:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92497"
+    },
+    {
+     "title": "현대차·기아, '엔진 화재 위험' 리콜 지연 논란...美 50개주와 1065억원...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-30T00:18:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=208199"
+    },
+    {
+     "title": "현대차·기아, 美 50개 주정부와 엔진 결함 분쟁 8000만달러에 합의",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-30T00:14:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666713"
+    }
+   ]
+  },
+  {
+   "keyword": "손태진, MBC 방송연예대상 수상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-29T22:56:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[종합] 김연경 ‘MBC 방송연예대상’ 대상 영예, ‘배구 여제 예능도 접...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-30T00:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001313191"
+    },
+    {
+     "title": "'MBC 연예대상' 김연경, 女 운동선수 첫 대상...'신인감독 김연경2' 5관왕",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-30T00:08:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62752"
+    },
+    {
+     "title": "“마지막으로…” 결혼·임신 발표한 허경환, MBC 연예대상 최우수상 받...",
+     "press": "wikitree.co.kr",
      "publishedAt": "2026-12-30T00:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941078?sid=104"
-    },
-    {
-     "title": "핵무력 키우며 트럼프에 손 내민 김정은…南과는 영구 단절",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-29T23:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432585?sid=100"
-    },
-    {
-     "title": "김정은, 트럼프엔 관계 개선 여지…한국엔 '무조건 배척' 선언",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-29T23:56:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104123"
+     "link": "https://www.wikitree.co.kr/articles/1187522"
     }
    ]
   },
@@ -80,13 +240,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 12,
    "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-29T22:41:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-29T22:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 민주당, 내달 5일 쿠바 추가 공격 금지 결의안 표결 추진",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-30T00:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000660519?sid=104"
+    },
     {
      "title": "[美 쿠바 공격] 美민주, 내달 5일 ‘추가공격 금지’ 결의안 표결 추진...",
      "press": "koreatimes.com",
@@ -98,77 +264,6 @@
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-29T23:38:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011651"
-    },
-    {
-     "title": "美민주, 내달 5일 '추가공격 금지' 결의안 표결 추진 [美 쿠바 공습]",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T23:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626389?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "손태진, MBC 방송연예대상 수상",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-29T22:45:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“마지막으로…” 결혼·임신 발표한 허경환, MBC 연예대상 최우수상 받...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-30T00:06:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187522"
-    },
-    {
-     "title": "'MBC 방송연예대상' 시청률 4.2%…김연경 첫 대상·예능 프로그램상 2연...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-29T23:44:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313365"
-    },
-    {
-     "title": "코트 평정한 김연경, 예능까지 접수…MBC 연예대상 영예",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-29T23:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004479457"
-    }
-   ]
-  },
-  {
-   "keyword": "나스닥 지수",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-29T22:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕증시 3대 지수 동반 하락…수익률 1위 종목은?",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-29T23:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187527"
-    },
-    {
-     "title": "美 금리 눈치보며 뉴욕증시 약세…나스닥 2만5000선 하회",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-29T23:36:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/50051"
-    },
-    {
-     "title": "美 국채금리 상승에 뉴욕증시 이틀째 하락…나스닥 0.62%↓",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-29T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002397151?sid=101"
     }
    ]
   },
@@ -177,10 +272,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T22:42:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-29T22:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,14 +300,47 @@
    ]
   },
   {
+   "keyword": "나스닥 지수",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-29T23:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시 3대 지수 동반 하락…수익률 1위 종목은?",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-29T23:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1187527"
+    },
+    {
+     "title": "美 금리 눈치보며 뉴욕증시 약세…나스닥 2만5000선 하회",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-29T23:36:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/50051"
+    },
+    {
+     "title": "美 국채금리 상승에 뉴욕증시 이틀째 하락…나스닥 0.62%↓",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-29T23:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002397151?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "이란, 한국 책임져야",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-29T22:42:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-29T22:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -237,34 +365,35 @@
    ]
   },
   {
-   "keyword": "고소영, 손흥민 발언 해명",
+   "keyword": "이민정",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T23:11:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-29T22:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고소영, 손흥민 ‘예쁜 아줌마’ 발언 직접 해명…“아줌마라고 한 적 ...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-29T23:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001157399"
+     "title": "中 테무 티셔츠에 푹 빠진 톱스타 “이병헌 닮았어요” 이민정, 남편 일...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-30T00:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001201333"
     },
     {
-     "title": "손흥민, '예쁜 아줌마' 화제되자 입 열었다…고소영 \"아줌마라 한 적 없...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T23:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094417"
+     "title": "'이병헌♥' 이민정, 11살 아들 향해 'PD 빙의'…\"기회 준다\" 눈빛 발사",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-30T00:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004479474"
     },
     {
-     "title": "고소영, 손흥민 ‘예쁜 아줌마’ 발언의 전말…“우리 쏘니 늘 응원해”",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-29T23:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001313176"
+     "title": "'이병헌♥이민정' 네 식구 도쿄 첫 해외여행…딸 기내 울음에 \"승객들께...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-29T23:56:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856212"
     }
    ]
   },
@@ -301,99 +430,34 @@
    ]
   },
   {
-   "keyword": "헌재 조희대 탄핵심판",
+   "keyword": "고소영, 손흥민 발언 해명",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-29T22:51:00.000Z",
+   "firstArticleAt": "2026-12-29T23:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "저명 헌법학자 \"헌재, '국회 소추서 부실' 못 박은 것 … '국회 무리한 ...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-30T00:00:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950346.html"
+     "title": "고소영, 손흥민 ‘예쁜 아줌마’ 발언 직접 해명…“아줌마라고 한 적 ...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-29T23:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001157399"
     },
     {
-     "title": "일몰법 필리버스터 이틀째 대치… 조희대 탄핵 학생총회 68개 대학 확산",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-29T23:40:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089114"
+     "title": "손흥민, '예쁜 아줌마' 화제되자 입 열었다…고소영 \"아줌마라 한 적 없...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-29T23:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002094417"
     },
     {
-     "title": "첫날부터 팽팽한 공방…헌재 \"탄핵 기준 따져보겠다\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-29T23:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000527978?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이민정",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T22:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'이병헌♥이민정' 네 식구 도쿄 첫 해외여행…딸 기내 울음에 \"승객들께...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-29T23:56:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856212"
-    },
-    {
-     "title": "'이병헌♥' 이민정, 3세 딸 비행기에서 울고불고…\"피해 드려서 죄송\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-29T23:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009371629"
-    },
-    {
-     "title": "비행기 소란에 결국 고개 숙였다…'이병헌♥' 이민정, \"울고불고 헬이어...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-29T23:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791020"
-    }
-   ]
-  },
-  {
-   "keyword": "출연료",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T23:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "화사, 30분 공연에 4억 원?…소속사 공개한 진짜 출연료",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-30T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941077?sid=102"
-    },
-    {
-     "title": "화사 측, 대만 4억 출연료설 부인…“실제 개런티는 약 1억 원”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-29T23:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004186837"
-    },
-    {
-     "title": "\"하룻밤 출연료에 수십년 쌓은 명성 걸 건가\"…아웅산 수치 아들, 가수...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-29T23:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005862311?sid=104"
+     "title": "고소영, 손흥민 ‘예쁜 아줌마’ 발언의 전말…“우리 쏘니 늘 응원해”",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-29T23:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001313176"
     }
    ]
   },
@@ -428,13 +492,45 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634111"
     }
    ]
+  },
+  {
+   "keyword": "출연료",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T23:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "화사, 30분 공연에 4억 원?…소속사 공개한 진짜 출연료",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-30T00:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941077?sid=102"
+    },
+    {
+     "title": "화사 측, 대만 4억 출연료설 부인…“실제 개런티는 약 1억 원”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-29T23:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004186837"
+    },
+    {
+     "title": "\"하룻밤 출연료에 수십년 쌓은 명성 걸 건가\"…아웅산 수치 아들, 가수...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-29T23:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862311?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 570,
-  "matched": 244,
-  "avgLeadMin": 391,
+  "flagged": 569,
+  "matched": 240,
+  "avgLeadMin": 366,
   "recent": [
    {
     "keyword": "쿠바 공습과 반도체 규제",
