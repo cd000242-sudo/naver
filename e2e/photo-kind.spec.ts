@@ -31,6 +31,7 @@ test.beforeAll(async () => {
         success: true, plan,
         content: { selectedTitle: '부산 욕실 바닥 다시 깐 날', introduction: '첫 줄', conclusion: '끝 줄', bodyPlain: '본문', headings: [{ title: '걷어내고 보니', summary: '가\n\n나' }, { title: '새 타일을 깔고', summary: '다' }], hashtags: ['부산타일'] },
         imageMap: { '걷어내고 보니': [picture(ids[0]!), picture(ids[1]!)], '새 타일을 깔고': [picture(ids[2]!)] },
+        cover: (globalThis as any).cover,
       };
     });
   });
@@ -86,6 +87,15 @@ test('the first step only looks, says what it saw, and the article puts each pho
   }));
   await page.locator('#image-narrative-file-input').setInputFiles(files.map((data, k) => ({ name: `job${k + 1}.png`, mimeType: 'image/png', buffer: Buffer.from(data, 'base64') })));
   await expect(page.locator('#image-narrative-thumbnail-grid img')).toHaveCount(3);
+  // The cover the main process makes from the photos: a yellow square, so it cannot be mistaken for one of the three.
+  const cover = await page.evaluate(() => {
+    const canvas = Object.assign(document.createElement('canvas'), { width: 80, height: 80 });
+    const paint = canvas.getContext('2d')!;
+    paint.fillStyle = '#fc0';
+    paint.fillRect(0, 0, 80, 80);
+    return canvas.toDataURL('image/jpeg');
+  });
+  await app.evaluate((_electron, url) => { (globalThis as any).cover = url; }, cover);
   await page.locator('#image-narrative-search-word').evaluate((input: HTMLInputElement) => { input.value = '욕실 방수공사 기간'; });
   await page.locator('#image-narrative-context-said').evaluate((input: HTMLInputElement) => { input.value = '아랫집에서 물 샌다고 난리예요'; });
   await page.locator('#image-narrative-infer-btn').click();
@@ -102,4 +112,14 @@ test('the first step only looks, says what it saw, and the article puts each pho
   await expect.poll(() => page.evaluate(() => (window as any).currentStructuredContent?.photoKind)).toBe('work');
   const placed = await page.evaluate(() => { const manager = (window as any).ImageManager; return ['걷어내고 보니', '새 타일을 깔고'].map((heading) => manager.getImages(heading).length); });
   expect(placed).toEqual([2, 1]);
+
+  // The thumbnail slot is filled with that cover, and no photo of the article left its place for it.
+  await expect.poll(() => page.evaluate(() => (window as any).ImageManager.getImage('🖼️ 썸네일')?.filePath)).toBe(cover);
+  expect(await page.evaluate(() => (window as any).thumbnailPath)).toBe(cover);
+  // Hidden, not closed: closing asks whether to stop, and that is another story.
+  await page.evaluate(() => { document.getElementById('ai-progress-modal')!.style.display = 'none'; });
+  await page.locator('.tab-button[data-tab="images"]').click();
+  const slot = page.locator('#tab-images .prompt-item[data-heading-title*="썸네일"]').first();
+  await expect(slot.locator('.generated-image img')).toHaveAttribute('src', cover, { timeout: 15_000 });
+  if (process.env.SHOT_DIR) { await page.waitForTimeout(4_000); await slot.evaluate((card) => card.scrollIntoView({ block: 'start' })); await page.screenshot({ path: `${process.env.SHOT_DIR}/photo-cover.png` }); }
 });

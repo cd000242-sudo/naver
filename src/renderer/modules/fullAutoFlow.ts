@@ -4210,6 +4210,7 @@ async function publishWithImageNarrative(formData) {
     modal?.setProgress?.(10, 'Vision 분석 시작...');
     let structuredContent;
     let narrativeImageMap;
+    let narrativeCover = '';
     try {
         const imagePayloads = (formData.imageNarrative?.images ?? []).map((img) => ({
             imageId: img.imageId ?? img.id ?? img.name ?? 'img',
@@ -4243,6 +4244,7 @@ async function publishWithImageNarrative(formData) {
         }
         structuredContent = { ...ipcResult.content, photoKind: ipcResult.plan?.mode };
         applyManualTitleOverride(structuredContent, manualTitleOverride);
+        narrativeCover = ipcResult.cover || '';
         narrativeImageMap = new Map();
         if (ipcResult.imageMap) {
             for (const [heading, imgs] of Object.entries(ipcResult.imageMap)) {
@@ -4262,7 +4264,12 @@ async function publishWithImageNarrative(formData) {
             narrativeImageMap.forEach((imgs, heading) => {
                 imgs.forEach((img) => ImageManager.addImage(heading, img));
             });
-            appendLog(`🖼️ ImageManager에 ${narrativeImageMap.size}개 소제목 이미지 배치 완료`);
+            // The cover of the article written before this one must not stand over these photos.
+            window.thumbnailPath = null;
+            formData.thumbnailPath = undefined;
+            if (narrativeCover)
+                registerFullAutoThumbnailImage({ filePath: narrativeCover, previewDataUrl: narrativeCover, url: narrativeCover }, 'narrative', formData);
+            appendLog(`🖼️ ImageManager에 ${narrativeImageMap.size}개 소제목 이미지 배치 완료${narrativeCover ? ' · 대표 사진도 넣음' : ''}`);
         }
         catch (imErr) {
             console.warn('[ImageNarrative] ImageManager 배치 실패 (계속 진행):', imErr);

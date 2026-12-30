@@ -11074,6 +11074,7 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
     const { mapInferencesToImageMap } = await import('./imageNarrative/placement/inferenceImageMapper.js');
     const { applyReviewEditsToPlan } = await import('./imageNarrative/reviewEdits.js');
     const { createPhotoResearch } = await import('./imageNarrative/photoResearch.js');
+    const { buildPhotoCover, pickCover } = await import('./imageNarrative/placement/photoCover.js');
 
     const normalized = normalizeInferAndWritePayload(payload);
     console.log(`[Main] vision:infer-and-write images=${normalized.images.length}`);
@@ -11193,10 +11194,13 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
     const imageMapObj: Record<string, Array<{ blobId?: string; filePath?: string; previewDataUrl?: string; heading?: string }>> = {};
     imageMap.forEach((imgs, heading) => { imageMapObj[heading] = [...imgs]; });
 
-    console.log(`[Main] vision:infer-and-write — 완료 (섹션 ${placedSections.length}개, 이미지 ${imageMap.size}개 소제목)`);
+    // The cover is a picture of its own, so no photo has to leave its paragraph to become one.
+    const cover = await buildPhotoCover(pickCover(plan, placedSections), imageInputs);
+
+    console.log(`[Main] vision:infer-and-write — 완료 (섹션 ${placedSections.length}개, 이미지 ${imageMap.size}개 소제목, 대표 사진 ${cover ? '있음' : '없음'})`);
     // [v2.11.5] Quick Mode Panel 2 review UI 는 plan (NarrativePlan) 객체를 그대로 사용한다.
     // plan은 모두 plain JSON serialisable — Map/Buffer 없음 (orderedResults는 exif/result/imageId).
-    return { success: true, plan, content, imageMap: imageMapObj };
+    return { success: true, plan, content, imageMap: imageMapObj, cover };
   } catch (error) {
     if (inferSignal.aborted) {
       console.warn(`[Main] vision:infer-and-write — 사용자 중지 (requestId=${inferOperation.id})`);

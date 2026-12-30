@@ -1471,7 +1471,7 @@ contextBridge.exposeInMainWorld('api', {
     businessInfo?: unknown;
     searchWord?: string;
     requestId?: string;
-  }): Promise<{ success: boolean; cancelled?: boolean; plan?: any; content?: any; imageMap?: Record<string, any[]>; message?: string }> =>
+  }): Promise<{ success: boolean; cancelled?: boolean; plan?: any; content?: any; imageMap?: Record<string, any[]>; cover?: string | null; message?: string }> =>
     ipcRenderer.invoke('vision:infer-and-write', payload),
   // Stop button for photo-mode inference — aborts the matching infer-and-write run.
   cancelInferAndWrite: (payload?: { requestId?: string; reason?: string }): Promise<{ success: boolean; aborted: number }> =>
