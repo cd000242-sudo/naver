@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import CommunitySidebar, { BoardTabs } from '../components/community/CommunitySidebar';
+import BoardHeading from '../components/community/BoardHeading';
 import LevelUpCard from '../components/community/LevelUpCard';
 import LevelUpBoardHead from '../components/community/LevelUpBoardHead';
 import SecretLockCard from '../components/community/SecretLockCard';
@@ -63,7 +64,7 @@ function CommunityPage() {
     const [reporting, setReporting] = useState<PostItem | null>(null);
     const [levelOpen, setLevelOpen] = useState(false);
     // One read brings the list, the board settings, the weekly top and a fresh profile (see useBoardFeed).
-    const feed = useBoardFeed(view, reloadKey);
+    const feed = useBoardFeed(view, reloadKey, profile?.communityToken);
     const config = feed.config;
     const boards = useMemo(() => boardList(config), [config]);
     const grades = useMemo(() => gradeGuide(config), [config]);
@@ -178,29 +179,40 @@ function CommunityPage() {
         );
     }
 
+    const actions = (
+        <>
+            {moderator && deskView ? <Link className="lp-btn lp-btn-line" to={communityPath({ board: view.board })}>← 커뮤니티로</Link> : null}
+            {deskLinks}
+            {!showList || secretLocked || !showWriteButton(view.board, boards) ? null : writeState.open ? (
+                <Link className="lp-btn lp-btn-dark" to={communityPath({ board: view.board, platform: view.platform, write: true })}>글쓰기</Link>
+            ) : (
+                <button type="button" className="lp-btn lp-btn-dark is-locked" onClick={() => setLevelOpen(true)}>글쓰기</button>
+            )}
+        </>
+    );
+    const tabs = <BoardTabs boards={boards} boardId={view.board} newBoards={newBoards} />;
     return (
-        <div className="lp cm">
-            <header className="cm-head">
-                <div className="lp-wrap cm-head-in">
-                    <div>
-                        <h1>커뮤니티</h1>
-                        <p>모르는 건 묻고, 잘된 건 나누는 곳</p>
-                    </div>
-                    <div className="cm-head-actions">
-                        {moderator && deskView ? <Link className="lp-btn lp-btn-line" to={communityPath({ board: view.board })}>← 커뮤니티로</Link> : null}
-                        {deskLinks}
-                        {view.write || editing || deskView || secretLocked || !showWriteButton(view.board, boards) ? null : writeState.open ? (
-                            <Link className="lp-btn lp-btn-dark" to={communityPath({ board: view.board, platform: view.platform, write: true })}>글쓰기</Link>
-                        ) : (
-                            <button type="button" className="lp-btn lp-btn-dark is-locked" onClick={() => setLevelOpen(true)}>글쓰기</button>
-                        )}
-                    </div>
+        <div className={showList ? 'lp cm cm-read cm-forum' : 'lp cm'}>
+            {showList ? (
+                <div className="rd-wide rd-list" data-board={view.board}>
+                    {tabs}
+                    <BoardHeading board={view.board} title={title} note={secretLocked ? undefined : note}>{actions}</BoardHeading>
                 </div>
-            </header>
-            <div className="lp-wrap cm-wrap">
+            ) : (
+                <header className="cm-head">
+                    <div className="lp-wrap cm-head-in">
+                        <div>
+                            <h1>커뮤니티</h1>
+                            <p>모르는 건 묻고, 잘된 건 나누는 곳</p>
+                        </div>
+                        <div className="cm-head-actions">{actions}</div>
+                    </div>
+                </header>
+            )}
+            <div className={showList ? 'rd-wide cm-wrap' : 'lp-wrap cm-wrap'}>
                 <CommunitySidebar profile={profile} boards={boards} boardId={view.board} counts={feed.counts} newBoards={newBoards} grades={grades} scoreRules={scoreRules} />
                 <div className="cm-main">
-                    <BoardTabs boards={boards} boardId={view.board} newBoards={newBoards} />
+                    {!showList && tabs}
                     {noticeLine}
                     {levelOpen ? <LevelUpCard profile={profile} hint={writeState.message || '등업 후 쓸 수 있어요.'} onDone={refresh} onClose={() => setLevelOpen(false)} /> : null}
                     {view.board === 'promo' && showList ? <PromoTabs platform={view.platform} sort={view.sort} /> : null}
@@ -225,7 +237,7 @@ function CommunityPage() {
                                     ? <TopGrid posts={weekly} boardId={view.board} boards={boards} />
                                     : <WeeklyTop posts={weekly.slice(0, 6)} boardId={view.board} />
                                 : null}
-                            <PostList title={title} note={note} boardId={view.board} boards={boards} pinned={feed.pinned} posts={feed.posts}
+                            <PostList title="게시글" boardId={view.board} boards={boards} pinned={feed.pinned} posts={feed.posts}
                                 total={feed.total} page={view.page} totalPages={feed.totalPages} sort={view.sort}
                                 loading={feed.status === 'loading'} refreshing={feed.refreshing} error={feed.status === 'error' ? feed.message : ''}
                                 local={local} onRetryLocal={(post) => outbox.retry(post.id)} onDiscardLocal={(post) => outbox.discard(post.id)}

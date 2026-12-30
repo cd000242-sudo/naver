@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { isAssociate } from '../../lib/communityLevel.mjs';
 import type { CommunityProfile } from '../../lib/communitySession';
@@ -114,10 +114,21 @@ function CommunitySidebar({ profile, guestCard = null, hrefOf, boards, boardId, 
     );
 }
 
-/** Phone / narrow screens: the boards as a row of round tabs above the list. */
+/** Keep the current tab in view without scrolling the page away from a restored reading position. */
 export function BoardTabs({ boards, boardId, hrefOf, newBoards = {} }: { boards: readonly BoardConfig[]; boardId: string; hrefOf?: (id: string) => string; newBoards?: BoardNewMap }) {
+    const strip = useRef<HTMLElement>(null);
+    useEffect(() => {
+        const bar = strip.current;
+        const tab = bar?.querySelector<HTMLElement>('[aria-current="page"]');
+        if (!bar || !tab || bar.scrollWidth <= bar.clientWidth) return;
+        const bounds = bar.getBoundingClientRect();
+        const active = tab.getBoundingClientRect();
+        if (active.left < bounds.left + 12 || active.right > bounds.right - 12) {
+            bar.scrollLeft += active.left - bounds.left - (bounds.width - active.width) / 2;
+        }
+    }, [boardId]);
     return (
-        <nav className="cm-htabs" aria-label="게시판 바로가기">
+        <nav ref={strip} className="cm-htabs" aria-label="게시판 바로가기">
             {boardEntries(boards).map((entry) => (
                 <Link key={entry.id} className={`cm-htab${entry.id === boardId ? ' on' : ''}${entry.locked ? ' cm-silver' : ''}`} to={hrefOf ? hrefOf(entry.id) : communityPath({ board: entry.id })}
                     aria-current={entry.id === boardId ? 'page' : undefined}>{entry.label}{entry.locked ? <LockMark /> : null}{newBoards[entry.id] && entry.id !== boardId ? <NewMark /> : null}</Link>

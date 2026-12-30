@@ -24,7 +24,7 @@ function PostPicture({ post, sizes, eager = false }: Props) {
         return (
             <span className="rd-pic">
                 <img src={file.s} srcSet={`${file.s} 480w, ${file.m} 960w`} sizes={sizes} alt="" width={file.w || undefined} height={file.h || undefined}
-                    loading={eager ? 'eager' : 'lazy'} decoding={eager ? 'sync' : 'async'} onError={() => setLost(true)} />
+                    loading={eager ? 'eager' : 'lazy'} decoding="async" onError={() => setLost(true)} />
             </span>
         );
     }

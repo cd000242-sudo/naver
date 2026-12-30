@@ -7,6 +7,55 @@ const page = (...posts) => ({ pinned: [], posts, total: posts.length, totalPages
 const at = (board) => ({ board, sort: 'latest', page: 1 });
 const pages = { notice: page(raw('nt_9', 'notice')), news: page(raw('n1', 'news')), qna: page(raw('q1', 'qna'), raw('q2', 'qna')), greeting: page() };
 
+test('rapid tab switches share a read and ask for all boards only once, but a reload reads again', async () => {
+    await withFeed({ 'community-feed': (body) => feedReply({ board: body.board }) }, async ({ browser, feed }) => {
+        await Promise.all([feed.loadCommunityFeed(VIEW), feed.loadCommunityFeed(at('qna')), feed.loadCommunityFeed(VIEW)]);
+        assert.deepEqual(browser.calls.map((call) => [call.board, Boolean(call.withBoards)]), [['all', true], ['qna', false]]);
+        await Promise.all([feed.loadCommunityFeed(VIEW), feed.loadCommunityFeed(VIEW, undefined, true)]);
+        assert.equal(browser.calls.length, 4);
+    });
+});
+
+test('a late reply from an earlier login cannot change the new profile or populate its lists', async () => {
+    await withFeed({ 'community-feed': feedReply({ boardPages: pages }) }, async ({ feed, session }) => {
+        const old = feed.loadCommunityFeed(VIEW);
+        session.saveCommunitySession(session.toCommunitySession(member('other', 'other-token')));
+        assert.equal((await old).ok, false);
+        assert.equal(session.loadCommunitySession().userId, 'other');
+        assert.equal(feed.peekCommunityFeed(at('qna')), null);
+    });
+});
+
+test('a rejected menu request from a previous login cannot sign out the next reader', async () => {
+    await withFeed({ 'community-feed': { ok: false, code: 'SESSION_INVALID' } }, async ({ feed, session }) => {
+        const old = feed.loadCommunityFeed(at('news'));
+        session.saveCommunitySession(session.toCommunitySession(member('other', 'other-token')));
+        await old;
+        assert.equal(session.loadCommunitySession()?.userId, 'other');
+    });
+});
+
+test('the menu preload notifies a mounted tab and leaves a newer direct read alone', async () => {
+    await withFeed({}, async ({ feed }) => {
+        const replies = {};
+        globalThis.fetch = (_, init) => new Promise((resolve) => {
+            replies[JSON.parse(init.body).board] = (data) => resolve({ text: async () => JSON.stringify(feedReply(data)) });
+        });
+        const early = feed.loadCommunityFeed(at('news'));
+        const seen = [];
+        const stop = feed.onBoardPagesReady(() => seen.push(feed.peekCommunityFeed(at('qna')).bundle.posts[0].id));
+        await new Promise((resolve) => setTimeout(resolve, 5));
+        const active = feed.loadCommunityFeed(at('qna'));
+        replies.qna({ board: 'qna', posts: [raw('latest', 'qna')] });
+        await active;
+        replies.news({ board: 'news', boardPages: pages });
+        await early;
+        stop();
+        assert.deepEqual(seen, ['latest']);
+        assert.equal(feed.peekCommunityFeed(at('greeting')).bundle.total, 0);
+    });
+});
+
 test('one answer of a member keeps every board it carried: the next tab has its rows before any call', async () => {
     await withFeed({ 'community-feed': feedReply({ boardPages: pages }) }, async ({ browser, feed }) => {
         await feed.loadCommunityFeed(VIEW);

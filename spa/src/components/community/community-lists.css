@@ -1,0 +1,79 @@
+/* The forum lists share the reading boards' heading, width and navigation. */
+.cm-forum {
+    --lp-line: #c1cad4;
+    --lp-text: #1c2b3e;
+    --lp-muted: #506078;
+    --lp-faint: #56657a;
+    --cm-band: #eaf0f6;
+    display: flex;
+    flex-direction: column;
+}
+.cm-forum .cm-wrap { padding-top: 0; grid-template-columns: minmax(0, 1fr) 256px; gap: 20px; }
+.cm-forum .cm-main { grid-area: 1 / 1; gap: 18px; }
+.cm-forum .cm-side { grid-area: 1 / 2; position: static; min-width: 0; }
+.cm-forum :is(.lp-box, .cm-sort, .cm-subtab, .cm-pg, .cm-thumb, .lp-btn) { border-radius: 6px; box-shadow: none; }
+.cm-forum .lp-box { border: 1px solid var(--lp-line); }
+.cm-forum :is(.cm-board, .cm-best, .cm-level, .cm-secret-lock, .cm-me) {
+    border-top: 3px solid var(--lp-text);
+    border-radius: 0 0 6px 6px;
+}
+.cm-forum .cm-side .cm-menu { display: none; }
+.cm-forum .cm-me { padding: 16px; }
+.cm-forum .cm-me-stats { padding-top: 12px; border-top: 1px solid var(--lp-line); }
+.cm-forum .cm-guide { padding: 0 16px 16px; }
+.cm-forum .cm-guide h2 { margin: 0 -16px 6px; padding: 12px 16px; background: var(--cm-band); border-bottom: 1px solid var(--lp-line); }
+.cm-forum .cm-guide li { padding: 10px 0; }
+.cm-forum .cm-subtabs { margin: 0; }
+.cm-forum .cm-subtab { min-height: 44px; }
+.cm-forum .cm-level-done { border-left: 4px solid var(--lp-cta); }
+.cm-forum .cm-best { padding: 0; overflow: hidden; }
+.cm-forum :is(.cm-best-head, .cm-board-head) {
+    background: var(--cm-band);
+    border-bottom: 1px solid #9baabd;
+    margin: 0;
+    padding: 10px 16px;
+}
+.cm-forum :is(.cm-best-head, .cm-board-head) h2 { font-size: 18px; font-weight: 800; }
+.cm-forum .cm-best-list { gap: 0; }
+.cm-forum .cm-best-list li { min-width: 0; }
+.cm-forum .cm-best-list li:nth-child(even) { border-left: 1px solid var(--lp-line); }
+.cm-forum .cm-best-list li:nth-child(n+3) { border-top: 1px solid var(--lp-line); }
+.cm-forum .cm-best-list a { padding: 6px 16px; gap: 10px; min-height: 44px; border: 0; }
+.cm-forum .cm-rank { background: #eaf0f6; color: var(--lp-text); font-weight: 800; border-radius: 4px; }
+.cm-forum .cm-rank-top { background: var(--lp-cta); }
+.cm-forum :is(.cm-empty, .cm-empty-sm) { padding: 22px 16px; text-align: center; }
+.cm-forum .cm-board-head { gap: 8px; }
+.cm-forum .cm-count { font-weight: 700; font-variant-numeric: tabular-nums; }
+.cm-forum .cm-sort { height: 40px; background: white; }
+.cm-forum .cm-sort.on { background: var(--lp-text); }
+.cm-forum .cm-row { padding-block: 14px; border: 0; }
+.cm-forum .cm-row + .cm-row, .cm-forum .cm-pager { border-top: 1px solid var(--lp-line); }
+.cm-forum :is(.cm-row, .cm-best-list a):hover { background: #f3f7fc; }
+.cm-forum .cm-row.is-pin { background: #fff8e3; }
+.cm-forum .cm-row-board { white-space: normal; word-break: keep-all; line-height: 1.4; font-weight: 700; }
+.cm-forum .cm-title { font-weight: 750; }
+.cm-forum .cm-row-meta { font-variant-numeric: tabular-nums; }
+.cm-forum > :is(.google-auto-placed, ins.adsbygoogle),
+.cm-forum .cm-main > :is(.google-auto-placed, ins.adsbygoogle) { order: 1; }
+@media (min-width: 721px) {
+    .cm-forum .cm-row { padding-inline: 14px; column-gap: 10px; }
+    .cm-forum .cm-row-board { align-self: stretch; display: flex; align-items: center; padding-right: 8px; border-right: 1px solid var(--lp-line); }
+    .cm-forum .cm-row-title { align-self: center; }
+    .cm-forum .cm-row:not(:has(.cm-row-excerpt)) .cm-row-title { grid-row: 1 / 3; }
+}
+@media (max-width: 1080px) {
+    .cm-forum .cm-wrap { grid-template-columns: minmax(0, 1fr); }
+    .cm-forum .cm-side { grid-area: 2 / 1; }
+}
+@media (max-width: 720px) {
+    .cm-forum .cm-main { gap: 14px; }
+    .cm-forum .cm-best-list { grid-template-columns: minmax(0, 1fr); }
+    .cm-forum .cm-best-list li:nth-child(even) { border-left: 0; }
+    .cm-forum .cm-best-list li + li { border-top: 1px solid var(--lp-line); }
+    .cm-forum :is(.cm-best-head, .cm-board-head) { padding: 10px 12px; }
+    .cm-forum .cm-sorts { width: 100%; }
+    .cm-forum .cm-sort { flex: 1; justify-content: center; padding: 0 4px; }
+    .cm-forum .cm-refresh { margin-left: auto; }
+    .cm-forum .cm-row { padding-left: 12px; gap: 6px 9px; }
+    .cm-forum .cm-row:not(.has-thumb) { padding-right: 12px; }
+}

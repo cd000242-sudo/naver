@@ -5,6 +5,7 @@ import '../community-detail.css';
 import '../community-speed.css';
 import '../community-forum.css';
 import './reading.css';
+import '../community-lists.css';
 
 type Props = {
     /** The row of boards above a list; a post page has none (its first line is the way back). */

@@ -9,7 +9,7 @@ import { boardPagesDue, keepBoardPages, warmGuestBoards } from './communityBoard
 import { COMMUNITY_ACTIONS, NOTICE_BOARD } from './communityContract.mjs';
 import { normalizePosts, type PostItem } from './communityData';
 import { GUEST_ID, findCachedPost, readFeedCache, writeFeedCache, type CachedFeed } from './communityFeedCache';
-import { FEED_PAGE_SIZE, answerKnowsNotice, countsForOldServer, isInvalidBoardReply, judgeFeedReply, pickConfig, pickCounts } from './communityFeedModel.mjs';
+import { FEED_PAGE_SIZE, answerKnowsNotice, countsForOldServer, feedViewKey, isInvalidBoardReply, judgeFeedReply, pickConfig, pickCounts } from './communityFeedModel.mjs';
 import { loadNewsSplit, markNoticeBoardNew, markNoticeBoardOld, noticeBoardIsOld } from './communityNoticeCompat';
 import { ALL_BOARD, BOARD_ORDER, mergeBoardPages, type SortKey } from './communityModel.mjs';
 import { GREETING_BOARD, LEVELUP_BOARD, SECRET_BOARD } from './communitySecret.mjs';
@@ -122,17 +122,38 @@ function adoptProfile(profile: unknown): void {
 
 /** Whose saved lists this browser uses now: the member's, or the visitor's. */
 const readerId = (): string => loadCommunitySession()?.userId || GUEST_ID;
+const pending = new Map<string, { token?: string; result: Promise<FeedLoad> }>();
+let bulk: { token: string } | undefined;
+const superseded: FeedLoad = { ok: false, code: 'SUPERSEDED', message: '' };
+const arrivals = new Set<() => void>();
+
+/** A request started in the menu can finish after a different board has already mounted. */
+export function onBoardPagesReady(listener: () => void) {
+    arrivals.add(listener);
+    return () => { arrivals.delete(listener); };
+}
 
 /**
  * One screen from the server. Never throws. On success the answer is also saved for the next visit.
  * `wants` only matters for an old server (which needs separate calls for the settings and the weekly top).
  */
-export async function loadCommunityFeed(view: FeedView, wants: LegacyWants = { config: true, weekly: true }): Promise<FeedLoad> {
-    const reader = readerId();
-    const loaded = await loadFresh(view, wants);
-    // Logged in or out while the answer was on its way: it belongs to nobody's saved lists now.
-    if (loaded.ok && reader === readerId()) writeFeedCache(reader, view, loaded.bundle);
-    return loaded;
+export function loadCommunityFeed(view: FeedView, wants: LegacyWants = { config: true, weekly: true }, force = false): Promise<FeedLoad> {
+    const session = loadCommunitySession();
+    const reader = session?.userId || GUEST_ID;
+    const token = session?.communityToken;
+    const key = feedViewKey(view);
+    const previous = pending.get(key);
+    if (!force && previous && previous.token === token) return previous.result;
+    const current = (): boolean => pending.get(key)?.result === result && loadCommunitySession()?.communityToken === token;
+    const result: Promise<FeedLoad> = loadFresh(view, wants, current).then((loaded) => {
+        if (loaded.ok && !current()) return superseded;
+        if (loaded.ok) writeFeedCache(reader, view, loaded.bundle);
+        return loaded;
+    }).finally(() => {
+        if (pending.get(key)?.result === result) pending.delete(key);
+    });
+    pending.set(key, { token, result });
+    return result;
 }
 
 /** After a visitor's list is drawn: the other open boards, so their tabs open at once. Resolves true when something new was saved. */
@@ -142,33 +163,48 @@ export const warmOtherBoards = (view: FeedView): Promise<boolean> => (readerId()
 const isMixedBoard = (view: FeedView): boolean => view.board === NOTICE_BOARD || view.board === 'news';
 
 /** One call of the new action. */
-const askFeed = (view: FeedView) => callReader(COMMUNITY_ACTIONS.feed, {
-    board: view.board, sort: view.sort, page: view.page, pageSize: FEED_PAGE_SIZE, weeklyLimit: WEEKLY_LIMIT,
-    ...(view.board === 'promo' ? { platform: normalizePlatform(view.platform) } : {}),
-    // A member's answer brings the first page of every other board along (see communityBoardPages).
-    ...(readerId() !== GUEST_ID && boardPagesDue(readerId(), view.board) ? { withBoards: true } : {}),
-});
+async function askFeed(view: FeedView) {
+    const session = loadCommunitySession();
+    const batch = session && bulk?.token !== session.communityToken && boardPagesDue(session.userId, view.board)
+        ? { token: session.communityToken } : null;
+    if (batch) bulk = batch;
+    try {
+        return await callReader(COMMUNITY_ACTIONS.feed, {
+            board: view.board, sort: view.sort, page: view.page, pageSize: FEED_PAGE_SIZE, weeklyLimit: WEEKLY_LIMIT,
+            ...(view.board === 'promo' ? { platform: normalizePlatform(view.platform) } : {}),
+            ...(batch ? { withBoards: true } : {}),
+        });
+    } finally {
+        if (batch === bulk) bulk = undefined;
+    }
+}
 
 /** An old server: 공지사항 / 최근 소식 are cut out of the news board here. An empty 공지사항 asks the feed once more, in case the server was updated meanwhile. */
-async function loadOldNotices(view: FeedView, wants: LegacyWants): Promise<FeedLoad> {
+async function loadOldNotices(view: FeedView, wants: LegacyWants, current: () => boolean): Promise<FeedLoad> {
     const split = await loadNewsSplit(view, wants);
+    if (!current()) return superseded;
     if (!split.ok || view.board !== NOTICE_BOARD || split.bundle.posts.length + split.bundle.pinned.length > 0 || serverIsOld()) return split;
     const result = await askFeed(view);
+    if (!current()) return superseded;
     if (judgeFeedReply(result) !== 'use' || !result.ok) return split;
     markNoticeBoardNew();
     adoptProfile((result as { profile?: unknown }).profile);
     return { ok: true, bundle: fromFeedAnswer(result), source: 'feed' };
 }
 
-async function loadFresh(view: FeedView, wants: LegacyWants): Promise<FeedLoad> {
-    if (isMixedBoard(view) && (noticeBoardIsOld() || serverIsOld())) return loadOldNotices(view, wants);
+async function loadFresh(view: FeedView, wants: LegacyWants, current: () => boolean): Promise<FeedLoad> {
+    if (isMixedBoard(view) && (noticeBoardIsOld() || serverIsOld())) return loadOldNotices(view, wants, current);
     if (serverIsOld()) return loadLegacy(view, wants);
+    const startedAt = Date.now();
     const result = await askFeed(view);
+    if (result.ok && !current()) return superseded;
     const verdict = judgeFeedReply(result);
     if (verdict === 'use' && result.ok) {
         adoptProfile((result as { profile?: unknown }).profile);
         noteScreenAnswer(result);
-        if (loadCommunitySession()) keepBoardPages(readerId(), result);
+        if (loadCommunitySession() && keepBoardPages(readerId(), result, startedAt)) {
+            arrivals.forEach((notify) => notify());
+        }
         const bundle = fromFeedAnswer(result);
         if (answerKnowsNotice(result)) {
             markNoticeBoardNew();
@@ -176,7 +212,7 @@ async function loadFresh(view: FeedView, wants: LegacyWants): Promise<FeedLoad> 
         }
         // The server answers, but it predates the notice board: its `news` rows and counts still include the notices.
         markNoticeBoardOld();
-        if (view.board === 'news') return loadOldNotices(view, wants);
+        if (view.board === 'news') return loadOldNotices(view, wants, current);
         return { ok: true, bundle: { ...bundle, counts: countsForOldServer(bundle.counts) }, source: 'feed' };
     }
     if (verdict === 'fatal') {
@@ -185,10 +221,10 @@ async function loadFresh(view: FeedView, wants: LegacyWants): Promise<FeedLoad> 
     }
     if (view.board === NOTICE_BOARD && isInvalidBoardReply(result)) {
         markNoticeBoardOld();
-        return loadOldNotices(view, wants);
+        return loadOldNotices(view, wants, current);
     }
     if (verdict === 'unsupported') markServerOld();
-    return isMixedBoard(view) ? loadOldNotices(view, wants) : loadLegacy(view, wants);
+    return isMixedBoard(view) ? loadOldNotices(view, wants, current) : loadLegacy(view, wants);
 }
 
 /** What the browser saved last time for this screen and this person, to draw before the server answers. */

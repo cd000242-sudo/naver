@@ -33,13 +33,13 @@ const toList = (raw: unknown, counts: Record<string, number>): CachedFeed => {
 };
 
 /** Saves the `boardPages` of a feed answer. An older server sends none: nothing happens. */
-export function keepBoardPages(userId: string, answer: Record<string, unknown>): boolean {
+export function keepBoardPages(userId: string, answer: Record<string, unknown>, startedAt = Date.now()): boolean {
     const pages = answer.boardPages;
     if (!userId || !pages || typeof pages !== 'object') return false;
     const counts = pickCounts(answer.counts);
     for (const board of BOARD_ORDER) {
         const page = (pages as Record<string, unknown>)[board];
-        if (page) writeFeedCache(userId, firstPage(board), toList(page, counts));
+        if (page) writeFeedCache(userId, firstPage(board), toList(page, counts), startedAt);
     }
     broughtFor = userId;
     broughtAt = Date.now();

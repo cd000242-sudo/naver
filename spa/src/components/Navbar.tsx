@@ -31,6 +31,12 @@ function Navbar() {
 
     useEffect(() => { dispatch({ type: 'route-change' }); }, [pathname]);
 
+    // Start the community chunk and the public index while the reader is choosing a board.
+    useEffect(() => {
+        if (state.dropdown !== 'community' || pathname.startsWith('/community')) return;
+        void import('../pages/CommunityEntry').then(({ prepareBoards }) => prepareBoards()).catch(() => undefined);
+    }, [state.dropdown, pathname]);
+
     useEffect(() => {
         const onScroll = () => setScrolled(window.scrollY > 50);
         onScroll();

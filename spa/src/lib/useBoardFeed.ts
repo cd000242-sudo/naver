@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { refreshCommunityProfile } from './communityAuth';
 import type { PostItem } from './communityData';
-import { loadCommunityFeed, peekCommunityFeed, warmOtherBoards, type FeedBundle, type FeedView } from './communityFeed';
+import { loadCommunityFeed, onBoardPagesReady, peekCommunityFeed, warmOtherBoards, type FeedBundle, type FeedView } from './communityFeed';
 import type { FeedConfig } from './communityFeedModel.mjs';
 
 export type Feed = {
@@ -33,34 +33,39 @@ type Fresh = { key: string; bundle: FeedBundle };
  * communityFeed.ts). What the browser saved last time is drawn first, at once, and replaced when the answer
  * arrives. `reloadKey` forces a fresh read (after writing, deleting, reloading).
  */
-export function useBoardFeed(view: FeedView, reloadKey: number): Feed & { reload: () => void } {
+export function useBoardFeed(view: FeedView, reloadKey: number, sessionToken?: string): Feed & { reload: () => void } {
     const key = `${view.board}|${view.sort}|${view.page}|${view.board === 'promo' ? view.platform ?? 'naver' : ''}`;
     // Counts the answers that may have saved other boards too: a tab opened meanwhile looks again and stops waiting.
     const [arrivals, setArrivals] = useState(0);
     const saved = useMemo(() => peekCommunityFeed(view)?.bundle ?? null, [key, arrivals]); // eslint-disable-line react-hooks/exhaustive-deps
     const [fresh, setFresh] = useState<Fresh | null>(null);
     const [extras, setExtras] = useState<Extras>({ config: null, weekly: null, counts: {} });
-    const [read, setRead] = useState({ refreshing: true, error: '', code: '' });
+    const [lastRead, setRead] = useState({ key, refreshing: true, error: '', code: '' });
+    const read = lastRead.key === key ? lastRead : { refreshing: true, error: '', code: '' };
     const [again, setAgain] = useState(0);
     const reload = useCallback(() => setAgain((value) => value + 1), []);
+    const revision = useRef({ reloadKey, again });
     // Only an old server needs the settings and the weekly top as calls of their own.
     const settingsRead = useRef(false);
     const weeklyFor = useRef<number | null>(null);
     const profileFor = useRef<number | null>(null);
     const mounted = useRef(true);
     useEffect(() => { mounted.current = true; return () => { mounted.current = false; }; }, []);
+    useEffect(() => onBoardPagesReady(() => setArrivals((value) => value + 1)), []);
 
     useEffect(() => {
         let alive = true;
-        setRead({ refreshing: true, error: '', code: '' });
+        setRead({ key, refreshing: true, error: '', code: '' });
+        const force = revision.current.reloadKey !== reloadKey || revision.current.again !== again;
+        revision.current = { reloadKey, again };
         const wants = { config: !settingsRead.current, weekly: weeklyFor.current !== reloadKey };
-        void loadCommunityFeed(view, wants).then((result) => {
+        const update = async () => {
+            const result = await loadCommunityFeed(view, wants, force);
             if (mounted.current && result.ok) {
-                setArrivals((value) => value + 1);
                 void warmOtherBoards(view).then((more) => { if (more && mounted.current) setArrivals((value) => value + 1); });
             }
             if (!alive) return;
-            if (!result.ok) { setRead({ refreshing: false, error: result.message, code: result.code }); return; }
+            if (!result.ok) { setRead({ key, refreshing: false, error: result.message, code: result.code }); return; }
             const { bundle } = result;
             if (bundle.config) settingsRead.current = true;
             if (bundle.weekly) weeklyFor.current = reloadKey;
@@ -74,10 +79,14 @@ export function useBoardFeed(view: FeedView, reloadKey: number): Feed & { reload
                 weekly: bundle.weekly ?? previous.weekly,
                 counts: { ...previous.counts, ...bundle.counts },
             }));
-            setRead({ refreshing: false, error: '', code: '' });
-        });
-        return () => { alive = false; };
-    }, [view.board, view.sort, view.page, view.platform, reloadKey, again]); // eslint-disable-line react-hooks/exhaustive-deps
+            setRead({ key, refreshing: false, error: '', code: '' });
+        };
+        // Cached rows already painted. Avoid a request for each tab the reader only passes through.
+        let timer: number | undefined;
+        if (saved && !force) timer = window.setTimeout(update, 240);
+        else void update();
+        return () => { alive = false; window.clearTimeout(timer); };
+    }, [view.board, view.sort, view.page, view.platform, reloadKey, again, sessionToken]); // eslint-disable-line react-hooks/exhaustive-deps
 
     const shown = fresh && fresh.key === key ? fresh.bundle : saved;
     const status = read.error ? 'error' : shown ? 'ready' : 'loading';

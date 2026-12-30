@@ -25,7 +25,7 @@ function toResult<T>(answer: Answer, body: Record<string, unknown>): ApiResult<T
     // The old promo actions (post-visit) answer { success: true } instead of { ok: true }.
     if (payload.ok === true || payload.success === true) return { ...payload, ok: true } as ApiResult<T>;
     const code = String(payload.code || payload.error || 'UNKNOWN');
-    if (body.communityToken && isSessionFailure(code)) clearCommunitySession();
+    if (body.communityToken && isSessionFailure(code) && body.communityToken === loadCommunitySession()?.communityToken) clearCommunitySession();
     return { ...payload, ok: false, code, message: String(payload.message || payload.error || '처리하지 못했어요.') };
 }
 

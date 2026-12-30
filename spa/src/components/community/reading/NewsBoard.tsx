@@ -28,7 +28,7 @@ function NewsBoard({ rows, shown, onMore, hrefOf, moderator, now }: Props) {
     return (
         <>
             <RowLink post={lead} className="rd-lead" hrefOf={hrefOf}>
-                <PostPicture post={lead} sizes="(max-width: 720px) 100vw, 620px" eager />
+                <PostPicture post={lead} sizes="(max-width: 720px) 100vw, 460px" eager />
                 <span className="rd-lead-text">
                     <When post={lead} now={now} fresh={isRecent(lead.createdAt, now)} />
                     <h2>{lead.title}</h2>
@@ -38,10 +38,10 @@ function NewsBoard({ rows, shown, onMore, hrefOf, moderator, now }: Props) {
             </RowLink>
             {cards.length ? (
                 <ul className="rd-grid">
-                    {cards.map((post, at) => (
+                    {cards.map((post) => (
                         <li key={post.id}>
                             <RowLink post={post} className="rd-card" hrefOf={hrefOf}>
-                                <PostPicture post={post} sizes="(max-width: 720px) 116px, 360px" eager={at < 3} />
+                                <PostPicture post={post} sizes="(max-width: 720px) 100px, 360px" />
                                 <h3>{post.title}</h3>
                                 <When post={post} now={now} />
                                 <OwnerMarks post={post} moderator={moderator} />

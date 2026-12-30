@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 import { isReadingBoard } from '../../lib/boardArchive.mjs';
 import { Link, useNavigate } from 'react-router-dom';
 import LoginRequired from '../auth/LoginRequired';
+import BoardHeading from './BoardHeading';
 import { gradeGuide, scoreRulesText } from '../../lib/communityGrades.mjs';
 import type { PostItem } from '../../lib/communityData';
 import { guestBoardHref, guestScreen, isLoginReply } from '../../lib/communityGuest.mjs';
@@ -82,32 +83,26 @@ function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false,
     const title = view.board === ALL_BOARD ? '전체글' : boardLabel(view.board, boards);
     const note = view.board === ALL_BOARD ? ALL_NOTE : boards.find((board) => board.id === view.board)?.note;
     return (
-        <div className="lp cm">
-            <header className="cm-head">
-                <div className="lp-wrap cm-head-in">
-                    <div>
-                        <h1>커뮤니티</h1>
-                        <p>모르는 건 묻고, 잘된 건 나누는 곳</p>
-                    </div>
-                    <div className="cm-head-actions">
-                        {locked || !showWriteButton(view.board, boards) ? null : (
-                            <Link className="lp-btn lp-btn-dark" to={loginPath(communityPath({ board: view.board, write: true }))}>글쓰기</Link>
-                        )}
-                    </div>
-                </div>
-            </header>
-            <div className="lp-wrap cm-wrap">
+        <div className="lp cm cm-read cm-forum">
+            <div className="rd-wide rd-list" data-board={view.board}>
+                <BoardTabs boards={boards} boardId={view.board} hrefOf={guestBoardHref} newBoards={newBoards} />
+                <BoardHeading board={view.board} title={title} note={locked ? undefined : note}>
+                    {locked || !showWriteButton(view.board, boards) ? null : (
+                        <Link className="lp-btn lp-btn-dark" to={loginPath(communityPath({ board: view.board, write: true }))}>글쓰기</Link>
+                    )}
+                </BoardHeading>
+            </div>
+            <div className="rd-wide cm-wrap">
                 <CommunitySidebar profile={null} guestCard={<GuestSideCard next={next} />} hrefOf={guestBoardHref}
                     boards={boards} boardId={view.board} counts={feed.counts} newBoards={newBoards} grades={grades} scoreRules={scoreRules} />
                 <div className="cm-main">
-                    <BoardTabs boards={boards} boardId={view.board} hrefOf={guestBoardHref} newBoards={newBoards} />
                     {locked ? <SecretLockCard /> : (
                         <>
                             {/* An empty ranking at the top only says "nobody is here"; it comes back with the first liked post. */}
                             {view.page === 1 && feed.status !== 'loading' && feed.weekly.length > 0
                                 ? <TopGrid posts={feed.weekly} boardId={view.board} boards={boards} />
                                 : null}
-                            <PostList title={title} note={note} boardId={view.board} boards={boards} pinned={feed.pinned} posts={feed.posts}
+                            <PostList title="게시글" boardId={view.board} boards={boards} pinned={feed.pinned} posts={feed.posts}
                                 total={feed.total} page={view.page} totalPages={feed.totalPages} sort={view.sort}
                                 loading={feed.status === 'loading'} refreshing={feed.refreshing} error={feed.status === 'error' ? feed.message : ''}
                                 onVisit={nothing} onRetry={feed.reload} onReport={toLogin} reportMode={(post) => reportAction(post, null)} />

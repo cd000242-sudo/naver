@@ -8,7 +8,7 @@ import { warmPost } from '../../../lib/publishedPost';
 import { useBoardArchive } from '../../../lib/useBoardArchive';
 import type { Feed } from '../../../lib/useBoardFeed';
 import { LocalState, Skeleton } from '../PostList';
-import { ShellIcon } from '../../ShellIcons';
+import BoardHeading from '../BoardHeading';
 import NewsBoard from './NewsBoard';
 import NoticeBoard from './NoticeBoard';
 
@@ -60,13 +60,7 @@ function ReadingList({ board, page, feed, hrefOf, actions = null, moderator = fa
     const waiting = rows.length === 0 && !failed && (feed.status === 'loading' || archive.state === 'loading');
     return (
         <div className="rd-list" data-board={board} onClickCapture={keepPlace}>
-            <header className="rd-head">
-                <div>
-                    <h1>{board === 'notice' && <span className="rd-speaker"><ShellIcon name="megaphone" size={29} /></span>}{head.title}</h1>
-                    {head.note && <p>{head.note}</p>}
-                </div>
-                <div className="cm-head-actions">{actions}</div>
-            </header>
+            <BoardHeading board={board} {...head}>{actions}</BoardHeading>
             {failed ? (
                 <p className="rd-error" role="alert">
                     <span>{rows.length ? '새 글이 있는지 확인하지 못했어요. 아래는 저장된 목록이에요.' : feed.message}</span>
