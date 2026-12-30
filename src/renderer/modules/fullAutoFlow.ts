@@ -32,6 +32,7 @@ import { gsPrefetchBatchProvider, gsPrefetchLabel, gsPrefetchMatchImages } from 
 import { collectJobApplies, collectJobSlots } from '../../image/fullAuto/collectPhotosJob.js';
 import { mergeCustomPrompt } from '../../contentRequestSections.js';
 import { gstopFillShoppingSlots } from '../../generationStop/shoppingSlots.js';
+import { isShopArticle } from './photoKindPicker.js';
 import { generationStopIsEngineLevelError } from './generationStopImages.js';
 import { generationStopEndRun, generationStopResolveFailure, generationStopRunStage } from './generationStopGate.js';
 import { fullAutoStopResumeBeginRun, fullAutoStopResumeContext, fullAutoStopResumeFinishRun, fullAutoStopResumeMarkPublished } from './fullAutoStopResume.js';
@@ -3923,7 +3924,7 @@ async function executeBlogPublishing(structuredContent, generatedImages, formDat
     const isAffiliateModeFtc = formData.contentMode === 'affiliate';
     // [2026-11-05] 대행 블로그의 업체 글은 광고이므로 공정위 문구를 기본으로 켠다(체크박스 · 명시 설정이 있으면 그쪽이 우선).
     // [2026-12-30] A shop's photo post (work or flyer photos) is the same advertisement.
-    const isBusinessPost = formData.contentMode === 'business' || ['work', 'promo'].includes(structuredContent.photoKind);
+    const isBusinessPost = isShopArticle(structuredContent.photoKind, formData.contentMode);
     const isAgencyBusinessFtc = isBusinessPost && window._businessInfo?.blogOwner === 'agency';
     const ftcDefaultOn = isAffiliateModeFtc || isAgencyBusinessFtc;
     const disclosureCfg = pipelineCfg.disclosure;
@@ -3961,7 +3962,7 @@ async function executeBlogPublishing(structuredContent, generatedImages, formDat
         content: finalContent,
         keywords: formData.keywords || structuredContent.keywords || [],
         structuredContent,
-        businessInfo: formData.contentMode === 'business' ? (window._businessInfo || undefined) : undefined,
+        businessInfo: formData.contentMode === 'business' && isBusinessPost ? (window._businessInfo || undefined) : undefined,
         contentMode: formData.contentMode || 'seo',
         accountId: naverId,
         blogId: naverId,

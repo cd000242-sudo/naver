@@ -5,7 +5,7 @@
 // letter is drawn at twice the size it should have on a phone.
 
 export interface BusinessCardRow { readonly label: string; readonly value: string; readonly main?: boolean }
-export interface BusinessCard { readonly name: string; readonly line: string; readonly rows: readonly BusinessCardRow[]; readonly color: string }
+export interface BusinessCard { readonly name: string; readonly line: string; readonly rows: readonly BusinessCardRow[]; readonly ask: string; readonly color: string }
 
 const COLORS = ['#1f3a5f', '#1e5245', '#6b2737', '#2f3542', '#7a4a1e', '#3d3a6b'] as const;
 const LONG_ADDRESS = 34;
@@ -54,8 +54,9 @@ export function businessCardOf(info: unknown): BusinessCard | null {
     { label: '주소', value: textOf(own.address) },
     { label: '홈페이지', value: shortUrl(textOf(own.researchUrl)) },
   ].filter((row) => row.value);
+  const ways = [phone && '전화', kakao && '카카오톡'].filter(Boolean).join('나 ');
   const region = own.serviceArea === 'nationwide' ? '' : textOf(own.region);
-  return { name: name || '문의 안내', line: [textOf(own.industry), region].filter(Boolean).join(' · '), rows, color: colorOf(name) };
+  return { name: name || '문의 안내', line: [textOf(own.industry), region].filter(Boolean).join(' · '), rows, ask: `궁금한 점은 ${ways}${phone && !kakao ? '' : '으'}로 편하게 연락 주세요`, color: colorOf(name) };
 }
 
 const escapeHtml = (text: string): string => text
@@ -80,6 +81,7 @@ export function businessCardHtml(card: BusinessCard): string {
     tr + tr { border-top: 1px solid #e3e7eb; }
     th { width: 150px; padding: 20px 0; text-align: left; vertical-align: middle; font-size: 24px; font-weight: 500; color: #5c6670; white-space: nowrap; }
     td { padding: 20px 0; vertical-align: middle; font-size: 28px; font-weight: 500; line-height: 1.45; }
+    .ask { padding: 22px 44px 24px; background: ${card.color}; color: #fff; font-size: 28px; font-weight: 700; line-height: 1.4; }
     .main td { font-size: 40px; font-weight: 900; line-height: 1.3; letter-spacing: -0.5px; }
   </style>
 </head>
@@ -93,6 +95,7 @@ export function businessCardHtml(card: BusinessCard): string {
       <tbody>${rows}
       </tbody>
     </table>
+    <div class="ask">${escapeHtml(card.ask)}</div>
   </div>
 </body>
 </html>`;

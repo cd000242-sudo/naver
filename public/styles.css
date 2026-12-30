@@ -3919,6 +3919,7 @@ select option {
 }
 /* [2026-12-30] What the photos are for. The shop form button shows up for a shop's photos only. */
 .image-narrative-kind-row {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -3928,26 +3929,42 @@ select option {
 .image-narrative-kind-row .image-narrative-context-title {
   margin: 0;
 }
-.image-narrative-kind-row select,
 .image-narrative-kind-row button {
-  padding: 0.6rem 0.8rem;
+  padding: 0.6rem 0.9rem;
   border-radius: 8px;
   border: 1px solid var(--border-medium);
   background: var(--bg-primary);
   color: var(--text-strong);
   font-size: 0.92rem;
-}
-.image-narrative-kind-row select {
-  flex: 1 1 180px;
-  max-width: 320px;
-}
-.image-narrative-kind-row button {
-  display: none;
   font-weight: 700;
   cursor: pointer;
 }
-.image-narrative-kind-row:has(option[value="work"]:checked, option[value="promo"]:checked) button,
-.image-narrative-kind-row:is([data-read-kind="work"], [data-read-kind="promo"]):has(option[value=""]:checked) button {
+.image-narrative-kind-buttons {
+  display: flex;
+  flex: 1 1 100%;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.image-narrative-kind-buttons button[aria-pressed="true"] {
+  border-color: var(--nv-fill, #00873C);
+  background: var(--nv-fill, #00873C);
+  color: #fff;
+}
+/* The buttons above stand in for the list; it only keeps the value. */
+#image-narrative-kind {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+#image-narrative-business-info-btn {
+  display: none;
+}
+.image-narrative-kind-row:has(option[value="work"]:checked, option[value="promo"]:checked) #image-narrative-business-info-btn,
+.image-narrative-kind-row:is([data-read-kind="work"], [data-read-kind="promo"]):has(option[value=""]:checked) #image-narrative-business-info-btn {
   display: inline-block;
 }
 /* [2026-12-30] What customers type: a shop's photos only. */
@@ -3955,8 +3972,8 @@ select option {
   display: none;
   margin-bottom: 1rem;
 }
-.image-narrative-kind-row:has(option[value="work"]:checked, option[value="promo"]:checked) + .image-narrative-search-row,
-.image-narrative-kind-row:is([data-read-kind="work"], [data-read-kind="promo"]):has(option[value=""]:checked) + .image-narrative-search-row {
+.image-narrative-area:has(.image-narrative-kind-row option[value="work"]:checked, .image-narrative-kind-row option[value="promo"]:checked) .image-narrative-search-row,
+.image-narrative-area:has(.image-narrative-kind-row:is([data-read-kind="work"], [data-read-kind="promo"]) option[value=""]:checked) .image-narrative-search-row {
   display: block;
 }
 .image-narrative-search-row input {

@@ -50,6 +50,14 @@ describe('the card', () => {
     ['15881234', '1588-1234'], ['050712345678', '0507-1234-5678'], ['010 1234 5678', '010 1234 5678'], ['12345', '12345'],
   ])('writes the phone number %s as %s', (typed, shown) => expect(phoneWithDashes(typed)).toBe(shown));
 
+  it('asks the reader to get in touch, only by the ways the shop gave', () => {
+    const askOf = (info: object): string => businessCardOf(info)!.ask;
+    expect(askOf(SHOP)).toBe('궁금한 점은 전화나 카카오톡으로 편하게 연락 주세요');
+    expect(askOf({ name: 'A', phone: '051-000-1234' })).toBe('궁금한 점은 전화로 편하게 연락 주세요');
+    expect(askOf({ name: 'A', kakao: 'shop_id' })).toBe('궁금한 점은 카카오톡으로 편하게 연락 주세요');
+    expect(businessCardHtml(businessCardOf(SHOP)!)).toContain('전화나 카카오톡으로 편하게 연락 주세요');
+  });
+
   it('keeps the colour of a shop from article to article', () => {
     expect(businessCardOf(SHOP)!.color).toBe(businessCardOf({ ...SHOP, phone: '0510001234' })!.color);
   });

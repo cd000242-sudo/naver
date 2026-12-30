@@ -1544,6 +1544,23 @@
                     <!-- ✅ [SPEC-IMAGE-NARRATIVE-2026 Phase 3] 사진 시작 업로드 영역 (슬라이드 다운) -->
                     <div id="image-narrative-area" class="image-narrative-area image-narrative-area--visible" style="display:block;">
                         <div class="image-narrative-area__inner">
+                            <!-- [2026-12-30] What the photos are for, always in sight (photoKindPicker.ts) -->
+                            <div id="image-narrative-kind-row" class="image-narrative-kind-row">
+                                <span class="image-narrative-context-title">🗂️ 글 종류</span>
+                                <div id="image-narrative-kind-buttons" class="image-narrative-kind-buttons" role="group" aria-label="글 종류"></div>
+                                <select id="image-narrative-kind" tabindex="-1" aria-hidden="true">
+                                    <option value="">알아서</option>
+                                    <option value="travel">여행</option>
+                                    <option value="food">맛집</option>
+                                    <option value="cafe">카페</option>
+                                    <option value="lodging">숙소</option>
+                                    <option value="daily">일상</option>
+                                    <option value="review">제품 후기</option>
+                                    <option value="work">우리 시공·작업</option>
+                                    <option value="promo">우리 업체 홍보</option>
+                                </select>
+                                <button type="button" id="image-narrative-business-info-btn">🏢 업체 정보 적기</button>
+                            </div>
                             <!-- Upload zone -->
                             <div id="image-narrative-drop-zone" class="image-narrative-upload-zone">
                                 <div class="image-narrative-upload-zone__icon">🖼️</div>
@@ -1574,21 +1591,6 @@
 
                             <!-- User-provided photo context -->
                             <div class="image-narrative-context-section">
-                                <div id="image-narrative-kind-row" class="image-narrative-kind-row">
-                                    <label class="image-narrative-context-title" for="image-narrative-kind">🗂️ 글 종류</label>
-                                    <select id="image-narrative-kind">
-                                        <option value="">알아서</option>
-                                        <option value="travel">여행</option>
-                                        <option value="food">맛집</option>
-                                        <option value="cafe">카페</option>
-                                        <option value="lodging">숙소</option>
-                                        <option value="daily">일상</option>
-                                        <option value="review">제품 후기</option>
-                                        <option value="work">우리 시공·작업</option>
-                                        <option value="promo">우리 업체 홍보</option>
-                                    </select>
-                                    <button type="button" id="image-narrative-business-info-btn">🏢 업체 정보 적기</button>
-                                </div>
                                 <div class="image-narrative-search-row">
                                     <label class="image-narrative-context-title" for="image-narrative-search-word">🔎 손님이 검색할 말</label>
                                     <input type="text" id="image-narrative-search-word" maxlength="40" placeholder="예: 욕실 줄눈 곰팡이 (비우면 사진을 보고 정합니다)" />

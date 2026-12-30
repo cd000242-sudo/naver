@@ -728,6 +728,8 @@ try {
     'imageNarrativeReview.js',
     // [2026-09-10] 사진 추론 중지(requestId 슬롯) — imageNarrativeMode/QuickMode/formAndAutomation 이 import
     'visionInferCancel.js',
+    // [2026-12-30] 사진 글의 종류 단추. 식별자 photoKind / PHOTO_KIND_ 접두사 (imageNarrativeMode 보다 먼저)
+    'photoKindPicker.js',
     'imageNarrativeMode.js',
     'imageNarrativeQuickMode.js',
     // [2026-11-03] 기동 게이트의 화면 마크업 + 이미지 엔진 칸 — startupEngineGate 가 쓰므로 먼저 로드
