@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T00:49:24.099Z",
+ "builtAt": "2026-12-30T00:59:27.480Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,61 +16,62 @@
     "google"
    ],
    "articles90": 42,
-   "recent20": 15,
-   "press": 35,
-   "firstArticleAt": "2026-12-29T23:20:00.000Z",
+   "recent20": 11,
+   "press": 32,
+   "firstArticleAt": "2026-12-29T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 시정연설 경청하는 北 최고인민회의 대의원들",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009371914?sid=100"
+     "title": "김정은, 북미 관계 개선 여지 남겨…대남 강경 기조 유지",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-30T00:52:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127823"
     },
     {
-     "title": "김정은 \"트럼프엔 좋은 감정…한국은 무조건 배척\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-30T00:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941091?sid=100"
+     "title": "김정은 \"트럼프에 아직도 좋은 감정\" 한국엔 \"추악한 실체, 철저히 무시...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-30T00:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000064254?sid=104"
     },
     {
-     "title": "북한, 주창일 국무위 부위원장 선출… 김정은 최측근 조용원은 직책 하...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-30T00:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214803?sid=100"
+     "title": "김정은, 한국을 '무조건 배척'…미국엔 적대정책 철회 조건 제시",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-30T00:50:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796272"
     }
    ]
   },
   {
    "keyword": "현대차 기아 엔진결함 합의",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 28,
-   "recent20": 6,
-   "press": 28,
-   "firstArticleAt": "2026-12-29T23:22:00.000Z",
+   "articles90": 29,
+   "recent20": 5,
+   "press": 29,
+   "firstArticleAt": "2026-12-29T23:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대차·기아, 美 50개 주와 엔진 결함 분쟁 1065억원에 매듭",
+     "press": "pointe.co.kr",
+     "publishedAt": "2026-12-30T00:52:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89940"
+    },
+    {
+     "title": "현대차·기아, 美 주정부와 8000만달러 지불 합의",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-30T00:52:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1440067"
+    },
     {
      "title": "현대차·기아, 美서 엔진 화재 리콜 지연 논란…1065억원에 합의",
      "press": "4th.kr",
      "publishedAt": "2026-12-30T00:48:00.000Z",
      "link": "http://www.4th.kr/news/articleView.html?idxno=2125185"
-    },
-    {
-     "title": "현대차·기아, 美 엔진 결함 조사 1065억 원에 종결… 보증·수리 지원 ...",
-     "press": "mediawatch.kr",
-     "publishedAt": "2026-12-30T00:48:00.000Z",
-     "link": "https://www.mediawatch.kr/news/article.html?no=262280"
-    },
-    {
-     "title": "현대차·기아, '엔진 결함' 주장 美 주정부 등과 8000만달러 지급 합의",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-30T00:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005461785?sid=101"
     }
    ]
   },
@@ -79,94 +80,94 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 24,
-   "firstArticleAt": "2026-12-29T23:23:00.000Z",
+   "articles90": 23,
+   "recent20": 3,
+   "press": 23,
+   "firstArticleAt": "2026-12-29T23:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "연세대 편입시험서 AI로 답안 쓴 20대 남성…경찰, 구속영장 신청",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-30T00:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172117?sid=102"
+    },
+    {
+     "title": "AI에 편입시험 문제 풀게 한 20대… 경찰 “입시 공정성 훼손” 구속영...",
+     "press": "edu.chosun.com",
+     "publishedAt": "2026-12-30T00:50:00.000Z",
+     "link": "https://edu.chosun.com/site/data/html_dir/2026/12/30/2026123080035.html"
+    },
     {
      "title": "다리 사이 폰으로 'AI 커닝'…연세대 편입 수험생 구속기로",
      "press": "sidae.com",
      "publishedAt": "2026-12-30T00:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001169646?sid=102"
-    },
-    {
-     "title": "경찰, 연세대 편입시험서 AI 커닝한 20대 男 구속영장",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-30T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004697866?sid=102"
-    },
-    {
-     "title": "연세대 편입시험서 AI로 답안 작성…20대 남성 구속영장 신청",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-30T00:34:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261230504196?OutUrl=naver"
     }
    ]
   },
   {
-   "keyword": "20대 남성 구속영장",
+   "keyword": "20대 남성 구속영장 신청",
    "sources": [
     "daum"
    ],
-   "articles90": 23,
-   "recent20": 3,
-   "press": 23,
-   "firstArticleAt": "2026-12-29T23:23:00.000Z",
+   "articles90": 22,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-29T23:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "연세대 편입시험서 AI로 답안 쓴 20대 남성…경찰, 구속영장 신청",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-30T00:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172117?sid=102"
+    },
+    {
+     "title": "AI에 편입시험 문제 풀게 한 20대… 경찰 “입시 공정성 훼손” 구속영...",
+     "press": "edu.chosun.com",
+     "publishedAt": "2026-12-30T00:50:00.000Z",
+     "link": "https://edu.chosun.com/site/data/html_dir/2026/12/30/2026123080035.html"
+    },
+    {
      "title": "경찰, 연세대 편입시험서 AI 커닝한 20대 男 구속영장",
      "press": "sedaily.com",
      "publishedAt": "2026-12-30T00:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004697866?sid=102"
-    },
-    {
-     "title": "연세대 편입시험서 AI로 답안 작성…20대 남성 구속영장 신청",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-30T00:34:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261230504196?OutUrl=naver"
-    },
-    {
-     "title": "경찰, 연세대 편입시험서 AI로 답안 쓴 20대 남성 구속영장",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-30T00:32:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548752"
     }
    ]
   },
   {
-   "keyword": "화재",
+   "keyword": "앤서니 데이비스",
    "sources": [
     "google"
    ],
-   "articles90": 20,
-   "recent20": 10,
-   "press": 19,
-   "firstArticleAt": "2026-12-30T00:00:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-29T23:33:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "상주소방서, ‘과학기반 화재대응·현장지휘’ 출판기념회 개최",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-30T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843468?sid=102"
+     "title": "골든스테이트, 그린 내주고 데이비스 영입…왕조의 한 시대 저문다",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-30T00:52:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100811"
     },
     {
-     "title": "현대차·기아, 美서 엔진 화재 리콜 지연 논란…1065억원에 합의",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-30T00:48:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125185"
+     "title": "앤서니 데이비스, 골든스테이트행 임박…그린 포함 대형 트레이드",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-30T00:40:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2666754"
     },
     {
-     "title": "겨울철 화재 줄었는데… 공동주택은 4년 연속 증가",
-     "press": "safetynews.co.kr",
-     "publishedAt": "2026-12-30T00:46:00.000Z",
-     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252360"
+     "title": "NBA 골든스테이트, '왕조 주역' 그린 내보내고 데이비스 영입",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-30T00:19:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/055/0001414115"
     }
    ]
   },
@@ -175,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 4,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T23:25:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-29T23:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -199,38 +200,6 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-29T23:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003492096?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "앤서니 데이비스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T23:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "앤서니 데이비스, 골든스테이트행 임박…그린 포함 대형 트레이드",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-30T00:40:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666754"
-    },
-    {
-     "title": "NBA 골든스테이트, '왕조 주역' 그린 내보내고 데이비스 영입",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-30T00:19:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001414115"
-    },
-    {
-     "title": "커리 곁에 그린 대신 데이비스… 골든스테이트의 승부수",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-30T00:13:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/396/0000765114"
     }
    ]
   },
@@ -271,39 +240,71 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 2,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 3,
    "firstArticleAt": "2026-12-29T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한병도 원내대표, 민생·일몰법안 연내 처리 밤샘 농성",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-30T00:30:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796245"
+     "title": "민생법안 처리 촉구 농성하는 한병도 원내대표",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-30T00:54:00.000Z",
+     "link": "https://vop.co.kr/A00001698392.html"
     },
     {
-     "title": "민주당, 민생·일몰법안 연내 처리 밤샘 농성",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-30T00:30:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796250"
+     "title": "국민의힘 필리버스터 중단 촉구 농성하는 한병도 원내대표",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-30T00:54:00.000Z",
+     "link": "https://vop.co.kr/A00001698394.html"
     },
     {
-     "title": "밤샘 농성 이어가는 한병도",
-     "press": "gukjenews.com",
+     "title": "민생·일몰법 연내 처리 로텐더홀 농성하는 한병도",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-30T00:54:00.000Z",
+     "link": "https://vop.co.kr/A00001698393.html"
+    }
+   ]
+  },
+  {
+   "keyword": "동구",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-30T00:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대구 동구, 2027 정미년 새해맞이 '동구 해맞이 행사' 개최",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-30T00:44:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127833"
+    },
+    {
+     "title": "주민 손으로 밝힌 골목길…부산 동구 범일동 '빛의 골목' 조성",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-30T00:26:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158915"
+    },
+    {
+     "title": "[송·신년사] 임택 동구청장, AI·바이오·문화 융합... 자치권 확보 나...",
+     "press": "newsworker.co.kr",
      "publishedAt": "2026-12-30T00:24:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796236"
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522402"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 569,
-  "matched": 241,
-  "avgLeadMin": 364,
+  "flagged": 570,
+  "matched": 240,
+  "avgLeadMin": 330,
   "recent": [
    {
     "keyword": "빡빡이 최시훈 이혼 후 근황",
