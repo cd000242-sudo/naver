@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T04:41:06.671Z",
+ "builtAt": "2026-12-30T04:51:11.269Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "NC 박건우 비FA 다년계약",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 24,
+   "recent20": 8,
+   "press": 24,
+   "firstArticleAt": "2026-12-30T04:13:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "프로야구 NC, 박건우와 4년 60억원 비FA 다년계약",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-30T04:50:00.000Z",
+     "link": "https://www.ajunews.com/view/20261230134750031"
+    },
+    {
+     "title": "NC, 박건우와 4년 총액 60억원에 비FA 다년계약",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-30T04:41:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/396/0000765131"
+    },
+    {
+     "title": "원태인·페디 영입 불발, NC는 집토끼를 잡는 선택을 해버려…박건우 4...",
+     "press": "spochoo.com",
+     "publishedAt": "2026-12-30T04:40:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/529/0000079659"
+    }
+   ]
+  },
   {
    "keyword": "공소청 군무이탈 추미애",
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 7,
-   "press": 18,
-   "firstArticleAt": "2026-12-30T03:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "추미애 경기도지사 아들 군무이탈·추미애 지사 군무이탈방조 '무혐의'...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-30T04:32:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247518"
-    },
-    {
-     "title": "‘군 휴가 특혜 의혹’ 추미애·아들, 재수사 끝에 또 무혐의",
-     "press": "segye.com",
-     "publishedAt": "2026-12-30T04:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186900?sid=102"
-    },
-    {
-     "title": "공소청, '군 복무 특혜' 의혹 추미애·아들 무혐의 처분",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-30T04:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261230132016966"
-    }
-   ]
-  },
-  {
-   "keyword": "MBC 연예대상",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 9,
+   "articles90": 16,
+   "recent20": 3,
+   "press": 16,
    "firstArticleAt": "2026-12-30T03:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[센터엔터] 김연경, 여성 운동선수 최초 MBC 연예대상 外",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-30T04:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/422/0000941159"
+     "title": "공소청, ‘군무이탈·방조 혐의’ 추미애·아들 모두 무혐의[세상&]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-30T04:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002743444?sid=102"
     },
     {
-     "title": "김원훈·곽범·이선민, MBC 연예대상 인기상…이선민은 2관왕",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-30T04:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058308"
+     "title": "'軍휴가 미복귀 의혹' 추미애·아들 재수사 했는데…또 무혐의",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-30T04:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000660581?sid=102"
     },
     {
-     "title": "전현무, 올해도 마냥 웃지 못했다…2년 연속 고개 숙인 'MBC 연예대상' [...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-30T04:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094466"
+     "title": "추미애 경기도지사 아들 군무이탈·추미애 지사 군무이탈방조 '무혐의'...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-30T04:32:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247518"
+    }
+   ]
+  },
+  {
+   "keyword": "이수정",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-30T03:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘이재명 아들 군면제’ 허위글 올린 이수정, 하루아침에 ‘이렇게’ 됐...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-30T04:46:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1187661"
+    },
+    {
+     "title": "'상반신 여신' 이수정, '이재명 아들 군면제' 허위글 파장에 결국 해임...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-30T04:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004137115"
+    },
+    {
+     "title": "'이재명 아들 군 면제' 거짓글 이수정 교수직 해임.. 이 \"불복, 법적 대...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-30T04:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000088863?sid=102"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 5,
-   "press": 8,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
    "firstArticleAt": "2026-12-30T03:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국회 소추단 \"감사원 문건에 대법원장 나와\"‥문건 공개도 예고",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-30T04:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545337?sid=100"
+    },
     {
      "title": "조희대 탄핵소추단 \"曺 측 답변, 묵비권 수준…격려금 추가 문건 공개할...",
      "press": "hidomin.com",
@@ -93,16 +131,10 @@
      "link": "https://www.hidomin.com/news/articleView.html?idxno=736021"
     },
     {
-     "title": "김의겸, 曺탄핵 인용 \"그렇게까지는 자신 없다\" 발언 사과…\"웃음으로 ...",
+     "title": "결국 사과한 김의겸, 曺탄핵 인용 \"그렇게까지는 자신 없다\" 발언 두고...",
      "press": "imaeil.com",
      "publishedAt": "2026-12-30T04:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001048608?sid=100"
-    },
-    {
-     "title": "국회 탄핵소추단 \"감사원 문건에 대법원장 명시…曺측, 묵비권 수준\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-30T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145348?sid=100"
     }
    ]
   },
@@ -111,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 3,
    "press": 8,
    "firstArticleAt": "2026-12-30T03:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "‘KBS 부적격’ 아이유 신곡, MV 티저엔 ‘자아 상실’ 섬뜩한 경고[SC이...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-30T04:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004479563"
+    },
     {
      "title": "아이유, 타이틀곡 KBS 방송 부적격 판정…타격감은 제로[종합]",
      "press": "sportschosun.com",
@@ -129,44 +167,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-30T04:36:00.000Z",
      "link": "https://m.entertain.naver.com/article/629/0000566569"
-    },
-    {
-     "title": "아이유 신곡 ‘굿 걸 레시피’, KBS 방송 부적격…욕설·비속어 사용",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-30T04:22:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666895"
-    }
-   ]
-  },
-  {
-   "keyword": "이수정",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-30T03:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'이재명 아들 군 면제' 거짓글 이수정 교수직 해임.. 이 \"불복, 법적 대...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-30T04:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000088863?sid=102"
-    },
-    {
-     "title": "'이재명 아들 군 면제' 허위 글 올린 野 이수정, 경기대 교수직도 해임",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-30T04:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003502281?sid=100"
-    },
-    {
-     "title": "''李대통령 아들 병역 면제' 이수정 교수 해임…대법원 판단 앞두고 중...",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-30T04:18:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318920"
     }
    ]
   },
@@ -183,6 +183,12 @@
    "capped": false,
    "samples": [
     {
+     "title": "정점식 \"정부여당, 지지율 회복 위해 일몰법 제물로 바쳐\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-30T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414180?sid=100"
+    },
+    {
      "title": "정점식 \"한준호가 가짜뉴스 단속? 안희정에 성폭력 예방, 김경수에 댓글...",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-30T04:35:00.000Z",
@@ -193,12 +199,71 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-30T04:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002453978?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "퇴직",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-30T03:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "퇴직연금 평가, 수익률·유지율 중심으로…2028년 전체 순위 공개",
+     "press": "globalepic.co.kr",
+     "publishedAt": "2026-12-30T04:46:00.000Z",
+     "link": "https://www.globalepic.co.kr/view.php?ud=202612301341312717cc35ccc5c_29"
     },
     {
-     "title": "정점식 \"李정부·여당, 지지율 회복에 일몰법 제물로 바쳐\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-30T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000660575?sid=100"
+     "title": "퇴직연금사업단·신한Premier추진단 신설…신한은행, 핵심 성장사업 추...",
+     "press": "newstnt.com",
+     "publishedAt": "2026-12-30T04:46:00.000Z",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=736440"
+    },
+    {
+     "title": "내 퇴직연금 맡긴 은행, 몇 등일까…2028년부터 전체 순위 공개",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-30T04:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002743414?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "대학생들과 장동혁 대표",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-30T03:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "시국선언 대학생 만난 국민의힘…장동혁 “거대한 세대교체 물결”",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-30T04:46:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261230500382"
+    },
+    {
+     "title": "대학생들과 기념촬영하는 장동혁 대표",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-30T04:16:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796606"
+    },
+    {
+     "title": "장동혁, 시국선언 대학생들과 좌담회…사법독립·청년 목소리 청취",
+     "press": "newswhoplus.com",
+     "publishedAt": "2026-12-30T04:10:00.000Z",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=78442"
     }
    ]
   },
@@ -208,7 +273,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-30T03:46:00.000Z",
    "exclusive": false,
@@ -231,39 +296,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-30T04:00:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/119/0003172300"
-    }
-   ]
-  },
-  {
-   "keyword": "퇴직",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-30T03:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "내 퇴직연금 맡긴 은행, 몇 등일까…2028년부터 전체 순위 공개",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-30T04:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002743414?sid=101"
-    },
-    {
-     "title": "퇴직연금사업자 평가 대수술…보험사 운용·관리 역량 시험대",
-     "press": "fins.co.kr",
-     "publishedAt": "2026-12-30T04:00:00.000Z",
-     "link": "http://www.fins.co.kr/news/articleView.html?idxno=111193"
-    },
-    {
-     "title": "신한은행, 고객 중심 조직개편…퇴직연금·자산관리 전담 조직 신설",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-30T03:32:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187654"
     }
    ]
   },
@@ -297,38 +329,6 @@
      "press": "greened.kr",
      "publishedAt": "2026-12-30T03:41:00.000Z",
      "link": "https://www.greened.kr/news/articleView.html?idxno=359044"
-    }
-   ]
-  },
-  {
-   "keyword": "대학생들과 장동혁 대표",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-30T03:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대학생들과 기념촬영하는 장동혁 대표",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-30T04:16:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796606"
-    },
-    {
-     "title": "장동혁, 시국선언 대학생들과 좌담회…사법독립·청년 목소리 청취",
-     "press": "newswhoplus.com",
-     "publishedAt": "2026-12-30T04:10:00.000Z",
-     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=78442"
-    },
-    {
-     "title": "국회 찾은 대학생과 악수 나누는 장동혁 대표",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-30T04:08:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796597"
     }
    ]
   },
@@ -367,7 +367,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 629,
+  "flagged": 630,
   "matched": 264,
   "avgLeadMin": 281,
   "recent": [
