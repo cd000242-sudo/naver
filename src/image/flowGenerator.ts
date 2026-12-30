@@ -337,13 +337,13 @@ async function launchWithStealthFallback(profileDir: string, offScreen: boolean,
     //   headless는 window.chrome.runtime 부재 등으로 BotGuard에 즉시 봇 탄로. off-screen headful은
     //   document.visibilityState='visible' 유지(봇 신호↓)하면서 창은 사용자 눈에 안 보인다.
     //   기존 --window-size=1,1/--start-minimized는 비현실 viewport·document.hidden 유발 → 제거.
-    const offScreenArgs = offScreen ? [
-        '--window-position=-32000,-32000',
-    ] : [];
+    // [2026-12-30] The login window must name its place too. The hidden run before it leaves -32000 in the profile, and
+    //   Chrome reopens such a profile with only about 30px showing at the left edge of the screen (measured).
+    const positionArg = offScreen ? '--window-position=-32000,-32000' : '--window-position=0,0';
     const commonOptions: any = {
         headless: false, // ✅ Phase 0: 항상 headful (off-screen 위치로 숨김 — headless 탄로 제거)
         viewport: { width: 1280, height: 800 },
-        args: [...STEALTH_ARGS, ...offScreenArgs],
+        args: [...STEALTH_ARGS, positionArg],
         ignoreDefaultArgs: STEALTH_IGNORE_DEFAULT_ARGS,
         timeout: 60000,
         // ✅ Phase 0: UA override 제거 — channel:'chrome'의 실제 Chrome UA 사용(실버전 일치).

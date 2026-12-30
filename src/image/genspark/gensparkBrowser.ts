@@ -59,6 +59,8 @@ export function buildGensparkLaunchArgs(options: GensparkLaunchOptions = {}): st
     '--window-size=1280,900',
   ];
   const hidden = !options.visible;
+  // [2026-12-30] A profile last parked off screen reopens with only about 30px showing at the left edge (measured).
+  if (!hidden) args.push('--window-position=0,0');
   if (hidden && (options.hideMode ?? 'offscreen') === 'offscreen') {
     args.push(`--window-position=${GENSPARK_OFFSCREEN_POSITION},${GENSPARK_OFFSCREEN_POSITION}`);
   }

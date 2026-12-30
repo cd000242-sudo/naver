@@ -287,6 +287,11 @@ describe('Flow persistent profile ownership', () => {
   });
 });
 
+it('opens the Flow login window on screen although the hidden check parked the same profile at -32000', async () => {
+  const f = fixture(); f.loggedIn.mockResolvedValueOnce(false); await f.ensureFlowBrowserPage();
+  expect((f.launch.mock.calls as any[]).map(([, o]) => o.args.at(-1).split('=')[1])).toEqual(['-32000,-32000', '0,0', '-32000,-32000']);
+});
+
 async function fixtureContext(f: ReturnType<typeof fixture>) {
   const other = fixture();
   const ctx = await other.launch();

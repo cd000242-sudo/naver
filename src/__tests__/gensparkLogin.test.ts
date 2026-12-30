@@ -69,9 +69,10 @@ describe('gensparkClassifySignals', () => {
 });
 
 describe('gensparkBrowser 순수 함수', () => {
-  it('숨김 창은 화면 밖 위치 인자, 보이는 창·headless 는 위치 인자 없음', () => {
+  it('숨김 창은 화면 밖, 보이는 창은 화면 안 위치 인자, headless 는 위치 인자 없음', () => {
     expect(buildGensparkLaunchArgs({ visible: false })).toContain('--window-position=-32000,-32000');
-    expect(buildGensparkLaunchArgs({ visible: true }).some((a) => a.startsWith('--window-position'))).toBe(false);
+    // [2026-12-30] Chrome reopens a parked profile with only 30px showing on the left, so the login window must say where it goes.
+    expect(buildGensparkLaunchArgs({ visible: true })).toContain('--window-position=0,0');
     expect(buildGensparkLaunchArgs({ hideMode: 'headless' }).some((a) => a.startsWith('--window-position'))).toBe(false);
   });
   it('프로필 잠김 오류 판정', () => {
