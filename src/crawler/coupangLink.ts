@@ -8,6 +8,7 @@
  */
 import type { ContentSource } from '../contentGenerator.js';
 import { buildProductIdentity, isSameProduct, type ProductIdentity } from './textResearch/productIdentity.js';
+import { coupangPageMaterial, type CoupangPage } from './coupangPage.js';
 import { PRODUCT_SECTION_TITLE } from './textResearch/productResearch.js';
 
 const COUPANG_HOST_RE = /(?:^|\.)(?:coupang\.com|coupa\.ng)$/i;
@@ -148,6 +149,8 @@ export interface CoupangSourceDeps {
 export interface CoupangSourceInput {
   readonly url: string;
   readonly name: string;
+  /** The page the owner copied in their own browser, with the day it was copied. */
+  readonly copied?: { readonly page: CoupangPage; readonly at: number } | null;
   readonly personalExperience?: string;
   readonly draftText?: string;
   readonly generator?: ContentSource['generator'];
@@ -155,11 +158,13 @@ export interface CoupangSourceInput {
   readonly targetAge?: ContentSource['targetAge'];
 }
 
+const dayOf = (at: number): string => { const day = new Date(at); return `${day.getFullYear()}년 ${day.getMonth() + 1}월 ${day.getDate()}일`; };
+
 export async function buildCoupangSource(
   input: CoupangSourceInput,
   deps: CoupangSourceDeps,
 ): Promise<{ source: ContentSource; warnings: string[] }> {
-  const { name } = input;
+  const { name, copied } = input;
   const shop = nameLedShop(input.url) || '쿠팡';
   const written = squash(String(input.draftText ?? '').replace(/https?:\/\/\S+/g, ' '));
   const draft = written.length > OWN_DRAFT_CHARS ? `\n=== 작성자가 적어 둔 초안 ===\n${input.draftText}\n` : '';
@@ -167,13 +172,14 @@ export async function buildCoupangSource(
     sourceType: 'custom_text',
     url: input.url,
     title: name,
-    rawText: `
+    rawText: copied ? `${coupangPageMaterial(copied.page, dayOf(copied.at))}${draft}` : `
 상품명: ${name}
 판매처: ${shop}
 ※ 상품 페이지는 읽지 않았다. 가격, 할인율, 배송, 별점, 후기 수는 확인되지 않았으니 쓰지 않는다.
 ${draft}`,
     crawledTime: new Date().toISOString(),
     categoryHint: 'shopping_review',
+    ...(copied?.page.price ? { productPrice: copied.page.price } : {}),
     metadata: { keywords: [name], productInfo: { name } },
     generator: input.generator ?? 'gemini',
     articleType: input.articleType || 'shopping_review',
@@ -187,13 +193,13 @@ ${draft}`,
   const researched = await deps.research(base, name);
   const found = hasTextAboutProduct(String(researched.rawText || ''), name);
   const ownWords = Boolean(draft) || hasOwnMemo(input.personalExperience);
-  if (!found && !ownWords) throw new Error(coupangNothingFoundMessage(name, deps.canSearch, shop));
+  if (!found && !ownWords && !copied) throw new Error(coupangNothingFoundMessage(name, deps.canSearch, shop));
 
   // Behind the product's own material: it only helps to compare. Texts about other products of the brand are left out.
   const market = await deps.comparison(name);
   const material = found ? researched : base;
   return {
     source: { ...material, rawText: `${material.rawText}${market}` },
-    warnings: [`✅ ${shop} 링크: 상품 페이지 대신 「${name}」을 다룬 글과 영상으로 자료를 모았습니다${found ? '' : '(찾은 글이 없어 직접 적은 내용으로 씁니다)'}. 가격과 별점은 넣지 않습니다.`],
+    warnings: copied ? [`✅ ${shop} 링크: 가져온 상품 화면의 「${name}」 정보로 씁니다${found ? ' (같은 제품을 다룬 글도 함께 봅니다)' : ''}`] : [`✅ ${shop} 링크: 상품 페이지 대신 「${name}」을 다룬 글과 영상으로 자료를 모았습니다${found ? '' : '(찾은 글이 없어 직접 적은 내용으로 씁니다)'}. 가격과 별점은 넣지 않습니다.`],
   };
 }

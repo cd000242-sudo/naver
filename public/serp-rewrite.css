@@ -1,0 +1,35 @@
+/* [2026-12-30] 「고쳐서 다시 쓰기」: the button on the comparison card and the card that tells what was changed. */
+.serp-rewrite-start,
+.serp-rewrite-use,
+.serp-rewrite-close-2 {
+  min-height: 40px; padding: 0 16px; border: 0; border-radius: 10px;
+  background: var(--nv-fill, #00873c); color: #fff; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+}
+#serp-auto-alert-card .serp-rewrite-start { display: block; margin-top: 10px; }
+#serp-benchmark-content .serp-rewrite-start { margin-top: 12px; }
+
+#serp-rewrite-card {
+  position: fixed; top: 20px; left: 20px; z-index: 10002; box-sizing: border-box; width: min(400px, calc(100vw - 40px)); max-height: calc(100vh - 40px); overflow-y: auto;
+  padding: 18px 20px; border: 2px solid var(--nv-fill, #00873c); border-radius: 14px; background: #fff; color: #1e2124; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22); font-size: 15px; line-height: 1.55;
+}
+#serp-rewrite-card p { margin: 8px 0 0; color: inherit; }
+#serp-rewrite-card ul { margin: 4px 0 0; padding-left: 20px; }
+.serp-rewrite-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 17px; }
+.serp-rewrite-close { border: 0; background: transparent; color: #5b6067; font-size: 22px; line-height: 1; cursor: pointer; }
+#serp-rewrite-card .serp-rewrite-note { color: #5b6067; font-size: 14px; }
+.serp-rewrite-step { font-weight: 700; font-variant-numeric: tabular-nums; }
+.serp-rewrite-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.serp-rewrite-stop,
+.serp-rewrite-undo,
+.serp-rewrite-title-use {
+  min-height: 40px; padding: 0 16px; border: 1px solid #c4c8ce; border-radius: 10px; background: #fff; color: #1e2124; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+}
+.serp-rewrite-title { margin-top: 12px; padding: 12px; border-radius: 10px; background: #eef7f1; }
+.serp-rewrite-title p { margin: 0 0 4px !important; font-size: 14px; }
+.serp-rewrite-title strong { display: block; margin-bottom: 8px; }
+#serp-rewrite-card details { margin-top: 12px; }
+#serp-rewrite-card summary { min-height: 32px; font-weight: 700; cursor: pointer; }
+.serp-rewrite-edit { padding: 10px 0; border-top: 1px solid #e3e6ea; font-size: 14px; white-space: pre-line; }
+.serp-rewrite-edit del { display: block; color: #6b7078; }
+.serp-rewrite-edit ins { display: block; margin-top: 4px; color: #00692e; text-decoration: none; }
+#serp-rewrite-card button:focus-visible, .serp-rewrite-start:focus-visible { outline: 3px solid #7cc89a; outline-offset: 2px; }

@@ -741,6 +741,10 @@ try {
     'lewordBoardPicker.js',
     // [2026-12-28] 첫 화면 「오늘의 홈판」. 식별자 todayHome / TODAY_HOME_ 접두사. 자료 → 모양 → 채우기 → 창 → 화면 순서
     'todayHomeData.js',
+    // [2026-12-30] 상위 글 비교 카드의 「고쳐서 다시 쓰기」. 식별자 serpRewrite / SERP_REWRITE_ 접두사
+    'serpRewrite.js',
+    // [2026-12-30] 쿠팡 화면 가져오기. 식별자 coupangGrab / COUPANG_GRAB_ 접두사
+    'coupangGrab.js',
     'todayHomeView.js',
     'todayHomeBlogCategories.js',
     'todayHomeImages.js',

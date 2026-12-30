@@ -1,0 +1,10 @@
+/* [2026-12-30] 「쿠팡 화면 가져오기」 under the link box. */
+#coupang-grab-bar { margin: 0 0 1rem; padding: 14px 16px; border: 1px solid #c4c8ce; border-radius: 10px; background: #fff; color: #1e2124; font-size: 15px; line-height: 1.55; }
+#coupang-grab-bar p { margin: 0 0 10px; color: inherit; }
+#coupang-grab-bar p[role="alert"] { color: #b42318; }
+#coupang-grab-bar ol { margin: 6px 0 10px; padding-left: 22px; }
+#coupang-grab-bar kbd { padding: 2px 8px; border: 1px solid #aeb4bc; border-radius: 6px; background: #f3f5f7; color: #1e2124; font: inherit; font-weight: 700; }
+#coupang-grab-bar button { min-height: 40px; padding: 0 16px; border: 1px solid #c4c8ce; border-radius: 10px; background: #fff; color: #1e2124; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+#coupang-grab-bar .coupang-grab-go { border-color: transparent; background: var(--nv-fill, #00873c); color: #fff; }
+#coupang-grab-bar .coupang-grab-done + .coupang-grab-go { border-color: #c4c8ce; background: #fff; color: #1e2124; }
+#coupang-grab-bar button:focus-visible { outline: 3px solid #7cc89a; outline-offset: 2px; }

@@ -304,6 +304,7 @@ import { registerEngagementHandlers } from './main/ipc/engagementHandlers.js';
 import { registerImageTableHandlers } from './main/ipc/imageTableHandlers.js';
 // ✅ [v2.10.203] SERP 프로브 + publishedPostTracker handlers — 끝판왕 시스템 IPC 등록 누락 fix
 import { registerSerpProbeHandlers } from './main/ipc/serpProbeHandlers.js';
+import { registerRivalRewriteHandlers } from './main/ipc/rivalRewriteHandlers.js';
 import { registerContentPolicyHandlers } from './main/ipc/contentPolicyHandlers.js';
 import { registerRevenueOperationsHandlers } from './main/ipc/revenueOperationsHandlers.js';
 import { loadContentPolicy } from './contentPolicy/policyLoader.js';
@@ -4773,6 +4774,7 @@ registerImageTableHandlers();
 //   사용자 콘솔 에러: "No handler registered for 'serp:historyStats'" / 'publishedPost:calibration'
 //   원인: registerAllHandlers 내부에 있는데 main.ts가 개별 호출 패턴이라 미호출
 registerSerpProbeHandlers();
+registerRivalRewriteHandlers();
 registerContentPolicyHandlers();
 registerRevenueOperationsHandlers();
 // ✅ miscHandlers: content:collectFromPlatforms 등 — 연속발행에서 크롤링 시 필요
@@ -4807,6 +4809,8 @@ registerHomefeedTodayHandlers();
 // [2026-12-29] 첫 화면 서랍 · 추천 황금키워드 · 제휴 황금키워드 · 내 제휴 링크
 import { registerLewordShelfHandlers } from './main/ipc/lewordShelfHandlers.js';
 registerLewordShelfHandlers();
+import { registerCoupangPageHandlers } from './main/ipc/coupangPageHandlers.js';
+registerCoupangPageHandlers();
 // [v2.10.242] file:* 8개 IPC 핸들러 — main.ts에서 main/ipc/fileHandlers.ts 로 분리
 import { registerFileHandlers } from './main/ipc/fileHandlers.js';
 registerFileHandlers();

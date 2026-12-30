@@ -780,6 +780,14 @@ contextBridge.exposeInMainWorld('api', {
       throw new Error(`SERP benchmark 실패: ${(error as Error).message}`);
     }
   },
+  // [2026-12-30] 「고쳐서 다시 쓰기」 on the comparison card.
+  rewriteAgainstSerp: (req: { keyword: string; mode?: string; generator?: string; content: unknown }) => ipcRenderer.invoke('serp:rewrite', req),
+  stopRewriteAgainstSerp: () => ipcRenderer.invoke('serp:rewriteStop'),
+  onRewriteStep: (listener: (step: number) => void): (() => void) => {
+    const handler = (_event: Electron.IpcRendererEvent, step: unknown): void => { if (typeof step === 'number') listener(step); };
+    ipcRenderer.on('serp:rewriteStep', handler);
+    return () => { ipcRenderer.removeListener('serp:rewriteStep', handler); };
+  },
   getSerpHistoryStats: async () => {
     try {
       return await ipcRenderer.invoke('serp:historyStats');
@@ -987,6 +995,10 @@ contextBridge.exposeInMainWorld('api', {
   takeAffiliateLink: (lane: string, text: string): Promise<{ link?: string; space?: string }> =>
     ipcRenderer.invoke('affiliate:take', lane, text),
   stopAffiliateWait: (): Promise<void> => ipcRenderer.invoke('affiliate:stop'),
+  // [2026-12-30] 쿠팡 화면 가져오기: 내 브라우저로 열고, 내가 복사한 상품 화면이 올 때까지 기다린다. 앱이 쿠팡을 열어 읽지는 않는다.
+  openCoupangPage: (link: string): Promise<{ success: boolean; message?: string }> => ipcRenderer.invoke('coupang:open', link),
+  waitCoupangPage: (link: string): Promise<{ ok: boolean; stopped?: string; name?: string; price?: string; questions?: number; reviews?: number }> => ipcRenderer.invoke('coupang:wait', link),
+  stopCoupangWait: (): Promise<void> => ipcRenderer.invoke('coupang:stop'),
   // ✅ [100점 개선] AI 이미지 검색어 최적화 API
   optimizeImageSearchQuery: (title: string, heading: string): Promise<{
     success: boolean;

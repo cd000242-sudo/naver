@@ -383,6 +383,8 @@ import { wireSelectDropshotRow, wireSelectFlowRow } from './modules/dropshotLogi
 import { gsWireSelectRow, gsLoadModelFromConfig } from './modules/gensparkLoginUi.js';
 // [2026-11-03] 관련 사진 찾기 엔진: 고르는 순간 저작권 안내 동의
 import { collectEngineWireSelect } from './modules/imageCollectEngineConsent.js';
+import { bindSerpRewriteButton, serpRewriteButtonHtml } from './modules/serpRewrite.js';
+import { initCoupangGrab } from './modules/coupangGrab.js';
 import { initImageLibrary, loadLibraryImages, useLibraryImage, switchToTab, generateFavoritesContent, generateTemplatesContent, getEnhancedTemplates } from './modules/contentPreviewAndLibrary.js';
 declare let thumbnailBackgroundImage: string | null;
 declare let thumbnailBackgroundDataUrl: string | null;
@@ -11004,6 +11006,7 @@ initPlacePicker();
 // [2026-09-10] leword 오늘의 글감 — 앱이 랜덤 시드로 키워드를 뽑던 것을 대체한다.
 initLewordBoardPicker();
 initTodayHomeBoard();
+initCoupangGrab();
 (window as any).readPickedPlace = readPickedPlace;
 (window as any).readPickedPlaces = readPickedPlaces;
 // [2026-09-09] publishingHandlers 의 풀오토 발행 경로에서도 발행 후 초기화를 부를 수 있게 연다.
@@ -11519,6 +11522,7 @@ function showSerpAlertCard(autoSerp: any, type: 'warn' | 'good' = 'warn'): void 
         </div>
         ${difficultyHtml}
         ${fixListHtml}
+        ${isGood && fixCount === 0 ? '' : serpRewriteButtonHtml()}
         <button type="button" id="serp-alert-detail-btn" style="margin-top: 0.6rem; padding: 0.35rem 0.7rem; background: ${borderColor}; color: #1a1a1a; border: none; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 0.78rem;">📊 상세 보기</button>
       </div>
       <button type="button" id="serp-alert-close-btn" style="background: transparent; border: none; color: rgba(255,255,255,0.6); font-size: 1.2rem; cursor: pointer; padding: 0; line-height: 1;">×</button>
@@ -11534,6 +11538,7 @@ function showSerpAlertCard(autoSerp: any, type: 'warn' | 'good' = 'warn'): void 
   }
 
   document.body.appendChild(card);
+  bindSerpRewriteButton(card, autoSerp.keyword, () => card.remove());
 
   // 닫기 버튼
   card.querySelector('#serp-alert-close-btn')?.addEventListener('click', () => {
@@ -11584,11 +11589,13 @@ function showSerpDetailModalFromAutoData(autoSerp: any): void {
     </div>
     <p style="margin: 0.5rem 0; color: #ccc; font-size: 0.88rem;">자동 SERP 비교 결과 (글 생성 직후 ${autoSerp.signalGapsCount || 0}개 신호 측정).</p>
     ${priorityHtml}
+    ${priorityHtml ? serpRewriteButtonHtml() : ''}
     ${strengthsHtml}
     <p style="margin-top: 1rem; padding-top: 0.6rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.75rem; color: #888;">
       ⚙️ 자동 캐시 데이터 — 신호별 상세 비교는 우측 "🔍 SERP 실측 비교" 버튼으로 새로 분석하세요 (10초)
     </p>
   `;
+  bindSerpRewriteButton(content, autoSerp.keyword, () => { modal.style.display = 'none'; });
   modal.style.display = 'flex';
 }
 
@@ -11686,9 +11693,11 @@ function initSerpBenchmarkUI(): void {
         <h3 style="margin: 0.5rem 0; color: #D4AF37;">📊 신호별 비교 (우리 vs 상위 노출 평균)</h3>
         ${gapRowsHtml}
         ${priorityHtml}
+        ${priorityHtml ? serpRewriteButtonHtml() : ''}
         ${strengthsHtml}
         <p style="font-size: 0.78rem; color: #888; margin-top: 1.2rem;">⚙️ 실측 데이터 — 네이버 검색 API + qualityEvaluator 동일 신호로 측정 (추정 없음)</p>
       `;
+      bindSerpRewriteButton(content, keyword, () => { modal.style.display = 'none'; });
 
       modal.style.display = 'flex';
       if (status) status.textContent = `✅ 분석 완료 — ${b.ranking === 'above_median' || b.ranking === 'near_median' ? '👍' : '⚠️'}`;

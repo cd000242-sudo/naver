@@ -41,6 +41,7 @@ import { extractLabeledPrice, formatPriceOrEmpty, hasValidPrice, parsePrice } fr
 import { validateProductInfo } from './schemas/productInfoSchema.js';
 import { buildShoppingEvidenceSnapshot, type ShoppingEvidenceSnapshot } from './content/shoppingEvidenceSource.js';
 import { buildCoupangSource, nameLedShop, requireCoupangProductName, splitCoupangLinks } from './crawler/coupangLink.js';
+import { findCoupangPage } from './crawler/coupangPage.js';
 import {
   buildReviewSamplingPageUrls,
   collectGenericReviewTextCandidates,
@@ -7159,9 +7160,12 @@ export async function assembleContentSource(input: SourceAssemblyInput): Promise
   const { coupang: coupangLinks, others: otherLinks } = splitCoupangLinks(rssUrlInput);
   const closedShop = nameLedShop(coupangLinks[0]) || '쿠팡';
   if (coupangLinks.length > 0 && !otherLinks) {
+    // [2026-12-30] 「쿠팡 화면 가져오기」: the page the owner copied names the product itself.
+    const copied = findCoupangPage(coupangLinks[0]);
     return buildCoupangSource({
       url: coupangLinks[0],
-      name: requireCoupangProductName({
+      copied,
+      name: copied?.page.name ?? requireCoupangProductName({
         keywords: input.keywords,
         titles: [(input as any).manualTitleOverride, (input as any).title, baseText],
         personalExperience: input.personalExperience,

@@ -22,6 +22,7 @@
  */
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'fs';
+import { evaluateForComparison } from '../analytics/comparisonSheet';
 
 const src = (p: string) => readFileSync(new URL(p, import.meta.url), 'utf8');
 const live = (p: string, needle: string): number => src(p)
@@ -33,11 +34,29 @@ const live = (p: string, needle: string): number => src(p)
 describe('serpProbe — 상위 문서도 같은 조건으로 평가한다', () => {
   it('상위 문서 본문에서 소제목을 뽑는다 (빈 배열을 넣지 않는다)', () => {
     expect(live('../analytics/serpProbe.ts', 'headings: []')).toBe(0);
-    expect(live('../analytics/serpProbe.ts', 'extractSemiAutoHeadingsFromBody')).toBeGreaterThan(0);
+    expect(live('../analytics/serpProbe.ts', 'evaluateForComparison(')).toBeGreaterThan(0);
+    expect(live('../analytics/comparisonSheet.ts', 'extractSemiAutoHeadingsFromBody(')).toBeGreaterThan(0);
   });
 
   it('추출한 소제목을 평가 입력에 싣는다', () => {
-    expect(src('../analytics/serpProbe.ts')).toMatch(/headings:\s*(?!\[\])/);
+    expect(src('../analytics/comparisonSheet.ts')).toMatch(/headings:\s*(?!\[\])/);
+  });
+});
+
+describe('비교 채점표 — 숫자를 적은 글이 손해 보지 않는다 (2026-12-30)', () => {
+  const heading = '## 전기장판 소비전력 보는 자리';
+  const vague = `전기장판 전기요금이 궁금하실 텐데요, 오늘은 중요한 요소를 함께 살펴보겠습니다. 사용 습관에 따라 달라질 수 있습니다.\n\n${heading}\n제품의 소비전력을 확인하는 것이 중요합니다. 평소 사용 습관을 살펴보면 도움이 됩니다. 상황에 맞게 조절하는 것이 좋습니다.`;
+  const useful = `전기장판 전기요금은 100W 제품을 하루 8시간씩 30일 켜면 24kWh, 약 6,190원입니다. 한 달 400kWh를 넘는 집은 더 붙습니다.\n\n${heading}\n소비전력은 뒷면 라벨에 있습니다. 180W라면 한 달 43.2kWh입니다. 기본요금은 400kWh를 넘으면 1,600원에서 7,300원으로 오릅니다.`;
+  const mark = (body: string) => evaluateForComparison({ title: '전기장판 전기요금 한 달 얼마', body, keyword: '전기장판 전기요금', mode: 'seo' });
+  it('원자료를 모르는 글의 숫자를 "근거 없는 숫자"로 깎지 않는다', () => {
+    expect(mark(useful).safetyScore.score).toBeGreaterThanOrEqual(95);
+    expect(JSON.stringify(mark(useful))).not.toContain('입력 자료에서 확인되지 않는');
+  });
+  it('값과 조건을 적은 글이 뜬구름 잡는 글보다 낮게 나오지 않는다', () => {
+    expect(mark(useful).finalScore).toBeGreaterThanOrEqual(mark(vague).finalScore);
+  });
+  it('자동 비교 · 단추 비교 · 고친 뒤 비교가 모두 이 채점표를 쓴다', () => {
+    for (const file of ['../analytics/serpProbe.ts', '../contentGenerator.ts', '../main/ipc/serpProbeHandlers.ts', '../content/rivalRewrite/rivalScore.ts']) expect(live(file, 'evaluateForComparison(')).toBeGreaterThan(0);
   });
 });
 

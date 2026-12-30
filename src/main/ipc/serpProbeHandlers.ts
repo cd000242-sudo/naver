@@ -11,7 +11,8 @@ import { ipcMain, app } from 'electron';
 import { loadConfig } from '../../configManager.js';
 import { probeSerp, type SerpProbeReport } from '../../analytics/serpProbe.js';
 import { analyzeBenchmark, type BenchmarkReport } from '../../analytics/benchmarkAnalyzer.js';
-import { evaluate as evaluateQuality, type EvaluationInput, type Mode } from '../../content/qualityEvaluator.js';
+import type { Mode } from '../../content/qualityEvaluator.js';
+import { evaluateForComparison } from '../../analytics/comparisonSheet.js';
 import { loadHistory, computeStats, getRecentEntries, clearHistory, computeAdaptiveLearningImpact, type SerpHistoryEntry, type SerpHistoryStats, type AdaptiveLearningImpact } from '../../analytics/serpHistory.js';
 import { probeDynamicSerp, type DynamicSerpReport } from '../../analytics/dynamicSerpProbe.js';
 import {
@@ -23,6 +24,7 @@ import {
   type PublishedPost,
 } from '../../analytics/publishedPostTracker.js';
 import { checkPostExposure, checkBatchExposure } from '../../analytics/exposureChecker.js';
+import { rememberProbe } from '../../content/rivalRewrite/recentWriting.js';
 import { recordOutcomeSearch } from '../../analytics/outcomeDataset.js';
 import { finalizeTrackingKeyword } from '../../analytics/trackingKeyword.js';
 import { computeCalibration, type CalibrationResult } from '../../analytics/calibration.js';
@@ -54,7 +56,7 @@ export interface BenchmarkResponse {
   error?: string;
 }
 
-async function loadSerpApiKeys(): Promise<{ clientId: string; clientSecret: string } | null> {
+export async function loadSerpApiKeys(): Promise<{ clientId: string; clientSecret: string } | null> {
   try {
     const cfg = await loadConfig();
     const id = (cfg as any).naverSearchClientId || (cfg as any).naverDatalabClientId || '';
@@ -115,16 +117,10 @@ export function registerSerpProbeHandlers(): void {
         display: req.display ?? 10,
         mode: req.mode ?? 'seo',
       });
+      rememberProbe(serpReport);
 
       // 2) 우리 글 평가
-      const ourEvalInput: EvaluationInput = {
-        body: req.ourBody,
-        title: req.ourTitle || '',
-        rawText: '',
-        primaryKeyword: req.ourPrimaryKeyword || req.keyword,
-        mode: req.mode ?? 'seo',
-      };
-      const ourEval = evaluateQuality(ourEvalInput);
+      const ourEval = evaluateForComparison({ title: req.ourTitle || '', body: req.ourBody, keyword: req.ourPrimaryKeyword || req.keyword, mode: req.mode ?? 'seo' });
       const ourConcrete = (ourEval.modeScore.details as Record<string, number>).concreteNumberCount ?? 0;
       const ourDirectExp = (ourEval.humanlikeScore.details as Record<string, number>).directExperience ?? 0;
 

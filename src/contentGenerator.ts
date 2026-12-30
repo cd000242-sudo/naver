@@ -488,6 +488,7 @@ import { prepareSourceMaterial, formatResearchStatsLine } from './content/source
 import { PartialResponseError } from './jsonParser.js';
 import { STRUCTURED_CONTENT_SCHEMA, assertResponseComplete, describeCompleteness, writerStopReason } from './content/structuredResponseContract.js';
 import { describeIntegrity, evaluatePipelineIntegrity } from './content/pipelineIntegrityGate.js';
+import { findProbe, rememberProbe, rememberWriting } from './content/rivalRewrite/recentWriting.js';
 import { buildEndingFinalBlock, resolveSentenceEnding, withSentenceEnding, type SentenceEnding } from './content/sentenceEnding.js';
 import { withInstructionTitle } from './content/instructionTitle.js';
 import { takePhotoNotes } from './content/photoNotes.js';
@@ -9150,12 +9151,16 @@ async function generateStructuredContentInternal(
                 mode: _autoMode as any,
               });
               const _serpReport = _unifiedReport.staticReport;
+              rememberProbe(_serpReport);
               console.log(`[AutoSerpBenchmark] 🎯 검색 첫 화면: ${_unifiedReport.difficulty.reasoning}`);
 
               if (_gateResult) {
-                const _ourConcrete = (_gateResult.modeScore.details as Record<string, number>).concreteNumberCount ?? 0;
-                const _ourExp = (_gateResult.humanlikeScore.details as Record<string, number>).directExperience ?? 0;
-                const _bench = analyzeBenchmark(_gateResult, optimized.bodyPlain.length, _ourConcrete, _ourExp, _serpReport);
+                // [2026-12-30] The gate marks ours against its material; the posts have none to be marked against. Compare on one sheet.
+                const { evaluateForComparison } = await import('./analytics/comparisonSheet.js');
+                const _ours = evaluateForComparison({ title: optimized.selectedTitle || '', body: optimized.bodyPlain, keyword: _autoKw, mode: _autoMode as any });
+                const _ourConcrete = (_ours.modeScore.details as Record<string, number>).concreteNumberCount ?? 0;
+                const _ourExp = (_ours.humanlikeScore.details as Record<string, number>).directExperience ?? 0;
+                const _bench = analyzeBenchmark(_ours, optimized.bodyPlain.length, _ourConcrete, _ourExp, _serpReport);
                 console.log(`[AutoSerpBenchmark] ${_bench.summary}`);
                 console.log(`[AutoSerpBenchmark] 우선순위 보완 ${_bench.topPriorityFix.length}건, 강점 ${_bench.strengths.length}건`);
                 if (optimized.quality) {
@@ -9924,6 +9929,8 @@ async function generateStructuredContentWithRun(
     // [2026-11-04 Release C1] Post-processing may have cloned the article; put the harmony record back (no-op when flag OFF).
     restoreAgentHarmony(seoReview.content, run);
     const finished = attachGenerationIntegrity(seoReview.content, run, { sourceBased, selectedProvider, pipeline, qualityLoop: looped.summary, previousPostHookRegister: resolvePreviousPostHookRegister(source) });
+    // [2026-12-30] 「고쳐서 다시 쓰기」 may come minutes later: keep what the article was written from, and mark the finished text, not the draft.
+    await prepareRivalRewrite(finished, source, deskMode);
     // [2026-11-17] The URL-mode keyword pick travels on the result so callers can track exposure with it.
     const urlKeywordPick = (run.meta.extra as any)?.urlKeywordPick;
     return urlKeywordPick ? Object.assign(finished, { autoKeywordPick: urlKeywordPick }) : finished;
@@ -9932,6 +9939,21 @@ async function generateStructuredContentWithRun(
     throw error;
   } finally {
     setActiveGenerationRun(null);
+  }
+}
+
+/** Never fails the article: without it the card shows the draft's number and the mend works from the posts alone. */
+async function prepareRivalRewrite(finished: StructuredContent, source: ContentSource, deskMode: CompactMode | undefined): Promise<void> {
+  try {
+    const mode = String(source.contentMode || 'seo');
+    const context = deskContextFromSource(source, deskMode ?? 'seo');
+    rememberWriting(finished, { ...context, mode, ending: resolveSentenceEnding({ chosen: source.sentenceEnding, toneStyle: source.toneStyle, category: source.categoryHint }) });
+    const shown = (finished.quality as { serpBenchmark?: { keyword?: string } } | undefined)?.serpBenchmark;
+    const { finishedBenchmark, sheetOf } = await import('./content/rivalRewrite/rivalScore.js');
+    const report = shown?.keyword ? findProbe(shown.keyword, sheetOf(mode)) : null;
+    if (shown && report) Object.assign(finished, { quality: { ...finished.quality, serpBenchmark: { ...shown, ...finishedBenchmark(finished, report) } } });
+  } catch (error) {
+    console.warn('[고쳐서 다시 쓰기] 준비를 건너뜁니다:', (error as Error)?.message);
   }
 }
 

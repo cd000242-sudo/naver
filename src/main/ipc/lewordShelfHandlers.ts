@@ -58,7 +58,7 @@ export function createLewordShelfReader(source: LewordShelfSource): (kind: Lewor
 }
 
 /** Back in front of the browser the link was made in. */
-function showApp(sender: Electron.WebContents): void {
+export function showApp(sender: Electron.WebContents): void {
   const window = BrowserWindow.fromWebContents(sender);
   if (!window || window.isDestroyed()) return;
   if (window.isMinimized()) window.restore();
