@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T06:51:55.729Z",
+ "builtAt": "2026-12-30T07:01:59.401Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,134 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "이정현 검찰총장 후보 지명",
    "sources": [
+    "nate",
     "daum"
    ],
-   "articles90": 85,
-   "recent20": 18,
-   "press": 66,
-   "firstArticleAt": "2026-12-30T06:04:00.000Z",
+   "articles90": 88,
+   "recent20": 15,
+   "press": 71,
+   "firstArticleAt": "2026-12-30T06:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "靑 \"이정현, 공소청 안정적으로 정착시킬 적임자\"…첫 검찰총장 후보 지...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-30T06:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003172406?sid=100"
+     "title": "대구지검 공안부장 출신 이정현, 검찰총장 후보 지명",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-30T07:00:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261230500632"
     },
     {
-     "title": "이 대통령, 검찰총장 후보에 이정현 지명…1년 6개월 공백 해소",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-30T06:48:00.000Z",
-     "link": "https://www.viva100.com/article/20261230500874"
+     "title": "초대 공소청 검찰총장 후보, 이정현 지명",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-30T06:58:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94869"
     },
     {
-     "title": "李 대통령, 검찰총장 후보에 이정현 공소청 차장 지명",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-30T06:42:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261230500799"
-    }
-   ]
-  },
-  {
-   "keyword": "전주 얼굴 없는 천사 27년 기부",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-30T05:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "27년 째 이어진 전주 ‘얼굴 없는 천사’ 어김없이 찾아 왔다",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-30T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843604?sid=102"
-    },
-    {
-     "title": "전주 ‘얼굴 없는 천사’ 27년째 선행…기부금 9003만원",
-     "press": "donga.com",
-     "publishedAt": "2026-12-30T06:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003773517?sid=102"
-    },
-    {
-     "title": "올해도 어김없이…노송동 '얼굴 없는 천사'",
-     "press": "news.skbroadband.com",
-     "publishedAt": "2026-12-30T06:40:00.000Z",
-     "link": "https://news.skbroadband.com/news/articleView.html?idxno=247356"
-    }
-   ]
-  },
-  {
-   "keyword": "이수정 교수 해임",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-30T05:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"이재명 아들 군 면제\" 허위글 이수정, 경기대서 해임…징계 사유는 '품...",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-30T06:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984850?sid=102"
-    },
-    {
-     "title": "'두 아들 병역면제 허위글' 벌금 300만원…경기대 교수직 해임",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-30T06:42:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56583"
-    },
-    {
-     "title": "‘이재명 아들 군면제’ 허위글 올린 이수정 경기대 교수 해임",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-30T06:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012322990?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 쿠바 공습 유엔",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-30T05:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전남광주 시민·농민단체, 美 쿠바 공습·청해부대 파견 확대 규탄",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-30T06:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000566641?sid=102"
-    },
-    {
-     "title": "쿠바 공습 뒤 유엔서 맞붙은 미·쿠바…미국의 ‘유엔 결의 이중잣대’",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-30T06:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003492191?sid=104"
-    },
-    {
-     "title": "“유리할 때만 전쟁 반대하나” 젤렌스키의 일침…美 쿠바 공습에 “관...",
-     "press": "nownews.seoul.co.kr",
-     "publishedAt": "2026-12-30T06:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003713558?sid=104"
+     "title": "李대통령, 검찰총장 후보에 이정현 지명…“새 형사사법 체계 안착 적임...",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-30T06:58:00.000Z",
+     "link": "https://www.kyeongin.com/article/1777978"
     }
    ]
   },
@@ -145,7 +49,7 @@
     "signal.bz"
    ],
    "articles90": 17,
-   "recent20": 2,
+   "recent20": 0,
    "press": 16,
    "firstArticleAt": "2026-12-30T05:45:00.000Z",
    "exclusive": false,
@@ -172,14 +76,175 @@
    ]
   },
   {
+   "keyword": "민생 법안 연내 처리 촉구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 31,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-30T05:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 한병도 원내대표, 필리버스터 중단 및 민생일몰법 즉각 처리 촉...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-30T06:56:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462047"
+    },
+    {
+     "title": "[포토] 필리버스터 중단 및 민생일몰법 즉각 처리 촉구하는 한병도 원내...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-30T06:54:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462046"
+    },
+    {
+     "title": "진보개혁 4당 비협조에 필버 정국 장기화…일몰법안 처리 불투명",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-30T06:50:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261230500801"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 쿠바 공습 유엔",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-30T05:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "쿠바공습에 긴장한 김정은 \"트럼프와 훌륭한 관계\" 언급…북미대화 불씨...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-30T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626721?sid=100"
+    },
+    {
+     "title": "전남광주 시민·농민단체, 美 쿠바 공습·청해부대 파견 확대 규탄",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-30T06:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000566641?sid=102"
+    },
+    {
+     "title": "쿠바 공습 뒤 유엔서 맞붙은 미·쿠바…미국의 ‘유엔 결의 이중잣대’",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-30T06:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003492191?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이수정 교수 해임",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-30T05:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"이재명 아들 군 면제\" 허위글 이수정, 경기대서 해임…징계 사유는 '품...",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-30T06:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984850?sid=102"
+    },
+    {
+     "title": "'두 아들 병역면제 허위글' 벌금 300만원…경기대 교수직 해임",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-30T06:42:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56583"
+    },
+    {
+     "title": "‘이재명 아들 군면제’ 허위글 올린 이수정 경기대 교수 해임",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-30T06:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012322990?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "션, 정혜영 생일에 3억 기부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-30T05:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "션, 아내 정혜영 생일 맞아 자립 청년 위해 3억 기부",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-30T07:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000528056"
+    },
+    {
+     "title": "션, 아내 정혜영 생일에 자립 청년 위해 3억 기부…누적 65억원↑",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-30T06:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014415500"
+    },
+    {
+     "title": "\"생일 선물\"… 션, 아내 정혜영 이름으로 3억 기부",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-30T06:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974540?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "하계5단지 재정비사업 착공식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 35,
+   "recent20": 16,
+   "press": 12,
+   "firstArticleAt": "2026-12-30T06:03:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "착공한 노원 하계5단지 재정비사업 현장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009373064?sid=102"
+    },
+    {
+     "title": "재정비사업 공사 시작된 하계 5단지",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009373065?sid=102"
+    },
+    {
+     "title": "오세훈 \"하계5단지, 노후 공공임대 재정비의 새로운 기준 될 것\"(종합)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-30T06:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862699?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "과징금",
    "sources": [
     "google"
    ],
-   "articles90": 15,
+   "articles90": 11,
    "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-30T05:26:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-30T05:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,46 +269,14 @@
    ]
   },
   {
-   "keyword": "추미애",
-   "sources": [
-    "google"
-   ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-30T05:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공소청, ‘군무이탈·방조’ 추미애·아들 모두 무혐의 결론",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-30T06:38:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612300177?mtm_campaign=naver"
-    },
-    {
-     "title": "추미애 아들의 '군 휴가 특혜 의혹' 6년 만에 공소청 무혐의 결론 : 국힘...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-30T06:36:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/263377"
-    },
-    {
-     "title": "김용민 \"한동훈 장관 시절 재수사 추미애 아들 또 무혐의…너무 오래 걸...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-30T06:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001048681?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김보경 17년 마침표",
+   "keyword": "김보경 17년 선수 생활 마침표",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 9,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-30T05:26:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-30T05:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -260,10 +293,10 @@
      "link": "https://m.sports.naver.com/kfootball/article/076/0004479590"
     },
     {
-     "title": "'런던 동메달·K리그 MVP' 김보경, 정든 그라운드 떠난다…FC안양서 현역...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-30T06:09:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/079/0004225312"
+     "title": "‘런던 올림픽 동메달’ 베테랑 김보경, FC안양서 현역 은퇴…17년 선수...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-30T06:08:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001157484"
     }
    ]
   },
@@ -272,12 +305,12 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-30T05:46:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-30T05:59:00.000Z",
    "exclusive": true,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
      "title": "추신수 SSG랜더스 보좌역 부부, 한부모가정에 5000만원 기부",
@@ -292,43 +325,106 @@
      "link": "https://www.metroseoul.co.kr/article/20261230500677"
     },
     {
-     "title": "[뉴스의 2면] 가정폭력의 또 다른 얼굴…부모를 공격하는 자녀들",
-     "press": "news.kbs.co.kr",
+     "title": "[공식] '25세' 전소미, 부모님 가업 이어받는다…알고보니 연어 식당 운...",
+     "press": "tenasia.co.kr",
      "publishedAt": "2026-12-30T06:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012323005?sid=104"
+     "link": "https://m.entertain.naver.com/article/312/0000791110"
+    }
+   ]
+  },
+  {
+   "keyword": "변호사 경솔한 결혼을",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-30T05:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이지훈 변호사, 에일리·최시훈에 쓴소리 \"경솔한 결혼의 표본\"",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-30T06:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058323"
+    },
+    {
+     "title": "에일리·최시훈 파경에 현직 변호사 \"에일리 씨 경솔한 결혼 했다\" 주장",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-30T06:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005626716?sid=103"
+    },
+    {
+     "title": "\"경솔한 결혼의 표본\" 에일리 이혼에 지적한 현직 변호사…\"현실적\"VS\"남...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-30T06:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004137136"
     }
    ]
   },
   {
    "keyword": "한국은행 이전 반대",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 16,
+   "recent20": 3,
+   "press": 6,
    "firstArticleAt": "2026-12-30T05:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "예금보험공사 5급 직원들 “세종 이전은 사실상 파산 선고”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-30T06:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012323022?sid=101"
+    },
+    {
+     "title": "[이슈] 산은 노조, 부산 이전 막으려 '여야 정치권' 접촉 파문…정치인...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-30T06:52:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751983"
+    },
+    {
      "title": "[이슈 포커스] 산은 노조 후원 적법 해명에도···남은 쟁점은 이전 기...",
      "press": "polinews.co.kr",
      "publishedAt": "2026-12-30T06:44:00.000Z",
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751973"
+    }
+   ]
+  },
+  {
+   "keyword": "나주시",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-30T05:36:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전남테크노파크, 2026년도 나주시 유망 스타기업 지정서·현판 전달",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-30T06:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003502397?sid=102"
     },
     {
-     "title": "부산 여야, 산업은행 본점 이전 무산 책임 공방",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T06:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016528372?sid=100"
+     "title": "나주시, '투명한 토지보상'... 2027년 핵융합 연구거점 구축 속도",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-30T06:54:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522603"
     },
     {
-     "title": "[포토] 지방 이전 규탄하는 한국은행 노조",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-30T06:14:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462019"
+     "title": "[패트롤] 나주시-화순군-고흥군-보성군",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-30T06:44:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261230026029591"
     }
    ]
   },
@@ -346,7 +442,7 @@
    "capped": false,
    "samples": [
     {
-     "title": "유재석·전현무 다 꺾었는데…‘김연경 대상’ MBC, 역대 최저 시청률 굴...",
+     "title": "유재석·전현무 다 꺾었는데…‘김연경 연예대상’ MBC, 역대 최저 시청...",
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-30T06:51:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001290961"
@@ -366,44 +462,12 @@
    ]
   },
   {
-   "keyword": "하츠웨이브 하기와 사생활 의혹 무관",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-30T05:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하츠웨이브 하기와 측, '사생활 의혹' 전면 부인…\"작성자 직접 확인\" [...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-30T05:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000502961"
-    },
-    {
-     "title": "카카오엔터, 하츠웨이브 하기와 사생활 의혹 부인 \"폭로글과 무관\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-30T05:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006432826"
-    },
-    {
-     "title": "하츠웨이브 하기와 측 \"사생활 의혹과 무관…본인 큰 충격\"",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-30T05:40:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1148001"
-    }
-   ]
-  },
-  {
    "keyword": "판결",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-30T06:04:00.000Z",
    "exclusive": false,
@@ -428,11 +492,43 @@
      "link": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401027"
     }
    ]
+  },
+  {
+   "keyword": "하츠웨이브 하기와 사생활 의혹 무관",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-30T05:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "하츠웨이브 하기와 측, '사생활 의혹' 전면 부인…\"작성자 직접 확인\" [...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-30T05:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000502961"
+    },
+    {
+     "title": "카카오엔터, 하츠웨이브 하기와 사생활 의혹 부인 \"폭로글과 무관\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-30T05:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006432826"
+    },
+    {
+     "title": "하츠웨이브 하기와 측 \"사생활 의혹과 무관…본인 큰 충격\"",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-30T05:40:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1148001"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 669,
+  "flagged": 674,
   "matched": 290,
   "avgLeadMin": 300,
   "recent": [
