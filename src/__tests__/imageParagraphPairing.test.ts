@@ -1,10 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'fs';
 
-import {
-  describeParagraphPairing,
-  orderParagraphsByImageRefs,
-} from '../imageNarrative/narrativeBuilder/paragraphOrdering';
 import { planImageTextInterleave } from '../automation/imageTextInterleavePlan';
 
 /**
@@ -15,45 +11,7 @@ import { planImageTextInterleave } from '../automation/imageTextInterleavePlan';
  * 앞에서부터 붙였을 뿐이다. 재료는 이미 있었다 — beats 는 imageRefs 와 같은 순서다.
  */
 
-describe('사진별 문단을 사진 순서대로 세우기', () => {
-  it('사진 순서대로 본문을 만든다 (모델이 순서를 바꿔 줘도)', () => {
-    const paired = orderParagraphsByImageRefs(
-      [
-        { imageRef: 'img-c', text: '매미성 돌담' },
-        { imageRef: 'img-a', text: '근포땅굴 입구' },
-        { imageRef: 'img-b', text: '꼬막 한 상' },
-      ],
-      ['img-a', 'img-b', 'img-c'],
-    );
-    expect(paired).toBe('근포땅굴 입구\n\n꼬막 한 상\n\n매미성 돌담');
-  });
-
-  it('사진 하나라도 짝이 없으면 통째로 포기한다', () => {
-    // 반쯤 맞은 짝은 안 맞은 것보다 나쁘다 — 어떤 사진은 맞고 어떤 사진은 엉뚱해진다.
-    const paired = orderParagraphsByImageRefs(
-      [{ imageRef: 'img-a', text: '근포땅굴' }],
-      ['img-a', 'img-b'],
-    );
-    expect(paired).toBeNull();
-  });
-
-  it('빈 텍스트는 짝으로 치지 않는다', () => {
-    expect(orderParagraphsByImageRefs(
-      [{ imageRef: 'img-a', text: '   ' }],
-      ['img-a'],
-    )).toBeNull();
-  });
-
-  it('사진별 문단이 아예 없으면 null (기존 content 를 쓴다)', () => {
-    expect(orderParagraphsByImageRefs(undefined, ['img-a'])).toBeNull();
-    expect(orderParagraphsByImageRefs([], ['img-a'])).toBeNull();
-  });
-
-  it('진단 문구가 개수를 알려준다', () => {
-    expect(describeParagraphPairing([{ imageRef: 'a', text: 'x' }], ['a', 'b']))
-      .toContain('문단 1개 / 사진 2장');
-  });
-});
+// [2026-12-30] 사진마다 글을 세우는 일은 photoPlacement.ts 로 옮겼다. 시험은 photoPlacement.test.ts 에 있다.
 
 describe('짝이 맞으면 합치거나 묶지 않는다', () => {
   it('문단 수 = 사진 수면 순서대로 1:1 로 붙인다', () => {
@@ -91,13 +49,5 @@ describe('프롬프트 계약', () => {
     expect(prompt).toMatch(/"paragraphs"/);
     expect(prompt).toMatch(/사진 \*\*한 장마다 하나씩\*\*/);
     expect(prompt).toMatch(/다른 사진 이야기를 섞지 않는다/);
-  });
-
-  it('비트를 사진 ID 와 짝지어 보여준다', () => {
-    const builder = readFileSync(
-      new URL('../imageNarrative/narrativeBuilder/builder.ts', import.meta.url), 'utf8',
-    );
-    expect(builder).toMatch(/section\.imageRefs\s*\n\s*\.map\(\(ref, k\) =>/);
-    expect(builder).toMatch(/orderParagraphsByImageRefs/);
   });
 });

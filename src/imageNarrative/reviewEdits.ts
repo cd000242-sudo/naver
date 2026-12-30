@@ -1,4 +1,5 @@
 import { buildNarrativeSections } from './inferenceAggregator/sectionBuilder.js';
+import { businessModeOf, isBusinessMode, isInferenceMode } from './sceneModes.js';
 import type { InferenceMode, NarrativePlan } from './types.js';
 
 export interface NarrativeReviewEdit {
@@ -10,16 +11,6 @@ export interface NarrativeReviewEdit {
 }
 
 export type NarrativeReviewEditsById = Record<string, NarrativeReviewEdit>;
-
-const VALID_MODES = new Set<InferenceMode>([
-  'travel',
-  'food',
-  'lodging',
-  'daily',
-  'review',
-  'cafe',
-  'auto',
-]);
 
 export function applyReviewEditsToPlan(
   plan: NarrativePlan,
@@ -35,7 +26,7 @@ export function applyReviewEditsToPlan(
 
     const description = firstNonEmpty(edit.userDescription, edit.caption);
     const locationHint = cleanText(edit.locationHint);
-    const category = VALID_MODES.has(edit.category as InferenceMode)
+    const category = isInferenceMode(edit.category)
       ? edit.category
       : undefined;
 
@@ -53,8 +44,12 @@ export function applyReviewEditsToPlan(
     };
   });
 
+  // Somebody who marks the photos as a job gets the business post, whatever the engine had taken them for.
+  const mode = businessModeOf(orderedResults) ?? (isBusinessMode(plan.mode) ? 'auto' : plan.mode);
+
   return {
     ...plan,
+    mode,
     sections: buildNarrativeSections(orderedResults),
     orderedResults,
     needsUserReview: false,

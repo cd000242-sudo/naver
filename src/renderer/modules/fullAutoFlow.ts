@@ -3922,7 +3922,9 @@ async function executeBlogPublishing(structuredContent, generatedImages, formDat
     const ftcTextareaEl = document.getElementById('unified-ftc-text');
     const isAffiliateModeFtc = formData.contentMode === 'affiliate';
     // [2026-11-05] 대행 블로그의 업체 글은 광고이므로 공정위 문구를 기본으로 켠다(체크박스 · 명시 설정이 있으면 그쪽이 우선).
-    const isAgencyBusinessFtc = formData.contentMode === 'business' && window._businessInfo?.blogOwner === 'agency';
+    // [2026-12-30] A shop's photo post (work or flyer photos) is the same advertisement.
+    const isBusinessPost = formData.contentMode === 'business' || ['work', 'promo'].includes(structuredContent.photoKind);
+    const isAgencyBusinessFtc = isBusinessPost && window._businessInfo?.blogOwner === 'agency';
     const ftcDefaultOn = isAffiliateModeFtc || isAgencyBusinessFtc;
     const disclosureCfg = pipelineCfg.disclosure;
     let ftcEnabled;
@@ -4227,6 +4229,8 @@ async function publishWithImageNarrative(formData) {
             targetChars: formData.targetChars,
             toneStyle: formData.toneStyle,
             context: formData.imageNarrative?.context,
+            // Used only when the photos are a shop's own work or flyer.
+            businessInfo: window._businessInfo || undefined,
             manualTitle: manualTitleOverride,
             plan: formData.imageNarrative?.plan,
             reviewEdits: formData.imageNarrative?.reviewEdits,
@@ -4234,7 +4238,7 @@ async function publishWithImageNarrative(formData) {
         if (!ipcResult.success || !ipcResult.content) {
             throw new Error(ipcResult.message ?? 'Vision 추론 또는 글 생성에 실패했습니다.');
         }
-        structuredContent = ipcResult.content;
+        structuredContent = { ...ipcResult.content, photoKind: ipcResult.plan?.mode };
         applyManualTitleOverride(structuredContent, manualTitleOverride);
         narrativeImageMap = new Map();
         if (ipcResult.imageMap) {

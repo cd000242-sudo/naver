@@ -65,7 +65,7 @@ export function getImageNarrativeState(): ImageNarrativeState {
   return { ..._modeState };
 }
 
-function setState(patch: Partial<ImageNarrativeState>): void {
+function setPhotoModeState(patch: Partial<ImageNarrativeState>): void {
   _modeState = { ..._modeState, ...patch };
 }
 
@@ -99,6 +99,7 @@ export function initImageNarrativeMode(): void {
 
   initImageNarrativeUpload();
   initImageNarrativeReview();
+  document.getElementById('image-narrative-business-info-btn')?.addEventListener('click', () => (window as any).openBusinessGlobalModal?.());
   _bindInferButton();
   _bindReviewGenerateEvent();
 }
@@ -126,7 +127,7 @@ function _bindReviewGenerateEvent(): void {
   document.addEventListener('imageNarrative:generate', async (event) => {
     const detail = (event as CustomEvent).detail ?? {};
     if (detail.plan) {
-      setState({ plan: detail.plan as NarrativePlan });
+      setPhotoModeState({ plan: detail.plan as NarrativePlan });
     }
     await _handlePublish(detail.edits, true);
   });
@@ -135,7 +136,7 @@ function _bindReviewGenerateEvent(): void {
   document.addEventListener('imageNarrative:publish', async (event) => {
     const detail = (event as CustomEvent).detail ?? {};
     if (detail.plan) {
-      setState({ plan: detail.plan as NarrativePlan });
+      setPhotoModeState({ plan: detail.plan as NarrativePlan });
     }
     await _handlePublish(detail.edits, false);
   });
@@ -167,7 +168,7 @@ async function _stopInference(source: string): Promise<void> {
     failureIcon: '⏹',
     failureLog: '사용자가 추론을 중지했습니다.',
   });
-  setState({ isInferring: false });
+  setPhotoModeState({ isInferring: false });
   _setInferButtonState(false);
   _showToast('사진 추론을 중지했습니다.', 'info');
 }
@@ -182,7 +183,7 @@ async function _startInference(): Promise<void> {
     return;
   }
 
-  setState({ isInferring: true, plan: null });
+  setPhotoModeState({ isInferring: true, plan: null });
   _setInferButtonState(true);
   const manualTitle = _readManualTitle();
   const progress = _getProgressModal();
@@ -201,9 +202,8 @@ async function _startInference(): Promise<void> {
       steps: [
         { percent: 12, step: '🖼️ 사진 확인 중...' },
         { percent: 28, step: '👁️ Vision AI가 사진을 분석 중...' },
-        { percent: 45, step: '🧩 장면·맥락 추론 중...' },
-        { percent: 64, step: '📝 사진 순서로 이야기 구성 중...' },
-        { percent: 80, step: '✍️ 블로그 글 작성 중...' },
+        { percent: 55, step: '🧩 장면·맥락 추론 중...' },
+        { percent: 80, step: '📋 사진별 결과 정리 중...' },
       ],
     });
     progress?.addLog?.('사진 분석 엔진: 메인 AI 글생성 엔진과 동일하게 사용');
@@ -218,9 +218,10 @@ async function _startInference(): Promise<void> {
         mimeType: img.mimeType,
       })),
       provider: _modeState.provider,
-      mode: _modeState.mode,
+      mode: _readPhotoKind(),
       context,
-      manualTitle,
+      // The article is written after the person has checked the photos, not here.
+      planOnly: true,
       requestId,
     });
 
@@ -228,7 +229,7 @@ async function _startInference(): Promise<void> {
     // handler already reset the UI; a late result must not reopen the review panel.
     if (isVisionInferStale(requestId) || result?.cancelled) {
       console.log('[ImageNarrativeMode] 중지된 추론의 늦은 응답 무시');
-      if (!isVisionInferStale(requestId)) setState({ isInferring: false });
+      if (!isVisionInferStale(requestId)) setPhotoModeState({ isInferring: false });
       return;
     }
 
@@ -237,7 +238,8 @@ async function _startInference(): Promise<void> {
     }
 
     const plan = result.plan as NarrativePlan;
-    setState({ plan, isInferring: false });
+    setPhotoModeState({ plan, isInferring: false });
+    _showReadKind(plan.mode);
     showReviewPanel(plan, images);
     progress?.complete?.(true, {
       successTitle: '사진 추론 완료',
@@ -253,7 +255,7 @@ async function _startInference(): Promise<void> {
       failureLog: (err as Error).message,
     });
     _showToast(`추론 실패: ${(err as Error).message}`, 'error');
-    setState({ isInferring: false });
+    setPhotoModeState({ isInferring: false });
   } finally {
     endVisionInferRequest(requestId);
     if (!_modeState.isInferring) _setInferButtonState(false);
@@ -294,7 +296,7 @@ export function getNarrativePlan(): NarrativePlan | null {
 
 /** Programmatically sets the inferred plan (used by fullAutoFlow in Phase 4). */
 export function setNarrativePlan(plan: NarrativePlan): void {
-  setState({ plan });
+  setPhotoModeState({ plan });
 }
 
 /**
@@ -308,7 +310,8 @@ export function setNarrativePlan(plan: NarrativePlan): void {
  * 추론 중이었다면 그 표시도 내린다 — 발행이 끝났는데 "분석 중"이 남아 있으면 안 된다.
  */
 export function resetNarrativeState(): void {
-  setState({ plan: null, isInferring: false });
+  setPhotoModeState({ plan: null, isInferring: false });
+  _showReadKind();
 }
 
 // ---------------------------------------------------------------------------
@@ -368,7 +371,7 @@ async function _handlePublish(reviewEdits?: unknown, generateOnly = false): Prom
         mimeType: img.mimeType,
       })),
       provider: _modeState.provider,
-      mode: _modeState.mode,
+      mode: _readPhotoKind(),
       context,
       manualTitle,
       plan: _modeState.plan ?? undefined,
@@ -511,6 +514,21 @@ function _populateSemiAutoEditor(): void {
 function _readFormField(id: string): string | undefined {
   const el = document.getElementById(id) as HTMLInputElement | HTMLSelectElement | null;
   return el?.value?.trim() || undefined;
+}
+
+/** What the person picked in 글 종류; the main process checks the value. */
+function _readPhotoKind(): InferenceMode {
+  return (_readFormField('image-narrative-kind') as InferenceMode | undefined) ?? 'auto';
+}
+
+/** Tells what the photos were taken for. A shop's photos also bring up the button for the shop form. */
+function _showReadKind(kind?: InferenceMode): void {
+  const row = document.getElementById('image-narrative-kind-row');
+  const auto = document.querySelector<HTMLOptionElement>('#image-narrative-kind option[value=""]');
+  if (!row || !auto) return;
+  row.dataset.readKind = kind ?? '';
+  const name = kind ? document.querySelector(`#image-narrative-kind option[value="${kind}"]`)?.textContent : '';
+  auto.textContent = name ? `알아서 (${name})` : '알아서';
 }
 
 function _readTargetChars(): number | undefined {

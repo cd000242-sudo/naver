@@ -50,7 +50,7 @@ let _quickState: QuickModeState = {
   provider: 'gemini',
 };
 
-function setState(patch: Partial<QuickModeState>): void {
+function setQuickModeState(patch: Partial<QuickModeState>): void {
   _quickState = { ..._quickState, ...patch };
 }
 
@@ -87,7 +87,7 @@ export function openQuickMode(): void {
 
   clearUploadedImages();
   hideReviewPanel();
-  setState({ currentPanel: 1, isInferring: false, plan: null, provider: 'gemini' });
+  setQuickModeState({ currentPanel: 1, isInferring: false, plan: null, provider: 'gemini' });
 
   _renderModal();
   modal.style.display = 'flex';
@@ -100,7 +100,7 @@ export function openQuickMode(): void {
  * 지난 글이 멈춘 단계에서 옛 플랜과 함께 시작됐다.
  */
 export function resetQuickModeState(): void {
-  setState({ currentPanel: 1, isInferring: false, plan: null });
+  setQuickModeState({ currentPanel: 1, isInferring: false, plan: null });
   try { hideReviewPanel(); } catch { /* 패널이 없으면 지울 것도 없다 */ }
 }
 
@@ -119,7 +119,7 @@ export function closeQuickMode(): void {
 // ---------------------------------------------------------------------------
 
 function _goToPanel(panel: QuickModePanel): void {
-  setState({ currentPanel: panel });
+  setQuickModeState({ currentPanel: panel });
   _renderPanelState();
 }
 
@@ -169,7 +169,7 @@ async function _runQuickInference(): Promise<void> {
     return;
   }
 
-  setState({ isInferring: true });
+  setQuickModeState({ isInferring: true });
   _setNextBtnLoading(true);
   const requestId = beginVisionInferRequest();
 
@@ -189,7 +189,7 @@ async function _runQuickInference(): Promise<void> {
     }
     assertMuseWebVisionSupported(textKey);
     const provider = _textKeyToVisionProvider(textKey);
-    setState({ provider });
+    setQuickModeState({ provider });
     console.log(`[QuickMode] 글 생성 모델 "${textKey}" → vision provider "${provider}"`);
 
     const result = await (window as any).api?.inferAndWrite?.({
@@ -200,13 +200,14 @@ async function _runQuickInference(): Promise<void> {
       })),
       provider,
       mode: 'auto',
+      planOnly: true,
       requestId,
     });
 
     // Stopped by the user while in flight — never open the review panel on a late result.
     if (isVisionInferStale(requestId) || result?.cancelled) {
       console.log('[QuickMode] 중지된 추론의 늦은 응답 무시');
-      if (!isVisionInferStale(requestId)) setState({ isInferring: false });
+      if (!isVisionInferStale(requestId)) setQuickModeState({ isInferring: false });
       return;
     }
 
@@ -218,7 +219,7 @@ async function _runQuickInference(): Promise<void> {
     if (!plan) {
       throw new Error('추론 응답에 plan 객체가 누락되었습니다.');
     }
-    setState({ plan, isInferring: false });
+    setQuickModeState({ plan, isInferring: false });
 
     // Render review inside panel 2
     const reviewContainer = document.getElementById('quick-mode-review-container');
@@ -231,7 +232,7 @@ async function _runQuickInference(): Promise<void> {
     if (isVisionInferStale(requestId)) return; // stopped by the user — already reported
     console.error('[QuickMode] Inference failed:', err);
     _showToast(`추론 실패: ${(err as Error).message}`, 'error');
-    setState({ isInferring: false });
+    setQuickModeState({ isInferring: false });
   } finally {
     endVisionInferRequest(requestId);
     if (!_quickState.isInferring) _setNextBtnLoading(false);
@@ -241,7 +242,7 @@ async function _runQuickInference(): Promise<void> {
 async function _stopQuickInference(): Promise<void> {
   const aborted = await cancelActiveVisionInfer('quick mode stop button');
   console.log(`[QuickMode] 추론 중지 요청 — aborted=${aborted}`);
-  setState({ isInferring: false });
+  setQuickModeState({ isInferring: false });
   _setNextBtnLoading(false);
   _showToast('사진 추론을 중지했습니다.', 'info');
 }

@@ -163,7 +163,7 @@ describe('flag OFF stays byte-identical', () => {
   // sha256 prefixes of wrapAsAgenticTask('[작업 명세 본문]\n주제: 테스트', mode), captured before this change.
   const PIN: Record<string, string> = {
     undefined: '5ea3dc1b8ea364f9', homefeed: '75e9a5078fda92ab', seo: '50f55a054a08bac3', affiliate: 'f32e9237d739cca3', shopping: 'f32e9237d739cca3',
-    photo: '3ff083f7f4cf7241', 'image-narrative': '3ff083f7f4cf7241', business: '5ea3dc1b8ea364f9', mate: '5ea3dc1b8ea364f9', custom: '5ea3dc1b8ea364f9', 'traffic-hunter': '5ea3dc1b8ea364f9',
+    photo: '87c7b1c06d925b82', 'image-narrative': '87c7b1c06d925b82', business: '5ea3dc1b8ea364f9', mate: '5ea3dc1b8ea364f9', custom: '5ea3dc1b8ea364f9', 'traffic-hunter': '5ea3dc1b8ea364f9',
   };
   const hash = (text: string) => createHash('sha256').update(text).digest('hex').slice(0, 16);
 

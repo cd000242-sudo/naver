@@ -62,24 +62,34 @@ describe('2) 이미지·본문 교차 배치 배선', () => {
   });
 });
 
-describe('3) 감정이 담긴 문장 요구', () => {
-  const builder = read('imageNarrative/narrativeBuilder/builder.ts');
+/**
+ * [2026-12-30 사장님] "사진으로 글생성있자나 말투도 좀딱딱하고 ai느낌이 너무많이나거든".
+ * 뿌리는 9월에 넣은 "섹션마다 감정 반응 1번" 이었다. 사진 설명 한 줄, 없던 감상 한 줄이 섹션 수만큼 되풀이됐다.
+ * 느낌은 없애지 않는다. 사실을 말하는 그 문장 안에서만 나오게 한다.
+ */
+describe('3) 느낌은 사실 안에서 나온다', () => {
+  const basePrompt = read('prompts/imageNarrative/base.prompt');
+  const request = `${read('imageNarrative/narrativeBuilder/builder.ts')}\n${read('imageNarrative/narrativeBuilder/photoPrompt.ts')}`;
 
-  it('감정 반응을 섹션마다 요구한다', () => {
-    expect(builder).toMatch(/\[감정 반응\]/);
-    expect(builder).toMatch(/섹션마다 최소 1번/);
+  it('감정을 섹션마다 채우라는 지시가 어디에도 없다 (회귀 잠금)', () => {
+    for (const source of [basePrompt, request]) {
+      expect(source).not.toMatch(/섹션마다 최소 1번|\[감정 반응\]|오감/);
+    }
   });
 
-  it('좋았던 것만 쓰지 못하게 막는다', () => {
-    expect(builder).toMatch(/아쉬웠던 점·망설였던 순간·예상과 달랐던 부분/);
+  it('감상 한 줄을 따로 붙이지 말라고 하고, 아쉬운 일은 있을 때만 말하게 한다', () => {
+    expect(basePrompt).toMatch(/느낌은 사실을 말하는 그 문장 안에 있다/);
+    expect(basePrompt).toMatch(/아쉬운 일이 재료에 있으면 숨기지 않고, 없으면 만들지 않는다/);
   });
 
-  it('감탄사 남용도 함께 막는다', () => {
-    expect(builder).toMatch(/3번 넘게 쓰지 않는다/);
+  it('감탄사는 글 전체에 한 번, 맛 · 냄새 · 소리는 적어 준 것만', () => {
+    expect(basePrompt).toMatch(/글 전체에 한 번이다/);
+    expect(basePrompt).toMatch(/맛, 냄새, 소리, 온도, 바람[^\n]*재료에 있을 때만/);
   });
 
-  it('감정 때문에 없는 사실을 지어내지 못하게 한다', () => {
-    expect(builder).toMatch(/감정을 위해 없는 사실을 만들지 말 것/);
+  it('글자 수를 채우게 하지 않는다', () => {
+    expect(basePrompt).toMatch(/글자 수를 채우려고 늘리지 않는다/);
+    expect(request).not.toMatch(/자 이상/);
   });
 });
 
@@ -95,7 +105,6 @@ describe('4) 사진 글 소제목 — 문장형 + 자연스러운 끝맺음', ()
     new URL('../prompts/imageNarrative/base.prompt', import.meta.url),
     'utf8',
   );
-  const builder = read('imageNarrative/narrativeBuilder/builder.ts');
   const repair = read('content/headingStyleRepair.ts');
 
   it('2~4어절 명사 라벨 규칙이 사라졌다 (회귀 잠금)', () => {
@@ -105,7 +114,6 @@ describe('4) 사진 글 소제목 — 문장형 + 자연스러운 끝맺음', ()
 
   it('글자수 기준을 준다', () => {
     expect(basePrompt).toMatch(/함축된\*\* 한 마디로 쓴다 \(12~30자\)/);
-    expect(builder).toMatch(/\[소제목\][\s\S]*?한 마디\(12~30자\)/);
   });
 
   /*
@@ -115,22 +123,17 @@ describe('4) 사진 글 소제목 — 문장형 + 자연스러운 끝맺음', ()
    * 종결어미로 끝난 소제목은 붙여넣기 동기화에 아예 보이지 않고 섹션이 통째로 사라진다.
    */
   it('끝맺음을 명사(체언)로 못 박는다', () => {
-    for (const source of [basePrompt, builder]) {
-      expect(source).toMatch(/끝맺음[^\n]*명사\(체언\)로/);
-      expect(source).toMatch(/마주한 근포마을/);
-    }
+    expect(basePrompt).toMatch(/\[끝맺음\] 명사\(체언\)로 끝낸다/);
+    expect(basePrompt).toMatch(/마주한 근포마을/);
   });
 
   it('옛 "두 갈래 종결" 지시가 되살아나지 못하게 막는다 (회귀 잠금)', () => {
-    for (const source of [basePrompt, builder]) {
-      expect(source).not.toMatch(/정확한 종결/);
-      expect(source).not.toMatch(/같은 종결로 통일하지/);
-    }
+    expect(basePrompt).not.toMatch(/정확한 종결/);
+    expect(basePrompt).not.toMatch(/같은 종결로 통일하지/);
   });
 
   it('명사 종결을 두 낱말 라벨로 오해하지 않게 막아 둔다', () => {
     expect(basePrompt).toMatch(/두 낱말 라벨/);
-    expect(builder).toMatch(/명사 라벨\("근포땅굴 도착"\)/);
   });
 
   it('어색함을 구체적으로 금지한다 (번역투·광고·상투구)', () => {
@@ -149,23 +152,18 @@ describe('4) 사진 글 소제목 — 문장형 + 자연스러운 끝맺음', ()
    * 실측: "초록빛 동굴을 뒤로한 점심 한 상" — 꼬막집 섹션인데 앞 장소를 끌어왔다.
    */
   it('그 장소가 어떤 곳인지 함축하라고 요구한다', () => {
-    for (const source of [basePrompt, builder]) {
-      expect(source).toMatch(/그 장소가 어떤 곳이었는지가 함축된/);
-      expect(source).toMatch(/앞 섹션/);
-      expect(source).toMatch(/끌어오지/);
-    }
+    expect(basePrompt).toMatch(/그 장소가 어떤 곳이었는지가 함축된/);
+    expect(basePrompt).toMatch(/앞 섹션/);
+    expect(basePrompt).toMatch(/끌어오지/);
   });
 
   it('어디에 붙여도 되는 분위기 낱말 나열을 막는다', () => {
     expect(basePrompt).toMatch(/어디에 붙여도 말이 되는 소제목은 실패/);
-    expect(builder).toMatch(/분위기 낱말 나열은 실패/);
   });
 
   it('숫자를 한글로 쓰지 못하게 한다 ("열 분 기다려" 실측)', () => {
-    for (const source of [basePrompt, builder]) {
-      expect(source).toMatch(/열 분 기다려/);
-      expect(source).toMatch(/10분 기다려/);
-    }
+    expect(basePrompt).toMatch(/열 분 기다려/);
+    expect(basePrompt).toMatch(/10분 기다려/);
   });
 
   it('명사구 보정기가 사진 글 소제목을 되돌리지 않는다', () => {

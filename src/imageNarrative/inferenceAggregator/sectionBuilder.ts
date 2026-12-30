@@ -210,6 +210,8 @@ function buildHeading(key: string, items: readonly InferenceResponse[]): string 
     daily: '일상의 순간',
     review: '리뷰',
     cafe: '카페 방문',
+    work: '작업 사진',
+    promo: '안내 사진',
     auto: '사진 기록',
   };
 

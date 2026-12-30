@@ -17,6 +17,7 @@ import { trackImageNarrativeUsage } from '../../apiUsageTracker.js';
 import { safeParseJson } from '../../jsonParser.js';
 import { pickClaudeAnswerText } from '../../main/ipc/claudeAnswerText.js';
 import { getSystemPrompt, getUserInstruction } from './inferencePrompts.js';
+import { isInferenceMode, readPhotoDetails } from '../sceneModes.js';
 import type {
   InferenceContext,
   InferenceOptions,
@@ -44,12 +45,8 @@ function validateResult(raw: unknown): ImageInferenceResult {
 
   const obj = raw as Record<string, unknown>;
 
-  const VALID_MODES = new Set([
-    'travel', 'food', 'lodging', 'daily', 'review', 'cafe', 'auto',
-  ]);
-
   const scene_type = String(obj['scene_type'] ?? 'auto');
-  if (!VALID_MODES.has(scene_type)) {
+  if (!isInferenceMode(scene_type)) {
     throw new Error(`Invalid scene_type from Claude: ${scene_type}`);
   }
   if (typeof obj['location_hint'] !== 'string') {
@@ -72,12 +69,13 @@ function validateResult(raw: unknown): ImageInferenceResult {
   }
 
   return {
-    scene_type: scene_type as ImageInferenceResult['scene_type'],
+    scene_type,
     location_hint: obj['location_hint'],
     food_items: (obj['food_items'] as unknown[]).map(String),
     mood_keywords: (obj['mood_keywords'] as unknown[]).map(String),
     description_ko: obj['description_ko'].trim(),
     confidence: Math.max(0, Math.min(1, obj['confidence'])),
+    ...readPhotoDetails(obj),
   };
 }
 

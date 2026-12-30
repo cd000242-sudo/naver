@@ -86,7 +86,7 @@ describe('사진으로 쓰는 글', () => {
     const read = (file: string): string => readFileSync(new URL(file, import.meta.url), 'utf8');
     expect(read('../main.ts')).toContain('sentenceEnding: normalized.sentenceEnding');
     expect(read('../contentGenerator.ts')).toMatch(/textModel: narrativeTextModel,\s+sentenceEnding: source\.sentenceEnding/u);
-    expect(read('../imageNarrative/narrativeBuilder/builder.ts')).toMatch(/endingBlock \? `\$\{endingBlock\}/u);
+    expect(read('../imageNarrative/narrativeBuilder/photoPrompt.ts')).toContain('buildEndingFinalBlock(options.sentenceEnding)');
   });
 });
 

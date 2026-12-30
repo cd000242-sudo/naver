@@ -27,14 +27,15 @@ describe('mode coverage completeness (품질 레이어 전 모드 도달)', () =
     expect(loader).toMatch(/mode === 'business' \|\| mode === 'custom'\) \{\s*\n\s*const humanWritingOverlay/);
   });
 
-  it('P0: 사진 모드(image-narrative)가 휴머나이저를 통과하고 보이스 프로필을 받는다', () => {
+  it('P0: 사진 모드(image-narrative)가 휴머나이저를 통과하고 말끝 카드를 받는다', () => {
     const gen = read('contentGenerator.ts');
     expect(gen).toContain('applyNarrativeHumanizePass(narrativeContent, source.toneStyle)');
     const pass = read('imageNarrative/narrativeBuilder/humanizePass.ts');
     expect(pass).toMatch(/humanizeContent\(content\.bodyPlain, intensity/);
-    const builder = read('imageNarrative/narrativeBuilder/builder.ts');
-    expect(builder).toContain('${buildVoiceProfileBlock(sampleVoiceProfile(), {');
-    expect(builder).toContain('[어미 팔레트]');
+    // [2026-12-30] 다른 모드와 같은 말끝 카드를 쓴다. 지어낸 인물 설정(보이스 프로필)은 적어 준 재료의 말투와 싸워서 뺐다.
+    const request = read('imageNarrative/narrativeBuilder/photoPrompt.ts');
+    expect(request).toContain('endingCards(ending');
+    expect(request).toContain('endingLine(ending, card)');
   });
 
   it('P1: 쇼핑커넥트 finalContract에 근거 메타 노출 금지가 포함된다 (SPEC_ONLY·전문가형 포함)', () => {

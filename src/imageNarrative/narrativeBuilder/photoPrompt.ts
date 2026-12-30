@@ -1,0 +1,129 @@
+/**
+ * What the writer of a photo post is told (2026-12-30).
+ *
+ * The old request asked for "an exclamation in every section", "smell, sound and temperature", "fill 2,500 characters" and "mix the
+ * endings", twice each. That is what the owner read as stiff and machine-made: a caption under a picture, then a feeling nobody had.
+ * The rules now live in src/prompts/imageNarrative/ only; this file adds the facts of one post (photos, notes, shop form, ending).
+ */
+import { access, readFile } from 'fs/promises';
+import { join } from 'path';
+import { buildBusinessInfoBlock, type BusinessInfoPromptInput } from '../../content/businessInfoPromptBlock.js';
+import { COMPACT_BUSINESS_LAW, COMPACT_BUSINESS_TITLE } from '../../content/compactPrompt/compactBusinessRules.js';
+import { endingCards, endingLine } from '../../content/compactPrompt/compactEndings.js';
+import { buildEndingFinalBlock, resolveSentenceEnding, type SentenceEnding } from '../../content/sentenceEnding.js';
+import { formatImageNarrativeContext, hasImageNarrativeContext } from '../context.js';
+import { isBusinessMode, stageName } from '../sceneModes.js';
+import type { ImageNarrativeContext, InferenceMode, InferenceResponse, NarrativePlan } from '../types.js';
+import { isUnknownPlace, photoNumbers } from './photoPlacement.js';
+
+const PROMPT_DIRS: readonly string[] = [
+  join(__dirname, '..', '..', '..', 'src', 'prompts', 'imageNarrative'),
+  // Compiled layout (dist/imageNarrative/narrativeBuilder/).
+  join(__dirname, '..', '..', 'prompts', 'imageNarrative'),
+];
+
+const MODE_FILES: Partial<Record<InferenceMode, string>> = {
+  travel: 'travel.prompt', food: 'food.prompt', lodging: 'lodging.prompt', daily: 'daily.prompt', review: 'review.prompt', cafe: 'food.prompt',
+};
+const MODE_NAMES: Record<InferenceMode, string> = {
+  travel: '여행', food: '맛집', lodging: '숙소', daily: '일상', review: '제품 후기', cafe: '카페', work: '일한 사진(시공·작업)', promo: '업체 홍보물', auto: '사진을 보고 정한다',
+};
+
+export interface PhotoPromptOptions {
+  readonly targetChars?: number;
+  readonly toneStyle?: 'friendly' | 'formal' | 'casual';
+  readonly sentenceEnding?: SentenceEnding;
+  readonly context?: ImageNarrativeContext;
+  /** The saved shop form; read for work and promotional photos only. */
+  readonly businessInfo?: BusinessInfoPromptInput;
+  /** Photo ids in the order of the screen: the notes say "3번". */
+  readonly photoOrder?: readonly string[];
+  readonly now?: Date;
+  readonly random?: () => number;
+}
+
+async function promptDir(): Promise<string> {
+  for (const dir of PROMPT_DIRS) {
+    if (await access(join(dir, 'base.prompt')).then(() => true, () => false)) return dir;
+  }
+  throw new Error('[NarrativeBuilder] src/prompts/imageNarrative/base.prompt 를 찾지 못했습니다.');
+}
+
+export async function loadPhotoRules(mode: InferenceMode): Promise<string> {
+  const dir = await promptDir();
+  const read = (name: string): Promise<string> => readFile(join(dir, name), 'utf-8');
+  if (isBusinessMode(mode)) return [await read('business.prompt'), COMPACT_BUSINESS_LAW, COMPACT_BUSINESS_TITLE].join('\n\n');
+  const file = MODE_FILES[mode];
+  const [base, own] = await Promise.all([read('base.prompt'), file ? read(file) : Promise.resolve('')]);
+  return own ? `${base}\n\n${own}` : base;
+}
+
+export const koreanDate = (date: Date): string => `${date.getFullYear()}년 ${date.getMonth() + 1}월 ${date.getDate()}일`;
+
+function takenLine(item: InferenceResponse): string {
+  const raw = (item as { exif?: { takenAt?: string } }).exif?.takenAt;
+  const date = raw ? new Date(raw) : null;
+  if (!date || Number.isNaN(date.getTime())) return '';
+  return `\n    [찍은 때] ${koreanDate(date)} ${date.getHours()}시 ${date.getMinutes()}분`;
+}
+
+/** One photo as the writer sees it. The mood words of the vision step stay out: they came back in the article as atmosphere. */
+export function describePhoto(item: InferenceResponse, number: number | undefined): string {
+  const { result } = item;
+  const tags = [stageName(result.work_stage), result.work_part ?? ''].filter(Boolean).join(', ');
+  const foods = result.food_items.length > 0 ? `\n    [음식] ${result.food_items.join(', ')}` : '';
+  const words = result.visible_text ? `\n    [글자] ${result.visible_text}` : '';
+  return `- 사진 ${number ?? '?'}${tags ? ` (${tags})` : ''}: ${result.description_ko}${foods}${words}${takenLine(item)}`;
+}
+
+function photoList(plan: NarrativePlan, numbers: ReadonlyMap<string, number>, place = ''): string {
+  const line = (id: string): string => {
+    const item = plan.orderedResults.find((result) => result.imageId === id);
+    return item ? describePhoto(item, numbers.get(id)) : `- 사진 ${numbers.get(id) ?? '?'}: (설명 없음)`;
+  };
+  if (isBusinessMode(plan.mode)) return `[사진 ${plan.orderedResults.length}장 — 어디에 놓을지는 네가 정한다]\n${plan.orderedResults.map((item) => line(item.imageId)).join('\n')}`;
+  const groups = plan.sections.map((section, index) => {
+    const title = isUnknownPlace(plan, section.imageRefs, place) ? '## 곳을 모르는 사진들 (소제목을 네가 나눈다)' : `## 묶음 ${index + 1} (${section.heading})`;
+    return `${title}\n${section.imageRefs.map(line).join('\n')}`;
+  });
+  return `[사진 — 적힌 순서 그대로]\n${groups.join('\n\n')}`;
+}
+
+/** Said last, where it is not forgotten: photos of unknown places are not one place. */
+function splitLine(plan: NarrativePlan, numbers: ReadonlyMap<string, number>, place = ''): string {
+  if (isBusinessMode(plan.mode)) return '';
+  const lost = plan.sections.filter((section) => isUnknownPlace(plan, section.imageRefs, place)).map((section) => section.imageRefs.map((id) => numbers.get(id)).join(', '));
+  return lost.length === 0 ? '' : `[소제목 나누기]\n사진 ${lost.join(' / 사진 ')}번은 어디서 찍었는지 모른다. 사진 설명과 재료를 보고 곳이나 하던 일이 바뀌는 자리마다 새 section 을 시작한다. 바다, 온천, 폭포처럼 다른 곳을 한 소제목에 넣지 않는다. 사진 차례는 바꾸지 않는다.`;
+}
+
+function shopBlock(plan: NarrativePlan, info: BusinessInfoPromptInput | undefined): string {
+  if (!isBusinessMode(plan.mode)) return '';
+  const block = buildBusinessInfoBlock(info).trim();
+  return block || '[업체 정보]\n적어 준 것이 없다. 업체 이름, 전화, 주소, 지역은 사진 속 [글자]나 재료에 있을 때만 쓴다. 비어 있다는 말도 하지 않는다. 글 시점은 업체 본인이다.';
+}
+
+export function buildPhotoPrompt(plan: NarrativePlan, options: PhotoPromptOptions = {}): string {
+  const business = isBusinessMode(plan.mode);
+  const ending = resolveSentenceEnding({ chosen: options.sentenceEnding, toneStyle: options.toneStyle });
+  const cards = endingCards(ending, business ? 'business' : 'homefeed');
+  const card = cards[Math.floor((options.random ?? Math.random)() * cards.length)] ?? cards[0] ?? '';
+  const noNotes = !business && !hasImageNarrativeContext(options.context);
+  const facts = [
+    '[이번 글]',
+    `- 종류: ${MODE_NAMES[plan.mode]}`,
+    `- 오늘: ${koreanDate(options.now ?? new Date())}`,
+    `- ${endingLine(ending, card)}`,
+    options.toneStyle === 'casual' ? '- 고른 말투: 편하게. 친한 사람에게 말하듯 쓴다.' : '',
+    options.targetChars ? `- 길이: 사진마다 두세 문장으로 풀면 대개 맞는다. 많아야 ${options.targetChars}자 안팎. 없는 일을 지어 채우지는 않는다.` : '',
+    noNotes ? '- 글쓴이가 적어 준 재료가 없다. 겪은 일(맛, 기다림, 같이 간 사람, 가게 된 까닭)은 하나도 짓지 않고 눈으로 확인되는 것만 짧게 말한다.' : '',
+  ].filter(Boolean).join('\n');
+  return [
+    facts,
+    formatImageNarrativeContext(options.context),
+    shopBlock(plan, options.businessInfo),
+    photoList(plan, photoNumbers(plan, options.photoOrder), options.context?.place),
+    splitLine(plan, photoNumbers(plan, options.photoOrder), options.context?.place),
+    buildEndingFinalBlock(options.sentenceEnding),
+    'JSON 하나만 출력한다.',
+  ].filter(Boolean).join('\n\n');
+}

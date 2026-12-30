@@ -13,6 +13,7 @@ import { VISION_MODELS } from '../../runtime/modelRegistry.js';
 import { runGeminiVisionQuotaProtected } from '../../runtime/geminiVisionQuotaGuard.js';
 import { safeParseJson } from '../../jsonParser.js';
 import { getSystemPrompt, getUserInstruction } from './inferencePrompts.js';
+import { INFERENCE_MODES, isInferenceMode, PHOTO_DETAIL_FIELDS, readPhotoDetails, WORK_STAGES } from '../sceneModes.js';
 import type {
   InferenceContext,
   InferenceOptions,
@@ -28,7 +29,7 @@ const INFERENCE_RESPONSE_SCHEMA = {
   properties: {
     scene_type: {
       type: SchemaType.STRING,
-      enum: ['travel', 'food', 'lodging', 'daily', 'review', 'cafe', 'auto'],
+      enum: [...INFERENCE_MODES],
     },
     location_hint: { type: SchemaType.STRING },
     food_items: {
@@ -41,6 +42,9 @@ const INFERENCE_RESPONSE_SCHEMA = {
     },
     description_ko: { type: SchemaType.STRING },
     confidence: { type: SchemaType.NUMBER },
+    visible_text: { type: SchemaType.STRING },
+    work_stage: { type: SchemaType.STRING, enum: [...WORK_STAGES] },
+    work_part: { type: SchemaType.STRING },
   },
   required: [
     'scene_type',
@@ -49,6 +53,7 @@ const INFERENCE_RESPONSE_SCHEMA = {
     'mood_keywords',
     'description_ko',
     'confidence',
+    ...PHOTO_DETAIL_FIELDS,
   ],
 };
 
@@ -74,12 +79,8 @@ function validateResult(raw: unknown): ImageInferenceResult {
 
   const obj = raw as Record<string, unknown>;
 
-  const VALID_MODES = new Set([
-    'travel', 'food', 'lodging', 'daily', 'review', 'cafe', 'auto',
-  ]);
-
   const scene_type = String(obj['scene_type'] ?? 'auto');
-  if (!VALID_MODES.has(scene_type)) {
+  if (!isInferenceMode(scene_type)) {
     throw new Error(`Invalid scene_type: ${scene_type}`);
   }
 
@@ -108,12 +109,13 @@ function validateResult(raw: unknown): ImageInferenceResult {
   const mood_keywords = (obj['mood_keywords'] as unknown[]).map(String);
 
   return {
-    scene_type: scene_type as ImageInferenceResult['scene_type'],
+    scene_type,
     location_hint: obj['location_hint'],
     food_items,
     mood_keywords,
     description_ko: obj['description_ko'].trim(),
     confidence: Math.max(0, Math.min(1, confidence)),
+    ...readPhotoDetails(obj),
   };
 }
 

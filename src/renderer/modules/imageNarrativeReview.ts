@@ -281,6 +281,8 @@ const CATEGORY_LABELS: Record<InferenceMode, string> = {
   daily: '일상',
   review: '리뷰',
   cafe: '카페',
+  work: '우리 시공·작업',
+  promo: '우리 업체 홍보',
   auto: '자동',
 };
 

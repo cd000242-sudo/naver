@@ -16,6 +16,7 @@ import { guardInferenceResults } from './hallucinationGuard.js';
 import { buildNarrativeSections } from './sectionBuilder.js';
 import { inferImage } from '../visionInference/visionRouter.js';
 import { withPhotoOrdinal } from '../context.js';
+import { businessModeOf } from '../sceneModes.js';
 import { summarizeProviderFailures } from '../../errors/providerFailureReason.js';
 import type {
   EnrichedInferenceResponse,
@@ -172,6 +173,8 @@ function buildHeading(key: string, items: EnrichedInferenceResponse[]): string {
 function detectDominantMode(
   results: readonly EnrichedInferenceResponse[],
 ): InferenceMode {
+  const business = businessModeOf(results);
+  if (business) return business;
   const counts: Partial<Record<InferenceMode, number>> = {};
   for (const r of results) {
     const st = r.result.scene_type;

@@ -58,7 +58,8 @@ const MODE_FOCUS: Record<string, string> = {
    - 구매를 망설이는 이유를 짚고 결정을 돕는 동선이 있는가`,
   photo: `이 글은 "사진 기반" 글쓰기입니다. 자기비평에서 다음을 특히 끌어올리세요.
    - 본문이 실제 이미지/장면과 일관되는가 (없는 사실을 지어내지 않음)
-   - 사진을 직접 본 사람의 시선·경험으로 서술되는가`,
+   - 독자가 보고 있는 사진을 말로 다시 설명한 줄이 없는가 (보이는 것 말고 그때 일을 말한다)
+   - 재료에 없는 맛·냄새·소리·느낌을 지어 붙이지 않았는가`,
 };
 
 /** Normalize the app's mode label to a MODE_FOCUS key, or undefined when there is no match. */

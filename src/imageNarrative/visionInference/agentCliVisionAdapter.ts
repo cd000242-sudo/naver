@@ -25,6 +25,7 @@ import { stagedImageName } from '../../agentCli/imageStaging.js';
 import { extractExifFromBuffer } from '../inferenceAggregator/exifEnricher.js';
 import { buildPlanFromEnriched, type ImageInput } from '../inferenceAggregator/aggregator.js';
 import { formatImageNarrativeContext } from '../context.js';
+import { INFERENCE_MODES, isInferenceMode, PHOTO_DETAIL_FIELDS, PHOTO_KIND_GUIDE, readPhotoDetails, SCENE_CHOICES, WORK_STAGES } from '../sceneModes.js';
 import type {
   EnrichedInferenceResponse,
   ImageInferenceResult,
@@ -36,7 +37,6 @@ import type {
 
 const LOG = '[AgentCliVision]';
 const DEFAULT_TIMEOUT_MS = 240_000;
-const SCENE_TYPES: readonly InferenceMode[] = ['travel', 'food', 'lodging', 'daily', 'review', 'cafe', 'auto'];
 
 export type AgentVisionProvider = 'agent-claude' | 'agent-codex';
 
@@ -85,19 +85,19 @@ ${fileList}
 사용자 힌트에서 "N번" / "N~M번" 사진은 위 목록의 N번째 파일(photo-0N)을 뜻합니다. 번호 묶음의 상황 설명을 해당 사진들의 해석에 우선 적용하세요.
 
 # 각 사진에 대해 판정할 항목
-- scene_type: travel|food|lodging|daily|review|cafe|auto 중 하나
+- scene_type: ${SCENE_CHOICES} 중 하나
 - location_hint: 한국어 장소 설명 (사진에서 확인 불가하면 빈 문자열, 배경만 보고 추측 금지)
 - food_items: 정확히 식별되는 음식명 배열 (음식 사진이 아니면 [])
 - mood_keywords: 분위기 키워드 한국어 배열
-- description_ko: 블로그 본문에 쓸 1~2문장 한국어 캡션 (실제로 보이는 것만)
 - confidence: 0.0~1.0 (확신 못하면 낮게)
+${PHOTO_KIND_GUIDE}
 
 ⚠️ 규칙: 확실하지 않은 정보는 절대 추측하지 마세요. 인물 신원 추측 금지.
 ${contextBlock ? `\n# 사용자 힌트\n${contextBlock}\n` : ''}
 # 출력 형식 — 아래 JSON 객체 하나만 출력 (다른 텍스트/마크다운 금지)
 {
   "results": [
-    {"index": 1, "scene_type": "...", "location_hint": "...", "food_items": [], "mood_keywords": [], "description_ko": "...", "confidence": 0.8}
+    {"index": 1, "scene_type": "...", "location_hint": "...", "food_items": [], "mood_keywords": [], "description_ko": "...", "confidence": 0.8, "visible_text": "", "work_stage": "none", "work_part": ""}
   ]
 }
 results 배열은 사진 목록과 같은 순서로 ${fileNames.length}개 항목이어야 합니다.`;
@@ -116,14 +116,17 @@ export function buildAgentVisionSchema(count: number): Record<string, unknown> {
           type: 'object',
           properties: {
             index: { type: 'integer' },
-            scene_type: { type: 'string', enum: [...SCENE_TYPES] },
+            scene_type: { type: 'string', enum: [...INFERENCE_MODES] },
             location_hint: { type: 'string' },
             food_items: { type: 'array', items: { type: 'string' } },
             mood_keywords: { type: 'array', items: { type: 'string' } },
             description_ko: { type: 'string' },
             confidence: { type: 'number' },
+            visible_text: { type: 'string' },
+            work_stage: { type: 'string', enum: [...WORK_STAGES] },
+            work_part: { type: 'string' },
           },
-          required: ['index', 'scene_type', 'location_hint', 'food_items', 'mood_keywords', 'description_ko', 'confidence'],
+          required: ['index', 'scene_type', 'location_hint', 'food_items', 'mood_keywords', 'description_ko', 'confidence', ...PHOTO_DETAIL_FIELDS],
           additionalProperties: false,
         },
       },
@@ -153,12 +156,13 @@ export function parseAgentVisionResults(text: string, count: number): Array<Imag
       const sceneRaw = String((raw as any).scene_type || 'auto');
       const confidenceRaw = Number((raw as any).confidence);
       return {
-        scene_type: (SCENE_TYPES as readonly string[]).includes(sceneRaw) ? (sceneRaw as InferenceMode) : 'auto',
+        scene_type: isInferenceMode(sceneRaw) ? sceneRaw : 'auto',
         location_hint: String((raw as any).location_hint || '').trim(),
         food_items: Array.isArray((raw as any).food_items) ? (raw as any).food_items.map(String) : [],
         mood_keywords: Array.isArray((raw as any).mood_keywords) ? (raw as any).mood_keywords.map(String) : [],
         description_ko: description,
         confidence: Number.isFinite(confidenceRaw) ? Math.min(1, Math.max(0, confidenceRaw)) : 0.5,
+        ...readPhotoDetails(raw),
       };
     });
   } catch {

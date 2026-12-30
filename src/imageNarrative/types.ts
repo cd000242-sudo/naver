@@ -20,7 +20,14 @@ export type InferenceMode =
   | 'daily'
   | 'review'
   | 'cafe'
+  /** A job done by a shop: before / during / after. */
+  | 'work'
+  /** A picture made to advertise: flyer, price list, banner. */
+  | 'promo'
   | 'auto';
+
+/** Where in the job a work photo was taken; 'none' for every other photo. */
+export type PhotoWorkStage = 'none' | 'before' | 'during' | 'after';
 
 // ---------------------------------------------------------------------------
 // Vision Provider
@@ -160,6 +167,12 @@ export interface ImageInferenceResult {
    * Values below 0.6 trigger the hallucination guard in the UI.
    */
   readonly confidence: number;
+  /** Words printed in the picture (sign, menu board, flyer), exactly as they stand. Absent when there are none. */
+  readonly visible_text?: string;
+  /** Work photos only. */
+  readonly work_stage?: PhotoWorkStage;
+  /** Work photos only: what was photographed ("욕실 바닥"). */
+  readonly work_part?: string;
 }
 
 /**

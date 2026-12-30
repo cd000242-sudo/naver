@@ -1452,6 +1452,8 @@ contextBridge.exposeInMainWorld('api', {
     plan?: unknown;
     reviewEdits?: unknown;
     manualTitle?: string;
+    planOnly?: boolean;
+    businessInfo?: unknown;
     requestId?: string;
   }): Promise<{ success: boolean; cancelled?: boolean; plan?: any; content?: any; imageMap?: Record<string, any[]>; message?: string }> =>
     ipcRenderer.invoke('vision:infer-and-write', payload),

@@ -64,20 +64,20 @@ function makePlan(mode: InferenceMode = 'travel'): NarrativePlan {
 
 const MOCK_AI_RESPONSE = JSON.stringify({
   title: '홍대 여행기 — 활기찬 거리를 걷다',
-  introduction: '오랜만에 홍대를 방문했어요. 설레는 마음으로 골목에 들어섰습니다.',
+  introduction: '오랜만에 홍대를 갔어요. 2번 출구가 막혀서 돌아 나갔습니다.',
   sections: [
     {
       heading: '도착, 첫인상',
-      content: '홍대 입구역에서 내렸을 때 느낀 첫 인상은 정말 특별했어요.\n\n사람들의 활기찬 에너지가 느껴졌습니다.',
+      content: '홍대 입구역에서 내리니까 사람이 정말 많았어요.\n\n평일 낮인데도 줄 서서 나갔습니다.',
       imageRef: 'img-001',
     },
     {
       heading: '골목 탐방',
-      content: '좁은 골목을 따라 걷다 보니 작은 카페들이 눈에 들어왔어요.\n\n각자의 개성이 넘치는 가게들이 매력적이었습니다.',
+      content: '좁은 골목으로 꺾었더니 작은 카페가 세 집 붙어 있었어요.\n\n가게마다 간판 글씨가 달라서 하나씩 읽고 다녔습니다.',
       imageRef: 'img-002',
     },
   ],
-  conclusion: '홍대는 언제 가도 새로운 매력이 있는 곳이에요. 다음에 또 오고 싶습니다.',
+  conclusion: '다음에는 평일 아침에 가 보려고요. 그때는 덜 막히겠죠.',
   tags: ['홍대', '서울여행', '데이트코스', '카페거리', '주말여행'],
   seoKeyword: '홍대 여행',
 });
@@ -388,7 +388,7 @@ describe('buildNarrativeContent — mode routing', () => {
     delete process.env['GEMINI_API_KEY'];
   });
 
-  const modes: InferenceMode[] = ['travel', 'food', 'lodging', 'daily', 'review'];
+  const modes: InferenceMode[] = ['travel', 'food', 'lodging', 'daily', 'review', 'cafe', 'work', 'promo', 'auto'];
 
   for (const mode of modes) {
     it(`handles mode: ${mode}`, async () => {

@@ -3917,6 +3917,39 @@ select option {
   display: block;
   margin-bottom: 0.6rem;
 }
+/* [2026-12-30] What the photos are for. The shop form button shows up for a shop's photos only. */
+.image-narrative-kind-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+.image-narrative-kind-row .image-narrative-context-title {
+  margin: 0;
+}
+.image-narrative-kind-row select,
+.image-narrative-kind-row button {
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-medium);
+  background: var(--bg-primary);
+  color: var(--text-strong);
+  font-size: 0.92rem;
+}
+.image-narrative-kind-row select {
+  flex: 1 1 180px;
+  max-width: 320px;
+}
+.image-narrative-kind-row button {
+  display: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+.image-narrative-kind-row:has(option[value="work"]:checked, option[value="promo"]:checked) button,
+.image-narrative-kind-row:is([data-read-kind="work"], [data-read-kind="promo"]):has(option[value=""]:checked) button {
+  display: inline-block;
+}
 .image-narrative-context-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

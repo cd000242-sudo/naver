@@ -14,6 +14,7 @@ import OpenAI from 'openai';
 import { VISION_MODELS } from '../../runtime/modelRegistry.js';
 import { openaiRpmThrottler } from '../../utils/openaiRpmThrottler.js';
 import { getSystemPrompt, getUserInstruction } from './inferencePrompts.js';
+import { INFERENCE_MODES, isInferenceMode, PHOTO_DETAIL_FIELDS, readPhotoDetails, WORK_STAGES } from '../sceneModes.js';
 import type {
   InferenceContext,
   InferenceOptions,
@@ -29,7 +30,7 @@ const OPENAI_RESPONSE_SCHEMA = {
   properties: {
     scene_type: {
       type: 'string',
-      enum: ['travel', 'food', 'lodging', 'daily', 'review', 'cafe', 'auto'],
+      enum: [...INFERENCE_MODES],
     },
     location_hint: { type: 'string' },
     food_items: {
@@ -42,6 +43,9 @@ const OPENAI_RESPONSE_SCHEMA = {
     },
     description_ko: { type: 'string' },
     confidence: { type: 'number', minimum: 0, maximum: 1 },
+    visible_text: { type: 'string' },
+    work_stage: { type: 'string', enum: [...WORK_STAGES] },
+    work_part: { type: 'string' },
   },
   required: [
     'scene_type',
@@ -50,6 +54,7 @@ const OPENAI_RESPONSE_SCHEMA = {
     'mood_keywords',
     'description_ko',
     'confidence',
+    ...PHOTO_DETAIL_FIELDS,
   ],
   additionalProperties: false,
 };
@@ -69,12 +74,8 @@ function validateResult(raw: unknown): ImageInferenceResult {
 
   const obj = raw as Record<string, unknown>;
 
-  const VALID_MODES = new Set([
-    'travel', 'food', 'lodging', 'daily', 'review', 'cafe', 'auto',
-  ]);
-
   const scene_type = String(obj['scene_type'] ?? 'auto');
-  if (!VALID_MODES.has(scene_type)) {
+  if (!isInferenceMode(scene_type)) {
     throw new Error(`Invalid scene_type from OpenAI: ${scene_type}`);
   }
 
@@ -92,12 +93,13 @@ function validateResult(raw: unknown): ImageInferenceResult {
     : [];
 
   return {
-    scene_type: scene_type as ImageInferenceResult['scene_type'],
+    scene_type,
     location_hint: String(obj['location_hint'] ?? ''),
     food_items,
     mood_keywords,
     description_ko: String(obj['description_ko'] ?? ''),
     confidence: Math.max(0, Math.min(1, confidence)),
+    ...readPhotoDetails(obj),
   };
 }
 

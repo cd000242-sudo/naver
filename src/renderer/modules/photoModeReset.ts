@@ -18,6 +18,7 @@ const PHOTO_RESULT_PANEL_IDS = ['image-narrative-review-panel'] as const;
 
 /** 사진 모드 상황 입력칸들. 화면(index.html)과 _readPhotoContext 가 쓰는 id 그대로. */
 const PHOTO_CONTEXT_FIELD_IDS = [
+  'image-narrative-kind',
   'image-narrative-context-time',
   'image-narrative-context-people',
   'image-narrative-context-place',

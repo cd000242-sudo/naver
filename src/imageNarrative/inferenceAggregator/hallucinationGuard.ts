@@ -17,6 +17,7 @@ import type {
   InferenceMode,
   ImageInferenceResult,
 } from '../types.js';
+import { INFERENCE_MODES } from '../sceneModes.js';
 
 // ---------------------------------------------------------------------------
 // Output types
@@ -145,7 +146,10 @@ const MODE_SCENE_COMPAT: Record<InferenceMode, readonly InferenceMode[]> = {
   daily: ['daily', 'travel', 'food', 'cafe', 'auto'],
   review: ['review', 'food', 'lodging', 'auto'],
   cafe: ['cafe', 'food', 'auto'],
-  auto: ['travel', 'food', 'lodging', 'daily', 'review', 'cafe', 'auto'],
+  // A shop sends whatever it has: the job, the flyer, the shop front, the finished dish.
+  work: INFERENCE_MODES,
+  promo: INFERENCE_MODES,
+  auto: INFERENCE_MODES,
 };
 
 function isModeCompatible(

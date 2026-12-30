@@ -1,6 +1,8 @@
 import { normalizeImageNarrativeContext } from './context.js';
 import type { ImageNarrativeContext, InferenceMode, NarrativePlan } from './types.js';
 import type { NarrativeReviewEditsById } from './reviewEdits.js';
+import { isInferenceMode } from './sceneModes.js';
+import type { BusinessInfoPromptInput } from '../content/businessInfoPromptBlock.js';
 import { splitToneStyle, type SentenceEnding } from '../content/sentenceEnding.js';
 
 export type SupportedVisionProvider = 'gemini' | 'openai';
@@ -26,6 +28,10 @@ export interface NormalizedInferAndWritePayload {
   readonly context?: ImageNarrativeContext;
   readonly plan?: NarrativePlan;
   readonly reviewEdits?: NarrativeReviewEditsById;
+  /** Look at the photos only; the article is written when the person asks for it. */
+  readonly planOnly?: boolean;
+  /** The saved shop form. Used for work and promotional photos only. */
+  readonly businessInfo?: BusinessInfoPromptInput;
 }
 
 const MIN_IMAGES = 3;
@@ -38,16 +44,6 @@ const VALID_MIME_TYPES = new Set([
   'image/webp',
   'image/gif',
 ]);
-const VALID_MODES = new Set<InferenceMode>([
-  'travel',
-  'food',
-  'lodging',
-  'daily',
-  'review',
-  'cafe',
-  'auto',
-]);
-
 export function normalizeInferAndWritePayload(
   payload: unknown,
 ): NormalizedInferAndWritePayload {
@@ -79,6 +75,8 @@ export function normalizeInferAndWritePayload(
     context: normalizeImageNarrativeContext(payload['context']),
     plan: normalizePlan(payload['plan']),
     reviewEdits: normalizeReviewEdits(payload['reviewEdits']),
+    ...(payload['planOnly'] === true ? { planOnly: true } : {}),
+    ...normalizeBusinessInfo(payload['businessInfo']),
   };
 }
 
@@ -87,7 +85,7 @@ export function normalizeVisionProvider(value: unknown): SupportedVisionProvider
 }
 
 function normalizeMode(value: unknown): InferenceMode {
-  return VALID_MODES.has(value as InferenceMode) ? value as InferenceMode : 'auto';
+  return isInferenceMode(value) ? value : 'auto';
 }
 
 function normalizeImagePayload(
@@ -168,7 +166,7 @@ function normalizePlan(value: unknown): NarrativePlan | undefined {
   if (!Array.isArray(value['sections']) || !Array.isArray(value['orderedResults'])) {
     return undefined;
   }
-  if (!VALID_MODES.has(value['mode'] as InferenceMode)) return undefined;
+  if (!isInferenceMode(value['mode'])) return undefined;
   return value as unknown as NarrativePlan;
 }
 
@@ -182,8 +180,8 @@ function normalizeReviewEdits(value: unknown): NarrativeReviewEditsById | undefi
       imageId,
       {
         caption: readString(edit, 'caption'),
-        category: VALID_MODES.has(edit['category'] as InferenceMode)
-          ? edit['category'] as InferenceMode
+        category: isInferenceMode(edit['category'])
+          ? edit['category']
           : undefined,
         locationHint: readString(edit, 'locationHint'),
         takenAt: readString(edit, 'takenAt'),
@@ -193,6 +191,19 @@ function normalizeReviewEdits(value: unknown): NarrativeReviewEditsById | undefi
   }
 
   return entries.length > 0 ? Object.fromEntries(entries) : undefined;
+}
+
+const BUSINESS_FIELDS: ReadonlyArray<keyof BusinessInfoPromptInput> = [
+  'name', 'phone', 'kakao', 'address', 'hours', 'serviceArea', 'region', 'extra', 'promoTarget', 'industry', 'faq', 'blogOwner', 'researchUrl',
+];
+
+/** Text fields only; a form without a name or an industry is an empty form. */
+function normalizeBusinessInfo(value: unknown): { readonly businessInfo?: BusinessInfoPromptInput } {
+  if (!isRecord(value)) return {};
+  const businessInfo: BusinessInfoPromptInput = Object.fromEntries(
+    BUSINESS_FIELDS.flatMap((key) => { const text = readString(value, key); return text ? [[key, text]] : []; }),
+  );
+  return businessInfo.name || businessInfo.industry ? { businessInfo } : {};
 }
 
 function readString(obj: Record<string, unknown>, key: string): string | undefined {

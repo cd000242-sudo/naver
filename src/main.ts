@@ -11031,7 +11031,7 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
   try {
     const { normalizeInferAndWritePayload } = await import('./imageNarrative/inferAndWriteInput.js');
     const { aggregateInferences } = await import('./imageNarrative/inferenceAggregator/aggregator.js');
-    const { buildNarrativeContent } = await import('./imageNarrative/narrativeBuilder/builder.js');
+    const { buildPlacedNarrative } = await import('./imageNarrative/narrativeBuilder/builder.js');
     const { mapInferencesToImageMap } = await import('./imageNarrative/placement/inferenceImageMapper.js');
     const { applyReviewEditsToPlan } = await import('./imageNarrative/reviewEdits.js');
 
@@ -11116,15 +11116,24 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
       });
     }
     throwIfVisionInferAborted(inferSignal);
-    const plan = applyReviewEditsToPlan(inferredPlan, normalized.reviewEdits);
+    const reviewedPlan = applyReviewEditsToPlan(inferredPlan, normalized.reviewEdits);
+    // A kind the person picked wins over what the engine took the photos for.
+    const plan = normalized.mode === 'auto' ? reviewedPlan : { ...reviewedPlan, mode: normalized.mode };
+    // "추론 시작" only looks at the photos. It used to write a whole article as well and throw it away.
+    if (normalized.planOnly) {
+      console.log(`[Main] vision:infer-and-write — 사진만 읽음 (${plan.mode}, ${plan.orderedResults.length}장)`);
+      return { success: true, plan, content: null, imageMap: {} };
+    }
 
-    const content = await buildNarrativeContent(plan, {
+    const { content, sections: placedSections } = await buildPlacedNarrative(plan, {
       provider: textProvider as any,
       textModel: narrativeTextModel,
       targetChars: normalized.targetChars,
       toneStyle: normalized.toneStyle,
       sentenceEnding: normalized.sentenceEnding,
       context: normalized.context,
+      businessInfo: normalized.businessInfo,
+      photoOrder: normalized.images.map((img) => img.imageId),
       agentProductPolicyContext: productPolicyContext,
       signal: inferSignal,
     });
@@ -11134,26 +11143,16 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
       applyManualTitleOverrideInPlace(content as any, manualTitle);
     }
 
+    // The placed sections carry the headings of the article itself, so every photo lands under the words written for it.
     const imageMap = mapInferencesToImageMap(
-      plan,
+      { ...plan, sections: placedSections },
       normalized.images.map((img) => img.imageId),
     );
 
-    // Re-key image headings to the FINAL article's 소제목. The narrative builder lets the
-    // AI rewrite section headings while writing, so the plan heading (e.g. "강남 노블발렌티
-    // 삼성", location-based) differs from the body 소제목 (e.g. "입맛 돋우는 첫 접시"). Align by
-    // section index so 이미지 관리탭 groups each photo under the same 소제목 shown in the body.
-    const articleHeadings: Array<{ title?: string }> =
-      Array.isArray((content as any)?.headings) ? (content as any).headings : [];
     const imageMapObj: Record<string, Array<{ blobId?: string; filePath?: string; previewDataUrl?: string; heading?: string }>> = {};
-    let imgSectionIdx = 0;
-    imageMap.forEach((imgs, planHeading) => {
-      const articleTitle = articleHeadings[imgSectionIdx]?.title?.trim() || planHeading;
-      imageMapObj[articleTitle] = imgs.map((img) => ({ ...img, heading: articleTitle }));
-      imgSectionIdx += 1;
-    });
+    imageMap.forEach((imgs, heading) => { imageMapObj[heading] = [...imgs]; });
 
-    console.log(`[Main] vision:infer-and-write — 완료 (섹션 ${plan.sections.length}개, 이미지 ${imageMap.size}개 소제목)`);
+    console.log(`[Main] vision:infer-and-write — 완료 (섹션 ${placedSections.length}개, 이미지 ${imageMap.size}개 소제목)`);
     // [v2.11.5] Quick Mode Panel 2 review UI 는 plan (NarrativePlan) 객체를 그대로 사용한다.
     // plan은 모두 plain JSON serialisable — Map/Buffer 없음 (orderedResults는 exif/result/imageId).
     return { success: true, plan, content, imageMap: imageMapObj };
