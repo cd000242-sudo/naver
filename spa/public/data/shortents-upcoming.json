@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T03:00:16.536Z",
+ "builtAt": "2026-12-30T03:10:20.002Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,261 +8,325 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
+  {
+   "keyword": "두나무",
+   "sources": [
+    "google"
+   ],
+   "articles90": 87,
+   "recent20": 87,
+   "press": 52,
+   "firstArticleAt": "2026-12-30T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"플랫폼 독점 우려 차단\"…공정위, 네이버파이낸셜-두나무 기업결합 '불...",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-30T03:08:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231818"
+    },
+    {
+     "title": "[네이버·두나무 결합 불허] 세계는 디지털 금융 영토전쟁…국내 시장 ...",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-30T03:06:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158763"
+    },
+    {
+     "title": "공정위, 네이버파이낸셜·두나무 결합 불허…경쟁제한 우려",
+     "press": "fetv.co.kr",
+     "publishedAt": "2026-12-30T03:06:00.000Z",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=316185"
+    }
+   ]
+  },
   {
    "keyword": "조희대 탄핵심판",
    "sources": [
     "daum"
    ],
-   "articles90": 48,
-   "recent20": 9,
-   "press": 38,
-   "firstArticleAt": "2026-12-30T01:44:00.000Z",
+   "articles90": 45,
+   "recent20": 11,
+   "press": 39,
+   "firstArticleAt": "2026-12-30T01:56:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "조희대 측 \"탄핵소추 주된 목적은 재판 불만…나머지는 잔가지\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-30T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145340?sid=102"
+     "title": "민주, ‘최민희·조희대’ 내홍으로 계파 갈등 격화",
+     "press": "siminilbo.co.kr",
+     "publishedAt": "2026-12-30T03:08:00.000Z",
+     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160271182460379"
     },
     {
-     "title": "조희대 탄핵소추단인 김의겸이 한 말 \"저는 사실 그렇게까지는...\"",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-30T02:58:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187657"
+     "title": "與, 조희대 탄핵심판 국민 공감대 총력",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-30T03:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796516"
     },
     {
-     "title": "헌재 첫 심리 하루 만에...국회 소추단 김의겸 \"조희대 탄핵 인용, 그렇...",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-30T02:56:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197186"
+     "title": "헌재 “내달 12일 이후 변론기일 지정”… 탄핵심판 朴·尹때보다 늘어...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-30T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843565?sid=102"
     }
    ]
   },
   {
-   "keyword": "백현 엑소 계약 종료",
+   "keyword": "태릉CC 세계유산평가 완료",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 29,
-   "recent20": 3,
+   "articles90": 31,
+   "recent20": 5,
    "press": 27,
-   "firstArticleAt": "2026-12-30T01:34:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-30T02:30:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "첸·백현·시우민, 결국 팀 떠난다...SM \"더 이상 엑소 멤버 아냐\"",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-30T02:58:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62761"
+     "title": "태릉CC, 세계유산영향평가 완료… 최고 15층 제한 6800가구 짓는다",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-30T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843531?sid=101"
     },
     {
-     "title": "첸백시, 2027년 1월 엑소 탈퇴…팀은 6인 체제 재편",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-30T02:56:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252568"
-    },
-    {
-     "title": "이름도 못 쓴다…SM, 첸백시와 결별 공식화 \"내년 1월 8일부터 엑소 멤버...",
-     "press": "mhnse.com",
+     "title": "태릉CC 공공주택사업, 세계유산영향평가 통과…2029년 9월 착공 목표",
+     "press": "newspim.com",
      "publishedAt": "2026-12-30T02:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000502909"
+     "link": "https://www.newspim.com/news/view/20261230000668"
+    },
+    {
+     "title": "태릉CC, 2029년 6800호 공급 첫삽... 주민 반발은 넘어야 할 산",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-30T02:52:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261230508041?OutUrl=naver"
     }
    ]
   },
   {
-   "keyword": "베스티 해외 음원 유통 대응",
+   "keyword": "베스티, 연애의 조건 무단 유통 대응",
    "sources": [
     "nate"
    ],
-   "articles90": 28,
+   "articles90": 25,
    "recent20": 2,
-   "press": 27,
-   "firstArticleAt": "2026-12-30T01:33:00.000Z",
-   "exclusive": true,
+   "press": 24,
+   "firstArticleAt": "2026-12-30T01:42:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "13년 만에 역주행인데…베스티 '연애의 조건', 해외 음원 무단 유통 피해",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-30T03:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000329054"
+    },
+    {
+     "title": "베스티, 음원 무단 유통 정황…법적 대응 예고",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-30T03:02:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313606"
+    },
     {
      "title": "13년 만에 역주행한 베스티 '연애의 조건'…해외 무단 유통 정황 포착",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-30T02:49:00.000Z",
      "link": "https://m.entertain.naver.com/article/119/0003172254"
-    },
-    {
-     "title": "13년 만에 역주행한 베스티, ‘연애의 조건’ 해외 흥행에 찬물 끼얹을...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-30T02:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005659715"
-    },
-    {
-     "title": "베스티, 역주행 음원 무단 유통 피해…“부당이득 반환·민형사상 대응...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-30T02:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001151800"
     }
    ]
   },
   {
-   "keyword": "홈플러스 김병주 불기소",
+   "keyword": "장동혁 대표와 대학생들",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 27,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-30T01:34:00.000Z",
+   "articles90": 62,
+   "recent20": 7,
+   "press": 20,
+   "firstArticleAt": "2026-12-30T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토] '시국선언 대학생들에게 법치회복 해결책을 묻다'",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-30T03:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461951"
+    },
+    {
+     "title": "장동혁 \"대학생들, 정파 아닌 민주주의 위해 일어서...세대교체 물결\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-30T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453931?sid=100"
+    },
+    {
+     "title": "[포토] 대학생들 앞 축사하는 장동혁 대표",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-30T03:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461949"
+    }
+   ]
+  },
+  {
+   "keyword": "홈플러스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 21,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-30T01:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "홈플러스 전단채 의혹 김병주 혐의없음…7명 불구속기소",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-30T03:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796507"
+    },
+    {
+     "title": "'홈플러스 사태' 피해자들 \"MBK 김병주 법정 세워달라\"‥불기소에 항고",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-30T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545317?sid=102"
+    },
     {
      "title": "\"왜 김병주만 책임 벗어나나\"…홈플러스 피해자들, 불기소 처분에 항고",
      "press": "sisajournal.com",
      "publishedAt": "2026-12-30T02:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/586/0000145342?sid=102"
-    },
-    {
-     "title": "홈플러스 피해자들, MBK 김병주 불기소에 항고",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-30T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453924?sid=102"
-    },
-    {
-     "title": "홈플러스 피해자들, 김병주 MBK 회장 불기소에 항고…\"수용 불가\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-30T02:40:00.000Z",
-     "link": "https://www.ajunews.com/view/20261230111515654"
     }
    ]
   },
   {
-   "keyword": "서울 이랜드, 일본인 감독 선임",
+   "keyword": "미국 쿠바 공습 유엔",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-30T01:31:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-30T01:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "K리그 첫 일본인 감독 등장...이랜드 도다 감독 선임",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-30T02:44:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/410/0001151804"
+     "title": "美 “쿠바, 카리브해의 후티 되도록 방관안해”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-30T03:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843561?sid=104"
     },
     {
-     "title": "서울 이랜드, 제9대 사령탑에 ‘J리그 공격 전술가’ 토다 미츠히로 감...",
-     "press": "news.monsterzym.com",
-     "publishedAt": "2026-12-30T02:43:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/409/0000023166"
+     "title": "미국 성토장 된 유엔 안보리‥미국 \"본토 보호\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-30T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545318?sid=104"
     },
     {
-     "title": "이랜드, 도다 감독 선임…K리그 첫 일본인 사령탑",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-30T02:14:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/028/0002839168"
+     "title": "정부, 美 쿠바 공습에 \"추가 확전 우려…평화적 해결 촉구\"",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-30T02:52:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1327583"
     }
    ]
   },
   {
-   "keyword": "중환자실 적정성 평가",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-30T01:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중환자실 1등급 종합병원 17%뿐…72%는 수도권에 몰렸다",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372367?sid=105"
-    },
-    {
-     "title": "중환자실 1등급 10곳 중 7곳 수도권 집중 심화…광주 전남대·조선대병...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-30T02:29:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100897"
-    },
-    {
-     "title": "중환자실 인력·시설 개선에도 지역 격차 여전…1등급 의료기관 72% 수도...",
-     "press": "rapportian.com",
-     "publishedAt": "2026-12-30T02:28:00.000Z",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=244246"
-    }
-   ]
-  },
-  {
-   "keyword": "대학생들과 장동혁 대표",
+   "keyword": "LG전자 Z세대 AI 전시",
    "sources": [
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 13,
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
    "firstArticleAt": "2026-12-30T01:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 대학생들과 인사하는 장동혁 대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-30T02:54:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461945"
+     "title": "LG전자, AI 가전이 돌려준 시간…대학생과 아트 전시",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-30T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/117/0004137080?sid=105"
     },
     {
-     "title": "국힘 \"대학생 목소리에서 법치 회복 길 찾겠다\" … 시국선언 대학생들과...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-30T02:38:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050124.html"
+     "title": "LG전자, 대학생과 AI 미래 일상 그린다…금성전파사서 AI 아트 전시",
+     "press": "efnews.co.kr",
+     "publishedAt": "2026-12-30T02:28:00.000Z",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=135183"
     },
     {
-     "title": "시국선언 대학생들 만난 장동혁 대표 [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-30T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000566503?sid=100"
+     "title": "LG전자, 대학생과 함께 AI 가전이 바꿀 미래 일상 선보인다",
+     "press": "e-science.co.kr",
+     "publishedAt": "2026-12-30T02:22:00.000Z",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143434"
     }
    ]
   },
   {
-   "keyword": "루비오 카스트로 통화",
+   "keyword": "도수치료 급여 기준 완화",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 11,
    "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-30T01:45:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-30T01:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "루비오 \"왜 쿠바만 국민이 지도자 못 뽑나\"…공습 목표는 '민주주의'",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-30T02:56:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908588"
+     "title": "도수치료 관리급여 기준 완화...수술·골절 발생 시 연 최대 48회 인정",
+     "press": "bosa.co.kr",
+     "publishedAt": "2026-12-30T03:04:00.000Z",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020097"
     },
     {
-     "title": "‘미국, 쿠바와 여전히 합의 원해’…루비오, 카스트로 손자와 통화",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-30T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002839183?sid=104"
+     "title": "도수치료 급여기준 완화…수술·골절·소아 사경 환자 연 최대 48회 인정",
+     "press": "rapportian.com",
+     "publishedAt": "2026-12-30T03:04:00.000Z",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=244257"
     },
     {
-     "title": "[美 쿠바 공습]루비오, 카스트로 손자와 접촉…정권 교체 협상 모색",
-     "press": "newsis.com",
+     "title": "허리 도수치료 24회 받고 어깨질환 생기면?…국민 반발에도 \"초과분 비...",
+     "press": "medigatenews.com",
      "publishedAt": "2026-12-30T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014414667?sid=104"
+     "link": "https://www.medigatenews.com/news/1852793707"
+    }
+   ]
+  },
+  {
+   "keyword": "첸 계약 종료",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-30T01:42:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SM \"첸백시, 내년 1월7일 계약 종료…엑소 '6인 완전체'로 재편\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-30T02:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014414625"
+    },
+    {
+     "title": "SM, 첸·백현·시우민 전속계약 종료 공식화... \"내년 1월부터 엑소 멤버...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-30T02:24:00.000Z",
+     "link": "https://www.insight.co.kr/news/587980"
+    },
+    {
+     "title": "엑소-첸백시, 1월7일 SM과 계약 종료…“명칭·이미지 사용불가”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-30T02:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/021/0002843504"
     }
    ]
   },
@@ -272,10 +336,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-30T01:35:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-30T01:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -302,10 +366,52 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 596,
-  "matched": 248,
-  "avgLeadMin": 306,
+  "flagged": 595,
+  "matched": 251,
+  "avgLeadMin": 276,
   "recent": [
+   {
+    "keyword": "mbc 방송연예대상",
+    "hitKeyword": "김연경 MBC 대상",
+    "hitAt": "2026-12-30T12:00:00+09:00",
+    "leadMin": 352
+   },
+   {
+    "keyword": "손태진, MBC 방송연예대상 수상",
+    "hitKeyword": "김연경 MBC 대상",
+    "hitAt": "2026-12-30T12:00:00+09:00",
+    "leadMin": 191
+   },
+   {
+    "keyword": "첸백시 전속계약 종료",
+    "hitKeyword": "첸백시 엑소 탈퇴",
+    "hitAt": "2026-12-30T12:00:00+09:00",
+    "leadMin": 70
+   },
+   {
+    "keyword": "서울 이랜드, 토다 감독 선임",
+    "hitKeyword": "서울 이랜드 감독 선임",
+    "hitAt": "2026-12-30T12:00:00+09:00",
+    "leadMin": 50
+   },
+   {
+    "keyword": "서울 이랜드, 일본인 감독 선임",
+    "hitKeyword": "서울 이랜드 감독 선임",
+    "hitAt": "2026-12-30T12:00:00+09:00",
+    "leadMin": 30
+   },
+   {
+    "keyword": "루비오 카스트로 통화",
+    "hitKeyword": "카스트로 생포 대비 지시",
+    "hitAt": "2026-12-30T12:00:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "첸백시 엑소 탈퇴",
+    "hitKeyword": "첸백시 엑소 탈퇴",
+    "hitAt": "2026-12-30T12:00:00+09:00",
+    "leadMin": 20
+   },
    {
     "keyword": "총학생회",
     "hitKeyword": "제주대 총학생회장 탄핵",
@@ -322,48 +428,6 @@
     "keyword": "화재",
     "hitKeyword": "선화동 화재",
     "hitAt": "2026-12-30T11:00:00+09:00",
-    "leadMin": 101
-   },
-   {
-    "keyword": "삼성전자 게이밍 모니터 출시",
-    "hitKeyword": "김구라 삼성전자 투자 조언",
-    "hitAt": "2026-12-30T11:00:00+09:00",
-    "leadMin": 50
-   },
-   {
-    "keyword": "비연예인 3월 결혼",
-    "hitKeyword": "박병은 3월 결혼",
-    "hitAt": "2026-12-30T11:00:00+09:00",
-    "leadMin": 50
-   },
-   {
-    "keyword": "삼성전자 오디세이 공개",
-    "hitKeyword": "김구라 삼성전자 투자 조언",
-    "hitAt": "2026-12-30T11:00:00+09:00",
-    "leadMin": 30
-   },
-   {
-    "keyword": "대전 선화동 화재",
-    "hitKeyword": "선화동 화재",
-    "hitAt": "2026-12-30T11:00:00+09:00",
-    "leadMin": 20
-   },
-   {
-    "keyword": "이스라엘",
-    "hitKeyword": "이스라엘 쿠바 첩보 전달",
-    "hitAt": "2026-12-30T10:30:00+09:00",
-    "leadMin": 2406
-   },
-   {
-    "keyword": "정관장 LG 역전승",
-    "hitKeyword": "정관장 LG 역전승",
-    "hitAt": "2026-12-30T10:30:00+09:00",
-    "leadMin": 735
-   },
-   {
-    "keyword": "유재석 결혼식 하객 2천명 아비규환",
-    "hitKeyword": "하정우 차정원 결혼식",
-    "hitAt": "2026-12-30T10:30:00+09:00",
     "leadMin": 101
    }
   ]
