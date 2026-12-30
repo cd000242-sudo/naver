@@ -19,6 +19,8 @@ import { compactPolicyContext } from './compactRecentPosts.js';
 import { resolveSentenceEnding, type SentenceEnding } from '../sentenceEnding.js';
 import { buildHookBlock, buildStudyBlock, screenTitles } from '../searchStudy/studyBlock.js';
 import type { SearchStudy } from '../searchStudy/studyTypes.js';
+import type { LivedStory } from '../livedStories/livedStories.js';
+import { buildStoryBlock } from '../livedStories/storyBlock.js';
 import { endingCards, endingLine } from './compactEndings.js';
 import { buildShapeBlock } from './compactShapes.js';
 import { COMPACT_ANGLE_RULES } from './compactAngleRules.js';
@@ -64,6 +66,8 @@ export interface CompactPromptInput {
   readonly engineNote?: string;
   /** What the result page and the gap study said (content/searchStudy). */
   readonly study?: SearchStudy | null;
+  /** What people going through this really wrote (content/livedStories); it stands at the end of rawText. */
+  readonly stories?: readonly LivedStory[] | null;
   /** Business posts: the filled-in business form, rendered. */
   readonly businessInfo?: string;
   readonly now?: Date;
@@ -174,6 +178,7 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
     hookBlock(input.hookHint),
     memo && `[글쓴이 메모]\n${COMPACT_MEMO_RULE}\n${JSON.stringify(memo)}`,
     clean(input.businessInfo),
+    buildStoryBlock(input.stories, shopping ? 'shopping' : input.mode === 'business' ? 'shop' : info ? 'search' : 'feed', { hasMemo: Boolean(memo), inMaterial: true }),
     info ? buildStudyBlock(input.study, today) : homefeed && buildHookBlock(input.study),
     clean(input.searchBrief),
     input.publicInfo && COMPACT_PUBLIC_INFO_RULE,

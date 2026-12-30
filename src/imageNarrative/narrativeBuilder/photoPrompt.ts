@@ -16,7 +16,8 @@ import { formatImageNarrativeContext, hasImageNarrativeContext } from '../contex
 import { isBusinessMode, stageName } from '../sceneModes.js';
 import type { ImageNarrativeContext, InferenceMode, InferenceResponse, NarrativePlan } from '../types.js';
 import { businessFacts } from '../../content/compactPrompt/compactBusinessFacts.js';
-import { closingBlock } from './photoClosing.js';
+import { storyReminder } from '../../content/livedStories/storyBlock.js';
+import { closingBlock, inviteOf } from './photoClosing.js';
 import { isUnknownPlace, photoNumbers } from './photoPlacement.js';
 import { photoStudyBlock, type PhotoStudy } from './photoStudy.js';
 
@@ -139,6 +140,7 @@ export function buildPhotoPrompt(plan: NarrativePlan, options: PhotoPromptOption
   const pick = (cards: readonly string[]): string => cards[Math.floor((options.random ?? Math.random)() * cards.length)] ?? cards[0] ?? '';
   const card = pick(endingCards(ending, place, Boolean(options.sentenceEnding)));
   const noNotes = !business && !hasImageNarrativeContext(options.context);
+  const given = [options.context?.notes, businessFacts(options.businessInfo), ...plan.orderedResults.map(({ result }) => result.visible_text)].filter(Boolean).join('\n');
   const facts = [
     '[이번 글]',
     `- 종류: ${MODE_NAMES[plan.mode]}`,
@@ -155,8 +157,9 @@ export function buildPhotoPrompt(plan: NarrativePlan, options: PhotoPromptOption
     shopBlock(plan, options.businessInfo),
     photoList(plan, photoNumbers(plan, options.photoOrder), options.context?.place),
     business ? photoStudyBlock(options.study) : '',
-    business ? closingBlock([options.context?.notes, businessFacts(options.businessInfo), ...plan.orderedResults.map(({ result }) => result.visible_text)].filter(Boolean).join('\n')) : '',
+    business ? closingBlock(given, inviteOf(options.businessInfo, given, plan.mode === 'work')) : '',
     business ? voiceLine(options.context) : '',
+    business ? storyReminder(options.study?.stories) : '',
     splitLine(plan, photoNumbers(plan, options.photoOrder), options.context?.place),
     buildEndingFinalBlock(options.sentenceEnding),
     'JSON 하나만 출력한다.',

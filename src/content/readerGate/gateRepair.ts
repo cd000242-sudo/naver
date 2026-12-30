@@ -5,6 +5,7 @@
 import { COMPACT_FACT_RULES } from '../compactPrompt/compactFactRules.js';
 import { COMPACT_MEMO_RULE } from '../compactPrompt/compactVoiceRules.js';
 import { deskEndingRule } from '../deskEdit/deskEndings.js';
+import { STORY_HEAD } from '../livedStories/storyBlock.js';
 import type { SentenceEnding } from '../sentenceEnding.js';
 import type { GateMode } from './gateReaders.js';
 
@@ -31,6 +32,10 @@ const QUOTE_MEND = `
 - 떼어 온 문장에 빠진 것이 있으면 그 문장에 채운다. "이것", "이 경우", "여기"는 이름으로 바꾼다. 예순 자에서 아흔 자쯤, 한 문장으로 끝낸다. 문장을 새로 보태기보다 있는 문장을 고친다. 모든 대목이 그런 문장으로 시작하지 않게 원래 자리를 지킨다.
 - "진 물음"은 검색 화면 맨 위에 뽑힌 다른 글들과 우리 글을 섞어 놓고 고르게 했더니 다른 글의 문장이 뽑힌 물음이다. 이것부터 고친다. 우리 글에서 그 물음에 답하는 문장을 찾아, 뽑힌 문장보다 조건과 값과 결과와 기준 시점이 또렷하게 고친다. 우리 글에 답이 없으면 그 이야기가 나온 자리에 한 문장을 넣는다. 뽑힌 문장을 옮기거나 낱말만 바꾸지 않고, 사실은 자료에 있는 것만 쓴다.`;
 
+/** The owner wants the reader to see himself in the post (2026-12-30); a reader in a hurry had it cut to one line of instruction. */
+const STORY_MEND = `
+- 자료의 ${STORY_HEAD}에서 온 장면(해 보고도 안 된 일을 그린 몇 문장)은 다른 글에 없는 대목이다. 거기서 나갔다고 하면 두세 문장으로 줄이고, 바로 뒤에 까닭이나 할 일이 이어지게 붙인다. 통째로 빼거나 방법만 적은 줄로 바꾸지 않는다. 글쓴이가 겪은 일로도 바꾸지 않는다.`;
+
 export function buildRepairPrompt(input: {
   readonly mode: GateMode;
   readonly article: string;
@@ -46,7 +51,7 @@ export function buildRepairPrompt(input: {
   return `너는 네이버 블로그 글을 내보내기 전에 마지막으로 손보는 사람이다. 방금 이 글을 처음 본 사람들이 휴대폰으로 읽고, 어디서 나가고 싶었는지 적어 주었다. 그 자리만 고친다. 글쓴이의 말투, 줄 모양, 좋은 줄은 그대로 둔다. 오늘은 ${input.today}이다.
 
 [고치는 차례]
-${feed ? FEED_MEND : SEARCH_MEND}${input.mode === 'mate' ? QUOTE_MEND : ''}
+${feed ? FEED_MEND : SEARCH_MEND}${input.mode === 'mate' ? QUOTE_MEND : ''}${input.material.includes(STORY_HEAD) ? STORY_MEND : ''}
 - 읽은 사람 말이라도 자료와 어긋나거나 글쓴이의 목소리를 지우게 되면 따르지 않는다. 솔직한 한마디, 혼잣말, 웃음, "근데", "좀"은 지우지 않는다.
 - 교훈, 충고, 감탄, 요약을 새로 넣지 않는다.
 - 줄을 빼거나 바꾸면 바로 다음 줄이 허공에 뜨는 일이 제일 많다. 다음 줄이 "근데", "그럼", "그래서", "본인은", "이건"으로 받거나 뺀 줄에 있던 것을 견주고 있으면, 그 다음 줄까지 한 덩어리로 옮겨 와서 같이 고친다. 한 문장이 여러 줄에 걸쳐 있으면 문장째로 옮긴다.

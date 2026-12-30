@@ -13,7 +13,7 @@ import { isBusinessMode } from '../sceneModes.js';
 import type { ImageNarrativeContext, NarrativePlan } from '../types.js';
 import { addMissingSentences, findMissing } from './photoAdd.js';
 import { mendPhotoLines } from './photoMend.js';
-import { closingWords, findWeakClosing, keepContact } from './photoClosing.js';
+import { closingWords, findWeakClosing, inviteOf, keepContact, withInvite } from './photoClosing.js';
 import { findBorrowed, findCaptions, findMissingNotes, findMissingVoice, findOpenQuestions, toldBy, withoutCaptions } from './photoNotes.js';
 import { photoNumbers, type PlacedArticle } from './photoPlacement.js';
 import { describePhoto, koreanDate } from './photoPrompt.js';
@@ -88,7 +88,7 @@ function findTells(draft: PhotoDraft, plan: NarrativePlan, options: PolishOption
     ...findMissingOffers([...perPhoto(draft.article, plan, ({ visible_text }) => visible_text)].map(([key, printed]) => ({ key, printed })), lines.map(({ text }) => text).join('\n'), koreanDate(new Date())),
     ...findMissingNotes([options.context?.notes, options.context?.hardPart, options.context?.lessNeeded, options.context?.paid && `든 돈 ${options.context.paid}`].filter(Boolean).join('\n'), lines),
     ...findMissingVoice(options.context, lines),
-    ...findWeakClosing(lines, given),
+    ...findWeakClosing(lines, given, inviteOf(options.businessInfo, given, plan.mode === 'work')),
     ...findOpenQuestions(study?.questions ?? [], lines),
   ];
   return [...findPhotoTells(lines, given, business), ...findEchoes(lines.map((line) => (business && line.key === 'end' ? { ...line, text: closingWords(line.text) } : line)), given), ...(business ? shop() : [])];
@@ -143,5 +143,5 @@ export async function polishPhotoDraft(first: PhotoDraft, plan: NarrativePlan, o
   const seen = perPhoto(draft.article, plan, ({ description_ko }) => description_ko);
   const name = options.businessInfo?.blogOwner === 'agency' ? undefined : options.businessInfo?.name;
   const [told, given] = [toldBy(options.context), factsWithoutCaptions(plan, options)];
-  return withLines(draft, (key, before) => (key === 'end' ? keepContact(sayWe(before, name), shop) : sayWe(withoutLectures(withoutCaptions({ key, text: before }, seen, told), given), name)));
+  return withLines(draft, (key, before) => (key === 'end' ? keepContact(withInvite(sayWe(before, name), inviteOf(shop, given, plan.mode === 'work')), shop) : sayWe(withoutLectures(withoutCaptions({ key, text: before }, seen, told), given), name)));
 }

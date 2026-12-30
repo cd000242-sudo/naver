@@ -3,9 +3,11 @@
 //
 // Only what the owner typed in the shop form is shown. The card is 720px wide and a phone shows it at about half that size, so every
 // letter is drawn at twice the size it should have on a phone.
+import type { BusinessInfoPromptInput } from '../content/businessInfoPromptBlock.js';
+import { visitArea, visitsCustomers } from '../content/businessVisit.js';
 
 export interface BusinessCardRow { readonly label: string; readonly value: string; readonly main?: boolean }
-export interface BusinessCard { readonly name: string; readonly line: string; readonly rows: readonly BusinessCardRow[]; readonly ask: string; readonly color: string }
+export interface BusinessCard { readonly name: string; readonly line: string; readonly rows: readonly BusinessCardRow[]; readonly call: string; readonly ask: string; readonly color: string }
 
 const COLORS = ['#1f3a5f', '#1e5245', '#6b2737', '#2f3542', '#7a4a1e', '#3d3a6b'] as const;
 const LONG_ADDRESS = 34;
@@ -56,7 +58,9 @@ export function businessCardOf(info: unknown): BusinessCard | null {
   ].filter((row) => row.value);
   const ways = [phone && '전화', kakao && '카카오톡'].filter(Boolean).join('나 ');
   const region = own.serviceArea === 'nationwide' ? '' : textOf(own.region);
-  return { name: name || '문의 안내', line: [textOf(own.industry), region].filter(Boolean).join(' · '), rows, ask: `궁금한 점은 ${ways}${phone && !kakao ? '' : '으'}로 편하게 연락 주세요`, color: colorOf(name) };
+  const shop = info as BusinessInfoPromptInput;
+  const call = visitsCustomers(shop) ? `${visitArea(shop) || '계신 곳으로'} 달려갑니다` : '';
+  return { name: name || '문의 안내', call, line: [textOf(own.industry), region].filter(Boolean).join(' · '), rows, ask: `${call ? '' : '궁금한 점은 '}${ways}${phone && !kakao ? '' : '으'}로 편하게 ${call ? '문의' : '연락'} 주세요`, color: colorOf(name) };
 }
 
 const escapeHtml = (text: string): string => text
@@ -82,6 +86,7 @@ export function businessCardHtml(card: BusinessCard): string {
     th { width: 150px; padding: 20px 0; text-align: left; vertical-align: middle; font-size: 24px; font-weight: 500; color: #5c6670; white-space: nowrap; }
     td { padding: 20px 0; vertical-align: middle; font-size: 28px; font-weight: 500; line-height: 1.45; }
     .ask { padding: 22px 44px 24px; background: ${card.color}; color: #fff; font-size: 28px; font-weight: 700; line-height: 1.4; }
+    .call { font-size: 38px; font-weight: 900; line-height: 1.35; letter-spacing: -1px; }
     .main td { font-size: 40px; font-weight: 900; line-height: 1.3; letter-spacing: -0.5px; }
   </style>
 </head>
@@ -95,7 +100,7 @@ export function businessCardHtml(card: BusinessCard): string {
       <tbody>${rows}
       </tbody>
     </table>
-    <div class="ask">${escapeHtml(card.ask)}</div>
+    <div class="ask">${card.call ? `<div class="call">${escapeHtml(card.call)}</div>` : ''}${escapeHtml(card.ask)}</div>
   </div>
 </body>
 </html>`;

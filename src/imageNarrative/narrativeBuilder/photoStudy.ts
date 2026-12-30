@@ -13,6 +13,8 @@ import { businessFacts } from '../../content/compactPrompt/compactBusinessFacts.
 import type { BusinessInfoPromptInput } from '../../content/businessInfoPromptBlock.js';
 import { readCitedPosts, showCited, type CitedPost } from '../../content/citedAnswers/citedStudy.js';
 import { squash } from '../../content/deskEdit/deskPatch.js';
+import { findLivedStories, type LivedStory, type StoryDeps } from '../../content/livedStories/livedStories.js';
+import { buildStoryBlock, storyMaterial } from '../../content/livedStories/storyBlock.js';
 import type { SearchScreen } from '../../crawler/searchScreen/screenTypes.js';
 import { FIRM_PHONE } from './photoClosing.js';
 import { findOutsidePrices } from './photoTells.js';
@@ -52,7 +54,9 @@ export interface PhotoStudy {
   readonly reader: string;
   readonly questions: readonly CustomerQuestion[];
   readonly related: readonly string[];
-  /** Every general answer as one text, for the check of the finished article. */
+  /** What people in this trouble wrote themselves. */
+  readonly stories?: readonly LivedStory[];
+  /** Every general answer and story as one text, for the check of the finished article. */
   readonly material: string;
 }
 
@@ -68,6 +72,8 @@ export interface PhotoStudyInput {
 
 export interface PhotoStudyDeps extends WordDeps {
   readonly readBody: (url: string) => Promise<string>;
+  /** Questions of people who are stuck; absent for a clinic or a law office. */
+  readonly readPosts?: StoryDeps['readPosts'];
 }
 
 interface Page { readonly screen: SearchScreen; readonly posts: readonly CitedPost[] }
@@ -158,6 +164,9 @@ export async function studyForPhotos(input: PhotoStudyInput, deps: PhotoStudyDep
     if (found.length === 0) { log(`${TAG} 검색 화면을 읽지 못해 사진과 메모로만 씁니다.`); return null; }
     const [word, symptom] = [typed || job?.word || jobs[0]!, trouble?.word ?? symptoms?.[0]];
     log(`${TAG} 손님이 칠 말: ${[word, symptom].filter(Boolean).join(' / ')}${typed ? '' : ' (사진을 보고 정함)'}`);
+    const { readPosts: readAsked } = deps;
+    // Beside the reading of the pages: the trouble has its own words, and people tell it where they ask for help.
+    const storiesLater = readAsked ? findLivedStories({ topic: word, typed: symptoms ?? [] }, { ask: input.ask, readPosts: readAsked, log }) : Promise.resolve([]);
     const pages = await Promise.all(found.map((page) => readPosts(page, deps)));
     const page = pages.flatMap(({ screen, posts }) => [...screen.briefing, ...posts.map(({ body }) => body)]).join('\n');
     const own = [input.facts, businessFacts(input.businessInfo)].join('\n');
@@ -165,7 +174,8 @@ export async function studyForPhotos(input: PhotoStudyInput, deps: PhotoStudyDep
     const [reader, questions] = [read.reader, keepStrongest(read.questions)];
     log(`${TAG} 올라와 있는 글 ${pages.reduce((sum, { posts }) => sum + posts.length, 0)}편을 읽고 손님 물음 ${questions.length}개를 골랐습니다.`);
     for (const { question, ours, common } of questions) log(`${TAG} ${question} (${ours ? '우리 이야기로 답함' : '찾아본 답'}${ours && common.length > 0 ? ' + 찾아본 답' : ''})`);
-    return { word, ...(symptom ? { symptom } : {}), reader, questions, related: [...new Set(pages.flatMap(({ screen }) => screen.related))].slice(0, 8), material: questions.flatMap(({ common }) => common).join('\n') };
+    const stories = await storiesLater;
+    return { word, ...(symptom ? { symptom } : {}), reader, questions, related: [...new Set(pages.flatMap(({ screen }) => screen.related))].slice(0, 8), ...(stories.length > 0 ? { stories } : {}), material: [...questions.flatMap(({ common }) => common), storyMaterial(stories)].filter(Boolean).join('\n') };
   } catch (error) {
     log(`${TAG} 찾아보지 못해 사진과 메모로만 씁니다: ${String((error as Error)?.message || error).split('\n')[0].slice(0, 100)}`);
     return null;
@@ -174,7 +184,7 @@ export async function studyForPhotos(input: PhotoStudyInput, deps: PhotoStudyDep
 
 export function photoStudyBlock(found: PhotoStudy | null | undefined): string {
   if (!found) return '';
-  const { word, symptom, reader, questions, related } = found;
+  const { word, symptom, reader, questions, related, stories } = found;
   const names: Record<string, string> = { less: ' [덜 해도 되는 경우]', check: ' [부르기 전에 볼 것]', quote: ' [견적에서 볼 것]' };
   const asked = questions.map(({ question, kind, ours, common }, i) => [`${i + 1}.${names[kind ?? ''] ?? ''} ${question}`, ours && `   우리 이야기: ${ours}`, ...common.map((answer) => `   찾아본 답: ${answer}`)].filter(Boolean).join('\n'));
   return [
@@ -183,5 +193,6 @@ export function photoStudyBlock(found: PhotoStudy | null | undefined): string {
     reader && `어떤 사람인가: ${reader}`,
     related.length > 0 && `이어서 치는 말: ${related.join(', ')}`,
     asked.length > 0 && `그 손님의 물음(센 것부터). '우리 이야기'는 우리가 겪은 일이고, '찾아본 답'은 이 일이 보통 그렇다는 말이지 우리가 한 일이 아니다:\n${asked.join('\n')}`,
+    buildStoryBlock(stories, 'shop'),
   ].filter(Boolean).join('\n\n');
 }

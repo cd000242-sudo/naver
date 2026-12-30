@@ -3,9 +3,11 @@
  *
  * The article used to stop with "한결타일 051-000-1234". Somebody who has read that far still does not know whether his case is one for this
  * shop and what to say on the phone, and that is the call that never happens. So the last lines name the reader who should call, what he
- * should tell or photograph, and what he gets told in return - never a promise the shop did not make. Code checks both, and puts the phone
- * number back when the engine forgot it.
+ * should tell or photograph, and what he gets told in return - never a promise the shop did not make. Then one line pulls him in: for this
+ * kind of trouble we come, ask below (owner, 2026-12-30). Code checks all of it, and puts that line and the phone number back when the
+ * engine forgot them.
  */
+import { visitArea, visitsCustomers } from '../../content/businessVisit.js';
 import type { BusinessInfoPromptInput } from '../../content/businessInfoPromptBlock.js';
 import type { PhotoLine, PhotoTell } from './photoTells.js';
 
@@ -39,9 +41,26 @@ const WAY_LINES: Record<Way, string> = {
 /** Only a way that was given: "문자나 카카오톡으로" stood under a shop without KakaoTalk. */
 const photoWays = (given: string): string => [MOBILE.test(given) && '문자', KAKAO.test(given) && '카카오톡'].filter(Boolean).join(', ');
 
-export function closingBlock(given: string): string {
+/** The line that pulls the reader in. Null when there is no way to reach the shop. */
+export interface Invite { readonly comes: boolean; readonly line: string }
+
+export function inviteOf(info: BusinessInfoPromptInput | undefined, given: string, workPhotos: boolean): Invite | null {
+  if (contactWay(given) === 'none') return null;
+  if (!visitsCustomers(info, workPhotos)) return { comes: false, line: '비슷한 일로 고민이시면 아래로 편하게 문의 주세요.' };
+  const who = info?.blogOwner === 'agency' ? '' : '저희가 ';
+  return { comes: true, line: `이런 문제로 고민이시면 ${who}${visitArea(info) || '직접'} 달려갑니다. 아래로 편하게 문의 주세요.` };
+}
+
+const COMES = /(?:달려|찾아)\s?(?:가|갑|갈|간|뵙|뵐)/u;
+const ASK_BELOW = /아래[^\n]{0,30}(?:문의|연락|전화|남겨|보내|말씀)/u;
+const invites = (said: string, { comes }: Invite): boolean => ASK_BELOW.test(said) && (!comes || COMES.test(said));
+
+export function closingBlock(given: string, invite: Invite | null = null): string {
   const way = contactWay(given);
-  return `[마무리에서 부탁할 것]\n${WAY_LINES[way]}${way === 'photo' ? ` 받는 길: ${photoWays(given)}. 이 밖의 길은 말하지 않는다.` : ''}`;
+  return [
+    `[마무리에서 부탁할 것]\n${WAY_LINES[way]}${way === 'photo' ? ` 받는 길: ${photoWays(given)}. 이 밖의 길은 말하지 않는다.` : ''}`,
+    invite && `연락처 바로 앞줄에서 손님을 부른다. 본: "${invite.line}" 앞의 "${invite.comes ? '이런 문제로' : '비슷한 일로'} 고민이시면"은 이 글을 읽는 손님이 겪는 일로 바꿔 말하고, ${invite.comes ? '어디까지 달려가는지와 ' : ''}아래로 문의 달라는 말은 꼭 남긴다.`,
+  ].filter(Boolean).join('\n');
 }
 
 const isContactRow = (row: string): boolean => !ASKS.test(row) && (FIRM_PHONE.test(row) || MOBILE.test(row) || CONTACT_ROW.test(row));
@@ -49,7 +68,7 @@ const isContactRow = (row: string): boolean => !ASKS.test(row) && (FIRM_PHONE.te
 /** The closing without its contact lines. */
 export const closingWords = (closing: string): string => closing.split('\n').map((row) => row.trim()).filter((row) => row && !isContactRow(row)).join('\n');
 
-export function findWeakClosing(lines: readonly PhotoLine[], given: string): PhotoTell[] {
+export function findWeakClosing(lines: readonly PhotoLine[], given: string, invite: Invite | null = null): PhotoTell[] {
   const end = lines.find(({ key }) => key === 'end');
   const way = contactWay(given);
   if (!end || way === 'none') return [];
@@ -61,8 +80,28 @@ export function findWeakClosing(lines: readonly PhotoLine[], given: string): Pho
     VAGUE.test(said) && !TOLD_WHAT.test(said) && '무엇을 말해 줄지 뭉뚱그렸다. 듣고 나서 말해 줄 것을 이 일에 맞게 하나로 말한다: 어디까지 손대야 하는지, 아직 안 해도 되는 일인지',
     way === 'call' && /(?:사진|찍어)[^.\n]{0,20}보내/u.test(said) && '사진을 받을 번호가 없다. 전화로 말해 달라고 한다',
     promise && !own.includes(promise.replace(/\s+/gu, '')) && `적어 주지 않은 약속이다 ("${promise}"). 뺀다`,
+    invite && !invites(said, invite) && `손님을 부르는 말이 없다. 연락처 바로 앞에 줄을 바꿔 한 줄을 둔다. 본: "${invite.line}" 앞부분은 이 글을 읽는 손님이 겪는 일로 바꾼다`,
   ].filter(Boolean);
   return why.length > 0 ? [{ key: 'end', grow: true, why: why.join('. ') }] : [];
+}
+
+const sentencesOf = (row: string): string[] => row.split(/(?<=[.!?])\s+/u);
+/** "아랫집에 물이 새서 고민이시라면": whom the engine's own line calls. */
+const WHO_CALLS = /^[^.!?\n]{4,40}?(?:시라면|시면|다면)(?=[\s,])/u;
+
+/** The line goes in when the engine left it out twice: a reader who is not asked does not call. A line that asks already is mended, not doubled. */
+export function withInvite(closing: string, invite: Invite | null): string {
+  if (!invite || invites(closingWords(closing), invite)) return closing;
+  const rows = closing.split('\n').map((row) => row.trim()).filter(Boolean);
+  const asks = (part: string): boolean => ASK_BELOW.test(part) || (WHO_CALLS.test(part) && part.includes('문의'));
+  const asked = rows.findIndex((row) => !isContactRow(row) && sentencesOf(row).some(asks));
+  if (asked >= 0) {
+    const mended = sentencesOf(rows[asked]).map((part) => (asks(part) ? invite.line.replace(/^.*?고민이시면/u, WHO_CALLS.exec(part)?.[0] ?? '$&') : part));
+    return rows.map((row, i) => (i === asked ? mended.join(' ') : row)).join('\n');
+  }
+  const at = rows.findIndex(isContactRow);
+  const cut = at < 0 ? rows.length : at;
+  return [...rows.slice(0, cut), invite.line, ...rows.slice(cut)].join('\n');
 }
 
 const digitsOf = (text: string): string => text.replace(/\D/gu, '');
@@ -74,5 +113,7 @@ export function keepContact(closing: string, info: BusinessInfoPromptInput | und
     phone && digitsOf(phone).length >= 8 && !digitsOf(closing).includes(digitsOf(phone)) && [name, phone].filter(Boolean).join(' '),
     kakao && !closing.includes(kakao) && `카카오톡 ${kakao}`,
   ].filter(Boolean);
-  return [closing.trim(), ...missing].filter(Boolean).join('\n');
+  // A bare number under the last line does not say whose it is.
+  const named = name && !closing.includes(name) ? closing.trim().replace(/^(?=[\d-]{9,14}$)/mu, `${name} `) : closing.trim();
+  return [named, ...missing].filter(Boolean).join('\n');
 }

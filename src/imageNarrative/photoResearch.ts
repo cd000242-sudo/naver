@@ -3,6 +3,8 @@ import { fetchPostBody } from '../analytics/serpProbe.js';
 import { readSearchScreen } from '../crawler/searchScreen/searchScreenPage.js';
 import { studyForPhotos, type PhotoStudy, type PhotoStudyInput } from './narrativeBuilder/photoStudy.js';
 import type { WordDeps } from './narrativeBuilder/photoWord.js';
+import { resolveBusinessIndustry } from '../content/businessIndustryDetector.js';
+import { readAskedPosts } from '../crawler/livedStories/askedPosts.js';
 
 const squash = (text: string): string => text.replace(/\s+/gu, '').toLowerCase();
 
@@ -22,5 +24,8 @@ async function isCompleted(keyword: string): Promise<boolean> {
 
 export const createPhotoResearch = (word?: string) => async (input: Omit<PhotoStudyInput, 'word'>): Promise<PhotoStudy | null> => {
   const monthlyOf = word ? undefined : await monthlySearches().catch(() => undefined);
-  return studyForPhotos({ ...input, word }, { readScreen: (keyword) => readSearchScreen(keyword), readBody: (url) => fetchPostBody(url), isTyped: isCompleted, ...(monthlyOf ? { monthlyOf } : {}) });
+  // The advertising of a clinic or a law office may not carry other people's cases.
+  const industry = resolveBusinessIndustry(input.businessInfo?.industry, input.businessInfo?.name);
+  const readPosts = industry === 'medical' || industry === 'professional' ? undefined : readAskedPosts;
+  return studyForPhotos({ ...input, word }, { ...(readPosts ? { readPosts } : {}), readScreen: (keyword) => readSearchScreen(keyword), readBody: (url) => fetchPostBody(url), isTyped: isCompleted, ...(monthlyOf ? { monthlyOf } : {}) });
 };

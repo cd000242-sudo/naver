@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { findPhotoTells, withoutLectures, withoutMeta, withoutTrailingName } from '../imageNarrative/narrativeBuilder/photoTells';
-import { closingBlock, closingWords, contactWay, findWeakClosing, keepContact } from '../imageNarrative/narrativeBuilder/photoClosing';
+import { closingBlock, closingWords, contactWay, findWeakClosing, inviteOf, keepContact, withInvite } from '../imageNarrative/narrativeBuilder/photoClosing';
 import { findMissingVoice, toldBy } from '../imageNarrative/narrativeBuilder/photoNotes';
 import { normalizeImageNarrativeContext, formatImageNarrativeContext } from '../imageNarrative/context';
 
@@ -25,6 +25,37 @@ describe('시공 사진 글: 연락하고 싶어지는 마무리', () => {
     expect(why(GOOD)).toBe('');
     expect(closingWords(GOOD)).not.toContain('051');
     expect(findWeakClosing([{ key: 'end', text: '물 쓸 때만 새는지부터 보세요.' }], '업체명: 한결타일')).toEqual([]);
+  });
+
+  it('이런 문제가 있으면 달려간다고 부르고 아래로 문의 달라고 한다. 어디까지인지는 적어 준 대로만', () => {
+    const shop = { name: '한결타일', industry: '욕실 타일', region: '부산, 김해' };
+    expect(inviteOf(shop, LANDLINE, true)).toEqual({ comes: true, line: '이런 문제로 고민이시면 저희가 부산 · 김해 어디든 달려갑니다. 아래로 편하게 문의 주세요.' });
+    expect(inviteOf({ ...shop, serviceArea: 'nationwide' }, LANDLINE, true)?.line).toContain('전국 어디든 달려갑니다');
+    expect(inviteOf({ name: '한결' }, LANDLINE, true)?.line).toContain('저희가 직접 달려갑니다');
+    expect(inviteOf({ ...shop, blogOwner: 'agency' }, LANDLINE, true)?.line).not.toContain('저희');
+    // People go to a clinic, a cafe and a car shop; and nobody is asked to call where no number was given.
+    for (const industry of ['치과', '카페', '자동차 정비', '태권도장', '전기구이 통닭']) expect(inviteOf({ industry, region: '부산' }, LANDLINE, true)).toEqual({ comes: false, line: '비슷한 일로 고민이시면 아래로 편하게 문의 주세요.' });
+    expect(inviteOf(shop, '업체명: 한결타일', true)).toBeNull();
+  });
+
+  it('부르는 말이 빠지면 다시 쓰라고 하고, 그래도 없으면 연락처 앞에 그대로 넣는다', () => {
+    const invite = inviteOf({ name: '한결타일', industry: '욕실 타일', region: '부산' }, LANDLINE, true);
+    const weak = (text: string): string => findWeakClosing([{ key: 'end', text }], LANDLINE, invite)[0]?.why ?? '';
+    expect(weak(GOOD)).toContain('손님을 부르는 말이 없다');
+    const called = withInvite(GOOD, invite);
+    expect(called.split('\n').at(-2)).toBe('이런 문제로 고민이시면 저희가 부산 어디든 달려갑니다. 아래로 편하게 문의 주세요.');
+    expect(called.split('\n').at(-1)).toBe(ROW);
+    expect(weak(called)).toBe('');
+    expect(withInvite(called, invite)).toBe(called);
+    const own = `아랫집 연락 받고 막막하시면 부산 어디든 저희가 달려갈게요. 아래 번호로 전화 주세요.\n${ROW}`;
+    expect(withInvite(own, invite)).toBe(own);
+    expect(withInvite(GOOD, null)).toBe(GOOD);
+    // Asked already, but not said that we come: the same line is mended, never a second one under it.
+    const half = `언제부터 샜는지 전화로 말해 주세요.\n아랫집에 물이 새서 고민이시라면 부산 타일 시공은 아래로 편하게 문의해 주세요.\n${ROW}`;
+    expect(withInvite(half, invite)).toBe(`언제부터 샜는지 전화로 말해 주세요.\n아랫집에 물이 새서 고민이시라면 저희가 부산 어디든 달려갑니다. 아래로 편하게 문의 주세요.\n${ROW}`);
+    expect(withInvite(`아래로 문의 주세요.\n${ROW}`, invite)).toBe(`${invite?.line}\n${ROW}`);
+    expect(withInvite(`언제부터 샜는지 말해 주세요. 아랫집에 물이 새서 고민이시면 한결타일로 편하게 문의해 주세요.\n${ROW}`, invite)).toBe(`언제부터 샜는지 말해 주세요. 아랫집에 물이 새서 고민이시면 저희가 부산 어디든 달려갑니다. 아래로 편하게 문의 주세요.\n${ROW}`);
+    expect(closingBlock(LANDLINE, invite)).toContain('부산 어디든 달려갑니다');
   });
 
   it('무엇을 말해 줄지 뭉뚱그린 끝을 찾고, 제목 끝에 덜렁 붙은 업체 이름은 뗀다', () => {
@@ -65,6 +96,9 @@ describe('시공 사진 글: 연락하고 싶어지는 마무리', () => {
     expect(keepContact('언제부터 샜는지 말해 주세요.', info)).toBe('언제부터 샜는지 말해 주세요.\n한결타일 051-000-1234\n카카오톡 hangyeol');
     expect(keepContact('전화 051 000 1234\n카톡 hangyeol', info)).toBe('전화 051 000 1234\n카톡 hangyeol');
     expect(keepContact('', undefined)).toBe('');
+    // A bare number does not say whose it is; a closing that names the shop is left alone.
+    expect(keepContact('아래로 편하게 문의 주세요.\n051-000-1234', { name: '한결타일', phone: '051-000-1234' })).toBe('아래로 편하게 문의 주세요.\n한결타일 051-000-1234');
+    expect(keepContact('한결타일입니다.\n051-000-1234', { name: '한결타일', phone: '051-000-1234' })).toBe('한결타일입니다.\n051-000-1234');
   });
 
   it('손님이 한 말은 글까지 간다: 칸에서 자료로, 빠지면 다시 넣으라고 한다', () => {

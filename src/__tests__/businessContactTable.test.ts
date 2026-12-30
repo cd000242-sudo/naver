@@ -52,10 +52,19 @@ describe('the card', () => {
 
   it('asks the reader to get in touch, only by the ways the shop gave', () => {
     const askOf = (info: object): string => businessCardOf(info)!.ask;
-    expect(askOf(SHOP)).toBe('궁금한 점은 전화나 카카오톡으로 편하게 연락 주세요');
     expect(askOf({ name: 'A', phone: '051-000-1234' })).toBe('궁금한 점은 전화로 편하게 연락 주세요');
     expect(askOf({ name: 'A', kakao: 'shop_id' })).toBe('궁금한 점은 카카오톡으로 편하게 연락 주세요');
-    expect(businessCardHtml(businessCardOf(SHOP)!)).toContain('전화나 카카오톡으로 편하게 연락 주세요');
+  });
+
+  it('says how far the shop comes, when it is a shop that comes to the customer', () => {
+    const callOf = (info: object): string => businessCardOf({ phone: '051-000-1234', ...info })!.call;
+    expect(callOf(SHOP)).toBe('부산 · 울산 어디든 달려갑니다');
+    expect(callOf({ name: '새봄누수', serviceArea: 'nationwide', region: '서울' })).toBe('전국 어디든 달려갑니다');
+    expect(callOf({ name: '온돌설비' })).toBe('계신 곳으로 달려갑니다');
+    for (const industry of ['치과', '카페', '자동차 정비']) expect(callOf({ industry, region: '부산' })).toBe('');
+    expect(callOf({ industry: '미용실', extra: '출장 가능' })).toBe('계신 곳으로 달려갑니다');
+    const html = businessCardHtml(businessCardOf(SHOP)!);
+    expect(html).toContain('부산 · 울산 어디든 달려갑니다</div>전화나 카카오톡으로 편하게 문의 주세요');
   });
 
   it('keeps the colour of a shop from article to article', () => {

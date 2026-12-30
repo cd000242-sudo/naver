@@ -100,7 +100,7 @@ describe('사진 글 한 편이 만들어지는 길', () => {
   });
 
   it('빠뜨린 사진을 제자리에 넣고, 홍보 문구와 함께 그 줄만 다시 쓰게 한다', async () => {
-    answers.push(draft, JSON.stringify({ lines: [{ id: '1-2', text: '바닥을 걷어내고 말리던 중입니다.' }, { id: '1-3', text: '모서리까지 줄눈을 새로 넣었습니다.' }, { id: '1-1', text: '건드리면 안 되는 줄' }, { id: 'end', text: '바닥을 밟을 때 덜컥거리면 언제부터 그랬는지 전화로 말해 주세요.' }] }));
+    answers.push(draft, JSON.stringify({ lines: [{ id: '1-2', text: '바닥을 걷어내고 말리던 중입니다.' }, { id: '1-3', text: '모서리까지 줄눈을 새로 넣었습니다.' }, { id: '1-1', text: '건드리면 안 되는 줄' }, { id: 'end', text: '바닥을 밟을 때 덜컥거리면 언제부터 그랬는지 전화로 말해 주세요.\n욕실 바닥 때문에 막막하시면 저희가 부산 어디든 달려갑니다. 아래로 편하게 문의 주세요.' }] }));
     answers.push(JSON.stringify({ add: [{ n: 1, text: '견적은 어디까지 뜯는 값인지 먼저 물어보세요.' }] }));
     const { buildPlacedNarrative } = await import('../imageNarrative/narrativeBuilder/builder');
     const { content, sections } = await buildPlacedNarrative(JOB, { businessInfo: SHOP, provider: 'gemini' });
@@ -115,7 +115,7 @@ describe('사진 글 한 편이 만들어지는 길', () => {
     expect(content.bodyPlain).toContain('모서리까지 줄눈을 새로 넣었습니다.');
     expect(content.bodyPlain).not.toContain('꼼꼼하게');
     // The phone number is put back whatever the engine wrote.
-    expect(content.conclusion).toMatch(/언제부터 그랬는지 전화로 말해 주세요\.\n.*010-1234-5678$/u);
+    expect(content.conclusion).toMatch(/언제부터 그랬는지 전화로 말해 주세요\.\n.*부산 어디든 달려갑니다\. 아래로 편하게 문의 주세요\.\n.*010-1234-5678$/u);
   });
 
   it('다시 쓰기가 실패해도 이미 쓴 글은 그대로 나온다', async () => {

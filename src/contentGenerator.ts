@@ -80,6 +80,8 @@ import type { CompactMode } from './content/compactPrompt/compactOutput.js';
 import { searchWith, studySource } from './content/searchStudy/studySource.js';
 import { screenTitles } from './content/searchStudy/studyBlock.js';
 import type { SearchStudy } from './content/searchStudy/studyTypes.js';
+import type { LivedStory } from './content/livedStories/livedStories.js';
+import { livedStoriesFor, withLivedStories } from './content/livedStories/livedSource.js';
 import { passTimeoutMs } from './content/deskEdit/passTime.js';
 import { withoutSupplement } from './crawler/textResearch/supplementMark.js';
 import { createHarmonySwapGuard, handleAgentHarmonyResponse, readAgentHarmony, recallAgentHarmony, resolveAgentHarmonyRequest, restoreAgentHarmony, updateAgentHarmonyPacket } from './content/agentHarmony/harmonyRuntime.js';
@@ -2484,6 +2486,8 @@ export interface ContentSource {
   // ✅ [v1.4.20] 업체 홍보 모드 전용 - 업체 정보 (가짜 번호 생성 방지)
   /** [2026-12-27] What the result page and the gap study said before writing (content/searchStudy). */
   searchStudy?: SearchStudy | null;
+  /** [2026-12-30] What people going through this really wrote (content/livedStories). */
+  livedStories?: readonly LivedStory[] | null;
   businessInfo?: {
     name?: string;       // 업체명
     phone?: string;      // 전화번호
@@ -9756,7 +9760,8 @@ async function generateStructuredContentWithRun(
   }
   // [2026-12-27 owner] Before the first line: read the result page, find what nobody has answered, look it up. Any failure leaves the
   //   collected material as it is. The run keeps what was found (searchStudy) for the writer and the desk.
-  source = await studySource(source, {
+  //   [2026-12-30 owner] Beside it: what people who are in this trouble really tried and felt, so the article is about them.
+  const studyWiring: Parameters<typeof studySource>[1] = {
     keyword: runKeyword,
     mode: resolveCompactMode({
       harmony: resolveAgentHarmonyRequest({ flag: source.agentHarmony, provider: selectedProvider, isV3Prompt: false, mode: runMode, compact: true }),
@@ -9769,9 +9774,11 @@ async function generateStructuredContentWithRun(
     resolveRoute: () => resolveSideTaskRoute(source, 'search-study', 'utility'),
     credentials: await loadSearchCredentials(),
     signal: options.signal,
-  });
+  };
+  const [studied, stories] = await Promise.all([studySource(source, studyWiring), livedStoriesFor(source, studyWiring)]);
+  source = withLivedStories(studied, stories);
   throwIfContentGenerationAborted(options.signal);
-  if (source.searchStudy) run.writeResearchInput(String(source.rawText || ''));
+  if (source.searchStudy || source.livedStories) run.writeResearchInput(String(source.rawText || ''));
   const activation = resolveProductionContentQualityV3Activation(
     source.contentMode,
     options.provider,
