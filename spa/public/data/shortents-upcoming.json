@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T00:59:27.480Z",
+ "builtAt": "2026-12-30T01:09:30.911Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,166 +8,293 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 21,
  "candidates": [
+  {
+   "keyword": "삼성전자 게이밍 모니터 출시",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 42,
+   "recent20": 7,
+   "press": 42,
+   "firstArticleAt": "2026-12-29T23:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자, 차세대 오디세이 공개 … 게이밍 모니터 주사율 720Hz 지원",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-30T01:08:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050080.html"
+    },
+    {
+     "title": "삼성전자, CES 2027서 차세대 오디세이 게이밍 모니터 공개...49형·32형 ...",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-12-30T01:08:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=2026123009140732140ecbf9426b_23"
+    },
+    {
+     "title": "삼성전자, 2027년형 오디세이 게이밍 모니터 6종 공개",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-30T01:04:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318884"
+    }
+   ]
+  },
+  {
+   "keyword": "비연예인 3월 결혼",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 37,
+   "recent20": 9,
+   "press": 36,
+   "firstArticleAt": "2026-12-29T23:40:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘가족계획’ 박병은, 새신랑 된다…3월 비연예인 연인과 결혼식",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-30T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003492105?sid=103"
+    },
+    {
+     "title": "박병은 '50세' 새신랑 된다...비연예인과 내년 3월 결혼식",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-30T00:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005461794"
+    },
+    {
+     "title": "박병은, 내년 3월 비연예인 연인과 결혼",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-30T00:58:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313377"
+    }
+   ]
+  },
   {
    "keyword": "김정은",
    "sources": [
     "google"
    ],
-   "articles90": 42,
-   "recent20": 11,
+   "articles90": 44,
+   "recent20": 7,
    "press": 32,
-   "firstArticleAt": "2026-12-29T23:30:00.000Z",
+   "firstArticleAt": "2026-12-29T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 북미 관계 개선 여지 남겨…대남 강경 기조 유지",
-     "press": "news.bbsi.co.kr",
+     "title": "\"트럼프에 좋은 감정, 한국은 무조건 배척\"…김정은 '통미봉남' 노골화",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-30T01:06:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325767&inflow=N"
+    },
+    {
+     "title": "북한 김정은, \"트럼프 대통령에 좋은 감정\"",
+     "press": "newstown.co.kr",
+     "publishedAt": "2026-12-30T01:03:00.000Z",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727147"
+    },
+    {
+     "title": "트럼프엔 “좋은 감정”, 韓엔 “무시”…김정은의 이중 메시지",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-30T01:02:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261230500082"
+    }
+   ]
+  },
+  {
+   "keyword": "11월 0.6% 감소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 32,
+   "recent20": 3,
+   "press": 31,
+   "firstArticleAt": "2026-12-29T23:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "숙박음식업 한파·소비↓...투자도 두 달째 감소",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-30T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002453853?sid=101"
+    },
+    {
+     "title": "11월 산업생산 0.6% 반등…소비·설비투자는 뒷걸음",
+     "press": "nextdaily.co.kr",
      "publishedAt": "2026-12-30T00:52:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127823"
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256462"
     },
     {
-     "title": "김정은 \"트럼프에 아직도 좋은 감정\" 한국엔 \"추악한 실체, 철저히 무시...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-30T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000064254?sid=104"
-    },
-    {
-     "title": "김정은, 한국을 '무조건 배척'…미국엔 적대정책 철회 조건 제시",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-30T00:50:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796272"
+     "title": "대졸 신입 채용 기업 70.6%…채용 문 열렸지만 인원은 줄었다",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2026-12-30T00:52:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94617"
     }
    ]
   },
   {
    "keyword": "현대차 기아 엔진결함 합의",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 29,
+   "articles90": 28,
    "recent20": 5,
-   "press": 29,
-   "firstArticleAt": "2026-12-29T23:34:00.000Z",
+   "press": 28,
+   "firstArticleAt": "2026-12-29T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차·기아, 美 50개 주와 엔진 결함 분쟁 1065억원에 매듭",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-30T00:52:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89940"
+     "title": "현대차·기아, 美 엔진 결함 리콜 지연 분쟁…1065억원에 합의",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-30T01:08:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261230500084"
     },
     {
-     "title": "현대차·기아, 美 주정부와 8000만달러 지불 합의",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-30T00:52:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1440067"
+     "title": "현대차·기아, 美 엔진 결함 분쟁 1000억대 합의…“위법 인정 아냐”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-30T01:08:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612300053?mtm_campaign=naver"
     },
     {
-     "title": "현대차·기아, 美서 엔진 화재 리콜 지연 논란…1065억원에 합의",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-30T00:48:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125185"
+     "title": "현대차·기아, 엔진 이상 문제로 미 50개 주와 1000억 합의",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-30T01:02:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=647210"
     }
    ]
   },
   {
-   "keyword": "편입시험 다리 사이에",
+   "keyword": "총학생회",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 23,
-   "recent20": 3,
+   "articles90": 24,
+   "recent20": 6,
    "press": 23,
-   "firstArticleAt": "2026-12-29T23:40:00.000Z",
+   "firstArticleAt": "2026-12-29T23:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "연세대 편입시험서 AI로 답안 쓴 20대 남성…경찰, 구속영장 신청",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-30T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003172117?sid=102"
+     "title": "'조희대 탄핵 규탄' 나선 제주대생들, 총학생회장 탄핵...임기 하루 남기...",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-30T01:04:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197162"
     },
     {
-     "title": "AI에 편입시험 문제 풀게 한 20대… 경찰 “입시 공정성 훼손” 구속영...",
-     "press": "edu.chosun.com",
-     "publishedAt": "2026-12-30T00:50:00.000Z",
-     "link": "https://edu.chosun.com/site/data/html_dir/2026/12/30/2026123080035.html"
+     "title": "\"총회 공정성 훼손\"...제주대 총학생회장 사상 첫 탄핵",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-30T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124742?sid=102"
     },
+    {
+     "title": "제주대 총학생회장 사상 첫 탄핵…학생 579명 중 441명 찬성",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-30T01:00:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252546"
+    }
+   ]
+  },
+  {
+   "keyword": "우주소녀 설아 전속계약",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-29T23:44:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "우주소녀 설아, PMG 코리아와 전속계약…티파니 영과 한솥밥",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T01:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009371970"
+    },
+    {
+     "title": "설아, 15년 인연 뒤 새 출발…티파니 영 소속사에 둥지",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-30T00:52:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634256"
+    },
+    {
+     "title": "우주소녀 설아, PMG 코리아와 전속계약 체결…새로운 도약 예고",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-30T00:32:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639995"
+    }
+   ]
+  },
+  {
+   "keyword": "연세대 AI 커닝 20대 구속",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-29T23:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
      "title": "다리 사이 폰으로 'AI 커닝'…연세대 편입 수험생 구속기로",
      "press": "sidae.com",
      "publishedAt": "2026-12-30T00:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001169646?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "20대 남성 구속영장 신청",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 22,
-   "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-29T23:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "연세대 편입시험서 AI로 답안 쓴 20대 남성…경찰, 구속영장 신청",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-30T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003172117?sid=102"
-    },
-    {
-     "title": "AI에 편입시험 문제 풀게 한 20대… 경찰 “입시 공정성 훼손” 구속영...",
-     "press": "edu.chosun.com",
-     "publishedAt": "2026-12-30T00:50:00.000Z",
-     "link": "https://edu.chosun.com/site/data/html_dir/2026/12/30/2026123080035.html"
     },
     {
      "title": "경찰, 연세대 편입시험서 AI 커닝한 20대 男 구속영장",
      "press": "sedaily.com",
      "publishedAt": "2026-12-30T00:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004697866?sid=102"
+    },
+    {
+     "title": "다리 사이로 AI 커닝…연세대 편입 시험서 딱 걸렸다",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-30T00:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005371291?sid=102"
     }
    ]
   },
   {
-   "keyword": "앤서니 데이비스",
+   "keyword": "네오위즈 피망 개인정보 유출",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
+   "articles90": 9,
+   "recent20": 3,
    "press": 8,
-   "firstArticleAt": "2026-12-29T23:33:00.000Z",
+   "firstArticleAt": "2026-12-29T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "골든스테이트, 그린 내주고 데이비스 영입…왕조의 한 시대 저문다",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-30T00:52:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100811"
+     "title": "네오위즈 게임 포털 ‘피망’ 해킹…회원 5만6926명 정보 유출",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-30T01:06:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612300056"
     },
     {
-     "title": "앤서니 데이비스, 골든스테이트행 임박…그린 포함 대형 트레이드",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-30T00:40:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2666754"
+     "title": "네오위즈 게임 포털 ‘피망’ 해킹...회원 5만7천명 개인정보 유출",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-30T01:04:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74946"
     },
     {
-     "title": "NBA 골든스테이트, '왕조 주역' 그린 내보내고 데이비스 영입",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-30T00:19:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001414115"
+     "title": "게임 포털 피망, 회원 5만6926명 개인정보 유출…회원번호·연계정보",
+     "press": "kado.net",
+     "publishedAt": "2026-12-30T00:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000219808?sid=102"
     }
    ]
   },
@@ -176,13 +303,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-29T23:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 이스라엘 첩보 믿고 쿠바 때렸나…'이란의 드론 제공설'",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-30T01:07:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261230000273"
+    },
     {
      "title": "[美 쿠바 공습] \"트럼프, 작년 이스라엘서 쿠바 드론 위협 첩보 받아\"",
      "press": "ajunews.com",
@@ -194,64 +327,26 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-30T00:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006432610?sid=104"
-    },
-    {
-     "title": "미, 이스라엘 첩보받고 쿠바 공습?···“트럼프, 작년 ‘쿠바에 이란...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-29T23:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003492096?sid=104"
     }
    ]
   },
   {
-   "keyword": "아줌마 발언 고소영",
+   "keyword": "민생법안 처리 밤샘 농성",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-29T23:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고소영, 손흥민 ‘예쁜 아줌마’ 발언 직접 해명…“아줌마라고 한 적 ...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-29T23:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001157399"
-    },
-    {
-     "title": "손흥민, '예쁜 아줌마' 화제되자 입 열었다…고소영 \"아줌마라 한 적 없...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-29T23:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002094417"
-    },
-    {
-     "title": "고소영, 손흥민 ‘예쁜 아줌마’ 발언의 전말…“우리 쏘니 늘 응원해”",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-29T23:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001313176"
-    }
-   ]
-  },
-  {
-   "keyword": "한병도, 민생법안 밤샘 농성",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 3,
+   "articles90": 10,
+   "recent20": 4,
    "press": 3,
    "firstArticleAt": "2026-12-29T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민생법안 처리 촉구 농성하는 한병도 원내대표",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-30T00:54:00.000Z",
-     "link": "https://vop.co.kr/A00001698392.html"
+     "title": "與 \"국힘 필리버스터는 민생 방해…일몰 법안 처리 협조해야\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-30T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014414152?sid=100"
     },
     {
      "title": "국민의힘 필리버스터 중단 촉구 농성하는 한병도 원내대표",
@@ -260,20 +355,53 @@
      "link": "https://vop.co.kr/A00001698394.html"
     },
     {
-     "title": "민생·일몰법 연내 처리 로텐더홀 농성하는 한병도",
+     "title": "민생법안 처리 촉구 농성하는 한병도 원내대표",
      "press": "vop.co.kr",
      "publishedAt": "2026-12-30T00:54:00.000Z",
-     "link": "https://vop.co.kr/A00001698393.html"
+     "link": "https://vop.co.kr/A00001698392.html"
+    }
+   ]
+  },
+  {
+   "keyword": "나영석",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-29T23:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“곰국 끓이듯” 콘텐츠 시장 어렵다더니..나영석, 고민 많았나 ‘우울...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-30T01:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003816585"
+    },
+    {
+     "title": "나영석 PD, 번아웃 고백… \"심각하게 병원 갈 생각 중\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-30T00:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000974432"
+    },
+    {
+     "title": "'스타 PD'도 예외 없었다…나영석, 우울증·번아웃 고백 \"심각하게 병원...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-29T23:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000645912"
     }
    ]
   },
   {
    "keyword": "동구",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-30T00:24:00.000Z",
    "exclusive": false,
@@ -302,10 +430,16 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 570,
-  "matched": 240,
-  "avgLeadMin": 330,
+  "flagged": 576,
+  "matched": 239,
+  "avgLeadMin": 331,
   "recent": [
+   {
+    "keyword": "앤서니 데이비스",
+    "hitKeyword": "골든스테이트 데이비스 영입",
+    "hitAt": "2026-12-30T10:00:00+09:00",
+    "leadMin": 21
+   },
    {
     "keyword": "빡빡이 최시훈 이혼 후 근황",
     "hitKeyword": "에일리 최시훈 이혼 후 근황",
@@ -357,12 +491,6 @@
    {
     "keyword": "김연경 MBC 방송연예대상 대상",
     "hitKeyword": "김연경 연예대상 수상",
-    "hitAt": "2026-12-30T09:00:00+09:00",
-    "leadMin": 21
-   },
-   {
-    "keyword": "엄지성 1골 1도움",
-    "hitKeyword": "엄지성 4경기 연속 포인트",
     "hitAt": "2026-12-30T09:00:00+09:00",
     "leadMin": 21
    }
