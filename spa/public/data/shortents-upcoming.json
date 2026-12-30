@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T03:40:31.285Z",
+ "builtAt": "2026-12-30T03:50:36.429Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,116 +8,91 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "네이버 두나무 결합 불허",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 97,
-   "recent20": 27,
-   "press": 65,
-   "firstArticleAt": "2026-12-30T03:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "네이버파이낸셜-두나무 기업결합 불허…\"미치는 영향 최소화 노력\"",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-30T03:38:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1440163"
-    },
-    {
-     "title": "네이버·두나무 \"공정위 기업결합 불허 유감…후속 조치 취할 예정\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T03:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372516?sid=105"
-    },
-    {
-     "title": "네이버·두나무 \"공정위 기업결합 불허 결정에 깊은 유감\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-30T03:38:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451910"
-    }
-   ]
-  },
-  {
-   "keyword": "이수정 경기대 교수 해임",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-30T02:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보]“李대통령과 두 아들 모두 병역 면제”⋯허위글 올린 이수정 경...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-30T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001241553?sid=102"
-    },
-    {
-     "title": "'이재명 아들 군 면제' 허위 글 이수정, 경기대 교수 해임",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-30T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002453951?sid=102"
-    },
-    {
-     "title": "경기대, '이재명 아들 군면제 허위글’ 이수정 교수 해임",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-30T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000143085?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 쿠바 공습 유엔",
+   "keyword": "네이버 두나무 기업결합 불허",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-30T02:14:00.000Z",
+   "articles90": 97,
+   "recent20": 29,
+   "press": 67,
+   "firstArticleAt": "2026-12-30T03:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美의 쿠바 공격 명분, 말이 되나…하나하나 뜯어보자 [최종일의 월드 뷰...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372512?sid=110"
+     "title": "네이버·두나무 합병 불발, 왜?…공정위 “독과점 우려”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-30T03:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001894299?sid=101"
     },
     {
-     "title": "[뉴스초점] 김정은 '쿠바 공습' 비판…\"트럼프엔 좋은 감정\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-30T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941145?sid=104"
+     "title": "공정위, 네이버파이낸셜·두나무 기업결합 불허…“8개 시장 경쟁 제한...",
+     "press": "platum.kr",
+     "publishedAt": "2026-12-30T03:48:00.000Z",
+     "link": "https://platum.kr/archives/302540"
     },
     {
-     "title": "[美 쿠바 공습]멕시코 대통령 \"중재 의향 전달\"…쿠바 관리 망명 허용 검...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T03:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014414803?sid=104"
+     "title": "네이버·두나무 “기업결합 불허 유감…글로벌 시장 도전 기회 제한돼”",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-30T03:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000115109?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "청와대 김정은 시정연설",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-30T02:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "靑, 김정은 대미 유화 메시지에 \"북미 대화 촉진 노력 이어갈 것\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-30T03:42:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174866"
+    },
+    {
+     "title": "靑, 김정은 시정연설에 \"북미대화 페이스메이커로 외교적 노력 지속\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-30T03:42:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908589"
+    },
+    {
+     "title": "靑, 김정은 시정연설에 \"북미대화 위한 페이스메이커 역할\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-30T03:40:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036809"
     }
    ]
   },
   {
    "keyword": "홈플러스",
    "sources": [
-    "google"
+    "google",
+    "daum"
    ],
-   "articles90": 16,
+   "articles90": 15,
    "recent20": 2,
    "press": 15,
-   "firstArticleAt": "2026-12-30T02:11:00.000Z",
+   "firstArticleAt": "2026-12-30T02:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "MBK 김병주 불기소에 홈플러스 전단채 피해자들 항고",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-30T03:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576197?sid=102"
+    },
     {
      "title": "홈플러스 매각 '시간과의 싸움'…더와이즈 자금조달 난항에 청산 우려",
      "press": "etoday.co.kr",
@@ -129,24 +104,82 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-30T03:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002397184?sid=100"
-    },
-    {
-     "title": "홈플러스 전단채 의혹 김병주 혐의없음…7명 불구속기소",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-30T03:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796507"
     }
    ]
   },
   {
-   "keyword": "베스티 연애유통 법적 대응",
+   "keyword": "미국 쿠바 공습 유엔",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-30T02:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스초점] 김정은 '쿠바 공습' 비판…\"트럼프엔 좋은 감정\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-30T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941145?sid=104"
+    },
+    {
+     "title": "美의 쿠바 공격 명분, 말이 되나…하나하나 뜯어보자 [최종일의 월드 뷰...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372512?sid=110"
+    },
+    {
+     "title": "[美 쿠바 공습]멕시코 대통령 \"중재 의향 전달\"…쿠바 관리 망명 허용 검...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-30T03:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014414803?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "MBC 연예대상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-30T02:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'라디오스타', MBC 연예대상 공로상…9년 만에 팀으로 받았다",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-30T03:48:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856250"
+    },
+    {
+     "title": "[TD포토] 장도연-전현무-미나미 'MBC 방송연예대상 진행 맡은 3MC'",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-30T03:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058304"
+    },
+    {
+     "title": "[TD포토] 장도연 'MBC 연예대상 MC'",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-30T03:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058298"
+    }
+   ]
+  },
+  {
+   "keyword": "베스티 해외 무단 유통 대응",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 12,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-30T02:12:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-30T02:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -157,7 +190,7 @@
      "link": "https://n.news.naver.com/mnews/article/081/0003713492?sid=103"
     },
     {
-     "title": "베스티, 13년만 역주행인데…'연애의 조건' 해외 무단 유통",
+     "title": "13년 만에 빌보드까지 갔는데…전성기 맞은 베스티 '날벼락'",
      "press": "hankyung.com",
      "publishedAt": "2026-12-30T03:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005371368?sid=103"
@@ -171,98 +204,98 @@
    ]
   },
   {
-   "keyword": "청와대 김정은 시정연설",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 6,
-   "press": 13,
-   "firstArticleAt": "2026-12-30T02:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청와대 \"북미대화 이른 시일 내 이뤄지도록 노력\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-30T03:38:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796559"
-    },
-    {
-     "title": "靑, 김정은 대미 유화 메시지에 \"북미대화 조속히 이뤄지도록 외교적 노...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-30T03:38:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451911"
-    },
-    {
-     "title": "靑, 김정은 시정연설에 \"북미대화 조속히 이뤄지도록 노력 지속\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-30T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626572?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "청주 아파트 화재 고립 4명",
+   "keyword": "김이탁 차관 주택공급 계획 발표",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-30T02:12:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-30T02:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "청주 용암동 건설현장 화재…신용한 지사 \"인명 구조 최우선\" 긴급 지시",
+     "title": "김이탁 국토부 차관, 수도권 주택시장 동향 발표",
      "press": "news1.kr",
-     "publishedAt": "2026-12-30T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009372499?sid=102"
+     "publishedAt": "2026-12-30T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372468?sid=101"
     },
     {
-     "title": "[2보] 청주 아파트 신축 현장 지하 주차장 화재…작업자 6명 고립",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-30T02:58:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796499"
+     "title": "김이탁 국토부 차관, 도심 공공주택 복합사업계획 발표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372462?sid=101"
     },
     {
-     "title": "신용한 지사, 청주 아파트 건설현장 화재 '인명 구조 최우선' 지시",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-30T02:46:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796458"
+     "title": "김이탁 국토부 차관, 민간참여 공공주택건설사업계획 발표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372461?sid=101"
     }
    ]
   },
   {
-   "keyword": "대법원장 탄핵소추단 간담회",
+   "keyword": "정점식 원내대표 기자간담회",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-30T02:25:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-30T02:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "탄핵소추단 \"曺측, 재판 관련 답 거부…사법부 수장 자세 맞나\"",
-     "press": "yna.co.kr",
+     "title": "정점식 \"이 정권의 이름은 나 몰라라 정권…책임이라는 개념 없어\"",
+     "press": "newsis.com",
      "publishedAt": "2026-12-30T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527808?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014414819?sid=100"
     },
     {
-     "title": "탄핵소추단 \"曺측, 거의 묵비권…감사원 문건에 대법원장 나와\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T03:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527800?sid=100"
+     "title": "발언하는 정점식 원내대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372481?sid=100"
     },
     {
-     "title": "국회 탄핵소추단 “증인 32명 모두 채택해야”…3월 이후 선고 가능성도",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-30T02:58:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612300097?mtm_campaign=naver"
+     "title": "정점식 원내대표, 기자간담회 발언",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-30T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009372479?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "제미나이 해킹",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-30T02:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제미나이 해킹, 쿠바 위기…긴장한 亞 증시 투자자들[Asia오전]",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-30T03:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005461916?sid=104"
+    },
+    {
+     "title": "구글도 해킹에 뚫렸다… ‘제미나이’ 유출 속 FBI 수사",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-30T03:14:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261230508690?OutUrl=naver"
+    },
+    {
+     "title": "해커에 '제미나이' 코드 뺏긴 구글…FBI 수사 착수",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-30T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000552091?sid=101"
     }
    ]
   },
@@ -272,7 +305,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-30T02:30:00.000Z",
    "exclusive": false,
@@ -297,11 +330,107 @@
      "link": "https://www.kukinews.com/article/view/kuk202612300069?mtm_campaign=naver"
     }
    ]
+  },
+  {
+   "keyword": "강유정, E스포츠 간담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-30T02:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강유정, 디플러스 기아 체불 논란 관련 \"전수조사 하겠다\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-30T03:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016527801?sid=105"
+    },
+    {
+     "title": "[종합] '디플러스 기아 사태'에 문체부, e스포츠 임금 체불·계약 구조 ...",
+     "press": "inven.co.kr",
+     "publishedAt": "2026-12-30T03:15:00.000Z",
+     "link": "https://m.sports.naver.com/esports/article/442/0000200321"
+    },
+    {
+     "title": "강유정 장관, e스포츠 선수들과 간담회…임금 체불 해결 방안 모색",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-30T02:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862548?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한성숙 총리 주택 회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-30T02:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "韓 총리 \"주택 공급은 국민과의 약속…전월세 시장 안정에도 각별한 관...",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-30T03:40:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174863"
+    },
+    {
+     "title": "한성숙 총리 \"세종 이전 직원에 분양주택 6만 2000호 공급\"",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-30T02:50:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899743"
+    },
+    {
+     "title": "한 총리 “주택시장 매매 하향 안정에도 전월세 불안”…내년 속도전 주...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-30T02:42:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612300094?mtm_campaign=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "발언 듣는 김민석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-30T02:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "친청계, 김민석 면전서 '당대표 징계 기각' 맹폭… \"당원들이 똑똑히 기...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-30T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000974467?sid=100"
+    },
+    {
+     "title": "박선원 최고위원 발언 듣는 김민석 대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-30T02:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014414581?sid=100"
+    },
+    {
+     "title": "발언 듣는 김민석 대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-30T02:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014414575?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 605,
+  "flagged": 613,
   "matched": 253,
   "avgLeadMin": 274,
   "recent": [
