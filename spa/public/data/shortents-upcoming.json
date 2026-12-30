@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T00:29:15.509Z",
+ "builtAt": "2026-12-30T00:39:19.597Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 19,
  "candidates": [
   {
-   "keyword": "11월 생산 0.6%↑ 소비 감소",
+   "keyword": "현대차 기아 엔진결함 합의",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 63,
-   "recent20": 7,
-   "press": 52,
-   "firstArticleAt": "2026-12-29T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "11월 산업생산 0.6% 반등…소비·투자 두 달째 감소",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-30T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000566388?sid=101"
-    },
-    {
-     "title": "생산은 늘었지만 닫힌 지갑…소비·설비투자 두 달째 감소",
-     "press": "kado.net",
-     "publishedAt": "2026-12-30T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000219805?sid=101"
-    },
-    {
-     "title": "11월 산업생산 0.6%↑···소매판매는 부진",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-30T00:16:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163816"
-    }
-   ]
-  },
-  {
-   "keyword": "박병은 내년 3월 결혼한다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 35,
-   "recent20": 12,
-   "press": 32,
-   "firstArticleAt": "2026-12-29T23:00:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박병은, 내년 3월 연하의 비연예인과 결혼..오랜 교제 끝 백년가약",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-30T00:24:00.000Z",
-     "link": "http://www.breaknews.com/1265317"
-    },
-    {
-     "title": "'49세' 박병은, 늦깎이 신랑 된다…내년 3월 비연예인 연인과 결혼[공식...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-30T00:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000645918"
-    },
-    {
-     "title": "박병은, 27년 3월 결혼…\"예비 신부는, 비연예인\"",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-30T00:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000133553"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 트럼프에 좋은 감정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 27,
+   "articles90": 25,
    "recent20": 8,
    "press": 25,
-   "firstArticleAt": "2026-12-29T23:02:00.000Z",
+   "firstArticleAt": "2026-12-29T23:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 “한국은 가장 경계·배척해야 할 대상”…트럼프엔 “훌륭한 관...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-30T00:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186848?sid=100"
+     "title": "현대·기아차, 美서 엔진 화재 위험 논란…1067억원 합의",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-30T00:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261230092947016"
     },
     {
-     "title": "김정은 \"트럼프에 좋은 감정 있어···한국은 철저히 무시\"",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-30T00:24:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163821"
+     "title": "현대차·기아, '엔진 화재 위험' 美 50개 주·워싱턴DC와 8천만 달러 합...",
+     "press": "newsverse.kr",
+     "publishedAt": "2026-12-30T00:34:00.000Z",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12423"
     },
     {
-     "title": "김정은 \"트럼프에 여전히 좋은 감정…한국은 배척 대상\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-30T00:22:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174826"
+     "title": "현대차·기아, 美 엔진 결함 분쟁 합의…\"위법사실 확정은 아냐\"",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-30T00:30:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158943"
     }
    ]
   },
@@ -111,30 +48,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 22,
-   "recent20": 5,
-   "press": 22,
+   "articles90": 24,
+   "recent20": 6,
+   "press": 24,
    "firstArticleAt": "2026-12-29T23:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "연세대 편입시험서 'AI 부정행위'... 20대 남성 구속영장 신청",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-30T00:28:00.000Z",
-     "link": "https://www.insight.co.kr/news/587940"
+     "title": "경찰, 연세대 편입시험서 AI 커닝한 20대 男 구속영장",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-30T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004697866?sid=102"
     },
     {
-     "title": "연세대 편입 시험서 ‘생성형 AI’ 부정행위…경찰, 20대 남성 구속영장...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-30T00:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004186844?sid=102"
+     "title": "연세대 편입시험서 AI로 답안 작성…20대 남성 구속영장 신청",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-30T00:34:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261230504196?OutUrl=naver"
     },
     {
-     "title": "20대 남성 구속영장 신청... 연세대 편입시험서 생성형 AI 부정행위 적발",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-30T00:18:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97682"
+     "title": "경찰, 연세대 편입시험서 AI로 답안 쓴 20대 남성 구속영장",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-30T00:32:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548752"
+    }
+   ]
+  },
+  {
+   "keyword": "제주대 총학생회장 탄핵",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-29T23:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국 대학생들, 조희대 대법원장 탄핵소추 규탄 결의 잇따라 가결",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-30T00:34:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796247"
+    },
+    {
+     "title": "제주대 사상 초유의 총학생회장 탄핵…대법원장 탄핵 규탄 총회 파행에...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-30T00:24:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135612"
+    },
+    {
+     "title": "曺탄핵에 '규탄' 빼려다 되레 탄핵…알고 보니 오영훈과 같은 모임?",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-30T00:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001048548?sid=102"
     }
    ]
   },
@@ -143,177 +112,85 @@
    "sources": [
     "google"
    ],
-   "articles90": 18,
-   "recent20": 8,
+   "articles90": 19,
+   "recent20": 7,
    "press": 17,
-   "firstArticleAt": "2026-12-29T23:36:00.000Z",
+   "firstArticleAt": "2026-12-29T23:46:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "부산 중앙시장 상가주택 화재로 60대 남성 숨져…거주자 3명 대피",
-     "press": "idsn.co.kr",
-     "publishedAt": "2026-12-30T00:26:00.000Z",
-     "link": "https://idsn.co.kr/news/view/1065572236393986"
+     "title": "현대·기아차, 美서 엔진 화재 위험 논란…1067억원 합의",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-30T00:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261230092947016"
     },
     {
-     "title": "현대차·기아, '엔진 화재 리콜 지연' 미 50개 주·워싱턴DC와 8천만 달러...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-30T00:22:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437289"
+     "title": "현대차·기아, '엔진 화재 위험' 美 50개 주·워싱턴DC와 8천만 달러 합...",
+     "press": "newsverse.kr",
+     "publishedAt": "2026-12-30T00:34:00.000Z",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12423"
     },
     {
-     "title": "현대차·기아, '엔진 화재 위험' 리콜 지연 논란...美 50개주와 1065억원...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-30T00:18:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=208199"
+     "title": "적십자 전남광주지사, 장흥 화재 유가족 심리회복 지원",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-30T00:34:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127828"
     }
    ]
   },
   {
-   "keyword": "손태진, MBC 방송연예대상 수상",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-29T23:06:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“기립박수가 나오다니”…MBC 연예대상에서 연예인들 입 떡 벌어진 '축...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-30T00:28:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187542"
-    },
-    {
-     "title": "손태진, 'MBC 방송연예대상' 라디오 우수상 수상…\"열심히 달릴 것\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-30T00:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332961"
-    },
-    {
-     "title": "김연경, 'MBC 방송연예대상' 대상....\"말 안 되는 순간\"",
-     "press": "raonnews.com",
-     "publishedAt": "2026-12-30T00:22:00.000Z",
-     "link": "https://www.raonnews.com/news/article.html?no=64026"
-    }
-   ]
-  },
-  {
-   "keyword": "나스닥 지수",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-29T23:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[서학개미 레이더] 나스닥 0.61% 밀렸다…AI 불확실성에 국채금리 부담",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-30T00:28:00.000Z",
-     "link": "http://coinreaders.com/281960"
-    },
-    {
-     "title": "뉴욕증시 3대 지수 동반 하락…수익률 1위 종목은?",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-29T23:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187527"
-    },
-    {
-     "title": "美 금리 눈치보며 뉴욕증시 약세…나스닥 2만5000선 하회",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-29T23:36:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/50051"
-    }
-   ]
-  },
-  {
-   "keyword": "미 민주당 쿠바 추가공격 금지",
+   "keyword": "트럼프 쿠바 이란드론 첩보",
    "sources": [
     "signal.bz"
    ],
    "articles90": 9,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-29T23:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 민주당, 내달 5일 쿠바 추가 공격 금지 결의안 표결 추진",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-30T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000660519?sid=104"
-    },
-    {
-     "title": "[美 쿠바 공격] 美민주, 내달 5일 ‘추가공격 금지’ 결의안 표결 추진...",
-     "press": "koreatimes.com",
-     "publishedAt": "2026-12-29T23:56:00.000Z",
-     "link": "https://www.koreatimes.com/article/11637271?utm_source=naver"
-    },
-    {
-     "title": "[美 쿠바 공습] 트럼프 \"쿠바 랠리?\"…공습 이튿날 미·쿠바 단교 '숨 고...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-29T23:38:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011651"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 청해부대 파병연장 반발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-29T23:07:00.000Z",
+   "firstArticleAt": "2026-12-29T23:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이란, 청해부대 작전구역 확대에 반발…\"한국 정부 책임지게 될 것\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-30T00:26:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174829"
+     "title": "이스라엘 \"쿠바, 이란 드론으로 트럼프 자택 공격할 수도\" 첩보",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-30T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006432610?sid=104"
     },
     {
-     "title": "이란, 韓 청해부대 파견연장안 가결에 반발… “근시안적 결정”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-29T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214773?sid=104"
+     "title": "미, 이스라엘 첩보받고 쿠바 공습?···“트럼프, 작년 ‘쿠바에 이란...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-29T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003492096?sid=104"
     },
     {
-     "title": "이란, 청해부대 작전구역 확대에 강력 반발...“한국 정부 책임져야”",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-29T23:40:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74941"
+     "title": "'쿠바 공습' 명분 논란…북중러·동맹도 등 돌려",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-29T23:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941074?sid=104"
     }
    ]
   },
   {
    "keyword": "이민정",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 8,
-   "recent20": 5,
+   "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2026-12-29T23:00:00.000Z",
+   "firstArticleAt": "2026-12-29T23:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이민정도 진땀 뺀 '기내 육아'…비행기서 우는 아이, 왜? [건강!톡]",
+     "title": "이민정♥이병헌, 톱스타 부부도 이코노미 타네…\"비즈니스 탈 줄 알았는...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-30T00:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004137047"
+    },
+    {
+     "title": "이민정 딸, 기내서 울고불고…단순 떼쓰기 아니었다 [건강!톡]",
      "press": "hankyung.com",
      "publishedAt": "2026-12-30T00:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005371284?sid=103"
@@ -323,12 +200,38 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-30T00:21:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001201335"
+    }
+   ]
+  },
+  {
+   "keyword": "앤서니 데이비스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-29T23:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "NBA 골든스테이트, '왕조 주역' 그린 내보내고 데이비스 영입",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-30T00:19:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/055/0001414115"
     },
     {
-     "title": "이민정, 도쿄행 비행기서 딸 서이 울자 사과…이병헌도 진땀",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-30T00:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/079/0004225094"
+     "title": "커리 곁에 그린 대신 데이비스… 골든스테이트의 승부수",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-30T00:13:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/396/0000765114"
+    },
+    {
+     "title": "골스-워싱턴, 초대형 빅딜...앤서니 데이비스·드레이먼드 그린 이적",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-30T00:07:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/241/0003548948"
     }
    ]
   },
@@ -337,10 +240,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-29T23:02:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-29T23:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -369,13 +272,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T23:02:00.000Z",
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-29T23:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국 대학생들, 조희대 대법원장 탄핵소추 규탄 결의 잇따라 가결",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-30T00:34:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796247"
+    },
     {
      "title": "李, 정부에 ‘국민소통실’ 주문… 인하대·가천대 8,562명 탄핵소추 규...",
      "press": "jibs.co.kr",
@@ -387,118 +296,46 @@
      "press": "pennmike.com",
      "publishedAt": "2026-12-30T00:22:00.000Z",
      "link": "https://www.pennmike.com/news/articleView.html?idxno=135609"
-    },
-    {
-     "title": "가천대·한양대 ERICA 학생들, 조희대 탄핵 규탄 결의안 채택[초유의 대...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-29T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626386?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "유재석 결혼식 하객 2천명 아비규환",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-29T23:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-30T00:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000329045"
-    },
-    {
-     "title": "'틈만나면,' 유재석, 절친 김원희 만나 시청률 \"진짜 대박\"…시즌 최고...",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-29T23:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000022002"
-    },
-    {
-     "title": "'틈만나면,' 김원희·허경환, 여의도 나들이...공개 결혼식 비화 공개",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-29T23:16:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793523"
-    }
-   ]
-  },
-  {
-   "keyword": "간호사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T23:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"피 흘리는데 손으로 막아\".. 도봉산역 쓰러진 시민 살려낸 '29세 간호사...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-30T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626406?sid=102"
-    },
-    {
-     "title": "[2027 정시/전문대 정시] 간호사 취업도 타이밍… 학점은 일찍, 토익은 ...",
-     "press": "news.unn.net",
-     "publishedAt": "2026-12-29T23:28:00.000Z",
-     "link": "https://news.unn.net/news/articleView.html?idxno=603479"
-    },
-    {
-     "title": "은평성모병원, 사망 간호사 직장 내 괴롭힘 인정…관리자는 알고도 즉각...",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-29T23:02:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634111"
-    }
-   ]
-  },
-  {
-   "keyword": "출연료",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-29T23:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "화사, 30분 공연에 4억 원?…소속사 공개한 진짜 출연료",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-30T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941077?sid=102"
-    },
-    {
-     "title": "화사 측, 대만 4억 출연료설 부인…“실제 개런티는 약 1억 원”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-29T23:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004186837"
-    },
-    {
-     "title": "\"하룻밤 출연료에 수십년 쌓은 명성 걸 건가\"…아웅산 수치 아들, 가수...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-29T23:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005862311?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 571,
-  "matched": 239,
-  "avgLeadMin": 367,
+  "flagged": 570,
+  "matched": 242,
+  "avgLeadMin": 363,
   "recent": [
+   {
+    "keyword": "빡빡이 최시훈 이혼 후 근황",
+    "hitKeyword": "에일리 최시훈 이혼 후 근황",
+    "hitAt": "2026-12-30T09:30:00+09:00",
+    "leadMin": 122
+   },
+   {
+    "keyword": "11월 생산 증가",
+    "hitKeyword": "11월 소매판매 감소",
+    "hitAt": "2026-12-30T09:30:00+09:00",
+    "leadMin": 51
+   },
+   {
+    "keyword": "11월 생산 0.6%↑ 소비 감소",
+    "hitKeyword": "11월 소매판매 감소",
+    "hitAt": "2026-12-30T09:30:00+09:00",
+    "leadMin": 41
+   },
+   {
+    "keyword": "최시훈, 에일리 이혼 후 변화",
+    "hitKeyword": "에일리 최시훈 이혼 후 근황",
+    "hitAt": "2026-12-30T09:30:00+09:00",
+    "leadMin": 41
+   },
+   {
+    "keyword": "박병은 내년 3월 결혼한다",
+    "hitKeyword": "박병은 연하 연인 결혼",
+    "hitAt": "2026-12-30T09:30:00+09:00",
+    "leadMin": 1
+   },
    {
     "keyword": "쿠바 공습과 반도체 규제",
     "hitKeyword": "뉴욕증시 반도체 약세",
@@ -528,36 +365,6 @@
     "hitKeyword": "엄지성 4경기 연속 포인트",
     "hitAt": "2026-12-30T09:00:00+09:00",
     "leadMin": 21
-   },
-   {
-    "keyword": "배준호",
-    "hitKeyword": "리옹 배준호 영입 관심",
-    "hitAt": "2026-12-30T09:00:00+09:00",
-    "leadMin": 21
-   },
-   {
-    "keyword": "sbs 연예대상",
-    "hitKeyword": "SBS 대상 경쟁",
-    "hitAt": "2026-12-30T09:00:00+09:00",
-    "leadMin": 21
-   },
-   {
-    "keyword": "충남대 학생총회 탄핵 규탄안",
-    "hitKeyword": "충남대 학생총회 규탄 결의",
-    "hitAt": "2026-12-30T08:30:00+09:00",
-    "leadMin": 514
-   },
-   {
-    "keyword": "계명대 학생총회 대법원장 탄핵",
-    "hitKeyword": "충남대 학생총회 규탄 결의",
-    "hitAt": "2026-12-30T08:30:00+09:00",
-    "leadMin": 504
-   },
-   {
-    "keyword": "구글 제미나이 코드 유출",
-    "hitKeyword": "구글 제미나이 코드 도난",
-    "hitAt": "2026-12-30T08:30:00+09:00",
-    "leadMin": 112
    }
   ]
  }
