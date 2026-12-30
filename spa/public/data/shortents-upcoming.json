@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T05:31:26.149Z",
+ "builtAt": "2026-12-30T05:41:29.777Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,63 +8,32 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 20,
  "candidates": [
-  {
-   "keyword": "네이버·두나무 결합 불허 유감",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 92,
-   "recent20": 15,
-   "press": 85,
-   "firstArticleAt": "2026-12-30T04:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "네이버·두나무 \"공정위 기업결합 불허 결정에 깊은 유감…후속 조치 취...",
-     "press": "kdfnews.com",
-     "publishedAt": "2026-12-30T05:30:00.000Z",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192939"
-    },
-    {
-     "title": "공정위, 네이버·두나무 합병 불허… 시장 독과점 우려",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-30T05:28:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461974"
-    },
-    {
-     "title": "\"공룡 탄생 안 된다\"…공정위, 네이버파이낸셜·두나무 빅딜 '전격 불허...",
-     "press": "newsquest.co.kr",
-     "publishedAt": "2026-12-30T05:28:00.000Z",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307985"
-    }
-   ]
-  },
   {
    "keyword": "추미애",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 28,
-   "firstArticleAt": "2026-12-30T04:03:00.000Z",
+   "articles90": 26,
+   "recent20": 3,
+   "press": 26,
+   "firstArticleAt": "2026-12-30T04:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "'군 휴가 특혜 의혹' 추미애 아들 무혐의 처분",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-30T05:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001984835?sid=102"
-    },
     {
      "title": "공소청, 추미애·아들 군 특혜 의혹 무혐의 처분",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-30T05:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000941182?sid=102"
+    },
+    {
+     "title": "'군 휴가 특혜 의혹' 추미애 아들 무혐의 처분",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-30T05:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001984835?sid=102"
     },
     {
      "title": "공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
@@ -75,140 +44,141 @@
    ]
   },
   {
-   "keyword": "공형진 1015만원 건보료 체납",
+   "keyword": "이재명 소득세 감면 반박",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-30T04:19:00.000Z",
-   "exclusive": true,
+   "articles90": 24,
+   "recent20": 4,
+   "press": 24,
+   "firstArticleAt": "2026-12-30T04:14:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공형진, 사업 실패 고백하더니..건보료 천만원대 체납 \"분할 납부 중\" [...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-30T05:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498934"
+     "title": "[속보]李대통령, 소득세 과표 '찔끔 조정' 비판에 \"2조 6,000억 감세...찔...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-30T05:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124762?sid=100"
     },
     {
-     "title": "공형진, 법인 건보료 체납 해명...\"운영 중단 후 정리 늦어져, 분할 납부...",
-     "press": "nc.press",
-     "publishedAt": "2026-12-30T05:18:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=634280"
+     "title": "李 “과표 찔끔 올리고 놀리냐” 비판에... “세금 감면액만 2조6000억원...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-30T05:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001214900?sid=100"
     },
     {
-     "title": "공형진 대표 법인 ‘공씨네타운’, 건보료 18개월 체납…총액 1015만 원...",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-30T05:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000372358?sid=102"
+     "title": "李대통령, 소득세 감면 '찔끔' 지적에 \"2조6000억원, 나라살림서 큰돈\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-30T05:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003172353?sid=100"
     }
    ]
   },
   {
-   "keyword": "하츠웨이브 하기와, 사생활 의혹 사실무근",
+   "keyword": "하츠웨이브 하기와 사생활 무관",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 25,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-30T04:23:00.000Z",
+   "press": 24,
+   "firstArticleAt": "2026-12-30T04:12:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "하츠웨이브 하기와 측 \"사생활 의혹과 무관…본인 큰 충격\"",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-30T05:40:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1148001"
+    },
+    {
+     "title": "하츠웨이브 하기와 재정비 시간 갖는다",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-30T05:22:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089219"
+    },
     {
      "title": "하츠웨이브 하기와, 사생활 의혹에 \"전혀 무관…글 작성자에 확인\"",
      "press": "news1.kr",
      "publishedAt": "2026-12-30T05:21:00.000Z",
      "link": "https://m.entertain.naver.com/article/421/0009372741"
+    }
+   ]
+  },
+  {
+   "keyword": "공형진 건보료 체납 1015만원",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-30T04:19:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공형진, 건보료 체납 논란 해명 “사업 중단 후 법인 정리 못 해”",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-30T05:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000765141"
     },
     {
-     "title": "하츠웨이브 하기와 사생활 의혹에 소속사 공식 입장... \"사실무근, 법적...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-30T05:12:00.000Z",
-     "link": "https://www.insight.co.kr/news/588000"
+     "title": "공형진 측, 법인 건보료 1015만원 체납 해명 “분할 납부 후 폐업 예정”...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-30T05:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001201407"
     },
     {
-     "title": "하츠웨이브 하기와 측 \"사생활 의혹 사실무근...큰 충격에 재정비 필요...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-30T05:04:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62770"
+     "title": "공형진 법인, '건보료 18개월치' 1015만원 밀렸다…\"분할 납부 후 폐업 ...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-30T05:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014415185"
     }
    ]
   },
   {
    "keyword": "홈플러스 김병주 불기소 항고",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-30T04:06:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-30T04:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김병주 불기소에 홈플러스 피해자들 반격",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-30T05:36:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=109168"
+    },
+    {
+     "title": "공소청 MBK 김병주 불기소에...홈플러스 피해자들 항고",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-30T05:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018355?sid=102"
+    },
     {
      "title": "[르포] 기약 없이 홈플러스에 남아 버티는 상인들",
      "press": "kpinews.kr",
      "publishedAt": "2026-12-30T05:13:00.000Z",
      "link": "https://www.kpinews.kr/newsView/1065599489668783"
-    },
-    {
-     "title": "MBK 기소에 단전 위기까지...홈플러스 회생 '첩첩산중'",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-30T04:58:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149088"
-    },
-    {
-     "title": "홈플러스 피해자 비대위, 김병주 불기소에 항고…“다른 잣대”",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-30T04:54:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612300095"
-    }
-   ]
-  },
-  {
-   "keyword": "아이유 방송 부적격",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-30T04:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이유, 컴백 앞두고 날벼락…신곡 KBS서 방송 부적격 판정",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-30T05:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005461968"
-    },
-    {
-     "title": "아이유 '굿 걸 레시피', KBS 방송 부적격 판정…왜?",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-30T05:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332999"
-    },
-    {
-     "title": "“얼마나 저속하길래”·“데뷔 후 처음” 아이유, 초유의 사태‥방송길...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-30T05:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003816597"
     }
    ]
   },
   {
    "keyword": "한국은행 이전 반대",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-30T04:19:00.000Z",
    "exclusive": false,
@@ -237,12 +207,13 @@
   {
    "keyword": "김설현",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-30T04:09:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-30T04:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,67 +238,98 @@
    ]
   },
   {
-   "keyword": "미국 쿠바 공습 반대 여론",
+   "keyword": "아이와 흉기 위협한 여성",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-30T04:02:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-30T04:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "中, 쿠바 사태 국제 여론 예의 주시...대만 반응 예측 [美, 쿠바 공습]",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-30T05:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005626632?sid=104"
+     "title": "“아이 있는데, 칼 내려놔”…외도 의심해 남편 흉기로 위협한 30대女",
+     "press": "donga.com",
+     "publishedAt": "2026-12-30T05:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003773492?sid=102"
     },
     {
-     "title": "쿠바 때린 트럼프, 이란전보다 거센 역풍…국민 58% 반대, 마가 반발에 ...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-30T04:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576210?sid=104"
+     "title": "아이도 있는데… 흉기로 남편 위협한 30대 여성 체포",
+     "press": "busan.com",
+     "publishedAt": "2026-12-30T05:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001414136?sid=102"
     },
     {
-     "title": "미국인 58% 쿠바 공습 반대, 찬성은 27%…민주당, 전쟁권한 결의안 밀어...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-30T04:40:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187689"
+     "title": "한밤중 흉기로 남편 위협한 30대 여성…경찰, 입건",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-30T05:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014415064?sid=102"
     }
    ]
   },
   {
-   "keyword": "양자 컴퓨터",
+   "keyword": "김정은 쿠바 공습 비난",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-30T04:14:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-30T04:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "EU, 양자컴퓨팅 판 키운다…공급망·상용화 총망라 '양자법' 승부수",
-     "press": "theguru.co.kr",
-     "publishedAt": "2026-12-30T05:16:00.000Z",
-     "link": "https://www.theguru.co.kr/news/article.html?no=111703"
+     "title": "'쿠바 공습' 트럼프에 김정은 \"좋은 감정\"…3가지 이유",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-30T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001169695?sid=100"
     },
     {
-     "title": "정부석 이와이엘 대표 \"모든 칩에 양자 심을 것\"",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-30T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002451440?sid=105"
+     "title": "김정은 \"트럼프에 좋은 감정\"···손 내밀며 ICBM 꺼냈다",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-30T04:40:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94851"
     },
     {
-     "title": "국립과천과학관에서 만나는 표준연 개발 양자컴퓨터",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-30T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016527875?sid=105"
+     "title": "트럼프엔 손짓, 한국엔 선긋기…美 '쿠바 침공'에 꿈틀한 김정은",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-30T04:30:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100881"
+    }
+   ]
+  },
+  {
+   "keyword": "판결",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-30T04:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "포스코 불법파견 판결 5개월 지났는데 \"3분의 1은 직고용 이행 없어\"",
+     "press": "greened.kr",
+     "publishedAt": "2026-12-30T05:37:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=359032"
+    },
+    {
+     "title": "내년 1월 이해하기 쉬운 판결문·4월 스토킹 직접 보호명령…사법 문턱...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-30T05:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005862661?sid=102"
+    },
+    {
+     "title": "'연민', 판결의 근거로 삼을 수 있는가?",
+     "press": "doctorsnews.co.kr",
+     "publishedAt": "2026-12-30T04:24:00.000Z",
+     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200771"
     }
    ]
   },
@@ -337,7 +339,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-30T04:13:00.000Z",
    "exclusive": false,
@@ -362,105 +364,73 @@
      "link": "https://m.sports.naver.com/kbaseball/article/021/0002843582"
     }
    ]
-  },
-  {
-   "keyword": "OK저축은행 부오리넨 감독 선임",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-30T04:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "OK저축은행, 새 사령탑에 부오리넨 감독 선임",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-30T04:56:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011922"
-    },
-    {
-     "title": "'한일 배구 경험' 부오리넨, OK저축은행 새 사령탑",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-30T04:25:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/422/0000941153"
-    },
-    {
-     "title": "OK저축은행, 핀란드 출신 캐스퍼 부오리넨 감독 선임",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-30T04:02:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/468/0001290910"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 644,
-  "matched": 268,
-  "avgLeadMin": 280,
+  "flagged": 650,
+  "matched": 278,
+  "avgLeadMin": 274,
   "recent": [
    {
-    "keyword": "김정은 트럼프 좋은 감정",
-    "hitKeyword": "트럼프 쿠바 작전 언급",
-    "hitAt": "2026-12-30T14:00:00+09:00",
-    "leadMin": 392
+    "keyword": "베스티 연애 무단 유통 피해",
+    "hitKeyword": "베스티 음원 무단유통",
+    "hitAt": "2026-12-30T14:30:00+09:00",
+    "leadMin": 180
    },
    {
-    "keyword": "김정은 트럼프 적대정책",
-    "hitKeyword": "트럼프 쿠바 작전 언급",
-    "hitAt": "2026-12-30T14:00:00+09:00",
-    "leadMin": 351
+    "keyword": "베스티 음원 무단 유통",
+    "hitKeyword": "베스티 음원 무단유통",
+    "hitAt": "2026-12-30T14:30:00+09:00",
+    "leadMin": 170
    },
    {
-    "keyword": "MBC 연예대상",
-    "hitKeyword": "SBS 연예대상 경쟁",
-    "hitAt": "2026-12-30T14:00:00+09:00",
+    "keyword": "베스티 해외 음원 유통 대응",
+    "hitKeyword": "베스티 음원 무단유통",
+    "hitAt": "2026-12-30T14:30:00+09:00",
+    "leadMin": 150
+   },
+   {
+    "keyword": "베스티, 연애의 조건 무단 유통 대응",
+    "hitKeyword": "베스티 음원 무단유통",
+    "hitAt": "2026-12-30T14:30:00+09:00",
+    "leadMin": 140
+   },
+   {
+    "keyword": "베스티 연애유통 법적 대응",
+    "hitKeyword": "베스티 음원 무단유통",
+    "hitAt": "2026-12-30T14:30:00+09:00",
+    "leadMin": 120
+   },
+   {
+    "keyword": "베스티 해외 무단 유통 대응",
+    "hitKeyword": "베스티 음원 무단유통",
+    "hitAt": "2026-12-30T14:30:00+09:00",
+    "leadMin": 99
+   },
+   {
+    "keyword": "베스티 음원 무단 유통 대응",
+    "hitKeyword": "베스티 음원 무단유통",
+    "hitAt": "2026-12-30T14:30:00+09:00",
+    "leadMin": 89
+   },
+   {
+    "keyword": "이승엽",
+    "hitKeyword": "이승엽 군인 밥값 결제",
+    "hitAt": "2026-12-30T14:30:00+09:00",
     "leadMin": 69
    },
    {
-    "keyword": "NC 박건우 비FA 다년계약",
+    "keyword": "NC 박건우 4년 60억원 계약",
     "hitKeyword": "박건우 NC 다년계약",
-    "hitAt": "2026-12-30T14:00:00+09:00",
-    "leadMin": 9
+    "hitAt": "2026-12-30T14:30:00+09:00",
+    "leadMin": 29
    },
    {
-    "keyword": "두나무",
-    "hitKeyword": "네이버 두나무 결합 불허",
-    "hitAt": "2026-12-30T13:30:00+09:00",
-    "leadMin": 80
-   },
-   {
-    "keyword": "태릉CC 세계유산평가 완료",
-    "hitKeyword": "태릉CC 주택 개발 추진",
-    "hitAt": "2026-12-30T13:30:00+09:00",
-    "leadMin": 80
-   },
-   {
-    "keyword": "미국 쿠바 공습 유엔",
-    "hitKeyword": "미국 쿠바 시설 폭격",
-    "hitAt": "2026-12-30T13:30:00+09:00",
-    "leadMin": 80
-   },
-   {
-    "keyword": "네이버 두나무 결합 불허",
-    "hitKeyword": "네이버 두나무 결합 불허",
-    "hitAt": "2026-12-30T13:30:00+09:00",
-    "leadMin": 49
-   },
-   {
-    "keyword": "네이버 두나무 기업결합 불허",
-    "hitKeyword": "네이버 두나무 결합 불허",
-    "hitAt": "2026-12-30T13:30:00+09:00",
-    "leadMin": 39
-   },
-   {
-    "keyword": "독일 레버쿠젠 아파트 붕괴",
-    "hitKeyword": "청주 아파트 공사장 화재",
-    "hitAt": "2026-12-30T13:00:00+09:00",
-    "leadMin": 2184
+    "keyword": "네이버·두나무 결합 불허 유감",
+    "hitKeyword": "네이버 두나무 합병 무산",
+    "hitAt": "2026-12-30T14:30:00+09:00",
+    "leadMin": 19
    }
   ]
  }
