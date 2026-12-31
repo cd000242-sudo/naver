@@ -3,6 +3,7 @@ export type Course={id:string;title:string;planned?:number;lessons:readonly Less
 export type Selection={tab:'free'|'paid'|'ebooks';course:Course;lesson:Lesson;number:number;next?:Lesson};
 export const courses:readonly Course[];
 export const lessons:readonly Lesson[];
+export function findEpisodes(courseId:string,search:string):readonly Pick<Selection,'course'|'lesson'|'number'>[];
 export function locate(search:string):Selection;
 export function videoSource(id:string):string|null;
 export function readProgress(value:string|null):string[];

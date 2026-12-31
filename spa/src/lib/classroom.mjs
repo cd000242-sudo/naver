@@ -53,6 +53,15 @@ export const courses=[
  ]},
 ];
 export const lessons=courses.flatMap(c=>c.lessons);
+const compact=text=>text.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const episodes=courses.flatMap(course=>course.lessons.map((lesson,index)=>({
+ course,lesson,number:index+1,
+ text:compact(course.title+' '+(index+1)+'화 '+lesson.title+' '+lesson.goal),
+})));
+export function findEpisodes(courseId,search){
+ const term=compact(search);
+ return episodes.filter(e=>(!courseId||e.course.id===courseId)&&e.text.includes(term));
+}
 const known=new Set(lessons.map(l=>l.id));
 export function locate(search){
  const query=new URLSearchParams(search);

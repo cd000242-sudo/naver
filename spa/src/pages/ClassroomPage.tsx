@@ -1,16 +1,18 @@
 import {useEffect,useRef,useState} from 'react';
 import {Link,useLocation,useNavigate} from 'react-router-dom';
-import {courses,lessons,locate,readProgress,timeLabel,videoSource,type Lesson,type Selection} from '../lib/classroom.mjs';
+import {courses,findEpisodes,lessons,locate,readProgress,timeLabel,videoSource,type Lesson,type Selection} from '../lib/classroom.mjs';
 import {EDITION,ebooks,type Ebook} from '../lib/classroomEbooks';
 import PaidEbooks,{PAID_ANCHOR} from '../components/classroom/PaidEbooks';
 import {paidBooks} from '../lib/paidEbooks';
 import {ClassroomArt} from './ClassroomArt';
+import {CoverPaint,LessonCover} from '../components/classroom/LessonCover';
 import './ClassroomMotion.css';
 import './ClassroomPage.css';
 
 const progressKey='leaderspro.classroom.done.v1';
 const tabs=[['free','무료 강의'],['paid','유료 강의'],['ebooks','전자책']] as const;
 const shapes={
+    search:'M17 17l5 5M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0Z',
     play:'M8 5v14l11-7Z',next:'M4 12h16m-7-7 7 7-7 7',
     link:'M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2 M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2',
     external:'M7 17 18 6M7 6h11v11',check:'m5 12 4 4 10-10',
@@ -31,7 +33,7 @@ function Icon({name}:{name:keyof typeof shapes}){
 function Poster({lesson,small=false}:{lesson:Lesson;small?:boolean}){
     const [fallback,setFallback]=useState(0);
     const base='https://i.ytimg.com/vi/'+lesson.id+'/';
-    return fallback===2?<span className="cr-no-picture">{lesson.title}</span>:
+    return fallback===2?null:
         <img alt="" src={base+(fallback?'hqdefault.jpg':small?'mqdefault.jpg':'maxresdefault.jpg')}
             referrerPolicy="no-referrer" loading={small?'lazy':'eager'} width="1280" height="720"
             onError={()=>setFallback(fallback+1)}/>;
@@ -64,12 +66,9 @@ function Resources({lesson}:{lesson:Lesson}){
 
 function Progress({count}:{count:number}){
     return <div className="cr-progress" aria-live="polite">
-        <svg width="29" height="29" viewBox="0 0 32 32" fill="none" strokeWidth="4" aria-hidden="true">
-            <circle cx="16" cy="16" r="13" stroke="#dfe6df"/>
-            <circle cx="16" cy="16" r="13" stroke="currentColor" strokeLinecap="round" pathLength="100"
-                strokeDasharray={100*count/lessons.length+' 100'} transform="rotate(-90 16 16)"/>
-        </svg>
-        <span>수강 완료</span><strong>{count}</strong> / {lessons.length}편
+        <span>수강 완료</span>
+        <span className="cr-track" aria-hidden="true"><i style={{width:100*count/lessons.length+'%'}}/></span>
+        <strong>{count}</strong> / {lessons.length}편
     </div>;
 }
 
@@ -77,7 +76,7 @@ function Feature({selection,done,pick,browse}:ListProps & {browse:(id:string)=>v
     const {course,lesson,number}=selection;
     const index=courses.indexOf(course);
     const turn=(step:number)=>browse(courses[(index+step+courses.length)%courses.length].id);
-    const again=done.includes(lesson.id);
+    const action=done.includes(lesson.id)?'다시 보기':done.length?'이어서 학습하기':'무료 강의 시작하기';
     return <section className="cr-stage" aria-label="추천 강의" data-art={course.id}>
         <ClassroomArt key={course.id} course={course.id}/>
         <div className="cr-copy" key={lesson.id} aria-live="polite">
@@ -88,8 +87,8 @@ function Feature({selection,done,pick,browse}:ListProps & {browse:(id:string)=>v
             <p>{lesson.goal}</p>
             <div className="cr-hero-actions">
                 <button type="button" onClick={()=>pick(lesson)}
-                    aria-label={(again?'다시 보기':'무료 강의 시작하기')+' · '+course.title+' '+number+'화 재생'}>
-                    <Icon name="play"/>{again?'다시 보기':'무료 강의 시작하기'}
+                    aria-label={action+' · '+course.title+' '+number+'화 재생'}>
+                    <Icon name="play"/>{action}
                 </button>
                 <span><Icon name="clock"/>{timeLabel(lesson.seconds)}</span>
             </div>
@@ -139,60 +138,93 @@ function Watch({selection,done,pick,close,complete,saved}:ListProps & {close:()=
 }
 
 function Catalog({selection,done,pick,playing,filter,choose}:ListProps & {playing:boolean;filter:string;choose:(value:string)=>void}){
-    const groups=filter?courses.filter(c=>c.id===filter):courses;
+    const [search,setSearch]=useState('');
+    const results=findEpisodes(filter,search);
+    const field=useRef<HTMLInputElement>(null);
+    function reset(){
+        setSearch('');
+        choose('');
+        field.current?.focus();
+    }
     return <section className="cr-catalog" id="course-list" aria-label="강의 목록" tabIndex={-1}>
+        <CoverPaint/>
         <div className="cr-tools">
+            <div className="cr-search">
+                <Icon name="search"/>
+                <input type="search" aria-label="강의 검색" placeholder="강의 검색" ref={field}
+                    value={search} onChange={e=>setSearch(e.target.value)}/>
+                {search&&<button type="button" aria-label="검색어 지우기" onClick={()=>{setSearch('');field.current?.focus();}}>
+                    <Icon name="close"/>
+                </button>}
+            </div>
             <div className="cr-filters" role="group" aria-label="과정 선택">
                 {[{id:'',title:'전체'},...courses].map(c=><button type="button" key={c.id}
                     aria-pressed={filter===c.id} aria-label={c.title} onClick={()=>choose(c.id)}>
                     {c.id==='basic'?<><span>블로그 </span>기초</>:c.id==='briefing'?<>AI 브리핑<span> 인용</span></>:c.title}
+                    {!c.id&&<b>{lessons.length}</b>}
                 </button>)}
             </div>
-            <span aria-live="polite">총 <b>{groups.flatMap(c=>c.lessons).length}</b>편</span>
         </div>
-        <div className="cr-grid" key={filter}>
-            {groups.map(course=>course.lessons.map((lesson,n)=>{
+        <div className="cr-result" role="status">{search.trim()&&'검색 결과 '+results.length+'편'}</div>
+        {results.length===0&&<div className="cr-empty">
+            <strong>조건에 맞는 강의가 없습니다.</strong>
+            <button type="button" onClick={reset}>전체 강의 보기</button>
+        </div>}
+        <ul className="cr-grid" key={filter}>
+            {results.map(({course,lesson,number})=>{
                 const selected=lesson.id===selection.lesson.id;
                 const completed=done.includes(lesson.id);
-                return <button key={lesson.id} type="button" onClick={()=>pick(lesson)}
+                return <li key={lesson.id} data-course={course.id}>
+                    <button type="button" onClick={()=>pick(lesson)}
                     className="cr-episode" aria-current={selected?'true':undefined}
-                    aria-label={course.title+' '+(n+1)+'화 '+lesson.title+(completed?' · 수강 완료':'')+' 재생'}>
+                    aria-label={course.title+' '+number+'화 '+lesson.title+(completed?' · 수강 완료':'')+' 재생 · '+timeLabel(lesson.seconds)}>
                     <span className="cr-thumb">
+                        <LessonCover id={lesson.id}/>
                         <Poster lesson={lesson} small={!selected}/>
                         <span className="cr-preview"><Icon name="play"/></span>
                         {completed&&<span className="cr-done"><Icon name="check"/>완료</span>}
-                        <small>{timeLabel(lesson.seconds)}</small>
+                        <small><Icon name="play"/>{timeLabel(lesson.seconds)}</small>
                     </span>
-                    <span className="cr-caption" data-course={course.id}>
-                        {playing&&selected?<span className="cr-watching"><Icon name="play"/>시청 중</span>:course.title}
-                        <i/>{n+1}화
+                    <span className="cr-card-copy">
+                        <span className="cr-caption">
+                            {course.title}<i/>{number}화
+                            {playing&&selected&&<span className="cr-watching">시청 중</span>}
+                        </span>
+                        <strong>{lesson.title}</strong>
                     </span>
-                    <strong>{lesson.title}</strong>
-                </button>;
-            }))}
-        </div>
+                    </button>
+                </li>;
+            })}
+        </ul>
     </section>;
 }
 
+function lessonPath(id:string,filter:string){
+    return '/classroom?lesson='+id+(filter?'&course='+filter:'');
+}
 function Classes({selection,done,setDone}:{
     selection:Selection;done:string[];setDone:(value:string[])=>void;
 }){
     const navigate=useNavigate();
     const {lesson,course}=selection;
     const [playingId,setPlaying]=useState('');
-    const [filter,setFilter]=useState('');
-    const [saved,setSaved]=useState(true);
+    const {search}=useLocation();
+    // Browsing the list during playback must not navigate or scroll away from the list.
+    const [watchFilter,setWatchFilter]=useState<string|null>(null);
     const playing=playingId===lesson.id;
+    const routeFilter=new URLSearchParams(search).get('course')===course.id?course.id:'';
+    const courseId=(playing?watchFilter:null)??routeFilter;
+    const filteredCourse=courses.find(c=>c.id===courseId);
+    const filter=filteredCourse?.id??'';
+    const [saved,setSaved]=useState(true);
     const stage=useRef<HTMLDivElement>(null);
-    useEffect(()=>{
-        if(!playing){
-            setPlaying('');
-            setFilter(value=>value===course.id?value:'');
-        }
-    },[playing,course.id]);
+    // Returning through browser history must never restart a previously open video.
+    useEffect(()=>{if(!playing){setPlaying('');setWatchFilter(null);}},[playing]);
     function pick(item:Lesson){
-        if(filter&&!courses.find(c=>c.id===filter)?.lessons.includes(item))setFilter('');
-        if(item.id!==lesson.id)navigate('/classroom?lesson='+item.id);
+        if(item.id!==lesson.id){
+            setWatchFilter(null);
+            navigate(lessonPath(item.id,filteredCourse?.lessons.includes(item)?filter:''));
+        }
         else if(playing){
             const screen=stage.current?.querySelector<HTMLDivElement>('.cr-screen');
             screen?.focus({preventScroll:true});
@@ -202,12 +234,12 @@ function Classes({selection,done,setDone}:{
     }
     function browse(id:string){
         setPlaying('');
-        setFilter('');
-        navigate('/classroom?course='+id);
+        navigate(id?'/classroom?course='+id:'/classroom');
     }
     function choose(id:string){
-        setFilter(id);
-        if(id&&!playing&&course.id!==id)navigate('/classroom?course='+id);
+        if(id===filter)return;
+        if(playing)setWatchFilter(id);
+        else browse(id);
     }
     function close(){
         setPlaying('');
@@ -262,7 +294,7 @@ function Books(){
             <a href={'#'+PAID_ANCHOR}>실전 책 {paidBooks.length}권</a>
         </nav>
         <h2 className="cr-shelf-title" id="free-books">무료 책</h2>
-        {ebooks.map(book=><BookCard key={book.id} book={book}/>)}
+        <div className="cr-book-grid">{ebooks.map(book=><BookCard key={book.id} book={book}/>)}</div>
         <PaidEbooks/>
     </>;
 }
@@ -296,7 +328,7 @@ export default function ClassroomPage(){
             <h1>강의실</h1>
             <nav aria-label="강의실 메뉴">{tabs.map(([id,label])=>
                 <Link key={id} aria-current={tab===id?'page':undefined} to={id==='free'?'/classroom':'/classroom?tab='+id}>
-                    {label}{id==='free'&&<span>{lessons.length}</span>}
+                    {label}
                 </Link>)}
             </nav>
             {tab==='free'&&<Progress count={done.length}/>}

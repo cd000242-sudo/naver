@@ -107,6 +107,8 @@ export default function PaidEbooks(){
             <p>책을 사신 분과 올인원을 사신 분이 보는 책입니다. 올인원은 1개월권부터 두 권 모두 열립니다(무료 체험 기간 제외).</p>
         </header>
         <Access shelf={shelf} reload={load}/>
-        {paidBooks.map(book=><PaidBookCard key={book.id} book={book} state={books.find(item=>item.id===book.id)}/>)}
+        <div className="cr-book-grid">
+            {paidBooks.map(book=><PaidBookCard key={book.id} book={book} state={books.find(item=>item.id===book.id)}/>)}
+        </div>
     </section>;
 }
