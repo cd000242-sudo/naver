@@ -110,7 +110,7 @@ describe('업체 정보 블록', () => {
   it('전국구는 지역명을 다시 쓰라는 줄 없이 업종 + 세부 서비스를 앞에 둔다', () => {
     const block = buildBusinessInfoBlock({ name: '한국앱', serviceArea: 'nationwide', industry: '프로그램' });
     expect(block).toContain('특정 지역명 강제 삽입 금지');
-    expect(block).not.toContain('제목 맨 앞에 위 지역명');
+    expect(block).not.toContain('제목 앞쪽에 [이 글의 곳]');
     expect(block).toContain("제목은 '업종 + 세부 서비스'를 앞에 둔다");
   });
 

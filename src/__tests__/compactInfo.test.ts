@@ -80,6 +80,13 @@ describe('business posts at the desk', () => {
     expect(deskContextFromSource({ rawText, businessInfo: info }, 'seo').material).not.toContain('맑은물배관');
   });
 
+  it('keep the place and the job in front when the desk rewrites the title', () => {
+    const ctx = createGuardContext('business', material, article);
+    const edit = { why: '제목' as const, find: '대구 수성구 범어동 필라테스, 허리가 아프면 1대1부터 하는 이유', proof: '' };
+    expect(rejectReason({ ...edit, replace: '앉았다 일어설 때 아픈 허리, 대구 수성구 범어동 필라테스' }, ctx)).toMatch(/곳과 하는 일/);
+    expect(rejectReason({ ...edit, replace: '대구 수성구 범어동 필라테스, 앉았다 일어설 때 허리가 아프면' }, ctx)).toBe('');
+  });
+
   it('never lose the phone number', () => {
     const ctx = createGuardContext('business', material, article);
     const edit = { why: '사실' as const, find: article.split('\n').slice(0, 2).join('\n'), proof: '' };

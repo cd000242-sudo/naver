@@ -75,7 +75,7 @@ function fitBoxesToPhotoKind(): void {
   label.textContent = shown.label;
   notes.placeholder = shown.placeholder;
   const place = document.getElementById('image-narrative-context-place') as HTMLInputElement | null;
-  if (place) place.placeholder = picked === 'work' ? '예: 부산 해운대구 아파트' : '예: 강릉 바다';
+  if (place) place.placeholder = picked === 'work' ? '예: 부산진구 연지동 아파트' : '예: 강릉 바다';
   for (const box of document.querySelectorAll<HTMLElement>('.image-narrative-context-field[data-photo-kind]')) {
     const isFilled = Boolean(box.querySelector('input')?.value.trim());
     box.hidden = !isFilled && (box.dataset.photoKind === 'job') !== (picked === 'work');

@@ -74,6 +74,7 @@ import { HARMONY_NO_PACKET_LOG, createHarmonyRepairGate, harmonyPreservesTitlePr
 import { shouldRestoreKeptDraft } from './content/regenerationRestorePolicy.js';
 import type { AgentHarmonyContext } from './agentCli/agentHarmonyEnvelope.js';
 import { buildCompactPromptFromSource, deskContextFromSource, resolveCompactMode } from './content/compactPrompt/compactSelect.js';
+import { businessTagsFor, saysJob, settleBusinessTitle } from './content/businessLocal/businessArticle.js';
 import { takeAngleNotes } from './content/compactPrompt/compactAngleRules.js';
 import { finishDraftOnce } from './content/compactPrompt/compactUnfinished.js';
 import type { CompactMode } from './content/compactPrompt/compactOutput.js';
@@ -2059,6 +2060,10 @@ export function finalizeStructuredContent(
     if (!skipKeywordPrefix && source.contentMode === 'affiliate' && isStoreProductShapedKeyword(primaryKeyword)) {
       skipKeywordPrefix = true;
       console.log(`[finalize] 쇼핑: 메인 키워드가 스토어 상품명 꼴이라 제목 접두를 걸지 않는다 — "${primaryKeyword.slice(0, 40)}"`);
+    }
+    if (!skipKeywordPrefix && source.contentMode === 'business' && saysJob(String(finalContent.selectedTitle || ''), primaryKeyword, source)) {
+      skipKeywordPrefix = true;
+      console.log('[finalize] 업체 글: 제목에 하는 일이 이미 있어 검색어를 앞에 덧붙이지 않는다');
     }
     if (!skipKeywordPrefix) {
       applyKeywordPrefixToStructuredContent(finalContent, primaryKeyword, {
@@ -7406,6 +7411,8 @@ async function generateStructuredContentInternal(
           )
           : safeParseJson<StructuredContent>(raw);
         // [2026-12-26] Which angles the writer weighed, and which were already taken: shown in the log, never published.
+        // [2026-12-31] Business posts: the tags are put together from the job, the place and the customer's words before the notes leave.
+        if (source.contentMode === 'business' && parsed && typeof parsed === 'object') parsed = { ...parsed, hashtags: businessTagsFor(parsed, source, getPrimaryKeywordFromSource(source)) };
         const angled = takeAngleNotes(parsed);
         // [2026-12-28] "[사진: …]" marks leave the text before anything reads it; the scene stays on its heading for the photo search.
         parsed = takePhotoNotes(angled.article);
@@ -9943,9 +9950,20 @@ async function generateStructuredContentWithRun(
       timeoutMs: seoTimeoutMs,
     });
     throwIfContentGenerationAborted(options.signal);
+    // [2026-12-31 owner] A business title names the city, the district, the neighbourhood and the kind of place the person wrote.
+    let settled = seoReview.content;
+    if (deskMode === 'business') {
+      const before = String(settled.selectedTitle || '');
+      settled = settleBusinessTitle(settled, source, getPrimaryKeywordFromSource(source) || undefined, Boolean(resolveKeywordAsTitleValue(source) || normalizeManualTitleOverride((source as any).manualTitleOverride)));
+      const after = String(settled.selectedTitle || '');
+      if (after !== before) {
+        const { followDeskEdits } = await import('./content/deskEdit/deskHarmony.js');
+        updateAgentHarmonyPacket(settled, run, (packet) => followDeskEdits(packet, before, after, []));
+      }
+    }
     // [2026-11-04 Release C1] Post-processing may have cloned the article; put the harmony record back (no-op when flag OFF).
-    restoreAgentHarmony(seoReview.content, run);
-    const finished = attachGenerationIntegrity(seoReview.content, run, { sourceBased, selectedProvider, pipeline, qualityLoop: looped.summary, previousPostHookRegister: resolvePreviousPostHookRegister(source) });
+    restoreAgentHarmony(settled, run);
+    const finished = attachGenerationIntegrity(settled, run, { sourceBased, selectedProvider, pipeline, qualityLoop: looped.summary, previousPostHookRegister: resolvePreviousPostHookRegister(source) });
     // [2026-12-30] 「고쳐서 다시 쓰기」 may come minutes later: keep what the article was written from, and mark the finished text, not the draft.
     await prepareRivalRewrite(finished, source, deskMode);
     // [2026-11-17] The URL-mode keyword pick travels on the result so callers can track exposure with it.

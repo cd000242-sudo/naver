@@ -15,6 +15,7 @@ import { buildEndingFinalBlock, resolveSentenceEnding, type SentenceEnding } fro
 import { formatImageNarrativeContext, hasImageNarrativeContext } from '../context.js';
 import { isBusinessMode, stageName } from '../sceneModes.js';
 import type { ImageNarrativeContext, InferenceMode, InferenceResponse, NarrativePlan } from '../types.js';
+import { jobPlaceBlock, jobPlaceOf, type JobPlace } from '../../content/businessLocal/jobPlace.js';
 import { businessFacts } from '../../content/compactPrompt/compactBusinessFacts.js';
 import { storyReminder } from '../../content/livedStories/storyBlock.js';
 import { closingBlock, inviteOf } from './photoClosing.js';
@@ -120,11 +121,15 @@ function shopBlock(plan: NarrativePlan, info: BusinessInfoPromptInput | undefine
   return [
     facts,
     `글 시점: ${voiceOf(info)}`,
-    info.serviceArea === 'nationwide' && '서비스 지역: 전국. 제목에 지역 이름을 넣지 않는다',
+    info.serviceArea === 'nationwide' && '서비스 지역: 전국',
     info.promoTarget === 'product' && '홍보하는 것: 업체가 파는 상품. 업체는 물어볼 곳으로 짧게 나온다',
     info.promoAngle && `이번 글에서 힘줄 것: ${info.promoAngle}`,
   ].filter(Boolean).join('\n');
 }
+
+/** Where the job was, read from the place box, the search word, the notes and the shop form - in that order. */
+export const photoJobPlace = (options: Pick<PhotoPromptOptions, 'context' | 'businessInfo' | 'study'>): JobPlace =>
+  jobPlaceOf({ info: options.businessInfo, place: options.context?.place, keyword: options.study?.word, notes: options.context?.notes });
 
 /** Said last: the customer's own words are what a writer drops first. */
 function voiceLine(context: ImageNarrativeContext | undefined): string {
@@ -155,6 +160,7 @@ export function buildPhotoPrompt(plan: NarrativePlan, options: PhotoPromptOption
     facts,
     formatImageNarrativeContext(options.context),
     shopBlock(plan, options.businessInfo),
+    business ? jobPlaceBlock(photoJobPlace(options)) : '',
     photoList(plan, photoNumbers(plan, options.photoOrder), options.context?.place),
     business ? photoStudyBlock(options.study) : '',
     business ? closingBlock(given, inviteOf(options.businessInfo, given, plan.mode === 'work')) : '',

@@ -20,11 +20,13 @@ import type { StructuredContent } from '../../contentGenerator.js';
 import type { AgentProductPolicyContext } from '../../agentCli/productPolicy.js';
 import type { BusinessInfoPromptInput } from '../../content/businessInfoPromptBlock.js';
 import type { SentenceEnding } from '../../content/sentenceEnding.js';
+import { tagsOf } from '../../content/businessLocal/businessArticle.js';
+import { placeTitle } from '../../content/businessLocal/businessTitle.js';
 import { isBusinessMode } from '../sceneModes.js';
 import { photoNumbers, placeByGroups, placeByWriter, toPlanSections, type DraftSection, type PlacedArticle } from './photoPlacement.js';
 import { factsOf, polishPhotoDraft } from './photoPolish.js';
 import { withoutTrailingName } from './photoTells.js';
-import { buildPhotoPrompt, koreanDate, loadPhotoRules } from './photoPrompt.js';
+import { buildPhotoPrompt, koreanDate, loadPhotoRules, photoJobPlace } from './photoPrompt.js';
 import type { PhotoStudy, PhotoStudyInput } from './photoStudy.js';
 
 // ---------------------------------------------------------------------------
@@ -305,7 +307,8 @@ function toStructuredContent(
     content: section.paragraphs.map(({ text }) => text).join('\n\n'),
     imageRef: section.paragraphs.find(({ imageRef }) => imageRef)?.imageRef ?? '',
   }));
-  const tags = sanitizeStringArray(parsed.tags);
+  // A tag with a space in it is cut into words on the way to the publish window ("아랫집 천장 누수" became three tags).
+  const tags = sanitizeStringArray(parsed.tags).map((tag) => tag.replace(/^#+|\s+/gu, '')).filter(Boolean);
   const bodyParts = sections.map((s) => {
     const heading = s.heading ? `<h3>${escapeHtml(s.heading)}</h3>` : '';
     const content = paragraphsToHtml(s.content);
@@ -455,12 +458,21 @@ export async function buildPlacedNarrative(
   }
 
   const answer = parseNarrativeJson(rawResponse);
-  const draft = isBusinessMode(plan.mode) && answer.title ? { ...answer, title: withoutTrailingName(String(answer.title).trim(), options.businessInfo?.name) } : answer;
+  const draft = isBusinessMode(plan.mode) ? shopDraft(answer, options, study) : answer;
   const written = Array.isArray(draft.sections) ? draft.sections : [];
   const numbers = photoNumbers(plan, options.photoOrder);
   const placed = isBusinessMode(plan.mode) ? placeByWriter(written, plan, numbers) : placeByGroups(written, plan, numbers, options.context?.place);
   const { article, introduction, conclusion } = await polishPhotoDraft({ introduction: sanitizePlainText(draft.introduction), conclusion: sanitizePlainText(draft.conclusion), article: placed }, plan, options, study, askPlainly(options));
   return { content: toStructuredContent({ ...draft, introduction, conclusion }, plan, article), sections: toPlanSections(article) };
+}
+
+/** Title and tags of a shop's post say where the job was and what a customer types (content/businessLocal). */
+function shopDraft(answer: NarrativeJsonResponse, options: BuilderOptions, study: PhotoStudy | null): NarrativeJsonResponse {
+  const place = photoJobPlace({ ...options, study });
+  const title = answer.title ? placeTitle(withoutTrailingName(String(answer.title).trim(), options.businessInfo?.name), place) : answer.title;
+  const given = sanitizeStringArray(answer.tags);
+  const words = [study?.word, answer.seoKeyword].filter((word): word is string => typeof word === 'string' && word.trim().length > 0);
+  return { ...answer, title, tags: tagsOf({ given, words, keyword: words[0], place, name: options.businessInfo?.name }) };
 }
 
 /** The article alone, for callers that keep their own photo places. */

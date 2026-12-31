@@ -47,7 +47,7 @@ describe('사진 글 부탁문', () => {
     const text = buildPhotoPrompt(JOB, { businessInfo: { ...SHOP, serviceArea: 'nationwide', blogOwner: 'agency', promoAngle: '빠른 마감' }, context: { customerSaid: '물 샌다고 또 올라왔어요', customerAfter: '볼 낯이 생겼다' } });
     expect(text).not.toMatch(/문의 시 확인|제목 1회|골고루 분산|입력 안 됨/u);
     expect(text).toContain('글 시점: 대행 블로그');
-    expect(text).toContain('제목에 지역 이름을 넣지 않는다');
+    expect(text).toContain('제목과 해시태그에 지역 이름을 넣지 않는다');
     expect(text).toContain('이번 글에서 힘줄 것: 빠른 마감');
     expect(text).toMatch(/\[빠지면 안 되는 손님의 말\]\n- 도입 첫 줄에 따옴표로: 물 샌다고 또 올라왔어요\n- .*볼 낯이 생겼다/u);
     expect(buildPhotoPrompt(JOB, { businessInfo: { name: '바른치과', industry: '치과', phone: '02-123-4567' } })).toContain('체험담은 쓰지 않는다');

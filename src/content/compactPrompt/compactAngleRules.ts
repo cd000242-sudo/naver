@@ -50,11 +50,22 @@ function readGapNotes(answer: unknown): string[] {
     .map((note) => `${note.question} → ${note.answer}`);
 }
 
+/** Business posts: what holds the customer back, and what answers it (compactBusinessRules.CUSTOMER_FIELD). */
+function readCustomerNotes(answer: unknown): string[] {
+  const customer = (answer as { readonly customer?: { readonly now?: unknown; readonly wants?: unknown; readonly doubts?: unknown } } | null | undefined)?.customer;
+  const text = (value: unknown, max: number): string => (typeof value === 'string' ? value.replace(/\s+/g, ' ').trim().slice(0, max) : '');
+  const doubts = (Array.isArray(customer?.doubts) ? customer.doubts : [])
+    .map((entry) => ({ doubt: text(entry?.doubt, 80), answer: text(entry?.answer, 100) }))
+    .filter((note) => note.doubt && note.answer)
+    .slice(0, 5);
+  return [text(customer?.now, 80), text(customer?.wants, 80)].filter(Boolean).map((line) => `손님: ${line}`).concat(doubts.map((note) => `${note.doubt} → ${note.answer}`));
+}
+
 /** Notes are not part of the article: they go to the log and leave the object the publisher reads. */
 export function takeAngleNotes<T>(article: T): { readonly article: T; readonly notes: readonly string[] } {
   const angles = readAngleNotes(article).map((note) => `${note.from} — ${note.fact}${note.used ? ` (${note.used})` : ''}`);
-  const notes = [...angles, ...readGapNotes(article)];
-  if (!article || typeof article !== 'object' || !('angles' in article || 'gaps' in article)) return { article, notes };
-  const { angles: _angles, gaps: _gaps, ...rest } = article as T & { readonly angles?: unknown; readonly gaps?: unknown };
+  const notes = [...angles, ...readGapNotes(article), ...readCustomerNotes(article)];
+  if (!article || typeof article !== 'object' || !('angles' in article || 'gaps' in article || 'customer' in article)) return { article, notes };
+  const { angles: _angles, gaps: _gaps, customer: _customer, ...rest } = article as T & { readonly angles?: unknown; readonly gaps?: unknown; readonly customer?: unknown };
   return { article: rest as T, notes };
 }

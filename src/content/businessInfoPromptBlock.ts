@@ -12,6 +12,7 @@
  *    contractors may, inside the memo; medical/professional stay informational.
  */
 import { resolveBusinessIndustry, type BusinessIndustry } from './businessIndustryDetector.js';
+import { jobPlaceBlock, jobPlaceOf, type JobPlace } from './businessLocal/jobPlace.js';
 import { visitsCustomers } from './businessVisit.js';
 
 export interface BusinessInfoPromptInput {
@@ -87,8 +88,8 @@ function buildAreaLines(info: BusinessInfoPromptInput, tail: string): string {
   }
   if (!info.region) return '';
   return `🗺️ 서비스 지역: ${info.region}
-   → 제목 맨 앞에 위 지역명 중 1개 필수 배치 (예: "${firstRegionOf(info.region)} ${tail}")
-   → 본문에 위 지역명들을 골고루 분산 등장 (각 지역 최소 1회)
+   → 제목 앞쪽에 [이 글의 곳]과 하는 일을 붙여 쓴다 (예: "${firstRegionOf(info.region)} ${tail}")
+   → 본문은 [이 글의 곳] 이야기로 쓴다. 나머지 서비스 지역은 마지막 연락 대목에서 한 줄로만 말하고, 지역 이름을 늘어놓거나 되풀이하지 않는다
    → 가격, 당일 방문, 경력 같은 수치는 업체 정보 칸이나 원본 텍스트에 실제 입력된 경우에만 사용
    → 입력 근거가 없으면 지역별 상담 가능 범위, 문의 전 확인사항, 방문 가능 여부 확인 절차를 설명
    → 다른 지역명(서울/강남 등) 임의 추가 절대 금지`;
@@ -148,7 +149,7 @@ function buildTargetLines(info: BusinessInfoPromptInput): string {
 
 export function buildBusinessInfoBlock(
   info: BusinessInfoPromptInput | undefined,
-  context: { title?: string; primaryKeyword?: string } = {},
+  context: { title?: string; primaryKeyword?: string; place?: JobPlace } = {},
 ): string {
   if (!info) return '';
   const industry = resolveBusinessIndustry(info.industry, info.name, info.extra, context.title, context.primaryKeyword);
@@ -172,6 +173,7 @@ export function buildBusinessInfoBlock(
     line('🕐 영업시간: ', info.hours),
     line('🔗 홈페이지: ', info.researchUrl),
     buildAreaLines(info, tail),
+    jobPlaceBlock(context.place ?? jobPlaceOf({ info, keyword: context.primaryKeyword })),
     line('✨ 특징/경력: ', info.extra),
     faqLine,
     buildWeighedLines(info, industry),

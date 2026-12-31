@@ -226,6 +226,13 @@ function splitHashtagCandidates(value) {
         .filter((tag) => tag.length >= 2 && tag.length <= 18);
 }
 function resolveFallbackHashtags(structuredContent, formData) {
+    // [2026-12-31] The article's own tags are used as they are: cutting them to five and mixing in the keyword box word by word
+    //   published "#부산 #하수구" instead of "#부산하수구막힘". The publisher keeps the per-mode maximum (hashtagCountPolicy).
+    const ownTags = (Array.isArray(structuredContent?.hashtags) ? structuredContent.hashtags : [])
+        .map((tag) => String(tag ?? '').replace(/[^\p{L}\p{N}_-]/gu, ''))
+        .filter((tag) => tag.length >= 2);
+    if (new Set(ownTags).size >= 3)
+        return [...new Set(ownTags)];
     const candidates = [
         ...splitHashtagCandidates(structuredContent?.hashtags),
         ...splitHashtagCandidates(formData?.hashtags),

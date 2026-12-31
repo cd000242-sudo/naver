@@ -2364,7 +2364,7 @@ export function initContinuousPublishingV2(): void {
           regionInput.style.opacity = '0.4';
         } else {
           regionInput.disabled = false;
-          regionInput.placeholder = '🗺️ 지역 (예: 부산, 울산 / 강남, 송파)';
+          regionInput.placeholder = '🗺️ 지역 (예: 부산진구, 연제구)';
           regionInput.style.opacity = '1';
         }
       }
@@ -2433,7 +2433,7 @@ export function initContinuousPublishingV2(): void {
       const regionInput = document.getElementById('continuous-modal-business-info-region') as HTMLInputElement;
       if (regionInput) {
         regionInput.disabled = nationwide;
-        regionInput.placeholder = nationwide ? '🌏 전국' : '🗺️ 지역 (예: 부산, 울산)';
+        regionInput.placeholder = nationwide ? '🌏 전국' : '🗺️ 지역 (예: 부산진구, 연제구)';
         if (nationwide) regionInput.value = '';
         regionInput.style.opacity = nationwide ? '0.4' : '1';
       }
@@ -2468,7 +2468,7 @@ export function initContinuousPublishingV2(): void {
       const regionInput = document.getElementById('ma-business-info-region') as HTMLInputElement;
       if (regionInput) {
         regionInput.disabled = nationwide;
-        regionInput.placeholder = nationwide ? '🌏 전국' : '🗺️ 지역 (예: 부산, 울산)';
+        regionInput.placeholder = nationwide ? '🌏 전국' : '🗺️ 지역 (예: 부산진구, 연제구)';
         if (nationwide) regionInput.value = '';
         regionInput.style.opacity = nationwide ? '0.4' : '1';
       }

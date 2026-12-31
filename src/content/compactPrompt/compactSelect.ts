@@ -20,6 +20,7 @@ import { hookBlock } from './compactPersonChoices.js';
 import { buildCompactPrompt, compactMaterial } from './buildCompactPrompt.js';
 import type { CompactMode } from './compactOutput.js';
 import { buildBusinessInfoBlock, type BusinessInfoPromptInput } from '../businessInfoPromptBlock.js';
+import { businessPlaceOf } from '../businessLocal/businessArticle.js';
 import { businessFacts } from './compactBusinessFacts.js';
 import { voiceOnlyProfile } from './compactRecentPosts.js';
 import type { SearchStudy } from '../searchStudy/studyTypes.js';
@@ -146,6 +147,6 @@ export function buildCompactPromptFromSource(source: CompactSource, mode: Compac
     engineNote: gptEngineNote(mode, extra.provider),
     study: source.searchStudy,
     stories: source.livedStories,
-    businessInfo: mode === 'business' ? buildBusinessInfoBlock(source.businessInfo ?? undefined, { title: source.title, primaryKeyword: extra.keyword }) : '',
+    businessInfo: mode === 'business' ? buildBusinessInfoBlock(source.businessInfo ?? undefined, { title: source.title, primaryKeyword: extra.keyword, place: businessPlaceOf(source, extra.keyword) }) : '',
   });
 }

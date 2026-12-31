@@ -67,10 +67,12 @@ describe('Business 모드 — businessInfo 주입', () => {
     expect(prompt).toContain('입력/원본에 없는 시공 건수');
   });
 
-  it('지역구: 첫 지역명을 제목 맨 앞에 배치하라는 지시 포함', () => {
+  it('지역구: 이 글의 곳을 제목 앞쪽에 쓰라는 지시 포함 (지역 이름을 늘어놓지 않는다)', () => {
     const source = makeSource({ businessInfo: REGIONAL_INFO });
     const prompt = buildModeBasedPrompt(source, 'business', undefined, 1800);
-    expect(prompt).toContain('제목 맨 앞에 위 지역명 중 1개 필수 배치');
+    expect(prompt).toContain('제목 앞쪽에 [이 글의 곳]과 하는 일을 붙여 쓴다');
+    expect(prompt).toContain('[이 글의 곳 — 여기 적힌 이름만 쓴다]');
+    expect(prompt).not.toContain('골고루 분산');
     expect(prompt).toContain('부산'); // 첫 번째 지역
   });
 

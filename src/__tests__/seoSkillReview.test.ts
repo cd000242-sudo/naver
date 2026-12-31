@@ -187,10 +187,13 @@ describe('wiring in generateStructuredContent', () => {
     expect(src.split("import('./content/seoSkill/seoSkillReview.js')")).toHaveLength(2);
     const loop = src.indexOf('const looped = await maybeRunQualityLoop(');
     const review = src.indexOf('const seoReview = await runSeoSkillReview(');
-    const integrity = src.indexOf('attachGenerationIntegrity(seoReview.content'); // [2026-11-17] result is now kept in a variable first
+    // [2026-12-31] The reviewed article goes through the business-title check and only then into the record.
+    const settled = src.indexOf('let settled = seoReview.content;');
+    const integrity = src.indexOf('attachGenerationIntegrity(settled,');
     expect(loop).toBeGreaterThan(-1);
     expect(review).toBeGreaterThan(loop);
-    expect(integrity).toBeGreaterThan(review);
+    expect(settled).toBeGreaterThan(review);
+    expect(integrity).toBeGreaterThan(settled);
     expect(src).toContain("if (options.provider && source.generator !== options.provider)");
     expect(src).toContain('aggregateInferencesViaAgentCli(imageInputs');
     expect(src).toContain("resolveSideTaskRoute(source, 'seo-skill-review', 'quality')");

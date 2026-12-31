@@ -1,3 +1,4 @@
+import { businessTagsFor, type BusinessSource } from './content/businessLocal/businessArticle.js';
 import { filterHashtagCandidates } from './content/hashtagCandidateFilter.js';
 import { clampHashtags } from './content/hashtagCountPolicy.js';
 import type { ContentSource, StructuredContent } from './contentGenerator';
@@ -343,7 +344,9 @@ export function validateStructuredContent(content: StructuredContent, source?: C
   }
 
   // ✅ hashtags 배열 복구 (해시태그가 없으면 제목/키워드에서 자동 생성)
-  if (!Array.isArray(content.hashtags) || content.hashtags.length === 0) {
+  if (source?.contentMode === 'business' && (!Array.isArray(content.hashtags) || content.hashtags.length === 0)) {
+    content.hashtags = businessTagsFor(content, source as BusinessSource, primaryKeyword || undefined);
+  } else if (!Array.isArray(content.hashtags) || content.hashtags.length === 0) {
     const generatedHashtags: string[] = [];
     const title = content.selectedTitle || '';
 
@@ -435,7 +438,11 @@ export function validateStructuredContent(content: StructuredContent, source?: C
   const normalizedHashtags: string[] = [];
   for (const tag of content.hashtags || []) addHashtag(normalizedHashtags, tag);
 
-  if (normalizedHashtags.length < 5) {
+  // [2026-12-31] A business post never cuts its title into tags ("#아랫집 #천장"): the job and the place fill the list.
+  if (source?.contentMode === 'business' && normalizedHashtags.length < 5) {
+    const own = businessTagsFor({ hashtags: normalizedHashtags }, source as BusinessSource, primaryKeyword || undefined);
+    normalizedHashtags.splice(0, normalizedHashtags.length, ...own);
+  } else if (normalizedHashtags.length < 5) {
     const seedTexts = [
       ...(
         Array.isArray((source?.metadata as any)?.keywords)

@@ -120,6 +120,8 @@ export function rejectReason(edit: DeskEdit, ctx: DeskGuardContext): string {
   const proof = squash(edit.proof);
   const proven = proof.length >= 6 && ctx.material.includes(proof);
   const retitled = edit.why === '소제목' || edit.why === '제목';
+  // [2026-12-31] "대구 수성구 범어동 필라테스, …" became "앉았다 일어설 때 아픈 허리, 대구 수성구 …": the place and the job stand first.
+  if (ctx.mode === 'business' && edit.why === '제목' && !squash(replace).startsWith(squash(find.split(',')[0] ?? ''))) return '제목 앞의 곳과 하는 일이 밀려남';
   const wrong = numberProblem(find, replace, ctx.known, new Set([...(proven ? countedKeys(edit.proof) : []), ...ctx.confirmed, ...(retitled ? countedKeys(ctx.article) : [])]));
   if (wrong) return wrong;
   const known = squash(ctx.article);
