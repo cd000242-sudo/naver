@@ -32,10 +32,11 @@ function Icon({name}:{name:keyof typeof shapes}){
 function Poster({lesson,small=false}:{lesson:Lesson;small?:boolean}){
     const [fallback,setFallback]=useState(0);
     const base='https://i.ytimg.com/vi/'+lesson.id+'/';
-    return fallback===2?null:
-        <img alt="" src={base+(fallback?'hqdefault.jpg':small?'mqdefault.jpg':'maxresdefault.jpg')}
+    return fallback===2?<LessonCover id={lesson.id}/>:
+        <img alt="" src={base+(fallback?'hqdefault.jpg':'maxresdefault.jpg')}
             referrerPolicy="no-referrer" loading={small?'lazy':'eager'} width="1280" height="720"
             onError={()=>setFallback(fallback+1)}/>;
+            onLoad={e=>{if(e.currentTarget.naturalWidth<=120)setFallback(fallback+1);}}
 }
 type Pick=(lesson:Lesson)=>void;
 type ListProps={selection:Selection;done:string[];pick:Pick};
@@ -242,16 +243,14 @@ function Catalog({selection,done,pick,playing,filter,choose}:ListProps & {playin
                     className="cr-episode" aria-current={selected?'true':undefined}
                     aria-label={course.title+' '+number+'화 '+lesson.title+(completed?' · 수강 완료':'')+' 재생 · '+timeLabel(lesson.seconds)}>
                     <span className="cr-thumb">
-                        <LessonCover id={lesson.id}/>
                         <Poster lesson={lesson} small={!selected}/>
-                        <span className="cr-preview"><Icon name="play"/></span>
-                        {completed&&<span className="cr-done"><Icon name="check"/>완료</span>}
-                        <small><Icon name="play"/>{timeLabel(lesson.seconds)}</small>
                     </span>
                     <span className="cr-card-copy">
                         <span className="cr-caption">
                             {course.title}<i/>{number}화
-                            {playing&&selected&&<span className="cr-watching">시청 중</span>}
+                            {playing&&selected?<span className="cr-watching">시청 중</span>:
+                                completed&&<span className="cr-done"><Icon name="check"/>완료</span>}
+                            <small><Icon name="play"/>{timeLabel(lesson.seconds)}</small>
                         </span>
                         <strong>{lesson.title}</strong>
                     </span>

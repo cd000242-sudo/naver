@@ -11,6 +11,18 @@ const ClassroomPage=load('../../src/pages/ClassroomPage.tsx').default;
 const {ebooks}=load('../../src/lib/classroomEbooks.ts');
 const page=location=>renderToStaticMarkup(React.createElement(StaticRouter,{location},React.createElement(ClassroomPage)));
 
+test('14편 모두 기본 화면부터 원본 영상 썸네일을 보여 주며 재생 표시와 시간은 이미지 밖에 둔다',()=>{
+ const grid=page('/classroom').split('class="cr-grid"')[1].split('</ul>')[0];
+ const images=Array.from(grid.matchAll(/class="cr-thumb">([\s\S]*?)<\/span>/g),m=>m[1]);
+ assert.equal(images.length,14);
+ courses.flatMap(course=>course.lessons).forEach(({id},index)=>{
+  assert.ok(images[index].includes('https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg'));
+  assert.doesNotMatch(images[index],/<svg|cr-cover|cr-preview|<small/);
+ });
+ const css=readFileSync(new URL('../src/pages/ClassroomPage.css',import.meta.url),'utf8');
+ assert.doesNotMatch(css,/\.cr-thumb img\s*\{[^}]*opacity:\s*0|\.cr-preview/);
+});
+
 test('자동 광고가 들어와도 탭과 강의가 먼저 나오고 그리드의 열을 차지하지 않는다',()=>{
  const css=readFileSync(new URL('../src/pages/ClassroomPage.css',import.meta.url),'utf8');
  assert.match(css,/\.classroom\s*\{[^}]*display:\s*flex;\s*flex-direction:\s*column/);
