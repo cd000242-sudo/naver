@@ -8,6 +8,7 @@
 import { creditableEntry, type CreditedFallbackSink, type OverlayOnlyEntry } from '../../crawler/issueHarness/creditedFallback.js';
 import { hammingDistance, sharesPanel, type PanelPrint } from '../../crawler/issueHarness/candidateFetcher.js';
 import type { PhashRegistry } from '../../crawler/issueHarness/funnel.js';
+import { isCoverSlot } from '../../crawler/issueHarness/sectionPhotoQuality.js';
 import { requestedCohort } from '../../crawler/issueHarness/programCohort.js';
 import type { IssueCandidateImage, IssueCollectPayload, IssueHarnessOptions, IssueHarnessResult, IssueQueryPlan } from '../../crawler/issueHarness/types.js';
 
@@ -20,22 +21,22 @@ interface Filling { readonly heading: string; readonly candidate: IssueCandidate
 /** Steps 1 and 2. A photo (or a re-post of it) is used once; a private person's name never brings a stranger's photo. */
 export function fillFromSeen(empty: readonly string[], sink: CreditedFallbackSink, usedUrls: ReadonlySet<string>, usedHashes: readonly bigint[], allowOtherHeadings: boolean,
   ownSubject: ReadonlySet<string> = new Set(), usedPanels: readonly PanelPrint[] = []): Filling[] {
-  const pick = (entries: readonly OverlayOnlyEntry[], done: readonly Filling[]): OverlayOnlyEntry | undefined => {
+  const pick = (heading: string, entries: readonly OverlayOnlyEntry[], done: readonly Filling[]): OverlayOnlyEntry | undefined => {
     const urls = new Set([...usedUrls, ...done.map(item => item.candidate.url)]);
     const hashes = [...usedHashes, ...done.flatMap(item => item.dhash === undefined ? [] : [item.dhash])];
     const panels = [...usedPanels, ...done.flatMap(item => item.panelPrint ? [item.panelPrint] : [])];
-    return [...entries].sort((a, b) => total(b) - total(a)).find(entry => creditableEntry(entry) && !urls.has(entry.candidate.url)
+    return [...entries].sort((a, b) => total(b) - total(a)).find(entry => creditableEntry(entry) && !urls.has(entry.candidate.url) && !(entry.coverUnfit && isCoverSlot(heading))
       && !panels.some(panel => sharesPanel(panel, entry.panelPrint))
       && !(entry.dhash !== undefined && hashes.some(hash => hammingDistance(hash, entry.dhash as bigint) <= SAME_PHOTO_DISTANCE)));
   };
   const add = (done: Filling[], heading: string, entry: OverlayOnlyEntry | undefined): Filling[] => entry
     ? [...done, { heading, candidate: { ...entry.candidate, evidenceLevel: entry.evidenceLevel, relevanceScore: entry.relevanceScore, qualityScore: entry.qualityScore, creditedFallback: true }, dhash: entry.dhash, panelPrint: entry.panelPrint }] : done;
-  const own = empty.reduce<Filling[]>((done, heading) => add(done, heading, pick(sink.get(heading.trim()) ?? [], done)), []);
+  const own = empty.reduce<Filling[]>((done, heading) => add(done, heading, pick(heading, sink.get(heading.trim()) ?? [], done)), []);
   if (!allowOtherHeadings) return own;
   // A heading about its own person or product neither borrows nor lends: the picture would show someone else.
   const shared = [...sink].flatMap(([heading, entries]) => ownSubject.has(heading) ? [] : entries);
   return empty.filter(heading => !ownSubject.has(heading.trim()) && !own.some(item => item.heading === heading))
-    .reduce<Filling[]>((done, heading) => add(done, heading, pick(shared, done)), own);
+    .reduce<Filling[]>((done, heading) => add(done, heading, pick(heading, shared, done)), own);
 }
 
 export function fillLastResort<T extends IssueHarnessResult>(payload: IssueCollectPayload, plan: IssueQueryPlan, value: T, sink: CreditedFallbackSink,

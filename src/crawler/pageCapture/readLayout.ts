@@ -8,6 +8,7 @@ import type { PageLayout } from './clipPlan.js';
 /** Self-contained on purpose: the function body is sent to the browser. */
 export function readLayoutInPage(): PageLayout {
   const styleOf = (el: Element) => window.getComputedStyle(el);
+  const width = document.documentElement.scrollWidth; // before the overflow is opened below, or every carousel would count
   for (const el of Array.from(document.querySelectorAll<HTMLElement>('body *'))) {
     const position = styleOf(el).position;
     if (position !== 'fixed' && position !== 'sticky') continue;
@@ -33,5 +34,5 @@ export function readLayoutInPage(): PageLayout {
     lines.push({ y: top(parent), text: text.slice(0, 400), x: box.left, right: box.right });
   }
   const height = Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
-  return { title: document.title || '', height, anchors, lines };
+  return { title: document.title || '', height, width, anchors, lines };
 }

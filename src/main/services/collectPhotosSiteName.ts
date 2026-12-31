@@ -16,13 +16,15 @@ const META_SITE_NAME = [
 export function extractOgSiteName(html: string): string | undefined {
   for (const pattern of META_SITE_NAME) {
     const found = String(html || '').match(pattern)?.[1];
-    const name = found?.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/\s+/g, ' ').trim();
-    if (name && name.length <= MAX_NAME_LENGTH) return name;
+    const full = found?.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/\s+/g, ' ').trim();
+    const name = full?.split(/\s+[-–—|]\s+/)[0]; // "중부일보 - 경기·인천의 든든한 친구": the slogan is not the name
+    // A page that is not UTF-8 reads as broken letters: the host is a better name than that.
+    if (name && name.length <= MAX_NAME_LENGTH && !name.includes('\uFFFD')) return name;
   }
   return undefined;
 }
 
-async function fetchHead(pageUrl: string): Promise<string> {
+export async function fetchHead(pageUrl: string): Promise<string> {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
   try {

@@ -58,6 +58,8 @@ export interface OverlayOnlyEntry {
   panelPrint?: PanelPrint;
   /** [2026-12-25] Right subject but not this paragraph's scene. Used only by the last resort (issueLastResort.ts). */
   near?: true;
+  /** Must not become the post's cover (coverFigures.ts). */
+  coverUnfit?: true;
 }
 
 /** heading (trimmed) -> overlay-only photos judged for it. A shared accumulator, like attemptedUrlsByHeading. */
@@ -74,7 +76,7 @@ export function addOverlayOnly(sink: CreditedFallbackSink, heading: string, item
     candidate: { ...item.candidate, width: item.width, height: item.height },
     evidenceLevel: item.evidenceLevel, soloSubject: item.soloSubject,
     relevanceScore: item.relevanceScore, qualityScore: item.qualityScore, dhash: item.dhash, composition: item.composition,
-    ...(item.panelPrint ? { panelPrint: item.panelPrint } : {}), ...(near ? { near: true as const } : {}),
+    ...(item.panelPrint ? { panelPrint: item.panelPrint } : {}), ...(near ? { near: true as const } : {}), ...(item.coverUnfit ? { coverUnfit: true as const } : {}),
   }]);
 }
 

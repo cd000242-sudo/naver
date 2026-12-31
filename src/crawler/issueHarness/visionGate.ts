@@ -23,6 +23,7 @@ import { normalizeIssueUrl } from './urlPolicy.js';
 import { COMPOSITION_RULE, parseComposition, type Composition } from './photoComposition.js';
 import { needsOutfit, outfitInstructions } from './outfitEvidence.js';
 import { belowSectionMinimum, isCoverSlot, shouldInspectMore } from './sectionPhotoQuality.js';
+import { coverRefusal } from './coverFigures.js';
 
 const LOG = '[IssueVisionGate]';
 
@@ -45,6 +46,7 @@ export interface VisionVerdict {
   evidenceLevel?: EditorialEvidenceLevel;
   overlayOnly?: boolean; // rejected ONLY for a watermark / text overlay (credited fallback); clean is unaffected
   near?: boolean; // right subject, only not this paragraph's scene (last resort); clean is unaffected
+  coverUnfit?: boolean; // another writer's card, or amounts the post does not have (coverFigures.ts): never the cover
 }
 
 export interface VisionGateBudget {
@@ -81,6 +83,7 @@ export interface VisionSubjectContext {
   preferredRoles?: EditorialImageRole[];
   requiredRoles?: EditorialImageRole[];
   sceneNeed?: string; // [2026-12-16] the one scene this paragraph needs (plan); absent → the check asks exactly what it asked before
+  articleAmounts?: readonly number[]; // [2026-12-31] amounts in won of the whole post (coverFigures.ts)
   /** [2026-09-17] 주체 유형 — private 면 공인 사진은 전부 동명이인으로 본다. */
   subjectType?: import('./types.js').IssueSubjectType;
 }
@@ -242,7 +245,7 @@ reason에는 false인 이유를 짧게 쓰세요 (예: "무관-고양이", "자�
 }
 
 /** Exported for unit tests — fail-closed verdict parsing. */
-export function parseVerdicts(text: string, count: number, options: { requireSectionMatch?: boolean; requireScores?: boolean; allowPrimaryMaterial?: boolean; allowBroadcastOverlay?: boolean; requireOutfit?: boolean; requirePlayer?: boolean; requireSportsScene?: boolean; music?: MusicNeed; entity?: boolean } = {}): VisionVerdict[] {
+export function parseVerdicts(text: string, count: number, options: { requireSectionMatch?: boolean; requireScores?: boolean; allowPrimaryMaterial?: boolean; allowBroadcastOverlay?: boolean; requireOutfit?: boolean; requirePlayer?: boolean; requireSportsScene?: boolean; music?: MusicNeed; entity?: boolean; cover?: boolean; articleAmounts?: readonly number[] } = {}): VisionVerdict[] {
   const fallback: VisionVerdict[] = Array.from({ length: count }, () => ({
     clean: false,
     reason: 'parse-failed',
@@ -263,6 +266,8 @@ export function parseVerdicts(text: string, count: number, options: { requireSec
       // [2026-08-18] 실제 사진 요건 — 차트 캡처·그래픽이 인물 자리에 들어가던 실측 대응.
       // 모델이 isPhoto를 빼먹으면 통과 불가(fail-closed).
       const isPhoto = match.isPhoto === true;
+      const unfit = options.entity ? coverRefusal(match, options.articleAmounts) : undefined;
+      if (unfit && options.cover) return { clean: false, reason: unfit };
       const isPrimaryMaterial = options.allowPrimaryMaterial === true && match.isPrimaryMaterial === true && match.sectionRelevant === true;
       const sectionRelevant = match.captionConflict !== true && match.sectionRelevant !== false && (!options.requireSectionMatch || match.sectionRelevant === true);
       const validScore = (value: unknown): value is number => typeof value === 'number' && Number.isFinite(value) && value >= 0 && value <= 100;
@@ -294,7 +299,7 @@ export function parseVerdicts(text: string, count: number, options: { requireSec
         reason: String(match.reason || reasonFallback),
         soloSubject: match.soloSubject === true,
         ...(parseComposition(match.composition) ? {composition:parseComposition(match.composition)} : {}),
-        ...(overlayOnly ? { overlayOnly: true } : {}), ...(near ? { near: true } : {}),
+        ...(overlayOnly ? { overlayOnly: true } : {}), ...(near ? { near: true } : {}), ...(unfit ? { coverUnfit: true } : {}),
         ...(validScore(match.relevanceScore) ? { relevanceScore: match.relevanceScore } : {}),
         ...(validScore(match.qualityScore) ? { qualityScore: match.qualityScore } : {}),
         ...(verifiedRoles ? { verifiedRoles } : {}),
@@ -336,7 +341,7 @@ async function judgeBatch(
   // A post about a service, a product or a scheme is explained by screens, tables and notices: its own question, same fields.
   if (isEntitySubject(ctx.subjectType)) {
     const answer = await judgeImagesWithRoute(images, buildEntityVisionPrompt(ctx, references, scene), route);
-    return signal?.aborted ? [] : parseVerdicts(answer.trim(), batch.length, { requireSectionMatch: true, requireScores: true, allowPrimaryMaterial: true, allowBroadcastOverlay: scene, entity: true });
+    return signal?.aborted ? [] : parseVerdicts(answer.trim(), batch.length, { requireSectionMatch: true, requireScores: true, allowPrimaryMaterial: true, allowBroadcastOverlay: scene, entity: true, cover: isCoverSlot(ctx.heading), articleAmounts: ctx.articleAmounts });
   }
   const requireOutfit = needsOutfit(ctx.originalTopic || '', [ctx.sceneNeed, ctx.contextSummary, ctx.heading, ctx.headingBody].join(' '));
   const text = await judgeImagesWithRoute(images, buildVisionPrompt(ctx, scene, references, requireOutfit), route);
@@ -414,11 +419,11 @@ export async function runVisionGate(
           // 단독 인물 여부를 후보에 실어 보낸다 — 랭킹에서 콜라주보다 앞세운다.
           survivors.push({ ...item, soloSubject: verdicts[idx]?.soloSubject === true,
             relevanceScore: verdicts[idx].relevanceScore, qualityScore: verdicts[idx].qualityScore,
-            verifiedRoles: verdicts[idx].verifiedRoles, evidenceLevel: verdicts[idx].evidenceLevel, composition: verdicts[idx].composition });
+            verifiedRoles: verdicts[idx].verifiedRoles, evidenceLevel: verdicts[idx].evidenceLevel, composition: verdicts[idx].composition, ...(verdicts[idx].coverUnfit ? { coverUnfit: true } : {}) });
         } else {
           const save = verdicts[idx]?.overlayOnly ? onOverlayOnly : verdicts[idx]?.near ? onNearMiss : undefined;
           save?.({ ...item, relevanceScore: verdicts[idx].relevanceScore, qualityScore: verdicts[idx].qualityScore,
-            soloSubject: verdicts[idx].soloSubject, evidenceLevel: verdicts[idx].evidenceLevel, composition: verdicts[idx].composition });
+            soloSubject: verdicts[idx].soloSubject, evidenceLevel: verdicts[idx].evidenceLevel, composition: verdicts[idx].composition, ...(verdicts[idx].coverUnfit ? { coverUnfit: true } : {}) });
           console.log(
             `${LOG} 🚫 탈락 (${verdicts[idx]?.reason || '?'}): ${item.candidate.url.slice(0, 70)}`,
           );

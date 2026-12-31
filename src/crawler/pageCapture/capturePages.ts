@@ -7,12 +7,13 @@ import { launchAdaptedBrowser } from '../../automation/browserAdapter.js';
 import { publicPageUrl } from '../issueHarness/officialPages.js';
 import { PAGE_CAPTURE_SOURCE, pruneOldPageCaptures, savePageCapture } from '../issueHarness/pageCaptureFiles.js';
 import type { IssueCandidateImage } from '../issueHarness/types.js';
-import { CLIP_WIDTH, CLIP_HEIGHT, clipSpan, pageRefusal, planClips, type ClipSection, type PageClip, type PageLayout } from './clipPlan.js';
+import { CLIP_WIDTH, CLIP_HEIGHT, clipSpan, pageRefusal, pageWidthFor, planClips, type ClipSection, type PageClip, type PageLayout } from './clipPlan.js';
 import { readLayoutInPage } from './readLayout.js';
 
 const LOG = '[PageCapture]';
 const LOAD_TIMEOUT_MS = 15_000;
 const SETTLE_MS = 1_500;
+const REFLOW_MS = 400;
 const PARALLEL_PAGES = 3;
 const JPEG_QUALITY = 88;
 
@@ -34,7 +35,17 @@ function hostOf(url: string): string {
 }
 
 const sizeOf = (layout: PageLayout, clip: PageClip): { width: number; height: number } =>
-  ({ width: clipSpan(layout.lines, clip.y, clip.y + clip.height).width, height: clip.height });
+  ({ width: clipSpan(layout.lines, clip.y, clip.y + clip.height, layout.width).width, height: clip.height });
+
+/** The layout at a width that shows whole lines; `width` in the answer is the width the page is open at. */
+async function readWholeLayout(page: Page): Promise<PageLayout> {
+  const first = await page.evaluate(readLayoutInPage);
+  const width = pageWidthFor(first);
+  if (width <= CLIP_WIDTH) return { ...first, width: CLIP_WIDTH };
+  await page.setViewportSize({ width, height: CLIP_HEIGHT });
+  await page.waitForTimeout(REFLOW_MS);
+  return { ...await page.evaluate(readLayoutInPage), width };
+}
 
 async function shootPage(page: Page, target: CaptureTarget, sections: readonly ClipSection[], perSection: number): Promise<IssueCandidateImage[]> {
   const response = await page.goto(target.url, { waitUntil: 'domcontentloaded', timeout: LOAD_TIMEOUT_MS });
@@ -43,7 +54,7 @@ async function shootPage(page: Page, target: CaptureTarget, sections: readonly C
   if (!publicPageUrl(page.url())) throw new Error('이동한 주소가 열 수 없는 곳');
   // A bundler that keeps function names wraps them in __name(), which does not exist inside the page.
   await page.evaluate('globalThis.__name = globalThis.__name || ((fn) => fn)');
-  const layout = await page.evaluate(readLayoutInPage);
+  const layout = await readWholeLayout(page);
   const refusal = pageRefusal(response?.status() ?? 0, layout);
   if (refusal) throw new Error(refusal);
   const mine = target.headings ? sections.filter(section => target.headings?.includes(section.heading)) : sections;
@@ -52,7 +63,7 @@ async function shootPage(page: Page, target: CaptureTarget, sections: readonly C
   const pageUrl = page.url().split('#')[0];
   for (const clip of clips) {
     if (shots.has(clip.y)) continue;
-    const buffer = await page.screenshot({ type: 'jpeg', quality: JPEG_QUALITY, fullPage: true, clip: { ...clipSpan(layout.lines, clip.y, clip.y + clip.height), y: clip.y, height: clip.height } });
+    const buffer = await page.screenshot({ type: 'jpeg', quality: JPEG_QUALITY, fullPage: true, clip: { ...clipSpan(layout.lines, clip.y, clip.y + clip.height, layout.width), y: clip.y, height: clip.height } });
     shots.set(clip.y, await savePageCapture(buffer, pageUrl, shots.size));
   }
   return clips.map(clip => ({

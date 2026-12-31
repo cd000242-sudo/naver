@@ -4,6 +4,7 @@
 // as a plain portrait gets one more look, at the photos the headings found, by the cover's own yardstick. Nothing is searched again.
 import type { FetchedCandidate } from '../../crawler/issueHarness/candidateFetcher.js';
 import { compareSceneEvidence } from '../../crawler/issueHarness/sceneNeed.js';
+import { articleAmounts } from '../../crawler/issueHarness/coverFigures.js';
 import { isCoverSlot } from '../../crawler/issueHarness/sectionPhotoQuality.js';
 import { reviewedPhoto } from '../../crawler/issueHarness/sectionReviewWindow.js';
 import { participantEvent } from '../../crawler/issueHarness/storyQuery.js';
@@ -56,7 +57,7 @@ export async function storyCover(
       originalTopic: payload.mainKeyword || payload.title, mainSubject: plan.mainSubject, ...participantEvent(plan, payload),
       heading: cover, headingBody: payload.headings.find((heading) => heading.title.trim() === cover.trim())?.body, sceneNeed: set.sceneNeed,
       compareShortlist: true, contextSummary: plan.contextSummary, programName: plan.programName, subjectType: plan.subjectType,
-      preferredRoles: set.preferredRoles, requiredRoles: set.requiredRoles,
+      preferredRoles: set.preferredRoles, requiredRoles: set.requiredRoles, articleAmounts: articleAmounts(payload),
     }, undefined, before + LOOKED_AT, undefined, undefined, signal);
     const [best] = judged.filter((item) => showsScene(item) && score(item) > score(old)).sort((a, b) => compareSceneEvidence(a, b) || score(b) - score(a));
     const from = best && found.find(({ item }) => item.candidate.url === best.candidate.url)?.heading;

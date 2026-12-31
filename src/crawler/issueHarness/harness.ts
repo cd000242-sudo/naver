@@ -30,9 +30,9 @@ import { sceneSourcePlan } from './sources/youtubeScenePlan.js';
 import { createInstagramSource } from './sources/instagramSource.js';
 import { instagramPersonNames } from '../../social/instagram/instagramPick.js';
 import { markPortraitSubstitutes } from './sceneNeed.js';
+import { articleAmounts } from './coverFigures.js';
 import type {
-  HeadingQuerySet, IssueCandidateImage,
-  IssueCollectPayload,
+  HeadingQuerySet, IssueCandidateImage, IssueCollectPayload,
   IssueHarnessOptions,
   IssueHarnessResult, IssueHarnessScope,
 } from './types.js';
@@ -264,7 +264,7 @@ export async function collectIssueImages(
           subjectType: plan.subjectType,
           headingBody: payload.headings.find((heading) => heading.title.trim() === qs.heading.trim())?.body,
           preferredRoles: qs.preferredRoles,
-          requiredRoles: qs.requiredRoles, sceneNeed: qs.sceneNeed,
+          requiredRoles: qs.requiredRoles, sceneNeed: qs.sceneNeed, articleAmounts: articleAmounts(payload),
         },
       }, options.scope, leadSteps, active, options.visionRoute
         ? () => readSources(hi, hasNext)

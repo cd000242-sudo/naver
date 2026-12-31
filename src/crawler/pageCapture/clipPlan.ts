@@ -8,6 +8,8 @@ export interface PageLine { readonly y: number; readonly text: string; readonly 
 export interface PageLayout {
   readonly title: string;
   readonly height: number;
+  /** Width the page asks for (its horizontal scroll width), or the width it was opened at. */
+  readonly width?: number;
   /** Top of every visible heading and table, in page pixels. */
   readonly anchors: readonly number[];
   readonly lines: readonly PageLine[];
@@ -23,6 +25,8 @@ export interface PageClip {
 
 export const CLIP_WIDTH = 1000;
 export const CLIP_HEIGHT = 750;
+/** A page built for a fixed desktop width is opened this wide at most. */
+const MAX_PAGE_WIDTH = 1400;
 const TOP_MARGIN = 28;
 const SIDE_MARGIN = 28;
 /** Narrower than this a screenshot would look like a strip (and fall under the collector's minimum size). */
@@ -44,14 +48,24 @@ function textBetween(lines: readonly PageLine[], top: number, bottom: number): s
   return lines.filter(line => line.y >= top && line.y < bottom).map(line => line.text).join(' ').replace(/\s+/g, ' ').trim();
 }
 
+/**
+ * [2026-12-31] How wide the page must be open so that no line is cut at the right edge. Some sites say so through their
+ * scroll width; others hide the overflow, so lines that run across the edge count as well.
+ */
+export function pageWidthFor(layout: PageLayout): number {
+  const crossing = layout.lines.filter(line => line.x !== undefined && line.right !== undefined && line.x < CLIP_WIDTH && line.right > CLIP_WIDTH + 2)
+    .map(line => Math.round(line.right as number) + SIDE_MARGIN);
+  return Math.min(MAX_PAGE_WIDTH, Math.max(CLIP_WIDTH, layout.width ?? 0, ...crossing));
+}
+
 /** The part of the page's width that holds the text of one window: a help page keeps an empty column beside the article. */
-export function clipSpan(lines: readonly PageLine[], top: number, bottom: number): { x: number; width: number } {
+export function clipSpan(lines: readonly PageLine[], top: number, bottom: number, pageWidth = CLIP_WIDTH): { x: number; width: number } {
   const spans = lines.filter(line => line.y >= top && line.y < bottom && line.x !== undefined && line.right !== undefined && line.right > line.x);
-  if (!spans.length) return { x: 0, width: CLIP_WIDTH };
+  if (!spans.length) return { x: 0, width: pageWidth };
   const left = Math.max(0, Math.round(Math.min(...spans.map(line => line.x as number)) - SIDE_MARGIN));
-  const right = Math.min(CLIP_WIDTH, Math.round(Math.max(...spans.map(line => line.right as number)) + SIDE_MARGIN));
-  const width = Math.min(CLIP_WIDTH, Math.max(MIN_CLIP_WIDTH, right - left));
-  return { x: Math.max(0, Math.min(left, CLIP_WIDTH - width)), width };
+  const right = Math.min(pageWidth, Math.round(Math.max(...spans.map(line => line.right as number)) + SIDE_MARGIN));
+  const width = Math.min(pageWidth, Math.max(MIN_CLIP_WIDTH, right - left));
+  return { x: Math.max(0, Math.min(left, pageWidth - width)), width };
 }
 
 const MONEY_TOPIC_RE = /얼마|요금|가격|비용|금액|지원금|수수료|할인|연회비|달러|만\s?원/;

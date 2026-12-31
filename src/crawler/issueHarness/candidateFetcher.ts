@@ -34,6 +34,8 @@ export interface FetchedCandidate {
   qualityScore?: number;
   verifiedRoles?: EditorialImageRole[];
   evidenceLevel?: EditorialEvidenceLevel;
+  /** Must not become the post's cover (coverFigures.ts). */
+  coverUnfit?: boolean;
 }
 
 async function fetchBuffer(url: string): Promise<Buffer | null> {
