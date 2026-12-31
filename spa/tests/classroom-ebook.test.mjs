@@ -25,20 +25,39 @@ const published={
  'shopping-shorts-lim.pdf':'889c77a89e5ab5f4cf68dadbebae707d8241d66831970b78ece0a1d998c0cf21',
 };
 
+const View=createLoader()('../../src/pages/ClassroomPage.tsx').default;
+const page=location=>renderToStaticMarkup(React.createElement(StaticRouter,{location},React.createElement(View)));
+const freeUrl='/classroom?tab=ebooks';
+
+test('전자책은 무료로 시작하고 각 서가 링크와 기존 주소가 선택한 책만 연다',()=>{
+ function shelves(location){
+  const html=page(location);
+  const nav=html.match(/<nav\b[^>]*aria-label="전자책 종류"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+  assert.ok(nav);
+  return [...nav.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)].map(([,attrs,label])=>({
+   href:attrs.match(/href="([^"]+)"/)?.[1],
+   label:label.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim(),
+   current:attrs.includes('aria-current="location"'),
+  }));
+ }
+ const free=shelves(freeUrl);
+ assert.deepEqual(free.map(link=>link.label),['무료 전자책 4권','유료 전자책 2권']);
+ assert.deepEqual(free.map(link=>link.current),[true,false]);
+ assert.equal(free[1].href,freeUrl+'#paid');
+ const paid=shelves(free[1].href);
+ assert.deepEqual(paid.map(link=>link.current),[false,true]);
+ assert.deepEqual(shelves(paid[0].href),free);
+ assert.deepEqual(shelves(freeUrl+'#free-books'),free);
+});
+
 test('전자책 탭에서 무료 책 네 권을 결제 없이 직접 내려받는다',()=>{
- const View=createLoader()('../../src/pages/ClassroomPage.tsx').default;
- const html=renderToStaticMarkup(React.createElement(StaticRouter,{location:'/classroom?tab=ebooks'},React.createElement(View)));
+ const html=page(freeUrl);
  const content=html.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
  assert.doesNotMatch(content,/전자책\s*준비 중|개정판/);
- // Buying belongs to the paid shelf below; nothing above it may ask for money.
- const freeShelf=html.slice(0,html.indexOf('id="paid"'));
- assert.ok(freeShelf.length>1000);
- const freeText=freeShelf.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
- assert.match(freeText,/무료 책 4권/);
- assert.equal(freeText.match(/리더스프로 임성화\(부방장\) 강사/g)?.length,2);
+ assert.equal(content.match(/리더스프로 임성화\(부방장\) 강사/g)?.length,2);
  // Names from the edition sold elsewhere must not come along.
- assert.doesNotMatch(freeText,/크몽|대외비/);
- assert.doesNotMatch(freeShelf,/결제하기|구매하기|pricing/);
+ assert.doesNotMatch(content,/크몽|대외비/);
+ assert.doesNotMatch(html,/id="paid"|결제하기|구매하기|pricing|-preview\.pdf/);
  const links=html.match(/<a\b[^>]*>/g)??[];
  for(const {pdf,name,kind} of books){
   assert.match(content,kind);
@@ -49,8 +68,7 @@ test('전자책 탭에서 무료 책 네 권을 결제 없이 직접 내려받�
 });
 
 test('전자책 탭이 가리키는 파일은 모두 공개 폴더에 있다',()=>{
- const View=createLoader()('../../src/pages/ClassroomPage.tsx').default;
- const html=renderToStaticMarkup(React.createElement(StaticRouter,{location:'/classroom?tab=ebooks'},React.createElement(View)));
+ const html=page(freeUrl)+page(freeUrl+'#paid');
  const files=[...html.matchAll(/(?:href|src)="\/ebooks\/([^"]+)"/g)].map(m=>m[1]);
  assert.equal(new Set(files).size,14);
  for(const file of files)assert.ok(existsSync(new URL('../public/ebooks/'+file,import.meta.url)),file);

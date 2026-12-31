@@ -44,6 +44,14 @@ export function firstScreenReady(pathname: string): Promise<unknown> {
 }
 
 function PageFallback() {
+    const {pathname,search}=useLocation();
+    if (/^\/classroom(?:\.html)?\/?$/.test(pathname)) {
+        const books=new URLSearchParams(search).get('tab')==='ebooks';
+        return <div role="status" style={{minHeight:'70vh',display:'grid',placeContent:'center',gap:12,textAlign:'center',color:'#365b4c'}}>
+            <strong style={{fontSize:24,letterSpacing:'-.04em'}}>{books?'전자책':'강의실'}</strong>
+            <span>{books?'전자책 목록을 불러오고 있습니다.':'강의 목록을 불러오고 있습니다.'}</span>
+        </div>;
+    }
     return (
         <div style={{ minHeight: '70vh', display: 'grid', placeItems: 'center', color: 'rgba(255,255,255,0.62)', fontSize: 14 }}>
             불러오는 중...

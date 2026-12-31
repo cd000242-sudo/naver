@@ -30,9 +30,16 @@ test('검색은 띄어쓰기와 영문 대소문자에 관계없이 적용하고
  assert.deepEqual(findEpisodes('','['),[]);
 });
 
-test('공유한 과정은 그 과정만 표시하며 전자책의 두 서가는 독립적인 그리드로 정렬한다',()=>{
+test('공유한 과정은 그 과정만 표시한다',()=>{
  assert.equal((page('/classroom?course=prompt').match(/class="cr-episode"/g)??[]).length,3);
- assert.equal((page('/classroom?tab=ebooks').match(/class="cr-book-grid"/g)??[]).length,2);
+});
+
+test('전자책은 선택한 서가의 그리드만 표시한다',()=>{
+ for(const [hash,count] of [['',4],['#paid',2]]){
+  const html=page('/classroom?tab=ebooks'+hash);
+  assert.equal((html.match(/class="cr-book-grid"/g)??[]).length,1);
+  assert.equal((html.match(/<article\b/g)??[]).length,count);
+ }
 });
 
 test('링크에 과정과 강의가 서로 다르면 지정한 회차가 목록에서 사라지지 않는다',()=>{
@@ -75,7 +82,7 @@ test('무료 강의 목록에서 강의 검색이라는 이름의 검색창을 �
 });
 
 test('전자책 탭은 무료 책 네 권을 각각 내려받을 수 있는 카드로 한 그리드에 담는다',()=>{
- const free=page('/classroom?tab=ebooks').split('id="paid"')[0];
+ const free=page('/classroom?tab=ebooks');
  const grid=free.match(/<div\b[^>]*class="cr-book-grid"[^>]*>((?:\s*<article\b[\s\S]*?<\/article>)+)\s*<\/div>/);
  assert.ok(grid,'무료 책 카드를 한 그리드에 묶어야 합니다.');
  const cards=grid[1].match(/<article\b[\s\S]*?<\/article>/g)??[];

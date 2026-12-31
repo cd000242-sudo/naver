@@ -12,10 +12,10 @@
 .classroom :is(button,a):focus-visible {outline:3px solid #078362;outline-offset:4px}
 .classroom .cr-stage :is(button,a):focus-visible {outline-color:white}
 .classroom svg {flex-shrink:0}
-.cr-head,.cr-head nav,.cr-head nav a,.cr-progress,.cr-kicker,.cr-kicker span,.cr-hero-actions,.cr-hero-actions button,
-.cr-hero-actions span,.cr-pager,.cr-pager button,.cr-tools,.cr-filters,.cr-caption,.cr-done,.cr-watching,.cr-search,
+.cr-head,.cr-head nav,.cr-head nav a,.cr-progress,.cr-kicker,.cr-kicker span,.cr-hero-actions,.cr-hero-actions > button,
+.cr-pager,.cr-pager button,.cr-tools,.cr-filters,.cr-caption,.cr-done,.cr-watching,.cr-search,
 .cr-study-head,.cr-study-head button,.cr-links,.cr-links a,.cr-share button,.cr-study-actions,.cr-study-actions button,
-.cr-practice b,.cr-exercise,.cr-exercise b,.cr-upcoming a {display:flex;align-items:center}
+.cr-practice b,.cr-upcoming a {display:flex;align-items:center}
 .cr-head {gap:36px;margin-bottom:20px}
 .cr-head h1 {font-size:32px;line-height:1.3;font-weight:830;letter-spacing:-.055em}
 .cr-head nav {gap:26px}
@@ -36,13 +36,11 @@
 .cr-copy h2 {font-size:clamp(30px,3vw,40px);line-height:1.23;font-weight:810;letter-spacing:-.047em;color:white;margin:12px 0 8px;text-wrap:balance}
 .cr-copy h2.cr-long {font-size:clamp(27px,2.65vw,36px)}
 .cr-copy h2 em {display:inline-block;color:#ffe48b;font-style:normal}
-.cr-copy p {font-size:16px;line-height:1.55;color:#d4e2df;font-weight:480;text-wrap:pretty}
-.cr-hero-actions {gap:18px;margin-top:23px}
-.cr-hero-actions button {border-radius:12px;min-height:46px;padding:0 18px 0 15px;font-size:16px;font-weight:755;color:#19251c;
+.cr-copy > p {font-size:16px;line-height:1.55;color:#d4e2df;font-weight:480;text-wrap:pretty}
+.cr-hero-actions {gap:10px;margin-top:23px}
+.cr-hero-actions > button {border-radius:12px;min-height:46px;padding:0 18px 0 15px;font-size:16px;font-weight:755;color:#19251c;
     background:#ffdf69;gap:7px;transition:transform .2s,background .18s}
-.cr-hero-actions button:hover {transform:translateY(-2px);background:#ffeb99}
-.cr-hero-actions span {font-size:15px;font-variant-numeric:tabular-nums;gap:6px;font-weight:570;color:#e1ecea;letter-spacing:0}
-.cr-hero-actions span svg {width:16px}
+.cr-hero-actions > button:hover {transform:translateY(-2px);background:#ffeb99}
 .cr-pager {position:absolute;bottom:19px;right:21px;gap:6px}
 .cr-pager span {font-weight:550;font-size:13px;font-variant-numeric:tabular-nums;color:#d1e1da;margin-right:5px;letter-spacing:.035em}
 .cr-pager span b {color:white;font-weight:760}
@@ -76,11 +74,13 @@
 .cr-grid li[data-course=prompt] {--accent:#7043ae;--wash:#dfd3ff;--light:#f6f1ff}
 .cr-grid li[data-course=homefeed] {--accent:#ac482d;--wash:#ffd5bc;--light:#fff0e5}
 .cr-grid button.cr-episode {
-    display:flex;flex-direction:column;width:100%;min-width:0;text-align:left;overflow:hidden;border-radius:17px;
+    display:flex;flex-direction:column;width:100%;min-width:0;text-align:left;
+}
+.cr-grid li {border-radius:17px;overflow:hidden;grid-template-rows:1fr auto;
     background:white;box-shadow:0 0 0 1px #1a422712,0 3px 10px #1e453605;
     transition:box-shadow .24s,transform .24s;
 }
-.cr-grid button.cr-episode:has(.cr-watching) {box-shadow:0 0 0 2px var(--accent)}
+.cr-grid li:has(.cr-watching) {box-shadow:0 0 0 2px var(--accent)}
 .cr-thumb {display:block;position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;color:white;
     background:radial-gradient(ellipse at 67% 29%,#ffffff75,transparent 54%),linear-gradient(120deg,var(--light),var(--wash))}
 .cr-cover,.cr-thumb img,.cr-preview {position:absolute;inset:0;display:block;width:100%;height:100%}
@@ -99,12 +99,10 @@
 .cr-episode strong {display:block;font-size:clamp(17px,1.43vw,19px);font-weight:735;line-height:1.43;letter-spacing:-.032em;margin-top:7px;text-wrap:pretty}
 .cr-episode:focus-visible :is(.cr-preview,img) {opacity:1}
 @media(hover:hover) {
-    .cr-grid .cr-episode:hover {box-shadow:0 0 0 1px #24483212,0 9px 22px #23422c17;transform:translateY(-4px)}
+    .cr-grid li:hover {box-shadow:0 0 0 1px #24483212,0 9px 22px #23422c17;transform:translateY(-4px)}
     .cr-episode:hover :is(.cr-preview,img) {opacity:1}
     .cr-episode:hover strong {color:var(--accent)}
 }
-.cr-exercise {margin-top:35px;border-top:1px solid var(--cr-line);padding-top:24px;justify-content:space-between;gap:12px 30px;flex-wrap:wrap}
-.cr-exercise p {font-size:16px;margin-top:5px;line-height:1.6}
 .cr-watch {display:grid;grid-template-columns:minmax(0,2.13fr) minmax(330px,1fr);align-items:start;border-radius:22px;background:white;overflow:hidden;box-shadow:0 4px 24px #1023190d}
 .cr-screen {width:100%;aspect-ratio:16/9;background:#040605;scroll-margin-top:90px;outline:none;align-self:center}
 .cr-screen iframe {height:100%;width:100%;display:block;border:none}
@@ -118,7 +116,7 @@
 .cr-share input {position:absolute;right:0;top:38px;z-index:3;width:min(267px,68vw);padding:10px;background:white;border:1px solid var(--cr-green);border-radius:8px;font-size:16px}
 .cr-links :is(a,button):hover,.cr-study-head button:hover {color:var(--cr-green);text-decoration:underline}
 .cr-practice {background:#eff5f0;border-radius:12px;padding:16px 17px;margin:11px 0 19px}
-.cr-practice b,.cr-exercise b {color:#0d654b;font-size:15px;gap:7px}
+.cr-practice b {color:#0d654b;font-size:15px;gap:7px}
 .cr-practice p {line-height:1.56;font-weight:480;font-size:15px;color:#394a41;margin-top:5px}
 .cr-study-actions {gap:9px}
 .cr-study-actions button {justify-content:center;min-height:47px;border-radius:11px;border:1px solid #ced5cf;flex:1;gap:6px;font-weight:710;font-size:16px}
@@ -126,7 +124,6 @@
 .cr-study-actions button:not([aria-pressed]) {background:#192a25;color:#fff;border-color:#192a25}
 .cr-study-actions button:not([aria-pressed]):hover {background:#076246}
 .cr-study small {display:block;color:var(--cr-dim);font-size:13px;margin-top:10px}
-.cr-next-title {display:block;color:var(--cr-green);font-size:14px;font-weight:640;line-height:1.45;animation:cr-enter .25s ease-out}
 
 /* Each shelf keeps its own columns so the free and licensed titles never mingle. */
 .cr-book-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
@@ -191,7 +188,7 @@
     .cr-head nav {gap:20px}
     .cr-head nav a {font-size:16px}
     .cr-copy {padding:24px 0 26px 3.6%}
-    .cr-copy p {font-size:15px}
+    .cr-copy > p {font-size:15px}
     .cr-illustration {top:-6%;width:41%;right:2%;height:100%}
     .cr-hero-actions {gap:15px;margin-top:18px}
     .cr-grid {gap:20px 16px}
@@ -218,8 +215,7 @@
     .cr-copy h2 {font-size:clamp(25px,4vw,30px)}
     .cr-copy h2.cr-long {font-size:clamp(22px,3.7vw,26px)}
     .cr-hero-actions {gap:12px}
-    .cr-hero-actions button {padding:0 14px;font-size:15px}
-    .cr-hero-actions span {font-size:14px}
+    .cr-hero-actions > button {padding:0 14px;font-size:15px}
 }
 @media(max-width:680px){
     .cr-book-grid {grid-template-columns:1fr}
@@ -241,16 +237,16 @@
     .cr-copy h2 {font-size:clamp(21px,5.8vw,29px);width:72%;margin:12px 0 10px}
     .cr-copy h2.cr-long {font-size:clamp(19px,5.1vw,25px)}
     .cr-copy h2 em {display:block}
-    .cr-copy p {font-size:14px;line-height:1.52;width:69%}
+    .cr-copy > p {font-size:14px;line-height:1.52;width:69%}
     .cr-illustration {right:-4.5%;width:41%;top:19%;height:57%;overflow:hidden}
     .cr-pager {top:15px;right:14px;bottom:auto;gap:5px}
     .cr-pager span {display:none}
     .cr-pager button {width:36px;height:36px}
     .cr-pager svg {width:16px}
     .cr-hero-actions {margin-top:16px;gap:14px}
-    .cr-hero-actions button {border-radius:10px;min-height:43px}
+    .cr-hero-actions > button {border-radius:10px;min-height:43px}
     .cr-grid {gap:16px 12px}
-    .cr-grid button.cr-episode {border-radius:13px}
+    .cr-grid li {border-radius:13px}
     .cr-card-copy {padding:12px 12px 15px}
     .cr-episode strong {font-size:16px;line-height:1.4;margin-top:5px;letter-spacing:-.035em}
     .cr-thumb small,.cr-done {font-size:11px;padding:2px 5px;border-radius:5px;gap:2px}
@@ -278,7 +274,7 @@
     .cr-caption {gap:4px}
     .cr-copy {padding-inline:14px}
     .cr-hero-actions {gap:10px}
-    .cr-hero-actions button {padding-inline:12px}
+    .cr-hero-actions > button {padding-inline:12px}
     .cr-book-actions a {padding-inline:7px}
 }
 @media(max-width:355px){

@@ -1,5 +1,5 @@
 import {useCallback,useEffect,useRef,useState} from 'react';
-import {Link,useLocation} from 'react-router-dom';
+import {Link} from 'react-router-dom';
 import LicenseRegister from '../auth/LicenseRegister';
 import {COMMUNITY_SESSION_EVENT,loadCommunitySession} from '../../lib/communitySession';
 import {loadShelf,type Shelf,type ShelfBook} from '../../lib/ebookShelf';
@@ -9,7 +9,6 @@ import {loginPath,signupPath} from '../../lib/siteAuthModel.mjs';
 import {PaidFileRow} from './PaidFileRow';
 import '../../styles/light-page.css';
 import '../auth/auth.css';
-import './PaidEbooks.css';
 
 export const PAID_ANCHOR='paid';
 const HERE='/classroom?tab=ebooks#'+PAID_ANCHOR;
@@ -18,7 +17,7 @@ const HERE='/classroom?tab=ebooks#'+PAID_ANCHOR;
 function Access({shelf,reload}:{shelf:Shelf|null;reload:()=>void}){
     if(!shelf)return <p className="pe-access" role="status">볼 수 있는 책을 확인하고 있습니다…</p>;
     if(shelf.kind==='guest')return <div className="pe-access">
-        <p><b>사신 분은 로그인하면 바로 열립니다.</b> 처음이시면 회원가입을 하고, 메일로 받은 코드를 한 번만 등록하세요.</p>
+        <p><b>이미 구매하셨다면 로그인하세요.</b> 처음 이용하시는 분은 회원가입 후 메일로 받은 코드를 한 번만 등록하세요.</p>
         <div><Link className="is-main" to={loginPath(HERE)}>로그인</Link><Link to={signupPath(HERE)}>회원가입</Link></div>
     </div>;
     if(shelf.kind==='error')return <div className="pe-access" role="alert">
@@ -73,9 +72,7 @@ function PaidBookCard({book,state}:{book:PaidBook;state?:ShelfBook}){
 /** The paid books of the "전자책" tab. Who may read them is the server's answer; this screen only shows it. */
 export default function PaidEbooks(){
     const [shelf,setShelf]=useState<Shelf|null>(()=>loadCommunitySession()?null:{kind:'guest'});
-    const section=useRef<HTMLElement>(null);
     const asked=useRef(0);
-    const {hash}=useLocation();
     const load=useCallback(()=>{
         const turn=++asked.current;
         if(!loadCommunitySession()){setShelf({kind:'guest'});return;}
@@ -94,18 +91,9 @@ export default function PaidEbooks(){
         window.addEventListener(COMMUNITY_SESSION_EVENT,onSession);
         return ()=>{asked.current++;window.removeEventListener(COMMUNITY_SESSION_EVENT,onSession);};
     },[load]);
-    useEffect(()=>{
-        // ScrollToTop moves the page to the top on arrival, so this waits for it.
-        if(hash!=='#'+PAID_ANCHOR)return;
-        const timer=window.setTimeout(()=>section.current?.scrollIntoView({block:'start'}),120);
-        return ()=>window.clearTimeout(timer);
-    },[hash]);
     const books=shelf?.kind==='ready'?shelf.books:[];
-    return <section id={PAID_ANCHOR} className="pe" ref={section} aria-labelledby="pe-title">
-        <header>
-            <h2 id="pe-title">실전 책</h2>
-            <p>책을 사신 분과 올인원을 사신 분이 보는 책입니다. 올인원은 1개월권부터 두 권 모두 열립니다(무료 체험 기간 제외).</p>
-        </header>
+    return <section id={PAID_ANCHOR} className="pe" aria-label="유료 전자책">
+        <p className="pe-terms">각 책을 따로 구매할 수 있습니다. 올인원 1개월권부터는 두 권 모두 포함됩니다(무료 체험 기간 제외).</p>
         <Access shelf={shelf} reload={load}/>
         <div className="cr-book-grid">
             {paidBooks.map(book=><PaidBookCard key={book.id} book={book} state={books.find(item=>item.id===book.id)}/>)}

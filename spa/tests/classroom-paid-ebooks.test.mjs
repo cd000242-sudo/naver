@@ -59,14 +59,34 @@ test('책장 — 로그인 전에는 서버를 부르지 않고, 열린 책에�
 
 test('로그인 전 화면 — 로그인 · 구매 · 맛보기가 보이고 여는 단추와 잠긴 파일 주소는 없다',()=>{
  const View=createLoader()('../../src/pages/ClassroomPage.tsx').default;
- const html=renderToStaticMarkup(React.createElement(StaticRouter,{location:'/classroom?tab=ebooks'},React.createElement(View)));
- const paid=html.slice(html.indexOf('id="paid"'));
+ const paid=renderToStaticMarkup(React.createElement(StaticRouter,{location:EBOOK_SHELF_HREF},React.createElement(View)));
+ assert.match(paid,/id="paid"/);
+ assert.doesNotMatch(paid,/무료 PDF 다운로드|starter-revised\.pdf|starter-2027\.pdf/);
  assert.match(paid,/홈판 실전편/);assert.match(paid,/AI 브리핑 완성편/);
  assert.match(paid,/href="\/login\?next=[^"]*paid"/);
  assert.equal((paid.match(/href="\/pricing#ebooks"/g)||[]).length,2);
  assert.equal((paid.match(/맛보기 6쪽 읽기/g)||[]).length,2);
  assert.doesNotMatch(paid,/ebooks\/paid|내려받기|>열기</);
  assert.match(paid,/무료 체험 기간 제외/);
+});
+
+test('로그인해도 무료 서가에서는 유료 책 권한을 요청하지 않는다',async()=>{
+ try{
+  const browser=fakeBrowser({'ebook-shelf':{ok:true,books:[]}});
+  browser.store.set('leaderspro.community.session.v1',JSON.stringify(session));
+  const effects=[];
+  const Books=createLoader({...React,useEffect:effect=>effects.push(effect)})('../../src/components/classroom/Books.tsx').default;
+  async function visit(location){
+   renderToStaticMarkup(React.createElement(StaticRouter,{location},React.createElement(Books)));
+   const cleanups=effects.splice(0).map(effect=>effect());
+   await new Promise(resolve=>setImmediate(resolve));
+   for(const cleanup of cleanups)cleanup?.();
+  }
+  await visit('/classroom?tab=ebooks');
+  assert.deepEqual(browser.actions(),[]);
+  await visit(EBOOK_SHELF_HREF);
+  assert.deepEqual(browser.actions(),['ebook-shelf']);
+ }finally{restoreBrowser();}
 });
 
 test('구매 목록 — 앱 상점과 따로사기 합계에는 섞이지 않고, 값과 카드 금액이 서버와 같다',()=>{

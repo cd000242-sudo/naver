@@ -1,10 +1,15 @@
-.cr-shelves {display:flex;gap:10px;margin:0 0 22px}
-.cr-shelves a {display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1px solid #b3c5bb;border-radius:12px;background:#fffdf8;color:#18493c;font-size:16px;font-weight:720}
-.cr-shelves a:hover {background:#e7f1e9}
-.cr-shelf-title {font-size:26px;font-weight:830;letter-spacing:-.045em;margin:0 0 14px;scroll-margin-top:100px}
-.pe {margin-top:58px;scroll-margin-top:92px}
-.pe>header h2 {font-size:26px;font-weight:830;letter-spacing:-.045em}
-.pe>header p {margin:8px 0 18px;color:var(--cr-dim);font-size:16px;line-height:1.65}
+.cr-shelves {display:flex;align-self:flex-start;gap:4px;padding:4px;margin:0 0 22px;
+    background:#edf2ed;border:1px solid var(--cr-line);border-radius:16px}
+.cr-shelves a {display:flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 18px;
+    border-radius:12px;color:#365348;font-size:16px;font-weight:720}
+.cr-shelves a span {padding:2px 8px;border-radius:20px;background:#fff;color:#365348;
+    font-size:13px;line-height:1.5;font-weight:700;white-space:nowrap}
+.cr-shelves a:hover {background:#dfebe3}
+.cr-shelves a[aria-current] {background:#163a30;color:white;box-shadow:0 2px 5px #133e3026}
+.cr-shelves a[aria-current] span {color:#d4ffdd;background:#ffffff24}
+.classroom .cr-shelves a:focus-visible {outline-offset:1px}
+.classroom :is(#free-books,#paid) {scroll-margin-top:220px}
+.pe-terms {margin:0 0 14px;color:var(--cr-dim);font-size:16px;line-height:1.65}
 .pe-access {margin:0 0 22px;padding:18px 22px;border:1px solid var(--cr-line);border-radius:16px;background:#fffdf8;font-size:16px;line-height:1.65}
 .pe-access.is-open {background:#e7f3ea;border-color:#bfdcc8}
 .pe-access>div {display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
@@ -35,8 +40,10 @@
 .pe-files li p {flex-basis:100%;margin:0;color:#a03a24;font-size:15px}
 .pe-book .cr-book-copy .pe-hint {margin-top:14px;color:var(--cr-dim);font-size:14px}
 @media(max-width:715px){
-    .cr-shelves a {flex:1;justify-content:center;padding:0 8px;font-size:15px}
-    .pe {margin-top:40px}
+    .cr-shelves {align-self:stretch;margin-bottom:16px}
+    .cr-shelves a {flex:1;gap:6px;padding:0 4px;font-size:15px}
+    .cr-shelves a span {padding-inline:6px}
+    .pe-terms {font-size:15px}
     .pe-access {padding:16px}
-    .pe-access>div>:is(a,button) {flex:1}
+    .classroom .pe-access>div>:is(a,button) {flex:1;min-width:0;padding-inline:8px}
 }

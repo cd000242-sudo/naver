@@ -1,0 +1,143 @@
+/* The lead and the catalog belong to the same reading order, even after late insertions. */
+.cr-lead {display:contents}
+.cr-lead > :is(.google-auto-placed,ins.adsbygoogle) {order:1}
+.cr-discover {display:grid;grid-template-columns:minmax(0,2.06fr) minmax(338px,1fr);gap:20px}
+.cr-discover > :is(.google-auto-placed,ins.adsbygoogle) {order:1;grid-column:1/-1}
+.cr-discover .cr-stage {display:flex;align-items:center}
+.cr-discover .cr-copy {width:100%;padding:26px 4.6% 28px}
+.cr-discover .cr-copy h2 {width:63%;line-height:1.18;letter-spacing:-.043em;font-size:clamp(29px,2.85vw,39px);margin:13px 0 10px}
+.cr-discover .cr-copy h2.cr-long {font-size:clamp(26px,2.5vw,34px)}
+.cr-discover .cr-copy em {display:block}
+.cr-discover .cr-copy > p {width:58%;text-wrap:pretty}
+.cr-discover .cr-illustration {width:49%;height:94%;right:-2%;top:-2%;overflow:hidden}
+.cr-discover .cr-kicker {font-variant-numeric:tabular-nums}
+.cr-kicker b {border:1px solid #ffffff52;border-radius:5px;color:white;font-size:12px;padding:2px 6px}
+.cr-hero-actions > button.cr-example-action {background:#ffffff10;border:1px solid #ffffff57;color:#fff;font-weight:620}
+.cr-hero-actions > button.cr-example-action:hover {background:#ffffff21}
+.cr-goals {display:flex;flex-direction:column;border:1px solid var(--cr-line);border-radius:21px;padding:20px 21px 9px;background:#fff;box-shadow:0 4px 16px #132e2305}
+.cr-goals h2 {font-size:19px;font-weight:790;letter-spacing:-.045em;line-height:1.35;margin-bottom:7px}
+.cr-goals > div {display:grid;grid-template-rows:repeat(4,1fr);flex:1}
+.cr-goals button {--accent:#076347;--tint:#d9f6e9;display:flex;gap:13px;align-items:center;text-align:left;min-height:62px;padding:8px 0}
+.cr-goals button[data-course=briefing] {--accent:#185cad;--tint:#deefff}
+.cr-goals button[data-course=prompt] {--accent:#6a3eaf;--tint:#f1e6ff}
+.cr-goals button[data-course=homefeed] {--accent:#b24a1b;--tint:#ffebda}
+.cr-goals button+button {border-top:1px solid #edf0ec}
+.cr-goal-icon {display:grid;place-items:center;flex-shrink:0;background:var(--tint);color:var(--accent);border-radius:13px;width:39px;height:39px;transition:background .2s,color .2s}
+.cr-goal-icon svg {width:17px}
+.cr-goals button > svg {margin-left:auto;color:#81948b;width:16px}
+.cr-goal-copy {display:grid;gap:3px}
+.cr-goal-copy strong {font-size:16px;font-weight:740;line-height:1.35;letter-spacing:-.025em}
+.cr-goal-copy small {display:flex;align-items:center;gap:6px;color:var(--cr-dim);font-size:13px;line-height:1.35;font-variant-numeric:tabular-nums}
+.cr-goal-copy i {border-radius:50%;width:3px;height:3px;background:#92a198}
+.cr-goals button:is(:hover,:focus-visible) .cr-goal-icon {background:var(--accent);color:white}
+.cr-goals button:is(:hover,:focus-visible) strong {color:var(--accent)}
+.cr-grid {grid-auto-flow:row}
+.cr-grid li {grid-template-columns:minmax(0,1fr)}
+.cr-grid .cr-card-copy {padding-bottom:14px}
+.cr-grid .cr-caption {font-size:13px}
+.cr-grid button.cr-result-action {display:flex;align-items:center;text-align:left;gap:7px;padding:10px 16px;min-height:44px;
+    border-top:1px solid #eef0eb;color:#44594e;font-weight:600;font-size:14px;line-height:1.45;background:#fbfcfa}
+.cr-result-action svg {width:15px;height:15px;color:var(--accent)}
+.cr-result-action svg:last-child {margin-left:auto;color:#728178}
+.cr-grid .cr-result-action:is(:hover,:focus-visible) {color:var(--accent);background:var(--light)}
+.cr-grid li > button:focus-visible {outline:3px solid #068765;outline-offset:-3px;border-radius:6px;z-index:1}
+.cr-up-next {display:grid;gap:4px;margin-top:16px;border-top:1px solid var(--cr-line);padding-top:13px;line-height:1.38}
+.cr-up-next span {font-size:13px;font-weight:690;color:var(--cr-green)}
+.cr-up-next strong {font-size:16px;font-weight:710}
+
+/* A concrete example before the learner commits to a video. */
+.cr-example {position:fixed;inset:0;margin:auto;border:0;border-radius:22px;background:white;color:var(--cr-ink);padding:0;
+    width:min(480px,calc(100vw - 30px));max-height:90vh;max-height:90dvh;overscroll-behavior:contain;text-align:left;box-shadow:0 18px 76px #041d2240}
+.cr-example::backdrop {background:#04171399;backdrop-filter:blur(4px)}
+html:has(.cr-example[open]) {overflow-y:hidden}
+.cr-example > div {padding:22px 28px}
+.cr-example[open] > div {animation:cr-enter .25s ease-out both}
+.cr-example-head,.cr-example-head span,.cr-example-head button,.cr-example button.cr-example-start {display:flex;align-items:center;justify-content:center;gap:8px}
+.cr-example-head {justify-content:space-between}
+.cr-example-head span {color:var(--cr-green);font-size:15px;font-weight:750}
+.cr-example-head button {width:36px;height:36px;border-radius:50%;background:#f1f4f0}
+.classroom .cr-example :is(button,a):focus-visible {outline-color:#0b765b}
+.cr-example h3 {font-size:23px;line-height:1.4;letter-spacing:-.038em;margin:15px 0 10px;text-wrap:pretty}
+.cr-example > div > p {font-size:16px;font-weight:470;line-height:1.75;color:#3c5047}
+.cr-example .cr-practice {margin:20px 0}
+.cr-example button.cr-example-start {background:#08644c;color:white;font-size:16px;font-weight:730;border-radius:12px;min-height:48px;width:100%}
+.cr-example-start span {font-size:14px;opacity:.88;font-weight:550;margin-left:3px}
+.cr-example-name {font-size:14px;font-weight:670;text-align:center;margin:12px 0 2px}
+.cr-example .cr-links {justify-content:center}
+.cr-example .cr-share input {top:auto;bottom:100%}
+
+@media(max-width:1150px){
+    .cr-discover {grid-template-columns:minmax(0,1fr) 308px;gap:16px}
+    .cr-goals {padding-inline:17px}
+    .cr-discover .cr-copy h2 {width:66%}
+    .cr-discover .cr-copy > p {width:62%}
+    .cr-discover .cr-illustration {right:-4%;width:46%}
+    .cr-discover .cr-pager span {display:none}
+    .cr-grid button.cr-result-action {padding-inline:12px}
+}
+@media(max-width:950px){
+    .cr-discover {grid-template-columns:minmax(0,1fr)}
+    .cr-discover .cr-copy {padding:24px 4%}
+    .cr-discover .cr-copy h2 {font-size:32px;width:64%}
+    .cr-discover .cr-copy h2.cr-long {font-size:27px}
+    .cr-discover .cr-copy > p {width:61%}
+    .cr-discover .cr-illustration {right:-1%;width:44%;top:-5%}
+    .cr-goals {padding:0;border:0;background:none;box-shadow:none}
+    .cr-goals h2 {font-size:17px;margin:4px 0 10px}
+    .cr-goals > div {gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,1fr)}
+    .cr-goals button,.cr-goals button+button {background:white;padding:11px 14px;border-radius:15px;border:1px solid var(--cr-line);gap:10px}
+    .cr-goal-copy strong {font-size:15px}
+}
+@media(max-width:700px){
+    .cr-discover .cr-copy h2 {font-size:28px}
+    .cr-discover .cr-copy h2.cr-long {font-size:23px}
+    .cr-goals button > svg {display:none}
+    .cr-goal-icon {width:31px;height:31px;border-radius:50%}
+    .cr-goals button,.cr-goals button+button {padding:10px;gap:8px}
+}
+@media(max-width:580px){
+    .cr-discover {gap:12px}
+    .cr-discover .cr-copy {padding:15px 16px 19px}
+    .cr-discover .cr-copy h2 {width:72%;font-size:clamp(21px,5.75vw,29px);margin:9px 0 8px}
+    .cr-discover .cr-copy h2.cr-long {font-size:clamp(18px,5.05vw,25px)}
+    .cr-discover .cr-copy > p {width:69%}
+    .cr-discover .cr-illustration {right:-5%;width:42%;top:16%;height:58%}
+    .cr-discover .cr-pager {top:12px;right:12px}
+    .cr-kicker b {display:none}
+    .cr-hero-actions {gap:8px}
+    .cr-hero-actions > button {padding-inline:11px;gap:6px;font-size:14px}
+    .cr-grid .cr-card-copy {padding-bottom:11px}
+    .cr-grid .cr-caption {font-size:12px}
+    .cr-grid button.cr-result-action {padding:9px;gap:5px;font-size:13px;line-height:1.35}
+    .cr-grid .cr-result-action svg:first-child {display:none}
+    .cr-goals > div {gap:8px}
+    .cr-goal-copy {gap:4px}
+    .cr-goal-copy small {font-size:12px;gap:4px}
+    .cr-goals button,.cr-goals button+button {position:relative;display:grid;align-content:center;min-height:74px;padding:10px 11px;border-radius:13px}
+    .cr-goal-icon {position:absolute;left:11px;top:15px;width:19px;height:19px}
+    .cr-goal-icon svg {width:11px;height:11px}
+    .cr-goal-copy small {grid-row:1;padding-left:24px;min-height:19px}
+    .cr-goal-copy strong {font-size:14px}
+    .cr-example > div {padding:18px}
+    .cr-example h3 {font-size:20px}
+    .cr-example > div > p {font-size:15px}
+}
+@media(max-width:390px){
+    .cr-goal-copy strong {font-size:13px}
+    .cr-goal-copy small {font-size:11px}
+    .cr-goals button,.cr-goals button+button {padding:9px 8px}
+    .cr-goal-icon {left:8px;top:14px}
+    .cr-grid .cr-result-action svg:last-child {width:12px}
+    .cr-hero-actions > button {padding-inline:10px;font-size:13px}
+    .cr-hero-actions .cr-example-action svg {display:none}
+}
+@media(max-width:355px){
+    .cr-kicker {gap:4px;font-size:12px}
+    .cr-kicker svg {display:none}
+    .cr-discover .cr-copy {padding-inline:12px}
+    .cr-hero-actions > button {padding-inline:7px}
+    .cr-goal-copy small {display:flex;flex-wrap:wrap;gap:2px}
+    .cr-goals button,.cr-goals button+button {align-content:start}
+    .cr-goal-icon {top:9px}
+    .cr-grid button.cr-result-action {font-size:12px}
+}
