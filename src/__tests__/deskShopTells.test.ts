@@ -6,7 +6,7 @@ import { buildCompactPromptFromSource } from '../content/compactPrompt/compactSe
 import { findDeskHints } from '../content/deskEdit/deskHints';
 import { createGuardContext, rejectReason, type DeskEdit } from '../content/deskEdit/deskPatch';
 import { buildDeskPrompt } from '../content/deskEdit/deskPrompt';
-import { findShopTells } from '../content/deskEdit/deskShopTells';
+import { findShopTells, shopEditProblem } from '../content/deskEdit/deskShopTells';
 
 const STORY = `산 분 이야기 하나만 할게요
 밖에서 하는 일이 많은 분인데 겨울에 일반 신발로 버티다가 고생을 한번 했어요
@@ -118,4 +118,30 @@ describe('다른 주제로 저장한 블로그 설정이 쇼핑 글의 독자를
     expect(shop).toContain('열애 추측');
   });
   it('홈판 글에는 그대로 싣는다', () => { expect(make('homefeed')).toContain('방송을 보고 사연이 궁금한 시청자'); });
+});
+
+describe('값을 흐리는 줄과 흠을 감싸는 줄 (2026-12-31)', () => {
+  const told = (line: string): string => findShopTells(`## 값\n${line}\n발목까지 털이 있어요`).join('\n');
+  it('두 개 값을 흐리는 줄을 짚는다', () => {
+    for (const line of ['51,900원이 두 켤레 값은 아닐 수 있고요', '둘이 입을 두 세트를 합친 값은 아닐 수 있어요']) expect(told(line)).toContain('값을 흐리는 줄');
+    for (const line of ['두 켤레면 103,800원이에요', '이 값이 아깝지 않아요', '값은 옵션에 따라 달라질 수 있어요']) expect(told(line)).toBe('');
+  });
+  it('흠을 대신 변명하는 줄을 짚는다', () => {
+    for (const line of ['이 값에 이 정도 가위질은 좀 봐줘요', '실밥 정도는 애교예요']) expect(told(line)).toContain('흠을 대신 변명해 주는 줄');
+    for (const line of ['가운데 솔기를 봐 주세요', '실밥은 받은 날 가위로 잘라요']) expect(told(line)).not.toContain('흠을 대신 변명해 주는 줄');
+  });
+  it('자료를 어떻게 다뤘는지 말하는 줄을 짚는다', () => {
+    for (const line of ['치수 안내로 옮기기 어려워요', '무늬가 다르면 말을 섞기 어려워요', '이건 소프킨에 붙일 말은 아니지만', '다만 그건 소프킨 이야기예요', '이 기록만으로 15mm 크게', '소프킨 길이로 옮길 수는 없어요', '원단을 한데 묶으면 안 되겠어요', '그린 스트라이프의 성질로 옮겨 말할 수는 없는 얘기예요']) expect(told(line)).toContain('자료를 어떻게 다뤘는지');
+    for (const line of ['산 분 이야기 하나만 할게요', '소프킨은 잘 늘어나요', '물과 섞어 써요']) expect(told(line)).not.toContain('자료를 어떻게 다뤘는지');
+  });
+  it('가게에 적힌 이름을 그대로 옮긴 줄을 짚는다', () => {
+    for (const line of ['[씬라이트] 스파오 후드 재킷', 'SPJPG4TC24 : SPAO는']) expect(told(line)).toContain('가게에 적힌 꼴');
+    for (const line of ['스파오 씬라이트 후드 재킷은', 'HFAC 남자 방한화는 51,900원이에요', '아테즈 AERO 테크 후드', '검정 L(100)이 맞았어요', '450mm 단품이에요']) expect(told(line)).not.toContain('가게에 적힌 꼴');
+  });
+  it('편집장이 가게 이름이나 자료 다룬 말을 새로 넣으면 버린다 (잠옷 글에 실제로 넣었던 줄)', () => {
+    const line = '하나만 고르라면\n실크핏 그린 스트라이프예요';
+    expect(shopEditProblem(line, `${line}\n[엔믹스 PICK] 도씨 26FW 긴팔 카라 커플 겨울 잠옷 세트예요`)).toMatch(/가게에 적힌 이름/);
+    expect(shopEditProblem(line, `${line}\n소프킨 길이로 옮길 수는 없어요`)).toMatch(/자료를 읽은 티/);
+    expect(shopEditProblem(line, '도씨 잠옷에서 하나만 고르라면\n실크핏 그린 스트라이프예요')).toBe('');
+  });
 });

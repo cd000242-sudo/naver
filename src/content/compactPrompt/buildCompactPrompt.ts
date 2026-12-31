@@ -89,11 +89,16 @@ function editorialMemo(customPrompt: string): string {
 }
 
 /** Reviews are about the option each buyer took, the price is one line for the whole page: without this note the post gave the
- *  page price to the option it recommended ("PRO is 64,000 won"). */
-const PRICE_NOTE = '(상품 페이지에 적힌 값. 어느 구성의 값인지는 적혀 있지 않다)';
+ *  page price to the option it recommended ("PRO is 64,000 won").
+ *  [2026-12-31] The sum for two is worked out here: told only that the price "may not be for both", posts ended on "51,900 won may not
+ *  be the price of two pairs", the line blind readers held against them most. */
+const priceNote = (price: string): string => {
+  const one = Number(price.replace(/[^\d]/gu, ''));
+  return `(상품 페이지에 적힌 값. 어느 구성의 값인지는 적혀 있지 않다. 똑같은 것을 두 개 담으면 ${(one * 2).toLocaleString('ko-KR')}원)`;
+};
 const BARE_PRICE = /^[\d,]+\s*원$/u;
-const BARE_PRICE_LINE = /^(가격:\s*[\d,]+\s*원)[^\S\n]*$/gmu;
-const priceLine = (price: string): string => `가격: ${price}${BARE_PRICE.test(price) ? ` ${PRICE_NOTE}` : ''}`;
+const BARE_PRICE_LINE = /^(가격:\s*)([\d,]+\s*원)[^\S\n]*$/gmu;
+const priceLine = (price: string): string => `가격: ${price}${BARE_PRICE.test(price) ? ` ${priceNote(price)}` : ''}`;
 
 function productBlock(product: CompactPromptInput['product'], rawText: string): string {
   if (!product) return '';
@@ -110,7 +115,7 @@ function productBlock(product: CompactPromptInput['product'], rawText: string): 
 /** Everything the article may state: product facts and reviews that sit outside the collected text, then the text itself. */
 export function compactMaterial(input: Pick<CompactPromptInput, 'product' | 'rawText'>): string {
   const collected = stripMaterialRules(clean(input.rawText));
-  const rawText = input.product ? collected.replace(BARE_PRICE_LINE, `$1 ${PRICE_NOTE}`) : collected;
+  const rawText = input.product ? collected.replace(BARE_PRICE_LINE, (_, label: string, price: string) => `${label}${price} ${priceNote(price)}`) : collected;
   return [productBlock(input.product, rawText), rawText].filter(Boolean).join('\n\n');
 }
 
@@ -171,7 +176,7 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
     ownRules && COMPACT_CUSTOM_NOTE,
     requestBlock(input),
     clean(input.confirmedTitle) && `[정해진 제목] "${clean(input.confirmedTitle)}"\n사용자가 정한 제목이다. selectedTitle 에 그대로 쓰고, 글 전체가 이 제목에 답한다. 후보 하나는 이 제목으로 둔다.`,
-    clean(input.keyword) && `[찾는 말] ${clean(input.keyword)}\n글은 이 이야기 하나만 다룬다. 자료에 섞여 있는 다른 사건, 다른 상품은 쓰지 않는다. ${info ? '이 말로 찾아온 사람이 자기 이야기인 줄 알게 제목 앞쪽에 자연스럽게 넣고, 본문에서는 억지로 되풀이하지 않는다.' : '이 말로 찾아온 사람이 알아볼 이름은 제목에 남기고, 검색어를 그대로 베낀 제목은 쓰지 않는다.'}`,
+    clean(input.keyword) && `[찾는 말] ${clean(input.keyword)}\n글은 이 이야기 하나만 다룬다. 자료에 섞여 있는 다른 사건, 다른 상품은 쓰지 않는다${shopping ? '(견주려고 모아 둔 [같은 종류로 같이 뜨는 상품]만 예외)' : ''}. ${info ? '이 말로 찾아온 사람이 자기 이야기인 줄 알게 제목 앞쪽에 자연스럽게 넣고, 본문에서는 억지로 되풀이하지 않는다.' : '이 말로 찾아온 사람이 알아볼 이름은 제목에 남기고, 검색어를 그대로 베낀 제목은 쓰지 않는다.'}`,
     moreKeywordsLine(input),
     clean(input.category) && `[블로그 카테고리] ${clean(input.category)}`,
     clean(input.originalTitle) && !clean(input.confirmedTitle) && `[원래 제목] ${clean(input.originalTitle)}`,

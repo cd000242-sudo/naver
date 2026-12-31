@@ -103,7 +103,7 @@ const SHOPPING: ShapeDeck = {
 
 const DEAL = 3;
 /** With the summary table on, the price was told twice in the same words: once in the table, once near the end of all five posts. */
-const PRICE_IN_TABLE = '값은 요약표에 적는다(상품에 적힌 값이고 옵션마다 다를 수 있다는 뜻까지). 본문에서는 값이 이 물건을 고르는 까닭일 때만 한 번 말하고, 두 개나 세트를 권하면 합친 값이 아닐 수 있다고 한 줄 붙인다.';
+const PRICE_IN_TABLE = '값은 요약표에 적는다(상품에 적힌 값이고 옵션마다 다를 수 있다는 뜻까지). 본문에서는 다른 상품과 견줄 때 또렷한 숫자로 한 번 말하고, 옵션 이야기는 되풀이하지 않는다. 똑같은 것을 두 개 권하면 두 개 값을 말한다.';
 
 /** FNV-1a: small, stable, and different for every article. Nothing secret depends on it. */
 function hash(text: string): number {

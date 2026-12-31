@@ -18,6 +18,14 @@ const WEIGHED = /(?:파는|판|산|신어\s*본|써\s*본|일해\s*본)\s*쪽|�
 /** "It may be ..." - not "you can fold it": ability is a fact. */
 const HEDGE = /수도\s*있|(?:편할|좋을|보일|느껴질|들릴|딱딱할|피곤할|클|작을|약할|무거울|가벼울|답답할|생길|걸릴|아쉬울|[가-힣]스러울|[가-힣]로울)\s*수\s*있|(?:편|것|쪽)(?:으로|처럼)\s*(?:보여|보입|느껴)/u;
 const PRETENDED = /점수를?[^\n]{0,10}(?:줬|주고|줘요|줍니다)|점수(?:예요|입니다)|합격(?:이|입)|제일\s*걸(?:렸|려)|걸(?:리는|린)\s*건|마음이\s*(?:기울|정해)|고민은\s*여기서/u;
+/** "51,900 won may not be for both": it answers nothing, and readers took it for hiding the price (2026-12-31). */
+const BLURRED_PRICE = /(?:값|가격)(?:은|이|이라고는|이라곤)?\s*(?:아닐\s*(?:수|지)|아닌지)/u;
+/** "For this price let it pass": the writer pleading for the seller. */
+const EXCUSED = /봐\s*(?:줘|줍|줄\s*(?:만|수)|주(?:자|고|게))|봐준다|눈감아\s*[줄주줘]|애교(?:예|죠|로|라고|입)/u;
+/** The writer reporting how the material was handled ("these two cases cannot be used as size advice"): the reader asked nothing of the kind. */
+const HANDLED = /(?:말|이야기|얘기)(?:을|를)\s*섞|(?:안내|길이|치수|크기|성질)로\s*(?:옮기기|옮길|옮겨|쓰기)|한데\s*묶으면|붙일\s*(?:말|이야기)(?:은|는)\s*아니|기록만으로|그건\s*[가-힣 ]{1,12}\s(?:이야기|얘기)(?:예요|고요|죠|입니다)/u;
+/** The name as the store lists it - a tag in brackets or a model code - where a person would say the short name. */
+const STORE_NAME = /\[[^\]\n]{1,14}\]\s*[가-힣A-Z]|(?<![A-Za-z0-9])(?=[A-Z0-9]*\d)(?=[A-Z0-9]*[A-Z]{2})[A-Z0-9]{8,}(?![A-Za-z0-9])/u;
 /** One buyer's episode, announced as such: the most human part of the post. */
 const STORY = /(?:산|사신|쓰는|쓴|입은|신은)\s*(?:분|사람)\s*(?:이야기|얘기)/u;
 
@@ -31,6 +39,8 @@ const shown = (lines: readonly string[]): string => lines.slice(0, LINES_SHOWN).
 const isStranger = (line: string): boolean => (line.match(STRANGER) ?? []).length > 0 && !RELAYED.test(line) && !STORY.test(line);
 const isSourceTalk = (line: string): boolean => SOURCE_TALK.test(line) && !CAREFUL.test(line);
 const isWeighed = (line: string): boolean => WEIGHED.test(line);
+const isStoreName = (line: string): boolean => STORE_NAME.test(line);
+const isHandled = (line: string): boolean => HANDLED.test(line);
 const isHedge = (line: string): boolean => HEDGE.test(line) && !CAREFUL.test(line);
 const count = (text: string, test: (line: string) => boolean): number => linesOf(text).filter(test).length;
 
@@ -48,7 +58,15 @@ export function findShopTells(article: string): string[] {
   const weighed = lines.filter(isWeighed);
   const hedges = lines.filter(isHedge);
   const pretended = lines.filter((line) => PRETENDED.test(line));
+  const blurred = lines.filter((line) => BLURRED_PRICE.test(line));
+  const excused = lines.filter((line) => EXCUSED.test(line));
+  const handled = lines.filter(isHandled);
+  const storeNames = lines.filter(isStoreName);
   return [
+    ...(blurred.length > 0 ? [`값을 흐리는 줄이다. 자료에 셈해 둔 두 개 값으로 고치거나 그 줄을 뺀다(군더더기): ${shown(blurred)}`] : []),
+    ...(excused.length > 0 ? [`흠을 대신 변명해 주는 줄이다. 그 말을 떼고 흠과 어떻게 하면 되는지만 남긴다(말맛): ${shown(excused)}`] : []),
+    ...(storeNames.length > 0 ? [`상품 이름을 가게에 적힌 꼴 그대로 옮긴 줄이다. 괄호 꼬리표와 모델 번호를 떼고 사람이 부르는 짧은 이름으로 고친다(말맛): ${shown(storeNames)}`] : []),
+    ...(handled.length > 0 ? [`자료를 어떻게 다뤘는지 말하는 줄이다. 읽는 사람은 알 필요가 없다. 그 말을 떼고, 옵션 이름을 붙인 사실만 남긴다(말맛): ${shown(handled)}`] : []),
     ...(strangers.length > 0 ? [`남의 몸과 마음을 본 것처럼 적은 줄이 ${strangers.length}개다. 물건을 주어로 바꿔 말한다("칼발이든 발볼 넓은 발이든 265면 맞아요")(말맛): ${shown(strangers)}`] : []),
     ...(sources.length > SOURCE_TALK_KEPT ? [`어디에 적혀 있는지 알리는 줄이 ${sources.length}개다. 서로 다른 말을 견주는 곳 하나만 두고, 나머지는 그 말을 떼고 사실만 바로 말한다("한 짝에 260g쯤 해요")(말맛): ${shown(sources)}`] : []),
     ...(weighed.length > WEIGHED_KEPT ? [`자료를 읽은 티가 나는 줄이 ${weighed.length}개다. 후기를 놓고 견주는 말은 제일 중요한 곳 하나만 두고, 나머지는 결론만 물건 이야기로 바로 말한다("폭신한 바닥은 아니에요")(말맛): ${shown(weighed)}`] : []),
@@ -64,5 +82,6 @@ export const plainerThan = (find: string, replace: string): boolean => count(rep
 export function shopEditProblem(find: string, replace: string): string {
   if ((STORY.test(find) && !STORY.test(replace)) || count(replace, isStranger) > count(find, isStranger)) return '산 사람 이야기를 남의 속을 아는 말로 바꿈';
   if (count(replace, isSourceTalk) > count(find, isSourceTalk)) return '어디에 적혀 있는지 알리는 줄이 늘어남';
-  return count(replace, isWeighed) > count(find, isWeighed) ? '자료를 읽은 티가 늘어남' : '';
+  if (count(replace, isStoreName) > count(find, isStoreName)) return '가게에 적힌 이름을 그대로 넣음';
+  return count(replace, isWeighed) > count(find, isWeighed) || count(replace, isHandled) > count(find, isHandled) ? '자료를 읽은 티가 늘어남' : '';
 }

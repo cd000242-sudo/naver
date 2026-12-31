@@ -18,7 +18,7 @@ describe('writesLikeTheButton', () => {
     expect(writesLikeTheButton(source('homefeed'), 'agent-gemini', {}, {})).toBe(true);
     expect(writesLikeTheButton(source('homefeed'), 'agent-codex', {}, {})).toBe(true);
     expect(writesLikeTheButton(source('homefeed'), 'openai', {}, {})).toBe(true);
-    expect(writesLikeTheButton(source('affiliate'), 'agent-codex', {}, {})).toBe(false);
+    expect(writesLikeTheButton(source('affiliate'), 'agent-codex', {}, {})).toBe(true);
     expect(writesLikeTheButton(source('affiliate'), 'openai', {}, {})).toBe(false);
     expect(writesLikeTheButton(source('homefeed'), 'gemini', {}, {})).toBe(false);
   });

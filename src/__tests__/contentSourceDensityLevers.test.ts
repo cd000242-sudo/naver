@@ -89,6 +89,6 @@ describe('lever 5: affiliate review injection and review-less fallback', () => {
     const callSites = code.match(/buildCompetitorComparisonSection\(/g) || [];
     expect(callSites.length).toBeGreaterThanOrEqual(3);
     // Context-only guard: the subject product must never be swapped.
-    expect(code).toMatch(/주제 상품을 바꾸거나 아래 상품을 주인공으로 쓰지 마세요/);
+    expect(read('crawler/shelf/shelfSection.ts')).toMatch(/이 글의 상품을 바꾸거나 아래 값을 이 상품의 값으로 쓰지 않는다/);
   });
 });

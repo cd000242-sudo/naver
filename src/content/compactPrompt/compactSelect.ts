@@ -68,11 +68,15 @@ export const COMPACT_DEFAULTS: Readonly<Record<CompactMode, boolean>> = { homefe
  *
  * Posts people search for, read blind in both orders on 2026-12-27: Claude on six topics (12 of 12 for the new way, usefulness 9.1 against
  * 7.3), Codex on four (8 of 8 with its own note, compactGptNote.ts). The OpenAI API and the Gemini subscription were not run on them.
+ *
+ * Shopping with Codex was behind on 2026-12-26 and ahead on 2026-12-31, after the shopping rules were rewritten: four products, blind in both
+ * orders with both judges, 15 of 16 for the new way (wanting it 6.5 against 3.8, trust 7.6 against 6.1). With the long instruction it had
+ * described the listing ("the product name says long sleeves") and used none of 23,000 reviews. The OpenAI API was not run on shopping.
  */
 const SEARCHED_FOR: ReadonlySet<string> = new Set(['agent-claude', 'claude', 'agent-codex']);
 const MEASURED_PROVIDERS: Readonly<Record<CompactMode, ReadonlySet<string>>> = {
   homefeed: new Set(['agent-claude', 'claude', 'agent-gemini', 'openai', 'agent-codex']),
-  affiliate: new Set(['agent-claude', 'claude', 'agent-gemini']),
+  affiliate: new Set(['agent-claude', 'claude', 'agent-gemini', 'agent-codex']),
   seo: SEARCHED_FOR, mate: SEARCHED_FOR, business: SEARCHED_FOR, custom: SEARCHED_FOR,
 };
 

@@ -7,8 +7,9 @@
 import { findOwnUseClaims } from '../affiliatePickerVoice.js';
 import { clashProblem, leavesOpenClause } from './deskClash.js';
 import { countRelayEnds } from './deskHabits.js';
-import { countedKeys, numberProblem, numbersOf } from './deskNumbers.js';
+import { countedKeys, isPriceGap, numberProblem, numbersOf } from './deskNumbers.js';
 import { MAX_DESK_EDITS, MAX_RELAYS, type DeskMode } from './deskPrompt.js';
+import { readRivals, rivalProblem, swapsRival, type DeskRival } from './deskRivals.js';
 import { plainerThan, shopEditProblem } from './deskShopTells.js';
 import { findMachineTells } from './deskTells.js';
 
@@ -52,8 +53,8 @@ export function squash(text: string): string {
 const quotesOf = (text: string): string[] => [...String(text || '').matchAll(/["“]([^"“”]{4,}?)["”]/g)].map((m) => String(m[1]));
 /** Claims a shopping post may not make at all; elsewhere they need the material to say so. */
 const LOUD_WORDS = /최저가|완벽|최고|1위|유일|최초|최대|반드시|내돈내산|품절\s*임박|마감\s*임박/g;
-/** Reading other people's reviews out, and leaving the reader with homework: both stop a reader from buying. */
-const RELAY = /대요|다고\s*(?:해요|하네요|합니다)|(?:다|라)는\s*(?:분|말|평|후기)|분(?:이|도)\s*(?:있|계)|사례|후기/g;
+/** Reading other people's reviews out, and leaving the reader with homework: both stop a reader from buying. How many reviews there are is a fact. */
+const RELAY = /대요|다고\s*(?:해요|하네요|합니다)|(?:다|라)는\s*(?:분|말|평|후기)|분(?:이|도)\s*(?:있|계)|사례|후기(?!\s*수|(?:는|가|도)?\s*\d)/g;
 const HOMEWORK = /확인(?:하|해|해\s*보)세요|(?:확인해|비교해|살펴|봐|따져)\s*(?:보세요|주세요|봐요)/g;
 /** What keeps a buyer from getting hurt or ruining the thing. The desk once softened it to "nothing to worry about". */
 const CAUTION = /뜨거|뜨겁|화상|장갑|맨손|식혔|식히|식혀|식힌|손세탁|다칠|다치|위험/g;
@@ -81,6 +82,8 @@ export interface DeskGuardContext {
   readonly relays: number;
   /** squash()ed lines the app itself pointed out as machine habits (deskTells.ts): these may simply go. */
   readonly removable: readonly string[];
+  /** Other products the material offers for a comparison (shopping only). */
+  readonly rivals: readonly DeskRival[];
 }
 
 /** Changes that carry the words of the material they came from. */
@@ -88,7 +91,7 @@ const isFact = (edit: DeskEdit): boolean => edit.why === '사실' || edit.why ==
 
 export function createGuardContext(mode: DeskMode, material: string, article: string, memo = ''): DeskGuardContext {
   const all = memo ? `${material}\n${memo}` : material;
-  return { mode, material: squash(all), materialNumbers: new Set(numbersOf(all)), known: new Set([...countedKeys(all), ...countedKeys(article)]), confirmed: new Set(), article, ownExperience: Boolean(memo), relays: countOf(article, RELAY), removable: findMachineTells(article, mode).removable.map(squash) };
+  return { mode, material: squash(all), materialNumbers: new Set(numbersOf(all)), known: new Set([...countedKeys(all), ...countedKeys(article)]), confirmed: new Set(), article, ownExperience: Boolean(memo), relays: countOf(article, RELAY), removable: findMachineTells(article, mode).removable.map(squash), rivals: mode === 'affiliate' ? readRivals(material) : [] };
 }
 
 /** Pointed out by the app, or already said elsewhere in the article (the desk quotes the earlier line as its proof). */
@@ -114,8 +117,10 @@ export function rejectReason(edit: DeskEdit, ctx: DeskGuardContext): string {
   if (!replace) return edit.why === '사실' || edit.why === '앞뒤' || edit.why === '처음끝' || (edit.why === '군더더기' && isFiller(edit, ctx)) ? '' : '빼기만 함';
   if (/https?:\/\/|<<<|>>>|@@/.test(replace)) return '본문에 쓸 수 없는 글자';
   if (squash(replace).length > squash(find).length * 2 + 60) return '너무 길어짐';
+  const traded = rivalProblem(replace, ctx.article, ctx.rivals, ctx.confirmed);
+  if (traded) return traded;
   const had = new Set(numbersOf(ctx.article));
-  const strange = numbersOf(replace).filter((n) => !had.has(n) && !ctx.materialNumbers.has(n));
+  const strange = numbersOf(replace).filter((n) => !had.has(n) && !ctx.materialNumbers.has(n) && !isPriceGap(n, replace));
   if (strange.length > 0) return `자료에 없는 숫자 ${strange[0]}`;
   const proof = squash(edit.proof);
   const proven = proof.length >= 6 && ctx.material.includes(proof);
@@ -183,6 +188,9 @@ export function applyDeskEdits(
   const editable = article.sections.filter((s) => s.editable);
   const confirmed = new Set(edits.slice(0, MAX_DESK_EDITS).filter((edit) => isFact(edit) && !rejectReason(edit, ctx)).flatMap((edit) => [...countedKeys(edit.replace)]));
 
+  // Sections in which the desk wanted another product to weigh against: a heading written for that one must not stay behind.
+  const traded = new Set(edits.filter((edit) => swapsRival(edit.replace, ctx.article, ctx.rivals)).flatMap((edit) => editable.filter((s) => locate(s.text, edit.find)).map((s) => s.id)));
+
   for (const [i, edit] of edits.entries()) {
     const skip = (why: string): void => { skipped.push(`${edit.why} ${i + 1}번(${why} — ${edit.replace.replace(/\s+/g, ' ').slice(0, 60)})`); };
     if (i >= MAX_DESK_EDITS) { skip('개수 초과'); continue; }
@@ -199,6 +207,7 @@ export function applyDeskEdits(
     }
     const heading = editable.find((s) => s.title && squash(headings[s.id] ?? s.title) === wanted);
     if (heading) {
+      if (traded.has(heading.id)) { skip('견주던 상품을 바꾸려던 소제목'); continue; }
       const next = edit.replace.replace(/^#+\s*/, '').replace(/\s+/g, ' ').trim();
       if (next.length < 5 || next.length > 45) { skip(`소제목 길이 ${next.length}자`); continue; }
       headings = { ...headings, [heading.id]: next }; used.push(edit); continue;

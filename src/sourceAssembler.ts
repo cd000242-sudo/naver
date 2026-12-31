@@ -14,6 +14,7 @@ import { askAgainWhenBusy } from './crawler/textResearch/askAgainWhenBusy.js';
 import { consumeInOrder, readConcurrency } from './crawler/textResearch/orderedPrefetch.js';
 import { isCommerceLink, supplementLinkSource } from './crawler/textResearch/linkSupplement.js';
 import { collectProductResearch } from './crawler/textResearch/productResearch.js';
+import { collectShelf, SHELF_TITLE } from './crawler/shelf/shelfSection.js';
 import { appendTranscripts } from './crawler/textResearch/transcriptMaterial.js';
 import { collectYoutubeTranscripts } from './crawler/textResearch/youtubeTranscript.js';
 import { isOnTopicForKeyword, isPrimaryTopicMaterial, scoreTopicMatch } from './content/supplementTopicGuard.js';
@@ -2123,18 +2124,26 @@ async function withProductResearch(
   naverClientId?: string,
   naverClientSecret?: string,
   keyword?: string,
+  shelf = true,
 ): Promise<ContentSource> {
   if (contentMode === 'business' || contentMode === 'custom') return source;
-  const extra = await collectProductResearch(source.title || '', {
+  const material = String(source.rawText ?? '');
+  const price = parsePrice(source.productPrice ?? /^(?:표시 )?가격:\s*([\d,]+\s*원)/m.exec(material)?.[1]);
+  const shelfAsked = shelf && !material.includes(SHELF_TITLE)
+    ? collectShelf({ name: source.title || '', keyword, url: source.url, price })
+    : Promise.resolve('');
+  const researchAsked = collectProductResearch(source.title || '', {
     searchBlogs: async (query) => (naverSearchAvailable(naverClientId, naverClientSecret)
       ? searchNaverForContent(query, naverClientId ?? '', naverClientSecret ?? '', 'blog', 10, 'sim')
       : []),
     fetchArticle: (url) => fetchArticleContent(url),
     collectTranscripts: (query, deadlineAt) => collectYoutubeTranscripts(query, { deadlineAt }),
   }, keyword).catch(() => '');
-  if (!extra) return source;
-  console.log(`[쇼핑 자료] ✅ 같은 제품을 다룬 글·영상 ${extra.length.toLocaleString()}자 추가`);
-  return { ...source, rawText: `${source.rawText}\n${extra}\n` };
+  const [extra, onShelf] = await Promise.all([researchAsked, shelfAsked]);
+  if (extra) console.log(`[쇼핑 자료] ✅ 같은 제품을 다룬 글·영상 ${extra.length.toLocaleString()}자 추가`);
+  if (onShelf) console.log('[쇼핑 자료] ✅ 같은 종류로 같이 뜨는 상품의 값과 후기 수 추가');
+  const added = [onShelf, extra].filter(Boolean);
+  return added.length === 0 ? source : { ...source, rawText: `${source.rawText}\n${added.join('\n\n')}\n` };
 }
 
 // [v2.11.133] Reader-situation material for empathy-driven modes (homefeed/
@@ -7007,117 +7016,14 @@ ${ogDesc || `${ogTitle} 상품입니다.`}
   }
 }
 
-// [v2.11.135] Mobile unified-search shopping-block parser. shop.json dies on
-// 2026-07-31 (notice 32564, no replacement); the mobile search page is SSR
-// HTML, needs no API key, and was verified reachable live. Titles may carry
-// small glued fragments (view counts) — acceptable for context-only material.
-// Pure function, exported for tests.
-export function parseMobileShoppingMarketItems(html: string): Array<{ title: string; price: number; mall?: string }> {
-  // Inline emphasis tags (<mark> around the search term) must NOT split a
-  // title, so they are stripped first. Every OTHER tag boundary becomes ';'
-  // (already a list separator here) so text from unrelated elements can never
-  // glue into a bogus product name.
-  const text = (html || '')
-    .replace(/<\/?(?:mark|b|strong|em)[^>]*>/gi, '')
-    .replace(/<[^>]*>/g, ';')
-    .replace(/&amp;/g, '&')
-    .replace(/&quot;/g, '"')
-    .replace(/&#x27;|&#39;/g, "'");
-  const items: Array<{ title: string; price: number; mall?: string }> = [];
-  const seen = new Set<string>();
-  const priceRegex = /(\d{1,3}(?:,\d{3})+)원/g;
-  let match: RegExpExecArray | null;
-  while ((match = priceRegex.exec(text)) !== null && items.length < 12) {
-    const price = Number(match[1].replace(/,/g, ''));
-    if (!Number.isFinite(price) || price < 1000) continue;
-    const before = text.slice(Math.max(0, match.index - 120), match.index);
-    const namePart = before.split(/[;|]/).filter((segment) => segment.trim()).pop() || '';
-    const title = namePart
-      .replace(/\s+/g, ' ')
-      .trim()
-      .replace(/\d{4,}$/, '') // 조회수 등 붙어버린 숫자 꼬리 제거
-      .trim()
-      .substring(0, 60);
-    if (title.length < 6 || /원$|무료배송|리뷰|찜하기|광고/.test(title)) continue;
-    // Script/URL fragments (e.g. "site%3A...&where=m_web") are not products.
-    if (/%[0-9A-Fa-f]{2}|https?:|www\.|[="{}\\]/.test(title)) continue;
-    if (!/[가-힣]{2}/.test(title.replace(/\s/g, ''))) continue;
-    const after = text.slice(match.index + match[0].length, match.index + match[0].length + 40);
-    const mallMatch = after.match(/·\s*([^;|]{1,24})/);
-    const key = `${title}:${price}`;
-    if (seen.has(key)) continue;
-    seen.add(key);
-    items.push({ title, price, ...(mallMatch ? { mall: mallMatch[1].trim() } : {}) });
-  }
-  return items;
-}
-
-async function fetchMobileShoppingMarketItems(query: string): Promise<Array<{ title: string; price: number; mall?: string }>> {
-  try {
-    const fetchImpl = await ensureFetch();
-    const resp = await fetchImpl(
-      `https://m.search.naver.com/search.naver?where=m&query=${encodeURIComponent(query)}`,
-      {
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1',
-          'Accept-Language': 'ko-KR,ko;q=0.9',
-        },
-        signal: AbortSignal.timeout?.(12000),
-      },
-    );
-    if (!resp.ok) return [];
-    return parseMobileShoppingMarketItems(await resp.text());
-  } catch {
-    return [];
-  }
-}
-
-// [v2.11.133] Review-less affiliate posts degrade into spec re-listing. Feed the
-// model market context (price band + similar listings) so it can write
-// comparison-criteria content instead. The block is labeled context-only:
-// swapping the subject product from search results was a past bug
-// (contentGenerator.ts "다른 제품 rawText 대체" regression) — never let these
-// items become the post subject. Failures are silently non-fatal.
-// [v2.11.135] Source chain: shop.json API first (works until 2026-07-31) →
-// mobile-search HTML parse afterwards, so this feature survives the sunset.
+/**
+ * What stands on the same shelf as the product: other brands with their prices, ratings and review counts, and this product's own.
+ * [2026-12-31] Read from the cards of the search page (crawler/shelf). The shopping API answers 404, and the text parser that replaced
+ * it took blog sentences and reward points for prices.
+ */
 export async function buildCompetitorComparisonSection(productName: string): Promise<string> {
-  try {
-    const query = (productName || '').replace(/\s+/g, ' ').trim().split(' ').slice(0, 4).join(' ');
-    if (!query) return '';
-
-    let entries: Array<{ title: string; price: number; mall?: string }> = [];
-    try {
-      const { searchShopping, stripHtmlTags } = await import('./naverSearchApi.js');
-      const result = await searchShopping({ query, display: 10, sort: 'sim' });
-      entries = (result?.items || [])
-        .filter((it) => it?.title && it?.lprice)
-        .map((it) => ({
-          title: stripHtmlTags(String(it.title)).substring(0, 60),
-          price: Number(it.lprice),
-          ...(it.mallName ? { mall: it.mallName } : {}),
-        }));
-    } catch {
-      // searchShopping never throws today, but keep this branch airtight.
-    }
-
-    if (entries.filter((e) => Number.isFinite(e.price) && e.price > 0).length < 3) {
-      entries = await fetchMobileShoppingMarketItems(query);
-    }
-    const usable = entries.filter((e) => e.title && Number.isFinite(e.price) && e.price > 0);
-    if (usable.length < 3) return '';
-
-    const prices = usable.map((e) => e.price);
-    const band = `유사 상품 가격대: ${Math.min(...prices).toLocaleString()}원 ~ ${Math.max(...prices).toLocaleString()}원\n`;
-    const lines = usable.slice(0, 8).map((e, i) =>
-      `${i + 1}. ${e.title} — ${e.price.toLocaleString()}원${e.mall ? ` (${e.mall})` : ''}`);
-    console.log(`[sourceAssembler] 🛒 리뷰 0건 → 유사 상품 비교 재료 ${lines.length}건 주입 ("${query}")`);
-    return `\n=== 유사 상품 시장 맥락 (비교 기준용 참고 자료) ===\n`
-      + `⚠️ 아래는 비교 기준을 세우기 위한 시장 맥락입니다. 글의 주제 상품을 바꾸거나 아래 상품을 주인공으로 쓰지 마세요. 아래 가격을 주제 상품의 가격으로 쓰지 마세요.\n`
-      + band + lines.join('\n') + '\n';
-  } catch (error) {
-    console.warn(`[sourceAssembler] 유사 상품 비교 재료 수집 실패 (무시): ${(error as Error).message}`);
-    return '';
-  }
+  const section = await collectShelf({ name: productName });
+  return section ? `\n${section}\n` : '';
 }
 
 export async function assembleContentSource(input: SourceAssemblyInput): Promise<AssembledSource> {
@@ -7177,7 +7083,8 @@ export async function assembleContentSource(input: SourceAssemblyInput): Promise
       articleType: input.articleType,
       targetAge: input.targetAge,
     }, {
-      research: (source, keyword) => withProductResearch(source, 'affiliate', naverClientId, naverClientSecret, keyword),
+      // The shelf is added by `comparison` below, also when no text about the product was found.
+      research: (source, keyword) => withProductResearch(source, 'affiliate', naverClientId, naverClientSecret, keyword, false),
       comparison: buildCompetitorComparisonSection,
       canSearch: hasNaverApi,
     });
@@ -7316,7 +7223,7 @@ ${reviewSection}
                 productReviews: retryReviews.length > 0 ? retryReviews : undefined,
                 crawledTime: new Date().toISOString(),
                 categoryHint: 'shopping_review',
-                metadata: { keywords: [retryName, retryBrand].filter(Boolean), productInfo: { name: retryName, price: retryPriceNum ?? 0, brand: retryBrand, description: retryDesc } },
+                metadata: { keywords: [retryName, retryBrand].filter(Boolean), productInfo: { name: retryName, price: retryPriceNum, brand: retryBrand, description: retryDesc } },
                 generator: input.generator ?? 'gemini',
                 articleType: (input as any).articleType || 'shopping_review',
                 targetTraffic: 'viral',

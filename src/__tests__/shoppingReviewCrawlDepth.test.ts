@@ -11,7 +11,6 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { clickReviewListExpand } from '../crawler/shopping/providers/brandStore/brandStoreDom';
 import { selectDecisionUsefulReviewTexts } from '../crawler/shopping/utils/reviewTextSelection';
-import { parseMobileShoppingMarketItems } from '../sourceAssembler';
 
 const ROOT = path.resolve(__dirname, '..');
 const read = (rel: string): string => fs.readFileSync(path.join(ROOT, rel), 'utf-8');
@@ -196,34 +195,22 @@ describe('쇼핑 검색 API 종료 대비 (2026-07-31, 공지 32564)', () => {
     expect(fn).toMatch(/items: \[\]/);
   });
 
-  it('경쟁상품 비교 재료는 API → 모바일 검색 HTML 파싱 폴백 체인을 가진다', () => {
+  // [2026-12-31] The API answers 404 and the text parser took blog sentences and reward points for prices: only the cards are read (shopShelf.test.ts).
+  it('비슷한 상품은 검색 화면의 상품 목록에서만 읽는다', () => {
     const assembler = read('sourceAssembler.ts');
     const fn = assembler.slice(
       assembler.indexOf('export async function buildCompetitorComparisonSection'),
       assembler.indexOf('export async function assembleContentSource'),
     );
-    expect(fn).toMatch(/searchShopping\(\{ query, display: 10/);
-    expect(fn).toMatch(/fetchMobileShoppingMarketItems\(query\)/);
+    expect(fn).toMatch(/collectShelf\(\{ name: productName \}\)/);
+    expect(assembler).not.toMatch(/searchShopping|parseMobileShoppingMarketItems/);
   });
 
-  it('모바일 검색 파서가 실측 마크업 패턴에서 상품명+가격 쌍을 추출한다', () => {
-    // 라이브 실측 구조 재현: 한 텍스트런에 상품들이 ';'로 이어지고
-    // 조회수 숫자가 가격 앞에 붙는 형태.
-    const html = '<span class="sds-comps-text">비브르 <mark>무선청소기</mark> 원룸 진공 흡입력 좋은 차이슨 거치대 V25000138,000원 · VIVRE KOREA ; '
-      + '클래파 초경량 자동먼지비움 <mark>청소기</mark> 가벼운 핸디 물걸레키트168,000원 · 클래파 ; '
-      + '집게 3,900원 · 소형몰</span>';
-    const items = parseMobileShoppingMarketItems(html);
-    expect(items.length).toBeGreaterThanOrEqual(2);
-    expect(items[0].price).toBe(138000);
-    expect(items[0].title).toContain('무선청소기');
-    expect(items[0].title).not.toMatch(/\d{4,}$/);
-    expect(items[0].mall).toBe('VIVRE KOREA');
-    expect(items[1].price).toBe(168000);
-  });
-
-  it('파서는 빈/무관 HTML에서 빈 배열을 반환한다 (파이프라인 무해)', () => {
-    expect(parseMobileShoppingMarketItems('')).toEqual([]);
-    expect(parseMobileShoppingMarketItems('<html><body>검색 결과가 없습니다</body></html>')).toEqual([]);
+  it('후기가 있는 상품 글에도 비슷한 상품과 별점이 들어가고, 두 번 들어가지는 않는다', () => {
+    const assembler = read('sourceAssembler.ts');
+    const fn = assembler.slice(assembler.indexOf('async function withProductResearch('), assembler.indexOf('// [v2.11.133] Reader-situation material'));
+    expect(fn).toMatch(/shelf && !material\.includes\(SHELF_TITLE\)/);
+    expect(fn).toMatch(/collectShelf\(\{ name: source\.title \|\| '', keyword, url: source\.url, price \}\)/);
   });
 });
 

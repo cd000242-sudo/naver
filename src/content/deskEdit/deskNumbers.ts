@@ -28,6 +28,12 @@ const isRounded = ({ value, unit }: CountedNumber, known: ReadonlySet<string>): 
   return Boolean(scale) && [...known].some((key) => { const n = Number.parseFloat(key); return n >= scale && Math.floor(n / scale) === Number(value); });
 };
 
+/** "24,900원이니까 1,000원 더 내요": the gap between two prices of the same line is counted, not quoted. */
+export function isPriceGap(value: string, text: string): boolean {
+  const prices = countedNumbers(text).filter(({ unit }) => unit === '원').map((number) => Number(number.value)).filter((price) => price !== Number(value));
+  return prices.some((one) => prices.some((other) => one - other === Number(value)));
+}
+
 /**
  * Why the numbers of a change cannot be used, or ''. `known`: article and material. `proven`: the change's own proof (already checked
  * against the material) and changes confirmed before. Replacing one number by another of the same kind needs the proven set.
@@ -40,7 +46,7 @@ export function numberProblem(find: string, replace: string, known: ReadonlySet<
   const dropped = new Set(before.filter(({ key }) => !has.has(key)).map(({ unit }) => unit));
   for (const number of after) {
     if (had.has(number.key) || !number.unit) continue;
-    if (proven.has(number.key) || (number.span && proven.size > 0) || isRounded(number, known)) continue;
+    if (proven.has(number.key) || (number.span && proven.size > 0) || isRounded(number, known) || (number.unit === '원' && isPriceGap(number.value, replace))) continue;
     if (!known.has(number.key)) return `자료에 없는 숫자 ${number.key}`;
     if (dropped.has(number.unit)) return `근거 없이 숫자를 바꿈 ${number.key}`;
   }

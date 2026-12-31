@@ -45,8 +45,8 @@ export const COMPACT_GPT_INFO_NOTE = `[이번 글을 쓰는 순서 — JSON 맨 
 
 /**
  * Not for shopping. Shopping notes of the same kind were tried four times (three products, 2026-12-26): the article sounded a little less like a
- * machine but came out a third shorter and made people want the thing less (buy 2.8 against 3.2, trust 2.8 against 4.2), so GPT
- * shopping articles stay on the long instruction.
+ * machine but came out a third shorter and made people want the thing less (buy 2.8 against 3.2, trust 2.8 against 4.2). The shopping rules
+ * rewritten since then work for Codex without a note of its own (2026-12-31, compactSelect.ts).
  */
 export function gptEngineNote(mode: string, provider: unknown): string {
   if (!GPT_ENGINES.has(String(provider ?? ''))) return '';
