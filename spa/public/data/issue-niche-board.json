@@ -1,16 +1,16 @@
 {
-  "publishedAt": "2026-12-30T09:49:58.896Z",
+  "publishedAt": "2026-12-31T01:21:47.217Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
-    "candidates": 190,
+    "candidates": 240,
     "niche": 0,
-    "preemption": 20,
+    "preemption": 8,
     "pending": 0
   },
   "freeSample": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "keywords": [
       "가족관계증명서 재방송 시간표",
       "충남교육청 인사발령",
@@ -563,7 +563,6 @@
       ],
       "trend": {
         "series": [
-          67,
           81,
           63,
           42,
@@ -591,9 +590,12 @@
           0,
           12,
           47,
-          100
+          100,
+          56
         ],
-        "measuredAt": "2026-12-30T09:49:59.690Z"
+        "label": "🚀 떡상",
+        "recommendation": "지금 당장 작성! 3일 내 급증 포착 → 선점 시 상위 노출 확률 매우 높음",
+        "measuredAt": "2026-12-31T01:21:47.734Z"
       },
       "kinCount": 59,
       "kinTop": [
@@ -631,7 +633,7 @@
       "hasLiveDemand": false,
       "demandStatus": "unknown",
       "demandRatio": 0,
-      "issueStatus": "unknown",
+      "issueStatus": "stable",
       "isHot": false,
       "frontalDocCount": 0,
       "freshFrontalCount": 0,
@@ -651,7 +653,7 @@
         }
       ],
       "whySearch": {
-        "text": "채널코퍼레이션이 개인용 AI 비서 '모모'의 내달 출시와 9개 기업 파트너십을 알려서",
+        "text": "채널코퍼레이션이 개인용 AI 비서 '모모'를 내달 출시한다고 밝혔다.",
         "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
       "intentLabel": "분류 안 됨",
@@ -659,12 +661,12 @@
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
       "titles": {
         "seo": {
-          "text": "채널코퍼레이션 초봉 신입 연봉과 평균 연봉 비교할 때 볼 기준",
+          "text": "채널코퍼레이션 초봉 연봉 비교, 채널톡 채용 지원 전 확인할 기준",
           "frame": "ai",
           "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "채널코퍼레이션 초봉 찾다 보면 신입 연봉이랑 평균 연봉을 많이들 헷갈리더라고요",
+          "text": "채널코퍼레이션 초봉 찾다가 채널톡 연봉까지 검색했다면 여기서 많이들 헷갈려요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
@@ -677,13 +679,13 @@
         },
         {
           "keyword": "채널코퍼레이션 연봉",
-          "searchVolume": 90,
+          "searchVolume": 100,
           "frame": "generic"
         },
         {
-          "keyword": "채널코퍼레이션 면접 후기",
-          "searchVolume": 10,
-          "frame": "review"
+          "keyword": "채널코퍼레이션 면접",
+          "searchVolume": null,
+          "frame": "generic"
         }
       ],
       "keywordPool": [
@@ -695,14 +697,8 @@
         },
         {
           "keyword": "채널코퍼레이션 연봉",
-          "searchVolume": 90,
+          "searchVolume": 100,
           "documentCount": 935,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "채널코퍼레이션 면접 후기",
-          "searchVolume": 10,
-          "documentCount": 191,
           "source": "ai-verified"
         }
       ],
@@ -710,7 +706,712 @@
       "kinCount": 0,
       "kinTop": null,
       "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
+      "measuredAt": "2026-12-31T01:20:38.445Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "오정태 재산",
+      "issue": "오정태",
+      "topic": "오정태",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 171,
+      "documentCountMeasured": true,
+      "searchVolume": 20,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 20",
+        "문서수 171",
+        "선점 후보 — 경쟁 문서 171건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "오정태가 17세 큰딸의 카이스트 조기입학 비결을 공개해 화제다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "오정태 재산 공개된 금액 있나, 17세 딸 카이스트 조기입학까지",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "오정태 재산 찾다가 아내 백아영 씨 집 얘기에서 스크롤이 멈추더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "오정태 나이",
+          "searchVolume": 300,
+          "frame": "generic"
+        },
+        {
+          "keyword": "오정태 아내 백아영",
+          "searchVolume": 30,
+          "frame": "generic"
+        },
+        {
+          "keyword": "오정태 딸 나이",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "오정태 나이",
+          "searchVolume": 300,
+          "documentCount": 3062,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오정태 아내 백아영",
+          "searchVolume": 30,
+          "documentCount": 1613,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오정태 딸 나이",
+          "searchVolume": 20,
+          "documentCount": 1629,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 6,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-31T01:20:38.445Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "오정태 우등생 세뇌",
+      "issue": "오정태",
+      "topic": "오정태",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 8,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "문서수 8",
+        "선점 후보 — 경쟁 문서 8건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "오정태가 17세 큰딸의 카이스트 조기입학 비결을 공개해 화제다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "오정태 우등생 세뇌 17세 딸 카이스트 조기입학, TV·소파 치운 집",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "오정태 우등생 세뇌 듣고 자란 큰딸 이야기 보다가 우리 애 방문을 다시 봤네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "오정태 딸 나이",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "오정태 큰딸",
+          "searchVolume": 10,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "오정태 딸 나이",
+          "searchVolume": 20,
+          "documentCount": 1629,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오정태 큰딸",
+          "searchVolume": 10,
+          "documentCount": 470,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-31T01:20:38.445Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "채널코퍼레이션 cso",
+      "issue": "채널코퍼레이션",
+      "topic": "채널코퍼레이션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 124,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 124",
+        "선점 후보 — 경쟁 문서 124건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "채널코퍼레이션이 개인용 AI 비서 '모모'를 내달 출시한다고 밝혔다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "채널코퍼레이션 cso 검색 전 볼 채널톡·모모 9개사 제휴 현황",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "채널코퍼레이션 cso 찾다 보면 채용 공고까지 왜 같이 보게 되는지 알겠네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "채널코퍼레이션 채용",
+          "searchVolume": 170,
+          "frame": "generic"
+        },
+        {
+          "keyword": "채널코퍼레이션 연봉",
+          "searchVolume": 100,
+          "frame": "generic"
+        },
+        {
+          "keyword": "채널코퍼레이션 투자",
+          "searchVolume": 10,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "채널코퍼레이션 채용",
+          "searchVolume": 170,
+          "documentCount": 2844,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "채널코퍼레이션 연봉",
+          "searchVolume": 100,
+          "documentCount": 935,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "채널코퍼레이션 투자",
+          "searchVolume": 10,
+          "documentCount": 16748,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-31T01:20:38.445Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "오정태 사주",
+      "issue": "오정태",
+      "topic": "오정태",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 243,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 243",
+        "선점 후보 — 경쟁 문서 243건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "오정태가 17세 큰딸의 카이스트 조기입학 비결을 공개해 화제다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "오정태 사주와 17세 딸 카이스트 조기입학, TV·소파 치운 교육법",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "오정태 사주 찾다가 와이프가 집에서 치운 물건 얘기에 생각보다 오래 머물렀네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "오정태 나이",
+          "searchVolume": 300,
+          "frame": "generic"
+        },
+        {
+          "keyword": "오정태 딸 나이",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "오정태 와이프",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "오정태 나이",
+          "searchVolume": 300,
+          "documentCount": 3062,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오정태 딸 나이",
+          "searchVolume": 20,
+          "documentCount": 1629,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": {
+        "series": [
+          55,
+          42,
+          26,
+          29,
+          19,
+          0,
+          19,
+          19,
+          0,
+          23,
+          0,
+          0,
+          0,
+          19,
+          23,
+          19,
+          16,
+          42,
+          16,
+          29,
+          0,
+          0,
+          19,
+          35,
+          19,
+          48,
+          100,
+          42,
+          32
+        ],
+        "label": "🚀 떡상",
+        "recommendation": "지금 당장 작성! 3일 내 급증 포착 → 선점 시 상위 노출 확률 매우 높음"
+      },
+      "kinCount": 97,
+      "kinTop": [
+        {
+          "title": "임인년 계묘월 경오일주 무인시 사주는",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31501&docId=352451995&answerNo=1",
+          "views": 1026,
+          "answers": 1
+        },
+        {
+          "title": "오정태 씨 딸처럼 조기 입학한 사례, 주변에서 본 적 있으세....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31505&docId=496110630&answerNo=2",
+          "views": 285,
+          "answers": 4
+        },
+        {
+          "title": "선생님들 사주 질문드립니다..",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31501&docId=330425985&answerNo=3",
+          "views": 277,
+          "answers": 3
+        },
+        {
+          "title": "사주풀이 질문드려도 될까요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31501&docId=381370865&answerNo=1",
+          "views": 164,
+          "answers": 1
+        },
+        {
+          "title": "올해 사주 부탁드립니다!",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31501&docId=380331777&answerNo=1",
+          "views": 111,
+          "answers": 1
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-31T01:20:38.445Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "한화에어로 K9A2 개발",
+      "issue": "한화에어로 K9A2 개발",
+      "topic": "한화에어로 K9A2 개발",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 261,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 261",
+        "선점 후보 — 경쟁 문서 261건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "한화에어로가 K9A2 자주포 개발을 완료해 2028년 본격 양산에 들어간다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "한화에어로 K9A2 개발 완료, 자동화 자주포 2028년 양산 일정",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "한화에어로 K9A2 개발 끝났다는데 K9 자주포 2028년까지 뭐가 남았을까요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-31T01:20:38.445Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "총학생회 블아",
+      "issue": "총학생회",
+      "topic": "총학생회",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 283,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 283",
+        "선점 후보 — 경쟁 문서 283건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "제주대 총학생회장이 학생총회에서 441명 찬성으로 사상 첫 탄핵됐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "총학생회 블아 뜻과 블루아카이브 총학생회장·소속 인물 구분",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "총학생회 블아 찾는데 제주대 뉴스만 뜨면 블루아카이브 총학생회장부터 보세요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 4,
+      "kinTop": [
+        {
+          "title": "블아 ost 질문요",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=208&docId=465870455&answerNo=0",
+          "views": 20,
+          "answers": null
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-31T01:20:38.445Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "오정태 큰딸 조기입학",
+      "issue": "오정태",
+      "topic": "오정태",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 267,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "문서수 267",
+        "선점 후보 — 경쟁 문서 267건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "오정태가 17세 큰딸의 카이스트 조기입학 비결을 공개해 화제다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "오정태 큰딸 조기입학 17세 카이스트 합격, TV·소파 치운 교육법",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "오정태 큰딸 조기입학 17세 카이스트 합격보다 거실에서 치운 것에 더 눈이 가네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "오정태 카이스트",
+          "searchVolume": 960,
+          "frame": "generic"
+        },
+        {
+          "keyword": "오정태 딸 나이",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "오정태 큰딸",
+          "searchVolume": 10,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "오정태 카이스트",
+          "searchVolume": 960,
+          "documentCount": 1634,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오정태 딸 나이",
+          "searchVolume": 20,
+          "documentCount": 1629,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "오정태 큰딸",
+          "searchVolume": 10,
+          "documentCount": 470,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-31T01:20:38.445Z",
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified"
     },
@@ -803,7 +1504,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "채널코퍼레이션 최시원",
@@ -939,7 +1641,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "애지봇 노라",
@@ -1042,7 +1745,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "최민희 가처분 심문기일",
@@ -1153,7 +1857,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "애지봇 아이돌 로봇",
@@ -1244,7 +1949,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "애지봇 국적",
@@ -1345,7 +2051,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "마약제로 합수본 출범",
@@ -1411,7 +2118,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "애지봇 a3",
@@ -1518,7 +2226,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "딥노이드 블라인드",
@@ -1631,7 +2340,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "마약제로 합수본",
@@ -1697,108 +2407,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "채널코퍼레이션 cso",
-      "issue": "채널코퍼레이션",
-      "topic": "채널코퍼레이션",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 124,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 124",
-        "선점 후보 — 경쟁 문서 124건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "채널코퍼레이션이 개인용 AI 비서 '모모'의 내달 출시와 9개 기업 파트너십을 알려서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "채널코퍼레이션 cso 관련 AI 비서 모모 9개사 연동과 출시 시점",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "채널코퍼레이션 cso 찾다 보면 왜 투자 얘기까지 같이 보게 되는 걸까요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "채널코퍼레이션 채용",
-          "searchVolume": 170,
-          "frame": "generic"
-        },
-        {
-          "keyword": "채널코퍼레이션 연봉",
-          "searchVolume": 90,
-          "frame": "generic"
-        },
-        {
-          "keyword": "채널코퍼레이션 투자",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "채널코퍼레이션 채용",
-          "searchVolume": 170,
-          "documentCount": 2844,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "채널코퍼레이션 연봉",
-          "searchVolume": 90,
-          "documentCount": 935,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "채널코퍼레이션 투자",
-          "searchVolume": 10,
-          "documentCount": 16739,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "애지봇 g2",
@@ -1894,7 +2504,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "아이엘로보틱스 애지봇",
@@ -1991,7 +2602,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "애지봇 x2",
@@ -2098,7 +2710,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "로봇 아이돌 노라",
@@ -2191,7 +2804,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "딥노이드 월급",
@@ -2298,7 +2912,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "딥노이드 본사 위치",
@@ -2399,7 +3014,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "채널코퍼레이션 모모",
@@ -2485,7 +3101,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "애지봇 아이엘",
@@ -2580,7 +3197,8 @@
       "monetize": null,
       "measuredAt": "2026-12-30T09:47:07.677Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "교수신문 무심지적뜻",
@@ -6733,142 +7351,1176 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "손범수 부친상 현충원",
-      "issue": "손범수 부친상 현충원",
-      "topic": "손범수 부친상 현충원",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 3,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 3",
-        "선점 후보 — 경쟁 문서 3건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "손범수 아나운서의 부친인 예비역 공군 준장이 향년 95세로 별세했기 때문",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "손범수 부친상 현충원 향년 95세 예비역 공군 준장 진양혜 시부상",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "손범수 부친상 현충원 궁금하면 진양혜 시부상 기사 속 95세 부친 이력부터 보세요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "손범수 아나운서",
-          "searchVolume": 1110,
-          "frame": "generic"
-        },
-        {
-          "keyword": "손범수 나이",
-          "searchVolume": 170,
-          "frame": "generic"
-        },
-        {
-          "keyword": "손범수 진양혜",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "손범수 아나운서",
-          "searchVolume": 1110,
-          "documentCount": 3733,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "손범수 나이",
-          "searchVolume": 170,
-          "documentCount": 3194,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "손범수 진양혜",
-          "searchVolume": 20,
-          "documentCount": 1567,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-28T21:18:30.358Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "배경훈 부총리",
+      "issue": "유재석 SBS 연예대상",
+      "issueType": "entertainment",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "유재석이 2026 SBS 연예대상에서 9번째 대상을 받아 통산 22번째 대상을 기록했다.",
+      "headlines": [
+        {
+          "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-30T16:16:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016528964?sid=103"
+        },
+        {
+          "title": "유재석, 9번째 SBS 연예대상…\"사라질 때 감사히, 조용히 떠날 것\"",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-30T17:03:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014416212"
+        },
+        {
+          "title": "유재석, 2026 SBS 연예대상 수상…통산 22번째 '대기록' 신화",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-30T22:21:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004225482?sid=103"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "올해 물가 2.7%",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "배경훈 부총리가 과학기술관계장관회의에서 발언하고 이소영 장관과 대화하는 모습이 보도돼서",
+      "why": "올해 소비자물가가 2.7% 올라 3년 만에 가장 높은 상승률을 기록했다.",
       "headlines": [
         {
-          "title": "발언하는 배경훈 부총리",
+          "title": "올해 물가 2.7% 상승…12월은 2.9%↑",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-30T23:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012323498?sid=101"
+        },
+        {
+          "title": "올해 물가 2.7% 올라 3년 만에 최고…12월 다시 3% 턱밑(종합)",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-30T07:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016528494?sid=105"
+          "publishedAt": "2026-12-30T23:39:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016529151?sid=101"
         },
         {
-          "title": "배경훈 부총리, 과학기술관계장관회의",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-30T07:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014415575?sid=100"
-        },
-        {
-          "title": "이소영 장관과 대화하는 배경훈 부총리",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-30T07:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009373113?sid=100"
+          "title": "올해 소비자물가 2.7%↑…3년 만에 최대 폭",
+          "press": "hani.co.kr",
+          "publishedAt": "2026-12-30T23:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/028/0002839327?sid=101"
         }
       ],
       "concentrated": [
         {
-          "keyword": "배경훈",
+          "keyword": "올해",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "한화에어로 K9A2 개발",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "한화에어로가 K9A2 자주포 개발을 완료해 2028년 본격 양산에 들어간다.",
+      "headlines": [
+        {
+          "title": "한화에어로, K9A2 개발 완료…2028년 본격 양산",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-31T00:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006433159?sid=101"
+        },
+        {
+          "title": "한화에어로, K9A2 자주포 개발 완료…2028년 본격 양산",
+          "press": "news.tf.co.kr",
+          "publishedAt": "2026-12-31T00:56:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/629/0000566847?sid=101"
+        },
+        {
+          "title": "한화에어로, K9 자주포 성능개량 K9A2 개발 완료…2028년 양산",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-31T00:29:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016529286?sid=100"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "한화에어로",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "오정태",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "오정태가 17세 큰딸의 카이스트 조기입학 비결을 공개해 화제다.",
+      "headlines": [
+        {
+          "title": "오정태, '17세 딸 카이스트 합격' 비결 공개…\"'모범생 세뇌'로 도와\"",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-30T00:47:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014414066"
+        },
+        {
+          "title": "오정태 \"딸, 17세에 카이스트 조기입학…어릴 때 집에서 TV·소파 다 치워...",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-30T02:29:00.000Z",
+          "link": "https://m.entertain.naver.com/article/421/0009372342"
+        },
+        {
+          "title": "오정태, '딸 카이스트 합격' 숨은 비결에 충격...\"아빠 없으니 성적 올랐...",
+          "press": "sportschosun.com",
+          "publishedAt": "2026-12-30T00:52:00.000Z",
+          "link": "https://m.entertain.naver.com/article/076/0004479495"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "개그맨 오정태",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오정태 과학고",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오정태 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오정태 카이스트",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오정태 둘째",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오정태 집",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오정태 개그맨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오정태 딸들",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "러시아",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "러시아가 새해 휴전을 우크라이나 전선 전체로 선포하고 포로 350명을 맞교환했다.",
+      "headlines": [
+        {
+          "title": "러·우크라, 새해 휴전 앞두고 포로 350명 맞교환",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-30T16:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016528967?sid=104"
+        },
+        {
+          "title": "“러시아 파병 북한군 사상자 7000명 넘었다”… VOA 보도",
+          "press": "kmib.co.kr",
+          "publishedAt": "2026-12-30T22:55:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/005/0001894488?sid=100"
+        },
+        {
+          "title": "러시아, 김정은 '전폭 지원' 약속에 \"北과 관계 발전 지속\"",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-30T12:07:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004225454?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "러시아 우크라이나",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "러시아 전쟁",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "러시아 대통령",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "러시아 환율",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "러시아 여행",
+          "searchVolume": 6000,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "러시아 날씨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "러시아 공산주의",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "러시아 국기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "러시아 휴전 기간",
+          "reason": "새해 휴전이 언제까지인지 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "러시아 휴전 위반",
+          "reason": "휴전이 실제로 지켜질지 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "공공기관 지방이전 반대",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "한은·예보 등 6개 기관 노조가 광화문에서 지방이전 반대 집회를 연다.",
+      "headlines": [
+        {
+          "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-30T22:39:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016529082?sid=101"
+        },
+        {
+          "title": "한은 등 이전 기관 노조, 오늘 광화문 연대집회",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-30T20:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004225468?sid=101"
+        },
+        {
+          "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회…법 개정 놓고...",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-30T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014416258?sid=101"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "모두의 카드",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "모두의카드가 새벽 4시부터 추가 환급하고 청소년 환급률을 30%로 높인다.",
+      "headlines": [
+        {
+          "title": "모두의카드 새벽 4시부터 추가환급…청소년 혜택 20→30% 확대",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-30T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016529003?sid=102"
+        },
+        {
+          "title": "모두의카드, 새벽 첫차·지방 시외버스까지…교통비 지원 확대",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-30T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014416290?sid=101"
+        },
+        {
+          "title": "‘모두의카드’ 새벽 첫차도 추가 환급…청소년도 30% 돌려준다",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-30T21:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012323443?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "모두의 카드 k패스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "모두의 카드 환급",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "모두의 카드 발급",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "모두의 카드 등록",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "모두의 카드 청소년",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "모두의 카드 티머니",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "모두의 카드 체크카드",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "모두의 카드 신청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "모두의카드 시외버스 노선",
+          "reason": "지원되는 지방 노선 확인 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "모두의카드 환급 조회",
+          "reason": "확대 적용 뒤 환급액 확인 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "모두의카드 청소년 나이",
+          "reason": "30% 환급 대상 연령 기준 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "모두의카드 기후동행카드 차이",
+          "reason": "어느 쪽 혜택이 큰지 따져보려는 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "총학생회",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "제주대 총학생회장이 학생총회에서 441명 찬성으로 사상 첫 탄핵됐다.",
+      "headlines": [
+        {
+          "title": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-29T18:27:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016526697?sid=102"
+        },
+        {
+          "title": "제주대 총학생회장 사상 첫 탄핵…\"결의안에 '규탄' 빠졌다\"",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-30T00:10:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001414112?sid=102"
+        },
+        {
+          "title": "대법원장 탄핵 '규탄' 뺀 제주대 총학생회장 탄핵",
+          "press": "mbn.mk.co.kr",
+          "publishedAt": "2026-12-29T22:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001984763?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "총학생회 시국선언",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "총학생회 공동행동",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "부산대 총학생회",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "경북대 총학생회",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서울대 총학생회",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "동국대 총학생회",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "총학생회 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "총학생회 일정",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "한준호 장관 본회의",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "한준호 행안부 장관이 연세대 미래캠퍼스에 사과문을 전달하고 본회의에 출석했다.",
+      "headlines": [
+        {
+          "title": "\"학력 콤플렉스\" 한준호, 연세대 미래캠 후배들에 사과",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-30T06:26:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006432861?sid=100"
+        },
+        {
+          "title": "한준호, 연세대 미래캠퍼스에 사과문 전달",
+          "press": "ichannela.com",
+          "publishedAt": "2026-12-30T10:47:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/449/0000372413?sid=100"
+        },
+        {
+          "title": "본회의장 입장하는 한준호 장관",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-30T23:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016529148?sid=100"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "차태현",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "차태현이 SBS 연예대상 최우수상을 받고 아들 수찬에게 미안함을 전했다.",
+      "headlines": [
+        {
+          "title": "차태현, 아들 수찬 언급 \"연예인 아들이라 너무 미안\"",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-30T23:33:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014416409"
+        },
+        {
+          "title": "차태현·전현무·주우재, '2026 SBS 연예대상 3MC'",
+          "press": "sports.hankooki.com",
+          "publishedAt": "2026-12-30T11:20:00.000Z",
+          "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946157"
+        },
+        {
+          "title": "유재석, 모두가 인정한 대상..차태현 눈물의 최우수상·문근영 신인상[...",
+          "press": "starnewskorea.com",
+          "publishedAt": "2026-12-30T20:50:00.000Z",
+          "link": "https://m.entertain.naver.com/article/108/0003499086"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "차태현 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "차태현 영화",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "차태현 소속사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "차태현 와이프",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "차태현 노래",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "차태현 수찬",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "차태현 엄마",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "차태현 수찬이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "차태현 아들 사연",
+          "reason": "원치 않은 일이 무엇인지 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "차태현 차기작",
+          "reason": "수상 이후 활동 계획에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "차태현 연예대상 영상",
+          "reason": "울컥한 소감 장면을 다시 보려는 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "차태현 새 예능",
+          "reason": "새해 고정 예능 여부 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "차태현 역대 수상",
+          "reason": "이전 수상 경력을 확인하려는 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "스페이스X",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "스페이스X가 앤트로픽 AI를 무단 활용해 그록을 학습시켰다는 의혹이 불거졌다.",
+      "headlines": [
+        {
+          "title": "스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-30T20:05:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016528985?sid=104"
+        },
+        {
+          "title": "\"사악하다\" 맹비난하더니…머스크가 몰래 탐낸 AI?",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-30T22:33:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005371730?sid=105"
+        },
+        {
+          "title": "스페이스X, 앤트로픽 AI 몰래 활용해 그록 훈련…항의에 프로젝트 중단",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-30T22:56:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014416362?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "스페이스X 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "스페이스x 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "스페이스x 관련주",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "스페이스x 전망",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "스페이스x 발사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "스페이스x 공모가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "스페이스x 배당금",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "스페이스x 다큐",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "앤트로픽 스페이스X 소송",
+          "reason": "분쟁이 법정으로 갈지 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "스페이스X 주가 영향",
+          "reason": "도용 의혹이 투자심리에 미칠 파장",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "AI 에이전트",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "정부가 3번 이상 반복된 AI 민원전화를 종료할 수 있는 가이드라인을 내놨다.",
+      "headlines": [
+        {
+          "title": "MS AI 수장 \"내년에 통제불능 사고 벌어질 것\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-31T00:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016529214?sid=104"
+        },
+        {
+          "title": "“3번 이상 전화하면 즉시 종료”…정부 ‘AI 에이전트 상담’ 가이드라...",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-30T09:03:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012323073?sid=101"
+        },
+        {
+          "title": "AI 민원전화 3회 반복 땐 상담사에 ‘끊을 권리’",
+          "press": "segye.com",
+          "publishedAt": "2026-12-30T10:26:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004187015?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "ai 에이전트 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai 에이전트 관련주",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "네이버 ai 에이전트",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "AI 에이전트 만들기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai 에이전트 피클",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai 에이전트 종류",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai 에이전트 추천",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai 에이전트 순위",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "구글",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "구글이 해킹으로 제미나이 코드를 탈취당했고 앤트로픽도 해킹 시도를 받았다.",
+      "headlines": [
+        {
+          "title": "구글 이어 앤트로픽에도 해킹 시도…침입은 실패",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-30T21:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016529025?sid=101"
+        },
+        {
+          "title": "구글 이어 앤트로픽도 해킹 표적…“유출 정황 없어”",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-31T00:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001215050?sid=105"
+        },
+        {
+          "title": "제미나이 코드 빼낸 해커…'AI 두뇌'까지 탈취땐 재앙",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-30T08:16:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005784851?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "구글 제미나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 번역기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 영국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 클래스룸",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 환불 신청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "구글 해킹 공식입장",
+          "reason": "피해 범위와 대응책 확인 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "구글 계정 보안설정",
+          "reason": "내 계정을 점검하려는 이용자 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "로봇 아이돌",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "dead",
+      "isHot": false,
+      "why": "갤럭시코퍼레이션이 첫 로봇 걸그룹 '오로라 소울'을 공개하고 CES 무대에 세운다.",
+      "headlines": [
+        {
+          "title": "지드래곤과 한솥밥 먹을 신인 걸그룹…사람이 아니었다",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-31T00:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005371755?sid=105"
+        },
+        {
+          "title": "[게시판] 갤럭시코퍼레이션, 첫 로봇 걸그룹 '오로라 소울' 공개",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-30T02:31:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016527619?sid=103"
+        },
+        {
+          "title": "휴머노이드 로봇 걸그룹 CES 무대서 데뷔한다…세계 최초라는데",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-30T05:26:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005784692?sid=104"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "애지봇",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "dead",
+      "isHot": false,
+      "why": "중국 애지봇이 세계 최초 로봇 아이돌 '노라'를 공개해 관심이 쏠린다.",
+      "headlines": [
+        {
+          "title": "지드래곤과 한솥밥 먹을 신인 걸그룹…사람이 아니었다",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-31T00:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005371755?sid=105"
+        },
+        {
+          "title": "아이엘로보틱스 \"애지봇, 세계 최초 AI 아이돌 '노라' 공개…국내 엔터...",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-30T01:52:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005461832?sid=101"
+        },
+        {
+          "title": "\"TV에서 본 것 같은데\"…낯 익은 얼굴, 알고 봤더니",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-30T04:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005862615?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "애지봇 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애지봇 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애지봇 회사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애지봇 상장일",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애지봇 로봇",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애지봇 관련주",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애지봇 국적",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애지봇 중국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "애지봇 노라 영상",
+          "reason": "실제 외모와 움직임 확인 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "애지봇 노라 기능",
+          "reason": "노래·대화가 가능한지 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "채널코퍼레이션",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "채널코퍼레이션이 개인용 AI 비서 '모모'를 내달 출시한다고 밝혔다.",
+      "headlines": [
+        {
+          "title": "채널코퍼레이션 개인용 AI 에이전트 '모모', 9개 기업과 파트너십",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-30T01:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002451380?sid=105"
+        },
+        {
+          "title": "채널톡, 개인용 AI 비서 '모모' 내달 출시",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-30T08:28:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006432948?sid=105"
+        },
+        {
+          "title": "채널코퍼레이션, 개인용 AI 비서 '모모'로 시장 공략 나서",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-30T00:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005862408?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "채널코퍼레이션 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "채널코퍼레이션 복지",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "채널코퍼레이션 매출",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "채널코퍼레이션 cso",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "채널코퍼레이션 초봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "채널코퍼레이션 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "채널코퍼레이션 기업정보",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "채널코퍼레이션 영업이익",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "채널코퍼레이션 상장",
+          "reason": "신사업 확대에 따른 상장 기대",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "텐센트",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "텐센트가 토종 AI칩에 5000억원을 투입하고 로봇 제어 AI '하이파'를 공개했다.",
+      "headlines": [
+        {
+          "title": "中 텐센트, 토종 AI칩에만 5000억원…거세지는 ‘탈엔비디아’",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-29T23:31:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006432569?sid=101"
+        },
+        {
+          "title": "'니케' PC 런처 또 보안 논란…운영사 관리 밖 도메인 교체",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-28T00:44:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016522639?sid=105"
+        },
+        {
+          "title": "‘듄3’ 이어 해리포터 드라마도···중국서 방영 불투명, 무슨 일?",
+          "press": "khan.co.kr",
+          "publishedAt": "2026-12-29T03:33:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/032/0003491892?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "텐센트 성광대상",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "텐센트 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "중국 텐센트",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "텐센트 게임",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "텐센트 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "텐센트 삼체",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "텐센트 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "텐센트 비디오 드라마",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "텐센트 AI칩 공급사",
+          "reason": "투자금이 향한 업체에 대한 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "바이트댄스 AI 에이전트",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "바이트댄스 AI 에이전트의 결함을 악용하려는 시도가 포착됐다.",
+      "headlines": [
+        {
+          "title": "구글 제미나이 코드 털렸다…AI 핵심 기술도 해커 표적",
+          "press": "thelec.kr",
+          "publishedAt": "2026-12-30T01:12:00.000Z",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=67595"
+        },
+        {
+          "title": "바이트댄스 AI 에이전트 결함 악용 시도 포착…같은 '1.2.4'라도 npm 배포...",
+          "press": "dailysecu.com",
+          "publishedAt": "2026-12-30T09:58:00.000Z",
+          "link": "https://www.dailysecu.com/news/articleView.html?idxno=210607"
+        },
+        {
+          "title": "\"가상세계 프로그래밍하고 실제 로봇을 훈련한다\"…바이트댄스, 월드모...",
+          "press": "aitimes.kr",
+          "publishedAt": "2026-12-31T01:10:00.000Z",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43505"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "바이트댄스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "바이트댄스 ai",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -6975,174 +8627,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "코스피 올해 하락",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "코스피가 9,114 최고치를 찍고 하반기 급락해 5,177로 올해를 마감해서",
-      "headlines": [
-        {
-          "title": "코스피, 1.16% 내려 5,177로 올해 마감…연간 상승률 22.9%",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-30T06:37:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016528379?sid=101"
-        },
-        {
-          "title": "코스피 올해 22.9% 상승, 주요국 1위…외국인은 262조 순매도",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-30T08:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001214959?sid=101"
-        },
-        {
-          "title": "9,114 최고치 찍은 코스피...5,177로 올해 반토막 마감",
-          "press": "biz.sbs.co.kr",
-          "publishedAt": "2026-12-30T06:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/374/0000552142?sid=101"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "고딩형사 윤경호",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "'고딩형사'에서 47세 윤경호가 19세 고등학생을 연기한 소감을 밝혀서",
-      "headlines": [
-        {
-          "title": "'고딩형사' 윤경호 \"47세 배우가 19세 연기, 큰 모험이고 도전\" [N현장]",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-30T07:26:00.000Z",
-          "link": "https://m.entertain.naver.com/article/421/0009373226"
-        },
-        {
-          "title": "화기애애한 고딩형사 주역들",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-30T07:25:00.000Z",
-          "link": "https://m.entertain.naver.com/article/003/0014415688"
-        },
-        {
-          "title": "'고딩형사' 윤경호 \"47세인데 19세 연기…모험이자 도전\"",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-30T07:33:00.000Z",
-          "link": "https://m.entertain.naver.com/article/018/0006432901"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "고딩형사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "이정현 검사",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "이재명 대통령이 초대 공소청 수장인 검찰총장 후보로 이정현 차장검사를 지명해서",
-      "headlines": [
-        {
-          "title": "[속보] 이정현 검찰총장 후보, 李 공소 취소 질문에 “법과 원칙에 따라...",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-30T09:12:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001214982?sid=102"
-        },
-        {
-          "title": "[속보] 이정현, 공소취소에 “법과 원칙, 국민 눈높이 맞게 판단할 것”",
-          "press": "joongang.co.kr",
-          "publishedAt": "2026-12-30T09:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/025/0003576298?sid=102"
-        },
-        {
-          "title": "이 대통령, 초대 공소청 수장에 이정현 현 직무대행 지명",
-          "press": "imnews.imbc.com",
-          "publishedAt": "2026-12-30T06:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/214/0001545353?sid=100"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "이정현 검사 프로필",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "정점식 일몰법 비판",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "정점식 의원이 일몰법 시한을 앞두고 정부·여당이 지지율 위해 민생을 제물로 삼았다고 비판해서",
-      "headlines": [
-        {
-          "title": "정점식 \"정부·여당, 지지율 위해 일몰법 제물로\"…연내 처리 안갯속",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-30T04:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006432768?sid=100"
-        },
-        {
-          "title": "일몰법 시한 하루 앞…정점식 \"與, 지지율 회복 위해 민생을 제물로\"",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-30T05:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005461983?sid=100"
-        },
-        {
-          "title": "정점식 \"정부여당, 지지율 회복 위해 일몰법 제물로 바쳐\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-30T03:54:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016527848?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "티빙 연계정보 유출",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "방미통위가 연계정보 1323만건이 유출된 티빙에 안전조치 위반으로 과태료 1125만원을 부과해서",
-      "headlines": [
-        {
-          "title": "CI 1323만 건 유출한 티빙…안전조치 위반 과태료 1125만원",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-30T09:15:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009373437?sid=105"
-        },
-        {
-          "title": "개인식별정보 1323만건 유출된 티빙…안전관리 규정도 없었다",
-          "press": "khan.co.kr",
-          "publishedAt": "2026-12-30T09:22:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/032/0003492231?sid=102"
-        },
-        {
-          "title": "‘개인정보 유출’ 티빙, 연계정보 관리 규정 없었다… 과태료 1125만원",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-30T09:04:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001214980?sid=105"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "마약제로 합수본 출범",
@@ -7173,534 +8659,8 @@
       ],
       "concentrated": [],
       "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "미스터트롯",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "'미스터트롯4' 마스터 예심 마지막 무대에서 김용빈·박지현이 눈물을 보이고 진선미 발표를 앞둬서",
-      "headlines": [
-        {
-          "title": "김용빈 끝내 눈물 쏟았다…박지현까지 울컥 (미스터트롯4)",
-          "press": "sports.donga.com",
-          "publishedAt": "2026-12-30T00:27:00.000Z",
-          "link": "https://m.entertain.naver.com/article/382/0001313195"
-        },
-        {
-          "title": "‘미스터트롯4’ 양지원 박지후 중 진선미 있나",
-          "press": "newsen.com",
-          "publishedAt": "2026-12-30T03:31:00.000Z",
-          "link": "https://m.entertain.naver.com/article/609/0001201384"
-        },
-        {
-          "title": "'미스터트롯4' 김용빈·박지현 눈물 무대…마스터 예심 막 내린다 [T-데...",
-          "press": "tvdaily.co.kr",
-          "publishedAt": "2026-12-30T07:52:00.000Z",
-          "link": "https://m.entertain.naver.com/article/440/0000058362"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "미스터트롯 갤러리",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "미스터트롯 우승자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "역대 미스터트롯 우승자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "미스터트롯 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "미스터트롯 출연자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "미스터트롯 다시보기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "미스터트롯대상",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "미스터트롯 방청신청",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "코트라 부산 이전",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "코트라 부서장 139명이 수출·투자유치 경쟁력 저하를 우려하며 부산 이전에 공개 반대해서",
-      "headlines": [
-        {
-          "title": "코트라 부서장들, 부산 이전 반대‥\"외국인 투자유치 경쟁력 우려\"",
-          "press": "imnews.imbc.com",
-          "publishedAt": "2026-12-30T07:46:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/214/0001545393?sid=101"
-        },
-        {
-          "title": "코트라 부서장 일동, 부산 이전 공개반대",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-30T07:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016528676?sid=101"
-        },
-        {
-          "title": "부산 가는 코트라도 '이전 반대' 목소리…\"수출·투자유치 경쟁력 저하...",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-30T08:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005462108?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "코트라부산이전 인원수",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "구글",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "구글이 성탄절 연휴에 해킹당해 차세대 AI '제미나이4' 코드를 탈취당하고 FBI가 수사에 착수해서",
-      "headlines": [
-        {
-          "title": "구글도 해킹 당해... 최첨단 AI ‘제미나이’ 코드 털렸다",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-30T00:16:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004018303?sid=105"
-        },
-        {
-          "title": "구글, 성탄절 해킹에 '제미나이 4' 코드 털렸다",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-30T00:11:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005371274?sid=104"
-        },
-        {
-          "title": "구글, 해커에 뚫렸다…제미나이 2종 코드 탈취당해",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-29T19:39:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014413662?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "구글 제미나이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 번역기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 영국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 클래스룸",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 환불 신청",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 킵",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "구글 개인정보 유출",
-          "reason": "이용자 정보도 털렸는지 불안",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "구글 해킹 배후",
-          "reason": "FBI 수사로 범인이 밝혀질지 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "구글 2단계 인증",
-          "reason": "내 계정을 지키는 설정법을 찾음",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "구글 공식 입장",
-          "reason": "피해 범위에 대한 회사 설명이 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "로봇 아이돌",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "갤럭시코퍼레이션이 첫 로봇 걸그룹 '오로라 소울'을 공개하고 CES 무대 데뷔를 예고해서",
-      "headlines": [
-        {
-          "title": "[게시판] 갤럭시코퍼레이션, 첫 로봇 걸그룹 '오로라 소울' 공개",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-30T02:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016527619?sid=103"
-        },
-        {
-          "title": "휴머노이드 로봇 걸그룹 CES 무대서 데뷔한다…세계 최초라는데",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-30T05:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005784692?sid=104"
-        },
-        {
-          "title": "K팝 다음은 로봇팝…로봇 걸그룹 CES서 첫 공개 [로보 인사이트]",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-30T02:46:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004697941?sid=105"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "애지봇",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "중국 애지봇이 세계 최초를 내세운 로봇 아이돌 '노라'를 공개해서",
-      "headlines": [
-        {
-          "title": "아이엘로보틱스 \"애지봇, 세계 최초 AI 아이돌 '노라' 공개…국내 엔터...",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-30T01:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005461832?sid=101"
-        },
-        {
-          "title": "\"TV에서 본 것 같은데\"…낯 익은 얼굴, 알고 봤더니",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-30T04:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005862615?sid=101"
-        },
-        {
-          "title": "아이엘로보틱스, 애지봇 ‘노라’ 공개에 로봇 엔터 사업 확대 기대감 ...",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-30T02:12:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004697926?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "애지봇 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 회사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 상장일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 로봇",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 국적",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "채널코퍼레이션",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "채널코퍼레이션이 개인용 AI 비서 '모모'의 내달 출시와 9개 기업 파트너십을 알려서",
-      "headlines": [
-        {
-          "title": "채널코퍼레이션 개인용 AI 에이전트 '모모', 9개 기업과 파트너십",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-30T01:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002451380?sid=105"
-        },
-        {
-          "title": "채널톡, 개인용 AI 비서 '모모' 내달 출시",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-30T08:28:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006432948?sid=105"
-        },
-        {
-          "title": "채널코퍼레이션, 개인용 AI 비서 '모모'로 시장 공략 나서",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-30T00:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005862408?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "채널코퍼레이션 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "채널코퍼레이션 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "채널코퍼레이션 복지",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "채널코퍼레이션 초봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "채널코퍼레이션 매출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "채널코퍼레이션 기업정보",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "채널코퍼레이션 영업이익",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "채널코퍼레이션 투자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "채널코퍼레이션 상장",
-          "reason": "신사업 확장 뒤 상장 여부에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "텐센트",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "텐센트가 토종 AI칩에 5000억원을 투입하고 로봇을 제어하는 AI '하이파'를 공개해서",
-      "headlines": [
-        {
-          "title": "中 텐센트, 토종 AI칩에만 5000억원…거세지는 ‘탈엔비디아’",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-29T23:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006432569?sid=101"
-        },
-        {
-          "title": "'니케' PC 런처 또 보안 논란…운영사 관리 밖 도메인 교체",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-28T00:44:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016522639?sid=105"
-        },
-        {
-          "title": "‘듄3’ 이어 해리포터 드라마도···중국서 방영 불투명, 무슨 일?",
-          "press": "khan.co.kr",
-          "publishedAt": "2026-12-29T03:33:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/032/0003491892?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "텐센트 성광대상",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텐센트 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "중국 텐센트",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텐센트 미팅",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텐센트 삼체",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텐센트 시총",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텐센트 클라우드",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "텐센트 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "바이트댄스 AI 에이전트",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "중국 업무용 AI 에이전트 경쟁 속에 바이트댄스가 하루 사용자 1200만명을 돌파해서",
-      "headlines": [
-        {
-          "title": "구글 제미나이 코드 털렸다…AI 핵심 기술도 해커 표적",
-          "press": "thelec.kr",
-          "publishedAt": "2026-12-30T01:12:00.000Z",
-          "link": "https://www.thelec.kr/news/articleView.html?idxno=67595"
-        },
-        {
-          "title": "논문 100편으로 본 2026년, AI가 AI를 고치기 시작했다 [이승현의 AI 네이...",
-          "press": "it.chosun.com",
-          "publishedAt": "2026-12-28T21:00:00.000Z",
-          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004302"
-        },
-        {
-          "title": "89일 만에 멈춰 선 에이전트폰, 268만 질주하는 피클",
-          "press": "ohmynews.com",
-          "publishedAt": "2026-12-23T02:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/047/0002540476?sid=101"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "유럽 기업들",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "LG 가전이 북미·유럽에서 극찬받고 중소기업의 내년 수출 전망 조사가 함께 보도돼서",
-      "headlines": [
-        {
-          "title": "'가전은 LG'라더니 일냈다…북미·유럽서 쏟아진 '극찬'",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-29T01:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005370843?sid=101"
-        },
-        {
-          "title": "중소 수출기업 86% \"내년 수출, 올해 수준 이상 기대\"",
-          "press": "sidae.com",
-          "publishedAt": "2026-12-29T03:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/417/0001169529?sid=101"
-        },
-        {
-          "title": "네이버-두나무 기업결합 불허…1위 사업자 '대오' 깨져",
-          "press": "news.mtn.co.kr",
-          "publishedAt": "2026-12-30T08:42:00.000Z",
-          "link": "https://news.mtn.co.kr/article/2026123015473512997"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "딥노이드",
@@ -7801,7 +8761,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "교수신문",
@@ -8601,38 +9562,6 @@
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "손범수 부친상 현충원",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "손범수 아나운서의 부친인 예비역 공군 준장이 향년 95세로 별세했기 때문",
-      "headlines": [
-        {
-          "title": "손범수, 오늘 부친상 비보…진양혜 시부상",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-28T12:09:00.000Z",
-          "link": "https://m.entertain.naver.com/article/009/0005783860"
-        },
-        {
-          "title": "[부고] 손범수(아나운서)씨 부친상",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-28T11:45:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016524296?sid=102"
-        },
-        {
-          "title": "손범수, ‘예비역 공군 준장’ 부친상…진양혜 시부상",
-          "press": "isplus.com",
-          "publishedAt": "2026-12-28T13:31:00.000Z",
-          "link": "https://m.entertain.naver.com/article/241/0003548689"
-        }
-      ],
-      "concentrated": [],
       "nextWave": [],
       "rowCount": 0,
       "carried": true
