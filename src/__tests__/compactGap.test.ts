@@ -81,8 +81,13 @@ describe('제목 꼴', () => {
     expect(cardsOf(buildTitleShapeBlock('글', SPOKEN, recent)).join('')).not.toContain('큰따옴표로');
   });
 
-  it('나머지 꼴은 글마다 돌아간다', () => {
-    expect(new Set(seeds.map((seed) => cardsOf(buildTitleShapeBlock(seed, SPOKEN))[1].slice(2))).size).toBeGreaterThanOrEqual(5);
+  it('내 목소리로 말하는 꼴이 글마다 하나씩은 있고, 나머지 꼴은 돌아간다', () => {
+    const hands = seeds.map((seed) => cardsOf(buildTitleShapeBlock(seed, SPOKEN)).map((card) => card.slice(2)));
+    expect(new Set(hands.map((hand) => hand[1])).size).toBe(4);
+    for (const hand of hands) expect(hand[1]).toMatch(/혼잣말|나무란다|잘라 말한다|처지를 넣어/);
+    expect(new Set(hands.map((hand) => hand[2])).size).toBeGreaterThanOrEqual(5);
+    // No quotation in the material: the voice card comes first instead of the quote card.
+    for (const seed of seeds) expect(cardsOf(buildTitleShapeBlock(seed, '따옴표가 없는 자료'))[0]).toMatch(/혼잣말|나무란다|잘라 말한다|처지를 넣어/);
   });
 
   it('심사에서 기계가 쓴 제목으로 뽑힌 꼴을 알아본다', () => {

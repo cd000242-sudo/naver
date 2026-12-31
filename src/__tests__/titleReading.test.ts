@@ -17,6 +17,23 @@ describe('제목만 본 사람이 알게 된 것', () => {
     expect(logs.join('\n')).toContain('제목만 본 사람이 안 것이 글과 맞지 않아 뺌');
   });
 
+  it('한 번 넘긴 제목도 맨 앞에 서면 한 번 더 보고, 그때 걸리면 뺀다', async () => {
+    let looks = 0;
+    const { logs, result } = play({ events: (prompt) => { looks += 1; return orders(prompt, looks === 1 ? [] : [GOOD]); } });
+    await expect(result).resolves.toMatchObject({ status: 'changed', content: { selectedTitle: SECOND } });
+    expect(looks).toBe(2);
+    expect(logs.join('\n')).toContain(`한 번 더 보니 때나 앞뒤가 맞지 않아 뺌 — "${GOOD}"`);
+  });
+
+  it('셋이 다 두 번째 눈에 걸리면 다음 셋을 보고, 두 번째 답을 못 받으면 첫 확인대로 간다', async () => {
+    let looks = 0;
+    const next = play({ events: (prompt) => { looks += 1; return orders(prompt, looks === 1 ? [] : [GOOD, SECOND, THIRD]); } });
+    expect((await next.result).content.selectedTitle).toBe(FOURTH);
+    let silent = 0;
+    const deaf = play({ events: (prompt) => { silent += 1; return silent === 1 ? orders(prompt, []) : ''; } });
+    expect((await deaf.result).content.selectedTitle).toBe(GOOD);
+  });
+
   it('제목은 한 번에 하나씩만 보여 준다: 나란히 보면 다른 제목이 이야기를 일러 준다', async () => {
     const seen: string[] = [];
     await play({ blind: (prompt) => { seen.push(prompt); return '소식: 모름'; } }).result;
@@ -48,7 +65,7 @@ describe('제목만 본 사람이 알게 된 것', () => {
     for (const { asked } of [wrong, fine]) expect(asked).not.toContain('vote');
     const none = play({ lists: [[], []] });
     expect((await none.result).status).toBe('kept');
-    expect(none.asked).toEqual(['write', 'write']);
+    expect(none.asked).toEqual(['write', 'write', 'write']);
   });
 
   it('고쳐 지은 제목에도 글에 없는 숫자는 못 들어간다', async () => {

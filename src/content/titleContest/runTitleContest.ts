@@ -1,7 +1,7 @@
 /**
  * A finished homefeed article gets its title from a contest (2026-12-27, owner: "make it the best there is").
  *
- * Two writers look for titles in two directions, three readers trained on what rose and what did not put them in order without knowing
+ * Three writers look for titles in three directions, three readers trained on what rose and what did not put them in order without knowing
  * which one the article already has, and the front ones are checked against the article and by a reader who has only the title
  * (titleReading.ts). When none of them holds, the writer mends them once. The order the calls stand in is the one that was measured (contestPrompts.ts). Same engine as the article, never
  * another one. Any failure keeps the title the article has.
@@ -20,7 +20,7 @@ import { buildMendPrompt, vetTitles } from './titleReading.js';
 export const TITLE_CONTEST_ENV = 'BLN_TITLE_CONTEST';
 export const TITLE_CONTEST_TIMEOUT_MS = 5 * 60 * 1000;
 /**
- * Eleven calls, three of them small: only where they come out of a monthly subscription, and only the engines that beat the title they had.
+ * Thirteen calls, three of them small: only where they come out of a monthly subscription, and only the engines that beat the title they had.
  * Unseen stories, places of 8 (lower is better): Claude 5.4 -> 3.4 (50 stories, won 38 lost 11), Codex 4.1 -> 3.2 (25 stories, won 16 lost 4).
  */
 const MEASURED: ReadonlySet<string> = new Set(['agent-claude', 'agent-codex']);

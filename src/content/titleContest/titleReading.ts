@@ -9,6 +9,10 @@
  * From start to finish, titles both judges marked: 10 of 43 before the order check, 5 and 7 with it alone (two runs), 3 with this and with
  * the old quotes and borrowed credit named in the questions. On 25 articles kept aside 3 (the article's own title) against 2, too few to
  * tell apart. Writers told to think longer gave 2 and 5, no more pressed and slower: not used. The checks found no more when they did.
+ *
+ * 2026-12-31: eight titles in one question, and one look decided. Of 11 finished titles both judges had marked, the very same question
+ * asked once more with only a few beside them stopped 9, and 3 of 95 they had let pass. So the titles about to be read are looked at again,
+ * at the same time as the reading: one more call, no more waiting.
  */
 import { buildCheckPrompt, buildOrderPrompt, parseCheck, parseOrderCheck, type CheckedTitle } from './contestPrompts.js';
 
@@ -86,11 +90,19 @@ export async function vetTitles(input: {
     const [from, to] = [round * READ_AT_ONCE, (round + 1) * READ_AT_ONCE];
     const now = passed.slice(from, to);
     if (now.length === 0) break;
-    const readings = await Promise.all(now.map((title) => askReader(buildBlindReadPrompt(title))));
-    const read = now.map((title, i) => ({ title, reading: readings[i] })).filter(({ reading }) => reading.trim());
+    const [readings, again] = await Promise.all([
+      Promise.all(now.map((title) => askReader(buildBlindReadPrompt(title)))),
+      ask(buildOrderPrompt(article, now)).then(parseOrderCheck),
+    ]);
+    const standing = now.map((title, i) => ({ title, reading: readings[i], look: again.get(i) })).filter(({ title, look }) => {
+      if (look && !look.ok) drop(title, '한 번 더 보니 때나 앞뒤가', look);
+      return look?.ok !== false;
+    });
+    if (standing.length === 0) continue;
+    const read = standing.filter(({ reading }) => reading.trim());
     const verdicts = read.length > 0 ? parseOrderCheck(await ask(buildReadingPrompt(article, read))) : new Map<number, CheckedTitle>();
     // The reader could not be asked: the two checks above still stand, as before this step existed.
-    if (verdicts.size === 0) { log('제목만 보고 읽는 확인은 답을 못 받음'); return { good: now, unread: passed.slice(to), misread }; }
+    if (verdicts.size === 0) { log('제목만 보고 읽는 확인은 답을 못 받음'); return { good: standing.map(({ title }) => title), unread: passed.slice(to), misread }; }
     read.forEach(({ title }, i) => { const check = verdicts.get(i); if (check && !check.ok) drop(title, '제목만 본 사람이 안 것이 글과', check); });
     const good = read.filter((_row, i) => verdicts.get(i)?.ok === true).map(({ title }) => title);
     if (good.length > 0) return { good, unread: passed.slice(to), misread };

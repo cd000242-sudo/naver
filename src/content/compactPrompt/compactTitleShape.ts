@@ -7,16 +7,26 @@
  * muttered line and a scene; calling out "~분들" and strings of search words came last and are not dealt. A card that asked back in
  * surprise ("~다고요?") was dealt for one round: it came out in three titles of eight and stands in one of 1,059 ranked ones. What they do
  * instead is break off with ".." (half of them) and add a remark in brackets (one in seventeen).
+ *
+ * 2026-12-31: against rivals of the same story (titlePress/pressElements.ts) a muttered line stood 2.8 times as often in the title that
+ * rose, taking a side 2, a verdict 1.8, somebody's circumstances for the name 2, while plainly describing what was worn or held stood less
+ * often. One of the first four is now in every hand, and the plain picture is dealt only as two things that do not fit.
  */
 const QUOTE = '그 사람이 한 말을 큰따옴표로 먼저 던지고, 뒤에 누가 누구에게 언제 한 말인지 붙인다. 이름이나 물건으로 끝난다';
 const HEARD = '옆에 있던 사람이나 상대가 한 말을 큰따옴표로 먼저 던지고, 뒤에 그 말을 들은 사람을 붙인다';
+/** One of these is in every hand. */
+const VOICE: readonly string[] = [
+  '따옴표 없이 내 혼잣말을 툭 뱉고(~했네, ~할 듯, ~겠다) 누구 이야기인지 뒤에 붙인다',
+  '한쪽 편에 서서 그 결정이나 값을 나무란다. 까닭은 본문에 있다',
+  '살렸는지 망쳤는지 재지 않고 잘라 말한다',
+  '이름 자리에 그 사람의 처지를 넣어 부른다(몇 살, 무엇 하던, 누구의 누구)',
+];
 const PLAIN: readonly string[] = [
-  '따옴표 없이 내 혼잣말로 시작하고(~하더니, ~했네) 이름을 뒤에 붙인다',
   '무슨 일인지 짧게 던지고 말끝을 툭 끊는다(~했네, ~인데.., ~함). 서른 자 안쪽',
   '벌어진 일 하나를 그대로 말하고 사람이나 물건 이름으로 끝낸다',
   '하다 만 말처럼 앞말을 ".."로 끊고, 사람이나 물건 이름으로 이어 끝낸다',
   '벌어진 일을 있는 그대로 말하고, 끝에 괄호로 짧은 한마디를 덧붙인다(내 혼잣말이나 방송 이름)',
-  '화면에서 본 모습 하나를 본 대로 말한다(무엇을 입고, 들고, 어디서 뭘 했는지)',
+  '안 어울리는 두 가지가 한 사람, 한 자리에 있는 것을 본 대로 말한다',
 ];
 const DEAL = 3;
 /** Above this share of quoted titles among the recent ones, the next article starts from another shape. */
@@ -43,8 +53,9 @@ export function buildTitleShapeBlock(seed: string, material: string, recentBlock
   const crowded = titles.length >= 3 && titles.filter((title) => /["“”]/u.test(title)).length / titles.length >= QUOTE_CROWDED;
   const order = (cards: readonly string[]): string[] => cards.map((card) => ({ card, mark: hash(`${seed}|t|${card}`) })).sort((a, b) => a.mark - b.mark).map(({ card }) => card);
   const spoken = SPOKEN.test(material);
-  const cards = (spoken && !crowded ? [QUOTE, ...order([HEARD, ...PLAIN])] : order(PLAIN)).slice(0, DEAL);
+  const voice = order(VOICE)[0];
+  const cards = (spoken && !crowded ? [QUOTE, voice, ...order([HEARD, ...PLAIN])] : [voice, ...order(PLAIN)]).slice(0, DEAL);
   return `[이번 글의 제목 꼴 — 후보 하나에 하나씩]
 ${cards.map((card, index) => `${'①②③'[index]} ${card}`).join('\n')}
-고르는 잣대: 읽자마자 장면이나 목소리가 떠오르는가, 이 분야를 모르는 사람도 한 번에 알아듣는가, 궁금한 것이 딱 하나인가. 사고, 죽음, 수사 이야기면 이 꼴 대신 확인된 사실을 담은 평범한 한 문장으로 쓴다.`;
+고르는 잣대: 읽자마자 장면이나 목소리가 떠오르는가, 한 번에 알아듣는가. 사고, 죽음, 수사 이야기면 이 꼴 대신 확인된 사실을 담은 평범한 한 문장으로 쓴다.`;
 }

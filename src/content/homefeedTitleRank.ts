@@ -6,18 +6,24 @@
 // to the new hook rules all scored 100 — so the picker could not tell a quote hook from a plain summary and left
 // the model's own (usually blander) selectedTitle in place. The visible 0~100 score keeps its meaning (other code
 // reads it); only the ORDER used to choose changes, for the homefeed only:
-//   1. fewer gate issues  2. no empty exclamation (충격 · 경악 · 대박 …)  3. more hook devices  4. higher uncapped raw score
+//   1. fewer gate issues  2. no empty exclamation (충격 · 경악 · 대박 …)  3. more of what makes people press (titlePress/titlePressScore.ts)
+//   4. more hook devices  5. higher uncapped raw score
+// [2026-12-31] Step 3 is new: on 610 stories the order without it put the title that rose ahead of its rivals 58 times in a hundred
+// (a tie counts half), with it 64.
 // A tie keeps the model's selectedTitle. A quote (double or single) that is not in the source or the body is not a
 // device at all: selectBestTitleCandidate drops such candidates before ranking (see isHomefeedQuoteGrounded).
 
 import { computeHomefeedTitleGateIssues } from './homefeedTitleGate.js';
 import { countHomefeedTitleHookSignals, extractHomefeedDoubleQuotes, isConcealedIdentityPhrase } from './homefeedTitleHookFloor.js';
+import { PRESS_CLEAR_GAIN, scoreTitlePress } from './titlePress/titlePressScore.js';
 
 export interface HomefeedTitleRank {
   /** How many gate items the title misses (width, hook floor, quote use, keyword, ...). Fewer is better. */
   readonly gateIssues: number;
   /** The gate flags an empty exclamation ("과장·클릭베이트"). Among titles with the same number of gate issues it ranks last. */
   readonly hype: boolean;
+  /** What makes people press, as far as letters show it (titlePressScore.ts). More is better. */
+  readonly press: number;
   /** How many hook devices the title carries. More is better. */
   readonly hooks: number;
   /** Uncapped quality score — only separates titles that tie on the first two. */
@@ -34,6 +40,7 @@ export function rankHomefeedTitle(title: string, keyword: string | undefined, ra
   return {
     gateIssues: issues.length,
     hype: issues.some((issue) => HYPE_ISSUE.test(issue)),
+    press: scoreTitlePress(title),
     hooks: countHomefeedTitleHookSignals(title),
     rawScore,
   };
@@ -43,13 +50,14 @@ export function rankHomefeedTitle(title: string, keyword: string | undefined, ra
 export function compareHomefeedTitleRank(a: HomefeedTitleRank, b: HomefeedTitleRank): number {
   if (a.gateIssues !== b.gateIssues) return b.gateIssues - a.gateIssues;
   if (a.hype !== b.hype) return a.hype ? -1 : 1;
+  if (a.press !== b.press) return a.press - b.press;
   if (a.hooks !== b.hooks) return a.hooks - b.hooks;
   return a.rawScore - b.rawScore;
 }
 
-/** True when the structure differs (gate issues, empty exclamation or hook devices), i.e. the win is not just a score gap. */
+/** True when the structure differs (gate issues, empty exclamation, a clear gap in press or hook devices), i.e. the win is not just a score gap. */
 export function differsInStructure(a: HomefeedTitleRank, b: HomefeedTitleRank): boolean {
-  return a.gateIssues !== b.gateIssues || a.hype !== b.hype || a.hooks !== b.hooks;
+  return a.gateIssues !== b.gateIssues || a.hype !== b.hype || Math.abs(a.press - b.press) >= PRESS_CLEAR_GAIN || a.hooks !== b.hooks;
 }
 
 /**
@@ -59,6 +67,7 @@ export function differsInStructure(a: HomefeedTitleRank, b: HomefeedTitleRank): 
 export function isClearlyBetterRank(candidate: HomefeedTitleRank, current: HomefeedTitleRank): boolean {
   if (candidate.gateIssues !== current.gateIssues) return candidate.gateIssues < current.gateIssues;
   if (candidate.hype !== current.hype) return !candidate.hype;
+  if (Math.abs(candidate.press - current.press) >= PRESS_CLEAR_GAIN) return candidate.press > current.press;
   if (candidate.hooks !== current.hooks) return candidate.hooks > current.hooks;
   return candidate.rawScore - current.rawScore >= RAW_SCORE_SWAP_MIN_GAIN;
 }

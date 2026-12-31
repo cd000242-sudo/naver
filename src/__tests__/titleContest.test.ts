@@ -13,7 +13,7 @@ describe('제목 겨루기', () => {
     const { status, content: next, ground } = await result;
     expect(status).toBe('changed');
     expect(next.selectedTitle).toBe(GOOD);
-    expect(asked).toEqual(['write', 'write', 'vote', 'vote', 'vote', 'check', 'order', 'blind', 'blind', 'blind', 'compare']);
+    expect(asked).toEqual(['write', 'write', 'write', 'vote', 'vote', 'vote', 'check', 'order', 'blind', 'blind', 'blind', 'order', 'compare']);
     expect(next.titleCandidates?.[0]?.text).toBe(GOOD);
     expect(next.titleAlternatives).toEqual([SECOND, THIRD, FOURTH, CURRENT, '예전 후보 제목은 그대로 남아야 한다']);
     expect(ground?.body.join(' ')).toContain('900만원');
@@ -85,9 +85,12 @@ describe('제목 겨루기', () => {
 });
 
 describe('제목 겨루기의 물음과 답 읽기', () => {
-  it('두 방향이 서로 다르고, 글과 이미 뜬 제목을 함께 보여 준다', () => {
+  it('세 방향이 서로 다르고, 글과 이미 뜬 제목을 함께 보여 준다', () => {
     const prompts = Array.from({ length: DIRECTION_COUNT }, (_v, direction) => buildTitleWriterPrompt({ direction, article: BODY, keyword: '김두팔 주식', rivals: ['가나다라 제목', '마바사아 제목', '자차카타 제목'] }));
-    expect(new Set(prompts).size).toBe(2);
+    expect(new Set(prompts).size).toBe(3);
+    // 2026-12-31 owner: take a side and be ready to be scolded for it; the facts and the person stay out of reach.
+    expect(prompts[2]).toContain('욕먹을 각오로'); expect(prompts[2]).toContain('사실은 신문처럼 지킨다');
+    for (const prompt of prompts) expect(prompt).toContain('나무라는 것은 한 일까지다');
     for (const prompt of prompts) expect(prompt).toContain('2. 때와 앞뒤가 맞는다.');
     for (const prompt of prompts) { expect(prompt).toContain('그냥 잊고 살았어요'); expect(prompt).toContain('- 자차카타 제목'); }
     expect(buildTitleWriterPrompt({ direction: 0, article: BODY, keyword: '', rivals: ['하나뿐'] })).not.toContain('하나뿐');

@@ -19,6 +19,7 @@ import {
 } from '../contentTitleValidators.js';
 import { computeHomefeedTitleQuoteIssues } from './homefeedTitleQuoteUse.js';
 import { countHomefeedTitleHookSignals } from './homefeedTitleHookFloor.js';
+import { PRESS_CLEAR_GAIN, scoreTitlePress } from './titlePress/titlePressScore.js';
 
 /*
  * [2026-09-17 실측] '독자 가치/판단 기준이 제목에 드러나지 않음' 은 재작성 트리거에서 뺀다.
@@ -30,13 +31,21 @@ import { countHomefeedTitleHookSignals } from './homefeedTitleHookFloor.js';
  */
 const NON_DISCRIMINATING = /독자 가치\/판단 기준/;
 
+/*
+ * [2026-12-31] The floor knows the lecture's devices only, so a title that mutters, passes a verdict or takes a side (what set risen titles
+ * apart most, titlePress/pressElements.ts) was sent back to be written again. On 610 stories the floor alone let 22% of the risen titles and
+ * 15% of the others through (1.45 times); either the floor or a clear press score lets 38% and 20% through (1.90 times).
+ */
+const SHORT_OF_DEVICES = /^후킹 구조 부족/;
+
 /** 홈판 제목이 어긴 항목 전부. 빈 배열이면 통과. */
 export function computeHomefeedTitleGateIssues(title: string, keyword?: string): string[] {
+  const pressing = scoreTitlePress(title) >= PRESS_CLEAR_GAIN;
   return [
     ...computeHomefeedTitleCriticalIssues(title, keyword),
     ...computeHomefeedTitleHookFloorIssues(title),
     ...computeHomefeedTitleQuoteIssues({ title }),
-  ].filter(issue => !NON_DISCRIMINATING.test(issue));
+  ].filter(issue => !NON_DISCRIMINATING.test(issue) && !(pressing && SHORT_OF_DEVICES.test(issue)));
 }
 
 export interface TitleReplacementVerdict {
@@ -84,6 +93,17 @@ export function judgeTitleReplacement(
    * 같은 미달이라도 장치가 적은 쪽이 분명히 나쁘다.
    */
   if (after.length === before.length) {
+    // A swap can cost a rewrite of the body: it takes a title with something that presses, not merely one with less against it.
+    const press = scoreTitlePress(candidate);
+    const pressGain = press - scoreTitlePress(original);
+    if (pressGain <= -PRESS_CLEAR_GAIN || (pressGain >= PRESS_CLEAR_GAIN && press > 0)) {
+      return {
+        accept: pressGain > 0,
+        beforeCount: before.length,
+        afterCount: after.length,
+        reason: `미달 ${before.length}건 동률 · 누르게 하는 힘 ${pressGain > 0 ? '+' : ''}${pressGain}${pressGain > 0 ? '' : ' — 원래 제목 유지'}`,
+      };
+    }
     const beforeHooks = countHomefeedTitleHookSignals(original);
     const afterHooks = countHomefeedTitleHookSignals(candidate);
     if (afterHooks > beforeHooks) {

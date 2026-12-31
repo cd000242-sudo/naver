@@ -440,6 +440,8 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/content/titleModeObjective.ts',
   'src/content/titlePayoffCheck.ts',
   'src/content/titlePeriodGrounding.ts',
+  'src/content/titlePress/pressElements.ts',
+  'src/content/titlePress/titlePressScore.ts',
   'src/content/titleQuoteAudit.ts',
   'src/content/titleQuoteKeep.ts',
   'src/content/topicFreshness.ts',
