@@ -35,8 +35,8 @@ function Poster({lesson,small=false}:{lesson:Lesson;small?:boolean}){
     return fallback===2?<LessonCover id={lesson.id}/>:
         <img alt="" src={base+(fallback?'hqdefault.jpg':'maxresdefault.jpg')}
             referrerPolicy="no-referrer" loading={small?'lazy':'eager'} width="1280" height="720"
-            onError={()=>setFallback(fallback+1)}/>;
             onLoad={e=>{if(e.currentTarget.naturalWidth<=120)setFallback(fallback+1);}}
+            onError={()=>setFallback(fallback+1)}/>;
 }
 type Pick=(lesson:Lesson)=>void;
 type ListProps={selection:Selection;done:string[];pick:Pick};
