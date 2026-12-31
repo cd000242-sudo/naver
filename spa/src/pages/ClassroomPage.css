@@ -1,8 +1,13 @@
 .classroom {
     --cr-green:#096b51;--cr-ink:#17251f;--cr-dim:#586660;--cr-line:#dde4de;
+    display:flex;flex-direction:column;
     width:min(1220px,calc(100% - 80px));margin:0 auto;padding:98px 0 90px;
     color:var(--cr-ink);letter-spacing:-.026em;word-break:keep-all;overflow-wrap:anywhere;
 }
+/* Keep the classroom navigation, player and lessons together when an automatic placement loads. */
+.classroom > :is(.google-auto-placed,ins.adsbygoogle),
+.cr-catalog > :is(.google-auto-placed,ins.adsbygoogle) {order:1}
+:is(.cr-grid,.cr-book-grid) > :is(.google-auto-placed,ins.adsbygoogle) {grid-column:1/-1;order:1}
 .classroom button {background:transparent;color:inherit;border:0;font:inherit;letter-spacing:inherit;cursor:pointer}
 .classroom :is(button,a):focus-visible {outline:3px solid #078362;outline-offset:4px}
 .classroom .cr-stage :is(button,a):focus-visible {outline-color:white}
@@ -45,7 +50,7 @@
 .cr-pager button:hover {background:#fff3}
 
 /* Library controls */
-.cr-catalog {margin-top:28px;scroll-margin-top:90px}
+.cr-catalog {display:flex;flex-direction:column;margin-top:28px;scroll-margin-top:90px}
 .cr-palette {position:absolute;pointer-events:none}
 .cr-tools {display:grid;grid-template-columns:1fr auto;gap:12px 18px;margin-bottom:18px}
 .cr-filters {grid-area:1/1;gap:7px}

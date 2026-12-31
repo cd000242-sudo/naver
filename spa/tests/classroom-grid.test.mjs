@@ -1,5 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {StaticRouter} from 'react-router-dom/server.js';
 import {createLoader,React} from './helpers/load-ts.mjs';
@@ -9,6 +10,13 @@ const load=createLoader();
 const ClassroomPage=load('../../src/pages/ClassroomPage.tsx').default;
 const {ebooks}=load('../../src/lib/classroomEbooks.ts');
 const page=location=>renderToStaticMarkup(React.createElement(StaticRouter,{location},React.createElement(ClassroomPage)));
+
+test('자동 광고가 들어와도 탭과 강의가 먼저 나오고 그리드의 열을 차지하지 않는다',()=>{
+ const css=readFileSync(new URL('../src/pages/ClassroomPage.css',import.meta.url),'utf8');
+ assert.match(css,/\.classroom\s*\{[^}]*display:\s*flex;\s*flex-direction:\s*column/);
+ assert.match(css,/\.classroom\s*>\s*:is\(\.google-auto-placed,\s*ins\.adsbygoogle\)[^{]*\{[^}]*order:\s*1/);
+ assert.match(css,/:is\(\.cr-grid,\s*\.cr-book-grid\)\s*>\s*:is\(\.google-auto-placed,\s*ins\.adsbygoogle\)\s*\{[^}]*grid-column:\s*1\s*\/\s*-1/);
+});
 
 test('검색은 띄어쓰기와 영문 대소문자에 관계없이 적용하고 원래 회차를 유지한다',()=>{
  assert.equal(findEpisodes('','').length,14);
