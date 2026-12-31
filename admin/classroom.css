@@ -1,0 +1,83 @@
+/* Keep the comparison readable after the sidebar takes its share of the available width. */
+#tab-classroom { container-type: inline-size; }
+#tab-classroom .page-header { margin-bottom: 12px; }
+#tab-classroom .page-act { align-items: center; }
+#tab-classroom .seg button:focus-visible { outline-offset: -3px; }
+#tab-classroom .panel-head { flex-wrap: wrap; gap: 4px 16px; }
+#tab-classroom .panel-head h2 { flex: 1 0 auto; }
+#tab-classroom .kpi small, #tab-classroom .panel-head small { color: var(--muted); font-weight: 400; }
+#tab-classroom .kpi b { white-space: normal; }
+#tab-classroom .kpi:nth-child(2) b { color: var(--accent-ink); }
+#tab-classroom .kpi:nth-child(3) b { color: var(--positive); }
+
+.cr-meta { display: flex; align-items: baseline; flex-wrap: wrap; margin-bottom: 16px; gap: 0 12px; color: var(--muted); font-size: 13px; }
+.cr-meta details { margin-left: auto; }
+.cr-meta summary { color: var(--text); font-weight: 500; font-size: 15px; padding: 10px 0; cursor: pointer; }
+.cr-meta details[open] { width: 100%; padding: 0 16px 12px; border-radius: var(--r-card); border: 1px solid var(--line); background: var(--surface); }
+.cr-meta details p + p { margin-top: 4px; }
+.cr-empty { background: var(--accent-soft); padding: 12px 16px; margin-bottom: 16px; border-radius: var(--r-control); font-size: 15px; }
+
+.cr-table { width: 100%; border-spacing: 0; table-layout: fixed; text-align: right; font-size: 15px; }
+.cr-table small { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+.cr-table thead th { padding: 10px 12px; background: var(--raised); color: var(--muted); font-size: 13px; font-weight: 500; }
+.cr-table thead th:first-child { width: 36%; text-align: left; padding-left: 20px; }
+.cr-table thead th:last-child, .cr-peak { width: 15%; padding-right: 20px; }
+.cr-lesson > * { border-top: 1px solid var(--line); padding: 12px; vertical-align: middle; }
+.cr-lesson > .cr-peak { padding-right: 20px; font-size: 13px; }
+.cr-peak strong { font-size: 15px; }
+.cr-lesson > th { padding: 8px 12px 8px 16px; }
+.cr-lesson button {
+    display: flex; align-items: center; gap: 8px; text-align: left; width: 100%; min-height: 48px;
+    border: 0; padding: 0; background: none; color: var(--text); font-size: 15px;
+    line-height: 1.5; font-weight: 600; word-break: keep-all; overflow-wrap: anywhere; cursor: pointer;
+}
+.cr-lesson button small { margin-bottom: 3px; }
+.cr-lesson button .ic { color: var(--muted); }
+.cr-lesson button[aria-expanded="true"] .ic { transform: rotate(90deg); color: var(--accent-ink); }
+.cr-lesson:hover, .cr-lesson:focus-within { background: var(--raised); }
+.cr-lesson:has([aria-expanded="true"]) { background: var(--accent-soft); }
+.cr-table i { display: block; height: 5px; background: var(--line); border-radius: 4px; }
+.cr-table i > i { background: var(--accent-fill); }
+.cr-rate > i { margin: 5px 0 3px; }
+.cr-finish i > i { background: var(--positive); }
+.cr-rate strong { font-size: 17px; font-weight: 600; }
+
+.cr-detail > td { text-align: left; background: var(--raised); padding: 16px 24px; }
+.cr-detail h3 { display: flex; align-items: baseline; gap: 8px; font-size: 15px; margin-bottom: 4px; }
+.cr-detail p { font-size: 13px; color: var(--muted); }
+.cr-detail ul { list-style: none; margin: 12px 0 0; padding: 0; }
+.cr-detail li {
+    display: grid; gap: 6px 16px; grid-template-columns: 105px 68px minmax(70px, 1fr) 58%;
+    padding: 8px 0; align-items: center; border-top: 1px solid var(--line); font-size: 13px;
+}
+.cr-detail li strong { text-align: right; }
+.cr-detail li i { height: 8px; }
+.cr-detail li i > i { background: var(--accent-ink); }
+.cr-points { display: flex; flex-wrap: wrap; gap: 4px; }
+.cr-points span { display: inline-flex; gap: 8px; padding: 3px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); }
+.cr-points b { color: var(--accent-ink); font-weight: 600; }
+
+@container (max-width: 860px) {
+    .cr-table, .cr-table tbody, .cr-detail, .cr-detail td { display: block; }
+    .cr-table thead { position: absolute; clip-path: inset(100%); width: 1px; height: 1px; overflow: hidden; }
+    .cr-lesson { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 16px; gap: 12px 16px; text-align: left; }
+    .cr-lesson ~ .cr-lesson { border-top: 1px solid var(--line); }
+    .cr-lesson > th, .cr-lesson > td, .cr-lesson > .cr-peak { padding: 0; border: 0; width: auto; }
+    .cr-lesson > th { grid-column: 1 / -1; }
+    .cr-lesson button { justify-content: space-between; }
+    .cr-lesson button .ic { order: 2; }
+    .cr-lesson td::before { display: block; content: attr(data-label); font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+    .cr-detail > td { padding: 16px; }
+    .cr-detail li { grid-template-columns: auto auto minmax(0, 1fr); }
+    .cr-points { grid-column: 1 / -1; }
+}
+
+@container (max-width: 530px) {
+    #tab-classroom .page-act { width: 100%; margin: 0; }
+    #tab-classroom .seg { flex: 1; }
+    #tab-classroom .seg button { flex: 1 1 auto; font-size: 13px; padding: 0 5px; }
+    #classroom-refresh { padding: 0 10px; font-size: 13px; }
+    .cr-meta { margin-bottom: 8px; }
+    .cr-lesson { gap: 12px 8px; padding: 12px; }
+    .cr-rate strong { font-size: 15px; }
+}

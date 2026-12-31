@@ -4,6 +4,7 @@ import {courses,findEpisodes,lessons,locate,readProgress,timeLabel,videoSource,t
 import Books from '../components/classroom/Books';
 import {ClassroomArt} from './ClassroomArt';
 import {CoverPaint,LessonCover} from '../components/classroom/LessonCover';
+import {trackClassroom} from '../lib/classroomTracking';
 import './ClassroomMotion.css';
 import './ClassroomPage.css';
 import './ClassroomJourney.css';
@@ -112,7 +113,7 @@ function GoalPicks({pick,done}:PickProps){
         <div>{courses.map(course=>{
             const entry=course.lessons.find(item=>item.id===entryLessons[course.id])??course.lessons[0];
             const lesson=done.includes(entry.id)?course.lessons.find(item=>!done.includes(item.id))??entry:entry;
-            return <button key={course.id} type="button" data-course={course.id} onClick={()=>pick(lesson)}
+            return <button key={lesson.id} type="button" data-course={course.id} data-lesson-offer={lesson.id} onClick={()=>pick(lesson)}
                 aria-label={lesson.outcome+' · '+course.title+' '+(course.lessons.indexOf(lesson)+1)+'화 재생 · '+timeLabel(lesson.seconds)}>
                 <span className="cr-goal-icon"><Icon name={done.includes(lesson.id)?'check':'play'}/></span>
                 <span className="cr-goal-copy">
@@ -145,7 +146,7 @@ function Feature({selection,done,pick,browse,recent}:ListProps & {browse:(id:str
                 </h2>
                 <p>{lesson.goal}</p>
                 <div className="cr-hero-actions">
-                    <button type="button" onClick={()=>pick(lesson)}
+                    <button type="button" onClick={()=>pick(lesson)} data-lesson-offer={lesson.id}
                         aria-label={action+' · '+course.title+' '+number+'화 재생'}>
                         <Icon name="play"/>{action}
                     </button>
@@ -174,7 +175,8 @@ function Watch({selection,done,pick,close,complete,saved}:ListProps & {close:()=
     },[lesson.id]);
     return <section className="cr-watch" aria-label="강의 시청">
         <div className="cr-screen" ref={player} tabIndex={-1}>
-            {src&&<iframe src={src} key={lesson.id} title={course.title+' '+number+'화 · '+lesson.title}
+            {src&&<iframe src={src+'&enablejsapi=1&origin='+encodeURIComponent(window.location.origin)} data-lesson-frame={lesson.id}
+                id={'classroom-video-'+lesson.id} key={lesson.id} title={course.title+' '+number+'화 · '+lesson.title}
                 allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
                 referrerPolicy="strict-origin-when-cross-origin"/>}
         </div>
@@ -239,7 +241,7 @@ function Catalog({selection,done,pick,playing,filter,choose}:ListProps & {playin
                 const selected=lesson.id===selection.lesson.id;
                 const completed=done.includes(lesson.id);
                 return <li key={lesson.id} data-course={course.id}>
-                    <button type="button" onClick={()=>pick(lesson)}
+                    <button type="button" onClick={()=>pick(lesson)} data-lesson-offer={lesson.id}
                     className="cr-episode" aria-current={selected?'true':undefined}
                     aria-label={course.title+' '+number+'화 '+lesson.title+(completed?' · 수강 완료':'')+' 재생 · '+timeLabel(lesson.seconds)}>
                     <span className="cr-thumb">
@@ -353,6 +355,8 @@ function PaidCourses(){
     </section>;
 }
 export default function ClassroomPage(){
+    const root=useRef<HTMLDivElement>(null);
+    useEffect(()=>root.current?trackClassroom(root.current):undefined,[]);
     const {search}=useLocation();
     const [done,setDone]=useState<string[]>(()=>{
         try{return readProgress(localStorage.getItem(progressKey));}catch{return [];}
@@ -365,7 +369,7 @@ export default function ClassroomPage(){
         document.title=(title?title+' | ':'')+'강의실 | 리더스프로';
         return ()=>{document.title=old;};
     },[selection.lesson,tab,search]);
-    return <div className="classroom">
+    return <div className="classroom" ref={root}>
         <header className="cr-head">
             <h1>강의실</h1>
             <nav aria-label="강의실 메뉴">{tabs.map(([id,label])=>
@@ -376,6 +380,7 @@ export default function ClassroomPage(){
             {tab==='free'&&<Progress count={done.length}/>}
         </header>
         {tab==='free'&&<Classes done={done} setDone={setDone}/>}
+        {tab==='free'&&<small className="cr-measure-note">강의 개선을 위해 강의 노출과 시청 구간, 마지막 재생 위치를 방문별로 집계합니다. 계정 정보는 함께 보내지 않습니다.</small>}
         {tab==='paid'&&<PaidCourses/>}
         {tab==='ebooks'&&<Books/>}
     </div>;

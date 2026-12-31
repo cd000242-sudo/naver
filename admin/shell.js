@@ -164,6 +164,7 @@
         if (tabId === 'dashboard') loadDashboard();
         else if (tabId === 'approvals' && window.AdminApprovals) window.AdminApprovals.load();
         else if (tabId === 'members' && window.AdminMembers) window.AdminMembers.load();
+        else if (tabId === 'classroom' && window.AdminClassroom) window.AdminClassroom.load();
         else if (tabId === 'leads' && typeof loadLeadsAdmin === 'function') loadLeadsAdmin();
         else if ((tabId === 'orders' || tabId === 'licenses') && typeof loadCodes === 'function') loadCodes();
     }

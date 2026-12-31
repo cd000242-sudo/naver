@@ -85,6 +85,7 @@
     background:radial-gradient(ellipse at 67% 29%,#ffffff75,transparent 54%),linear-gradient(120deg,var(--light),var(--wash))}
 .cr-cover,.cr-thumb img {position:absolute;inset:0;display:block;width:100%;height:100%}
 .cr-cover-object {filter:drop-shadow(0 7px 6px #163d5624)}
+.cr-measure-note {font-size:12px;line-height:1.65;color:#596962;text-align:center;word-break:keep-all;padding:12px 0}
 .cr-thumb img {object-fit:cover}
 .cr-caption small,.cr-done {display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:670}
 .cr-caption small {margin-left:auto;color:#475b57;font-variant-numeric:tabular-nums;letter-spacing:.01em}

@@ -15,8 +15,8 @@ describe('admin shell - menu mapping (nothing from the old admin may disappear)'
     // [2026-11-16] Admin unslop (eb0eb488a): approvals merged into one screen, menu regrouped. Old tabs all kept.
     expect(navTabs).toEqual([
       'dashboard',
-      'approvals', 'bank', 'orders', 'licenses', 'trial',
-      'notices', 'editor',
+      'approvals', 'bank', 'orders', 'licenses', 'trial', 'members',
+      'notices', 'editor', 'classroom',
       'analytics', 'leads', 'leword-settings',
       'reviews', 'income', 'tips',
     ]);
