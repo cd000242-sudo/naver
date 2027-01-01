@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T10:31:18.923Z",
+ "builtAt": "2027-01-01T10:41:22.874Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,54 +8,22 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 23,
  "candidates": [
-  {
-   "keyword": "SOOP 창단 첫 연승",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2027-01-01T09:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SOOP 창단 첫 연승·친정팀 GS 상대 첫 승…유가람 \"기쁨 두 배\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-01T10:26:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/001/0016531853"
-    },
-    {
-     "title": "프로배구 대한항공, 새해 첫날 삼성화재 완파...SOOP, 창단 첫 2연승",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T10:18:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/052/0002454938"
-    },
-    {
-     "title": "'이변 발생' 신생팀 창단 첫 연승 제물...유서연 선발 카드 실패→사령...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2027-01-01T10:09:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/117/0004137770"
-    }
-   ]
-  },
   {
    "keyword": "한준호 서울대 철학과 행안부 사과",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 8,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2027-01-01T09:03:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2027-01-01T09:16:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "행안부, 한준호 영문 프로필에 ‘서울대 철학과’…“수정 중 파일 노출...",
+     "title": "한준호 영문 프로필에 웬 ‘서울대 철학과’?…행안부 해명보니",
      "press": "joongang.co.kr",
      "publishedAt": "2027-01-01T10:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003576754?sid=102"
@@ -75,66 +43,34 @@
    ]
   },
   {
-   "keyword": "문재인 전 대통령 예방한 민주당 지도부",
+   "keyword": "라울 카스트로 모든 장애 극복",
    "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2027-01-01T09:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 문재인 “경제 성과, 당내 분란에 묻혀 안타깝다…무엇보다 단결...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2027-01-01T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001241966?sid=100"
-    },
-    {
-     "title": "[뉴스추적] 여권 위기감…새해 반전 꾀하는 민주당",
-     "press": "mbn.co.kr",
-     "publishedAt": "2027-01-01T10:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985126?sid=100"
-    },
-    {
-     "title": "이 대통령, 현충원 참배로 새해 시작…“양극화 해소로 민생 역전”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-01T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324530?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "4연패 탈출 DB",
-   "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2027-01-01T09:07:00.000Z",
+   "firstArticleAt": "2027-01-01T09:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "프로농구 DB, 21점 열세 뒤집고 4연패 탈출…알바노 36점",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-01T09:55:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001414702"
+     "title": "쿠바 실세 라울 카스트로, 美 공습 후 첫 메시지…“단결해 극복”",
+     "press": "sedaily.com",
+     "publishedAt": "2027-01-01T10:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004698737?sid=104"
     },
     {
-     "title": "'21점 열세 뒤집었다' 원주 DB, 창원 LG에 93-89 대역전승으로 4연패 탈출",
-     "press": "maniareport.com",
-     "publishedAt": "2027-01-01T09:48:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/425/0000216569"
+     "title": "쿠바 실세 라울 카스트로 \"모든 장애물 극복할 것\"… 미 공습 후 첫 메시...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2027-01-01T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000975020?sid=104"
     },
     {
-     "title": "프로농구 DB, LG 꺾고 4연패 탈출…현대모비스, SK에 대승",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-01T09:34:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/422/0000941929"
+     "title": "라울 카스트로, 美 쿠바 공습 후 첫 공개 메시지...\"단결해 모든 장애물...",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-01T10:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627580?sid=104"
     }
    ]
   },
@@ -146,10 +82,16 @@
    "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2027-01-01T09:07:00.000Z",
+   "firstArticleAt": "2027-01-01T09:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토] 가격 상승률 1위 외식메뉴 '김밥'",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-01T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005785850?sid=101"
+    },
     {
      "title": "김밥 한 줄 사 먹으려다 “이 가격 맞아요?”…만원 한 장으로 먹을 수...",
      "press": "sedaily.com",
@@ -161,12 +103,38 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2027-01-01T10:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012324532?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "이정재 임세령, 새해 12년 맞이",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T09:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "벌써 12년째 열애 중…이정재·임세령, 새해도 함께 맞았다",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T10:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005462822"
     },
     {
-     "title": "안 오르는 게 없다… 외식 물가 김밥 5.4%·국민연금 10% 인상",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2027-01-01T09:40:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089642"
+     "title": "이정재♥임세령, 열애 인정 딱 12년…지드래곤까지 함께한 새해 첫날 [엑...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-01T10:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095320"
+    },
+    {
+     "title": "‘벌써 12년’ 이정재♥임세령, 여전한 핑크빛 근황…새해 첫날 포착",
+     "press": "sportsseoul.com",
+     "publishedAt": "2027-01-01T09:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001291275"
     }
    ]
   },
@@ -176,7 +144,7 @@
     "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-01T09:30:00.000Z",
    "exclusive": false,
@@ -201,46 +169,26 @@
      "link": "https://enter.etoday.co.kr/news/view/307484"
     }
    ]
-  },
-  {
-   "keyword": "중국차 미국 판매 금지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T09:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중국, 미국 '중국차 금지법'에 보복 예고…자동차업계도 반발",
-     "press": "ngonews.kr",
-     "publishedAt": "2027-01-01T10:04:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247766"
-    },
-    {
-     "title": "중국차 美판매 금지법에… 中 \"강력한 보복 조치 발표할 것\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2027-01-01T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000975019?sid=104"
-    },
-    {
-     "title": "中, 미국의 중국차 15년 판매금지에 보복 선언",
-     "press": "4th.kr",
-     "publishedAt": "2027-01-01T09:08:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125363"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 719,
-  "matched": 304,
-  "avgLeadMin": 369,
+  "flagged": 721,
+  "matched": 306,
+  "avgLeadMin": 367,
   "recent": [
+   {
+    "keyword": "SOOP GS칼텍스 승리",
+    "hitKeyword": "SOOP 창단 첫 연승",
+    "hitAt": "2027-01-01T19:30:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "SOOP GS칼텍스 제압",
+    "hitKeyword": "SOOP 창단 첫 연승",
+    "hitAt": "2027-01-01T19:30:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "라울 카스트로 생포 지시",
     "hitKeyword": "카스트로 공습 후 메시지",
@@ -288,18 +236,6 @@
     "hitKeyword": "세무냥이 계정 20여개",
     "hitAt": "2027-01-01T18:00:00+09:00",
     "leadMin": 22
-   },
-   {
-    "keyword": "미스터 트롯4",
-    "hitKeyword": "미스터트롯4 본선 돌입",
-    "hitAt": "2027-01-01T18:00:00+09:00",
-    "leadMin": 12
-   },
-   {
-    "keyword": "코스피 올해 하락 마감",
-    "hitKeyword": "코스피 전망 엇갈려",
-    "hitAt": "2027-01-01T17:30:00+09:00",
-    "leadMin": 2928
    }
   ]
  }
