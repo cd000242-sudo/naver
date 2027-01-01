@@ -7,6 +7,11 @@ let profile: ElectronTestProfile, app: ElectronApplication, page: Page;
 // The connection row reports the real Codex CLI on the machine. The GitHub release runner has none, so the
 // truthful state there is "설치 필요"; on the owner's PC (Codex installed and signed in) it must read "연결됨".
 const codexIsOnThisMachine = process.env.GITHUB_ACTIONS !== 'true';
+async function revealEngines() {
+  const toggle = page.locator('[data-quick-toggle]');
+  if (await toggle.getAttribute('aria-expanded') === 'false') await toggle.click();
+  await expect(page.locator('.quick-agent-options')).toBeVisible();
+}
 async function launch() {
   app = await electron.launch({ args: [path.join(__dirname, '..', 'dist/main.js')], cwd: path.join(__dirname, '..'), env: { ...process.env, ...profile.env } });
   page = await waitForMainWindow(app);
@@ -20,6 +25,7 @@ test('header selection persists through IPC, reaches the execution radio and sur
     const draft = document.getElementById('unified-generated-content') as HTMLTextAreaElement;
     draft.value = '이 원고는 에이전트를 바꿔도 보존됩니다.';
   });
+  await revealEngines();
   await page.locator('[data-quick-agent="codex"]').click();
   await expect(page.locator('[data-quick-agent="codex"]')).toHaveAttribute('aria-pressed', 'true');
   await expect.poll(() => page.evaluate(async () => (await (window as any).api.getConfig()).primaryGeminiTextModel)).toBe('agent-codex');
@@ -38,6 +44,7 @@ test('settings and header stay in sync and connection management opens without s
   await expect(page.locator('#settings-modal')).not.toBeVisible();
   await expect(page.locator('[data-quick-agent="gemini"]')).toHaveAttribute('aria-pressed', 'true');
   await expect.poll(() => page.evaluate(async () => (await (window as any).api.getConfig()).primaryGeminiTextModel)).toBe('agent-gemini');
+  await revealEngines();
   await page.locator('[data-quick-connect]').click();
   await expect(page.locator('#login-manage-dialog')).toBeVisible();
   await expect(page.locator('#settings-modal')).not.toBeVisible();
@@ -51,11 +58,29 @@ test('settings and header stay in sync and connection management opens without s
   if (codexIsOnThisMachine) await expect(page.locator('[data-quick-agent="codex"]')).toContainText('연결됨');
 });
 
+test('short windows start with a compact summary, keyboard navigation returns there', async () => {
+  const toggle = page.locator('[data-quick-toggle]');
+  await page.setViewportSize({ width: 946, height: 820 });
+  await revealEngines();
+  await toggle.focus();
+  await page.setViewportSize({ width: 946, height: 733 });
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  await expect(page.locator('.quick-agent-options')).toBeHidden();
+  await expect(page.locator('[data-quick-refresh]')).toBeVisible();
+  expect((await page.locator('#quick-agent-selector').boundingBox())!.height).toBeLessThan(95);
+  await toggle.press('Enter');
+  await expect(page.locator('.quick-agent-options')).toBeVisible();
+  await page.locator('[data-quick-agent="codex"]').press('Escape');
+  await expect(toggle).toBeFocused();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+});
+
 test('header controls remain reachable in cream, dark and narrow layouts', async () => {
   await fs.mkdir(path.join(__dirname, '..', 'tmp'), { recursive: true });
   for (const [theme, width] of [['cream', 920], ['dark', 920], ['cream', 640]] as const) {
     await page.setViewportSize({ width, height: 820 });
     await page.locator('#theme-mode-select').selectOption(theme);
+    await revealEngines();
     await page.evaluate(() => window.scrollTo(0, 0));
     const root = await page.locator('#quick-agent-selector').boundingBox();
     const badge = await page.locator('#left-status-badges').boundingBox();
@@ -72,6 +97,7 @@ test('header controls remain reachable in cream, dark and narrow layouts', async
       await control.click();
       await expect(control).toHaveAttribute('aria-pressed', 'true');
       await expect(control).toBeEnabled();
+      await revealEngines();
       if (provider === 'muse-code') {
         await expect(control).toContainText('Muse Code');
         await expect(control).toHaveCSS('background-color', 'rgb(19, 83, 150)');
@@ -105,6 +131,7 @@ test('collapsed tools return the header width and leave every quick control clic
   await page.locator('#right-toolbar-toggle').click();
   await expect(page.locator('#right-floating-buttons')).toBeHidden();
   expect((await selector.boundingBox())!.width).toBeGreaterThan(expandedWidth + 200);
+  await revealEngines();
   await page.locator('[data-quick-agent="codex"]').click();
   await expect(page.locator('[data-quick-agent="codex"]')).toHaveAttribute('aria-pressed', 'true');
   await page.locator('[data-quick-connect]').click();

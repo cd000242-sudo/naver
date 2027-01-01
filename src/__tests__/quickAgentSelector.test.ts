@@ -35,6 +35,72 @@ function setup(model = 'agent-claude', failInitialRead = false) {
 }
 
 describe('main quick agent selection', () => {
+  it('summarizes the selected engine on short screens without saving and returns focus on Escape', async () => {
+    const size = vi.spyOn(window, 'matchMedia').mockReturnValue({ matches: true } as MediaQueryList);
+    try {
+      const c = setup('agent-codex');
+      await c.view.refresh();
+      const toggle = c.root.querySelector<HTMLButtonElement>('[data-quick-toggle]')!;
+      expect(toggle).toBeTruthy();
+      const group = c.root.querySelector<HTMLElement>('.quick-agent-options')!;
+      expect(toggle.getAttribute('aria-controls')).toBe(group.id);
+      expect(toggle.getAttribute('aria-expanded')).toBe('false');
+      expect(toggle.textContent).toMatch(/Codex.*연결됨.*변경/);
+      expect(group.hidden).toBe(true);
+      expect(c.root.querySelector<HTMLButtonElement>('[data-quick-refresh]')!.hidden).toBe(false);
+      toggle.focus();
+      toggle.click();
+      toggle.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+      expect(group.hidden).toBe(true);
+      toggle.click();
+      expect(group.hidden).toBe(false);
+      expect(toggle.getAttribute('aria-expanded')).toBe('true');
+      c.button('claude').focus();
+      c.button('claude').dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+      expect(group.hidden).toBe(true);
+      expect(document.activeElement).toBe(toggle);
+      expect(c.api.saveConfig).not.toHaveBeenCalled();
+      toggle.click();
+      c.button('claude').click();
+      await vi.waitFor(() => expect(toggle.textContent).toContain('Claude Code'));
+      expect(group.hidden).toBe(true);
+      expect(c.api.saveConfig).toHaveBeenCalledTimes(1);
+      toggle.click();
+      c.button('codex').click();
+      const editor = document.createElement('textarea');
+      document.body.append(editor);
+      editor.focus();
+      await vi.waitFor(() => expect(toggle.textContent).toContain('Codex'));
+      expect(document.activeElement).toBe(editor);
+    } finally { size.mockRestore(); }
+  });
+
+  it('keeps paid usage notices and connection errors in view while collapsed', async () => {
+    const c = setup('claude-opus');
+    await c.view.refresh();
+    const toggle = c.root.querySelector<HTMLButtonElement>('[data-quick-toggle]')!;
+    if (toggle.getAttribute('aria-expanded') === 'true') toggle.click();
+    expect(toggle.textContent).toMatch(/종량제.*키 필요/);
+    expect(c.root.querySelector('[role="status"]')!.textContent).toContain('청구');
+    expect(c.root.querySelector('[role="status"]')!.closest('[hidden]')).toBeNull();
+    c.api.getConfig.mockRejectedValueOnce(new Error('private'));
+    await c.view.refresh();
+    expect(c.root.querySelector('[role="status"]')!.textContent).toContain('불러오지 못했습니다');
+  });
+
+  it('retries the initial engine read from the visible refresh control', async () => {
+    const c = setup('agent-codex', true);
+    const toggle = c.root.querySelector<HTMLButtonElement>('[data-quick-toggle]')!;
+    const retry = c.root.querySelector<HTMLButtonElement>('[data-quick-refresh]')!;
+    await vi.waitFor(() => expect(retry.disabled).toBe(false));
+    expect(toggle.textContent).toContain('확인 못 함');
+    expect(c.button('codex').disabled).toBe(true);
+    retry.click();
+    await vi.waitFor(() => expect(toggle.textContent).toContain('Codex'));
+    expect(c.button('codex').disabled).toBe(false);
+    expect(c.api.saveConfig).not.toHaveBeenCalled();
+  });
+
   it('selects metered Opus with only the two engine fields and no Claude Code login', async () => {
     const c = setup('agent-codex');
     c.api.getConfig.mockImplementation(async () => ({

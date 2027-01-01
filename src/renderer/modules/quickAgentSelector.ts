@@ -59,11 +59,41 @@ async function quickAgentStatus(api: QuickAgentApi, provider: AgentLoginStatePro
 export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): { refresh: () => Promise<void>; destroy: () => void } {
   root.classList.add('quick-agent-selector');
   const heading = document.createElement('div'); heading.className = 'quick-agent-heading';
+  const toggle = document.createElement('button'); toggle.type = 'button'; toggle.dataset.quickToggle = 'true';
   const title = document.createElement('strong'); title.textContent = '글쓰기 엔진';
+  const current = document.createElement('span'); current.className = 'quick-agent-current';
+  const action = document.createElement('span'); action.className = 'quick-agent-action';
+  toggle.append(title, current, action);
   const recheck = document.createElement('button'); recheck.type = 'button'; recheck.dataset.quickRefresh = 'true';
-  recheck.textContent = '연결 상태 새로고침'; recheck.addEventListener('click', () => { void refreshStatuses(true); });
-  heading.append(title, recheck);
+  recheck.textContent = '연결 상태 새로고침';
+  recheck.addEventListener('click', () => {
+    if (!ready) void refresh();
+    else void refreshStatuses(true);
+  });
+  heading.append(toggle, recheck);
   const row = document.createElement('div'); row.className = 'quick-agent-options';
+  row.id = (root.id || 'quick-agent') + '-options';
+  toggle.setAttribute('aria-controls', row.id);
+  const compact = window.matchMedia('(max-height: 780px), (max-width: 700px)');
+  function expand(open: boolean): void {
+    row.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    action.textContent = open ? '접기 ▴' : '변경 ▾';
+  }
+  const onSize = () => {
+    if (row.contains(document.activeElement)) return;
+    expand(!compact.matches);
+  };
+  expand(!compact.matches);
+  compact.addEventListener?.('change', onSize);
+  toggle.addEventListener('click', () => expand(row.hidden));
+  const onEscape = (event: KeyboardEvent) => {
+    if (event.key !== 'Escape' || row.hidden) return;
+    event.stopPropagation();
+    expand(false);
+    toggle.focus();
+  };
+  root.addEventListener('keydown', onEscape);
   row.setAttribute('role', 'group'); row.setAttribute('aria-label', '글쓰기 엔진 선택');
   const note = document.createElement('p'); note.className = 'quick-agent-note'; note.setAttribute('role', 'status');
   let savedModel = '', activeModel = '', ready = false, busy = false, alive = true, configSequence = 0, statusSequence = 0;
@@ -83,12 +113,20 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
   connect.addEventListener('click', () => document.getElementById('open-login-manage')?.click());
   row.append(connect); root.replaceChildren(heading, row, note);
 
+  function describeSelection(): void {
+    const selected = controls.find(c => ready && quickAgentMatches(c.provider, activeModel));
+    current.textContent = selected
+      ? quickAgentName(selected.provider) + ' · ' + selected.status.textContent
+      : ready ? '환경설정의 엔진' : note.dataset.error === 'true' ? '확인 못 함' : '확인 중';
+  }
+
   function updateClaudeCard(config: QuickAgentConfig): void {
     if (config.primaryGeminiTextModel && isClaudeApiTextSelector(config.primaryGeminiTextModel)) lastClaudeModel = config.primaryGeminiTextModel;
     const card = controls.find(control => control.provider === 'claude-api')!;
     const hasKey = quickAgentHasClaudeKey(config);
     card.status.textContent = hasKey ? '키 등록' : '키 필요';
     card.status.dataset.tone = hasKey ? 'ok' : 'warn';
+    describeSelection();
     card.button.title = `${resolveTextModelProfile(lastClaudeModel).displayName} · ${hasKey ? '사용량에 따라 API 요금이 청구됩니다.' : '환경설정에서 Claude API 키를 등록해 주세요.'}`;
   }
 
@@ -100,6 +138,7 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
       control.button.disabled = busy || !ready;
     }
     root.setAttribute('aria-busy', String(busy)); note.dataset.error = String(error);
+    describeSelection();
     note.textContent = message ?? (ready
       ? (activeModel !== savedModel ? '환경설정에서 변경한 엔진입니다. 여기서 선택하면 바로 저장됩니다.'
         : isClaudeApiTextSelector(activeModel) ? `${resolveTextModelProfile(activeModel).displayName} · API 사용량에 따라 요금이 청구됩니다.`
@@ -120,11 +159,13 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
         } catch {
           if (alive && sequence === statusSequence) {
             control.status.textContent = '확인 못 함'; control.status.dataset.tone = 'unknown';
+            describeSelection();
           }
         }
         return;
       }
       control.status.textContent = '확인 중'; control.status.dataset.tone = 'unknown';
+      if (quickAgentMatches(control.provider, activeModel)) describeSelection();
       const chip = control.provider === 'muse'
         ? museWebStatusChip(await readMuseWebStatus(api))
         : control.provider === 'muse-code'
@@ -132,6 +173,7 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
         : agentLoginStateChip(agentLoginStateOfReply(await quickAgentStatus(api, control.provider, forceRefresh)));
       if (!alive || sequence !== statusSequence) return;
       control.status.textContent = chip.text; control.status.dataset.tone = chip.tone;
+      if (quickAgentMatches(control.provider, activeModel)) describeSelection();
     }));
     if (alive && sequence === statusSequence) recheck.disabled = false;
   }
@@ -153,6 +195,7 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
   async function refresh(): Promise<void> {
     if (!alive || busy) return;
     const sequence = ++configSequence;
+    if (!ready) paint();
     const statuses = refreshStatuses();
     try {
       const config = await api.getConfig();
@@ -166,7 +209,9 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
       if (adoptSaved) syncExecution(savedModel);
       paint();
     } catch {
-      if (alive && sequence === configSequence) paint('설정을 불러오지 못했습니다. 창을 다시 활성화해 재시도해 주세요.', true);
+      if (alive && sequence === configSequence) paint(ready
+        ? '설정을 불러오지 못했습니다. 창을 다시 활성화해 재시도해 주세요.'
+        : '설정을 불러오지 못했습니다. 연결 상태 새로고침을 눌러 주세요.', true);
     }
     await statuses;
   }
@@ -193,6 +238,11 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
       if (!alive) return;
       savedModel = model; activeModel = model;
       syncExecution(model);
+      if (compact.matches && !row.hidden) {
+        const restoreFocus = document.activeElement === document.body || row.contains(document.activeElement);
+        expand(false);
+        if (restoreFocus) toggle.focus({ preventScroll: true });
+      }
       paint(provider === 'claude-api' ? `${resolveTextModelProfile(model).displayName} 저장 완료 · 다음 글부터 API 사용량에 따라 요금이 청구됩니다.` : `${quickAgentName(provider)} 저장 완료 · 다음 글 생성부터 적용됩니다.`);
     } catch { paint(written ? '저장 확인을 완료하지 못했습니다. 다시 선택해 주세요.' : '저장하지 못했습니다. 이전 선택을 유지합니다. 다시 선택해 주세요.', true); }
     finally {
@@ -217,6 +267,8 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
   window.addEventListener('focus', onSaved);
   paint(); void refresh();
   return { refresh, destroy: () => {
+    compact.removeEventListener?.('change', onSize);
+    root.removeEventListener('keydown', onEscape);
     alive = false; window.removeEventListener('text-engine-saved', onSaved);
     document.removeEventListener('change', onRadio);
     window.removeEventListener('agent-account-changed', onAccount); window.removeEventListener('focus', onSaved);

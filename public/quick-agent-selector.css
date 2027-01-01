@@ -6,6 +6,12 @@ body:not(.right-tools-collapsed):has(#right-floating-buttons:not([hidden])) #qui
 html .quick-agent-heading button { border:1px solid var(--nv-line,#ccc); border-radius:8px; padding:5px 9px; color:var(--nv-ink,var(--text-strong)); background:var(--nv-card,var(--bg-secondary)); cursor:pointer; font-size:11px; }
 .quick-agent-heading button:disabled { opacity:.6; cursor:wait; }
 .quick-agent-options { display:flex; flex-wrap:wrap; gap:8px; align-items:stretch; }
+.quick-agent-options[hidden] { display:none; }
+html .quick-agent-heading [data-quick-toggle] { display:flex; align-items:center; flex-wrap:wrap; gap:5px 12px; min-height:34px; max-width:100%; text-align:left; }
+html .quick-agent-heading button:focus-visible { outline:2px solid var(--nv-green,#03a05b); outline-offset:3px; }
+html #quick-agent-selector:has(.quick-agent-options[hidden]) .quick-agent-heading { margin-bottom:0; }
+.quick-agent-current { font-size:12px; }
+.quick-agent-action { font-weight:700; }
 html .quick-agent-options button { display:flex; align-items:center; gap:8px; padding:10px 12px; min-height:42px; border:1px solid var(--nv-line,#ccc); border-radius:10px; background:var(--nv-card,var(--bg-secondary)); color:var(--nv-ink,var(--text-strong)); font:inherit; font-size:12px; cursor:pointer; }
 .quick-agent-options :where([data-quick-agent]) { --quick-agent-color:#42526b; }
 html .quick-agent-options [data-quick-agent] { flex:1 1 180px; justify-content:flex-start; border-color:color-mix(in srgb,var(--quick-agent-color) 65%,var(--nv-line,#ccc)); border-left:4px solid var(--quick-agent-color); background:color-mix(in srgb,var(--quick-agent-color) 10%,var(--nv-card,var(--bg-secondary))); font-weight:600; }
