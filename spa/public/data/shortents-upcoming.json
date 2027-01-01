@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T09:40:56.715Z",
+ "builtAt": "2027-01-01T09:51:01.294Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "한준호 영문 프로필 오류",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2027-01-01T08:13:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2027-01-01T08:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,46 +43,14 @@
    ]
   },
   {
-   "keyword": "장동혁",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T08:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신년인사회 생략한 장동혁 \"8월까지 임기 채울 것\"…사퇴 요구에 꿈쩍 ...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2027-01-01T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985117?sid=100"
-    },
-    {
-     "title": "[속보] 장동혁 “내년 8월까지 임기 채울 것”…한동훈·배현진 징계 불...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2027-01-01T09:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001241965?sid=100"
-    },
-    {
-     "title": "장동혁 '한동훈 재징계 방침'에 당내 반발‥\"대표가 분열 자초\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-01T09:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545795?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "문재인 사저 예방한 민주당 지도부",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T08:17:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T08:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,17 +75,56 @@
    ]
   },
   {
+   "keyword": "장동혁 서울역 시위",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T08:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신년인사회 생략한 장동혁 \"8월까지 임기 채울 것\"…사퇴 요구에 꿈쩍 ...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2027-01-01T09:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985117?sid=100"
+    },
+    {
+     "title": "국민의힘, 새해 현충원 참배...서울역 피켓 시위도",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T08:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454911?sid=100"
+    },
+    {
+     "title": "김민석은 '민생' 장동혁은 '투쟁'…새해부터 엇갈린 여야 수장 행보",
+     "press": "sisajournal.com",
+     "publishedAt": "2027-01-01T08:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000145492?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "육군 새해 첫 사격",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T08:13:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T08:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "육군, 정미년 새해 첫날 철원서 K9 12문 '전투형 포탄사격'",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-01T09:41:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270101000199"
+    },
     {
      "title": "K9 자주포 12문 일제히 사격‥육군, 새해 첫 포탄 사격훈련",
      "press": "imnews.imbc.com",
@@ -129,83 +136,45 @@
      "press": "the-today.com",
      "publishedAt": "2027-01-01T08:46:00.000Z",
      "link": "https://www.the-today.com/news/articleView.html?idxno=96035"
-    },
-    {
-     "title": "새해 첫날 K9 자주포 불 뿜었다…육군, 포탄 사격훈련 실시",
-     "press": "hankookilbo.com",
-     "publishedAt": "2027-01-01T08:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000975014?sid=100"
     }
    ]
   },
   {
-   "keyword": "오세훈 서울시당 신년인사회",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T08:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘차기 주자 1위’ 오세훈 “전대 출마 제약 없지만 그럴 일 없길”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2027-01-01T09:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003714226?sid=100"
-    },
-    {
-     "title": "신년인사회 생략한 장동혁 \"8월까지 임기 채울 것\"…사퇴 요구에 꿈쩍 ...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2027-01-01T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985117?sid=100"
-    },
-    {
-     "title": "장동혁 \"누구와 통합하자는 건가\"…오세훈 \"張, 포용력 발휘하길\"",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T08:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419669?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김밥",
+   "keyword": "최주환",
    "sources": [
     "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T09:07:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T08:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "안 오르는 게 없다… 외식 물가 김밥 5.4%·국민연금 10% 인상",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2027-01-01T09:40:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089642"
+     "title": "\"새로운 환경에서 뛰고 싶다고…\" 주전 밀려난 최주환 방출 요청 사실이...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2027-01-01T09:26:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/477/0000646428"
     },
     {
-     "title": "\"김밥 한 줄 3,923원…가격표 멈춘 채 4,000원 문턱\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-01T09:16:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798711"
+     "title": "최주환, 애초에 왜 2+1+1에 도장 찍었나?…'7경기의 서운함' 뒤에 가려진...",
+     "press": "maniareport.com",
+     "publishedAt": "2027-01-01T09:23:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/425/0000216568"
     },
     {
-     "title": "가장 가파르게 오른 외식은 '김밥'...만원 이하 메뉴는 3개뿐",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T09:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454922?sid=101"
+     "title": "[오피셜]방출 요청한 최주환, 키움은 이별 생각 없다…\"새해가 밝았으니...",
+     "press": "mhnse.com",
+     "publishedAt": "2027-01-01T09:02:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/445/0000503761"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 703,
+  "flagged": 705,
   "matched": 302,
   "avgLeadMin": 361,
   "recent": [
