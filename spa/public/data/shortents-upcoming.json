@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T09:08:04.540Z",
+ "builtAt": "2027-01-01T09:40:56.715Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "세무사 수석 부정행위",
+   "keyword": "한준호 영문 프로필 오류",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2027-01-01T07:41:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2027-01-01T08:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'AI 부정행위' 세무사 수석 합격자, 여자친구·가족에게 계정 20여 개 빌...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2027-01-01T09:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124940?sid=102"
+     "title": "한준호 장관 영문 프로필 오류...행안부 \"수정 중인 파일 노출\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T09:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454931?sid=102"
     },
     {
-     "title": "'세무냥이' 부정행위, 40대 여친이 도왔나…여친·가족 계정 20개 빌려",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T09:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462820?sid=102"
+     "title": "'학력 누락' 사과한 한준호, 영문 프로필에 '서울대 철학과' 표기 오류",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2027-01-01T09:10:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/01/2027010150068.html"
     },
     {
-     "title": "'AI 부정행위' 세무사 수석, 여친·가족에 계정 빌려 범행",
-     "press": "segyebiz.com",
-     "publishedAt": "2027-01-01T08:58:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20270101507807?OutUrl=naver"
+     "title": "한준호 이번엔 ‘서울대 철학과’?…행안부 “전임 장관 프로필 남은 것...",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-01T09:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005785847?sid=100"
     }
    ]
   },
@@ -47,200 +47,186 @@
    "sources": [
     "google"
    ],
-   "articles90": 15,
+   "articles90": 8,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2027-01-01T07:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[맞수토론] 장동혁 '노쇼 만찬' 떠올리며…면담 가능성 묻자 전부 'X'",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-01T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528422?sid=100"
-    },
-    {
-     "title": "진종오 \"장동혁, 결국 한동훈 죽이러…李에게 고마운 국민의힘 대표\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-01T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173198?sid=100"
-    },
-    {
-     "title": "김민석은 '민생' 장동혁은 '투쟁'…새해부터 엇갈린 여야 수장 행보",
-     "press": "sisajournal.com",
-     "publishedAt": "2027-01-01T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145492?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "사고",
-   "sources": [
-    "google"
-   ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2027-01-01T08:02:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "이서진, 제대로 사고 쳤다! 한지민 부글부글 (그냥사람친구)",
-     "press": "enews.imbc.com",
-     "publishedAt": "2027-01-01T09:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000333281"
-    },
-    {
-     "title": "강원도 고속도로 사고 잇따라…10여 명 경상",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-01T08:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324523?sid=102"
-    },
-    {
-     "title": "서울 경부고속도로 양재천교 인근에서 4중 추돌사고…4명 병원 이송",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-01T08:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661032?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 영문 프로필 오류",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2027-01-01T08:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 이번엔 '서울대 철학과'?…행안부 \"관리 소홀 사과\"",
-     "press": "sidae.com",
-     "publishedAt": "2027-01-01T09:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169934?sid=100"
-    },
-    {
-     "title": "한준호 ‘서울대 철학과’ 표기 오류···행안부 “장관 프로필 수정 중...",
-     "press": "khan.co.kr",
-     "publishedAt": "2027-01-01T08:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003492689?sid=100"
-    },
-    {
-     "title": "한준호 학력에 '서울대 철학과'…영문 프로필 오류 고개 숙였다",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-01T08:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278194?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "지난해 수출 1조1931억달러",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2027-01-01T07:52:00.000Z",
+   "firstArticleAt": "2027-01-01T08:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "수출 1조 달러 시대…영일만항, 새해 도약 모색",
-     "press": "kbmaeil.com",
-     "publishedAt": "2027-01-01T08:58:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20270101500082"
+     "title": "신년인사회 생략한 장동혁 \"8월까지 임기 채울 것\"…사퇴 요구에 꿈쩍 ...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2027-01-01T09:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985117?sid=100"
     },
     {
-     "title": "[데일리안 오늘뉴스 종합] 수출 사상 첫 1조달러 돌파…이 대통령 “양...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-01T08:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173200?sid=100"
+     "title": "[속보] 장동혁 “내년 8월까지 임기 채울 것”…한동훈·배현진 징계 불...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2027-01-01T09:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001241965?sid=100"
     },
     {
-     "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞",
-     "press": "hankyung.com",
-     "publishedAt": "2027-01-01T08:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005372258?sid=101"
+     "title": "장동혁 '한동훈 재징계 방침'에 당내 반발‥\"대표가 분열 자초\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-01T09:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545795?sid=100"
     }
    ]
   },
   {
-   "keyword": "SBS 연기대상",
+   "keyword": "문재인 사저 예방한 민주당 지도부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T08:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "민주당 내홍 속 김민석 만난 文 \"당내 단결이 우선돼야\"",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-01T09:24:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462918"
+    },
+    {
+     "title": "민주당 지도부, 문 전 대통령 예방",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-01T09:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016531824?sid=100"
+    },
+    {
+     "title": "문재인, 김민석 만나 “당내 분란에 경제 성과 묻혀”… 국민 신뢰 회복...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2027-01-01T08:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000088999?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "육군 새해 첫 사격",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T08:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "K9 자주포 12문 일제히 사격‥육군, 새해 첫 포탄 사격훈련",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-01T09:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545797?sid=100"
+    },
+    {
+     "title": "새해 첫날 철원서 K9 자주포 12문 일제히 불 뿜었다",
+     "press": "the-today.com",
+     "publishedAt": "2027-01-01T08:46:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=96035"
+    },
+    {
+     "title": "새해 첫날 K9 자주포 불 뿜었다…육군, 포탄 사격훈련 실시",
+     "press": "hankookilbo.com",
+     "publishedAt": "2027-01-01T08:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000975014?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "오세훈 서울시당 신년인사회",
    "sources": [
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T07:50:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T08:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'닥터X' 김지원이 김지원했다..'SBS 연기대상' 2관왕 저력",
-     "press": "starnewskorea.com",
-     "publishedAt": "2027-01-01T09:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003499582"
+     "title": "‘차기 주자 1위’ 오세훈 “전대 출마 제약 없지만 그럴 일 없길”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2027-01-01T09:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003714226?sid=100"
     },
     {
-     "title": "‘쪼개기 시상’ 지적 나온 SBS, 장나라의 눈물은 빛났던 이유 [왓IS]",
-     "press": "isplus.com",
-     "publishedAt": "2027-01-01T08:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003549509"
+     "title": "신년인사회 생략한 장동혁 \"8월까지 임기 채울 것\"…사퇴 요구에 꿈쩍 ...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2027-01-01T09:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985117?sid=100"
     },
     {
-     "title": "원현준, '김부장'으로 SBS 연기대상 조연상…연기 인생 첫 트로피",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-01T08:30:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798734"
+     "title": "장동혁 \"누구와 통합하자는 건가\"…오세훈 \"張, 포용력 발휘하길\"",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-01T08:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014419669?sid=100"
     }
    ]
   },
   {
-   "keyword": "트럼프 이란 공격 재개 검토",
+   "keyword": "김밥",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2027-01-01T08:12:00.000Z",
+   "firstArticleAt": "2027-01-01T09:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "쿠바 이어 이란까지?…미국 두 개의 전쟁 우려",
-     "press": "theopiniontimes.news",
-     "publishedAt": "2027-01-01T09:03:00.000Z",
-     "link": "https://theopiniontimes.news/%eb%af%b8%ea%b5%ad-%eb%91%90-%ea%b0%9c%ec%9d%98-%ec%a0%84%ec%9f%81-%ec%9a%b0%eb%a0%a4-%ec%bf%a0%eb%b0%94-%ec%9d%b4%ec%96%b4-%ec%9d%b4%eb%9e%80/"
+     "title": "안 오르는 게 없다… 외식 물가 김밥 5.4%·국민연금 10% 인상",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2027-01-01T09:40:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089642"
     },
     {
-     "title": "이스라엘군 이란 보복 경계 격상…휴전 뒤 공습 압박하던 이스라엘 대신...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-01T08:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188305"
+     "title": "\"김밥 한 줄 3,923원…가격표 멈춘 채 4,000원 문턱\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-01T09:16:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798711"
     },
     {
-     "title": "트럼프 \"이란 못되게 굴고 있어\"... 이란 \"전쟁 준비 돼 있다\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2027-01-01T08:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002541383?sid=104"
+     "title": "가장 가파르게 오른 외식은 '김밥'...만원 이하 메뉴는 3개뿐",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T09:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454922?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 699,
-  "matched": 299,
-  "avgLeadMin": 331,
+  "flagged": 703,
+  "matched": 302,
+  "avgLeadMin": 361,
   "recent": [
+   {
+    "keyword": "대한항공 단체전 2연패",
+    "hitKeyword": "대한항공 2위 탈환",
+    "hitAt": "2027-01-01T18:30:00+09:00",
+    "leadMin": 5424
+   },
+   {
+    "keyword": "가격",
+    "hitKeyword": "테슬라 새해 가격 인상",
+    "hitAt": "2027-01-01T18:30:00+09:00",
+    "leadMin": 4584
+   },
+   {
+    "keyword": "SBS 연기대상",
+    "hitKeyword": "소지섭 SBS 대상",
+    "hitAt": "2027-01-01T18:30:00+09:00",
+    "leadMin": 42
+   },
    {
     "keyword": "2027시즌 역대 최대",
     "hitKeyword": "한국 수출 역대 최대",
@@ -282,24 +268,6 @@
     "hitKeyword": "김연경 연예대상 수상",
     "hitAt": "2026-12-30T16:30:00+09:00",
     "leadMin": 8
-   },
-   {
-    "keyword": "노란우산 개인정보 추가 유출",
-    "hitKeyword": "노란우산 정보 유출",
-    "hitAt": "2026-12-30T16:00:00+09:00",
-    "leadMin": 48
-   },
-   {
-    "keyword": "2026 mbc 방송연예대상",
-    "hitKeyword": "김연경 MBC 대상",
-    "hitAt": "2026-12-30T16:00:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "이재명 공공기관 이전",
-    "hitKeyword": "공공기관 AI 민원 지침",
-    "hitAt": "2026-12-30T15:30:00+09:00",
-    "leadMin": 1850
    }
   ]
  }
