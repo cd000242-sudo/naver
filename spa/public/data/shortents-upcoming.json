@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T16:33:53.592Z",
+ "builtAt": "2027-01-01T16:43:57.211Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,81 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "나 혼자 산다 이엘",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T15:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'수백만 원 공예품' 3층집, 1층 열자 '옷 무덤'…이엘 \"영원히 정리되지...",
-     "press": "jemin.com",
-     "publishedAt": "2027-01-01T16:12:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856813"
-    },
-    {
-     "title": "이엘, 진짜 사원증 공개 \"월급 받고 주차 등록, 소속감 생겨 좋아\"",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-01T15:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004480258"
-    },
-    {
-     "title": "\"이소라를 말해야 했는데..\" 김신영, 초보DJ 이엘 앞 '아찔' 실수담 오픈",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-01T15:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005661133"
-    }
-   ]
-  },
-  {
-   "keyword": "임영웅 더 시즌즈 신년 특집",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T15:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“왜 이렇게 잘해?” 성시경도 놀랐다…현봉식 노래에 숨겨진 임영웅의...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-01T16:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291298"
-    },
-    {
-     "title": "임영웅, 더 시즌즈 출연해 성시경과 '슬픈 인연' 듀엣",
-     "press": "jnilbo.com",
-     "publishedAt": "2027-01-01T15:53:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102347"
-    },
-    {
-     "title": "'더 시즌즈' 고막남친 현봉식·임영웅 절친…신년 특집 눈길",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-01T15:30:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640657"
-    }
-   ]
-  },
-  {
-   "keyword": "서울역 KTX 선로충돌",
+   "keyword": "서울역 진입하던 선로",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T15:13:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2027-01-01T15:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,28 +43,60 @@
    ]
   },
   {
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T15:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'수백만 원 공예품' 3층집, 1층 열자 '옷 무덤'…이엘 \"영원히 정리되지...",
+     "press": "jemin.com",
+     "publishedAt": "2027-01-01T16:12:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856813"
+    },
+    {
+     "title": "이엘, 진짜 사원증 공개 \"월급 받고 주차 등록, 소속감 생겨 좋아\"",
+     "press": "sportschosun.com",
+     "publishedAt": "2027-01-01T15:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004480258"
+    },
+    {
+     "title": "'나혼산' 이엘, 냉털 우동으로 0.5 배속 저녁식사...여유로운 하루 마무...",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T15:18:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794222"
+    }
+   ]
+  },
+  {
    "keyword": "ai 데이터 센터",
    "sources": [
     "google"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 2,
+   "press": 3,
    "firstArticleAt": "2027-01-01T15:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[신년사] 두산 박정원 \"적기 투자·실행으로 AI 시대 성장 기회 선점\"",
+     "press": "apnews.kr",
+     "publishedAt": "2027-01-01T16:40:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054834"
+    },
+    {
      "title": "최태원 “반도체발 성장 선순환”…박정원 “AI 성장 맞춰 적기 투자”",
      "press": "joongang.co.kr",
      "publishedAt": "2027-01-01T16:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/353/0000057851?sid=102"
-    },
-    {
-     "title": "“AI로 근본부터 재설계” “판 바꿔 신시장 개척하라”",
-     "press": "chosun.com",
-     "publishedAt": "2027-01-01T15:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018838?sid=101"
     },
     {
      "title": "우주 데이터센터 구축, 스타트업도 허가 받아",
