@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T22:05:56.772Z",
+ "builtAt": "2027-01-01T22:16:00.038Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2027-01-01T20:46:00.000Z",
+   "articles90": 10,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2027-01-01T21:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 해킹에 美 5개 주 ‘사이버 비상사태’ 선포...주방위군 투입까지",
-     "press": "kyeonggi.com",
-     "publishedAt": "2027-01-01T22:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000139091?sid=104"
+     "title": "AI 해킹에 美 행정망 속수무책…복지·급여 마비에 5개 주 비상사태 선...",
+     "press": "joseilbo.com",
+     "publishedAt": "2027-01-01T22:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002397304?sid=104"
+    },
+    {
+     "title": "[인사이트 뉴스] AI 해킹 공포 확산…미국·유럽·일본 은행권 비상, 금...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2027-01-01T22:08:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10295"
     },
     {
      "title": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
      "press": "mt.co.kr",
      "publishedAt": "2027-01-01T22:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005462861?sid=104"
-    },
-    {
-     "title": "AI 활용 해킹 확산에 미국 5개 주 ‘사이버 비상사태’ 선포",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-01T21:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005785868?sid=104"
     }
    ]
   },
   {
-   "keyword": "나 혼자 산다 이엘",
+   "keyword": "중국",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T21:06:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "중국 AI법, 해외 기업에도 적용한다…수출통제·대응 조치 근거 담아",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2027-01-01T22:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002253976?sid=105"
+    },
+    {
+     "title": "\"방어용 드론 시설\"‥\"중국 의존 역량 강화\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-01T22:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545851?sid=104"
+    },
+    {
+     "title": "쿠바 드론 개발 도운 중국…美정보기관, 4곳 기밀정보 공개",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-01T22:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661078?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "나 혼자 산다 배우 이엘",
    "sources": [
     "daum"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 3,
    "press": 5,
-   "firstArticleAt": "2027-01-01T20:44:00.000Z",
+   "firstArticleAt": "2027-01-01T20:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'나 혼자 산다' 이엘, 인왕산 집-외계인 공포 영화 분위기?",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-01T22:12:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97851"
+    },
+    {
+     "title": "'나 혼자 산다' 이엘, 고교 자퇴 검정고시 소신",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-01T22:06:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97850"
+    },
     {
      "title": "'나 혼자 산다' 이엘, 인왕산 집에서 로봇 청소기 애정 각별",
      "press": "mediafine.co.kr",
      "publishedAt": "2027-01-01T22:02:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97849"
-    },
-    {
-     "title": "'나 혼자 산다' 이엘, 서울 한복판서 시골 감성 만끽…인왕산 복층집 공...",
-     "press": "stoo.com",
-     "publishedAt": "2027-01-01T21:52:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110659691472"
-    },
-    {
-     "title": "이엘, 박하선 후임 DJ 두 달…사원증에 월급까지 받고 신났다",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-01T21:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291301"
     }
    ]
   },
@@ -105,11 +137,43 @@
      "link": "https://m.sports.naver.com/wfootball/article/411/0000092257"
     }
    ]
+  },
+  {
+   "keyword": "이엘 인왕산 집 공개",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 2,
+   "firstArticleAt": "2027-01-01T21:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'나 혼자 산다' 이엘, 인왕산 집-외계인 공포 영화 분위기?",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-01T22:12:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97851"
+    },
+    {
+     "title": "'나 혼자 산다' 이엘, 고교 자퇴 검정고시 소신",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-01T22:06:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97850"
+    },
+    {
+     "title": "'나 혼자 산다' 이엘, 인왕산 집에서 로봇 청소기 애정 각별",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-01T22:02:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97849"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 764,
+  "flagged": 767,
   "matched": 361,
   "avgLeadMin": 522,
   "recent": [
