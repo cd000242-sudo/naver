@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T21:35:45.189Z",
+ "builtAt": "2027-01-01T21:45:49.289Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,111 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "더 시즌즈 임영웅 출연",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T20:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임영웅, 더 시즌즈 접수",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2027-01-01T21:34:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701020012"
+    },
+    {
+     "title": "“저 자세로 노래한다고?” 임영웅, 쭈그려 앉아서도 완벽한 라이브..발...",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-01T21:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005661154"
+    },
+    {
+     "title": "임영웅, 성시경 시청자 다 속인 대국민 사기극‥현봉식 당장 데뷔할 노...",
+     "press": "newsen.com",
+     "publishedAt": "2027-01-01T21:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001202235"
+    }
+   ]
+  },
+  {
+   "keyword": "2027년 1월 2일 운세",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 운세] 2027년 1월 2일 (토) 띠별운세 '남은 재료에서 다음 한 끼...",
+     "press": "dailypop.kr",
+     "publishedAt": "2027-01-01T21:30:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106349"
+    },
+    {
+     "title": "[오늘의 운세] 2027년 1월 2일 띠별 운세",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-01T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433757?sid=103"
+    },
+    {
+     "title": "[오늘의 운세] 2027년 1월 2일 별자리 운세",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-01T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433758?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "엄지성",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T20:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'미친 활약' 엄지성, 리그 8호골에 최고 평점 '9.2점'",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2027-01-01T21:38:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250001.html"
+    },
+    {
+     "title": "'기회창출 3회+최다 슈팅 6회' 엄지성의 환상 감아 차기→또 최고 평점...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2027-01-01T21:00:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000092257"
+    },
+    {
+     "title": "엄지성의 '미친 상승세'...스완지 발등에 불 떨어졌다! 英 매체 '연봉 인...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2027-01-01T20:17:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/117/0004137816"
+    }
+   ]
+  },
   {
    "keyword": "영국 담배 판매 금지",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-01T20:44:00.000Z",
    "exclusive": false,
@@ -45,7 +141,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 760,
+  "flagged": 763,
   "matched": 357,
   "avgLeadMin": 525,
   "recent": [
