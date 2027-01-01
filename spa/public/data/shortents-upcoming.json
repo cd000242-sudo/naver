@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T13:52:53.238Z",
+ "builtAt": "2027-01-01T14:02:56.922Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "트럼프 미국 공장 우대관세",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T12:24:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T12:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,137 +43,41 @@
    ]
   },
   {
-   "keyword": "전현무계획5 김연자",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T12:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김연자 “학교로 돌아갔더니 정학”…중학생 딸에게 서울행 권한 아버지...",
-     "press": "mhnse.com",
-     "publishedAt": "2027-01-01T13:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000503795"
-    },
-    {
-     "title": "'전현무계획5' 곽준빈, 김연자에 \"현무 형보다 동생?\"..나이 듣고 깜짝[...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2027-01-01T13:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003499622"
-    },
-    {
-     "title": "'엔카의 여왕' 김연자 원픽은 홍지윤…일대일 가르침에 감탄 \"스펀지, 바...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T13:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095342"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T12:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北 탄도미사일 요격 성공 주장…김정은 \"관건적 돌파구 열어\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2027-01-01T12:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000197207?sid=104"
-    },
-    {
-     "title": "北, 대규모 신년 행사 개최… 김정은 “국력 한층 높아졌다”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2027-01-01T12:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001215261?sid=100"
-    },
-    {
-     "title": "김정은 주애 공연 관람…왜 또 관람석 중앙에 앉았나",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-01T12:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316159"
-    }
-   ]
-  },
-  {
-   "keyword": "대통령 신년사 양극화",
+   "keyword": "한준호 서울대 철학과?",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2027-01-01T12:26:00.000Z",
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T12:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신년사에 9번 등장한 '양극화'...이 대통령 \"사회적 재난\" [자막뉴스]",
+     "title": "한준호 학력에 '서울대' 표기…행안부 \"전임 장관 프로필 수정 중 임시...",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-01T13:52:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462964"
+    },
+    {
+     "title": "한준호 장관 영문 프로필 오류...행안부 \"수정 중인 파일 노출\"",
      "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T13:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454965?sid=100"
+     "publishedAt": "2027-01-01T13:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454966?sid=102"
     },
     {
-     "title": "이 대통령, 새해 화두는 '양극화 해소'...\"통합 앞장설 것\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T13:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454961?sid=100"
-    },
-    {
-     "title": "[신년사] 이 대통령 \"양극화는 사회적 재난\"…'민생 역전' 승부수",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2027-01-01T12:26:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726948"
-    }
-   ]
-  },
-  {
-   "keyword": "ai 데이터 센터",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2027-01-01T12:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[신년사] 박정원 두산그룹 회장 \"적기 투자와 차질 없는 실행으로 AI시대...",
-     "press": "webeconomy.co.kr",
-     "publishedAt": "2027-01-01T12:50:00.000Z",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436490"
-    },
-    {
-     "title": "[AI, 전남광주에 묻다] 800조 반도체 프로젝트…미래 산업 생태계 ‘성큼...",
-     "press": "kwangju.co.kr",
-     "publishedAt": "2027-01-01T12:36:00.000Z",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1798806600806826277"
-    },
-    {
-     "title": "[신년사] 정재헌 SK텔레콤 CEO, 통신 AI 전환·사업화 확대·신뢰 강화 3...",
-     "press": "webeconomy.co.kr",
-     "publishedAt": "2027-01-01T12:32:00.000Z",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436488"
+     "title": "한준호 영문 프로필에 '서울대 철학과'…행안부 \"수정 중 임시 파일 노...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2027-01-01T12:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124956?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 741,
+  "flagged": 742,
   "matched": 327,
   "avgLeadMin": 444,
   "recent": [
