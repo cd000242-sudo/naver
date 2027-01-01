@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2027-01-01T01:39:11.711Z",
+  "publishedAt": "2027-01-01T09:50:35.718Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
-    "issues": 18,
+    "issues": 17,
     "candidates": 240,
-    "niche": 1,
-    "preemption": 6,
+    "niche": 0,
+    "preemption": 4,
     "pending": 0
   },
   "freeSample": {
@@ -140,17 +140,347 @@
           52
         ],
         "label": "❄️ 시즌성",
-        "recommendation": "시즌 임박 신호. 2주 안에 작성해서 시즌 동안 트래픽 확보"
+        "recommendation": "시즌 임박 신호. 2주 안에 작성해서 시즌 동안 트래픽 확보",
+        "measuredAt": "2027-01-01T09:50:36.285Z"
       },
       "kinCount": 1,
       "kinTop": null,
       "monetize": null,
       "measuredAt": "2027-01-01T01:37:23.772Z",
       "recommendationStatus": "recommend",
-      "exclusionReason": null
+      "exclusionReason": null,
+      "carried": true
     }
   ],
   "observations": [
+    {
+      "keyword": "행안부 킥스 뜻",
+      "issue": "행안부",
+      "topic": "행안부",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 38,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "declining",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 38",
+        "선점 후보 — 경쟁 문서 38건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "행안부가 한준호 장관의 '서울대 철학과' 학력 오기를 사과했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": {
+        "seo": {
+          "text": "행안부 킥스 뜻 형사사법정보시스템 KICS와 형사사법포털 차이",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "행안부 킥스 뜻 찾다가 형사사법포털 킥스랑 같은 건지 은근히 헷갈리네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": {
+        "verdict": "bad",
+        "points": [
+          {
+            "text": "[만족 조건] 실측 검색어 '행안부 킥스 뜻'은 '뜻'으로 끝난다. 검색자가 원하는 것은 도구 URL, 구매처, 절차가 아니라 용어 정의다. 킥스는 보통 형사사법정보시스템(KICS)을 가리키므로, 이 풀이와 행안부가 왜 함께 언급되는지 한두 문장만 얻으면 만족한다."
+          },
+          {
+            "text": "[의미 혼선] '킥스'는 보험사 지급여력제도(K-ICS)를 부르는 말이기도 하다. 그러나 '행안부 킥스 뜻'에는 '행안부'가 붙어 있어 보험 쪽보다 행정·수사기관 시스템 쪽 의도로 읽는 것이 자연스럽다. 보험 광고를 노리고 K-ICS로 끌고 가면 검색 의도와 어긋나 이탈할 가능성이 크다. 다만 검색어만으로 의도를 확정할 수는 없다."
+          },
+          {
+            "text": "[광고 클릭 상태] '행안부 킥스 뜻'에는 가격, 비교, 신청, 추천처럼 지출이나 선택을 앞둔 단어가 없다. 뉴스나 문서에서 본 낯선 용어를 확인하는 상태에 가까워 광고를 누를 동기가 약하다. 문맥상 법률 상담, 공무원 수험, IT 시스템 광고나 개인 관심사 기반 광고가 뜰 법하지만, 용어 뜻을 찾는 사람의 당장 필요와는 맞지 않는다."
+          },
+          {
+            "text": "[체류 시간] '행안부 킥스 뜻'은 한 줄 얻고 나가는 검색이다. 정의가 검색 결과 요약이나 AI 답변에서 바로 풀리면 글을 클릭하지 않을 수도 있다. 답을 글 아래에 숨겨 체류를 늘리려 하면 되돌아가기만 늘어난다."
+          }
+        ],
+        "angle": "단독 글은 쓰지 말고, 쓴다면 형사사법포털(KICS) 이용 글의 도입부 한 단락으로 흡수한다. 첫 문장에서 킥스의 뜻과 보험 K-ICS와의 차이를 바로 밝히고, 행안부와의 관계는 공식 자료로 확인해 적은 뒤, 내 사건 조회 방법과 조회가 안 될 때의 확인 사항처럼 읽어야 풀리는 절차로 넘어간다. 단, 이 절차 수요는 이번 실측 값에 없으므로 '형사사법포털"
+      },
+      "measuredAt": "2027-01-01T09:49:19.979Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "한준호 영문 프로필",
+      "issue": "한준호 영문 프로필",
+      "topic": "한준호 영문 프로필",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 44,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 44",
+        "선점 후보 — 경쟁 문서 44건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "행안부가 한준호 장관 영문 프로필의 학력 오기를 사과했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "한준호 영문 프로필 오류, 서울대 철학과 학력 표기와 행안부 해명",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "한준호 영문 프로필 보다 보면 아나운서 시절 이력에서 한 번 멈추게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "한준호 프로필",
+          "searchVolume": 634900,
+          "frame": "generic"
+        },
+        {
+          "keyword": "한준호 아나운서",
+          "searchVolume": 87200,
+          "frame": "generic"
+        },
+        {
+          "keyword": "한준호 의원 프로필",
+          "searchVolume": 76380,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "한준호 프로필",
+          "searchVolume": 634900,
+          "documentCount": 3521,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "한준호 아나운서",
+          "searchVolume": 87200,
+          "documentCount": 4936,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "한준호 의원 프로필",
+          "searchVolume": 76380,
+          "documentCount": 2794,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "한준호 나이",
+          "searchVolume": 66610,
+          "documentCount": 2560,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "한준호 학력",
+          "searchVolume": 50320,
+          "documentCount": 9542,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "한준호 장관 프로필",
+          "searchVolume": 1300,
+          "documentCount": 2772,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "한준호 장관 학력",
+          "searchVolume": 150,
+          "documentCount": 8744,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2027-01-01T09:49:19.979Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "그록5 AAII",
+      "issue": "그록 5",
+      "topic": "그록 5",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 64,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 64",
+        "선점 후보 — 경쟁 문서 64건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "그록 5 베타가 공개돼 지능지수 세계 4위에 올랐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "그록5 AAII 세계 4위, 구글 제친 점수와 오푸스 5.6과 5점 차이 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "그록5 AAII 4위라는데 오푸스랑 5점 차이가 의외로 다른 데서 갈리네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2027-01-01T09:49:19.979Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "그록5 오푸스 비교",
+      "issue": "그록 5",
+      "topic": "그록 5",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 145,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 145",
+        "선점 후보 — 경쟁 문서 145건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "그록 5 베타가 공개돼 지능지수 세계 4위에 올랐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "구매 검토",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "그록5 오푸스 비교, 종합 점수 5점 차이와 베타 성능·가격 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "그록5 오푸스 비교 5점 차이만 보고 고르면 의외로 놓치는 게 있더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2027-01-01T09:49:19.979Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "바이트댄스 유한책임회사",
       "issue": "바이트댄스",
@@ -275,90 +605,8 @@
       "monetize": null,
       "measuredAt": "2027-01-01T01:37:23.772Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "행안부 킥스 뜻",
-      "issue": "행안부",
-      "topic": "행안부",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 38,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "declining",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 38",
-        "선점 후보 — 경쟁 문서 38건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "이천·용인·평택의 보통교부세 미지급과 한준호 장관의 민생 정책 메시지가 보도됐다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "정보",
-      "adsenseFit": true,
-      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
-      "titles": {
-        "seo": {
-          "text": "행안부 킥스 뜻 형사사법정보시스템 KICS와 형사사법포털 차이",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "행안부 킥스 뜻 찾다가 형사사법포털까지 왔다면 의외로 여기서 많이들 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": {
-        "verdict": "bad",
-        "points": [
-          {
-            "text": "[만족 조건] 실측 검색어 '행안부 킥스 뜻'은 '뜻'으로 끝나는 정의 확인형이다. 검색자가 원하는 것은 '킥스(KICS)=형사사법정보시스템, 경찰·검찰·법원 등이 수사·재판 정보를 전자적으로 처리하는 시스템'이라는 한두 문장이다. 도구 URL, 구매처, 신청 절차를 찾는다는 신호는 검색어 안에 없다."
-          },
-          {
-            "text": "[의도의 모호함] '행안부 킥스 뜻'에서 유일하게 설명이 더 필요한 부분은 '행안부'다. 킥스는 통상 법무부·검찰·경찰·법원 쪽 시스템으로 알려져 있어, 뉴스나 공문에서 행안부와 함께 언급된 것을 보고 검색했을 가능성이 있다. 다만 이는 추정이며, 같이 검색되는 확인된 검색어가 '(없음)'이라 검증할 수 없다."
-          },
-          {
-            "text": "[광고 클릭 상태] '행안부 킥스 뜻'에는 가격, 비교, 신청, 상담처럼 돈을 쓰려는 단어가 없다. 문맥상 형사사건 변호사·법률상담 광고가 붙을 수는 있지만, 용어 뜻을 묻는 사람은 사건 당사자라는 근거가 없어 클릭 동기가 약하다. 그 외에는 키워드와 무관한 개인 맞춤형 광고가 뜰 법하다."
-          },
-          {
-            "text": "[체류 시간] '뜻' 검색은 한 줄 얻고 나가는 유형이다. 검색 결과의 요약이나 AI 답변만으로 해결될 수 있어 글을 클릭하지 않을 위험도 크다. '행안부'와의 관계 설명이 읽을거리가 될 수는 있으나, 몇 문단이면 끝나 오래 붙잡기 어렵다."
-          }
-        ],
-        "angle": "단독 글로는 쓰지 말고, 쓴다면 '형사사법포털(KICS)에서 내 사건 조회하는 방법' 같은 절차형 글의 한 단락으로 넣어라. 첫머리에서 킥스의 뜻과 행안부가 함께 언급되는 이유를 공식 자료로 확인해 짧게 답하고, 본문은 조회 대상, 본인인증, 조회가 안 될 때의 대처로 구성한다. 단, 이 절차형 주제의 수요는 현재 실측 값에 없으므로 별도 키워드 조회로 먼"
-      },
-      "measuredAt": "2027-01-01T01:37:23.772Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "화웨이 한문뜻",
@@ -476,7 +724,8 @@
       },
       "measuredAt": "2027-01-01T01:37:23.772Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "권오갑 총재 과제",
@@ -542,7 +791,8 @@
       "monetize": null,
       "measuredAt": "2027-01-01T01:37:23.772Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "중기부 수당 지급일",
@@ -614,7 +864,8 @@
       "monetize": null,
       "measuredAt": "2027-01-01T01:37:23.772Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "오라클 년수",
@@ -724,7 +975,8 @@
       "monetize": null,
       "measuredAt": "2027-01-01T01:37:23.772Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "화웨이 퓨라 그립톡",
@@ -2484,3044 +2736,35 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "애지봇 노라 얼굴",
-      "issue": "애지봇",
-      "topic": "애지봇",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 5,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 5",
-        "선점 후보 — 경쟁 문서 5건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "중국 애지봇이 세계 최초를 내세운 로봇 아이돌 '노라'를 공개해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "애지봇 노라 얼굴 공개, 키 174㎝·49㎏ 중국 아이돌 로봇",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "애지봇 노라 얼굴 낯익다 했더니 키 174㎝ 아이돌 로봇이라네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 로봇",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "documentCount": 819,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "documentCount": 1195,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "채널코퍼레이션 최시원",
-      "issue": "채널코퍼레이션",
-      "topic": "채널코퍼레이션",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 275,
-      "documentCountMeasured": true,
-      "searchVolume": 90,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 90",
-        "문서수 275",
-        "선점 후보 — 경쟁 문서 275건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "채널코퍼레이션이 개인용 AI 비서 '모모'의 내달 출시와 9개 기업 파트너십을 알려서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "채널코퍼레이션 최시원 채널톡 AI 비서 모모 9개사 연동·출시 시점",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "채널코퍼레이션 최시원 찾다 보니 투자 얘기보다 채널톡 모모에 더 눈이 가네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "채널코퍼레이션 채용",
-          "searchVolume": 170,
-          "frame": "generic"
-        },
-        {
-          "keyword": "채널코퍼레이션 연봉",
-          "searchVolume": 90,
-          "frame": "generic"
-        },
-        {
-          "keyword": "채널코퍼레이션 투자",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "채널코퍼레이션 채용",
-          "searchVolume": 170,
-          "documentCount": 2844,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "채널코퍼레이션 연봉",
-          "searchVolume": 90,
-          "documentCount": 935,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "채널코퍼레이션 투자",
-          "searchVolume": 10,
-          "documentCount": 16739,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": {
-        "series": [
-          71,
-          0,
-          71,
-          71,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          71,
-          71,
-          100,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "label": "📉 단발성",
-        "recommendation": "회피! 지난 며칠 폭발 후 급락 중. 글 써도 유입 없음"
-      },
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "애지봇 노라",
-      "issue": "애지봇",
-      "topic": "애지봇",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 12,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 12",
-        "선점 후보 — 경쟁 문서 12건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "중국 애지봇이 세계 최초를 내세운 로봇 아이돌 '노라'를 공개해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "애지봇 노라 세계 최초 AI 아이돌 로봇 키 174㎝·49㎏ 공개",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "애지봇 노라 프로필 보다가 애지봇 상장 얘기까지 찾아보게 되더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "documentCount": 958,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "documentCount": 819,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "documentCount": 1195,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 가격",
-          "searchVolume": 10,
-          "documentCount": 1301,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "최민희 가처분 심문기일",
-      "issue": "최민희",
-      "topic": "최민희",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "next-wave",
-      "originReason": "법원 심리가 언제 열리는지 궁금",
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 23,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 23",
-        "선점 후보 — 경쟁 문서 23건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "next-wave",
-          "text": "다음 물결 — 법원 심리가 언제 열리는지 궁금"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "최민희 의원이 '당원권 정지 2년' 징계의 효력을 멈춰달라며 가처분을 신청해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "최민희 가처분 심문기일 당원권 정지 2년 징계 효력정지 신청 쟁점",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "최민희 가처분 심문기일 전에 당원권 정지 2년 효력부터 많이들 헷갈리네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "최민희 가처분",
-          "searchVolume": 170,
-          "frame": "generic"
-        },
-        {
-          "keyword": "최민희 당원권 정지",
-          "searchVolume": 150,
-          "frame": "generic"
-        },
-        {
-          "keyword": "최민희 가처분 신청",
-          "searchVolume": 30,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "최민희 가처분",
-          "searchVolume": 170,
-          "documentCount": 1147,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "최민희 당원권 정지",
-          "searchVolume": 150,
-          "documentCount": 1866,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "최민희 가처분 신청",
-          "searchVolume": 30,
-          "documentCount": 923,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "최민희 당원권 정지 2년",
-          "searchVolume": 10,
-          "documentCount": 1778,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "애지봇 아이돌 로봇",
-      "issue": "애지봇",
-      "topic": "애지봇",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 25,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 25",
-        "선점 후보 — 경쟁 문서 25건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "중국 애지봇이 세계 최초를 내세운 로봇 아이돌 '노라'를 공개해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "애지봇 아이돌 로봇 노라 키 174㎝·49㎏ 스펙과 국내 엔터 사업 연결점",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "애지봇 아이돌 로봇 노라 보다가 상장 얘기까지 찾아보게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 로봇",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "documentCount": 958,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "documentCount": 819,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "애지봇 국적",
-      "issue": "애지봇",
-      "topic": "애지봇",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 61,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 61",
-        "선점 후보 — 경쟁 문서 61건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "중국 애지봇이 세계 최초를 내세운 로봇 아이돌 '노라'를 공개해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "애지봇 국적은 중국, 174㎝ 아이돌 로봇 노라 특징",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "애지봇 국적 찾아보다가 애지봇 상장 얘기까지 생각보다 한참 읽게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "documentCount": 958,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "documentCount": 819,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "documentCount": 1195,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "마약제로 합수본 출범",
-      "issue": "마약제로 합수본 출범",
-      "topic": "마약제로 합수본 출범",
-      "lane": "realtime",
-      "issueType": "entertainment",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 72,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": true,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 1,
-      "reasons": [
-        "문서수 72",
-        "선점 후보 — 경쟁 문서 72건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 1건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "중수청·경찰청·관세청 등이 모인 210명 규모의 범정부 '마약제로 합수본'이 출범해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "마약제로 합수본 출범 210명 규모, 중수청·경찰청·관세청 참여 기관 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "마약제로 합수본 출범 소식에 병원 처방약까지 본다길래 약봉투를 다시 봤네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "애지봇 a3",
-      "issue": "애지봇",
-      "topic": "애지봇",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 74,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 74",
-        "선점 후보 — 경쟁 문서 74건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "중국 애지봇이 세계 최초를 내세운 로봇 아이돌 '노라'를 공개해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "애지봇 a3와 키 174㎝ 아이돌 로봇 노라 차이 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "애지봇 a3 보고 애지봇 주가부터 검색했다면 의외로 여기서 많이 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "documentCount": 958,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "documentCount": 819,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "documentCount": 1195,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 가격",
-          "searchVolume": 10,
-          "documentCount": 1301,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "딥노이드 블라인드",
-      "issue": "딥노이드",
-      "topic": "딥노이드",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 75,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 75",
-        "선점 후보 — 경쟁 문서 75건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "딥노이드가 의료 AI 솔루션 2종의 UAE 분류확인서를 획득해 중동 공급 기반을 확보해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "딥노이드 블라인드 찾기 전 볼 UAE 의료 AI 2종과 주가 이슈",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "딥노이드 블라인드 찾다가 주가 급등 이유까지 봤다면 UAE 2종부터 보세요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "딥노이드 주가",
-          "searchVolume": 3900,
-          "frame": "generic"
-        },
-        {
-          "keyword": "딥노이드 주가 전망",
-          "searchVolume": 90,
-          "frame": "generic"
-        },
-        {
-          "keyword": "딥노이드 기업정보",
-          "searchVolume": 30,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "딥노이드 주가",
-          "searchVolume": 3900,
-          "documentCount": 12899,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "딥노이드 주가 전망",
-          "searchVolume": 90,
-          "documentCount": 9996,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "딥노이드 기업정보",
-          "searchVolume": 30,
-          "documentCount": 11615,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "딥노이드 채용",
-          "searchVolume": 20,
-          "documentCount": 946,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "딥노이드 연봉",
-          "searchVolume": 10,
-          "documentCount": 383,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "마약제로 합수본",
-      "issue": "마약제로 합수본 출범",
-      "topic": "마약제로 합수본 출범",
-      "lane": "realtime",
-      "issueType": "entertainment",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 99,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 99",
-        "선점 후보 — 경쟁 문서 99건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "중수청·경찰청·관세청 등이 모인 210명 규모의 범정부 '마약제로 합수본'이 출범해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "마약제로 합수본 출범 중수청·경찰청·관세청 210명 규모와 역할",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "마약제로 합수본 210명이 밀수만 잡는 곳인 줄 알면 의료용 마약에서 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "애지봇 g2",
-      "issue": "애지봇",
-      "topic": "애지봇",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 145,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 3,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 145",
-        "선점 후보 — 경쟁 문서 145건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 3건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "중국 애지봇이 세계 최초를 내세운 로봇 아이돌 '노라'를 공개해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "home": {
-          "text": "애지봇 g2 보고 애지봇 주가부터 검색했다면 상장된 이름이 의외로 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "documentCount": 958,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "documentCount": 819,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "documentCount": 1195,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "아이엘로보틱스 애지봇",
-      "issue": "애지봇",
-      "topic": "애지봇",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 141,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 141",
-        "선점 후보 — 경쟁 문서 141건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "중국 애지봇이 세계 최초를 내세운 로봇 아이돌 '노라'를 공개해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "아이엘로보틱스 애지봇 노라 공개, 키 174㎝ 로봇 아이돌과 관련주",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "아이엘로보틱스 애지봇 관련주인 줄 알고 상장 여부부터 찾다가 멈칫했네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "아이엘로보틱스",
-          "searchVolume": 2490,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아이엘로보틱스 주가",
-          "searchVolume": 590,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아이엘로보틱스 상장",
-          "searchVolume": 110,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "아이엘로보틱스",
-          "searchVolume": 2490,
-          "documentCount": 6070,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아이엘로보틱스 주가",
-          "searchVolume": 590,
-          "documentCount": 3267,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아이엘로보틱스 상장",
-          "searchVolume": 110,
-          "documentCount": 2932,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "애지봇 x2",
-      "issue": "애지봇",
-      "topic": "애지봇",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 169,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 169",
-        "선점 후보 — 경쟁 문서 169건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "중국 애지봇이 세계 최초를 내세운 로봇 아이돌 '노라'를 공개해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "애지봇 x2 가격 정보와 아이돌 로봇 노라 174㎝·49㎏ 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "애지봇 x2 가격 보다가 상장 여부까지 찾게 되는 이유가 따로 있더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "documentCount": 958,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": 60,
-          "documentCount": 819,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "documentCount": 1195,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 가격",
-          "searchVolume": 10,
-          "documentCount": 1301,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "로봇 아이돌 노라",
-      "issue": "로봇 아이돌",
-      "topic": "로봇 아이돌",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 223,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 2,
-      "reasons": [
-        "문서수 223",
-        "선점 후보 — 경쟁 문서 223건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 2건)"
-        }
-      ],
-      "whySearch": {
-        "text": "갤럭시코퍼레이션이 첫 로봇 걸그룹 '오로라 소울'을 공개하고 CES 무대 데뷔를 예고해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "로봇 아이돌 노라 로봇 걸그룹 오로라 소울과 중국 174㎝ 로봇 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "로봇 아이돌 노라 찾다 보면 174㎝ 중국 로봇이랑 로봇 걸그룹이 은근 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "로봇 걸그룹",
-          "searchVolume": 90,
-          "frame": "generic"
-        },
-        {
-          "keyword": "로봇 아이돌",
-          "searchVolume": 70,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "로봇 걸그룹",
-          "searchVolume": 90,
-          "documentCount": 9699,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "로봇 아이돌",
-          "searchVolume": 70,
-          "documentCount": 42844,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 257,
-      "kinTop": [
-        {
-          "title": "노게임노라이프",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=3070103&docId=296826840&answerNo=2",
-          "views": 736,
-          "answers": 2
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "딥노이드 월급",
-      "issue": "딥노이드",
-      "topic": "딥노이드",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 232,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 232",
-        "선점 후보 — 경쟁 문서 232건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "딥노이드가 의료 AI 솔루션 2종의 UAE 분류확인서를 획득해 중동 공급 기반을 확보해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "딥노이드 월급 연봉 실수령 차이와 채용 지원 전 확인할 3가지",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "딥노이드 월급 궁금해서 채용 공고부터 열었는데 생각보다 볼 게 따로 있네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "딥노이드 주가",
-          "searchVolume": 3900,
-          "frame": "generic"
-        },
-        {
-          "keyword": "딥노이드 주가 전망",
-          "searchVolume": 90,
-          "frame": "generic"
-        },
-        {
-          "keyword": "딥노이드 채용",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "딥노이드 주가",
-          "searchVolume": 3900,
-          "documentCount": 12899,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "딥노이드 주가 전망",
-          "searchVolume": 90,
-          "documentCount": 9996,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "딥노이드 채용",
-          "searchVolume": 20,
-          "documentCount": 946,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "딥노이드 연봉",
-          "searchVolume": 10,
-          "documentCount": 383,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "딥노이드 본사 위치",
-      "issue": "딥노이드",
-      "topic": "딥노이드",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 240,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 240",
-        "선점 후보 — 경쟁 문서 240건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "딥노이드가 의료 AI 솔루션 2종의 UAE 분류확인서를 획득해 중동 공급 기반을 확보해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "딥노이드 본사 위치와 UAE 공급 길 연 의료 AI 솔루션 2종",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "딥노이드 본사 위치 찾다가 주가 급등 이유까지 보게 됐다면 여기서 갈리네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "딥노이드 주가",
-          "searchVolume": 3900,
-          "frame": "generic"
-        },
-        {
-          "keyword": "딥노이드 주가 전망",
-          "searchVolume": 90,
-          "frame": "generic"
-        },
-        {
-          "keyword": "딥노이드 채용",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "딥노이드 주가",
-          "searchVolume": 3900,
-          "documentCount": 12899,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "딥노이드 주가 전망",
-          "searchVolume": 90,
-          "documentCount": 9996,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "딥노이드 채용",
-          "searchVolume": 20,
-          "documentCount": 946,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "채널코퍼레이션 모모",
-      "issue": "채널코퍼레이션",
-      "topic": "채널코퍼레이션",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 200,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 2,
-      "reasons": [
-        "문서수 200",
-        "선점 후보 — 경쟁 문서 200건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 2건)"
-        }
-      ],
-      "whySearch": {
-        "text": "채널코퍼레이션이 개인용 AI 비서 '모모'의 내달 출시와 9개 기업 파트너십을 알려서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "채널코퍼레이션 모모 개인용 AI 비서, 카페24 등 9개사 연동 추진",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "채널코퍼레이션 모모 어떤 AI 비서인지 보다가 채용 공고까지 열어보게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "채널코퍼레이션 채용",
-          "searchVolume": 170,
-          "frame": "generic"
-        },
-        {
-          "keyword": "채널코퍼레이션 연봉",
-          "searchVolume": 90,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "채널코퍼레이션 채용",
-          "searchVolume": 170,
-          "documentCount": 2844,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "채널코퍼레이션 연봉",
-          "searchVolume": 90,
-          "documentCount": 935,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 2,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "애지봇 아이엘",
-      "issue": "애지봇",
-      "topic": "애지봇",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 246,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 246",
-        "선점 후보 — 경쟁 문서 246건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "중국 애지봇이 세계 최초를 내세운 로봇 아이돌 '노라'를 공개해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "애지봇 아이엘 관계와 174㎝ AI 아이돌 로봇 노라 공개 내용",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "애지봇 아이엘 같이 뜨길래 봤더니 174㎝ 로봇 노라에서 의외로 갈리네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "frame": "generic"
-        },
-        {
-          "keyword": "애지봇 로봇",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "애지봇 주가",
-          "searchVolume": 100,
-          "documentCount": 958,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": 10,
-          "documentCount": 1195,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T09:47:07.677Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "교수신문 무심지적뜻",
-      "issue": "교수신문",
-      "topic": "교수신문",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 3,
-      "documentCountMeasured": true,
-      "searchVolume": 10,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 10",
-        "문서수 3",
-        "선점 후보 — 경쟁 문서 3건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "교수·연구자 500여명의 대법원장 파면 촉구 성명 등 교수 관련 보도가 이어졌다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "정보",
-      "adsenseFit": true,
-      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
-      "titles": {
-        "seo": {
-          "text": "교수신문 무심지적뜻 한자 풀이와 올해의 사자성어 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "교수신문 무심지적뜻 사자성어라 쉽게 봤는데 한자를 보니 의외로 다르게 읽히네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "교수신문 올해의 사자성어",
-          "searchVolume": 90,
-          "frame": "generic"
-        },
-        {
-          "keyword": "교수신문 사자성어",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "교수신문 올해의 사자성어",
-          "searchVolume": 90,
-          "documentCount": 6402,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": {
-        "verdict": "bad",
-        "points": [
-          {
-            "text": "1) 만족 조건: '정보' 한 조각이다. '교수신문 무심지적뜻'은 이미 '무심지적'이라는 단어를 어디선가 본 사람이 뜻만 확인하려는 검색이다. 한자 표기, 글자별 풀이, 교수신문과의 관련성까지 확인하면 끝난다. 도구 URL, 구매처, 신청 절차를 찾는 신호는 검색어 어디에도 없다."
-          },
-          {
-            "text": "2) 광고 클릭 상태: 아니다. '뜻'으로 끝나는 검색은 비교·구매·신청 단계가 아니라 궁금증 해소 단계다. 함께 확인된 '교수신문 올해의 사자성어', '교수신문 사자성어'에도 가격·추천·신청 같은 상업적 단어가 없다. 문맥상 뜰 법한 광고는 한자 학습, 도서, 신문 구독, 교육 강좌 정도이고, 나머지는 방문자 관심사 기반 광고일 텐데 이는 이 키워드의 힘이 아니다."
-          },
-          {
-            "text": "3) 체류 시간: 한 줄 얻고 나가는 검색이다. '무심지적뜻'의 답은 한두 문장이라 검색 결과 요약이나 뉴스 제목에서 이미 풀릴 수 있다. '교수신문 올해의 사자성어'는 선정 이유와 역대 목록까지 읽을 여지가 있어 조금 낫지만, 이것도 목록을 훑고 나가는 성격이 강하다."
-          },
-          {
-            "text": "4) 수요 근거: 확인된 검색량은 '교수신문 올해의 사자성어'의 월 90뿐이고, 이것은 이 키워드가 아니라 상위 주제의 값이다. '교수신문 무심지적뜻'과 '교수신문 사자성어'의 검색량은 제시되지 않아 수요가 있다고 말할 근거가 없다. '올해의'라는 표현이 붙은 만큼 발표 시기에 관심이 몰리고 이후 식을 가능성도 크다."
-          }
-        ],
-        "angle": "굳이 쓴다면 '무심지적뜻' 단독 글이 아니라 '교수신문 올해의 사자성어'를 주 키워드로 한 연도별 정리 글에 한 항목으로 넣어라. 교수신문 원문으로 선정 여부와 한자를 먼저 확인한 뒤 연도별 한자, 뜻, 출전, 선정 이유, 당시 사회 배경을 표로 묶고, 신년사·자기소개서·논술에 쓰는 예문을 붙여 읽을 거리를 만든다. 매년 같은 URL을 갱신하되, 수익용보다"
-      },
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "아스테로모프 연봉",
-      "issue": "아스테로모프",
-      "topic": "아스테로모프",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 1,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 1",
-        "선점 후보 — 경쟁 문서 1건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "아스테로모프가 연구 맥락을 반영하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "아스테로모프 연봉 확인 전 볼 것, 채용·투자·기업정보 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "아스테로모프 연봉 찾다가 채용 공고까지 봤다면 의외로 여기서 갈리더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "아스테로모프",
-          "searchVolume": 720,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "아스테로모프",
-          "searchVolume": 720,
-          "documentCount": 182,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "documentCount": 76,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "documentCount": 26,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": 10,
-          "documentCount": 124,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "아스테로모프 채용",
-      "issue": "아스테로모프",
-      "topic": "아스테로모프",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 26,
-      "documentCountMeasured": true,
-      "searchVolume": 20,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 20",
-        "문서수 26",
-        "선점 후보 — 경쟁 문서 26건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "아스테로모프가 연구 맥락을 반영하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "아스테로모프 채용 지원 전 볼 아스테로랭크, AI 문헌 검색 모델 특징",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "아스테로모프 채용 공고만 봤는데 대표 이력까지 찾아보게 되는 이유가 있더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "documentCount": 133,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": 10,
-          "documentCount": 124,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "아스테로모프 아스테로랭크",
-      "issue": "아스테로모프",
-      "topic": "아스테로모프",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 3,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 3",
-        "선점 후보 — 경쟁 문서 3건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "아스테로모프가 연구 맥락을 반영하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "아스테로모프 아스테로랭크 AI 문헌 검색 모델, 연구 맥락 반영 방식",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "아스테로모프 아스테로랭크 논문 검색인데 투자 얘기가 왜 같이 나오나 했어요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "documentCount": 76,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "documentCount": 26,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": 10,
-          "documentCount": 124,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "아스테로모프 이민형",
-      "issue": "아스테로모프",
-      "topic": "아스테로모프",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 76,
-      "documentCountMeasured": true,
-      "searchVolume": 40,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 40",
-        "문서수 76",
-        "선점 후보 — 경쟁 문서 76건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "아스테로모프가 연구 맥락을 반영하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "아스테로모프 이민형 아스테로랭크 AI 과학 문헌 검색 모델 특징",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "아스테로모프 이민형 대표 이름만 알고 채용 공고 열었다가 다시 검색하게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "아스테로모프",
-          "searchVolume": 720,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "아스테로모프",
-          "searchVolume": 720,
-          "documentCount": 182,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "documentCount": 133,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "documentCount": 26,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": 10,
-          "documentCount": 124,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "아스테로모프 투자",
-      "issue": "아스테로모프",
-      "topic": "아스테로모프",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 124,
-      "documentCountMeasured": true,
-      "searchVolume": 10,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 10",
-        "문서수 124",
-        "선점 후보 — 경쟁 문서 124건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "아스테로모프가 연구 맥락을 반영하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "아스테로모프 투자 전 확인할 아스테로랭크, 일반 문헌 검색과 차이",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "아스테로모프 투자 궁금해서 주가부터 검색하면 의외로 여기서 막히더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 주가",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "documentCount": 133,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "documentCount": 26,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "아스테로랭크",
-      "issue": "아스테로모프",
-      "topic": "아스테로모프",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 11,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 11",
-        "선점 후보 — 경쟁 문서 11건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "아스테로모프가 연구 맥락을 반영하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "아스테로랭크 연구 맥락 읽는 AI 논문 검색 모델, 일반 검색과 차이",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "아스테로랭크 보니 AI 논문 검색에서 많이들 놓치는 조건이 따로 있었네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "아스테로모프 이민형 논란",
-      "issue": "아스테로모프",
-      "topic": "아스테로모프",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 17,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 17",
-        "선점 후보 — 경쟁 문서 17건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "아스테로모프가 연구 맥락을 반영하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "아스테로모프 이민형 논란 보도 확인, 최근 뉴스는 아스테로랭크 개발",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "아스테로모프 이민형 논란 찾아보니 대표 이름보다 회사 얘기를 더 읽게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "아스테로모프",
-          "searchVolume": 720,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "아스테로모프",
-          "searchVolume": 720,
-          "documentCount": 182,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "documentCount": 76,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "documentCount": 133,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "documentCount": 26,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": 10,
-          "documentCount": 124,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "아스테로모프 주가",
-      "issue": "아스테로모프",
-      "topic": "아스테로모프",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 22,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 22",
-        "선점 후보 — 경쟁 문서 22건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "아스테로모프가 연구 맥락을 반영하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "아스테로모프 주가 검색 전 볼 상장 여부와 AI 모델 아스테로랭크",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "아스테로모프 주가 검색하다 보면 투자 얘기가 왜 자꾸 엇갈리나 싶더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "documentCount": 76,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "documentCount": 26,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": 10,
-          "documentCount": 124,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "아스테로모프 논란",
-      "issue": "아스테로모프",
-      "topic": "아스테로모프",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 33,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 33",
-        "선점 후보 — 경쟁 문서 33건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "아스테로모프가 연구 맥락을 반영하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "아스테로모프 논란 검색 전 확인할 AI 문헌 검색 모델 아스테로랭크",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "아스테로모프 논란 찾다 보니 대표 이력보다 채용 공고를 먼저 열어보게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "documentCount": 76,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "documentCount": 133,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "documentCount": 26,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": 10,
-          "documentCount": 124,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "아스테로모프 매출",
-      "issue": "아스테로모프",
-      "topic": "아스테로모프",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 47,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 47",
-        "선점 후보 — 경쟁 문서 47건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "아스테로모프가 연구 맥락을 반영하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "아스테로모프 매출 확인 전 볼 AI 문헌 검색 모델 아스테로랭크",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "아스테로모프 매출 찾다가 이민형 대표 이력까지 의외로 한참 읽게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "frame": "generic"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": 40,
-          "documentCount": 76,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 대표",
-          "searchVolume": 30,
-          "documentCount": 133,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": 20,
-          "documentCount": 26,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": 10,
-          "documentCount": 124,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "루비오 카스트로 통화",
-      "issue": "루비오 카스트로 통화",
-      "topic": "루비오 카스트로 통화",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 157,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 157",
-        "선점 후보 — 경쟁 문서 157건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "루비오가 쿠바 공습 직후 카스트로 손자와 통화하며 협상을 압박했다고 보도됐다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "루비오 카스트로 통화 쿠바 공습 직후 손자와 나눈 협상 압박 내용",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "루비오 카스트로 통화 상대가 손자라길래 쿠바 공습 기사부터 다시 읽어봤어요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "루비오 국무장관",
-          "searchVolume": 2440,
-          "frame": "generic"
-        },
-        {
-          "keyword": "루비오 쿠바",
-          "searchVolume": 90,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "루비오 국무장관",
-          "searchVolume": 2440,
-          "documentCount": 24657,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "루비오 쿠바",
-          "searchVolume": 90,
-          "documentCount": 4105,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-30T03:33:27.440Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "이재명 대통령 현충원",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "이재명 대통령이 새해 첫 공식 일정으로 현충원을 참배했다.",
-      "headlines": [
-        {
-          "title": "이 대통령, 현충원 참배로 2027년 공식 일정 시작",
-          "press": "mbn.mk.co.kr",
-          "publishedAt": "2027-01-01T00:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/057/0001985077?sid=100"
-        },
-        {
-          "title": "이 대통령, 현충원 참배…“함께 성장하는 대한민국”",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2027-01-01T00:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012324330?sid=100"
-        },
-        {
-          "title": "李, 새해 첫 일정 현충원 참배‥\"함께 성장하는 대한민국\"",
-          "press": "imnews.imbc.com",
-          "publishedAt": "2026-12-31T23:57:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/214/0001545737?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "이란 미국 재공격",
+      "issue": "장동혁 서울역 시위",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "트럼프가 이란 대규모 공격 재개를 검토하며 각료 회의를 소집했다.",
+      "why": "장동혁 대표가 새해 첫날 서울역에서 피켓 시위에 나섰다.",
       "headlines": [
         {
-          "title": "쿠바로 눈돌렸던 트럼프, 이란 재공격 검토 각료 회의 소집",
-          "press": "news.jtbc.co.kr",
-          "publishedAt": "2026-12-31T13:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/437/0000528335?sid=104"
-        },
-        {
-          "title": "이란 외무 \"미국 재공격 땐 중동 전체 위협…만반 준비\"",
+          "title": "장동혁 대표, 서울역 시위",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-31T09:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016530491?sid=104"
+          "publishedAt": "2027-01-01T07:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016531757?sid=100"
         },
         {
-          "title": "\"트럼프, 이란 대규모 공격 재개 검토…최종 결정은 아직\"",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-31T14:16:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001414570?sid=104"
+          "title": "장동혁 대표, 서울역서 피켓 시위",
+          "press": "newsis.com",
+          "publishedAt": "2027-01-01T07:21:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014419588?sid=100"
+        },
+        {
+          "title": "서울역에서 피켓시위 나선 장동혁 대표",
+          "press": "news1.kr",
+          "publishedAt": "2027-01-01T07:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009377000?sid=100"
         }
       ],
       "concentrated": [],
@@ -5529,277 +2772,339 @@
       "rowCount": 0
     },
     {
-      "issue": "트럼프",
+      "issue": "SBS 연기대상 수상자들",
+      "issueType": "entertainment",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "'김부장' 소지섭이 첫 SBS 연기대상 대상을 받았다.",
+      "headlines": [
+        {
+          "title": "'김부장' 소지섭 대상…\"마지막일 것 같아 받고 싶었다\" [SBS 연기대상]",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-31T16:27:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005372112?sid=103"
+        },
+        {
+          "title": "“정말 받고 싶었다” 신인상에서 대상까지 26년…소지섭, 첫 SBS 연기대...",
+          "press": "seoul.co.kr",
+          "publishedAt": "2026-12-31T23:51:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/081/0003714087?sid=103"
+        },
+        {
+          "title": "SBS 연기대상 수상 결과",
+          "press": "bntnews.co.kr",
+          "publishedAt": "2026-12-31T22:46:00.000Z",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202701010053"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "중국차 미국 판매",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "중국이 미국의 중국차 판매 금지법에 보복 조치를 예고했다.",
+      "headlines": [
+        {
+          "title": "중국, 중국차 미국 판매 금지법에 보복 예고…“적시에 조치 발표”",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2027-01-01T05:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012324487?sid=104"
+        },
+        {
+          "title": "中, 중국차 미국 판매 금지법에 강력 보복 예고",
+          "press": "joseilbo.com",
+          "publishedAt": "2027-01-01T06:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/123/0002397298?sid=104"
+        },
+        {
+          "title": "\"단호히 대응\"…중국, 美 중국차 금지법에 보복 예고",
+          "press": "mt.co.kr",
+          "publishedAt": "2027-01-01T05:50:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005462807?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "중국차",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "중국차 미국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "이투데이",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "이투데이 인사 소식이 연합뉴스에 실렸다.",
+      "headlines": [
+        {
+          "title": "[인사] 이투데이",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-31T02:41:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016529710?sid=102"
+        },
+        {
+          "title": "[이투데이 말투데이] 선위불가승(先爲不可勝)/부채의 덫",
+          "press": "etoday.co.kr",
+          "publishedAt": "2026-12-30T21:02:00.000Z",
+          "link": "https://www.etoday.co.kr/news/view/2667107"
+        },
+        {
+          "title": "[이투데이 말투데이] 업정어근(業精於勤)/칼시",
+          "press": "etoday.co.kr",
+          "publishedAt": "2026-12-29T21:02:00.000Z",
+          "link": "https://www.etoday.co.kr/news/view/2666601"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "이투데이 인사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이투데이 뉴스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이투데이 김서영",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이투데이 본사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이투데이 계열사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이투데이 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이투데이 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이투데이 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "이투데이 조직개편",
+          "reason": "인사 뒤 조직 변화에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "이투데이 신임 국장",
+          "reason": "새 보직자가 누구인지 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "광주광역시",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "광주광역시 신가동 재개발과 체육 40년 결산 소식이 나왔다.",
+      "headlines": [
+        {
+          "title": "[카드] 삼성물산, 광주광역시 신가동 재개발 '지역 1호 래미안 재탄생'...",
+          "press": "newsprime.co.kr",
+          "publishedAt": "2026-12-30T02:34:00.000Z",
+          "link": "http://www.newsprime.co.kr/news/article.html?no=761263"
+        },
+        {
+          "title": "광주광역시체육 40년 여정 결산…통합체육 새 시대 연다",
+          "press": "sportsseoul.com",
+          "publishedAt": "2026-12-28T07:24:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/468/0001290371?sid=102"
+        },
+        {
+          "title": "한춘옥 전남광주광역시의원, 농정 기금 43억원...결산액·통장 잔액 어긋...",
+          "press": "etoday.co.kr",
+          "publishedAt": "2026-12-29T05:06:00.000Z",
+          "link": "https://www.etoday.co.kr/news/view/2666383"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "광주광역시 날씨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "광주광역시 인구",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "광주광역시 맛집",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "광주광역시 인구수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "광주광역시 지도",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "광주광역시 북구청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "광주광역시 비",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "광주광역시 이름 변경",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "한준호 영문 프로필",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "행안부가 한준호 장관 영문 프로필의 학력 오기를 사과했다.",
+      "headlines": [
+        {
+          "title": "행안부, 한준호 영문 프로필 오류 해명…\"수정 중 파일 노출\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2027-01-01T08:08:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016531786?sid=100"
+        },
+        {
+          "title": "행안부, 한준호 영문 프로필 오류 해명…\"임시파일 노출\"",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2027-01-01T08:19:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005863370?sid=102"
+        },
+        {
+          "title": "한준호 학력에 '서울대 철학과'…영문 프로필 오류 고개 숙였다",
+          "press": "wowtv.co.kr",
+          "publishedAt": "2027-01-01T08:47:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/215/0001278194?sid=100"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "한준호",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "롯데월드타워",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "rising",
       "isHot": true,
-      "why": "트럼프가 캐나다 자동차 관세를 35%로 올리고 한국도 막대한 흑자국이라 거론했다.",
+      "why": "롯데월드타워에서 2027 새해 카운트다운 불꽃쇼가 열렸다.",
       "headlines": [
         {
-          "title": "트럼프, 캐나다 車관세 35%로 인상…\"韓도 막대한 흑자국\" 거론",
+          "title": "화려하게",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-31T22:21:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016530962?sid=104"
+          "publishedAt": "2027-01-01T07:36:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016531771?sid=101"
         },
         {
-          "title": "트럼프, 캐나다 車관세 35%로 인상… “한국도 막대한 흑자국”",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-31T23:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004018719?sid=104"
-        },
-        {
-          "title": "캐나다車 관세 35%로 올린 트럼프…한국도 콕 집었다",
-          "press": "edaily.co.kr",
-          "publishedAt": "2027-01-01T00:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006433667?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "트럼프 임기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 쿠바",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 탄핵",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 이란",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 이재명",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 김정은",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 서명",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "김민석 민주당 대표",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "김민석 대표가 새해 첫날 조희대 대법원장 탄핵으로 헌정 질서를 세우겠다고 밝혔다.",
-      "headlines": [
-        {
-          "title": "[속보] 김민석, \"조희대 탄핵으로 민주주의 바로 세울 것\"",
-          "press": "mediatoday.co.kr",
-          "publishedAt": "2027-01-01T01:20:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/006/0000139547?sid=100"
-        },
-        {
-          "title": "김민석 \"조희대 탄핵으로 민주주의·헌정질서 바로 세울 것\"",
-          "press": "imnews.imbc.com",
-          "publishedAt": "2026-12-31T23:58:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/214/0001545738?sid=100"
-        },
-        {
-          "title": "김민석 신년 일성 \"조희대 탄핵으로 헌정 질서 바로 세울 것\"",
-          "press": "nocutnews.co.kr",
-          "publishedAt": "2027-01-01T01:07:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/079/0004225905?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "작년 수출 최대",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "작년 수출이 반도체 호조로 역대 최대를 기록하며 세계 4위가 전망됐다.",
-      "headlines": [
-        {
-          "title": "[속보] 작년 수출 '역대 최대' 찍었다…반도체가 45% 이끌어",
-          "press": "nocutnews.co.kr",
-          "publishedAt": "2027-01-01T01:03:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/079/0004225904?sid=103"
-        },
-        {
-          "title": "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
-          "press": "yna.co.kr",
-          "publishedAt": "2027-01-01T00:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016531219?sid=101"
-        },
-        {
-          "title": "반도체 208% 폭증에 작년 수출 1조1931억弗…세계 4강 눈앞(2보)",
-          "press": "newsis.com",
-          "publishedAt": "2027-01-01T00:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014418997?sid=101"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "권오갑 총재 과제",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "권오갑 프로축구연맹 총재가 신년사에서 재정 건전화 강화 등 5대 과제를 제시했다.",
-      "headlines": [
-        {
-          "title": "[신년사] 권오갑 프로축구연맹 총재 \"재정 건전화 제도 강화\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-31T23:00:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/001/0016530978"
-        },
-        {
-          "title": "권오갑 프로축구연맹 총재 \"구단 살림살이, 점수 매겨 직접 챙기겠다\"",
-          "press": "edaily.co.kr",
-          "publishedAt": "2027-01-01T00:40:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/018/0006433670"
-        },
-        {
-          "title": "권오갑 프로축구연맹 총재 \"재정 건전화 제도 강화\"[신년사]",
-          "press": "newsis.com",
-          "publishedAt": "2027-01-01T00:33:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/003/0014419038"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "lg ai 연구원",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "독파모에 이어 10조원대 민관 프런티어 AI 프로젝트가 시동을 걸며 AI 업계가 주목받고 있다.",
-      "headlines": [
-        {
-          "title": "\"남의 돈으로 짓고 운영만\"…LG CNS, AIDC로 '실속' 챙긴다",
-          "press": "bloter.net",
-          "publishedAt": "2027-01-01T00:45:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/293/0000095709?sid=105"
-        },
-        {
-          "title": "[뚫는AI 막는AI] ④ \"창과 방패의 싸움\"…효율이냐 보안이냐 AX의 딜레마",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-31T22:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016530953?sid=102"
-        },
-        {
-          "title": "한국, AI패권전쟁 참전…'한국판 오픈AI' 개발 승부수",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-30T19:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005462223?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "lg ai연구원 급여",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg ai연구원 인턴",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "용암",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "하와이 킬라우에아 화산 용암 분출과 청주 용암동 공사현장 화재가 함께 보도됐다.",
-      "headlines": [
-        {
-          "title": "시뻘건 용암이 하늘로…7300m 솟구쳤다",
-          "press": "ichannela.com",
-          "publishedAt": "2026-12-30T10:53:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/449/0000372417?sid=104"
-        },
-        {
-          "title": "[영상] 단 2시간 분화했는데…하와이 킬라우에아 화산, 용암 분출 속도...",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-30T01:44:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002451392?sid=105"
-        },
-        {
-          "title": "청주 용암동 건설현장 화재…신용한 지사 \"인명 구조 최우선\" 긴급 지시",
+          "title": "2027 롯데월드타워 더 카운트다운",
           "press": "news1.kr",
-          "publishedAt": "2026-12-30T03:09:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009372499?sid=102"
+          "publishedAt": "2027-01-01T03:29:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009376566?sid=102"
+        },
+        {
+          "title": "롯데월드타워 2만 8000발 불꽃",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-31T15:33:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014418438?sid=102"
         }
       ],
       "concentrated": [
         {
-          "keyword": "용암 마그마 차이",
+          "keyword": "롯데월드타워 맛집",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "용암 영어로",
+          "keyword": "롯데월드타워 불꽃놀이",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "용암 몇도",
+          "keyword": "롯데월드타워 전망대",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "용암 상어",
+          "keyword": "롯데월드타워 롯데시네마",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "용암 성분",
+          "keyword": "롯데월드타워 크리스마스",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "용암 소금",
+          "keyword": "롯데월드타워 식당",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "용암 액체",
+          "keyword": "롯데월드타워 주차",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "용암 영어",
+          "keyword": "롯데월드타워 카운트다운",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -5808,105 +3113,355 @@
       "rowCount": 0
     },
     {
-      "issue": "캄보디아 구금 공무원",
-      "issueType": "fresh",
+      "issue": "미얀마 돈 논란",
+      "issueType": "entertainment",
       "lane": "realtime",
-      "issueStatus": "stable",
+      "issueStatus": "unknown",
       "isHot": true,
-      "why": "캄보디아에 구금됐던 경주시 공무원 등 한국인 2명이 18일 만에 석방됐다.",
+      "why": "가수 비가 '피 묻은 돈' 비난 속 미얀마 새해 공연에 나섰다.",
       "headlines": [
         {
-          "title": "캄보디아 구금 경주시 공무원 등 한국인 2명 18일 만에 석방",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-31T11:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016530559?sid=102"
-        },
-        {
-          "title": "캄보디아 구금 경주시 공무원 등 한국인 2명 석방",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-31T14:07:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005372080?sid=102"
-        },
-        {
-          "title": "캄보디아 구금 경주시 공무원 등 2명, 18일 만에 석방",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-31T11:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004018616?sid=102"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "휴머노이드",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "테슬라 옵티머스 3세대 공개와 CES 한중 휴머노이드 격돌 예고로 관심이 커졌다.",
-      "headlines": [
-        {
-          "title": "“로봇이 축구하다 알까기, 안에 사람있나?”…또 진화한 테슬라 휴머노...",
+          "title": "‘피 묻은 돈’ 행사 비난에 비 “순수 민간 주최” 반박",
           "press": "mk.co.kr",
-          "publishedAt": "2026-12-31T22:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005785648?sid=105"
+          "publishedAt": "2027-01-01T00:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005785671?sid=102"
         },
         {
-          "title": "K휴머노이드, 美中 ‘로봇 패권’ 격파 나선다",
-          "press": "donga.com",
-          "publishedAt": "2026-12-31T16:43:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/020/0003773908?sid=105"
+          "title": "가수 비, 논란 속 미얀마 도착…새해맞이 공연 예정",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-31T08:33:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016530368?sid=104"
         },
         {
-          "title": "[미리보는 CES]①춤추던 로봇, 이제 일터로…한중 휴머노이드 격돌",
-          "press": "news1.kr",
-          "publishedAt": "2027-01-01T00:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009376349?sid=101"
+          "title": "[공식] 비, '미얀마 피 묻은 돈' 논란 적극 해명…\"새해맞이 순수 민간 ...",
+          "press": "sportschosun.com",
+          "publishedAt": "2027-01-01T01:38:00.000Z",
+          "link": "https://m.entertain.naver.com/article/076/0004480150"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "xAI 공동 창업자",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "xAI를 떠난 창립 멤버 3명이 '미래 예측 AI'를 선보였다.",
+      "headlines": [
+        {
+          "title": "챗GPT 클로드 제미나이 그록 딥시크 AI전쟁… 올트먼 아모데이 머스크 ...",
+          "press": "newsclaim.co.kr",
+          "publishedAt": "2026-12-12T04:36:00.000Z",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086665"
+        },
+        {
+          "title": "일론 머스크 X의 前 제품 책임자, AI 기업 설립",
+          "press": "theguru.co.kr",
+          "publishedAt": "2026-12-09T02:32:00.000Z",
+          "link": "https://www.theguru.co.kr/news/article.html?no=110831"
+        },
+        {
+          "title": "[AI는 지금] 머스크 떠난 xAI 창업자들…'미래 예측 AI' 만든다",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-11-25T01:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002446810?sid=105"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "MS",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "MS AI 수장이 내년 AI 통제불능 사고 가능성을 경고했다.",
+      "headlines": [
+        {
+          "title": "MS AI 수장 \"내년에 통제불능 사고 벌어질 것\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-31T00:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016529214?sid=104"
+        },
+        {
+          "title": "\"중국산 로봇이 인간 일자리 대체할 것\"…MS AI 수장의 경고",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-31T00:45:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005371766?sid=105"
+        },
+        {
+          "title": "“내년 AI 통제불능 사고 벌어질 것”…MS AI 수장의 부정적 전망",
+          "press": "segye.com",
+          "publishedAt": "2026-12-31T01:48:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004187148?sid=105"
         }
       ],
       "concentrated": [
         {
-          "keyword": "휴머노이드 로봇",
-          "searchVolume": 11370,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "휴머노이드 뜻",
+          "keyword": "ms 뜻",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "휴머노이드 로봇 주식",
+          "keyword": "ms 오피스",
+          "searchVolume": 25400,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 오피스 365",
+          "searchVolume": 7360,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 오피스 영구",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "삼성 휴머노이드",
+          "keyword": "ms 정품인증방법",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "휴머노이드 etf",
+          "keyword": "ms office",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "중국 휴머노이드",
+          "keyword": "ms 로그아웃 방법",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "휴머노이드 코딩로봇",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "삼성전자 휴머노이드",
+          "keyword": "ms 팀즈 사용방법",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "앤트로픽",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "스페이스X가 앤트로픽 AI를 그록 학습에 무단 활용한 의혹이 불거졌다.",
+      "headlines": [
+        {
+          "title": "스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-30T20:05:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016528985?sid=104"
+        },
+        {
+          "title": "\"사악하다\" 맹비난하더니…머스크가 몰래 탐낸 AI?",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-30T22:33:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005371730?sid=105"
+        },
+        {
+          "title": "스페이스X, 앤트로픽 AI 몰래 활용해 그록 훈련…항의에 프로젝트 중단",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-30T22:56:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014416362?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "앤트로픽 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 클로드",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 ceo",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 관련주",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 시총",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "앤트로픽 스페이스X 소송",
+          "reason": "분쟁이 법정으로 갈지 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "머스크 앤트로픽 합의",
+          "reason": "빠른 해결을 언급해 결과에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "앤트로픽 스페이스X 계약",
+          "reason": "기존 계약이 유지될지 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "엔비디아",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "declining",
+      "isHot": false,
+      "why": "고점 대비 급락한 엔비디아를 월가가 낙관하는 이유가 주목받았다.",
+      "headlines": [
+        {
+          "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
+          "press": "edaily.co.kr",
+          "publishedAt": "2027-01-01T07:08:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006433724?sid=101"
+        },
+        {
+          "title": "고점 대비 43% 추락한 엔비디아…월가가 낙관하는 이유",
+          "press": "wowtv.co.kr",
+          "publishedAt": "2027-01-01T02:04:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/215/0001278168?sid=101"
+        },
+        {
+          "title": "오라클, 21조원 대출받아 오픈AI 칩 구매…엔비디아 의존 탈피",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-30T18:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016528976?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "엔비디아 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 전망",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 그래픽카드",
+          "searchVolume": 3400,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 배당금",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 주가 전망",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 종토방",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "엔비디아 실적발표일",
+          "reason": "반등 여부를 가를 다음 일정",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "엔비디아 반등 시점",
+          "reason": "급락 뒤 회복 시기에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "SK하이닉스 엔비디아 영향",
+          "reason": "국내 반도체주로 번질지 걱정",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "국내 연구진",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "한국 연구진의 '생각만으로 대화하는 기술'이 소개됐다.",
+      "headlines": [
+        {
+          "title": "머릿속 생각만으로 대화한다?…한국 연구진의 '꿈의 기술'",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-31T07:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005371944?sid=101"
+        },
+        {
+          "title": "[희망2027] '우주 쓰레기 직접 제거' 능동제어위성 조립으로 분주한 연구...",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-31T05:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009374823?sid=105"
+        },
+        {
+          "title": "\"사랑니 뺐다가 30분 내 사망\"…국내서 45세 남성 급사, 학계 보고된 '이...",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-30T20:07:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005626984?sid=103"
+        }
+      ],
+      "concentrated": [],
       "nextWave": [],
       "rowCount": 0
     },
@@ -5916,33 +3471,28 @@
       "lane": "tech",
       "issueStatus": "declining",
       "isHot": false,
-      "why": "이천·용인·평택의 보통교부세 미지급과 한준호 장관의 민생 정책 메시지가 보도됐다.",
+      "why": "행안부가 한준호 장관의 '서울대 철학과' 학력 오기를 사과했다.",
       "headlines": [
         {
-          "title": "반도체 호황에…이천·용인·평택도 보통교부세 못 받는다",
+          "title": "행안부, 한준호 영문 프로필 오류 해명…\"수정 중 파일 노출\"",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-31T12:35:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016530658?sid=101"
+          "publishedAt": "2027-01-01T08:08:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016531786?sid=100"
         },
         {
-          "title": "한준호 행안부 장관 “민생 정책 속도감 있게 추진…과감한 혁신 필요”",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-31T22:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004698625?sid=102"
+          "title": "[단독] \"정당 현수막 뗐다고 고소, 단속 부담\" 행안부, 공무원 피소 사례...",
+          "press": "news.jtbc.co.kr",
+          "publishedAt": "2027-01-01T08:57:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/437/0000528421?sid=102"
         },
         {
-          "title": "오늘 밤 '보신각 타종' 인파 몰린다…행안부, 안전관리 점검",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-31T09:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014418023?sid=102"
+          "title": "한준호 장관이 서울대 철학과?…행안부 \"전임자 학력\" 사과",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2027-01-01T08:22:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004225974?sid=103"
         }
       ],
       "concentrated": [
-        {
-          "keyword": "행안부장관",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
         {
           "keyword": "행안부 하는일",
           "searchVolume": null,
@@ -5977,12 +3527,24 @@
           "keyword": "행안부 법무부 차이",
           "searchVolume": null,
           "origin": "autocomplete"
+        },
+        {
+          "keyword": "행안부 모바일 신분증",
+          "searchVolume": null,
+          "origin": "autocomplete"
         }
       ],
       "nextWave": [
         {
-          "keyword": "행안부 2027 업무계획",
-          "reason": "장관이 말한 혁신의 구체적 내용 궁금",
+          "keyword": "행안부 재발방지 대책",
+          "reason": "사과 뒤 후속 조치에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "행안부 2027 업무보고",
+          "reason": "새해 주요 정책으로 관심 이동",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -5996,7 +3558,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "그록 5가 AI 지능지수 세계 4위에 오른 가운데 클로드 답변 학습 의혹이 불거졌다.",
+      "why": "그록 5 베타가 공개돼 지능지수 세계 4위에 올랐다.",
       "headlines": [
         {
           "title": "머스크의 반격…'그록 5' 지능지수(AAII) 세계 4위, 구글 제쳤다",
@@ -6011,10 +3573,10 @@
           "link": "https://n.news.naver.com/mnews/article/030/0003502631?sid=104"
         },
         {
-          "title": "경쟁사 AI로 그록 학습 의혹… 머스크, 앤트로픽과 장기 계약 공개",
-          "press": "it.chosun.com",
-          "publishedAt": "2026-12-30T23:04:00.000Z",
-          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004534"
+          "title": "그록 5 베타, 종합 점수는 오푸스 5.6에 5점 뒤졌지만 테슬라 과제는 앞...",
+          "press": "wikitree.co.kr",
+          "publishedAt": "2027-01-01T06:08:00.000Z",
+          "link": "https://www.wikitree.co.kr/articles/1188281"
         }
       ],
       "concentrated": [
@@ -6026,51 +3588,34 @@
       ],
       "nextWave": [
         {
-          "keyword": "그록 5 정식출시",
-          "reason": "소수 베타 이후 전체 공개 시점 관심",
+          "keyword": "그록5 정식 출시일",
+          "reason": "베타 다음은 정식 공개 시점",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "그록 5 사용법",
-          "reason": "베타 접근 방법과 이용 조건 확인",
+          "keyword": "그록5 사용법",
+          "reason": "베타를 직접 써보려는 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "그록5 한국어 성능",
+          "reason": "국내 이용자의 실사용 품질 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "그록5 학습 논란",
+          "reason": "클로드 활용 의혹의 결론에 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "MS 개발자",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "MS AI 수장의 2027년 AI 전망과 초급 SW개발자 채용 40% 감소 소식이 나왔다.",
-      "headlines": [
-        {
-          "title": "MS AI 수장 \"2027년 인간 능력 뛰어넘는 AI 등장\"…15가지 전망 제시",
-          "press": "epnc.co.kr",
-          "publishedAt": "2026-12-31T05:14:00.000Z",
-          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=412031"
-        },
-        {
-          "title": "젠슨 황 복귀에도 커지는 엔비디아 견제...구글·MS 등 자체 AI 칩으로 대...",
-          "press": "ppss.kr",
-          "publishedAt": "2026-12-30T02:15:00.000Z",
-          "link": "https://www.ppss.kr/news/articleView.html?idxno=329226"
-        },
-        {
-          "title": "AI 개발자도 아닌데 “연봉 6억 드립니다”…구글·앤트로픽까지 앞다퉈...",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-29T07:40:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004697654?sid=104"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
       "rowCount": 0
     },
     {
@@ -6079,7 +3624,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "오픈AI가 복잡한 작업을 하루 넘게 스스로 해결하는 GPT-6.3을 공개했다.",
+      "why": "오픈AI가 복잡한 작업을 하루 넘게 수행하는 GPT-6.3을 공개했다.",
       "headlines": [
         {
           "title": "From a new Pro to ChatGPT: What's in store for Samsung Galaxy in 2027",
@@ -6094,10 +3639,10 @@
           "link": "https://n.news.naver.com/mnews/article/001/0016509180?sid=104"
         },
         {
-          "title": "앤트로픽, 오퍼스5.6 공개…'페이블'·'아스트라' 앞서",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-22T05:58:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009359423?sid=105"
+          "title": "오픈AI, GPT-6.3 공개…복잡한 작업도 하루 넘게 알아서 해결",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-12T03:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014379439?sid=105"
         }
       ],
       "concentrated": [
@@ -6144,21 +3689,60 @@
       ],
       "nextWave": [
         {
-          "keyword": "GPT-6.3 사용한도",
-          "reason": "긴 작업을 얼마나 맡길 수 있나 확인",
+          "keyword": "GPT-6.3 사용 한도",
+          "reason": "장시간 작업의 이용 제한이 궁금",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "GPT-6.3 활용사례",
-          "reason": "하루 넘는 자율 작업의 실제 예시 수요",
+          "keyword": "GPT-6.3 그록5 비교",
+          "reason": "비슷한 시기 공개된 모델과 비교 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "GPT-6.3 API",
+          "reason": "개발자의 연동과 비용 확인 수요",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         }
       ],
       "rowCount": 0
+    },
+    {
+      "issue": "권오갑 총재 과제",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "권오갑 프로축구연맹 총재가 신년사에서 재정 건전화 강화 등 5대 과제를 제시했다.",
+      "headlines": [
+        {
+          "title": "[신년사] 권오갑 프로축구연맹 총재 \"재정 건전화 제도 강화\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-31T23:00:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/001/0016530978"
+        },
+        {
+          "title": "권오갑 프로축구연맹 총재 \"구단 살림살이, 점수 매겨 직접 챙기겠다\"",
+          "press": "edaily.co.kr",
+          "publishedAt": "2027-01-01T00:40:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/018/0006433670"
+        },
+        {
+          "title": "권오갑 프로축구연맹 총재 \"재정 건전화 제도 강화\"[신년사]",
+          "press": "newsis.com",
+          "publishedAt": "2027-01-01T00:33:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/003/0014419038"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "바이트댄스",
@@ -6230,7 +3814,8 @@
         }
       ],
       "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "중기부",
@@ -6302,7 +3887,8 @@
         }
       ],
       "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "오라클",
@@ -6389,7 +3975,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 1
+      "rowCount": 1,
+      "carried": true
     },
     {
       "issue": "화웨이",
@@ -6497,7 +4084,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "이형일 양극화 정조준",
@@ -6829,126 +4417,6 @@
       "carried": true
     },
     {
-      "issue": "로봇 아이돌",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "dead",
-      "isHot": false,
-      "why": "갤럭시코퍼레이션이 첫 로봇 걸그룹 '오로라 소울'을 공개하고 CES 무대에 세운다.",
-      "headlines": [
-        {
-          "title": "지드래곤과 한솥밥 먹을 신인 걸그룹…사람이 아니었다",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-31T00:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005371755?sid=105"
-        },
-        {
-          "title": "[게시판] 갤럭시코퍼레이션, 첫 로봇 걸그룹 '오로라 소울' 공개",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-30T02:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016527619?sid=103"
-        },
-        {
-          "title": "휴머노이드 로봇 걸그룹 CES 무대서 데뷔한다…세계 최초라는데",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-30T05:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005784692?sid=104"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "애지봇",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "dead",
-      "isHot": false,
-      "why": "중국 애지봇이 세계 최초 로봇 아이돌 '노라'를 공개해 관심이 쏠린다.",
-      "headlines": [
-        {
-          "title": "지드래곤과 한솥밥 먹을 신인 걸그룹…사람이 아니었다",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-31T00:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005371755?sid=105"
-        },
-        {
-          "title": "아이엘로보틱스 \"애지봇, 세계 최초 AI 아이돌 '노라' 공개…국내 엔터...",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-30T01:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005461832?sid=101"
-        },
-        {
-          "title": "\"TV에서 본 것 같은데\"…낯 익은 얼굴, 알고 봤더니",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-30T04:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005862615?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "애지봇 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 회사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 상장일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 로봇",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 관련주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 국적",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "애지봇 중국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "애지봇 노라 영상",
-          "reason": "실제 외모와 움직임 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "애지봇 노라 기능",
-          "reason": "노래·대화가 가능한지 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
       "issue": "채널코퍼레이션",
       "issueType": "fresh",
       "lane": "tech",
@@ -7021,428 +4489,6 @@
         {
           "keyword": "채널코퍼레이션 상장",
           "reason": "신사업 확대에 따른 상장 기대",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "최민희",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "최민희 의원이 '당원권 정지 2년' 징계의 효력을 멈춰달라며 가처분을 신청해서",
-      "headlines": [
-        {
-          "title": "與최민희, '당원권 정지 2년' 징계효력 정지 가처분 신청",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-30T07:23:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016528591?sid=100"
-        },
-        {
-          "title": "최민희, ‘당원권 정지 2년’ 징계 효력 정지 가처분 신청",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-30T07:16:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004018385?sid=100"
-        },
-        {
-          "title": "최민희, 윤리심판원 중징계에 가처분 신청…\"당원 뜻 지키기 위한 것\"",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-30T07:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014415652?sid=100"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "최민희 의원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "최민희 징계",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "최민희 징계 사유",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "최민희 재심",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "최민희 징계 이유",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "최민희 의원 프로필",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "최민희 논란",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "최민희 남편",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "최민희 가처분 결과",
-          "reason": "법원의 인용·기각 여부가 다음 관심사",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "최민희 가처분 심문기일",
-          "reason": "법원 심리가 언제 열리는지 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "최민희 총선 출마",
-          "reason": "징계 2년이 출마에 미칠 영향 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "최민희 탈당 여부",
-          "reason": "징계 유지 시 향후 거취에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "마약제로 합수본 출범",
-      "issueType": "entertainment",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "중수청·경찰청·관세청 등이 모인 210명 규모의 범정부 '마약제로 합수본'이 출범해서",
-      "headlines": [
-        {
-          "title": "중수청·경찰청·관세청 등 범정부 '마약제로 합수본' 출범",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-30T08:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016528693?sid=102"
-        },
-        {
-          "title": "마약 밀수부터 의료용 마약까지…210명 규모 '마약제로 합수본' 출범",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-30T07:43:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009373283?sid=102"
-        },
-        {
-          "title": "중수청·경찰 등 210명 규모 '마약제로 합수본' 출범…범정부 공동 대응",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-30T07:49:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005462091?sid=102"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "딥노이드",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "딥노이드가 의료 AI 솔루션 2종의 UAE 분류확인서를 획득해 중동 공급 기반을 확보해서",
-      "headlines": [
-        {
-          "title": "딥노이드, UAE 분류확인서 획득…\"중동공략 발판\"",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-30T05:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014415080?sid=102"
-        },
-        {
-          "title": "딥노이드, '의료 AI 판로' 중동으로…UAE 공급 길 열었다",
-          "press": "fnnews.com",
-          "publishedAt": "2026-12-30T03:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/014/0005626568?sid=101"
-        },
-        {
-          "title": "딥노이드 주가, 급등세... 이유는?",
-          "press": "ggilbo.com",
-          "publishedAt": "2026-12-30T05:30:00.000Z",
-          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202593"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "딥노이드 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥노이드 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥노이드 매출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥노이드 상폐",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥노이드 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥노이드 기업정보",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥노이드 실적",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "딥노이드 연매출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "딥노이드 UAE 계약",
-          "reason": "공급 기반 확보 뒤 실제 계약에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "딥노이드 공시",
-          "reason": "급등 배경을 공식 자료로 확인",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "딥노이드 해외 매출",
-          "reason": "중동 진출이 실적에 줄 영향 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "딥노이드 사우디 진출",
-          "reason": "UAE 다음 중동 국가가 어디일지 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "교수신문",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "교수·연구자 500여명의 대법원장 파면 촉구 성명 등 교수 관련 보도가 이어졌다.",
-      "headlines": [
-        {
-          "title": "확정판결 전 “해임” vs “품위 손상”… 이수정 경기대 교수 해임 파...",
-          "press": "kgnews.co.kr",
-          "publishedAt": "2026-12-30T01:58:00.000Z",
-          "link": "https://www.kgnews.co.kr/news/article.html?no=925671"
-        },
-        {
-          "title": "조희대 탄핵심판 '대법관 증인' 공방…비공개·제한적 신문 가능성도",
-          "press": "news.tf.co.kr",
-          "publishedAt": "2026-12-26T15:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/629/0000565456?sid=102"
-        },
-        {
-          "title": "김순복 세종대 명예교수, 1억원 기부",
-          "press": "kfenews.co.kr",
-          "publishedAt": "2026-12-29T06:42:00.000Z",
-          "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670848"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "교수신문 사자성어",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "교수신문 무심지적뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "교수신문 발행인",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "교수신문 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "교수신문 발행일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "교수신문 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "교수신문 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "교수신문 기자학교",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "루비오 카스트로 통화",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "루비오가 쿠바 공습 직후 카스트로 손자와 통화하며 협상을 압박했다고 보도됐다.",
-      "headlines": [
-        {
-          "title": "‘미국, 쿠바와 여전히 합의 원해’…루비오, 카스트로 손자와 통화",
-          "press": "hani.co.kr",
-          "publishedAt": "2026-12-30T02:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/028/0002839183?sid=104"
-        },
-        {
-          "title": "\"루비오, 쿠바공습 직후 카스트로 손자와 통화…협상 압박\"",
-          "press": "fnnews.com",
-          "publishedAt": "2026-12-30T02:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/014/0005626530?sid=104"
-        },
-        {
-          "title": "루비오, 쿠바 공습 뒤 카스트로 손자와 통화…“협상과 추가 공격” 동...",
-          "press": "segye.com",
-          "publishedAt": "2026-12-30T01:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/022/0004186869?sid=104"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "아스테로모프",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "아스테로모프가 연구 맥락을 반영하는 AI 문헌 검색 모델 '아스테로랭크'를 개발했다.",
-      "headlines": [
-        {
-          "title": "아스테로모프, AI 과학 문헌 검색 모델 ‘아스테로랭크’ 개발",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-29T03:38:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006432217?sid=105"
-        },
-        {
-          "title": "아스테로모프, AI 리랭커 모델 개발",
-          "press": "hansbiz.co.kr",
-          "publishedAt": "2026-12-29T08:48:00.000Z",
-          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899137"
-        },
-        {
-          "title": "아스테로모프, 연구 맥락 반영한 AI 문헌 검색 모델 개발",
-          "press": "ajunews.com",
-          "publishedAt": "2026-12-29T00:12:00.000Z",
-          "link": "https://www.ajunews.com/view/20261229090056552"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "아스테로모프 투자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아스테로모프 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아스테로모프 매출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아스테로모프 논란",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아스테로모프 디시",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아스테로모프 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아스테로모프 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "아스테로모프 이민형",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "아스테로모프 상장",
-          "reason": "기술 발표 후 투자 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
