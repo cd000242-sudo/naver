@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T10:51:28.975Z",
+ "builtAt": "2027-01-01T11:01:35.659Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,18 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "라울 카스트로 모든 장애 극복",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T09:30:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T09:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,34 +44,66 @@
    ]
   },
   {
-   "keyword": "한준호 서울대 철학과 행안부 사과",
+   "keyword": "김정은 신년 행사",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T09:23:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T09:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 영문 프로필에 웬 ‘서울대 철학과’?…행안부 해명보니",
-     "press": "joongang.co.kr",
-     "publishedAt": "2027-01-01T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576754?sid=102"
+     "title": "올해도 중앙에 앉은 주애…김정은 얼굴 감싸고 '볼 맞대기'",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-01T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278200?sid=100"
     },
     {
-     "title": "한준호, 이번엔 '서울대 철학과?'...행안부 \"장관 프로필 수정 중 노출\"",
-     "press": "jasm.co.kr",
-     "publishedAt": "2027-01-01T10:08:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329719/?sc=Naver"
+     "title": "김정은, 딸 주애와 축포 쏘며 새해맞이…\"우리는 쿠바와 다르다\"",
+     "press": "mbn.co.kr",
+     "publishedAt": "2027-01-01T10:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985130?sid=100"
     },
     {
-     "title": "한준호 이번엔 “서울대 철학과 학사”?…행안부 홈피 황당 실수",
-     "press": "seoul.co.kr",
-     "publishedAt": "2027-01-01T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003714228?sid=102"
+     "title": "北 대규모 신년공연…김정은 딸 주애, 올해도 관람석 중앙에",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2027-01-01T10:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002744265?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이정재 임세령 새해 맞이",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T09:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이정재♥임세령, 벌써 공개 열애 12주년..지드래곤·장동건♥고소영과 ...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2027-01-01T10:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003499601"
+    },
+    {
+     "title": "벌써 12년째 열애 중…이정재·임세령, 새해도 함께 맞았다",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T10:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005462822"
+    },
+    {
+     "title": "이정재♥임세령, 열애 인정 딱 12년…지드래곤까지 함께한 새해 첫날 [엑...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-01T10:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095320"
     }
    ]
   },
@@ -80,7 +113,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2027-01-01T09:40:00.000Z",
    "exclusive": false,
@@ -105,43 +138,11 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012324532?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "이정재 임세령, 새해 12년 맞이",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T09:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "벌써 12년째 열애 중…이정재·임세령, 새해도 함께 맞았다",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T10:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005462822"
-    },
-    {
-     "title": "이정재♥임세령, 열애 인정 딱 12년…지드래곤까지 함께한 새해 첫날 [엑...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T10:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095320"
-    },
-    {
-     "title": "‘벌써 12년’ 이정재♥임세령, 여전한 핑크빛 근황…새해 첫날 포착",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-01T09:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291275"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 721,
+  "flagged": 723,
   "matched": 306,
   "avgLeadMin": 367,
   "recent": [
