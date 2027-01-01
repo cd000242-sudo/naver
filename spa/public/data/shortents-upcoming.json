@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T22:16:00.038Z",
+ "builtAt": "2027-01-01T22:26:04.459Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 10,
+   "articles90": 12,
+   "recent20": 4,
+   "press": 12,
    "firstArticleAt": "2027-01-01T21:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "AI 해킹에 주방위군까지 동원⋯美 5개 주 ‘사이버 비상사태’",
+     "press": "etoday.co.kr",
+     "publishedAt": "2027-01-01T22:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2667594"
+    },
+    {
+     "title": "AI 해킹에 美 5개주 비상사태 선포…실업수당·퇴직연금 계좌 먹통",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-01T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661083?sid=104"
+    },
+    {
      "title": "AI 해킹에 美 행정망 속수무책…복지·급여 마비에 5개 주 비상사태 선...",
      "press": "joseilbo.com",
      "publishedAt": "2027-01-01T22:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002397304?sid=104"
-    },
-    {
-     "title": "[인사이트 뉴스] AI 해킹 공포 확산…미국·유럽·일본 은행권 비상, 금...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2027-01-01T22:08:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10295"
-    },
-    {
-     "title": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T22:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462861?sid=104"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 7,
+   "articles90": 10,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2027-01-01T21:06:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "칩 통제·중국차 美판매 금지 시행…연초부터 미중관계 먹구름",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-01T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016531959?sid=104"
+    },
     {
      "title": "중국 AI법, 해외 기업에도 적용한다…수출통제·대응 조치 근거 담아",
      "press": "ddaily.co.kr",
@@ -65,44 +71,38 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2027-01-01T22:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001545851?sid=104"
-    },
-    {
-     "title": "쿠바 드론 개발 도운 중국…美정보기관, 4곳 기밀정보 공개",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-01T22:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661078?sid=104"
     }
    ]
   },
   {
-   "keyword": "나 혼자 산다 배우 이엘",
+   "keyword": "나 혼자 산다 이엘",
    "sources": [
     "daum"
    ],
    "articles90": 8,
    "recent20": 3,
    "press": 5,
-   "firstArticleAt": "2027-01-01T20:50:00.000Z",
+   "firstArticleAt": "2027-01-01T21:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이엘, 인왕산 새집 공개… 15년 차 싱글 라이프와 고양이 셋 (나혼산) [T...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2027-01-01T22:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058820"
+    },
+    {
+     "title": "배우 이엘, DJ 맡고 신분 변화-월급+사원증+주차증",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-01T22:16:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97852"
+    },
     {
      "title": "'나 혼자 산다' 이엘, 인왕산 집-외계인 공포 영화 분위기?",
      "press": "mediafine.co.kr",
      "publishedAt": "2027-01-01T22:12:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97851"
-    },
-    {
-     "title": "'나 혼자 산다' 이엘, 고교 자퇴 검정고시 소신",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2027-01-01T22:06:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97850"
-    },
-    {
-     "title": "'나 혼자 산다' 이엘, 인왕산 집에서 로봇 청소기 애정 각별",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2027-01-01T22:02:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97849"
     }
    ]
   },
@@ -111,30 +111,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2027-01-01T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "엄지성의 활약은 2027년에도 이어졌다!… 시즌 8호 골 작렬시키며 팀 승...",
+     "press": "besteleven.com",
+     "publishedAt": "2027-01-01T22:23:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/343/0000150275"
+    },
+    {
+     "title": "\"GK 막을 방법 없었다\" 엄지성 새해부터 또 터졌다, 환상 감아차기 골.....",
+     "press": "starnewskorea.com",
+     "publishedAt": "2027-01-01T22:18:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/108/0003499652"
+    },
+    {
      "title": "韓 축구 초대박! '5경기 연속 공격P' 엄지성, 6경기 만에 드디어 승리! ...",
      "press": "interfootball.co.kr",
      "publishedAt": "2027-01-01T22:04:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/413/0000229104"
-    },
-    {
-     "title": "'미친 활약' 엄지성, 리그 8호골에 최고 평점 '9.2점'",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2027-01-01T21:38:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250001.html"
-    },
-    {
-     "title": "'기회창출 3회+최다 슈팅 6회' 엄지성의 환상 감아 차기→또 최고 평점...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2027-01-01T21:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000092257"
     }
    ]
   },
@@ -143,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 2,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 3,
    "firstArticleAt": "2027-01-01T21:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이엘, 인왕산 새집 공개… 15년 차 싱글 라이프와 고양이 셋 (나혼산) [T...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2027-01-01T22:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058820"
+    },
     {
      "title": "'나 혼자 산다' 이엘, 인왕산 집-외계인 공포 영화 분위기?",
      "press": "mediafine.co.kr",
@@ -161,12 +167,6 @@
      "press": "mediafine.co.kr",
      "publishedAt": "2027-01-01T22:06:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97850"
-    },
-    {
-     "title": "'나 혼자 산다' 이엘, 인왕산 집에서 로봇 청소기 애정 각별",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2027-01-01T22:02:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97849"
     }
    ]
   }
