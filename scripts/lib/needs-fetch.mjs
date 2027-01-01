@@ -74,7 +74,7 @@ function publicList(html) {
   return rows.length ? rows : null;
 }
 
-export async function queryKin(seed) {
+export async function queryKin(seed, { includeLatest = false } = {}) {
   const query = clean(seed, 70);
   if (!query || stopped.has('kin')) return null;
   const id = env('NAVER_CLIENT_ID');
@@ -85,10 +85,18 @@ export async function queryKin(seed) {
   if (id) {
     params.set('display', '10');
     params.set('sort', 'sim');
-    const data = await read('kin', 'https://openapi.naver.com/v1/search/kin.json?' + params, {
+    const headers = {
       'X-Naver-Client-Id': id, 'X-Naver-Client-Secret': secret,
-    });
-    rows = data?.items;
+    };
+    const search = () => read('kin', 'https://openapi.naver.com/v1/search/kin.json?' + params, headers);
+    rows = (await search())?.items;
+    // A second discovery window only after successful authentication. Both share the same ID filter.
+    if (includeLatest && Array.isArray(rows)) {
+      await pause(250);
+      params.set('sort', 'date');
+      const latest = (await search())?.items;
+      if (Array.isArray(latest)) rows = rows.concat(latest);
+    }
   } else {
     rows = publicList(await read('kin', 'https://kin.naver.com/search/list.naver?' + params, agent, true));
   }

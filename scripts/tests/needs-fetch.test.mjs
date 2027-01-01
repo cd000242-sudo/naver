@@ -38,6 +38,17 @@ test('official KiN search keeps only safe, canonical, deduplicated questions wit
   assert.equal(opts.redirect, 'error');
 });
 
+test('collection joins relevant and newest KiN questions, deduplicates by docId and keeps good results on partial failure', async t => {
+  const older = {title:'청소 견적 얼마인가요?',link:base+'docId=1'};
+  const recent = {title:'원룸 청소 견적 얼마일까요?',link:base+'docId=2'};
+  const call = setup(t, search, async url => Response.json({items:new URL(url).searchParams.get('sort')==='date'?[recent,older]:[older]}));
+  const merged = await queryKin('청소 견적',{includeLatest:true});
+  assert.deepEqual(merged.map(x=>x.title),[older.title,recent.title]);
+  assert.deepEqual(call.mock.calls.map(c=>new URL(c.arguments[0]).searchParams.get('sort')),['sim','date']);
+  call.mock.mockImplementation(async url=>new URL(url).searchParams.get('sort')==='date'?new Response('',{status:502}):Response.json({items:[older]}));
+  assert.deepEqual((await queryKin('청소 견적',{includeLatest:true})).map(x=>x.title),[older.title]);
+});
+
 test('a half-configured official key never falls back or transmits a partial credential', async t => {
   const call = setup(t, [search[0]], async () => new Response(''));
   assert.equal(await queryKin('업무 자동화'), null);
@@ -77,7 +88,7 @@ test('monthly volume requires both exact numbers and omits related terms', async
 
 test('a blocked endpoint is not retried or switched to a public search', async t => {
   const call = setup(t, search, async () => new Response('', { status: 429 }));
-  assert.equal(await queryKin('디자인'), null);
+  assert.equal(await queryKin('디자인',{includeLatest:true}), null);
   assert.equal(await queryKin('개발'), null);
   assert.equal(call.mock.callCount(), 1);
 });

@@ -12,7 +12,7 @@ const previous = await readFile(destination,'utf8').then(JSON.parse).catch(error
 });
 if(!Array.isArray(previous.trades))throw Error('이전 자료 형식 오류');
 const snapshot = await runBatch(industries,previous,
-  {queryKin,queryAutocomplete,queryVolume,pause:()=>wait(1300)},1,new Date().toISOString());
+  {queryKin:seed=>queryKin(seed,{includeLatest:true}),queryAutocomplete,queryVolume,pause:()=>wait(1300)},1,new Date().toISOString());
 const rows=snapshot.trades.flatMap(t=>t.rows);
 const newRows=rows.filter(r=>r.firstSeenAt===snapshot.updatedAt);
 const confirmed=rows.filter(r=>r.seenAt===snapshot.updatedAt);
