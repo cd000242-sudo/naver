@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T16:43:57.211Z",
+ "builtAt": "2027-01-01T16:54:01.297Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T15:20:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-01T15:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,38 +39,6 @@
      "press": "mbn.mk.co.kr",
      "publishedAt": "2027-01-01T15:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001985144?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "나 혼자 산다 이엘",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T15:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'수백만 원 공예품' 3층집, 1층 열자 '옷 무덤'…이엘 \"영원히 정리되지...",
-     "press": "jemin.com",
-     "publishedAt": "2027-01-01T16:12:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856813"
-    },
-    {
-     "title": "이엘, 진짜 사원증 공개 \"월급 받고 주차 등록, 소속감 생겨 좋아\"",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-01T15:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004480258"
-    },
-    {
-     "title": "'나혼산' 이엘, 냉털 우동으로 0.5 배속 저녁식사...여유로운 하루 마무...",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-01T15:18:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794222"
     }
    ]
   },
@@ -99,10 +67,10 @@
      "link": "https://n.news.naver.com/mnews/article/353/0000057851?sid=102"
     },
     {
-     "title": "우주 데이터센터 구축, 스타트업도 허가 받아",
+     "title": "“AI로 근본부터 재설계” “판 바꿔 신시장 개척하라”",
      "press": "chosun.com",
      "publishedAt": "2027-01-01T15:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018840?sid=105"
+     "link": "https://n.news.naver.com/mnews/article/023/0004018838?sid=101"
     }
    ]
   }
