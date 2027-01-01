@@ -103,9 +103,24 @@ export function seasonIdea(row,label,fixed=false){
   return null;
 }
 
+export function filmName(keyword){
+  return /영화\s*ott$/i.test(keyword)?compact(keyword.replace(/영화\s*ott$/i,'')):'';
+}
 export function demandIdea(row){
   const a=readerPlan(row,[]);
   const k=row.keyword;
+  const work=filmName(k);
+  if(!a&&work&&Array.isArray(row.kinTop)){
+    const queries=row.kinTop.map(q=>q?.title).filter(s=>validText(s)&&has(s,work));
+    if(queries.some(s=>/극장판/.test(s))&&queries.some(s=>/애니|시리즈/.test(s))){
+      return proposal(k+' 공개일',k.replace(/ott$/i,'OTT')+', 시리즈와 극장판 공개일은 어떻게 구분할까?',
+        '검색하면 애니메이션이 뜨는데 극장에서 본 영화도 지금 볼 수 있을까요?',
+        ['시리즈와','애니와','극장판 공개일','극장판 OTT 공개일','극장판 구분'],
+        '검색 결과에 익숙한 그림이 보여도 찾던 영화가 맞는지 먼저 확인해 보세요. 회차가 있는 시리즈와 극장판을 구분해 공개 상태를 살펴볼게요.',
+        [['시리즈와 영화 구별하기','작품 상세에서 부제, 제작 연도, 상영 시간, 회차 표시를 대조합니다.'],['극장판 공개일 확인','배급사 공지와 플랫폼의 영화 상세 주소를 따로 확인합니다. 일정이 없으면 예상 날짜를 쓰지 않습니다.'],['지금 볼 수 있는 방법','상영관, 개별 대여, 구독 포함 여부를 나눠 현재 이용 가능한 경로만 연결합니다.']],
+        '같은 작품의 극장판과 애니메이션 시청에 관한 지식iN 질문');
+    }
+  }
   if(!a && /영화|드라마|방송/.test(row.topic)&&/ott|vod|다시보기/i.test(k)){
     return proposal(k+' 공개일',k+', 지금 볼 수 있을까? 공개일과 대여 조건 확인법',
       '오늘 바로 재생되는지, 공개 알림만 신청할 수 있는지 구분하고 싶어요.',

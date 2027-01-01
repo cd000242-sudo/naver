@@ -1,7 +1,7 @@
 import { normalizeUpcoming } from './upcomingTopicsModel.mjs';
 import { enrichKey } from './keywordEnrich.mjs';
 import { compileBrief,readerPlan } from './goldenReader.mjs';
-import { eventIdea,seasonIdea,demandIdea,validText,localTarget } from './tomorrowAngles.mjs';
+import { eventIdea,seasonIdea,demandIdea,validText,localTarget,filmName } from './tomorrowAngles.mjs';
 const DAY=86400000;
 const kst=t=>new Date(t+32400000).toISOString().slice(0,10);
 const recent=(date,now,days)=>typeof date==='string'&&Date.parse(date)<=now&&now-Date.parse(date)<=days*DAY;
@@ -113,6 +113,25 @@ function sourceCheck(row,day,notes){
      when:'오늘 발행 · 내일 '+n.time+' 전 공식 안내 재확인',angle:{...row.angle,title:n.title,lead:n.lead}};
  }catch{return row;}
 }
+// Two names can lead to one reader decision. Require the same writing plan,
+// two shared questions and a question naming both works before grouping them.
+function distinctAssignments(rows){
+ const result=[];
+ const questions=r=>new Set(list(r.item?.kinTop).map(q=>q?.title).filter(validText).map(flat));
+ for(const r of rows){
+   const words=questions(r);
+   const i=words.size<2?-1:result.findIndex(other=>{
+     if(other.also||r.topic!==other.topic||r.kind!==other.kind||r.angle.need!==other.angle.need)return false;
+     const a=filmName(r.keyword), b=filmName(other.keyword);
+     if(!a||!b||a===b||a.includes(b)||b.includes(a))return false;
+     const shared=[...questions(other)].filter(s=>words.has(s));
+     return shared.length>=2&&shared.some(s=>s.includes(a)&&s.includes(b));
+   });
+   if(i<0)result.push(r);
+   else result[i]={...result[i],also:r.keyword};
+ }
+ return result;
+}
 export function tomorrowSeeds({upcoming,seasonal,board,enrich=new Map(),notes=[]},now=Date.now()){
  const day=targetDay(now);
  const pool=[...eventRows(upcoming,day,now).map(r=>sourceCheck(r,day,notes)),...seasons(seasonal,enrich,day,now),...dailyRows(board,enrich,now)];
@@ -128,7 +147,7 @@ export function tomorrowSeeds({upcoming,seasonal,board,enrich=new Map(),notes=[]
     if(picked.has(r.kind))return false;
     picked.add(r.kind);return true;
  });
- return [...first,...rows.filter(r=>!first.includes(r))];
+ return distinctAssignments([...first,...rows.filter(r=>!first.includes(r))]);
 }
 export function titleKeys(rows){
  return [...new Set(rows.flatMap(r=>[r.keyword,r.niche]))];

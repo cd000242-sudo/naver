@@ -13,6 +13,19 @@ test('an exact weekday signal supports a specific viewing question without claim
  const r=seeds({board:{rows:[{...sat,keyword:'먼작귀 영화 ott',topic:'영화',subKeywords:[]}]}})[0];
  assert.equal(r.kind,'weekday');assert.match(r.niche,/공개일/);
 });
+test('two versions of a film question with shared evidence become one writing assignment without adding their volumes',()=>{
+ const questions=[{title:'달빛 문라이트 애니메이션 보는 곳'},{title:'문라이트 영화 더빙판 있나요?'},{title:'달빛 극장판 OTT 언제 나오나요?'},{title:'문라이트 극장판 ott 나왔나요?'}];
+ const film=(name,q=questions)=>({...sat,keyword:name+' 영화 ott',topic:'영화',subKeywords:[],kinTop:q});
+ const rows=seeds({board:{rows:[film('달빛'),film('문라이트'),film('다른영화'),film('다른작품',questions.slice(0,1))]}});
+ assert.equal(rows.length,3);assert.equal(rows[0].also,'문라이트 영화 ott');
+ assert.equal(rows[0].searchVolume,sat.searchVolume);
+ assert.match(rows[0].angle.title,/영화 OTT/);
+ assert.match(rows[0].angle.title,/극장판/);
+ assert.match(rows[0].angle.steps[0],/회차/);
+ assert.doesNotMatch(rows.find(r=>r.keyword.startsWith('다른영화')).angle.title,/극장판/);
+ const unrelated=[{title:'달빛 문라이트 애니메이션 보는 곳'},{title:'더빙판 출시인가요?'}];
+ assert.equal(seeds({board:{rows:[film('달빛 아래',unrelated),film('문라이트 선셋',unrelated)]}}).length,2);
+});
 test('source-grounded broadcast, sports and release topics have distinct questions',()=>{
  for(const [name,signal,topic] of [['파도','신년 첫 방송 출연','본방'],['소리','첫 컴백','발매'],['가람','선발 경기','중계']]){
    const sport=name==='가람';

@@ -36,7 +36,7 @@ function TomorrowCard({item:r,metric,day}:{item:TomorrowResult;metric?:Count;day
         try{await navigator.clipboard.writeText(text);mark(text);}
         catch{mark('error');}
     };
-    const full=[day+' 유입 준비 · '+r.niche,r.when,r.reason,brief.copy,r.url||''].join('\n');
+    const full=[day+' 유입 준비 · '+r.niche,r.when,r.reason,r.also?'함께 다룰 검색어 · '+r.also:'',brief.copy,r.url||''].filter(Boolean).join('\n');
     const direct=r.state==='open';
     const ratio=metric?.vol&&metric.docs&&metric.docs>0?metric.vol/metric.docs:null;
     const showTitle=r.state!=='pending'&&!r.overlap;
@@ -47,6 +47,7 @@ function TomorrowCard({item:r,metric,day}:{item:TomorrowResult;metric?:Count;day
             <span>{base&&tight?'제목 조회 '+stamp(Math.min(base.at,tight.at)):'제목 표본 부족'}</span>
         </header>
         <h3>{r.niche}</h3>
+        {r.also&&<p className="gg-caption">같은 질문이 겹치는 ‘{r.also}’도 한 글에 다루세요. 검색량은 합산하지 않았습니다.</p>}
         <p>{r.reason}</p>
         <p className="gg-when">{r.when}</p>
         <dl className="gg-facts">
