@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T11:11:40.075Z",
+ "builtAt": "2027-01-01T11:21:44.768Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T09:42:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2027-01-01T10:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울대 메일 업체 해킹…학적정보 노출도 2년간 방치",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T11:20:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794198"
+    },
     {
      "title": "9개월 전 경고 놓친 서울대…개인정보 줄줄이 유출, 관리 책임 도마",
      "press": "fnnews.com",
@@ -33,44 +39,6 @@
      "press": "newscj.com",
      "publishedAt": "2027-01-01T10:40:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3462922"
-    },
-    {
-     "title": "서울대 구글 메일 이용자 개인정보 유출…한 달 만에 또 해킹",
-     "press": "gokorea.kr",
-     "publishedAt": "2027-01-01T10:34:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891232"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 신년 행사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T09:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "무대 오른 北 김정은 일가…몸 들썩이며 노래",
-     "press": "ichannela.com",
-     "publishedAt": "2027-01-01T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000372628?sid=100"
-    },
-    {
-     "title": "올해도 중앙에 앉은 주애…김정은 얼굴 감싸고 '볼 맞대기'",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-01T10:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278200?sid=100"
-    },
-    {
-     "title": "김정은, 딸 주애와 축포 쏘며 새해맞이…\"우리는 쿠바와 다르다\"",
-     "press": "mbn.co.kr",
-     "publishedAt": "2027-01-01T10:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985130?sid=100"
     }
    ]
   },
@@ -99,10 +67,42 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001985129?sid=100"
     },
     {
-     "title": "남양주 무료 급식소 찾은 장동혁 국민의힘 대표",
+     "title": "장동혁 국민의힘 대표, 새해맞이 사랑의 떡국 나눔 배식봉사",
      "press": "newsis.com",
      "publishedAt": "2027-01-01T10:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419734?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014419731?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 딸 주애와 공연 관람",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T10:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 육성으로 밝힌 신년 인사…'가죽코트' 존재감 드러낸 주애",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-01T10:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528441?sid=100"
+    },
+    {
+     "title": "올해도 중앙에 앉은 주애…김정은 얼굴 감싸고 '볼 맞대기'",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-01T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278200?sid=100"
+    },
+    {
+     "title": "김정은, 딸 주애와 축포 쏘며 새해맞이…\"우리는 쿠바와 다르다\"",
+     "press": "mbn.co.kr",
+     "publishedAt": "2027-01-01T10:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985130?sid=100"
     }
    ]
   },
@@ -169,11 +169,43 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012324532?sid=101"
     }
    ]
+  },
+  {
+   "keyword": "문재인 김민석 당내 분란 우려",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T10:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"더는 안 참겠다\"던 김민석에…\"당 화합\" 당부한 문 전 대통령",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-01T11:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528442?sid=100"
+    },
+    {
+     "title": "문재인 \"당내 분란 안타깝다\"…탄핵 반대 대학생과도 소통 당부",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-01T11:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627581?sid=100"
+    },
+    {
+     "title": "文, 김민석에 \"당내 단결 우선돼야\"…탄핵 반발 대학생과 소통 당부",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-01T10:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004225982?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 723,
+  "flagged": 725,
   "matched": 311,
   "avgLeadMin": 372,
   "recent": [
