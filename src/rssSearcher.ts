@@ -4,6 +4,7 @@
  * 네이버 검색 API를 사용하여 더 정확하고 빠른 검색을 제공합니다.
  */
 
+import { mentionsTopicWord } from './content/joinedKeyword.js';
 import { callNaverSearch, naverSearchAvailable, resolveAllNaverCredentials } from './naver/index.js';
 import type { NaverSearchParams, NaverSearchType } from './naver/index.js';
 
@@ -136,7 +137,7 @@ function validateSearchRelevance(keyword: string, title: string, description?: s
   // 각 핵심 키워드가 제목/설명에 포함되어 있는지 확인
   let matchCount = 0;
   for (const coreWord of coreKeywords) {
-    if (searchTarget.includes(coreWord.toLowerCase())) {
+    if (mentionsTopicWord(searchTarget, coreWord.toLowerCase())) {
       matchCount++;
     }
   }

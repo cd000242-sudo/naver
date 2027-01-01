@@ -19,6 +19,7 @@
  * a thin source is better than the wrong subject.
  */
 import { toHashtagCandidate } from './hashtagCandidateFilter.js';
+import { mentionsTopicWord } from './joinedKeyword.js';
 import { extractKoreanFactTokens } from './koreanFactTokens.js';
 import { isContentWord } from './searchQueryNarrowing.js';
 
@@ -118,9 +119,8 @@ export function isOnTopicForKeyword(
      * 주제어가 여럿이면 그중 둘 이상이 있어야 같은 주제로 본다.
      * 주제어가 하나뿐인 짧은 키워드("냉장고")는 그 하나로 판정한다 — 안 그러면 아무것도 못 쓴다.
      */
-    const matched = tokens.filter((token) => body.includes(token)).length;
-    const required = tokens.length >= 2 ? 2 : 1;
-    return matched >= required;
+    const matched = tokens.filter((token) => mentionsTopicWord(body, token)).length;
+    return matched >= (tokens.length >= 2 ? 2 : 1);
   } catch {
     return true;
   }
@@ -286,12 +286,12 @@ export function scoreTopicMatch(text: string | undefined, keyword: string | unde
     return { score: 1, hasHead: true };
   }
 
-  const matched = tokens.filter((token) => body.includes(token)).length;
+  const matched = tokens.filter((token) => mentionsTopicWord(body, token)).length;
   if (isSentenceKeyword(String(keyword || ''))) {
     return { score: matched / tokens.length, hasHead: true };
   }
   const head = tokens[tokens.length - 1];
-  return { score: matched / tokens.length, hasHead: body.includes(head) };
+  return { score: matched / tokens.length, hasHead: mentionsTopicWord(body, head) };
 }
 
 /** 이 글의 본류인가. 머리 명사를 말하고 주제어 절반 이상이 나와야 한다. */
