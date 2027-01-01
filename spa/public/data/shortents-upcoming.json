@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T12:32:20.808Z",
+ "builtAt": "2027-01-01T12:42:24.246Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "트럼프 미국 공장 우대관세",
@@ -18,10 +18,16 @@
    "articles90": 8,
    "recent20": 4,
    "press": 8,
-   "firstArticleAt": "2027-01-01T11:55:00.000Z",
+   "firstArticleAt": "2027-01-01T12:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 미국에 車공장 신·증설하는 기업에 '10% 우대관세'",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-01T12:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941948?sid=101"
+    },
     {
      "title": "트럼프, 미국에 자동차 공장 신·증설하는 기업에 '10% 우대관세'",
      "press": "imnews.imbc.com",
@@ -33,24 +39,18 @@
      "press": "fnnews.com",
      "publishedAt": "2027-01-01T12:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005627587?sid=101"
-    },
-    {
-     "title": "트럼프, 美 공장 신·증설 글로벌 車기업 관세 낮춘다",
-     "press": "jnilbo.com",
-     "publishedAt": "2027-01-01T12:24:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102284"
     }
    ]
   },
   {
-   "keyword": "볼보코리아 해킹",
+   "keyword": "볼보코리아 개인정보 유출 사과",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T11:09:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2027-01-01T11:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,10 +79,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T11:03:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T11:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2027-01-01T11:20:00.000Z",
    "exclusive": false,
@@ -135,38 +135,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2027-01-01T11:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005462825?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 쿠바 드론 지원 부인",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T11:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이란 \"쿠바에 드론·공격 무기 제공 안 해\"…美 주장 반박",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419753?sid=104"
-    },
-    {
-     "title": "이란 외무부 \"이란의 쿠바 지원설은 완전한 거짓말\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454942?sid=104"
-    },
-    {
-     "title": "이란, 쿠바 군사지원설 부인...\"원하는 나라와 국방 협력\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454943?sid=104"
     }
    ]
   },
@@ -204,44 +172,50 @@
    ]
   },
   {
-   "keyword": "문재인 김민석 당내 분란",
+   "keyword": "이란 쿠바 드론 지원 부인",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T11:04:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2027-01-01T11:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "文 전 대통령, 김민석 만나 \"성과가 당내 분란에 묻혀 아쉽다\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2027-01-01T11:16:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101556"
+     "title": "이란 \"쿠바에 드론·공격 무기 제공 안 해\"…美 주장 반박",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-01T12:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014419753?sid=104"
     },
     {
-     "title": "김민석, 새해 첫날 '4통 통합' 행보…문재인 \"대학생 '선동 규정' 안돼\"...",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-01T11:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377087?sid=100"
+     "title": "이란, 쿠바 군사지원설 부인...\"원하는 나라와 국방 협력\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454943?sid=104"
     },
     {
-     "title": "DJ·盧 묘역 거쳐 文 찾은 김민석…새해 첫 화두는 ‘화합과 소통’",
-     "press": "ekn.kr",
-     "publishedAt": "2027-01-01T11:04:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20270101028560456"
+     "title": "이란 외무부 \"이란의 쿠바 지원설은 완전한 거짓말\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454942?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 735,
-  "matched": 319,
-  "avgLeadMin": 436,
+  "flagged": 736,
+  "matched": 320,
+  "avgLeadMin": 451,
   "recent": [
+   {
+    "keyword": "폭설",
+    "hitKeyword": "서해안 한파 폭설",
+    "hitAt": "2027-01-01T21:30:00+09:00",
+    "leadMin": 5151
+   },
    {
     "keyword": "이정재 58억 승소",
     "hitKeyword": "이정재 임세령 새해맞이",
@@ -295,12 +269,6 @@
     "hitKeyword": "제주 기름 유출 방제",
     "hitAt": "2027-01-01T20:00:00+09:00",
     "leadMin": 3108
-   },
-   {
-    "keyword": "쿠바 카스트로 장애 극복 가능",
-    "hitKeyword": "카스트로 공습 후 메시지",
-    "hitAt": "2027-01-01T20:00:00+09:00",
-    "leadMin": 59
    }
   ]
  }
