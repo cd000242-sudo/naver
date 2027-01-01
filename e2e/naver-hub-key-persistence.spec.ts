@@ -96,9 +96,9 @@ test('HUB key typed in settings survives save, restart and an update', async () 
   page = await launch();
   await openApiKeys(page);
   await expect(page.locator('#naver-hub-client-id')).toHaveValue(HUB_ID, { timeout: 15_000 });
-  const secretFilled = await page.locator('#naver-hub-client-secret').evaluate((el) => {
+  // The secret is filled by the same async load as the id, a moment later on a busy machine: wait for it the way the id is waited for.
+  await expect.poll(() => page.locator('#naver-hub-client-secret').evaluate((el) => {
     const input = el as HTMLInputElement;
     return (input.value || input.dataset.realValue || '').length > 0;
-  });
-  expect(secretFilled).toBe(true);
+  }), { timeout: 15_000, message: 'the saved HUB secret must come back after an update' }).toBe(true);
 });
