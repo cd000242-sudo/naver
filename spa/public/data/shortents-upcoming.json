@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T13:32:44.439Z",
+ "builtAt": "2027-01-01T13:42:47.802Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "트럼프 미국 공장 우대관세",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2027-01-01T12:03:00.000Z",
+   "firstArticleAt": "2027-01-01T12:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 “美 공장 늘리면 車 관세 10%로 인하”…현대차 수혜 주목",
+     "press": "joongang.co.kr",
+     "publishedAt": "2027-01-01T13:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576762?sid=104"
+    },
     {
      "title": "트럼프, 미국에 자동차 공장 신·증설 기업 '10% 우대관세'",
      "press": "ytn.co.kr",
@@ -33,44 +39,38 @@
      "press": "kookje.co.kr",
      "publishedAt": "2027-01-01T13:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000165523?sid=101"
-    },
-    {
-     "title": "트럼프, 미국에 車공장 신·증설하는 기업에 '10% 우대관세'",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-01T12:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941948?sid=101"
     }
    ]
   },
   {
-   "keyword": "영국 담배 판매 금지",
+   "keyword": "전현무계획5 김연자",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 7,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T12:12:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-01T12:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "2009년 생부터는 평생 담배 못 삽니다[아하영국]",
-     "press": "munhwa.com",
-     "publishedAt": "2027-01-01T13:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843959?sid=104"
+     "title": "'엔카의 여왕' 김연자 원픽은 홍지윤…일대일 가르침에 감탄 \"스펀지, 바...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-01T13:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095342"
     },
     {
-     "title": "영국, 새해부터 '담배 없는 세대' 법 시행…2009년생부터 평생 담배 못 ...",
-     "press": "fnnews.com",
+     "title": "'전현무계획5' 김연자 \"매 무대마다 의상 맞춤 제작…들인 비용만 10억\"...",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-01T13:30:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110659097083"
+    },
+    {
+     "title": "'엔카의 여왕' 김연자, 무대 의상에만 10억 원…전현무도 깜짝 (전현무계...",
+     "press": "xportsnews.com",
      "publishedAt": "2027-01-01T13:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627589?sid=104"
-    },
-    {
-     "title": "영국, 새해부터 '흡연 없는 세대' 법 시행… 2009년생부터 평생 담배 구...",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-01T13:12:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462936"
+     "link": "https://m.entertain.naver.com/article/311/0002095339"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T12:07:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-01T12:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,50 +107,23 @@
    ]
   },
   {
-   "keyword": "전현무계획5 김연자",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T12:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'전현무계획5' 김연자 \"매 무대마다 의상 맞춤 제작…들인 비용만 10억\"...",
-     "press": "stoo.com",
-     "publishedAt": "2027-01-01T13:30:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110659097083"
-    },
-    {
-     "title": "'엔카의 여왕' 김연자, 무대 의상에만 10억 원…전현무도 깜짝 (전현무계...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T13:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095339"
-    },
-    {
-     "title": "김연자, 무대 의상에만 10억 원 썼다…\"사복 입으면 몰라봐\"",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-01T13:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009377099"
-    }
-   ]
-  },
-  {
    "keyword": "대통령 신년사 양극화",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T12:08:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2027-01-01T12:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "신년사에 9번 등장한 '양극화'...이 대통령 \"사회적 재난\" [자막뉴스]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T13:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454965?sid=100"
+    },
     {
      "title": "이 대통령, 새해 화두는 '양극화 해소'...\"통합 앞장설 것\"",
      "press": "ytn.co.kr",
@@ -162,12 +135,38 @@
      "press": "newsfreezone.co.kr",
      "publishedAt": "2027-01-01T12:26:00.000Z",
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726948"
+    }
+   ]
+  },
+  {
+   "keyword": "ai 데이터 센터",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2027-01-01T12:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[신년사] 박정원 두산그룹 회장 \"적기 투자와 차질 없는 실행으로 AI시대...",
+     "press": "webeconomy.co.kr",
+     "publishedAt": "2027-01-01T12:50:00.000Z",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436490"
     },
     {
-     "title": "이 대통령 “이제부터 민생 역전의 시간”…통합·포용도 강조",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-01T12:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324544?sid=100"
+     "title": "[AI, 전남광주에 묻다] 800조 반도체 프로젝트…미래 산업 생태계 ‘성큼...",
+     "press": "kwangju.co.kr",
+     "publishedAt": "2027-01-01T12:36:00.000Z",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1798806600806826277"
+    },
+    {
+     "title": "[신년사] 정재헌 SK텔레콤 CEO, 통신 AI 전환·사업화 확대·신뢰 강화 3...",
+     "press": "webeconomy.co.kr",
+     "publishedAt": "2027-01-01T12:32:00.000Z",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436488"
     }
    ]
   }
@@ -175,9 +174,21 @@
  "hitRate": {
   "days": 7,
   "flagged": 741,
-  "matched": 325,
-  "avgLeadMin": 446,
+  "matched": 327,
+  "avgLeadMin": 444,
   "recent": [
+   {
+    "keyword": "중국차 미국 판매 금지",
+    "hitKeyword": "중국차 판매 금지 반발",
+    "hitAt": "2027-01-01T22:30:00+09:00",
+    "leadMin": 199
+   },
+   {
+    "keyword": "영국 담배 판매 금지",
+    "hitKeyword": "중국차 판매 금지 반발",
+    "hitAt": "2027-01-01T22:30:00+09:00",
+    "leadMin": 27
+   },
    {
     "keyword": "세무사 수석 AI 부정행위",
     "hitKeyword": "세무사 AI 계정 동원",
@@ -225,18 +236,6 @@
     "hitKeyword": "이정재 임세령 새해맞이",
     "hitAt": "2027-01-01T20:30:00+09:00",
     "leadMin": 5906
-   },
-   {
-    "keyword": "생생정보 가격파괴 WHY",
-    "hitKeyword": "생생정보 육개장칼국수",
-    "hitAt": "2027-01-01T20:30:00+09:00",
-    "leadMin": 5836
-   },
-   {
-    "keyword": "이정재 최종 승소",
-    "hitKeyword": "이정재 임세령 새해맞이",
-    "hitAt": "2027-01-01T20:30:00+09:00",
-    "leadMin": 5634
    }
   ]
  }
