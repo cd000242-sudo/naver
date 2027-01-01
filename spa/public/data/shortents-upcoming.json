@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T08:47:57.132Z",
+ "builtAt": "2027-01-01T08:58:00.970Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
-   "keyword": "문재인 당내 단결",
+   "keyword": "세무사 수석 AI 부정행위",
    "sources": [
     "daum"
    ],
-   "articles90": 31,
-   "recent20": 11,
-   "press": 31,
-   "firstArticleAt": "2027-01-01T07:19:00.000Z",
+   "articles90": 27,
+   "recent20": 3,
+   "press": 27,
+   "firstArticleAt": "2027-01-01T07:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 文, 김민석에 \"경제 성과가 당내 분란에 묻혀 아쉬워…단결해야...",
-     "press": "busan.com",
-     "publishedAt": "2027-01-01T08:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001414533?sid=100"
+     "title": "'세무냥이', 여친·가족 AI 계정 20여개로 범행",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-01T08:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004225978?sid=102"
     },
     {
-     "title": "文, 김민석 만나 일침…\"당내 분란에 경제성과 묻혀\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2027-01-01T08:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145493?sid=100"
+     "title": "세무사 수석 합격자, 여자친구·가족 AI 계정 빌려 범행",
+     "press": "hankyung.com",
+     "publishedAt": "2027-01-01T08:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005372266?sid=102"
     },
     {
-     "title": "문재인, 김민석에 \"당내 분란 아쉬워, 단결이 우선\"",
-     "press": "ytn.co.kr",
+     "title": "'세무냥이', 여자친구·가족 AI 계정 20여개 빌려 범행",
+     "press": "mbn.mk.co.kr",
      "publishedAt": "2027-01-01T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454912?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/057/0001985111?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "사고",
+   "sources": [
+    "google"
+   ],
+   "articles90": 19,
+   "recent20": 7,
+   "press": 15,
+   "firstArticleAt": "2027-01-01T07:59:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "강원도 고속도로 사고 잇따라…10여 명 경상",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-01T08:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324523?sid=102"
+    },
+    {
+     "title": "서울 경부고속도로 양재천교 인근에서 4중 추돌사고…4명 병원 이송",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-01T08:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661032?sid=102"
+    },
+    {
+     "title": "서울 마포대교에서 4중 추돌사고…일부 차로 통제로 한때 정체",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-01T08:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661031?sid=102"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 41,
+   "articles90": 17,
    "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2027-01-01T07:20:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2027-01-01T07:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,78 +107,14 @@
    ]
   },
   {
-   "keyword": "사고",
-   "sources": [
-    "google"
-   ],
-   "articles90": 17,
-   "recent20": 8,
-   "press": 15,
-   "firstArticleAt": "2027-01-01T07:48:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "새해 첫 날 제주 눈길 사고에 어선 화재(종합2보)",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419671?sid=102"
-    },
-    {
-     "title": "새해 첫날 강원 곳곳서 차량 사고…16명 부상",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-01T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941925?sid=102"
-    },
-    {
-     "title": "새해 첫날 강원 곳곳서 차량 충돌·추돌 사고…16명 경상",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-01T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744254?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "세무냥이 부정행위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2027-01-01T07:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'세무냥이', 여자친구·가족 AI 계정 20여개 빌려 범행",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2027-01-01T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985111?sid=102"
-    },
-    {
-     "title": "공범 없다던 '세무냥이'…여자친구·가족 계정 동원 정황 포착",
-     "press": "hankyung.com",
-     "publishedAt": "2027-01-01T08:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005372232?sid=102"
-    },
-    {
-     "title": "AI 부정행위 '세무냥이'…여자친구·가족 계정 이용 정황",
-     "press": "daejonilbo.com",
-     "publishedAt": "2027-01-01T08:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000197192?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "SBS 연기대상",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2027-01-01T07:18:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2027-01-01T07:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,45 +171,13 @@
    ]
   },
   {
-   "keyword": "미스터 트롯4",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T07:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "곽영광, '미스터트롯4' 삼인전 하드캐리…곽태공 14대 3 승리",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-01T08:26:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798729"
-    },
-    {
-     "title": "권태하, '미스터트롯4' 예심 진…삼인전 승리팀 전원 본선 2차전",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2027-01-01T07:56:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634622"
-    },
-    {
-     "title": "'미스터트롯4' 김용빈·박지현 응원 강재수 14하트...권태하 예심 진",
-     "press": "nc.press",
-     "publishedAt": "2027-01-01T07:27:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=634396"
-    }
-   ]
-  },
-  {
    "keyword": "롯데월드타워 더 카운트다운",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2027-01-01T07:35:00.000Z",
    "exclusive": false,
@@ -263,14 +199,14 @@
      "title": "롯데월드타워 더 카운트다운",
      "press": "yna.co.kr",
      "publishedAt": "2027-01-01T07:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016531770?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/001/0016531772?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 694,
+  "flagged": 695,
   "matched": 295,
   "avgLeadMin": 307,
   "recent": [
