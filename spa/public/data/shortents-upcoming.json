@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T14:13:00.420Z",
+ "builtAt": "2027-01-01T14:23:04.445Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,46 @@
  "measured": 20,
  "candidates": [
   {
-   "keyword": "영국 담배 판매 금지",
+   "keyword": "서울역 KTX 사상사고",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 6,
    "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2027-01-01T12:44:00.000Z",
+   "firstArticleAt": "2027-01-01T13:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보]서울역 진입하던 KTX에 사상사고로 정차…“선로 무단진입”",
+     "press": "donga.com",
+     "publishedAt": "2027-01-01T14:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003774029?sid=102"
+    },
+    {
+     "title": "[속보] 서울역 진입하던 KTX, 사상사고로 정차…“선로 무단 진입”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2027-01-01T14:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001215263?sid=102"
+    },
+    {
+     "title": "[속보] 서울역 진입하던 KTX에 사상사고로 정차…\"선로 무단진입\"",
+     "press": "hankyung.com",
+     "publishedAt": "2027-01-01T13:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005372329?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "영국 담배 판매 금지",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T13:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -41,75 +73,11 @@
      "link": "https://n.news.naver.com/mnews/article/014/0005627589?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "굿파트너2 박해진 리봄",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T12:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장나라, 김석훈 취임식 날 뉴스 등장...박해진, 결정적 증거 넘겨 [굿파...",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-01T14:04:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794215"
-    },
-    {
-     "title": "박해진, 이제 장나라와 같은 편... 권해효 부정 증거 모아 장나라에게 ...",
-     "press": "mhnse.com",
-     "publishedAt": "2027-01-01T14:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000503797"
-    },
-    {
-     "title": "피오 불러낸 박해진 \"리봄이랑 같은 편\"...권해효, 재판 청탁 판사들과...",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-01T13:56:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794214"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 서울대 철학과?",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T12:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 학력에 '서울대' 표기…행안부 \"전임 장관 프로필 수정 중 임시...",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-01T13:52:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462964"
-    },
-    {
-     "title": "한준호 장관 영문 프로필 오류...행안부 \"수정 중인 파일 노출\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T13:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454966?sid=102"
-    },
-    {
-     "title": "한준호 영문 프로필에 '서울대 철학과'…행안부 \"수정 중 임시 파일 노...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2027-01-01T12:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124956?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 744,
+  "flagged": 745,
   "matched": 332,
   "avgLeadMin": 449,
   "recent": [
