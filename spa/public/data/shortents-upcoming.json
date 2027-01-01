@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-30T07:42:14.947Z",
+ "builtAt": "2027-01-01T08:37:53.198Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,496 +8,150 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "이정현 검찰총장 후보 지명",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 93,
-   "recent20": 11,
-   "press": 75,
-   "firstArticleAt": "2026-12-30T06:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조국혁신당, 이정현 검찰총장 후보 지명에 \"정치검찰 문제 배제 기대\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T07:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014415762?sid=100"
-    },
-    {
-     "title": "검찰총장 후보에 이정현…'李대통령 사건 공소취소' 청문회 뇌관 되나",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-30T07:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145383?sid=102"
-    },
-    {
-     "title": "검찰총장 후보자, 이정현 현 공소청 차장 지명",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-30T07:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002397206?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "최민희 가처분 신청",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 63,
-   "recent20": 28,
-   "press": 37,
-   "firstArticleAt": "2026-12-30T07:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'당원권 2년 정지' 최민희, 법원에 징계효력 정지 가처분 신청",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-30T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002397207?sid=100"
-    },
-    {
-     "title": "최민희, ‘당원권 정지 2년’에 무효소송·가처분 신청…“법원 판단 구...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-30T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001214948?sid=100"
-    },
-    {
-     "title": "與최민희, '당원권 정지 2년' 불복…징계 효력정지 가처분 신청",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-30T07:40:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451962"
-    }
-   ]
-  },
-  {
-   "keyword": "코스피 올해 하락 마감",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 33,
-   "recent20": 8,
-   "press": 30,
-   "firstArticleAt": "2026-12-30T06:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코스피, 반도체주 약세에 5170선 하락 마감",
-     "press": "kfenews.co.kr",
-     "publishedAt": "2026-12-30T07:38:00.000Z",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670978"
-    },
-    {
-     "title": "코스피, 올해 5,177로 마감…전문가들 \"내년 증시 하반기 반등할 것\"",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-30T07:36:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83543"
-    },
-    {
-     "title": "올해 거래 마감 ...9천 찍었던 코스피 5177.8로 마감",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-30T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454041?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "제5차 국가철도망 구축계획 확정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 38,
-   "recent20": 8,
-   "press": 29,
-   "firstArticleAt": "2026-12-30T06:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "교통연 \"5차 국가철도망, 병목 해소로 효율↑…부채 감축 기대\"(종합)",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-30T07:40:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451961"
-    },
-    {
-     "title": "영천 도심까지 도시철도 뚫린다...대구 1호선 연장 국가철도망 최종 확...",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-30T07:38:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892514"
-    },
-    {
-     "title": "구리시 경유 6호선 연장·GTX-E, 제5차 국가철도망 구축계획 확정",
-     "press": "cfnews.kr",
-     "publishedAt": "2026-12-30T07:36:00.000Z",
-     "link": "https://www.cfnews.kr/news/article.html?no=114730"
-    }
-   ]
-  },
-  {
-   "keyword": "김의겸 탄핵소추단 사임",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 6,
-   "press": 27,
-   "firstArticleAt": "2026-12-30T06:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘인용 자신 없다’ 김의겸, 조희대 탄핵소추단 자진 사임",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-30T07:40:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261230028559693"
-    },
-    {
-     "title": "“탄핵 인용 자신없다” 발언 논란에…김의겸, 사과 후 탄핵소추단서 자...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-30T07:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003492207?sid=100"
-    },
-    {
-     "title": "'曺탄핵 인용 자신 없다' 김의겸, 국회 탄핵소추단 사임[영상]",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-30T07:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004225373?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "민생 법안 처리 촉구",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 34,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-30T06:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "필리버스터 중단 촉구하는 민주당",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-30T07:26:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796863"
-    },
-    {
-     "title": "한병도 \"일몰 법안 골든타임 24시간…국힘, 필리버스터 철회해야\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-30T07:24:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451959"
-    },
-    {
-     "title": "한병도 원내대표, 민생·일몰법안 연내 처리 촉구 긴급 기자회견",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-30T07:22:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796861"
-    }
-   ]
-  },
-  {
-   "keyword": "하계5단지 재정비사업 착공식",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 44,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-30T06:21:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'국내 첫 영구임대' 하계5단지 재정비 착공…49층·1336가구로 탈바꿈",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-30T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001088329?sid=102"
-    },
-    {
-     "title": "吳 \"타워팰리스보다 좋게\"…'국내 첫 영구임대' 하계5단지 재정비 첫 삽",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-30T07:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006432899?sid=101"
-    },
-    {
-     "title": "서울 노후 영구임대 재정비 첫 삽 … 하계5단지, 최고 49층 '고품질' 임...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-30T07:28:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050305.html"
-    }
-   ]
-  },
-  {
-   "keyword": "미래",
+   "keyword": "장동혁",
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 10,
-   "press": 10,
-   "firstArticleAt": "2026-12-30T07:32:00.000Z",
+   "articles90": 40,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2027-01-01T07:10:00.000Z",
    "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁 \"8월까지 임기 채울 것...한동훈·배현진 징계 끝까지 대응\"\"",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T08:22:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794186"
+    },
+    {
+     "title": "새해 첫날, 김민석 “탄핵으로 민주주의” vs 장동혁 “2027년 ‘극좌 소...",
+     "press": "ilyo.co.kr",
+     "publishedAt": "2027-01-01T08:02:00.000Z",
+     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514373"
+    },
+    {
+     "title": "새해 첫날부터 엇갈린 국민의힘…장동혁 ‘임기 완주’·오세훈 ‘통합...",
+     "press": "kukinews.com",
+     "publishedAt": "2027-01-01T07:52:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202701010030?mtm_campaign=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "사고",
+   "sources": [
+    "google"
+   ],
+   "articles90": 13,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2027-01-01T07:37:00.000Z",
+   "exclusive": true,
    "capped": true,
    "samples": [
     {
-     "title": "한전, 미래세대 에너지 절약 문화 확산 나선다... 에너지 절약 우수학교...",
-     "press": "siminilbo.co.kr",
-     "publishedAt": "2026-12-30T07:36:00.000Z",
-     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160291717266281"
+     "title": "새해 첫날 강원 곳곳서 차량 사고 잇따라…16명 경상(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-01T08:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016531792?sid=102"
     },
     {
-     "title": "세종청년미래센터, 복지 사각지대 놓인 가족돌봄·고립 청년 발굴 강화",
-     "press": "aflnews.co.kr",
-     "publishedAt": "2026-12-30T07:36:00.000Z",
-     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334635"
+     "title": "눈·강풍으로 새해 시작한 제주, 파손 사고에 결항까지",
+     "press": "jejusori.net",
+     "publishedAt": "2027-01-01T08:22:00.000Z",
+     "link": "https://www.jejusori.net/news/articleView.html?idxno=509842"
     },
     {
-     "title": "韓 선수만 3명인데 중국 축구의 미래까지 데려온다고?…미트윌란, 中 차...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-30T07:35:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/411/0000092116"
+     "title": "강추위 속 경기 고양서 온수관 파열…곳곳 교통사고도",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-01T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941922?sid=102"
     }
    ]
   },
   {
-   "keyword": "아이유 KBS 부적격",
+   "keyword": "세무냥이 부정행위",
    "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-30T06:13:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[공식] 아이유, 신곡 KBS 방송 부적격 판정에 결국…\"가사 수정 완료\"",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-30T07:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791135"
-    },
-    {
-     "title": "아이유, KBS 가요심의 부적격 판정에...“가사 수정”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-30T07:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005784774"
-    },
-    {
-     "title": "아이유, KBS 심의 부적격 타이틀곡 가사 수정…컴백 이어 월드투어",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-30T06:54:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634360"
-    }
-   ]
-  },
-  {
-   "keyword": "부모",
-   "sources": [
-    "google"
+    "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-30T06:28:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "대구시교육청·대구교대, 예비 초1 학부모 위한 맞춤형 입학 안내서 「...",
-     "press": "lecturernews.com",
-     "publishedAt": "2026-12-30T07:26:00.000Z",
-     "link": "https://www.lecturernews.com/news/articleView.html?idxno=216092"
-    },
-    {
-     "title": "“화장실·거실이 지뢰밭”…부모님 댁에서 일어나는 뜻밖의 중증외상...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-30T07:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003713579?sid=103"
-    },
-    {
-     "title": "이찬원, 집안에 경사 났다..남동생 공무원 합격 \"부모 된 기분\"",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-30T07:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003498950"
-    }
-   ]
-  },
-  {
-   "keyword": "배경훈 부총리 과학기술관계장관회의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 33,
    "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-30T07:00:00.000Z",
+   "firstArticleAt": "2027-01-01T07:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "배경훈 \"프런티어 AI, 이르면 내년 말 첫 성과…독파모와 이중 지원 없다...",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-30T07:38:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726476"
+     "title": "세무냥이, 'AI 커닝'에 여친·가족 등 AI 계정 20여개 동원",
+     "press": "hankyung.com",
+     "publishedAt": "2027-01-01T08:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005372232?sid=102"
     },
     {
-     "title": "배경훈 \"10조 개 파라미터 프런티어AI 도전\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-30T07:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009373204?sid=105"
+     "title": "AI 부정행위 '세무냥이'…여자친구·가족 계정 이용 정황",
+     "press": "daejonilbo.com",
+     "publishedAt": "2027-01-01T08:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000197192?sid=102"
     },
     {
-     "title": "NHN·KT·네이버·카카오 잇단 유출에…배경훈 부총리 \"클라우드 침해 엄...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T07:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014415653?sid=105"
+     "title": "'세무냥이', 여친·가족 AI 계정 20여개 빌려 부정행위",
+     "press": "inews24.com",
+     "publishedAt": "2027-01-01T08:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001088817?sid=102"
     }
    ]
   },
   {
-   "keyword": "션, 정혜영 생일에 3억 기부",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-30T06:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "션, ♥정혜영 생일에 ‘3억 플렉스’ 훈훈",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-30T07:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001157501"
-    },
-    {
-     "title": "션, 정혜영 생일 선물로 3억 기부",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-30T07:08:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612300220"
-    },
-    {
-     "title": "션, 아내 정혜영 생일 맞아 자립 청년 위해 3억 기부",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-30T07:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000528056"
-    }
-   ]
-  },
-  {
-   "keyword": "나주시",
+   "keyword": "롯데월드타워 더 카운트다운",
    "sources": [
     "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-30T06:44:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2027-01-01T07:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "나주시, 청년 순유입·출산율 3년 연속 상승…'2026 청년통계' 공표",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-30T07:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462075?sid=102"
+     "title": "롯데월드타워, 2만8000발 불꽃으로 2027년 새해 열었다… 35만명 함께 환...",
+     "press": "viva100.com",
+     "publishedAt": "2027-01-01T08:30:00.000Z",
+     "link": "https://www.viva100.com/article/20270101500191"
     },
     {
-     "title": "나주시, '영천사 목조지장보살좌상'... 보물 지정",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-30T07:24:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522583"
+     "title": "명동 한복판서 5만명 새해 카운트다운… 롯데백화점, 새해 도심 밝혔다",
+     "press": "viva100.com",
+     "publishedAt": "2027-01-01T08:20:00.000Z",
+     "link": "https://www.viva100.com/article/20270101500184"
     },
     {
-     "title": "나주시, 아이돌봄사 역량 강화… ‘아이 키우기 좋은 나주’ 조성",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-30T07:16:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159249"
-    }
-   ]
-  },
-  {
-   "keyword": "김보경 17년 마침표",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-30T06:19:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'런던 올림픽 동메달 주역' 김보경, 현역 은퇴…17년 선수 생활 마침표",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-30T07:36:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/018/0006432903"
-    },
-    {
-     "title": "김보경, 17년 선수 생활 마침표…올림픽 동메달 이끈 K리그1 MVP 안양서 ...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-30T07:08:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1187755"
-    },
-    {
-     "title": "'런던올림픽 동메달' 김보경, 안양서 17년 선수 생활 마침표",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-30T07:02:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014415589"
-    }
-   ]
-  },
-  {
-   "keyword": "2026 mbc 방송연예대상",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 6,
-   "press": 3,
-   "firstArticleAt": "2026-12-30T06:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[HD포토] 장도연-전현무-미나미, '방송연예대상의 MC' (2026 MBC 방송연예...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-30T07:36:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313779"
-    },
-    {
-     "title": "[HD포토] 구자욱, '어마어마한 비율 뽐내며 등장' (2026 MBC 방송연예대...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-30T07:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313777"
-    },
-    {
-     "title": "[HD포토] 구자욱, '짙은 눈썹' (2026 MBC 방송연예대상)",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-30T07:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313776"
+     "title": "롯데월드타워 더 카운트다운",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-01T07:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016531772?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 686,
-  "matched": 294,
-  "avgLeadMin": 298,
+  "flagged": 690,
+  "matched": 295,
+  "avgLeadMin": 307,
   "recent": [
+   {
+    "keyword": "코스피 올해 하락 마감",
+    "hitKeyword": "코스피 전망 엇갈려",
+    "hitAt": "2027-01-01T17:30:00+09:00",
+    "leadMin": 2928
+   },
    {
     "keyword": "네오위즈 피망 개인정보 유출",
     "hitKeyword": "노란우산 개인정보 유출",
@@ -551,12 +205,6 @@
     "hitKeyword": "공공기관 AI 민원 지침",
     "hitAt": "2026-12-30T15:30:00+09:00",
     "leadMin": 1343
-   },
-   {
-    "keyword": "공공기관 이전 철회 촉구",
-    "hitKeyword": "공공기관 AI 민원 지침",
-    "hitAt": "2026-12-30T15:30:00+09:00",
-    "leadMin": 1333
    }
   ]
  }
