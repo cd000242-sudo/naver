@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T12:02:07.826Z",
+ "builtAt": "2027-01-01T12:12:12.613Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 13,
    "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2027-01-01T10:39:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2027-01-01T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "볼보코리아, 고객 개인정보 유출 가능성…“진심으로 사과”",
+     "press": "segye.com",
+     "publishedAt": "2027-01-01T12:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004187540?sid=101"
+    },
     {
      "title": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 우려",
      "press": "dailyt.co.kr",
@@ -33,12 +39,103 @@
      "press": "mediafine.co.kr",
      "publishedAt": "2027-01-01T11:48:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97847"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 캐나다 자동차 관세",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 5,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T11:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미, 캐 차관세 35%로…무역 갈등 격화",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2027-01-01T12:10:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549067"
     },
     {
-     "title": "볼보코리아, 딜러관리시스템 해킹… “고객 개인정보 유출 조사 중”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2027-01-01T11:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001215260?sid=103"
+     "title": "트럼프, 美 자동차 공장 신·증설 기업에 ‘10% 우대관세’…한국도 혜...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2027-01-01T12:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002744278?sid=104"
+    },
+    {
+     "title": "트럼프 \"미국에 車공장 더 지으면 관세 10%\"…현대차 수혜 촉각",
+     "press": "4th.kr",
+     "publishedAt": "2027-01-01T12:02:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125366"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T10:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은 “적대세력 맞서 자주권 수호하자”…쿠바 혁명 68주년에 축전",
+     "press": "donga.com",
+     "publishedAt": "2027-01-01T12:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003774026?sid=100"
+    },
+    {
+     "title": "주애와 '커플룩' 입은 김정은‥뒤늦은 '요격 성공' 주장도",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-01T11:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545825?sid=100"
+    },
+    {
+     "title": "무대 오른 北 김정은 일가…몸 들썩이며 노래",
+     "press": "ichannela.com",
+     "publishedAt": "2027-01-01T11:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000372628?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이란 쿠바 드론 지원 부인",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T11:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이란 \"쿠바에 드론·공격 무기 제공 안 해\"…美 주장 반박",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-01T12:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014419753?sid=104"
+    },
+    {
+     "title": "이란 외무부 \"이란의 쿠바 지원설은 완전한 거짓말\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454942?sid=104"
+    },
+    {
+     "title": "이란, 쿠바 군사지원설 부인...\"원하는 나라와 국방 협력\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454943?sid=104"
     }
    ]
   },
@@ -47,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T10:34:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T11:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,46 +172,14 @@
    ]
   },
   {
-   "keyword": "김정은",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T10:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "주애와 '커플룩' 입은 김정은‥뒤늦은 '요격 성공' 주장도",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-01T11:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545825?sid=100"
-    },
-    {
-     "title": "무대 오른 北 김정은 일가…몸 들썩이며 노래",
-     "press": "ichannela.com",
-     "publishedAt": "2027-01-01T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000372628?sid=100"
-    },
-    {
-     "title": "김정은, 육성으로 밝힌 신년 인사…'가죽코트' 존재감 드러낸 주애",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-01T10:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528441?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "카스트로 美 공습",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T10:41:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T10:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -135,70 +200,6 @@
      "press": "mk.co.kr",
      "publishedAt": "2027-01-01T11:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005785853?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 쿠바 드론 지원 부인",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T10:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이란 외무부 \"이란의 쿠바 지원설은 완전한 거짓말\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454942?sid=104"
-    },
-    {
-     "title": "이란, 쿠바 군사지원설 부인...\"원하는 나라와 국방 협력\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454943?sid=104"
-    },
-    {
-     "title": "美 공습 명분 된 드론 지원설…이란·쿠바 나란히 전면 부인",
-     "press": "sedaily.com",
-     "publishedAt": "2027-01-01T11:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004698738?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 국민의힘 대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T10:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "원희룡의 작심 비판…장동혁 사퇴론에 \"밥그릇 싸움 아니냐\"",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-01T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627586?sid=100"
-    },
-    {
-     "title": "새해 맞은 양당…김민석은 통합 행보·장동혁은 피켓 시위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-01T11:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414713?sid=100"
-    },
-    {
-     "title": "장동혁 또 '나 홀로' 행보에…오세훈, 직격하며 한 말",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-01T10:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528439?sid=100"
     }
    ]
   },
@@ -231,6 +232,38 @@
      "press": "slist.kr",
      "publishedAt": "2027-01-01T11:28:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=794199"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 국민의힘 대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T10:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "원희룡의 작심 비판…장동혁 사퇴론에 \"밥그릇 싸움 아니냐\"",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-01T11:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627586?sid=100"
+    },
+    {
+     "title": "새해 맞은 양당…김민석은 통합 행보·장동혁은 피켓 시위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-01T11:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414713?sid=100"
+    },
+    {
+     "title": "장동혁 또 '나 홀로' 행보에…오세훈, 직격하며 한 말",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-01T10:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528439?sid=100"
     }
    ]
   },
