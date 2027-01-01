@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T10:01:04.057Z",
+ "builtAt": "2027-01-01T10:11:08.384Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "SOOP GS칼텍스 승리",
+   "keyword": "서울대 구글 메일 해킹",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2027-01-01T08:52:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울대 이메일 해킹…학적정보 노출도 2년 가까이 몰라(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-01T10:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014419730?sid=102"
+    },
+    {
+     "title": "서울대, 한 달 만에 또 개인정보 유출…메일 업체 해킹",
+     "press": "etoday.co.kr",
+     "publishedAt": "2027-01-01T09:46:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2667580"
+    },
+    {
+     "title": "객원교수 실수로…서울대생 1974명 정보 23개월간 노출돼",
+     "press": "hankyung.com",
+     "publishedAt": "2027-01-01T09:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005372309?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "SOOP GS칼텍스 제압",
    "sources": [
     "daum"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2027-01-01T09:19:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2027-01-01T09:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "SOOP, 디펜딩 챔피언 GS칼텍스 잡고 창단 첫 2연승...대한항공은 2위 탈...",
-     "press": "isplus.com",
-     "publishedAt": "2027-01-01T09:58:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/241/0003549512"
+     "title": "'오드리아나 19점' 최하위 SOOP, 풀세트 끝 GS칼텍스 제압…창단 첫 연승",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-01T10:06:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110657793731"
+    },
+    {
+     "title": "'오드리아나 19점·이즈쉬에 15점' SOOP, GS칼텍스 3-2 제압…창단 첫 2연...",
+     "press": "jemin.com",
+     "publishedAt": "2027-01-01T09:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856784"
     },
     {
      "title": "‘16점이나 덜 내고도 승리’ SOOP…디펜딩 챔피언 잡고 창단 첫 연승",
      "press": "dailian.co.kr",
      "publishedAt": "2027-01-01T09:48:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/119/0003173205"
-    },
-    {
-     "title": "SOOP 수퍼스, 창단 첫 연승으로 새해 '쾌조의 출발'",
-     "press": "namdonews.com",
-     "publishedAt": "2027-01-01T09:42:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=933631"
-    }
-   ]
-  },
-  {
-   "keyword": "文 김민석 당내 단결",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2027-01-01T08:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "文, 김민석에 \"민주당 심기일전해야…대학생들과도 귀기울여 소통하길...",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T09:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419722?sid=100"
-    },
-    {
-     "title": "文, 김민석에 “대학생 선동됐다고 규정해선 안돼”…당내 화합 주문",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-01T09:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744259?sid=100"
-    },
-    {
-     "title": "민주당 내홍 속 김민석 만난 文 \"당내 단결이 우선돼야\"",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-01T09:24:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462918"
-    }
-   ]
-  },
-  {
-   "keyword": "쿠바 카스트로 장애 극복 가능",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2027-01-01T08:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "쿠바 실권자 라울 카스트로 \"모든 장애 극복할 수 있다\"",
-     "press": "ajunews.com",
-     "publishedAt": "2027-01-01T09:56:00.000Z",
-     "link": "https://www.ajunews.com/view/20270101184929303"
-    },
-    {
-     "title": "침묵 깬 쿠바 실권자 라울 카스트로 \"모든 장애 극복할 수 있어\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-01T09:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016531848?sid=104"
-    },
-    {
-     "title": "쿠바 실권자 라울 카스트로 “모든 장애 극복할 수 있다”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2027-01-01T09:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576750?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T08:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새해 첫날 장동혁 때렸다…오세훈 “윤리위·법원 정치 지양하라” [지...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-01T09:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324529?sid=121"
-    },
-    {
-     "title": "[맞수토론] 버티는 장동혁? 아니면 새 흐름?…국민의힘 얼굴, 과연 누가",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-01T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528425?sid=100"
-    },
-    {
-     "title": "신년인사회 생략한 장동혁 \"8월까지 임기 채울 것\"…사퇴 요구에 꿈쩍 ...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2027-01-01T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985117?sid=100"
     }
    ]
   },
@@ -144,7 +80,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2027-01-01T09:07:00.000Z",
    "exclusive": false,
@@ -171,14 +107,46 @@
    ]
   },
   {
+   "keyword": "장동혁",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T08:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "새해 첫날 장동혁 때렸다…오세훈 “윤리위·법원 정치 지양하라” [지...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-01T09:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324529?sid=121"
+    },
+    {
+     "title": "[맞수토론] 버티는 장동혁? 아니면 새 흐름?…국민의힘 얼굴, 과연 누가",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-01T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528425?sid=100"
+    },
+    {
+     "title": "신년인사회 생략한 장동혁 \"8월까지 임기 채울 것\"…사퇴 요구에 꿈쩍 ...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2027-01-01T09:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985117?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "한준호 영문 프로필 오류",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T08:36:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2027-01-01T08:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,113 +171,23 @@
    ]
   },
   {
-   "keyword": "문재인 사저 예방한 민주당",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T08:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주당 내홍 속 김민석 만난 文 \"당내 단결이 우선돼야\"",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-01T09:24:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462918"
-    },
-    {
-     "title": "민주당 지도부, 문 전 대통령 예방",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-01T09:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016531824?sid=100"
-    },
-    {
-     "title": "문재인, 김민석 만나 “당내 분란에 경제 성과 묻혀”… 국민 신뢰 회복...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2027-01-01T08:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000088999?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "최주환",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T08:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"새로운 환경에서 뛰고 싶다고…\" 주전 밀려난 최주환 방출 요청 사실이...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2027-01-01T09:26:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/477/0000646428"
-    },
-    {
-     "title": "최주환, 애초에 왜 2+1+1에 도장 찍었나?…'7경기의 서운함' 뒤에 가려진...",
-     "press": "maniareport.com",
-     "publishedAt": "2027-01-01T09:23:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/425/0000216568"
-    },
-    {
-     "title": "[오피셜]방출 요청한 최주환, 키움은 이별 생각 없다…\"새해가 밝았으니...",
-     "press": "mhnse.com",
-     "publishedAt": "2027-01-01T09:02:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/445/0000503761"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은, 신년 행사 참석",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T08:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北, 5월1일경기장서 대규모 신년 행사…김주애 또 정중앙 '존재감'",
-     "press": "jnilbo.com",
-     "publishedAt": "2027-01-01T09:45:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102248"
-    },
-    {
-     "title": "北 올해도 김정은 참석 대대적 신년공연…주애, 관람석 중앙에(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-01T09:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016531845?sid=100"
-    },
-    {
-     "title": "北, 올해도 대대적 신년공연…김정은·주애 관람석 가운데",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-01T08:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941923?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "김밥",
    "sources": [
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2027-01-01T09:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "지난해 김밥값 5.4%↑…1만 원 이하 메뉴 3개 뿐",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-01T10:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324532?sid=101"
+    },
     {
      "title": "안 오르는 게 없다… 외식 물가 김밥 5.4%·국민연금 10% 인상",
      "press": "newsclaim.co.kr",
@@ -321,22 +199,124 @@
      "press": "gukjenews.com",
      "publishedAt": "2027-01-01T09:16:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798711"
+    }
+   ]
+  },
+  {
+   "keyword": "중국차 미국 판매 금지",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T09:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중국, 미국 '중국차 금지법'에 보복 예고…자동차업계도 반발",
+     "press": "ngonews.kr",
+     "publishedAt": "2027-01-01T10:04:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247766"
     },
     {
-     "title": "가장 가파르게 오른 외식은 '김밥'...만원 이하 메뉴는 3개뿐",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T09:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454922?sid=101"
+     "title": "중국차 美판매 금지법에… 中 \"강력한 보복 조치 발표할 것\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2027-01-01T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000975019?sid=104"
+    },
+    {
+     "title": "中, 미국의 중국차 15년 판매금지에 보복 선언",
+     "press": "4th.kr",
+     "publishedAt": "2027-01-01T09:08:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125363"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은, 신년 행사 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T09:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北, 김정은 참석 대규모 신년공연…딸 주애 올해도 중앙석에",
+     "press": "ajunews.com",
+     "publishedAt": "2027-01-01T10:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20270101185719314"
+    },
+    {
+     "title": "北, 5월1일경기장서 대규모 신년 행사…김주애 또 정중앙 '존재감'",
+     "press": "jnilbo.com",
+     "publishedAt": "2027-01-01T09:45:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102248"
+    },
+    {
+     "title": "北 올해도 김정은 참석 대대적 신년공연…주애, 관람석 중앙에(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-01T09:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016531845?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "육군 새해 첫 사격",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T08:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "육군, 정미년 새해 첫날 철원서 K9 12문 '전투형 포탄사격'",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-01T09:41:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270101000199"
+    },
+    {
+     "title": "K9 자주포 12문 일제히 사격‥육군, 새해 첫 포탄 사격훈련",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-01T09:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545797?sid=100"
+    },
+    {
+     "title": "새해 첫날 철원서 K9 자주포 12문 일제히 불 뿜었다",
+     "press": "the-today.com",
+     "publishedAt": "2027-01-01T08:46:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=96035"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 711,
-  "matched": 302,
-  "avgLeadMin": 361,
+  "flagged": 714,
+  "matched": 304,
+  "avgLeadMin": 369,
   "recent": [
+   {
+    "keyword": "라울 카스트로 생포 지시",
+    "hitKeyword": "카스트로 공습 후 메시지",
+    "hitAt": "2027-01-01T19:00:00+09:00",
+    "leadMin": 3229
+   },
+   {
+    "keyword": "최주환",
+    "hitKeyword": "최주환 자진 방출 요청",
+    "hitAt": "2027-01-01T19:00:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "대한항공 단체전 2연패",
     "hitKeyword": "대한항공 2위 탈환",
@@ -384,18 +364,6 @@
     "hitKeyword": "코스피 전망 엇갈려",
     "hitAt": "2027-01-01T17:30:00+09:00",
     "leadMin": 2928
-   },
-   {
-    "keyword": "네오위즈 피망 개인정보 유출",
-    "hitKeyword": "노란우산 개인정보 유출",
-    "hitAt": "2026-12-30T16:30:00+09:00",
-    "leadMin": 380
-   },
-   {
-    "keyword": "연예대상 이슈들",
-    "hitKeyword": "김연경 연예대상 수상",
-    "hitAt": "2026-12-30T16:30:00+09:00",
-    "leadMin": 8
    }
   ]
  }
