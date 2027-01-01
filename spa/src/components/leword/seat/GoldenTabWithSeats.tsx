@@ -43,7 +43,7 @@ export default function GoldenTabWithSeats({ member, login, children, ...props }
             <button type="button" aria-pressed={gap} onClick={()=>select(true)}>빈자리 실시간 황금</button>
         </div>
         {!gap && children}
-        {gap ? member ? <GoldenGaps {...props} enrich={enrich} topic={topic} setTopic={setTopic} /> :
+        {gap ? member ? <GoldenGaps enrich={enrich} topic={topic} setTopic={setTopic} /> :
             <div className="gg-empty">실시간 빈자리 분석은 회원 전용입니다. <button type="button" onClick={login}>로그인</button></div>
             : <GoldenTab {...props} enrich={enrich} seats={seats} seatPick={seatPick} onSeatPick={setSeatPick} />}
     </>;

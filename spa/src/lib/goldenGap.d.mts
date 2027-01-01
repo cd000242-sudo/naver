@@ -6,15 +6,18 @@ export const GROUP: number;
 export function recurringFormats(titles: string[]):string[];
 export function shouldExpand(shown:number,total:number,checked:number,liveMatches:number):boolean;
 export const LIVE_TTL: number;
+export type Extra = {questions:unknown[]; items:unknown[]};
 export type Candidate = {
+  extra?:Extra;
   keyword: string; topic: string; searchVolume: number; documentCount: number; ratio: number; weight: number;
   demand?: KeywordEnrich['demand']; seat: Seat & { blogCount?: number }; metricsAt: number;
 };
 export type Proof = { source:'live'|'saved'; at: number; total: number; facing: number; partial: number; titles: string[] };
 export type Gap = Candidate & Proof & { tier:'priority'|'review'; angle: {
   title:string; angle:string; steps: string[]; mentions:number; signal:string; terms:string;
-  question?: {title:string; link:string}; word?:string;
+  question?: {title:string; link:string}; word?:string; confidence?:number; volume?:number;
 } };
+export function compileBrief(item:Gap):{focus:string;examples:string[];contrast:string;source:string;need:string;lead:string;outline:Array<{heading:string;text:string}>;copy:string};
 export function candidates(rows: unknown[], seats: SeatMap, details: Map<string, KeywordEnrich>, now: number): Candidate[];
 export function shortlist(rows: Candidate[], topic:string, offset?:number):Candidate[];
 export function liveEvidence(item: Candidate, titles: unknown, at: number):Proof|null;

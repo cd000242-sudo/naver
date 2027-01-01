@@ -1,3 +1,4 @@
+import { readerPlan, readerSources, evidenceFor } from './goldenReader.mjs';
 /** A writing suggestion is a question to research, never a claim about an unseen article. */
 const themes = [
   [/서류|증빙|발급/, '필요 서류와 발급처, 제출 전 확인할 것', '어떤 서류를 어디서 받는가', ['공고에서 공통 서류와 대상별 추가 서류를 나눕니다.','발급처와 제출처를 한 줄씩 짝지어 표로 만듭니다.','유효기간·원본 제출 여부를 확인하고 공고 날짜와 원문을 붙입니다.']],
@@ -10,6 +11,20 @@ const themes = [
   [/방송|출연|몇부작|다시보기|공개일|결말|편성|OTT|예고편/i, '공개 일정과 시청 방법, 어디서 확인할까', '언제 어디서 볼 수 있는가', ['제작사·방송사의 공지에서 공개 여부를 확인합니다.','플랫폼별 공개일과 시청 가능 범위를 나눕니다.','예정과 확정 일정을 구분하고 확인일을 남깁니다.']],
   [/성분|증상|질환|건강|치료|부작용/, '공식 자료를 읽을 때 확인할 기준', '공식 안내의 적용 범위', ['공공 의료기관의 최신 안내에서 대상과 범위를 확인합니다.','비슷한 용어의 차이를 원문과 함께 설명합니다.','개인 진단·처방을 피하고 전문 상담이 필요한 경우를 안내합니다.']],
   [/비교|차이|장단점|사이즈|옵션|추천|모델/, '어떤 차이가 선택을 바꿀까', '조건별 선택 기준', ['비교 대상을 정확한 명칭과 함께 고정합니다.','같은 항목을 기준으로 차이점을 표로 보여 줍니다.','사용 조건별로 선택이 바뀌는 이유를 사례로 설명합니다.']],
+];
+// The lines correspond to the reader tasks above. Specific words beyond the
+// base query are required before attaching the evidence to an editorial idea.
+const frames=[
+  [/서류|증빙|발급/, '서류를 준비하기 전에 공통으로 내는 것과 내 상황에만 필요한 것을 나눠 볼게요.', ['누구에게 필요한 서류인가','어디서 발급받아 어디에 내나','유효기간과 원본 제출 여부']],
+  [/대상|자격|조건|제외|중복/, '내가 대상인지 헷갈린다면 조건이 하나만 다른 두 경우를 비교해 보세요.', ['대상 판정 기준일','신청할 수 있는 경우와 제외되는 경우','신청 경로와 준비물']],
+  [/주차|동선|대중교통|가는길|가는법/, '차를 가져가도 될까요? 주차장에서 입구까지 걷는 시간도 포함해 대중교통과 비교해 봅니다.', ['주차장에서 실제 입구까지','같은 출발지에서 대중교통으로 가면','만차일 때 대안과 요금']],
+  [/취소|환불|변경/, '예매 후 일정이 바뀌면 언제까지 취소할 수 있을까요? 결제 전에 확인할 기준을 정리합니다.', ['예약처와 예매 일정','좌석과 결제 조건','취소 시점별 환불 조건']],
+  [/추가비|총액|할인|가격차|요금비교|계산/, '표시된 금액과 실제 지출이 같을까요? 같은 조건에서 추가 비용까지 합쳐 봅니다.', ['같은 조건으로 맞추기','선택지별 최종 결제액','할인 종료 후 달라지는 금액']],
+  [/오류|실패|안될|안됨|해결/, '어느 화면에서 막히는지에 따라 먼저 확인할 항목이 달라집니다. 증상별로 순서를 나눴습니다.', ['문제가 생긴 기기와 버전','막히는 화면부터 따라 하기','해결되지 않을 때 확인할 곳']],
+  [/초보|초반|입문|처음/, '처음 시작할 때 무엇부터 선택해야 할까요? 두 가지 경로에서 달라지는 점을 살펴봅니다.', ['시작 조건과 버전','초반 선택지 비교','선택을 바꿀 시점']],
+  [/방영일|공개일|시청|편성|일정|다시보기/, '언제 어디에서 볼 수 있을까요? 공개 예고와 실제 시청이 가능한 경로를 나눠 봅니다.', ['공식 공개 공지','플랫폼별 시청 방법','예정과 확정 구분']],
+  [/공식|출처|기준|적용범위/, '같은 표현을 보고도 적용 범위를 다르게 이해할 수 있습니다. 공식 자료에서 확인할 문구를 짚어 봅니다.', ['안내의 대상','용어와 적용 범위','개별 확인이 필요한 경우']],
+  [/차이|비교|용도|선택|장단점/, '내게 맞는 쪽은 무엇일까요? 같은 조건에서 비교한 뒤 사용 상황에 따라 선택이 바뀌는 지점을 살펴봅니다.', ['비교할 두 가지 선택지','같은 기준으로 맞춘 차이점','어떤 경우에 선택이 달라지나']],
 ];
 const groups=[
   [/맛집|여행/,/동선|휴무|영업시간/,'방문 전 확인할 시간과 이동 동선','어느 시간대에 어떻게 가야 할까'],
@@ -76,23 +91,26 @@ const standard=(kw,angle)=>[
 ];
 export function planAngle(item,titles) {
   const kw=item.keyword;
-  const custom=researched(item,titles);
-  if(custom)return custom;
-  const questions=[...list(item.enrich?.kinQuestions),...list(item.kinTop)]
-    .filter(q=>clean(q?.title)&&/^https:\/\/kin\.naver\.com\/qna\//.test(q.link) && key(q.title).includes(key(kw)));
-  const related=list(item.subKeywords).filter(x=>x?.searchVolume>0 && clean(x.keyword));
+  const supported=readerPlan(item,titles);
+  if(supported)return supported;
+  const sources=readerSources(item);
   // Count the proposed angle, not every mention of the base query (e.g. 지원금).
   const detail=[/서류|증빙|발급/,/대상|예외|제외|자격/,/주차|동선|대중교통/,/취소|환불|변경/,/추가 비용|총액|조건|할인 종료/,/막힐|해결|오류|안될/,/초반|초보|실수/,/공개일|시청|일정/,/공식|출처|기준/,/용도|선택|장단점/];
   const options=themes.flatMap(([re,text,angle,steps],index)=>{
-    const question=questions.find(q=>re.test(q.title));
-    const word=related.find(v=>re.test(v.keyword))?.keyword;
+    const [intent,intro,headings]=frames[index];
+    const evidence=evidenceFor(sources.filter(s=>intent.test(key(s.text).replace(key(kw),''))),intent);
+    const {question,word}=evidence||{};
     const direct=re.test(kw);
     if(!question&&!direct&&!word || index===3 && /사전예약/.test(kw))return [];
-    return [{re,text,angle,steps,question,word,terms:terms(detail[index]),mentions:matches(titles,detail[index]),strength:question?3:direct?2:1}];
+    return [{re,text,angle,steps,lead:kw+', '+intro,headings,...evidence,terms:terms(detail[index]),mentions:matches(titles,detail[index]),strength:evidence?.confidence||0}];
   });
   const best=options.filter(o=>o.mentions<=2).sort((a,b)=>b.strength-a.strength||a.mentions-b.mentions)[0];
-  if(best)return {title:kw+' '+best.text,angle:best.angle,steps:best.steps,mentions:best.mentions,terms:best.terms,question:best.question,word:best.word,
-    signal:best.question?'지식iN 질문':best.strength===2?'검색어의 의도':'연관 검색어'};
+  if(!best?.confidence){
+    const custom=researched(item,titles);
+    if(custom)return custom;
+  }
+  if(best)return {title:kw+', '+best.text,angle:best.angle,steps:best.steps,lead:best.lead,headings:best.headings,mentions:best.mentions,terms:best.terms,question:best.question,word:best.word,
+    confidence:best.confidence,volume:best.volume,signal:best.question?'지식iN 질문':best.word?'연관 검색어':'검색어의 의도'};
   const [,re,text,angle]=groups.find(([topic])=>topic.test(item.topic)) || [null,/사례|예시|예외/,'실제 사례로 보는 핵심과 예외','실제 사례에서 달라지는 점'];
   return {title:kw+' '+text,angle,steps:standard(kw,angle),terms:terms(re),mentions:matches(titles,re),signal:'카테고리별 작성 제안'};
 }

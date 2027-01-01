@@ -50,7 +50,8 @@ test('top-page proof and blog-title competition are distinct, missing titles nev
  for(const sample of [null,[],titles.slice(0,7),Array(10).fill('중복'),Array(10).fill('')])assert.equal(liveEvidence(item,sample,now),null);
  const proof=liveEvidence(item,titles,now);
  assert.equal(proof.facing,2);assert.equal(proof.total,10);assert.equal(proof.at,now);
- assert.equal(assess(item,proof,now).tier,'priority');
+ assert.equal(assess(item,proof,now).tier,'review');
+ assert.equal(assess({...item,subKeywords:[{keyword:'도서 지원금 신청 자격',searchVolume:400}]},proof,now).tier,'priority');
  assert.equal(assess(item,proof,now+31*60000),null);
  assert.equal(assess(item,{...proof,facing:8},now),null);
  assert.equal(assess(item,{...proof,facing:4},now).tier,'review');

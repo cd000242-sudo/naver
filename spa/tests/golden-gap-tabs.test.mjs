@@ -5,6 +5,7 @@ import ts from 'typescript';
 import { createRequire } from 'node:module';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
+import * as api from '../src/lib/goldenGap.mjs';
 
 const require=createRequire(import.meta.url);
 const src=fs.readFileSync(new URL('../src/components/leword/seat/GoldenTabWithSeats.tsx',import.meta.url),'utf8');
@@ -33,4 +34,16 @@ test('the two switches precede the original banner, and gaps open without an aff
 test('a bookmarked category reaches the gap report, never the original list',()=>{
   assert.match(render('view=gaps&gapTopic=자동차',true),/GAP_PICKS 자동차/);
   assert.doesNotMatch(render('gapTopic=자동차',true),/GAP_PICKS/);
+});
+test('one card delivers the evidence, competing examples and complete writing brief without a tab handoff',()=>{
+  const cardSrc=fs.readFileSync(new URL('../src/components/leword/seat/GapCard.tsx',import.meta.url),'utf8');
+  const code=ts.transpileModule(cardSrc,{compilerOptions:{module:ts.ModuleKind.CommonJS,jsx:ts.JsxEmit.ReactJSX}}).outputText;
+  const exports={};
+  new Function('require','exports',code)(id=>id.endsWith('goldenGap.mjs')?api:require(id),exports);
+  const titles=Array.from({length:10},(_,i)=>'소카 가격 비교 '+i);
+  const row={keyword:'소카 렌터카 요금',topic:'자동차',subKeywords:[{keyword:'소카 주행요금',searchVolume:10}],searchVolume:900,documentCount:300,seat:{week:2,at:100},metricsAt:100,ratio:3};
+  const item=api.assess(row,api.liveEvidence(row,titles,100),100);
+  const markup=renderToStaticMarkup(React.createElement(exports.GapCard,{item}));
+  for(const term of ['소카 주행요금','소카 가격 비교 0','30km','100km','첫 문단','추천 제목','글 구성 복사'])assert(markup.includes(term),term);
+  assert.doesNotMatch(markup,/키워드 분석|글 계획 세우기/);
 });
