@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T15:13:23.306Z",
+ "builtAt": "2027-01-01T15:23:27.265Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "서울역 KTX 선로 사고",
    "sources": [
     "nate"
    ],
-   "articles90": 36,
-   "recent20": 1,
-   "press": 32,
-   "firstArticleAt": "2027-01-01T13:46:00.000Z",
+   "articles90": 34,
+   "recent20": 2,
+   "press": 30,
+   "firstArticleAt": "2027-01-01T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"다리에 심각한 부상\" 서울역 무단 진입한 20대男, 800명 승객 태운 KTX와...",
+     "title": "서울역 진입 KTX 사상사고, 선로 진입 20대 남성과 충돌…승객 800여 명 ...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-01T15:20:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640658"
+    },
+    {
+     "title": "새해 첫날 서울역서 20대 남성 KTX 충돌로 중상… 선로 무단 진입",
+     "press": "segye.com",
+     "publishedAt": "2027-01-01T15:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004187551?sid=102"
+    },
+    {
+     "title": "\"다리에 심각한 부상\" 서울역 무단 진입 20대男, 800명 승객 태운 KTX와 ...",
      "press": "dailian.co.kr",
      "publishedAt": "2027-01-01T15:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003173211?sid=102"
-    },
-    {
-     "title": "서울역 진입 KTX, 선로 무단진입자와 충돌… 1명 병원 이송",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-01T14:52:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462971"
-    },
-    {
-     "title": "서울역 승강장서 1명 열차 접촉사고...\"선로 무단 진입\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T14:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454997?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "나 혼자 산다 이엘",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 9,
-   "press": 11,
-   "firstArticleAt": "2027-01-01T14:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전현무 \"라디오 절대 지각하면 안돼\"…이엘에게 경험담 고백",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-01T15:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009377108"
-    },
-    {
-     "title": "이엘, 이사한 지 석 달된 '3층집 공개'...\"블랙&화이트 콘셉트\" (나 혼자...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T15:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095355"
-    },
-    {
-     "title": "이엘, 인왕산 3층집 반전 실체..1층에 숨겨진 산더미 '옷 무덤'",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-01T15:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004480251"
     }
    ]
   },
@@ -80,18 +48,12 @@
     "google"
    ],
    "articles90": 8,
-   "recent20": 6,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2027-01-01T14:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
-     "press": "joongang.co.kr",
-     "publishedAt": "2027-01-01T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/353/0000057813?sid=101"
-    },
     {
      "title": "美데이터센터, 전력망 비용 부담 떠안는다...블루웨이브發 정책 현실화",
      "press": "theguru.co.kr",
@@ -99,10 +61,16 @@
      "link": "https://www.theguru.co.kr/news/article.html?no=111641"
     },
     {
-     "title": "[증시 프리즘] 기대와 경계 교차하는 2027년 증시…금리·AI 수익화·주도...",
-     "press": "thefairnews.co.kr",
+     "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
+     "press": "joongang.co.kr",
+     "publishedAt": "2027-01-01T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/353/0000057813?sid=101"
+    },
+    {
+     "title": "[김대호 진단] 미리 가 본 CES 2027... 인공지능 AI 운명의 갈림길",
+     "press": "g-enews.com",
      "publishedAt": "2027-01-01T15:00:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99444"
+     "link": "https://www.g-enews.com/view.php?ud=202612261115204453906806b77b_1"
     }
    ]
   },
@@ -111,10 +79,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2027-01-01T13:44:00.000Z",
+   "firstArticleAt": "2027-01-01T14:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -145,7 +113,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 3,
+   "recent20": 2,
    "press": 3,
    "firstArticleAt": "2027-01-01T14:26:00.000Z",
    "exclusive": false,
@@ -177,7 +145,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-01T13:55:00.000Z",
    "exclusive": false,
