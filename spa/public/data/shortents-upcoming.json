@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T13:42:47.802Z",
+ "builtAt": "2027-01-01T13:52:53.238Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "트럼프 미국 공장 우대관세",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2027-01-01T12:16:00.000Z",
+   "firstArticleAt": "2027-01-01T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 캐나다 車 관세 35%로 인상하며 韓 지적… 美 공장 신설 시 10%P...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2027-01-01T13:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001215262?sid=104"
+    },
     {
      "title": "트럼프 “美 공장 늘리면 車 관세 10%로 인하”…현대차 수혜 주목",
      "press": "joongang.co.kr",
@@ -33,12 +39,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2027-01-01T13:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002454962?sid=104"
-    },
-    {
-     "title": "트럼프, 美 공장 짓는 자동차 업체에 관세 우대…일부 10%",
-     "press": "kookje.co.kr",
-     "publishedAt": "2027-01-01T13:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165523?sid=101"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T12:16:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T12:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김연자 “학교로 돌아갔더니 정학”…중학생 딸에게 서울행 권한 아버지...",
+     "press": "mhnse.com",
+     "publishedAt": "2027-01-01T13:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000503795"
+    },
+    {
+     "title": "'전현무계획5' 곽준빈, 김연자에 \"현무 형보다 동생?\"..나이 듣고 깜짝[...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2027-01-01T13:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003499622"
+    },
     {
      "title": "'엔카의 여왕' 김연자 원픽은 홍지윤…일대일 가르침에 감탄 \"스펀지, 바...",
      "press": "xportsnews.com",
      "publishedAt": "2027-01-01T13:34:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002095342"
-    },
-    {
-     "title": "'전현무계획5' 김연자 \"매 무대마다 의상 맞춤 제작…들인 비용만 10억\"...",
-     "press": "stoo.com",
-     "publishedAt": "2027-01-01T13:30:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110659097083"
-    },
-    {
-     "title": "'엔카의 여왕' 김연자, 무대 의상에만 10억 원…전현무도 깜짝 (전현무계...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T13:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095339"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T12:20:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-01T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2027-01-01T12:26:00.000Z",
    "exclusive": false,
