@@ -7,6 +7,7 @@ import LicenseGate, { isUnlocked } from './LicenseGate';
 import { naverSearchUrl } from './preemptionMeta';
 import { TabIntro } from './LewordShared';
 import { formatKst, formatMinutes, judgeFreshness } from '../../lib/boardFreshness';
+import { watchPickEdition } from '../../lib/todayPicksRefresh.mjs';
 import { moneyTitle, won, type MoneyBid } from './moneyBid';
 import { FREE_PICK_ROWS, measuredPick, pickCountText, pickFreshnessLabel, pickRatioText, summarizePickTopic, visiblePickRows } from '../../lib/todayPicksModel';
 import { archiveDays } from '../../lib/todayPicksArchive.mjs';
@@ -109,6 +110,8 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
      * null = 오늘 판(/data/today-picks.json), 날짜 = 보관본(/data/today-picks-archive/날짜.json, 7일).
      */
     const [day, setDay] = useState<string | null>(null);
+    const [clock, setClock] = useState(() => Date.now());
+    const currentTime = nowMs ?? clock;
     const [archiveIndex, setArchiveIndex] = useState<unknown>(null);
     const [expanded, setExpanded] = useState('');
     const [enrich, setEnrich] = useState<Map<string,KeywordEnrich>>(() => new Map());
@@ -132,17 +135,15 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     }, []);
 
     useEffect(() => {
-        let alive = true;
         setError('');
         setExpanded('');
         setData(null);
-        fetch(day ? `/data/today-picks-archive/${day}.json` : '/data/today-picks.json', { cache: 'no-cache' })
-            .then((response) => (response.ok ? response.json() : Promise.reject(new Error(`HTTP ${response.status}`))))
-            .then((json) => { if (alive) setData(json as TodayPicks); })
-            .catch((cause: unknown) => { if (alive) setError(cause instanceof Error ? cause.message : String(cause)); });
-        return () => { alive = false; };
+        return watchPickEdition<TodayPicks>({
+            day, clock: setClock, fail: setError,
+            receive: next => { setData(next); setError(''); setExpanded(''); },
+        });
     }, [day]);
-    const pastDays = useMemo(() => archiveDays(archiveIndex, nowMs ?? Date.now()), [archiveIndex, nowMs]);
+    const pastDays = useMemo(() => archiveDays(archiveIndex, currentTime), [archiveIndex, currentTime]);
     const dayLabel = pastDays.find((item) => item.day === day)?.label ?? '';
 
     const minRatio = data?.minRatio ?? 1;
@@ -161,7 +162,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     const total = topics.reduce((sum, topic) => sum + topic.rows.length, 0);
     const golden = topics.reduce((sum, topic) => sum + goldenOf(topic), 0);
     const active = topics.find((item) => item.topic === topic) ?? topics[0] ?? null;
-    const today = koreaDay(nowMs ?? Date.now());
+    const today = koreaDay(currentTime);
     const built = Date.parse(data?.builtAt ?? '');
     const editionDay = day ?? (Number.isFinite(built) ? koreaDay(built) : today);
     const dated = editionDay !== today || day !== null;
@@ -187,7 +188,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
             `주제별 ${data.keep ?? 100}개 목표`,
         ].filter(Boolean).join(' · ')
         : `주제별 100개 목표 · 분야에 맞는 독자 질문 우선`;
-    const freshness = judgeFreshness(ROUNDS, data?.builtAt ?? null, nowMs ?? Date.now());
+    const freshness = judgeFreshness(ROUNDS, data?.builtAt ?? null, currentTime);
 
     useEffect(() => {
         if (onTopics && topics.length > 0) onTopics(topics.map((item) => ({ topic: item.topic, golden: goldenOf(item), rowCount: item.rows.length })));
@@ -213,7 +214,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
 
             {!day && data && freshness.isLate && freshness.dueAt !== null && (
                 <p className="lw-note lw-note-limit" aria-label="회차 지연 안내">
-                    {formatKst(freshness.dueAt)} 회차가 예정보다 {formatMinutes(freshness.lateMinutes)} 늦고 있습니다 — 예약이 늦게 도는 날이 있어 자동으로 다시 돌립니다. 그동안은 위 판이 가장 최근 것입니다.
+                    {formatKst(freshness.dueAt)} 회차가 예정보다 {formatMinutes(freshness.lateMinutes)} 늦고 있습니다. 지금은 이전 회차를 표시하며 이 화면을 보는 동안 10분마다 새 자료를 확인합니다.
                 </p>
             )}
 

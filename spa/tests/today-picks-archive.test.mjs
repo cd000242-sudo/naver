@@ -21,7 +21,9 @@ test('지난 날짜만(오늘 제외) 최신순 — 어제 · 그제 · 그 전�
 test('배선 — 날짜 목록을 읽고, 고른 날짜의 보관본을 같은 표로 그린다', () => {
   const src = readFileSync(new URL('../src/components/leword/TodayPicksBoard.tsx', import.meta.url), 'utf8');
   assert.match(src, /\/data\/today-picks-archive\/index\.json/);
-  assert.match(src, /\/data\/today-picks-archive\/\$\{day\}\.json/);
+  const loader = readFileSync(new URL('../src/lib/todayPicksRefresh.mjs', import.meta.url), 'utf8');
+  assert.match(src, /watchPickEdition<TodayPicks>\(\{\s*day,/);
+  assert.match(loader, /\/data\/today-picks-archive\/\$\{day\}\.json/);
   assert.match(src, /archiveDays\(/);
   assert.match(src, />오늘</);
 });

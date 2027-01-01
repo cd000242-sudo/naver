@@ -102,6 +102,8 @@ test('round label leads the one-line summary and a late round gets exactly one s
  const late=render(true,{...data,builtAt:'2026-09-20T00:00:00Z'});
  assert.equal((late.match(/class="lw-note/g)||[]).length,1);
  assert.match(late,/늦고 있습니다/);
+ assert.doesNotMatch(late,/자동으로 다시 돌립니다/);
+ assert.match(late,/10분마다/);
  // 판 시각 1시간 뒤엔 늦은 게 아니다 — 아무 말도 안 한다
  assert.equal((render(true).match(/늦고 있습니다/g)||[]).length,0);
 });
