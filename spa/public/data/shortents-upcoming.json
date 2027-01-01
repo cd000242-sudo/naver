@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T20:15:13.562Z",
+ "builtAt": "2027-01-01T20:25:17.801Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "미국 사이버 비상사태",
@@ -48,12 +48,18 @@
     "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2027-01-01T18:47:00.000Z",
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T19:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"집 안에 내면존&외면존 있어\" 이엘, 종로 '이중인격' 3층집 공개",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-01T20:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005661149"
+    },
     {
      "title": "이엘 \"출입증 생기고 월급도 받아\"…신입 라디오 DJ 일상 [RE:TV]",
      "press": "news1.kr",
@@ -65,12 +71,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2027-01-01T19:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/008/0005462839"
-    },
-    {
-     "title": "'라디오 DJ 데뷔' 이엘, 월급 받고 차량 등록까지 \"마음이 안정돼\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T18:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005462838"
     }
    ]
   }
