@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T10:41:22.874Z",
+ "builtAt": "2027-01-01T10:51:28.975Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,15 +11,47 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "한준호 서울대 철학과 행안부 사과",
+   "keyword": "라울 카스트로 모든 장애 극복",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 8,
    "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2027-01-01T09:16:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2027-01-01T09:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "라울 카스트로 \"모든 장애물 극복할 것\"…美 공습 후 국민 단결 촉구",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2027-01-01T10:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000567279?sid=104"
+    },
+    {
+     "title": "쿠바 실세 라울 카스트로, 美 공습 후 첫 메시지…“단결해 극복”",
+     "press": "sedaily.com",
+     "publishedAt": "2027-01-01T10:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004698737?sid=104"
+    },
+    {
+     "title": "쿠바 실세 라울 카스트로 \"모든 장애물 극복할 것\"… 미 공습 후 첫 메시...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2027-01-01T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000975020?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 서울대 철학과 행안부 사과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T09:23:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -43,46 +75,14 @@
    ]
   },
   {
-   "keyword": "라울 카스트로 모든 장애 극복",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T09:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "쿠바 실세 라울 카스트로, 美 공습 후 첫 메시지…“단결해 극복”",
-     "press": "sedaily.com",
-     "publishedAt": "2027-01-01T10:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004698737?sid=104"
-    },
-    {
-     "title": "쿠바 실세 라울 카스트로 \"모든 장애물 극복할 것\"… 미 공습 후 첫 메시...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2027-01-01T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000975020?sid=104"
-    },
-    {
-     "title": "라울 카스트로, 美 쿠바 공습 후 첫 공개 메시지...\"단결해 모든 장애물...",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-01T10:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627580?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "김밥",
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T09:16:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-01T09:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,10 +111,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T09:15:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T09:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -135,38 +135,6 @@
      "press": "sportsseoul.com",
      "publishedAt": "2027-01-01T09:54:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001291275"
-    }
-   ]
-  },
-  {
-   "keyword": "너의 그라운드",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T09:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘너의 그라운드’ 정다은 ‘GIFT’ 먼저 공개…OST Part.3, 오늘 밤 3회...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-01T10:18:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188308"
-    },
-    {
-     "title": "가족관계증명서 결방…너의 그라운드 재방송",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2027-01-01T10:02:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701010195"
-    },
-    {
-     "title": "‘가족관계증명서’ 결방, '너의 그라운드' 재방송",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2027-01-01T09:30:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/307484"
     }
    ]
   }
