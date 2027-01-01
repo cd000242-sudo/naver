@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T23:26:27.065Z",
+ "builtAt": "2027-01-01T23:36:30.539Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "이란 테헤란 폭발음",
    "sources": [
     "nate"
    ],
-   "articles90": 59,
-   "recent20": 23,
-   "press": 40,
+   "articles90": 69,
+   "recent20": 17,
+   "press": 45,
    "firstArticleAt": "2027-01-01T22:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미국·이스라엘 이란 공습... 새해 첫날 테헤란 마슈하드 등 곳곳서 폭발...",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2027-01-01T23:24:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97859"
+     "title": "미국·이스라엘, 새해 첫 날 이란 대규모 공격 재개",
+     "press": "cjb.co.kr",
+     "publishedAt": "2027-01-01T23:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000034170?sid=102"
     },
     {
-     "title": "[속보] 미국, 트럼프 지시로 이란 공습 개시…테헤란에 폭발음",
-     "press": "dgmbc.com",
-     "publishedAt": "2027-01-01T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/657/0000059347?sid=104"
+     "title": "트럼프 지시에 美·이스라엘, 이란 전역 대규모 공습…“모즈타바 암살...",
+     "press": "etnews.com",
+     "publishedAt": "2027-01-01T23:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003502931?sid=104"
     },
     {
-     "title": "美·이스라엘, 이란 공습 재개…테헤란·마슈하드서 폭발",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-01T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433773?sid=104"
+     "title": "미·이스라엘, 새해 첫날 이란 공습···가자지구서도 15명 숨져",
+     "press": "globale.co.kr",
+     "publishedAt": "2027-01-01T23:32:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42585"
     }
    ]
   },
   {
-   "keyword": "트럼프 이란 공격 재개 검토",
+   "keyword": "미 이스라엘 이란 공습",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2027-01-01T22:12:00.000Z",
+   "articles90": 49,
+   "recent20": 21,
+   "press": 33,
+   "firstArticleAt": "2027-01-01T22:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 승인에 美·이스라엘 이란 공격 재개…중동 긴장 재고조(상보)",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-01T23:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377272?sid=104"
+     "title": "트럼프 지시에 美·이스라엘, 이란 전역 대규모 공습…“모즈타바 암살...",
+     "press": "etnews.com",
+     "publishedAt": "2027-01-01T23:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003502931?sid=104"
     },
     {
-     "title": "美·이스라엘, 새해 첫날 이란 공습 재개…테헤란서 폭발음",
-     "press": "etoday.co.kr",
-     "publishedAt": "2027-01-01T23:18:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2667602"
+     "title": "미·이스라엘, 새해 첫날 이란 공습···가자지구서도 15명 숨져",
+     "press": "globale.co.kr",
+     "publishedAt": "2027-01-01T23:32:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42585"
     },
     {
-     "title": "美·이스라엘, 이란 공습 재개 보도 … 테헤란 등서 폭발음",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2027-01-01T23:04:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250004.html"
+     "title": "[속보] 이스라엘군 “이란서 이스라엘 향해 발사된 미사일 식별”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-01T23:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324738?sid=104"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2027-01-01T22:02:00.000Z",
+   "firstArticleAt": "2027-01-01T22:08:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
+    {
+     "title": "\"중국이 생산 줄인다더니\"…일주일 새 35% 폭등한 이 종목[종목e슈]",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-01T23:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433775?sid=101"
+    },
     {
      "title": "중국, 4일부터 '무사증 입국 사전신고제' 시행… 한국 포함 4개국 대상",
      "press": "worldkorean.net",
@@ -97,18 +103,77 @@
      "press": "jemin.com",
      "publishedAt": "2027-01-01T23:06:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=856843"
+    }
+   ]
+  },
+  {
+   "keyword": "더 시즌즈 임영웅 신년 특집",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T22:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임영웅, 성시경과 '슬픈 인연' 듀엣…'더 시즌즈' 시청률 2.6% 역대 최고",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T23:20:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794255"
     },
     {
-     "title": "미·중 무역 긴장 재점화…대중국 반도체 수출 통제법 2일 시행",
-     "press": "g-enews.com",
-     "publishedAt": "2027-01-01T23:00:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202701020754309501e250e8e188_1"
+     "title": "임영웅 현봉식 거리에서 립싱크 반전… 유튜브 조회수 91만 돌파",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2027-01-01T23:08:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089695"
+    },
+    {
+     "title": "임영웅 출연한 '성시경의 고막남친' 시청률 2.6%…전주 대비 62.5% 급등",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-01T23:04:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316278"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 5개 주 비상사태 선포",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T22:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'AI 해킹' 전방위 확산... 美 5개주 '사이버 비상사태' 선포",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-01T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627623?sid=104"
+    },
+    {
+     "title": "AI 해킹에 미국 5개주 비상사태…버지니아 긴급예산 160억원",
+     "press": "gokorea.kr",
+     "publishedAt": "2027-01-01T22:56:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891243"
+    },
+    {
+     "title": "AI 해킹에 주방위군까지 동원⋯美 5개 주 ‘사이버 비상사태’",
+     "press": "etoday.co.kr",
+     "publishedAt": "2027-01-01T22:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2667594"
     }
    ]
   },
   {
    "keyword": "너의 그라운드",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 6,
@@ -143,10 +208,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2027-01-01T22:02:00.000Z",
+   "firstArticleAt": "2027-01-01T22:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -169,75 +234,11 @@
      "link": "https://m.entertain.naver.com/article/440/0000058820"
     }
    ]
-  },
-  {
-   "keyword": "이엘 인왕산 집 공개",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "나 혼자 산다 이엘 인왕산 3층집 최초 공개… 사원증 걸고 라디오 DJ 출...",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2027-01-01T22:36:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089691"
-    },
-    {
-     "title": "이엘, 인왕산 새집 공개… 15년 차 싱글 라이프와 고양이 셋 (나혼산) [T...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2027-01-01T22:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058820"
-    },
-    {
-     "title": "'나 혼자 산다' 이엘, 인왕산 집-외계인 공포 영화 분위기?",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2027-01-01T22:12:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97851"
-    }
-   ]
-  },
-  {
-   "keyword": "치어리더",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T22:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'대만판 하주석-김연정' 184만 팔로어 국민 치어리더, 야구선수 남친 무...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2027-01-01T23:01:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/108/0003499662"
-    },
-    {
-     "title": "화이트 산타 치어리더...센터는 미모도 이름도 '우수한' [치얼UP영상]",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2027-01-01T22:58:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/117/0004137832"
-    },
-    {
-     "title": "'시선 집중' 조나현 치어리더, 이렇게 귀엽고 깜찍하면 반칙! [엑's 숏폼...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T22:04:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/311/0002095386"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 773,
+  "flagged": 776,
   "matched": 363,
   "avgLeadMin": 519,
   "recent": [
