@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T23:36:30.539Z",
+ "builtAt": "2027-01-01T23:46:34.058Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,116 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "이란 테헤란 폭발음",
+   "keyword": "미국 이스라엘 이란 공습 재개",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 62,
+   "recent20": 20,
+   "press": 47,
+   "firstArticleAt": "2027-01-01T22:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“美와 이스라엘, 대이란 공습 개시”… 테헤란서 폭발음",
+     "press": "dailian.co.kr",
+     "publishedAt": "2027-01-01T23:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003173239?sid=104"
+    },
+    {
+     "title": "美·이스라엘, 새해 첫날 이란 공격 재개…여러 목표물 타격",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-01T23:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941974?sid=104"
+    },
+    {
+     "title": "트럼프 \"이란에 미사일·공습·드론 공격\"…이란도 보복 미사일 발사",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-01T23:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433776?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "노현정, 20년 만에 KBS 옥문아 출연",
    "sources": [
     "nate"
    ],
-   "articles90": 69,
-   "recent20": 17,
-   "press": 45,
-   "firstArticleAt": "2027-01-01T22:42:00.000Z",
-   "exclusive": false,
+   "articles90": 18,
+   "recent20": 5,
+   "press": 18,
+   "firstArticleAt": "2027-01-01T23:02:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "미국·이스라엘, 새해 첫 날 이란 대규모 공격 재개",
-     "press": "cjb.co.kr",
-     "publishedAt": "2027-01-01T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000034170?sid=102"
+     "title": "'현대 家' 노현정 전 아나, '옥문아'로 20년 만 컴백 [공식]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2027-01-01T23:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058822"
     },
     {
-     "title": "트럼프 지시에 美·이스라엘, 이란 전역 대규모 공습…“모즈타바 암살...",
-     "press": "etnews.com",
+     "title": "[공식] ‘은퇴 20년’ 노현정, 전격 복귀 확정…‘옥문아’서 현대家 일...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2027-01-01T23:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001291311"
+    },
+    {
+     "title": "[공식] '현대 며느리' 노현정, 방송 은퇴 20년 만 복귀…'옥탑방의 문제...",
+     "press": "xportsnews.com",
      "publishedAt": "2027-01-01T23:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003502931?sid=104"
-    },
-    {
-     "title": "미·이스라엘, 새해 첫날 이란 공습···가자지구서도 15명 숨져",
-     "press": "globale.co.kr",
-     "publishedAt": "2027-01-01T23:32:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42585"
+     "link": "https://m.entertain.naver.com/article/311/0002095397"
     }
    ]
   },
   {
-   "keyword": "미 이스라엘 이란 공습",
+   "keyword": "더 시즌즈 임영웅 출연",
    "sources": [
     "daum"
    ],
-   "articles90": 49,
-   "recent20": 21,
-   "press": 33,
-   "firstArticleAt": "2027-01-01T22:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 지시에 美·이스라엘, 이란 전역 대규모 공습…“모즈타바 암살...",
-     "press": "etnews.com",
-     "publishedAt": "2027-01-01T23:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003502931?sid=104"
-    },
-    {
-     "title": "미·이스라엘, 새해 첫날 이란 공습···가자지구서도 15명 숨져",
-     "press": "globale.co.kr",
-     "publishedAt": "2027-01-01T23:32:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42585"
-    },
-    {
-     "title": "[속보] 이스라엘군 “이란서 이스라엘 향해 발사된 미사일 식별”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-01T23:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324738?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "중국",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
+   "articles90": 11,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2027-01-01T22:08:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2027-01-01T22:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"중국이 생산 줄인다더니\"…일주일 새 35% 폭등한 이 종목[종목e슈]",
-     "press": "edaily.co.kr",
+     "title": "\"이래서 임영웅 임영웅\" 임영웅, 성시경도 놀랐다…\"큰 인기에 넘어질 ...",
+     "press": "tenasia.co.kr",
      "publishedAt": "2027-01-01T23:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433775?sid=101"
+     "link": "https://m.entertain.naver.com/article/312/0000791532"
     },
-    {
-     "title": "중국, 4일부터 '무사증 입국 사전신고제' 시행… 한국 포함 4개국 대상",
-     "press": "worldkorean.net",
-     "publishedAt": "2027-01-01T23:12:00.000Z",
-     "link": "http://www.worldkorean.net/news/articleView.html?idxno=58564"
-    },
-    {
-     "title": "비야디, 중국 전기차 경쟁 격화에 해외 시장 공략 가속…연간 판매 성장...",
-     "press": "jemin.com",
-     "publishedAt": "2027-01-01T23:06:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856843"
-    }
-   ]
-  },
-  {
-   "keyword": "더 시즌즈 임영웅 신년 특집",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T22:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "임영웅, 성시경과 '슬픈 인연' 듀엣…'더 시즌즈' 시청률 2.6% 역대 최고",
      "press": "slist.kr",
@@ -125,48 +99,106 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=794255"
     },
     {
-     "title": "임영웅 현봉식 거리에서 립싱크 반전… 유튜브 조회수 91만 돌파",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2027-01-01T23:08:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089695"
-    },
-    {
-     "title": "임영웅 출연한 '성시경의 고막남친' 시청률 2.6%…전주 대비 62.5% 급등",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-01T23:04:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316278"
+     "title": "임영웅 효과! '더 시즌즈' 사상 최고 시청률 경신",
+     "press": "starnewskorea.com",
+     "publishedAt": "2027-01-01T23:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003499666"
     }
    ]
   },
   {
-   "keyword": "미국 5개 주 비상사태 선포",
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T22:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "나혼자산다 이엘·서범준, 최고 8.2%",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2027-01-01T23:44:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701020058"
+    },
+    {
+     "title": "‘나 혼자 산다’ 이엘, 자취 15년 차의 소신…“느리게 가더라도 기대...",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-01T23:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005785881"
+    },
+    {
+     "title": "'나 혼자 산다' 서범준·채종협, 불가마→방어회 '힐링 코스'…김정우 ...",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T23:36:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794262"
+    }
+   ]
+  },
+  {
+   "keyword": "AI 비상사태 선포",
    "sources": [
     "nate"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2027-01-01T22:08:00.000Z",
+   "firstArticleAt": "2027-01-01T22:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] \"뱅크런도 아닌데\" 현금 싹쓸이…美 5개주는 '비상사태' [글로벌...",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-01T23:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278218?sid=104"
+    },
+    {
+     "title": "AI 해킹 공포 확산에 보안주 관심…파수·모니터랩 수혜 기대",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2027-01-01T23:18:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519893"
+    },
     {
      "title": "'AI 해킹' 전방위 확산... 美 5개주 '사이버 비상사태' 선포",
      "press": "fnnews.com",
      "publishedAt": "2027-01-01T23:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005627623?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "sk하이닉스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T22:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[온체인 주식선물] SK하이닉스, 정규장 종가보다 4.67% 할인",
+     "press": "tokenpost.kr",
+     "publishedAt": "2027-01-01T23:32:00.000Z",
+     "link": "https://www.tokenpost.kr/news/insights/463777"
     },
     {
-     "title": "AI 해킹에 미국 5개주 비상사태…버지니아 긴급예산 160억원",
-     "press": "gokorea.kr",
-     "publishedAt": "2027-01-01T22:56:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891243"
+     "title": "반도체 수출이 끌고 온라인 소비가 받친다…삼성전자· SK하이닉스 눈여...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2027-01-01T23:30:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519898"
     },
     {
-     "title": "AI 해킹에 주방위군까지 동원⋯美 5개 주 ‘사이버 비상사태’",
-     "press": "etoday.co.kr",
-     "publishedAt": "2027-01-01T22:22:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2667594"
+     "title": "SK하이닉스, 그룹 심장부로…반도체 중심 위상 재편",
+     "press": "kbmaeil.com",
+     "publishedAt": "2027-01-01T23:14:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20270102500024"
     }
    ]
   },
@@ -202,43 +234,11 @@
      "link": "https://m.entertain.naver.com/article/312/0000791524"
     }
    ]
-  },
-  {
-   "keyword": "나 혼자 산다 이엘",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T22:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이엘 \"프리랜서라 긴장도 높았는데\"...라디오DJ가 준 안정감 고백 (나 혼...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T23:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095392"
-    },
-    {
-     "title": "나 혼자 산다 이엘 인왕산 3층집 최초 공개… 사원증 걸고 라디오 DJ 출...",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2027-01-01T22:36:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089691"
-    },
-    {
-     "title": "이엘, 인왕산 새집 공개… 15년 차 싱글 라이프와 고양이 셋 (나혼산) [T...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2027-01-01T22:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058820"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 776,
+  "flagged": 781,
   "matched": 363,
   "avgLeadMin": 519,
   "recent": [
