@@ -441,7 +441,7 @@ function LewordPage() {
                     </section>
                 )}
                 {activeTab === 'golden' && <LewordHero masked={!session} action={(count) => <button type="button" className="is-main" onClick={() => { if (session) selectTab('affiliate'); else setAuthOpen(true); }}>오늘 쓸 제휴 글감 {count}개 보기</button>} />}
-                {!lockedTab && activeTab === 'golden' && <GoldenTabWithSeats key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} onPlan={sendToPlan} />}
+                {!lockedTab && activeTab === 'golden' && <GoldenTabWithSeats key={session ? session.userId : 'guest'} member={Boolean(session)} login={()=>setAuthOpen(true)} onAnalyze={sendToAnalyze} onPlan={sendToPlan} />}
                 {!lockedTab && activeTab === 'issue' && <IssueNicheTab key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} onPlan={sendToPlan} />}
                 {!lockedTab && activeTab === 'homefeed' && <HomefeedTab key={session?.userId} onAnalyze={sendToAnalyze} />}
                 {!lockedTab && activeTab === 'ai-briefing' && <AiBriefingTab key={session?.userId} onAnalyze={sendToAnalyze} onPlan={sendToPlan} />}
