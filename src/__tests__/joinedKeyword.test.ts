@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { mentionsTopicWord } from '../content/joinedKeyword';
+import { mentionsTopicWord, spellKeywordLike } from '../content/joinedKeyword';
+import { precheckCollectedArticle } from '../content/sourceRelevancePrecheck';
 import { isOnTopicForKeyword, isPrimaryTopicMaterial, scoreTopicMatch } from '../content/supplementTopicGuard';
 
 // Real search results of 2027-01-01 (title + snippet, shortened).
@@ -45,5 +46,26 @@ describe('붙여 쓴 검색어 (태백눈꽃열차예약)', () => {
     expect(mentionsTopicWord('냉방 창고 정리', '냉장고')).toBe(false);
     expect(mentionsTopicWord('냉장고 정리', '냉장고')).toBe(true);
     expect(mentionsTopicWord('글', '')).toBe(false);
+  });
+});
+
+describe('본문까지 읽은 글의 점수 (같은 검색어)', () => {
+  const body = `태백산 눈축제로 가는 태백 눈꽃열차 예약은 코레일 여행 상품에서 합니다. ${'태백역에서 내려 셔틀버스를 탑니다. 눈꽃열차 상품은 날짜마다 값이 다릅니다. '.repeat(14)}`;
+
+  it('글이 띄어 쓴 대로 검색어를 나눈다', () => {
+    expect(spellKeywordLike(body, '태백눈꽃열차예약')).toBe('태백 눈꽃열차 예약');
+    expect(spellKeywordLike(body, '태백눈꽃열차예약 가격')).toBe('태백 눈꽃열차 예약 가격');
+    expect(spellKeywordLike('태백눈꽃열차예약 방법', '태백눈꽃열차예약')).toBe('태백눈꽃열차예약');
+    expect(spellKeywordLike('청약통장 금리', '태백눈꽃열차예약')).toBe('태백눈꽃열차예약');
+  });
+
+  it('제목과 본문이 그 이야기인 글을 받는다', () => {
+    expect(precheckCollectedArticle('태백눈꽃열차예약', '태백 눈꽃열차 예약 방법 찾아봤더니 종류가 여러 가지였어요', body).ok).toBe(true);
+  });
+
+  it('다른 이야기에 한 번 스친 글은 그대로 버린다', () => {
+    const other = `${'롯데백화점 겨울 행사 소식입니다. 상품권을 나눠 줍니다. '.repeat(40)} 관련 기사: 태백 눈꽃열차 예약`;
+    expect(precheckCollectedArticle('태백눈꽃열차예약', '롯데백화점 신세계백화점 소식', other).ok).toBe(false);
+    expect(precheckCollectedArticle('태백눈꽃열차예약', '삿포로 말고 스위스 베르니나', '스위스 기차 여행 이야기 '.repeat(60)).ok).toBe(false);
   });
 });

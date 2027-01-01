@@ -6,6 +6,7 @@
 // precomputed inputs (entities/modifiers/freshness), so this stays a pure
 // function: same inputs, same score, every time.
 
+import { spellKeywordLike } from './joinedKeyword.js';
 import type { SourceDocument, SourceTier } from './sourceDocument.js';
 import { extractKeywordTokens, extractMainEntitiesAndModifiers, fuzzyContains, fuzzyCoverage } from './sourceRelevanceEntities.js';
 import type { FreshnessInfo } from './topicFreshness.js';
@@ -133,6 +134,13 @@ function programScoringView(keyword: string, title: string, body: string) {
   };
 }
 
+// [2027-01-01] A keyword typed without spaces is one long token that no document contains, so every article
+// on "태백 눈꽃열차 예약" was rejected for "태백눈꽃열차예약". Score it the way this document spells it.
+function joinedScoringView(keyword: string, title: string, body: string) {
+  const query = spellKeywordLike(`${title} ${body}`, keyword);
+  return query === keyword ? undefined : { matches: true, query, ...extractMainEntitiesAndModifiers(query), title, body };
+}
+
 /**
  * Scores one document against the keyword's main entity + modifiers. Pure —
  * never mutates `doc`. `freshness` is precomputed by the caller
@@ -147,7 +155,7 @@ export function scoreDocument(
   freshness: FreshnessInfo,
 ): DocumentScore {
   const rawBody = doc.cleanedBody ?? doc.body ?? '';
-  const view = programScoringView(keyword, doc.title || '', rawBody);
+  const view = programScoringView(keyword, doc.title || '', rawBody) ?? joinedScoringView(keyword, doc.title || '', rawBody);
   const title = view?.title ?? doc.title ?? '';
   const body = view?.body ?? rawBody;
   const entities = view?.entities ?? inputEntities;

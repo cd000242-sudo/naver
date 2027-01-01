@@ -27,22 +27,32 @@ function subjectOf(word: string): string {
   }
 }
 
-/** Longest non-overlapping pieces of `word` that start a word in the text; `lead` = the first piece opens the keyword. */
-function coverage(body: string, word: string): { ratio: number; lead: boolean } {
+/** The pieces of `word` that start a word in the text, in order, chosen so that they spell as much of it as possible. */
+function piecesIn(body: string, word: string): string[] {
   const text = ` ${body.replace(/[^가-힣A-Za-z0-9]+/gu, ' ')}`;
-  const starts = (from: number, to: number): boolean => text.includes(` ${word.slice(from, to)}`);
-  const lead = starts(0, MIN_PIECE);
   const best: number[] = [0];
+  const cut: (number | null)[] = [null];
   for (let end = 1; end <= word.length; end += 1) {
     let value = best[end - 1];
-    for (let from = 0; from <= end - MIN_PIECE; from += 1) {
-      const candidate = best[from] + end - from;
-      if (candidate > value && starts(from, end)) value = candidate;
+    let from: number | null = null;
+    for (let start = 0; start <= end - MIN_PIECE; start += 1) {
+      const candidate = best[start] + end - start;
+      if (candidate > value && text.includes(` ${word.slice(start, end)}`)) { value = candidate; from = start; }
     }
     best.push(value);
+    cut.push(from);
   }
-  return { ratio: best[word.length] / word.length, lead };
+  const pieces: string[] = [];
+  for (let end = word.length; end > 0;) {
+    const start = cut[end];
+    if (start === null) { end -= 1; continue; }
+    pieces.unshift(word.slice(start, end));
+    end = start;
+  }
+  return pieces;
 }
+
+const isJoined = (word: string): boolean => word.length >= MIN_JOINED_LENGTH && /^[가-힣]+$/u.test(word);
 
 /**
  * True when the text speaks of `word`: it holds the word as is, or, for a long joined word, it holds the
@@ -51,7 +61,18 @@ function coverage(body: string, word: string): { ratio: number; lead: boolean } 
 export function mentionsTopicWord(body: string, word: string): boolean {
   if (!word) return false;
   if (body.includes(word)) return true;
-  if (word.length < MIN_JOINED_LENGTH || !/^[가-힣]+$/u.test(word)) return false;
-  const { ratio, lead } = coverage(body, subjectOf(word));
-  return lead && ratio > 0.5;
+  if (!isJoined(word)) return false;
+  const subject = subjectOf(word);
+  const pieces = piecesIn(body, subject);
+  return pieces.length > 0 && subject.startsWith(pieces[0]) && pieces.join('').length * 2 > subject.length;
+}
+
+/**
+ * The keyword spelled the way this text spells it: "태백눈꽃열차예약" → "태백 눈꽃열차 예약".
+ * Words the text holds as is, or does not speak of at all, stay untouched.
+ */
+export function spellKeywordLike(body: string, keyword: string): string {
+  return keyword.split(/\s+/u).map((word) => (
+    !isJoined(word) || body.includes(word) || !mentionsTopicWord(body, word) ? word : piecesIn(body, word).join(' ')
+  )).join(' ');
 }
