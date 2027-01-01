@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T22:56:15.838Z",
+ "builtAt": "2027-01-01T23:06:19.412Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,85 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
-  {
-   "keyword": "미국 사이버 비상사태",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2027-01-01T21:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "AI 해킹에 주방위군까지 동원⋯美 5개 주 ‘사이버 비상사태’",
-     "press": "etoday.co.kr",
-     "publishedAt": "2027-01-01T22:22:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2667594"
-    },
-    {
-     "title": "AI 해킹에 美 5개주 비상사태 선포…실업수당·퇴직연금 계좌 먹통",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-01T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661083?sid=104"
-    },
-    {
-     "title": "AI 해킹에 美 행정망 속수무책…복지·급여 마비에 5개 주 비상사태 선...",
-     "press": "joseilbo.com",
-     "publishedAt": "2027-01-01T22:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002397304?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "중국",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T21:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美, 중국차 판매 금지…무역휴전 ‘흔들’",
-     "press": "etoday.co.kr",
-     "publishedAt": "2027-01-01T22:50:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2667597"
-    },
-    {
-     "title": "중국, 2042년까지 중국산 자동차 막는 美 법에 “강력한 보복 조치” 예...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-01T22:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188387"
-    },
-    {
-     "title": "칩 통제·중국차 美판매 금지 시행…연초부터 미중관계 먹구름",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-01T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016531959?sid=104"
-    }
-   ]
-  },
   {
    "keyword": "트럼프 이란 공격 재개 검토",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2027-01-01T21:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美·이스라엘, 이란 공습 재개 보도 … 테헤란 등서 폭발음",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2027-01-01T23:04:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250004.html"
+    },
     {
      "title": "영국, 미 이란 공습설에 외교관 일시 철수...\"안보상황 고려\"",
      "press": "womennews.co.kr",
@@ -98,44 +39,38 @@
      "press": "gokorea.kr",
      "publishedAt": "2027-01-01T22:50:00.000Z",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=891242"
-    },
-    {
-     "title": "1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체·금리 4대...",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2027-01-01T22:34:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690"
     }
    ]
   },
   {
-   "keyword": "너의 그라운드",
+   "keyword": "중국",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 5,
+   "articles90": 8,
    "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T22:34:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2027-01-01T22:02:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "'너의 그라운드' 공명, 미라클즈 복귀→첫사랑 한효주와 로맨스 시동",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-01T22:42:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794233"
+     "title": "미·중 무역 긴장 재점화…대중국 반도체 수출 통제법 2일 시행",
+     "press": "g-enews.com",
+     "publishedAt": "2027-01-01T23:00:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202701020754309501e250e8e188_1"
     },
     {
-     "title": "한효주 어쩌나…또 지상파 1%대 굴욕 썼다, '너의 그라운드' 3회째 2% 벽...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-01T22:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791524"
+     "title": "美, 중국차 판매 금지…무역휴전 ‘흔들’",
+     "press": "etoday.co.kr",
+     "publishedAt": "2027-01-01T22:50:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2667597"
     },
     {
-     "title": "너의 그라운드 정순원, 공명에 읍소",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2027-01-01T22:36:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701020025"
+     "title": "중국, 2042년까지 중국산 자동차 막는 美 법에 “강력한 보복 조치” 예...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-01T22:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188387"
     }
    ]
   },
@@ -144,13 +79,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2027-01-01T21:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이엘 \"프리랜서라 긴장도 높았는데\"...라디오DJ가 준 안정감 고백 (나 혼...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-01T23:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095392"
+    },
     {
      "title": "나 혼자 산다 이엘 인왕산 3층집 최초 공개… 사원증 걸고 라디오 DJ 출...",
      "press": "newsclaim.co.kr",
@@ -162,19 +103,45 @@
      "press": "tvdaily.co.kr",
      "publishedAt": "2027-01-01T22:19:00.000Z",
      "link": "https://m.entertain.naver.com/article/440/0000058820"
+    }
+   ]
+  },
+  {
+   "keyword": "너의 그라운드",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T22:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'너의 그라운드', 한숨 돌린 시청률 부진...자체 최고 1.9% [종합]",
+     "press": "ize.co.kr",
+     "publishedAt": "2027-01-01T23:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000022069"
     },
     {
-     "title": "배우 이엘, DJ 맡고 신분 변화-월급+사원증+주차증",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2027-01-01T22:16:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97852"
+     "title": "'너의 그라운드' 공명, 미라클즈 복귀→첫사랑 한효주와 로맨스 시동",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T22:42:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794233"
+    },
+    {
+     "title": "한효주 어쩌나…또 지상파 1%대 굴욕 썼다, '너의 그라운드' 3회째 2% 벽...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-01T22:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791524"
     }
    ]
   },
   {
    "keyword": "이엘 인왕산 집 공개",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
    "recent20": 0,
@@ -207,9 +174,15 @@
  "hitRate": {
   "days": 7,
   "flagged": 770,
-  "matched": 362,
-  "avgLeadMin": 520,
+  "matched": 363,
+  "avgLeadMin": 519,
   "recent": [
+   {
+    "keyword": "미국 사이버 비상사태",
+    "hitKeyword": "미국 AI 해킹 비상사태",
+    "hitAt": "2027-01-02T08:00:00+09:00",
+    "leadMin": 175
+   },
    {
     "keyword": "엄지성",
     "hitKeyword": "엄지성 찰튼전 득점",
@@ -263,12 +236,6 @@
     "hitKeyword": "나 혼자 산다 이엘 출연",
     "hitAt": "2027-01-02T06:30:00+09:00",
     "leadMin": 336
-   },
-   {
-    "keyword": "나 혼자 산다 배우 이엘",
-    "hitKeyword": "나 혼자 산다 이엘 출연",
-    "hitAt": "2027-01-02T06:30:00+09:00",
-    "leadMin": 4
    }
   ]
  }
