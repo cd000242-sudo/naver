@@ -1,5 +1,6 @@
-import { useEffect, useState, type ReactNode } from 'react';
-import { loadAffiliateNow, measuredLabel, priceText, withinDays, type AffiliateNowData, type NowRow } from '../../../lib/affiliateNow.mjs';
+import type { ReactNode } from 'react';
+import { measuredLabel, priceText, prioritizeAffiliateRows, withinDays, type NowRow } from '../../../lib/affiliateNow.mjs';
+import { useAffiliateNow } from './useAffiliateNow';
 import { useEvidenceClock } from '../useEvidenceClock';
 import SeatPhone from './SeatPhone';
 import './now.css';
@@ -46,11 +47,11 @@ function HeroCard({ row, count, mask, action, waiting = false }: CardProps) {
  */
 export default function LewordHero({ masked, action }: { masked: boolean; action: Action }) {
     // undefined = still on its way, null = could not be read.
-    const [data, setData] = useState<AffiliateNowData | null | undefined>(undefined);
+    const { data } = useAffiliateNow();
     const now = useEvidenceClock();
-    useEffect(() => { let alive = true; void loadAffiliateNow().then((next) => { if (alive) setData(next); }); return () => { alive = false; }; }, []);
     if (data === undefined) return <HeroCard row={ORDINARY} count={20} mask="○○" action={action} waiting />;
-    const row = data?.rows.find((candidate) => candidate.small && candidate.seats.slice(0, 9).some((seat) => seat.age === candidate.small?.age));
+    const row = data && prioritizeAffiliateRows(data.rows).find(candidate => candidate.small &&
+        candidate.seats.slice(0, 9).some(seat => seat.kind === 'blog' && seat.age === candidate.small?.age));
     if (!data || !row?.small || measuredLabel(data.builtAt, now).old) return null;
     return <HeroCard row={row} count={data.rows.length} mask={masked ? hide(row.keyword) : ''} action={action} />;
 }

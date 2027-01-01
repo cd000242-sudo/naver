@@ -18,9 +18,24 @@ export function proofLine(row) {
 }
 
 /** Searched at least a fifth more than usual this week. */
-export const isRising = (row) => row.up !== null && row.up >= 1.2;
+export const isRising = (row) => Number.isFinite(row.up) && row.up >= 1.2;
+export const isRisingGolden = (row) => isRising(row) && Number.isSafeInteger(row.volume) &&
+  Number.isSafeInteger(row.docs) && row.volume > row.docs && row.docs > 0;
 
-const risingText = (row) => `이번 주 검색 ${Math.round((row.up - 1) * 100)}% 늘어남`;
+/** Keep the collector's purchase and seat ranking within each group. */
+export function prioritizeAffiliateRows(rows) {
+  return [...rows.filter(isRisingGolden), ...rows.filter(row => !isRisingGolden(row))];
+}
+
+export function ratioText({ volume, docs }) {
+  const ratio = volume / docs;
+  if (ratio > 1 && ratio < 1.005) return '1배 초과';
+  if (ratio < 1 && ratio >= 0.995) return '1배 미만';
+  if (ratio < 0.01) return '0.01배 미만';
+  return ratio.toLocaleString('ko-KR', {maximumFractionDigits:2})+'배';
+}
+
+const risingText = (row) => `최근 7일 검색 지수 +${Math.round((row.up - 1) * 100)}%`;
 /** The same sentence on a folded row, with the rise when there is one. */
 export const rowLine = (row) => (isRising(row) ? `${risingText(row)} · ${proofLine(row)}` : proofLine(row));
 
@@ -28,8 +43,8 @@ export const rowLine = (row) => (isRising(row) ? `${risingText(row)} · ${proofL
 export function reasonTags(row) {
   return [
     isRising(row) && risingText(row),
-    row.sold >= 100 && `첫 화면 상품 구매 ${row.sold.toLocaleString('ko-KR')}건`,
-    row.volume > row.docs && '찾는 사람이 글보다 많음',
+    row.sold >= 100 && `첫 화면 상품 구매 합계 ${row.sold.toLocaleString('ko-KR')}건`,
+    row.volume > row.docs && '월 검색량이 문서 수보다 많음',
     row.season && `${row.season} 철`,
   ].filter(Boolean);
 }
@@ -57,7 +72,8 @@ export function measuredLabel(builtAt, now) {
 /** Data -> rows for the screen. A broken file gives null, so the page says so instead of showing an empty list. */
 export function parseAffiliateNow(data) {
   if (data?.schemaVersion !== 1 || !Array.isArray(data.rows)) return null;
-  const rows = data.rows.filter((row) => row?.keyword && row.volume > 0 && row.docs > 0 && Array.isArray(row.seats))
+  const rows = data.rows.filter((row) => row?.keyword && Number.isSafeInteger(row.volume) && row.volume > 0 &&
+      Number.isSafeInteger(row.docs) && row.docs > 0 && Array.isArray(row.seats))
     .map((row) => ({ ...row, sold: Number(row.sold) || 0, categoryName: affiliateCategory({ shoppingCategory: row.category, name: `${row.keyword} ${row.product?.name ?? ''}` }) }));
   return rows.length ? { builtAt: String(data.builtAt ?? ''), looked: data.looked ?? null, rows } : null;
 }
@@ -70,12 +86,12 @@ export function categoriesOf(rows) {
 }
 
 let pending = null;
-/** One request for the whole visit: the tab and the first screen read the same file. A failure may be tried again. */
+/** Coalesce concurrent requests only. The next visit must revalidate the file. */
 export function loadAffiliateNow() {
-  pending ??= fetch('/data/affiliate-now.json', { cache: 'no-cache' })
+  pending ??= fetch('/data/affiliate-now.json', { cache: 'no-cache', signal: AbortSignal.timeout(15_000) })
     .then((response) => (response.ok ? response.json() : null))
     .then(parseAffiliateNow)
     .catch(() => null)
-    .then((data) => { if (!data) pending = null; return data; });
+    .finally(() => { pending = null; });
   return pending;
 }

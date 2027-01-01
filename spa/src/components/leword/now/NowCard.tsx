@@ -1,4 +1,4 @@
-import { boughtText, perSale, priceText, proofLine, reasonTags, type NowRow } from '../../../lib/affiliateNow.mjs';
+import { boughtText, perSale, priceText, proofLine, ratioText, reasonTags, type NowRow } from '../../../lib/affiliateNow.mjs';
 import IssueLinks from './IssueLinks';
 import SeatPhone from './SeatPhone';
 
@@ -10,7 +10,7 @@ export default function NowCard({ row, onPlan, onAnalyze }: { row: NowRow; onPla
             <div className="nw-card-copy">
                 <h2>{row.keyword}</h2>
                 <p className="nw-proof">{proofLine(row)}</p>
-                <p className="nw-tags">{reasonTags(row).map((tag) => <span key={tag}>{tag}</span>)}</p>
+                <p className="nw-tags"><span>검색량 ÷ 문서 수 {ratioText(row)}</span>{reasonTags(row).map((tag) => <span key={tag}>{tag}</span>)}</p>
                 <dl className="nw-facts">
                     <div><dt>한 달 검색</dt><dd>{row.volume.toLocaleString('ko-KR')}번</dd></div>
                     <div><dt>쌓인 블로그 글</dt><dd>{row.docs.toLocaleString('ko-KR')}개</dd></div>
