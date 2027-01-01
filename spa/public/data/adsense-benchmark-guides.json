@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T18:15:39.623Z",
+  "generatedAt": "2027-01-01T18:33:58.387Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -7527,327 +7527,6 @@
       ]
     },
     {
-      "id": "93a9495d13361943",
-      "urls": [
-        "https://moduuri1004.tistory.com/11844009",
-        "https://moduuri1004.tistory.com/11844008"
-      ],
-      "guide": {
-        "direction": "검색자는 예전 상속협의에서 부모가 자기 몫을 한 자녀에게 무상으로 넘긴 것이, 그 부모 사망 뒤 유류분 계산에 들어가는지에서 막힌다. 고수 제목은 판결 문장을 그대로 옮겨 1차·2차 상속 구분과 계산이 없다. 가족관계도 예시, 해당 여부 조건표, 기초재산·부족액 계산, 청구기한 확인으로 내 사건을 가늠하게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "예시: 부 사망 때 모가 몫을 장남에게 넘김→모 사망 후 차남의 유류분 청구",
-          "조건표: 상속분 양도·분할협의·상속포기, 유상·무상별 산입 여부 (확인 필요: 판례)",
-          "기초재산=상속개시 때 재산+증여−채무 산식과 가상 금액 계산 예",
-          "유류분 청구기한(1년·10년)과 최근 개정 민법의 적용 시점 (확인 필요: 법령정보센터)"
-        ],
-        "mustAvoid": [
-          "1차 상속의 분할협의를 다시 무효로 할 수 있다는 식으로 설명하기",
-          "상속분 양도의 유류분 산입 문제를 양도소득세·증여세 과세 결론과 혼동하기",
-          "개정 전 유류분 제도(형제자매 포함, 반환 방식 등)를 현행처럼 쓰기"
-        ],
-        "checkBefore": [
-          "2024년 헌재 결정 이후 민법 유류분 조항의 개정 내용·시행일·경과규정: 국가법령정보센터"
-        ],
-        "solves": [
-          "분할협의로 넘긴 몫도 증여인지 모름 → 무상 여부·협의 형태별 판단표",
-          "분할협의서의 법적 의미가 헷갈림 → 1차 상속 효력과 2차 상속 유류분을 분리 설명",
-          "내 유류분이 얼마인지 모름 → 기초재산에 상속분을 더하는 계산 예시"
-        ],
-        "actionTitles": [
-          "상속분 무상양도도 유류분에 포함될까, 분할협의 확인하는 법",
-          "부모가 형제에게 넘긴 상속 몫, 유류분 청구 가능한지 확인",
-          "유류분 기초재산 계산하는 법, 무상양도 상속분까지 확인하기"
-        ]
-      },
-      "at": "2026-12-31T17:57:48.694Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "10년 이상 경과된 미등기 상속 주택 지분 양도....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40303&docId=496200990&answerNo=8&qb=6rO164+Z7IOB7IaN7J24IOyDgeyGjeu2hCDrrLTsg4Eg7JaR64+EIOu2hO2VoO2YkeydmA==",
-          "views": 236,
-          "answers": 8,
-          "askedAt": "2026.12.04"
-        },
-        {
-          "title": "상속재산분할협의서의 법적의미",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60220&docId=492907802&answerNo=2&qb=6rO164+Z7IOB7IaN7J24IOyDgeyGjeu2hCDrrLTsg4Eg7JaR64+EIOu2hO2VoO2YkeydmA==",
-          "views": 1560,
-          "answers": 14,
-          "askedAt": "2026.04.11"
-        },
-        {
-          "title": "유언없이 상속 집행시 형제의 지분을 매입",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60220&docId=483797084&answerNo=5&qb=6rO164+Z7IOB7IaN7J24IOyDgeyGjeu2hCDrrLTsg4Eg7JaR64+EIOu2hO2VoO2YkeydmA==",
-          "views": 748,
-          "answers": 6,
-          "askedAt": "2026.01.30"
-        }
-      ]
-    },
-    {
-      "id": "e29b44175b353ff6",
-      "urls": [
-        "https://themoneyblog1.tistory.com/entry/pluck-gray-hair"
-      ],
-      "guide": {
-        "direction": "검색자는 '뽑으면 두 개 난다'가 사실인지, 갑자기 늘어난 새치를 뽑아도 되는지에서 막혀 있다. 고수 제목은 참·거짓만 묻기 때문에, 한 구멍에 두 가닥이 보이거나 뽑은 뒤 늘어난 듯한 이유와 반복해서 뽑을 때의 모낭 손상까지 풀어야 한다. 끝은 새치 양·위치별로 뽑기·자르기·염색을 고르는 조건표로 맺는다.",
-        "searchTargets": [
-          "새치 뽑으면 더 나나요",
-          "새치 뽑으면 안되는 이유",
-          "새치 뽑으면 안되나요"
-        ],
-        "mustInclude": [
-          "첫 문단 결론: 하나 뽑는다고 모낭이 늘어 두 개가 나지는 않음 (확인 필요: 피부과 자료)",
-          "한 모공에서 여러 가닥이 보이는 이유인 모낭 단위 설명 (확인 필요: 피부과 학술자료)",
-          "반복해 뽑을 때 모낭 손상·모낭염·견인성 탈모 위험 (확인 필요: 피부과 자료)",
-          "뽑기·짧게 자르기·부분 염색·전체 염색을 새치 양과 위치별로 비교한 표",
-          "갑자기 늘었을 때 확인할 원인: 유전·갑상선·영양 결핍 등 (확인 필요: 의학 자료)"
-        ],
-        "mustAvoid": [
-          "검은콩 등 특정 식품이나 영양제로 새치가 다시 검어진다는 단정",
-          "'대머리는 왜 있겠냐' 식의 비유만으로 근거 설명을 대신하는 것",
-          "새치가 늘었다는 것만으로 특정 질환이라고 겁주는 서술"
-        ],
-        "checkBefore": [
-          "뽑기와 모발 수 증가의 관계, 모낭 손상 근거: 대한피부과학회·대한모발학회 자료",
-          "새치 증가와 관련 있다고 인정되는 질환·결핍 범위: 질병관리청 국가건강정보포털"
-        ],
-        "solves": [
-          "뽑으면 두 개가 나는지 모름 → 모낭 수 기준으로 참·거짓과 착각이 생기는 이유 설명",
-          "갑자기 늘어 자꾸 뽑게 됨 → 뽑기 대신 고를 방법을 새치 양·위치별 표로 제시",
-          "뽑으면 왜 안 되는지 궁금함 → 반복 제거 시 두피 손상 신호를 체크리스트로 제공"
-        ],
-        "actionTitles": [
-          "새치 뽑으면 더 나나요? 두 개 난다는 말 확인하고 대처하는 법",
-          "새치 뽑으면 안되는 이유, 뽑기 전에 확인할 대체 방법 비교",
-          "새치 뽑으면 더 난다? 뽑기·자르기·염색 중 맞는 방법 비교"
-        ]
-      },
-      "at": "2026-12-31T17:57:48.694Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "새치뽑으면더나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=130107&docId=41233236&answerNo=1&qb=7IOI7LmYIOu9keycvOuptCDsoJXrp5Ag6rCc6rCAIOuCoOq5jA==",
-          "views": 6608,
-          "answers": 1,
-          "askedAt": "2008.07.22"
-        },
-        {
-          "title": "흰머리 또는 새치를 뽑으면 두개가 나나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=708&docId=22431990&answerNo=1&qb=7IOI7LmYIOu9keycvOuptCDsoJXrp5Ag6rCc6rCAIOuCoOq5jA==",
-          "views": 4368,
-          "answers": 1,
-          "askedAt": "2005.09.22"
-        },
-        {
-          "title": "새치는 1개 뽑으면 2개가 나나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8030207&docId=31002908&answerNo=1&qb=7IOI7LmYIOu9keycvOuptCDsoJXrp5Ag6rCc6rCAIOuCoOq5jA==",
-          "views": 1810,
-          "answers": 1,
-          "askedAt": "2003.06.11"
-        }
-      ]
-    },
-    {
-      "id": "dd9f0ad335acefdb",
-      "urls": [
-        "https://themoneyblog1.tistory.com/entry/bus-tap-off"
-      ],
-      "guide": {
-        "direction": "지식인의 막힌 지점은 하차 태그를 잊었거나 마을버스·공항버스에서도 찍어야 하는지, 그래서 돈이 더 나가는지다. 고수 제목은 '얼마' 하나만 묻지만 답은 지역, 버스 종류, 환승 여부에 따라 갈린다. 내 상황을 고르면 추가 요금 유무, 부과 시점, 이용내역 확인 순서가 나오는 조건표로 끝낸다.",
-        "searchTargets": [
-          "서울 버스 내릴때 카드",
-          "공항버스 내릴 때 카드",
-          "버스 내릴때 찍는 이유",
-          "버스 내릴때 하차 태그"
-        ],
-        "mustInclude": [
-          "지역·버스 종류·환승 여부별 미태그 추가 요금 조건표 (확인 필요: 지자체 교통 안내)",
-          "추가 요금 액수와 다음 승차 때 부과되는 방식, 계산 예시 (확인 필요: 서울시·티머니)",
-          "거리비례제와 환승할인 때문에 하차 태그가 필요한 이유",
-          "환승 인정 시간과 야간 기준 (확인 필요: 수도권 통합환승 요금 안내)",
-          "교통카드 이용내역에서 추가 부과를 조회하는 순서 (확인 필요: 티머니·카드사)"
-        ],
-        "mustAvoid": [
-          "서울 마을버스 기준을 경기·인천·지방 버스에도 똑같이 적용하는 것",
-          "공항버스·광역버스·시내버스를 한 규칙으로 묶거나 일본·홍콩 버스 요금과 섞는 것",
-          "지식인 답변의 금액·부정승차 설명을 공식 확인 없이 옮기는 것"
-        ],
-        "checkBefore": [
-          "지역별 하차 미태그 추가 요금과 부과 방식: 서울시·경기도 버스정보 공지, 티머니 안내",
-          "공항버스 하차 태그 의무와 환승할인 적용 여부: 해당 운수사 공지",
-          "미태그 요금의 환급·정정 가능 여부: 교통카드사 고객센터"
-        ],
-        "solves": [
-          "안 찍고 내려 요금이 걱정됨 → 환승 여부와 지역별로 추가 부과 여부 판정",
-          "마을버스·공항버스도 찍어야 하는지 모름 → 버스 종류별 하차 태그 표 제공",
-          "환승한 두 번째 버스에서 못 찍음 → 다음 승차 때 빠지는 금액과 조회 순서 안내"
-        ],
-        "actionTitles": [
-          "버스 내릴때 카드 안 찍으면? 추가요금 나오는 조건 확인하는 법",
-          "서울 버스 내릴때 카드 깜빡했다면, 추가요금 계산하고 조회하기",
-          "공항버스 내릴 때 카드 또 찍어야 할까? 버스별 하차태그 확인"
-        ]
-      },
-      "at": "2026-12-31T17:57:48.694Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "공항버스 내릴때 교통카드를 다시 찍으면?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=81201&docId=30170471&answerNo=1&qb=67KE7IqkIOuCtOumtCDssI3snLzrqbQg64K86rmM",
-          "views": 20844,
-          "answers": 1,
-          "askedAt": "2005.05.06"
-        },
-        {
-          "title": "버스카드요.반드시 내릴때도 찍는건가요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=81201&docId=30446455&answerNo=2&qb=67KE7IqkIOuCtOumtCDssI3snLzrqbQg64K86rmM",
-          "views": 6865,
-          "answers": 2,
-          "askedAt": "2007.06.15"
-        },
-        {
-          "title": "버스카드 안 찍고 내렸을때 어떻게해요",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=8080101&docId=495682584&answerNo=1&qb=67KE7IqkIOuCtOumtCDssI3snLzrqbQg64K86rmM",
-          "views": 2162,
-          "answers": 3,
-          "askedAt": "2026.10.25"
-        }
-      ]
-    },
-    {
-      "id": "9de9b940bd356b42",
-      "urls": [
-        "https://themoneyblog1.tistory.com/entry/lip-blister"
-      ],
-      "guide": {
-        "direction": "검색자는 갑자기 생긴 입술 물집이 헤르페스인지, 터뜨려야 빨리 낫는지, 어떤 연고를 쓰고 어느 병원에 갈지에서 막혀 있다. 고수 제목의 속설 판정에서 더 나아가 이미 터졌을 때의 처치와 옮기지 않는 법까지 답해야 한다. 전조·물집·터짐·딱지 단계별 행동표와 바로 진료받을 조건 체크리스트로 끝낸다.",
-        "searchTargets": [
-          "입술 물집 터뜨림",
-          "입술 물집 헤르페스",
-          "입술 물집 연고",
-          "입술 물집 병원 어디로"
-        ],
-        "mustInclude": [
-          "첫 문단 결론: 터뜨리면 진물 속 바이러스가 번질 수 있어 건드리지 않기",
-          "전조·물집·터짐·딱지 단계별 할 일과 피할 일 표, 이미 터졌을 때 처치 포함",
-          "항바이러스 연고·먹는 약의 차이와 시작 시점 (확인 필요: 의약품안전나라)",
-          "낫기까지 보통 7~10일이라는 경과와 더 길어질 때의 대응 (확인 필요: 의학 자료)",
-          "신생아·아기, 눈 주변 증상, 넓게 번짐, 면역저하는 빠른 진료 대상 (확인 필요)"
-        ],
-        "mustAvoid": [
-          "모든 입술 물집을 헤르페스로 단정해 접촉성 피부염 등과 구분하지 않는 것",
-          "신생아·아기 물집에 성인용 연고 사용을 권하는 것"
-        ],
-        "checkBefore": [
-          "항바이러스제의 사용법·연령 제한·일반/전문 구분: 식약처 의약품안전나라",
-          "단순포진의 경과, 전염 기간, 진료가 필요한 조건: 질병관리청 국가건강정보포털"
-        ],
-        "solves": [
-          "터뜨리면 빨리 낫는지 궁금함 → 터뜨리면 안 되는 이유와 이미 터졌을 때 처치 안내",
-          "어떤 연고를 써야 할지 모름 → 물집 단계별 약 선택과 약국·병원 기준 정리",
-          "갑자기 생겨 원인을 모름 → 헤르페스 전조 증상 체크와 진료과 안내"
-        ],
-        "actionTitles": [
-          "입술 물집 터뜨림, 빨리 나을까? 터졌을 때 관리하는 법 확인",
-          "입술 물집 헤르페스인지 확인하는 법과 연고 바르는 시점",
-          "입술 물집 병원 어디로 갈까? 바로 가야 할 증상 확인하기"
-        ]
-      },
-      "at": "2026-12-31T17:57:48.694Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "입술포진 빨리 낫는 법 있을까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70111&docId=489217563&answerNo=7&qb=7J6F7IigIOusvOynkSDthLDrnKjrpqzrqbQg67mo66asIOuCq+uKlOuLpA==",
-          "views": 433,
-          "answers": 7,
-          "askedAt": "2025.10.01"
-        },
-        {
-          "title": "입술포진 빨리 낫는 법이 있을까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70111&docId=491688269&answerNo=1&qb=7J6F7IigIOusvOynkSDthLDrnKjrpqzrqbQg67mo66asIOuCq+uKlOuLpA==",
-          "views": 188,
-          "answers": 1,
-          "askedAt": "2026.01.31"
-        },
-        {
-          "title": "입술 옆 물집 연고는 어떤 걸 써야 빨리 나을....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70401&docId=493827997&answerNo=1&qb=7J6F7IigIOusvOynkSDthLDrnKjrpqzrqbQg67mo66asIOuCq+uKlOuLpA==",
-          "views": 105,
-          "answers": 1,
-          "askedAt": "2026.06.13"
-        }
-      ]
-    },
-    {
-      "id": "9622b2d62b49b4e0",
-      "urls": [
-        "https://dineroinfo.com/%ea%b2%bd%ea%b8%b0-%ea%b4%91%ec%a3%bc%ec%8b%9c-%ec%9e%ac%ed%99%9c%ec%9d%98%ed%95%99%ea%b3%bc-%ec%96%b4%eb%94%94%ea%b0%80-%ec%a2%8b%ec%9d%84%ea%b9%8c-%ec%b6%94%ec%b2%9c-%ec%9e%a5%ec%86%8c-top-5/"
-      ],
-      "guide": {
-        "direction": "검색자는 경기 광주시에서 내 증상을 보는 가까운 재활의학과를 찾지만, 지식인 결과는 광주광역시 등 무관한 글뿐이라 판단 근거를 얻기 어렵다. 고수 제목의 'TOP 5·후기'는 선정 기준이 드러나지 않으므로 생활권·전문의·검사 장비·진료시간 비교로 앞선다. 증상 확인→지도에서 권역 선택→심평원 조회→전화 문의 순서로 끝내게 한다.",
-        "searchTargets": [
-          "경기 광주시 지도",
-          "경기 광주시 스포츠센터"
-        ],
-        "mustInclude": [
-          "비교표: 재활의학과 전문의, 초음파, 도수·운동치료, 토요·야간 진료(확인 필요: 병원)",
-          "운동 부상·허리·목·수술 후 재활 등 증상별 전화 문의 항목",
-          "경기광주역·버스 접근성과 주차 가능 여부(확인 필요: 지도·병원 안내)"
-        ],
-        "mustAvoid": [
-          "광주광역시 병원이나 '광주 재활' 정보를 경기 광주시와 섞기",
-          "근거 없는 1~5위 순위, 지어낸 치료 후기나 효과 단정(의료광고 오해 소지)",
-          "간판의 '진료과목 재활의학과'만 보고 전문의 병원으로 분류하기"
-        ],
-        "checkBefore": [],
-        "solves": [
-          "경기 광주시 지도에서 어디가 가까운지 모름 → 생활권별 병원 위치표 제공",
-          "광주광역시 정보가 섞여 헷갈림 → 경기 광주시 주소의 병원만 정리",
-          "경기 광주시 스포츠센터 이용 중 통증 → 재활의학과 진료 전 확인할 증상 목록 제공"
-        ],
-        "actionTitles": [
-          "경기 광주시 재활의학과, 지도에서 가까운 곳 찾고 전문의 확인하는 법",
-          "경기 광주시 재활의학과 비교, 증상별 검사·진료시간 확인하기",
-          "경기 광주 재활의학과 예약 전 확인: 도수치료 비용과 전문의 조회"
-        ]
-      },
-      "at": "2026-12-31T17:57:48.694Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "광주광역시 후보자 정당,성명.공약점 갈켜주....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=61402&docId=54560507&answerNo=1&qb=6rK96riwIOq0keyjvOyLnCDsnqztmZzsnZjtlZkg7Ja065SUIOyepeyGjA==",
-          "views": 120887,
-          "answers": 5,
-          "askedAt": "2008.04.09"
-        },
-        {
-          "title": "시사, 정치 관련 공부를 하고 싶은 학생인데, ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=61301&docId=294012934&answerNo=2&qb=6rK96riwIOq0keyjvOyLnCDsnqztmZzsnZjtlZkg7Ja065SUIOyepeyGjA==",
-          "views": 76774,
-          "answers": 10,
-          "askedAt": "2018.02.03"
-        },
-        {
-          "title": "부산대학교 수시2학기 1차합격햇는대요-",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=110408&docId=53109605&answerNo=1&qb=6rK96riwIOq0keyjvOyLnCDsnqztmZzsnZjtlZkg7Ja065SUIOyepeyGjA==",
-          "views": 19347,
-          "answers": 1,
-          "askedAt": "2005.11.18"
-        }
-      ]
-    },
-    {
       "id": "a87cb82c1b0ac5e1",
       "urls": [
         "https://wjdqhzld.com/nte-codes/",
@@ -8192,70 +7871,6 @@
       ]
     },
     {
-      "id": "3eefe0b07513239f",
-      "urls": [
-        "https://luvgg.com/housing-subscription-account-cases-2026/",
-        "https://canopus.tistory.com/662"
-      ],
-      "guide": {
-        "direction": "검색자는 신혼부부와 1인가구의 유불리뿐 아니라 당첨 뒤 배우자 통장, 임대주택의 통장 필요 여부, 부부 각각 신청에서 막힌다. 고수 제목의 유형 비교·월 납입액에 더해 민영/공공, 특별/일반공급, 분양/임대를 갈라야 실제 답이 나온다. 혼인·무주택·소득·납입 횟수를 넣는 조건표로 본인이 넣을 수 있는 공급과 다음 행동을 고르게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "신혼부부 vs 1인가구 표: 신청 가능 특공·소득·자산·면적 (확인 필요: 청약홈·공고문)",
-          "공공은 납입인정액, 민영은 예치금·가점이 중요함을 나눈 비교 (확인 필요: 청약홈)",
-          "월 납입 인정 한도 25만원 적용 여부와 10만원 납입 시 누적액 비교 (확인 필요: 국토부)",
-          "부부 중복 신청·당첨 처리, 당첨자와 배우자 통장의 상태 (확인 필요: 청약홈)",
-          "임대 유형별 통장 필요 여부: 전세임대·행복주택·공공임대 (확인 필요: LH 공고)"
-        ],
-        "mustAvoid": [
-          "'신혼부부가 무조건 유리'로 결론 내기: 1인가구의 생애최초·추첨 물량을 놓친다",
-          "행복주택·전세임대 같은 임대 조건을 분양 특별공급 조건과 섞기",
-          "개정 전 소득 기준·납입 인정액·부부 중복 당첨 규정을 현행처럼 쓰기"
-        ],
-        "checkBefore": [
-          "2027년 적용 소득·자산 기준과 제도 변경: 국토교통부 보도자료, 청약홈",
-          "1인가구의 특별공급 자격과 면적 제한: 주택공급에 관한 규칙, 해당 모집공고문",
-          "당첨 후 배우자 통장 처리와 재사용 가능 여부: 청약홈 안내, 가입 은행"
-        ],
-        "solves": [
-          "배우자 당첨 뒤 내 통장은? → 당첨자·배우자를 나눈 통장 상태표 제공",
-          "신혼부부 임대주택에 통장이 필수인가? → 임대 유형별 필요 여부 표",
-          "통장 가점·유리한 조건이 헷갈림 → 가구 유형·공급 방식별 자가 점검표"
-        ],
-        "actionTitles": [
-          "청약통장 신혼부부·1인가구 비교, 유리한 공급 확인하기",
-          "신혼부부 청약 당첨 후 배우자 청약통장 상태 확인하는 법",
-          "청약통장 월 납입액 계산법, 1인가구·신혼부부별 선택 기준"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "신혼부부 청약 당첨시 배우자 청약통장",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40203&docId=482714184&answerNo=2&qb=7LKt7JW97Ya17J6lIOyCrOuhgCDsi6DtmLzrtoDrtoAg7Jyg66as7ZWg6rmM",
-          "views": 2723,
-          "answers": 2,
-          "askedAt": "2025.03.05"
-        },
-        {
-          "title": "신혼부부 임대주택 청약통장 필수인가요??",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40203&docId=481982269&answerNo=1&qb=7LKt7JW97Ya17J6lIOyCrOuhgCDsi6DtmLzrtoDrtoAg7Jyg66as7ZWg6rmM",
-          "views": 2053,
-          "answers": 3,
-          "askedAt": "2025.02.17"
-        },
-        {
-          "title": "부부 청약 통장에 대해..",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40203&docId=478658792&answerNo=1&qb=7LKt7JW97Ya17J6lIOyCrOuhgCDsi6DtmLzrtoDrtoAg7Jyg66as7ZWg6rmM",
-          "views": 989,
-          "answers": 2,
-          "askedAt": "2024.12.03"
-        }
-      ]
-    },
-    {
       "id": "619817b95f574fef",
       "urls": [
         "https://anotherdifference.tistory.com/2813"
@@ -8384,452 +7999,6 @@
       ]
     },
     {
-      "id": "1992e7d42853e0e1",
-      "urls": [
-        "https://esim.holafly.com/trip-planning/united-baggage-fees/",
-        "https://esim.holafly.com/trip-planning/frontier-baggage-fees/",
-        "https://esim.holafly.com/trip-planning/delta-baggage-fees/",
-        "https://esim.holafly.com/trip-planning/american-airlines-baggage-fees/",
-        "https://esim.holafly.com/trip-planning/southwest-baggage-fees/"
-      ],
-      "guide": {
-        "direction": "지식인 결과는 baggage가 섞인 영어단어 목록뿐이라, 검색자의 막힘은 '내 유나이티드 항공권은 가방값을 얼마 더 내나'로 잡는다. '요금과 아끼는 법'식 고수 제목에서 더 나아가, 한국 출발과 미국 국내선을 가르고 2026년 발권분과 2027년 탑승의 적용 기준을 짚는다. 노선→운임→가방 개수·무게 순의 조건표와 합산 계산 예시로 총액을 바로 내게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "노선×운임별 첫째·둘째 위탁수하물 요금표 (확인 필요: United 공식 수하물 안내)",
-          "베이직 이코노미의 기내 반입 제한과 노선별 예외 (확인 필요: United 운임 규정)",
-          "무게·크기 초과 요금 구간을 kg·cm 환산값과 함께 정리 (확인 필요: United 공식)",
-          "사전 결제·제휴 카드·회원 등급·좌석 등급별 면제 조건 비교 (확인 필요: United 공식)"
-        ],
-        "mustAvoid": [
-          "발권일 기준 변경을 무시하고 '2026 요금'을 2027년에도 그대로라고 단정하기"
-        ],
-        "checkBefore": [
-          "United 공식 수하물 계산기에서 노선·운임·발권일별 현재 요금과 2027년 변경 공지 확인",
-          "공동운항·연결편에 어느 항공사 규정이 적용되는지 United 공식 안내에서 확인"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "영어단어 100개당 내공10",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=11080301&docId=58446510&answerNo=5&qb=dW5pdGVkIGJhZ2dhZ2UgZmVlcyB3aGF0IHlvdQ==",
-          "views": 57553,
-          "answers": 27,
-          "askedAt": "2007.08.07"
-        },
-        {
-          "title": "교육부 지정 필수 영어단어나 필수 한자등 교....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=11&docId=142571214&answerNo=1&qb=dW5pdGVkIGJhZ2dhZ2UgZmVlcyB3aGF0IHlvdQ==",
-          "views": 37593,
-          "answers": 1,
-          "askedAt": "2012.01.10"
-        },
-        {
-          "title": "중1한테 필요한 영단어...",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=110207&docId=30193907&answerNo=1&qb=dW5pdGVkIGJhZ2dhZ2UgZmVlcyB3aGF0IHlvdQ==",
-          "views": 10389,
-          "answers": 2,
-          "askedAt": "2003.08.19"
-        }
-      ]
-    },
-    {
-      "id": "14a4db7c5aa77cf9",
-      "urls": [
-        "https://www.gqkorea.co.kr/2026/12/31/%eb%82%b4%eb%85%84%ec%97%90-%ec%83%88-%ec%82%ac%eb%9e%8c-%eb%90%98%eb%a0%a4%eb%a9%b4-%eb%ac%b4%ea%b8%b0%eb%a0%a5%ec%a6%9d%ec%97%94-%ec%9d%98%ec%99%b8%eb%a1%9c-%ec%9d%b4-%ec%98%81%ec%96%91%ec%a0%9c/"
-      ],
-      "guide": {
-        "direction": "지식인에는 귀차니즘·무기력이 병인지, 어느 병원에 갈지, 어떤 영양제를 시도할지 막힌 질문이 보인다. 고수 제목은 '이 영양제'를 감추고 기대만 키우므로, 성분명과 근거 수준, 효과를 기대할 수 있는 조건을 첫머리에서 밝힌다. 증상 지속 여부→결핍 검사→복용 주의→진료과 선택 순의 체크리스트로 영양제를 살지 진료를 볼지 정하게 한다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "원문이 말한 '이 영양제'의 성분명과 인용 연구의 대상·기간 (확인 필요: 원문 기사·논문)",
-          "결핍이 있는 사람과 없는 사람에게 기대할 수 있는 효과의 차이 (확인 필요: 연구 원문)",
-          "빈혈·갑상선·수면·우울 등 감별할 원인과 검사 항목 (확인 필요: 의료기관 자료)",
-          "어떤 증상이면 내과, 어떤 증상이면 정신건강의학과인지 나눈 선택표"
-        ],
-        "mustAvoid": [
-          "지식인에 마그네슘이 나온다는 이유로 원문의 '이 영양제'를 마그네슘이라고 단정하기",
-          "영양제로 무기력증이나 우울증이 낫는다고 쓰거나 특정 제품 구매로 몰기",
-          "'새 사람 된다'는 식의 표현으로 진료가 필요한 지속 증상을 가볍게 넘기기"
-        ],
-        "checkBefore": [
-          "원문 기사에서 영양제 이름과 근거 논문을 찾고, 논문에서 대상자 조건과 한계 확인"
-        ],
-        "solves": [
-          "무기력에 어떤 영양제를 먹을지 모름 → 성분별 근거·대상·주의점 확인표",
-          "어느 병원에 가야 할지 모름 → 동반 증상별 진료과와 검사 항목 정리",
-          "귀차니즘도 병인지 궁금함 → 지속 기간·일상 지장을 보는 자가 점검(진단 아님)"
-        ],
-        "actionTitles": [
-          "무기력증 영양제, 사기 전에 확인할 성분 근거와 복용 주의점",
-          "무기력증 원인 확인하는 법, 영양제 먼저일까 병원 먼저일까",
-          "무기력증 병원 어디로 갈까, 증상별 진료과와 검사 확인하기"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "강아지가 먹어도 되는 것과 먹어서는 안되는 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=80501&docId=28149702&answerNo=1&qb=7IKs656MIOuQmOugpOuptCDrrLTquLDroKXspp3sl5Qg7J2Y7Jm4IOyYgeyWkeygnA==",
-          "views": 13625,
-          "answers": 2,
-          "askedAt": "2004.05.15"
-        },
-        {
-          "title": "이가약한 우리아버지 어떤음식이좋을까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=802&docId=121733354&answerNo=1&qb=7IKs656MIOuQmOugpOuptCDrrLTquLDroKXspp3sl5Qg7J2Y7Jm4IOyYgeyWkeygnA==",
-          "views": 2049,
-          "answers": 1,
-          "askedAt": "2010.12.15"
-        },
-        {
-          "title": "ADHD 때문에 우울증이 생긴 걸까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70109&docId=492585249&answerNo=1&qb=7IKs656MIOuQmOugpOuptCDrrLTquLDroKXspp3sl5Qg7J2Y7Jm4IOyYgeyWkeygnA==",
-          "views": 792,
-          "answers": 5,
-          "askedAt": "2026.03.22"
-        }
-      ]
-    },
-    {
-      "id": "9f0ca16be33a5d68",
-      "urls": [
-        "https://www.vogue.co.kr/2026/12/31/%eb%8b%88%ed%8a%b8-%ed%8c%90%ec%b4%88%eb%a1%9c-%eb%82%ad%eb%a7%8c-%eb%8d%94%ed%95%9c-%eb%b2%a8%eb%9d%bc-%ed%95%98%eb%94%94%eb%93%9c%ec%9d%98-%ec%95%84%ec%9d%b4%ec%8a%a4-%ec%8a%a4%ec%bc%80%ec%9d%b4/"
-      ],
-      "guide": {
-        "direction": "검색자는 '니트 판초'를 치면서 케이프·가디건·베스트와 무엇이 다르고 어떤 것을 사야 할지에서 막힌다. 고수 제목은 벨라 하디드의 낭만적인 스케이팅 룩 감상에 머물러, 일반인이 따라 입는 법이 비어 있다. 착장을 분해한 뒤 4종 비교표와 체형·활동별 선택 조건표로 살 옷을 정하게 한다.",
-        "searchTargets": [
-          "니트 판초",
-          "니트 판초 케이프",
-          "니트 판초 가디건",
-          "니트 판초 베스트"
-        ],
-        "mustInclude": [
-          "벨라 하디드 착장 분해: 판초·하의·신발·소품 (확인 필요: 원문 화보·기사)",
-          "판초·케이프·가디건·베스트 비교표: 소매, 여밈, 보온, 활동성",
-          "키·상체 체형별 판초 기장과 짜임 두께 선택 기준"
-        ],
-        "mustAvoid": [
-          "벨라 하디드의 건강·연애 등 룩과 무관한 사생활 이야기",
-          "스케이트장에서 밑단·술이 긴 판초를 활동성 점검 없이 추천"
-        ],
-        "checkBefore": [
-          "촬영 시점·장소와 화보인지 일상 사진인지: 원문 기사, 벨라 하디드 공식 SNS",
-          "착용 판초의 브랜드·제품명: 브랜드 공식 계정·공식몰"
-        ],
-        "solves": [
-          "니트 판초 케이프 검색 → 두 옷의 형태·여밈 차이를 표로 구분",
-          "니트 판초 가디건·베스트 검색 → 실내외 활동별로 맞는 형태 선택",
-          "니트 판초 검색 → 벨라 하디드 룩을 일상복으로 바꾸는 조합 제시"
-        ],
-        "actionTitles": [
-          "니트 판초 코디하는 법, 벨라 하디드 스케이팅 룩 따라 입기",
-          "니트 판초·케이프·가디건 차이 비교하고 내게 맞는 옷 고르기",
-          "니트 판초 베스트까지 비교, 겨울 레이어드 조합 확인하기"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude"
-    },
-    {
-      "id": "bac157826bc7748b",
-      "urls": [
-        "https://www.vogue.co.kr/2026/12/31/%ec%ba%90%eb%a6%ac%eb%b9%84%ec%95%88%ec%9d%98-%ed%95%b4%ec%a0%81-%ec%97%ac%ec%84%af-%eb%b2%88%ec%a7%b8-%ec%9d%b4%ec%95%bc%ea%b8%b0-%ec%a3%bc%ec%9d%b8%ea%b3%b5-%eb%a7%88%ea%b3%a0-%eb%a1%9c/"
-      ],
-      "guide": {
-        "direction": "검색자는 6편이 정말 나오는지, 마고 로비가 주인공이 맞는지, 앞 시리즈를 어떤 순서로 어디서 볼지에서 막힌다('6편이요?', '어디서 보나요' 질문). 고수 제목은 주인공이라고만 내세워 6편 본편인지 별도 기획인지, 확정인지가 풀리지 않는다. 제작 상황을 확정·보도·미정으로 나눈 표와 관람 순서표로 끝낸다.",
-        "searchTargets": [
-          "캐리비안 해적 시리즈 순서",
-          "캐리비안 해적",
-          "캐리비안 해적 감독"
-        ],
-        "mustInclude": [
-          "마고 로비 출연 상태: 확정·협상·보도 구분 (확인 필요: 디즈니 발표·원문 기사)",
-          "6편 본편과 마고 로비 별도 기획의 관계, 과거 무산 보도 이후 경과 (확인 필요: 업계 매체)",
-          "1~5편 순서표: 부제·개봉 연도·감독 (확인 필요: 디즈니 공식 정보)",
-          "국내 시청처: 구독형·개별 구매 구분 (확인 필요: 디즈니+ 등 각 서비스)"
-        ],
-        "mustAvoid": [
-          "제목만 보고 마고 로비의 6편 주연·개봉일을 확정처럼 쓰기",
-          "지식인 답변의 '디즈니+에서만 볼 수 있다'를 확인 없이 옮기기"
-        ],
-        "checkBefore": [
-          "마고 로비 캐스팅과 작품 성격: 디즈니 공식 발표, 제작자 인터뷰 원문, Deadline·Variety 최신 기사",
-          "감독·각본·개봉일 확정 여부: 디즈니 공식 라인업"
-        ],
-        "solves": [
-          "'캐리비안 해적 6편이요?' → 제작 상황을 확정·미정으로 나눠 답변",
-          "'어디서 보나요' → 확인한 국내 시청처를 구독·구매로 정리",
-          "캐리비안 해적 시리즈 순서 → 1~5편 순서표와 편별 핵심 연결점 제공"
-        ],
-        "actionTitles": [
-          "캐리비안 해적 6편 마고 로비 주인공설, 확정 여부 확인하기",
-          "캐리비안 해적 6편 제작 현황과 감독·출연진 확인하는 법"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "캐리비안 해적3 마지막에,,",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=30304&docId=47883702&answerNo=1&qb=7LqQ66as67mE7JWIIO2VtOyggSDsl6zshK8g67KI7Ke4IOydtOyVvOq4sA==",
-          "views": 649,
-          "answers": 1,
-          "askedAt": "2007.05.30"
-        },
-        {
-          "title": "캐리비안의 해적 어디서 보나요",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=2001&docId=425705156&answerNo=2&qb=7LqQ66as67mE7JWIIO2VtOyggSDsl6zshK8g67KI7Ke4IOydtOyVvOq4sA==",
-          "views": 438,
-          "answers": 4,
-          "askedAt": "2022.08.10"
-        },
-        {
-          "title": "캐리비안 해적 1편 궁금증이요!",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=30304&docId=209834781&answerNo=1&qb=7LqQ66as67mE7JWIIO2VtOyggSDsl6zshK8g67KI7Ke4IOydtOyVvOq4sA==",
-          "views": 90,
-          "answers": 1,
-          "askedAt": "2014.10.29"
-        }
-      ]
-    },
-    {
-      "id": "dec56dabab0b28ef",
-      "urls": [
-        "https://www.vogue.co.kr/2026/12/31/%ec%95%84%eb%a9%9c%eb%a6%ac%ec%95%84-%ea%b7%b8%eb%a0%88%ec%9d%b4-%eb%8b%88%ec%bd%9c%eb%9d%bc%ec%9d%b4-%eb%a7%88%eb%a5%b4%ec%b9%98%ec%95%84%eb%85%b8%ec%99%80-%ec%95%bd%ed%98%bc/"
-      ],
-      "guide": {
-        "direction": "자동완성에 인물 질문이 거의 없어, 검색자는 '아멜리아 그레이'가 누구이고 약혼 상대가 누구인지부터 확인해야 하는 상태로 보고 접근한다. 고수 제목은 약혼 사실만 전해 두 사람의 배경과 발표 경로가 비어 있다. 인물 프로필 표, 상대 소개, 공개 연애부터 약혼까지의 타임라인으로 한 번에 정리한다.",
-        "searchTargets": [
-          "아멜리아 그레이"
-        ],
-        "mustInclude": [
-          "아멜리아 그레이 프로필: 본명·직업·가족 관계 (확인 필요: 공식 SNS·소속사)",
-          "니콜라이 마르치아노의 직업과 패션 기업 가문 관련 여부 (확인 필요: 원문 기사)",
-          "약혼 발표 날짜·방식·공개 사진 (확인 필요: 두 사람의 공식 SNS)",
-          "공개 연애부터 약혼까지 타임라인 (확인 필요: 당시 보도)",
-          "약혼반지 정보는 보석 브랜드가 확인한 내용만 (확인 필요: 브랜드 공지)"
-        ],
-        "mustAvoid": [
-          "'아멜리아 그레이펄 비교'·'에르노 아멜리아 그레이'는 제품 검색일 수 있어 소제목에 섞지 않기"
-        ],
-        "checkBefore": [
-          "약혼 발표 원문과 날짜: 아멜리아 그레이·니콜라이 마르치아노 공식 SNS, 최초 보도 매체",
-          "니콜라이 마르치아노의 경력과 가족 관계: 본인·회사 공식 소개, 신뢰할 만한 원문 기사"
-        ],
-        "solves": [
-          "아멜리아 그레이 검색 → 활동 분야와 가족 배경을 프로필 표로 확인",
-          "아멜리아 그레이 검색 → 약혼 상대와 발표 내용을 타임라인으로 확인"
-        ],
-        "actionTitles": [
-          "아멜리아 그레이 약혼 상대 니콜라이 마르치아노 프로필 확인",
-          "아멜리아 그레이는 누구? 프로필과 약혼 발표 내용 확인하기",
-          "아멜리아 그레이 약혼까지, 공개 연애 타임라인 한눈에 확인"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude"
-    },
-    {
-      "id": "dd285135ca06c37b",
-      "urls": [
-        "https://www.gqkorea.co.kr/2026/12/31/mz%ec%84%b8%eb%8c%80%eb%8a%94-2027%eb%85%84%ec%97%90-%eb%aa%a9%ed%91%9c%eb%a5%bc-%ec%84%b8%ec%9a%b0%ec%a7%80-%ec%95%8a%eb%8a%94%eb%8b%a4/"
-      ],
-      "guide": {
-        "direction": "지식인에는 'MZ스럽다'는 시선, 갓생의 피로, 계획과 실행의 불일치 고민이 보여 막힌 곳은 '새해 목표를 꼭 세워야 하나'다. 고수 제목은 현상만 선언하고 목표 대신 무엇을 할지는 비어 있다. 목표형·작은 목표형·루틴형·무목표형 선택표와 첫 주 체크리스트로 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "'목표를 안 세운다'의 근거 조사·기관·표본·시점 (확인 필요: 원 조사 보고서)",
-          "목표형·작은 목표형·루틴형·무목표형의 맞는 상황·부담·점검 주기 비교표",
-          "계획은 말했는데 실행이 안 될 때: 결과 목표를 하루 행동 하나로 바꾸는 예시"
-        ],
-        "mustAvoid": [
-          "'MZ는 끈기가 없다'식 세대 비하나 MZ 전체가 목표를 버렸다는 단정",
-          "지식인의 MZ 재테크·ESG 답변까지 끌어와 새해 계획 글이 투자 글로 흐르는 것",
-          "출처 없는 신조어·트렌드 키워드를 2027년 유행처럼 소개하는 것"
-        ],
-        "checkBefore": [
-          "'2027년에 목표를 세우지 않는다'는 주장의 원출처가 설문인지 칼럼인지: 고수 원문의 인용 링크와 조사기관 발표",
-          "조사 대상 연령과 국내·해외 여부: 조사 보고서 원문 (해외 조사를 한국 MZ로 옮기지 않기)"
-        ],
-        "solves": [
-          "갓생살기가 피곤하다 → 목표 강도를 고르는 선택표와 '안 할 일' 목록 제시",
-          "목표를 말해 놓고 실행을 못 한다 → 목표를 하루 행동과 주간 점검으로 쪼개는 예시",
-          "성실함·끈기가 부족해 습관을 못 바꾼다 → 플래너·타이머를 쓰는 7일 체크리스트"
-        ],
-        "actionTitles": [
-          "MZ세대 2027년 목표, 안 세워도 될까? 내게 맞는 방식 확인하기",
-          "2027년 새해 목표가 부담될 때 작은 목표로 바꿔 정하는 법",
-          "갓생 피로 없이 2027년 시작하기, 목표와 루틴 비교 체크리스트"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "제가 너무 MZ스러운거같습니다",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=61303&docId=482498733&answerNo=1&qb=bXrshLjrjIAg66qp7ZGcIOyEuOyasOyngCDslYrripTri6Q=",
-          "views": 469,
-          "answers": 2,
-          "askedAt": "2025.02.28"
-        },
-        {
-          "title": "MZ세대가 선호하는 재테크 방식과 그 이유는?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=401&docId=485631950&answerNo=4&qb=bXrshLjrjIAg66qp7ZGcIOyEuOyasOyngCDslYrripTri6Q=",
-          "views": 191,
-          "answers": 5,
-          "askedAt": "2025.06.02"
-        },
-        {
-          "title": "30살 청년이 공부도 못했는데 성실함과 끈기....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=80101&docId=445602820&answerNo=4&qb=bXrshLjrjIAg66qp7ZGcIOyEuOyasOyngCDslYrripTri6Q=",
-          "views": 111,
-          "answers": 5,
-          "askedAt": "2023.05.11"
-        }
-      ]
-    },
-    {
-      "id": "dba8e2ca0eae5e5d",
-      "urls": [
-        "https://lifepage1111.com/entry/%EB%A7%8C%EC%84%B1%EC%BD%A9%ED%8C%A5%EB%B3%91-%EC%86%8C%EB%B3%80-%EB%8B%A8%EB%B0%B1-%EA%B2%80%EC%82%AC-%EA%B2%B0%EA%B3%BC-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-%EB%8B%A8%EB%B0%B1%EB%87%A8-%EC%88%98%EC%B9%98%EC%99%80-%ED%8C%90%EB%8F%85-%EA%B8%B0%EC%A4%80"
-      ],
-      "guide": {
-        "direction": "지식인 질문자는 검사지의 '단백뇨 1+'나 양성·음성 반복을 보고 콩팥병인지, 무슨 검사를 더 받을지 몰라 막혀 있다. 고수 제목의 수치·판독 기준 설명에 '내 결과별 다음 행동'을 더해야 낫다. 시험지 결과, ACR, 지속 기간, 혈뇨·부종 동반 여부를 순서대로 확인하는 판독표로 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "음성·±·1+ 이상 판독표와 각 다음 행동 (확인 필요: 검사기관 참고치·대한신장학회)",
-          "ACR·PCR의 차이, 단위, 구간 기준표 (확인 필요: KDIGO·대한신장학회 진료지침)",
-          "고열·심한 운동 뒤 일시적 단백뇨와 재검 시점·준비 (확인 필요: 진료지침)",
-          "만성콩팥병 판단의 지속 기간 조건과 eGFR 함께 보기 (확인 필요: KDIGO)",
-          "혈뇨 동반·부종·당뇨·고혈압이 있으면 진료를 서두르는 체크리스트"
-        ],
-        "mustAvoid": [
-          "1+ 한 번만으로 만성콩팥병이라 단정하거나, 증상이 없으니 괜찮다고 안심시키는 것",
-          "시험지의 +표시, ACR(mg/g), PCR, 24시간 단백량의 단위와 기준을 섞는 것",
-          "거품뇨만으로 단백뇨를 자가진단하게 하거나 특정 식품·영양제를 치료법처럼 권하는 것"
-        ],
-        "checkBefore": [
-          "ACR·PCR 구간과 만성콩팥병 진단 조건: KDIGO 최신 지침, 대한신장학회 자료",
-          "시험지 1+ 등이 대략 어느 농도인지와 참고치: 검사기관 안내 (제조사·기관별 차이)",
-          "재검 전 운동·발열·생리 등 주의 조건: 질병관리청 국가건강정보포털"
-        ],
-        "solves": [
-          "검사지에 단백뇨 1+ → 재검과 ACR 확인까지의 순서표 제공",
-          "검사 때마다 양성·음성 반복 → 일시적 원인 점검표와 추적검사 기록 방법 제시",
-          "혈뇨와 단백뇨가 함께 나옴 → 단독 단백뇨와 구분해 진료를 서두를 조건 안내"
-        ],
-        "actionTitles": [
-          "단백뇨 1+ 나왔다면? 검사지 확인하는 법과 재검 순서",
-          "만성콩팥병 단백뇨 수치 확인, 시험지 결과와 ACR 검사 비교",
-          "단백뇨가 나왔다 안 나왔다 할 때 원인과 다음 검사 확인하기"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "소변 검사에서 단백뇨가 나오면 어떤 질환을 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=7010105&docId=493357695&answerNo=1&qb=66eM7ISx7L2p7Yyl67ORIOyGjOuzgCDri6jrsLEg6rKA7IKsIOuLqOuwseuHqA==",
-          "views": 5758,
-          "answers": 2,
-          "askedAt": "2026.05.12"
-        },
-        {
-          "title": "제 소변 검사지입니다 단백뇨 1+ 관련 문의좀",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=7010105&docId=484897066&answerNo=1&qb=66eM7ISx7L2p7Yyl67ORIOyGjOuzgCDri6jrsLEg6rKA7IKsIOuLqOuwseuHqA==",
-          "views": 2895,
-          "answers": 3,
-          "askedAt": "2025.05.05"
-        },
-        {
-          "title": "혈뇨와 단백뇨가 함께 나타났을 때 신장병일 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=7010105&docId=491529254&answerNo=2&qb=66eM7ISx7L2p7Yyl67ORIOyGjOuzgCDri6jrsLEg6rKA7IKsIOuLqOuwseuHqA==",
-          "views": 1275,
-          "answers": 2,
-          "askedAt": "2026.01.23"
-        }
-      ]
-    },
-    {
-      "id": "8278ef093d461e29",
-      "urls": [
-        "https://cafe1026.tistory.com/entry/%EC%B1%97GPT-%EC%82%AC%EC%9A%A9%EB%9F%89-%EC%A0%9C%ED%95%9C%EA%B3%BC-%ED%86%A0%ED%81%B0%EC%9D%B4%EB%9E%80-5%EC%8B%9C%EA%B0%84%C2%B7%EC%A3%BC%EA%B0%84-%ED%95%9C%EB%8F%84-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%9F%89-%ED%99%95%EC%9D%B8-%EB%B0%A9%EB%B2%95"
-      ],
-      "guide": {
-        "direction": "'사용량 보는법·초기화 방법' 자동완성과 코덱스 통합 질문을 보면, 검색자는 남은 한도와 풀리는 시점, 함께 차감되는 기능을 몰라 막혀 있다. 고수 제목의 개념·확인법에 더해 요금제별 차이와 한도 소진 후 대처를 보강한다. 확인 경로, 한도 종류별 표, 절약 체크리스트 순으로 끝낸다.",
-        "searchTargets": [
-          "챗gpt 사용량 보는법",
-          "챗gpt 사용량 초기화 방법",
-          "챗gpt 사용량 줄이는방법",
-          "챗 gpt 사용량 재설정 횟수"
-        ],
-        "mustInclude": [
-          "웹·앱·코덱스별 남은 사용량과 재설정 시각 확인 경로 (확인 필요: OpenAI 도움말)",
-          "5시간·주간 한도의 시작 시점·해제 조건 비교표 (확인 필요: OpenAI 도움말)",
-          "요금제별·기능별 한도 차이와 챗GPT·코덱스 통합 차감 범위 (확인 필요: 공식 요금 안내)",
-          "토큰과 메시지 횟수의 차이, 긴 대화·첨부파일·고성능 모델의 영향 (확인 필요)",
-          "한도가 찼을 때 선택지: 대기·가벼운 모델·추가 구매·재설정 가능 여부 (확인 필요)"
-        ],
-        "mustAvoid": [
-          "Kimi 등 다른 AI의 5시간·주간 정책을 챗GPT 규칙처럼 옮기는 것",
-          "채팅·코덱스·API 토큰 과금을 하나의 한도로 뭉뚱그리는 것",
-          "계정 여러 개나 우회 도구로 한도를 '초기화'하는 방법을 안내하는 것"
-        ],
-        "checkBefore": [
-          "현재 5시간·주간 한도가 적용되는 요금제와 기능: OpenAI Help Center, 릴리스 노트",
-          "'설정 → 사용량' 메뉴의 실제 위치와 표시 항목: 최신 웹·앱 화면과 공식 도움말",
-          "사용자가 직접 쓰는 재설정 기능의 유무·횟수·만료 조건: OpenAI 공식 공지"
-        ],
-        "solves": [
-          "남은 한도를 어디서 보는지 모름 → 웹·앱·코덱스별 확인 순서 제공",
-          "챗GPT와 코덱스가 같이 차감되는지 헷갈림 → 기능별 차감 범위 비교표 제시",
-          "한도가 빨리 닳음 → 새 대화 나누기·모델 선택·첨부 줄이기 체크리스트 제공"
-        ],
-        "actionTitles": [
-          "챗GPT 사용량 제한 확인하는 법, 5시간·주간 한도 보는 순서",
-          "챗GPT 사용량 초기화 방법, 재설정 시점과 가능 여부 확인하기",
-          "챗GPT 사용량 줄이는 방법, 토큰 소모 확인과 절약 체크리스트"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "표현의 자유",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=80101&docId=495646170&answerNo=22&qb=7LGXZ3B0IOyCrOyaqeufiSDsoJztlZwg7Yag7YGwIOyjvOqwhA==",
-          "views": 56027,
-          "answers": 22,
-          "askedAt": "2026.12.06"
-        },
-        {
-          "title": "챗GPT와 코덱스 사용량 통합, 고급 사용자들에....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70117&docId=496371575&answerNo=2&qb=7LGXZ3B0IOyCrOyaqeufiSDsoJztlZwg7Yag7YGwIOyjvOqwhA==",
-          "views": 173,
-          "answers": 2,
-          "askedAt": "2026.12.18"
-        },
-        {
-          "title": "kimi ai 관련 질문",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=814&docId=495230369&answerNo=1&qb=7LGXZ3B0IOyCrOyaqeufiSDsoJztlZwg7Yag7YGwIOyjvOqwhA==",
-          "views": 138,
-          "answers": 1,
-          "askedAt": "2026.09.20"
-        }
-      ]
-    },
-    {
       "id": "db27f67964ff7f8e",
       "urls": [
         "https://by.infotoktok.com/7837",
@@ -8894,406 +8063,6 @@
           "views": 735,
           "answers": 11,
           "askedAt": "2026.11.27"
-        }
-      ]
-    },
-    {
-      "id": "d071f9648b055017",
-      "urls": [
-        "https://ace4.jspeopleone.com/entry/%EC%9D%91%EA%B8%89%EC%95%88%EC%A0%84%EC%95%88%EC%8B%AC%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%8B%A0%EC%B2%AD-%ED%98%BC%EC%9E%90-%EC%82%AC%EB%8A%94-%EB%B6%80%EB%AA%A8%EB%8B%98-%EB%AC%B4%EB%A3%8C%EB%A1%9C-%EB%B0%9B%EB%8A%94-%EB%B2%95"
-      ],
-      "guide": {
-        "direction": "지식인에는 혼자 사는 부모님을 위한 SOS 기기가 있는지, 장비 교체를 꼭 받아야 하는지 묻는 자녀의 고민이 보입니다. 고수 제목의 '무료로 받는 법'만으로는 풀리지 않는 대상 탈락 여부, 자녀 대리 신청, 설치 후 작동 방식까지 다루세요. 대상 자가점검표 → 신청처·서류 → 설치 → 탈락 시 대안 순서로 끝냅니다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "독거노인·장애인 등 대상 조건 자가점검표 (확인 필요: 보건복지부 올해 사업 안내)",
-          "신청처(행정복지센터·지역 수행기관)와 자녀 대리 신청 서류 (확인 필요: 복지로·지자체)",
-          "응급호출기·화재감지기·활동감지기 등 장비별 작동 상황 표 (확인 필요: 사업 안내)",
-          "119 안심콜·노인맞춤돌봄·민간 SOS 기기와의 차이 비교표 (확인 필요: 각 운영기관)"
-        ],
-        "mustAvoid": [
-          "119 안심콜, 노인맞춤돌봄서비스를 응급안전안심서비스와 같은 제도로 설명하기",
-          "부모 돌봄 죄책감, 존속유기, 치매 확률 이야기로 길게 새서 신청 방법이 묻히게 하기",
-          "확인 없이 '65세 이상 혼자 살면 누구나 무료'라고 단정하기"
-        ],
-        "checkBefore": [
-          "보건복지부의 최신 사업 안내에서 대상·우선순위·본인부담 확인. 2027년 변경 여부도 확인",
-          "거주지 행정복지센터나 지역 수행기관에서 접수처, 대리 신청, 설치 대기, 장비 교체 절차 확인"
-        ],
-        "solves": [
-          "혼자 사는 부모님용 SOS 기기를 찾음 → 공공 서비스 대상 점검표와 신청 순서 제공",
-          "장비 교체를 꼭 받아야 하는지 궁금함 → 기존·신형 차이와 수행기관에 물을 항목 정리",
-          "어떻게 도와야 할지 막막함 → 대상이 아닐 때 검토할 돌봄·안심 서비스 비교"
-        ],
-        "actionTitles": [
-          "응급안전안심서비스 신청 방법, 부모님 대상 여부부터 확인하기",
-          "혼자 사는 부모님 응급안전안심서비스, 자녀가 신청하는 법 확인",
-          "응급안전안심서비스 장비 교체 안내, 받기 전 확인할 것 정리"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "엄마를 어떻게 도와드려야 할까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=710&docId=495198951&answerNo=7&qb=7J2R6riJ7JWI7KCE7JWI7Ius7ISc67mE7IqkIO2YvOyekCDsgqzripQg67aA66qo64uY",
-          "views": 439,
-          "answers": 7,
-          "askedAt": "2026.09.20"
-        },
-        {
-          "title": "혼자사는 노인 sos요청되는 기계같은거나 서....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1070402&docId=414165213&answerNo=4&qb=7J2R6riJ7JWI7KCE7JWI7Ius7ISc67mE7IqkIO2YvOyekCDsgqzripQg67aA66qo64uY",
-          "views": 352,
-          "answers": 5,
-          "askedAt": "2022.03.13"
-        },
-        {
-          "title": "아버지 존속유기죄, 존속유기치사상죄 존속....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60220&docId=495626182&answerNo=1&qb=7J2R6riJ7JWI7KCE7JWI7Ius7ISc67mE7IqkIO2YvOyekCDsgqzripQg67aA66qo64uY",
-          "views": 316,
-          "answers": 2,
-          "askedAt": "2026.10.20"
-        }
-      ]
-    },
-    {
-      "id": "0fc0a4e210308496",
-      "urls": [
-        "https://4050s.tistory.com/513"
-      ],
-      "guide": {
-        "direction": "검색자는 올해 언제 접수하고, 총 얼마가 들며, 어디서 시험을 보는지를 먼저 알아야 하는 상황입니다. 고수 제목은 일정과 창업을 묶었지만, 자격 취득과 떡카페·답례품 판매에 필요한 영업 신고를 나눠 보여 주면 더 낫습니다. 일정표, 비용 계산표, 시험장 조회 순서, 판매 방식별 신고 체크리스트로 끝내세요.",
-        "searchTargets": [
-          "떡제조기능사 시험",
-          "떡제조기능사 시험비",
-          "떡제조기능사 시험장소"
-        ],
-        "mustInclude": [
-          "2027년 필기·실기 접수일·시험일·발표일 표 (확인 필요: Q-Net 연간 시행계획)",
-          "필기·실기 응시료와 재료·도구·연습비 합산표 (확인 필요: Q-Net, 학원 안내)",
-          "Q-Net에서 지역별 시험장을 조회하고 접수하는 순서 (확인 필요: Q-Net)",
-          "매장 판매·카페 음료·답례품 택배별 영업신고 표 (확인 필요: 관할 구청, 식약처)"
-        ],
-        "mustAvoid": [
-          "2026년 일정이나 예전 공개과제를 2027년 정보처럼 싣기",
-          "자격증만 따면 집에서 답례품을 만들어 팔 수 있다는 식의 설명",
-          "근거 없는 중장년 떡카페 월수익·성공 전망 제시"
-        ],
-        "checkBefore": [
-          "Q-Net에서 2027년 시행계획, 떡제조기능사 응시료, 공개과제, 시험장 확인"
-        ],
-        "solves": [
-          "시험 일정을 모름 → 2027년 접수·시험·발표일 표와 접수 순서 제공",
-          "시험비가 총 얼마인지 모름 → 응시료와 준비 비용을 나눈 계산표 제공",
-          "시험장소를 어디서 찾는지 모름 → Q-Net 지역별 조회 순서 안내"
-        ],
-        "actionTitles": [
-          "떡제조기능사 시험 일정 확인하고 원서접수 순서대로 하는 법",
-          "떡제조기능사 시험비 계산, 필기부터 실기 준비비까지 확인하기",
-          "떡제조기능사 시험장소 조회와 떡 답례품 창업 신고 확인법"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude"
-    },
-    {
-      "id": "e6fc0c7ed322c7bd",
-      "urls": [
-        "https://ssoyoung1.com/entry/%EC%8B%9C%EA%B5%AD%EC%84%A0%EC%96%B8-%EB%9C%BB-%EC%89%BD%EA%B2%8C-%EC%A0%95%EB%A6%AC-%EB%88%84%EA%B0%80-%EC%99%9C-%ED%95%98%EB%8A%94-%EA%B1%B8%EA%B9%8C-%EC%97%AD%EC%82%AC%EC%99%80-%EC%B5%9C%EA%B7%BC-%EC%82%AC%EB%A1%80"
-      ],
-      "guide": {
-        "direction": "검색자는 '시국선언'이 성명서·기자회견과 무엇이 다른지, 시험이나 뉴스에서 본 사례가 어떤 맥락인지 몰라 막힌다(지식인에 교수단 시국선언문·촛불 국면의 선언 언급). 고수 제목의 '누가·왜·역사'를 나열에 그치지 말고 시기·주체·계기·요구·이후 전개를 한 표로 잇는다. 독자가 새 선언 뉴스를 봐도 '누가·무엇에·무엇을 요구'로 읽어내는 3단 확인법으로 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "한 줄 정의와 시국선언·성명서·탄원서·기자회견의 차이 비교표",
-          "1960년 4·25 대학교수단 시국선언의 계기·요구·이후 전개 (확인 필요: 민주화운동기념사업회)",
-          "1987년·2016년·최근 사례 연표: 주체·계기·요구 (확인 필요: 당시 기사·기념사업회 사료)",
-          "주체별(교수·학생·종교계·법조계) 선언 방식과 법적 효력 유무 (확인 필요: 사료·법령)",
-          "시험 대비용 '사건–선언 주체–핵심 요구' 암기표"
-        ],
-        "mustAvoid": [
-          "최근 선언의 특정 진영을 옳고 그르다고 평가하거나 참여자 수로 여론 전체를 단정하기",
-          "1960년 교수단 선언과 1987년 6월 전후 교수 선언의 배경·요구를 섞어 쓰기",
-          "확인되지 않은 선언문 문구나 현수막 구호를 원문 인용처럼 옮기기"
-        ],
-        "checkBefore": [
-          "1960·1987년 선언의 날짜·주체·문구: 민주화운동기념사업회 사료관(오픈아카이브)",
-          "'최근 사례'의 날짜·참여 주체·요구: 발표 단체의 선언문 원문과 당일 언론 보도"
-        ],
-        "solves": [
-          "시국선언 뜻이 성명서와 헷갈림 → 정의와 차이 비교표로 구분",
-          "교수단 시국선언이 어느 사건인지 모름 → 사건·주체·요구 연표로 연결",
-          "촛불 국면의 선언 의미가 궁금함 → 계기부터 이후 전개까지 순서로 정리"
-        ],
-        "actionTitles": [
-          "시국선언 뜻 쉽게 확인, 성명서와 차이 비교해 바로 이해하기",
-          "시국선언 역사 연표로 확인, 누가 왜 했는지 한눈에 비교",
-          "뉴스 속 시국선언 뜻, 누가·왜·무엇을 요구했나 확인하는 법"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "부산의 역사에 대해서..",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=130107&docId=39411013&answerNo=3&qb=7Iuc6rWt7ISg7Ja4IOqxuOq5jCDsl63sgqwg7IKs66GA",
-          "views": 341006,
-          "answers": 12,
-          "askedAt": "2008.04.28"
-        },
-        {
-          "title": "부산의 역사를 연표로 나타내 주세요.",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=130102&docId=36673738&answerNo=10&qb=7Iuc6rWt7ISg7Ja4IOqxuOq5jCDsl63sgqwg7IKs66GA",
-          "views": 128405,
-          "answers": 11,
-          "askedAt": "2008.04.19"
-        },
-        {
-          "title": "촛불혁명 역사적 의미",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=111001&docId=365956677&answerNo=1&qb=7Iuc6rWt7ISg7Ja4IOqxuOq5jCDsl63sgqwg7IKs66GA",
-          "views": 3834,
-          "answers": 2,
-          "askedAt": "2020.08.23"
-        }
-      ]
-    },
-    {
-      "id": "16a4667f099a37e9",
-      "urls": [
-        "https://jjanggu1612.tistory.com/entry/%EC%9C%88%EB%8F%84%EC%9A%B011-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%98%A4%EB%A5%98-%EB%A9%88%EC%B6%9C-%EB%95%8C-%EC%88%9C%EC%84%9C%EB%8C%80%EB%A1%9C-%ED%91%B8%EB%8A%94-%EB%B2%95"
-      ],
-      "guide": {
-        "direction": "검색자는 업데이트가 멈추거나 실패했는데 오류코드와 기록을 어디서 보는지 몰라, 무엇부터 해야 할지 막힌다(자동완성 '오류코드'·'오류기록보는법'). 고수 제목의 '순서대로'를 넘어 진행률 정지·설치 실패·재부팅 반복·부팅 불가로 시작점을 나눈다. 독자는 증상표에서 출발해 기록 확인, 코드별 조치, 복구 순으로 각 단계의 성공 여부를 확인하며 끝낸다.",
-        "searchTargets": [
-          "윈도우11 오류",
-          "윈도우11 오류코드",
-          "윈도우11 오류기록보는법"
-        ],
-        "mustInclude": [
-          "오류 기록 경로: 업데이트 기록, 신뢰성 모니터(perfmon /rel), 이벤트 뷰어",
-          "부팅 불가 시 복구 환경(WinRE)에서 최근 업데이트 제거하는 순서"
-        ],
-        "mustAvoid": [
-          "업데이트 설치 중 멈춘 듯 보인다고 바로 전원을 끄라고 안내하기",
-          "블루스크린·앱 실행 오류까지 섞어 업데이트 해결 순서를 흐리기"
-        ],
-        "checkBefore": [
-          "현재 배포 중인 버전의 알려진 업데이트 문제와 KB 번호: Microsoft Windows 릴리스 상태 페이지"
-        ],
-        "solves": [
-          "오류 기록을 어디서 보는지 모름 → 세 가지 확인 경로를 클릭 순서로 안내",
-          "오류코드 뜻을 모름 → 코드별 원인·첫 조치 표로 연결",
-          "업데이트 오류가 반복됨 → 점검, 파일 복구, 업데이트 제거 순서와 중단 기준 제시"
-        ],
-        "actionTitles": [
-          "윈도우11 오류코드 확인하고 업데이트 멈춤 순서대로 해결하는 법",
-          "윈도우11 오류기록 보는 법, 업데이트 실패 원인부터 확인하기",
-          "윈도우11 오류로 업데이트가 멈출 때 증상별 복구 순서 확인"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude"
-    },
-    {
-      "id": "3b0545e1ddc66bcc",
-      "urls": [
-        "https://funding.tistory.com/entry/2027-%EC%96%91%EB%8F%84%EC%84%B8-6%EC%9B%94-1%EC%9D%BC-%EC%A0%84-%EC%A7%91-%ED%8C%94-%EB%95%8C-%ED%99%95%EC%9D%B8%ED%95%A0-3%EA%B0%80%EC%A7%80"
-      ],
-      "guide": {
-        "direction": "검색자는 내 집이 비과세인지, 잔금일이 언제로 잡혀야 하는지, 신고를 언제까지 하는지에서 막힌다(지식인의 1세대1주택·신고일자 질문). 고수 제목의 '6월 1일'은 재산세·종부세 과세기준일과 양도세의 양도일 판단을 분리해 보여줘야 풀린다. 독자는 주택 수→비과세 요건→매도 시점별 보유세·양도세→신고기한 순의 조건표로 자기 일정을 정한다.",
-        "searchTargets": [
-          "양도세 비과세 조건",
-          "양도세 계산기",
-          "양도세 신고기간",
-          "양도세 개편"
-        ],
-        "mustInclude": [
-          "6월 1일 전·당일·후 잔금별 보유세 부담자 표 (확인 필요: 지방세법·종부세법)",
-          "1세대1주택 비과세의 보유·거주·고가주택 기준 조건표 (확인 필요: 국세청)",
-          "양도일은 잔금일과 등기접수일 중 빠른 날: 날짜 예시로 설명 (확인 필요: 소득세법)",
-          "예정신고 기한은 양도일이 속하는 달의 말일부터 2개월, 월별 마감 예시",
-          "2027년 시행 개정과 장특공 변화를 확정·미확정으로 나눈 표 (확인 필요: 기재부·국회)"
-        ],
-        "mustAvoid": [
-          "6월 1일을 양도세율이나 비과세가 바뀌는 날처럼 쓰기",
-          "국회에서 확정되지 않은 개편안을 2027년 적용 세법으로 계산에 넣기",
-          "'1주택이면 양도세 없음'으로 단정해 거주 요건·고가주택 과세분을 빠뜨리기"
-        ],
-        "checkBefore": [
-          "2027년 양도분에 적용되는 세율·장특공·중과 규정과 시행일: 국가법령정보센터·기획재정부 확정 발표",
-          "'6월 1일'과 연결된 별도의 양도세 시한이 있는지: 국세청 안내와 개정법 부칙"
-        ],
-        "solves": [
-          "우리 집이 양도세를 내는지 모름 → 비과세 조건을 예/아니오 순서로 판정",
-          "신고일 기준이 잔금일인지 헷갈림 → 양도일 판단과 신고 마감일 예시 제공",
-          "언제 팔아야 유리한지 모름 → 6월 1일 전후 보유세와 양도세를 따로 비교"
-        ],
-        "actionTitles": [
-          "2027 양도세 비과세 조건 확인, 6월 1일 전 매도 판단하는 법",
-          "양도세 계산기 넣기 전 확인, 6월 1일 전후 세금 비교하는 법",
-          "2027 양도세 신고기간 확인, 잔금일 기준으로 마감 계산하기"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "양도소득세신고시부과될세금은",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40301&docId=496417649&answerNo=5&qb=7JaR64+E7IS4",
-          "views": 278,
-          "answers": 9,
-          "askedAt": "2026.12.21"
-        },
-        {
-          "title": "상속 양도소득세 취득가액",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40303&docId=496443690&answerNo=14&qb=7JaR64+E7IS4",
-          "views": 207,
-          "answers": 14,
-          "askedAt": "2026.12.24"
-        },
-        {
-          "title": "토지보상금 234만원 받았는데 양도소득세 신....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40301&docId=496520148&answerNo=5&qb=7JaR64+E7IS4",
-          "views": 154,
-          "answers": 10,
-          "askedAt": "2026.12.29"
-        }
-      ]
-    },
-    {
-      "id": "f22447171fb8277c",
-      "urls": [
-        "https://moduuri1004.tistory.com/11843996"
-      ],
-      "guide": {
-        "direction": "검색자는 '빚이 있으니 내 몫을 안 받으면 된다'고 생각하지만, 상속포기와 '0원 분할협의'의 결과가 갈리는 지점에서 막혀 있다. 판결 요지를 그대로 옮긴 고수 제목과 달리, 빚진 상속인·가족·채권자가 각자 자기 상황을 대입하게 풀어야 한다. '포기 방식→협의 당시 채무초과→실제 받을 몫→취소 기한' 순의 판정표로 끝낸다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "비교표: 법원 상속포기 vs 분할협의로 0원(포기는 취소 대상 아님, 확인 필요: 대법원 2011다29307)",
-          "사례: 빚 있는 자녀가 지분을 빼고 다른 가족 명의로 집을 넘긴 경우의 취소 범위와 원상회복",
-          "예외: 특별수익 등을 따진 구체적 상속분에 미달하지 않으면 결론이 달라짐(확인 필요: 2000다51797)",
-          "상속 전에 생긴 채권의 채권자도 취소 가능하다는 점을 '부모 사망 전 내 빚' 시간순 그림으로",
-          "기한 2종 구분: 상속포기 3개월(민법 1019조)과 취소소송 1년·5년(확인 필요: 민법 406조)"
-        ],
-        "mustAvoid": [
-          "'상속포기해도 채권자가 취소한다'처럼 상속포기와 상속재산분할협의상 포기를 섞어 쓰기",
-          "3개월이 지난 사람에게 분할협의로 지분을 0으로 하면 빚을 피할 수 있다는 식의 안내",
-          "부모 빚을 물려받는 문제(한정승인)와 상속인 본인 빚 때문에 재산을 안 받는 문제를 혼동하기"
-        ],
-        "checkBefore": [
-          "상속포기는 사해행위취소 대상이 아니라는 판례(2011다29307)와 구체적 상속분 법리의 원문 확인"
-        ],
-        "solves": [
-          "빚이 있어 상속을 안 받고 싶다 → 가정법원 상속포기와 분할협의상 포기의 효과를 표로 구분",
-          "상속포기는 언제까지 하나 → 상속개시를 안 날부터 3개월 기산점과 놓쳤을 때 확인할 제도 안내",
-          "부모 생전인데 자녀 빚이 걱정된다 → 상속 전 채권자도 분할협의를 다툴 수 있음을 시간순으로 설명"
-        ],
-        "actionTitles": [
-          "상속재산분할협의 사해행위 확인: 빚 있는 상속인이 지분을 포기하면",
-          "빚 때문에 상속지분 포기하기 전, 사해행위취소 대상인지 확인하는 법",
-          "상속포기와 분할협의 비교: 빚 있는 상속인이 먼저 확인할 차이"
-        ]
-      },
-      "at": "2026-12-31T18:16:06.965Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "형제가 채무가 있는상태에서 사망했는데 동....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60204&docId=176734603&answerNo=3&qb=7LGE66y07LSIIOyDge2DnCDssYTrrLTsnpAg7IOB7IaN7J6s7IKw67aE7ZWg7ZiR7J2YIO2VmOuptOyEnA==",
-          "views": 1763,
-          "answers": 3,
-          "askedAt": "2013.07.17"
-        },
-        {
-          "title": "상속받지않은상태에서 부모의 부채에대해 자....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=602&docId=154883969&answerNo=2&qb=7LGE66y07LSIIOyDge2DnCDssYTrrLTsnpAg7IOB7IaN7J6s7IKw67aE7ZWg7ZiR7J2YIO2VmOuptOyEnA==",
-          "views": 918,
-          "answers": 2,
-          "askedAt": "2012.07.18"
-        },
-        {
-          "title": "재산이 없는 상태에서 죽으면 개인빚은 어떻....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=60205&docId=160515085&answerNo=2&qb=7LGE66y07LSIIOyDge2DnCDssYTrrLTsnpAg7IOB7IaN7J6s7IKw67aE7ZWg7ZiR7J2YIO2VmOuptOyEnA==",
-          "views": 669,
-          "answers": 2,
-          "askedAt": "2012.10.23"
-        }
-      ]
-    },
-    {
-      "id": "252d16915a752dac",
-      "urls": [
-        "https://kimboarm92.tistory.com/353",
-        "https://information.homeostasises.com/entry/%EB%AA%85%EC%96%B8-%EA%B2%A9%EC%96%B8%EA%B3%BC-%ED%95%A8%EA%BB%98%ED%95%98%EB%8A%94-%EC%83%88%ED%95%B4-%EC%9D%B8%EC%82%AC%EB%A7%90-%EC%A2%8B%EC%9D%80%EA%B8%80%EF%BD%9C%EC%8B%A0%EB%85%84-%EC%9D%B8%EC%82%AC%EB%A7%90%EF%BD%9C%EC%A0%95%EB%AF%B8%EB%85%84-%EC%9D%B4%EB%AF%B8%EC%A7%80%EF%BD%9C",
-        "https://info.kjchoi.co.kr/new-year-greeting-messages-2027/",
-        "https://information.homeostasises.com/entry/2027-%EC%83%88%ED%95%B4-%EC%86%8D%EB%8B%B4-%EC%9D%B8%EC%82%AC%EB%A7%90-%EC%A2%8B%EC%9D%80%EA%B8%80%EF%BD%9C%EC%A0%95%EB%AF%B8%EB%85%84-%EC%97%B0%ED%95%98%EC%9E%A5-%EC%9D%B4%EB%AF%B8%EC%A7%80%EF%BD%9C%EC%8B%A0%EB%85%84-%EB%8D%95%EB%8B%B4-%EC%9D%B8%EC%82%AC%EA%B8%80",
-        "https://hanuhyunu2025x4.hanuhyunu.pw/entry/%EC%83%88%ED%95%B4-%EC%9D%B8%EC%82%AC%EB%A7%90-%EC%A2%8B%EC%9D%80%EA%B8%80-%EB%AA%A8%EC%9D%8C",
-        "https://sooahealth.com/entry/%EC%83%88%ED%95%B4-%EC%9D%B8%EC%82%AC%EB%A7%90-%EC%A2%8B%EC%9D%80%EA%B8%80"
-      ],
-      "guide": {
-        "direction": "검색자는 흔한 '새해 복 많이 받으세요' 말고 상사·동료·친구에게 각각 뭐라 보낼지, 문자를 보내도 되는지, 카드는 어떻게 만드는지에서 막힌다. 고수 글은 문구와 이미지를 나열할 뿐 1월 1일이 지나가는 시점의 늦은 인사, 어색한 사이, 받은 인사의 답장을 한 흐름으로 풀지 못했다. '상대 × 보내는 시점 × 말투' 선택표에서 한 줄을 고르고 개인 기억 한 가지를 끼워 바로 복사해 보내게 한다.",
-        "searchTargets": [
-          "2027년 새해 인사말",
-          "2027년 새해 인사말 문구",
-          "정미년 새해 인사말",
-          "새해 인사말 카드"
-        ],
-        "mustInclude": [
-          "상사·거래처·동료·부모님·친구별 짧은 문구와 답장 문구를 짝지은 표",
-          "공통 인사 + 개인 기억 1개 공식: 작년 감사한 일을 넣은 수정 전후 예시",
-          "보내는 시점별 문구: 1월 1일(금) 당일, 1월 4일(월) 첫 출근, 설 무렵",
-          "정미년=붉은 양의 해 뜻을 한 줄로 풀고, 양·붉은 해를 넣은 문구 따로 묶기",
-          "AI 새해 카드 프롬프트 예시: '붉은 해가 떠오르는 따뜻한 그림'에 양과 받는 이 호칭 추가"
-        ],
-        "mustAvoid": [
-          "2027년을 '병오년·말의 해'로 쓰거나 지난해 인사말의 연도·띠를 남긴 채 재활용하기",
-          "문구를 글자 박힌 이미지로만 올려 휴대폰에서 복사할 수 없게 만들기",
-          "어색해진 친구에게 보낼 문구에 '마지막 인사'나 지난 일을 따지는 말 넣기"
-        ],
-        "checkBefore": [
-          "2027년 설 날짜와 띠가 바뀌는 기준 설명: 한국천문연구원 월력요항",
-          "직접 만들거나 가져온 새해 이미지의 배포·상업적 이용 조건: 해당 생성 도구 약관 또는 이미지 출처"
-        ],
-        "solves": [
-          "센스 있게 보내는 법을 모름 → 개인 기억 1개를 끼우는 공식과 상대별 예시",
-          "직장 동료 인사가 다 똑같아 보임 → 함께한 일을 넣는 빈칸형 문구",
-          "새해 카드를 만들고 싶음 → AI에 그대로 붙여 넣는 프롬프트 제공"
-        ],
-        "actionTitles": [
-          "정미년 새해 인사말, 상사·동료·친구별 문구 비교하고 답장까지 해결"
-        ]
-      },
-      "at": "2027-01-01T00:20:56.852Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "새해 인사말, 센스 있게 전하는 방법 뭐가 있....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=10612&docId=491193858&answerNo=5&qb=7IOI7ZW07J247IKs66eQ",
-          "views": 766,
-          "answers": 5,
-          "askedAt": "2026.12.31"
-        },
-        {
-          "title": "새해 인사말",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=814&docId=496545251&answerNo=2&qb=7IOI7ZW07J247IKs66eQ",
-          "views": 319,
-          "answers": 5,
-          "askedAt": "2026.12.31"
-        },
-        {
-          "title": "직장 동료에게 보내는 새해 인사말, 어떻게 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40403&docId=496543201&answerNo=2&qb=7IOI7ZW07J247IKs66eQ",
-          "views": 269,
-          "answers": 5,
-          "askedAt": "2026.12.31"
         }
       ]
     },
@@ -80789,6 +79558,286 @@
           "askedAt": "2026.07.20"
         }
       ]
+    },
+    {
+      "id": "252d16915a752dac",
+      "urls": [
+        "https://kimboarm92.tistory.com/353",
+        "https://information.homeostasises.com/entry/%EB%AA%85%EC%96%B8-%EA%B2%A9%EC%96%B8%EA%B3%BC-%ED%95%A8%EA%BB%98%ED%95%98%EB%8A%94-%EC%83%88%ED%95%B4-%EC%9D%B8%EC%82%AC%EB%A7%90-%EC%A2%8B%EC%9D%80%EA%B8%80%EF%BD%9C%EC%8B%A0%EB%85%84-%EC%9D%B8%EC%82%AC%EB%A7%90%EF%BD%9C%EC%A0%95%EB%AF%B8%EB%85%84-%EC%9D%B4%EB%AF%B8%EC%A7%80%EF%BD%9C",
+        "https://information.homeostasises.com/entry/2027-%EC%83%88%ED%95%B4-%EC%86%8D%EB%8B%B4-%EC%9D%B8%EC%82%AC%EB%A7%90-%EC%A2%8B%EC%9D%80%EA%B8%80%EF%BD%9C%EC%A0%95%EB%AF%B8%EB%85%84-%EC%97%B0%ED%95%98%EC%9E%A5-%EC%9D%B4%EB%AF%B8%EC%A7%80%EF%BD%9C%EC%8B%A0%EB%85%84-%EB%8D%95%EB%8B%B4-%EC%9D%B8%EC%82%AC%EA%B8%80",
+        "https://information.homeostasises.com/entry/2027%EB%85%84-%EC%83%88%ED%95%B4-%EC%9D%B8%EC%82%AC%EB%A7%90-%EC%A2%8B%EC%9D%80%EA%B8%80%EF%BD%9C%EC%A0%95%EB%AF%B8%EB%85%84-%EB%B6%89%EC%9D%80-%EC%96%91%EC%9D%98-%ED%95%B4%EF%BD%9C%EC%83%88%ED%95%B4%EC%9D%B8%EC%82%AC-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%8D%95%EB%8B%B4"
+      ],
+      "guide": {
+        "direction": "'2027 정미년 이미지' 검색자는 바로 저장해 카톡에 보낼 그림과 문구가 필요하며, 지식인의 정미년 질문은 운세·궁합 위주라 이 수요와 다릅니다. 고수 제목은 이미지·인사말·속담의 '모음'을 내세울 뿐 누구에게 무엇을 보낼지는 드러내지 않습니다. 받는 사람별 이미지+문구 짝 10세트와 저장·전송 순서를 주어 고르는 즉시 보내게 합니다.",
+        "searchTargets": [
+          "2027년 정미년 이미지",
+          "2027 정미년 이미지"
+        ],
+        "mustInclude": [
+          "가족·부모님·직장 상사·거래처·친구별 이미지+인사말 10세트 선택표",
+          "이미지마다 바로 아래에 길게 눌러 복사할 수 있는 한두 줄 문구 배치",
+          "휴대폰에서 이미지 저장 후 카톡 전송하는 순서, 글자 잘림 없는 세로형·정사각형 구분",
+          "1월 1일용 '새해' 문구와 설날용 문구 분리, 2027년 설날 날짜(확인 필요: 한국천문연구원 월력요항)"
+        ],
+        "mustAvoid": [
+          "출처·이용 조건이 불분명한 타 블로그 이미지나 캐릭터 연하장 재배포",
+          "사주·띠별 운세를 길게 붙여 이미지와 문구가 화면 아래로 밀리는 구성",
+          "다른 해의 간지·동물(2026년 병오년 말)이 섞인 이미지나 문구 재사용"
+        ],
+        "checkBefore": [
+          "올릴 이미지의 상업적 이용·재배포 허용 여부: 제작 도구나 이미지 제공처의 이용약관",
+          "2027년 설날 날짜와 간지 기준일: 한국천문연구원 월력요항"
+        ],
+        "solves": [
+          "정미년 이미지를 찾지만 보낼 그림이 마땅치 않음 → 대상별·분위기별 10종을 비교해 선택",
+          "이미지만으로는 인사가 허전함 → 각 이미지에 짝지은 복사용 문구 제공"
+        ],
+        "actionTitles": [
+          "2027 정미년 이미지 비교, 가족·직장·친구별 새해 인사 고르기"
+        ]
+      },
+      "at": "2027-01-01T18:33:24.403Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "남자 자미두수 2027년 정미년 운세",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31501&docId=496249214&answerNo=1&qb=7KCV66+464WE7J2066+47KeA",
+          "views": 341,
+          "answers": 9,
+          "askedAt": "2026.12.07"
+        },
+        {
+          "title": "정미년 부성입묘",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31501&docId=495712390&answerNo=2&qb=7KCV66+464WE7J2066+47KeA",
+          "views": 243,
+          "answers": 15,
+          "askedAt": "2026.10.27"
+        },
+        {
+          "title": "기묘일주남자 기해일주여자 궁합 좀 봐주세....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31501&docId=496476242&answerNo=5&qb=7KCV66+464WE7J2066+47KeA",
+          "views": 224,
+          "answers": 16,
+          "askedAt": "2026.12.26"
+        }
+      ]
+    },
+    {
+      "id": "f613d1d57fcc3bdf",
+      "urls": [
+        "https://sweetonion1005.tistory.com/entry/%ED%8F%AC%EC%9E%A5%EC%9D%B4%EC%82%AC-%EC%98%88%EC%95%BD-%EB%B3%80%EA%B2%BD%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95-%EC%B6%94%EA%B0%80-%EB%B9%84%EC%9A%A9-%EC%97%86%EC%9D%B4-%ED%95%98%EB%8A%94-%ED%8C%81"
+      ],
+      "guide": {
+        "direction": "검색자가 막힌 지점은 날짜·짐·작업 조건이 바뀔 때 돈이 더 드는지이며, 지식인에서도 당일 추가금·사다리차·폐기물·인력 추가가 걸립니다. 고수 제목은 '추가 비용 없이'를 약속하지만 어떤 변경이 무료이고 어떤 것이 위약금·재견적 대상인지 갈라 주어야 앞섭니다. 변경 유형별 조건표, 통보 문자 예시, 확정서 체크리스트로 끝내게 합니다.",
+        "searchTargets": [
+          "포장이사 추가비용"
+        ],
+        "mustInclude": [
+          "날짜·시간·주소·짐 양·서비스(반포장↔포장) 변경별 비용 영향 조건표",
+          "통보 시점별 위약금과 날짜 변경의 해제 간주 여부(확인 필요: 공정위 이사화물 표준약관)",
+          "추가금 항목 점검표: 사다리차 진입, 작업 인원, 늘어난 짐, 폐기물 배출",
+          "업체에 보낼 변경 요청 문자 예시: 기존 예약일, 변경 내용, 총액, 추가금 여부 회신 요청",
+          "손 없는 날·주말·월말로 옮길 때 요금 차이 확인 항목(확인 필요: 계약 업체 견적)"
+        ],
+        "mustAvoid": [
+          "'미리 말하면 무조건 무료 변경'처럼 계약서·업체 조건을 무시한 단정",
+          "택배·용달 또는 항공권식 취소 수수료 기준을 포장이사에 섞어 설명",
+          "지식인 답변 속 지역별 금액을 전국 표준 시세처럼 인용"
+        ],
+        "checkBefore": [
+          "해제·위약금 조항의 최신 내용: 공정거래위원회 이사화물 표준약관 원문",
+          "계약 후 일정 변경 분쟁의 처리 기준: 한국소비자원, 소비자분쟁해결기준"
+        ],
+        "solves": [
+          "당일 추가비용이 걱정됨 → 사다리차·인원·짐 변동을 미리 알리고 총액을 문자로 확정",
+          "버릴 짐이 생겨 비용이 달라질까 막힘 → 폐기물 배출 범위와 별도 요금을 사전 확인"
+        ],
+        "actionTitles": [
+          "포장이사 추가비용 막는 예약 변경 방법, 통보 전에 확인할 것",
+          "포장이사 날짜 변경 전 계약서 확인, 추가비용과 위약금 따지는 법",
+          "포장이사 추가비용 확인하는 법, 짐·일정 바뀌면 다시 받을 견적"
+        ]
+      },
+      "at": "2027-01-01T18:33:24.403Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "포장이사비용 질문",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40701&docId=487863805&answerNo=38&qb=7Y+s7J6l7J207IKsIOy2lOqwgCDsl4bsnbQ=",
+          "views": 21155,
+          "answers": 80,
+          "askedAt": "2025.08.21"
+        },
+        {
+          "title": "보통 포장이사할 때 폐기물도 같이 버려주나....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=81002&docId=455283050&answerNo=3&qb=7Y+s7J6l7J207IKsIOy2lOqwgCDsl4bsnbQ=",
+          "views": 918,
+          "answers": 5,
+          "askedAt": "2026.09.28"
+        },
+        {
+          "title": "서울 투룸 포장이사 가격",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1201&docId=495067278&answerNo=3&qb=7Y+s7J6l7J207IKsIOy2lOqwgCDsl4bsnbQ=",
+          "views": 418,
+          "answers": 16,
+          "askedAt": "2026.09.07"
+        }
+      ]
+    },
+    {
+      "id": "5058d7893dc2e7a2",
+      "urls": [
+        "https://recreation.comingmoney.com/entry/%EC%A7%81%EC%9E%A5-%EB%8F%99%EB%A3%8C-%EC%83%81%EC%82%AC-%EB%8C%80%ED%91%9C%EB%8B%98%EA%BB%98-%EB%B3%B4%EB%82%B4%EB%8A%94-%EC%97%B0%EB%A7%90-%EC%B9%B4%ED%86%A1-%EC%9D%B8%EC%82%AC%EB%A7%90-10%EA%B0%80%EC%A7%80"
+      ],
+      "guide": {
+        "direction": "'직장 동료 연말 인사말'을 찾는 사람은 상대 직급과 친밀도에 맞는, 바로 복사해 보낼 문장이 필요한데 1월 1일부터는 '새해 인사'로 바꿔 써야 하는 상황이다. 고수 제목은 동료·상사·대표를 '10가지'로 묶었을 뿐이라, 대상·관계·발송 시점·답장까지 나누면 더 낫다. 독자가 '대상 × 상황' 표에서 한 칸을 골라 이름만 바꿔 보내면 끝나게 구성한다.",
+        "searchTargets": [
+          "직장 동료 연말 인사말",
+          "직장 동료 퇴사 인사말"
+        ],
+        "mustInclude": [
+          "대표·상사·동료 × 격식·친근 톤으로 고르는 복사용 문구표",
+          "늦은 연말 인사를 새해 인사로 바꾼 전/후 문장(1월 첫 출근일용 포함)",
+          "상사·대표의 인사를 먼저 받았을 때 보내는 짧은 답장 문구",
+          "연말에 퇴사하는 동료에게 새해 덕담을 겸해 보내는 인사말",
+          "개인 카톡과 단체방용을 나눈 문장, 설 인사로 바꿀 때의 표현(설 날짜 확인 필요: 월력요항)"
+        ],
+        "mustAvoid": [
+          "지식인의 카톡 훔쳐보기·폭언·모욕죄 사연을 끌어와 인사말 글을 직장 갈등 글로 흐리기",
+          "대표에게 '수고하셨습니다' '새해엔 건강 챙기세요'처럼 평가·훈수로 읽힐 수 있는 문장을 설명 없이 추천하기",
+          "연말 문구만 나열해 1월에 들어온 독자가 쓸 문장이 없게 만들기"
+        ],
+        "checkBefore": [],
+        "solves": [
+          "직장 동료 연말 인사말이 막막함 → 직급·친밀도별 복사용 문구표에서 바로 선택",
+          "직장 동료 퇴사 인사말이 필요함 → 연말 퇴사자용 감사+새해 덕담 문장 제공"
+        ],
+        "actionTitles": [
+          "직장 동료 퇴사 인사말, 연말에 보낼 문장 복사하고 확인하기"
+        ]
+      },
+      "at": "2027-01-01T18:33:24.403Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "직장 상사가 제 카톡을 몰래 봤어요",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=602060202&docId=492983745&answerNo=5&qb=7KeB7J6lIOuPmeujjCDsg4Hsgqwg64yA7ZGc64uY6ruYIOuztOuCtA==",
+          "views": 422,
+          "answers": 5,
+          "askedAt": "2026.04.16"
+        },
+        {
+          "title": "직장에서 상사한테들은 폭언및 괴롭힘인데",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60222&docId=496467332&answerNo=2&qb=7KeB7J6lIOuPmeujjCDsg4Hsgqwg64yA7ZGc64uY6ruYIOuztOuCtA==",
+          "views": 207,
+          "answers": 7,
+          "askedAt": "2026.12.25"
+        },
+        {
+          "title": "직장상사의 뒷담화 걸림 그만두라고 함",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60214&docId=494595537&answerNo=2&qb=7KeB7J6lIOuPmeujjCDsg4Hsgqwg64yA7ZGc64uY6ruYIOuztOuCtA==",
+          "views": 694,
+          "answers": 3,
+          "askedAt": "2026.08.05"
+        }
+      ]
+    },
+    {
+      "id": "e2b48a87d54f414b",
+      "urls": [
+        "https://jackti.tistory.com/3803"
+      ],
+      "guide": {
+        "direction": "'한국사회적기업진흥원 채용공고' 검색자는 2027년 공고가 떴는지, 어디서 보는지, 내가 지원 자격이 되는지를 알고 싶어 한다. 고수의 '2027년 완벽 가이드'는 공고 전이라면 추정이 섞이기 쉬우므로, 확정 공고와 직전 연도 기준 참고치를 분리해 보여주면 더 낫다. 독자가 공고 확인 경로 → 직군별 자격 대조 체크리스트 → 전형별 준비 순서로 지원 여부를 결정하게 한다.",
+        "searchTargets": [
+          "한국사회적기업진흥원 채용",
+          "한국사회적기업진흥원 채용공고"
+        ],
+        "mustInclude": [
+          "공고 확인 경로와 순서: 진흥원 홈페이지 채용 게시판·잡알리오(확인 필요: 게시 위치)",
+          "2027년 공고 게시 여부를 '확인 날짜'와 함께 첫머리에 표시",
+          "정규직·무기계약직·기간제·청년인턴 구분표(확인 필요: 실제 공고)",
+          "직전 공고의 모집분야·지원자격·가점 대조표(확인 필요: 알리오, 연도 명시)"
+        ],
+        "mustAvoid": [
+          "지난해 모집인원·일정을 2027년 확정 정보처럼 쓰기",
+          "중소벤처기업진흥공단 등 이름이 비슷한 '진흥원·진흥공단' 채용이나 사회적기업 인증·지원사업 안내와 혼동하기",
+          "지식인의 경찰공무원·학과 진로 질문을 섞어 일반 취업 글로 만들기"
+        ],
+        "checkBefore": [
+          "2027년 채용공고 게시 여부: 한국사회적기업진흥원 공식 홈페이지 채용 공지",
+          "직전 채용의 직군·자격·전형·경쟁률: 알리오·잡알리오 공시와 원 공고문"
+        ],
+        "solves": [
+          "한국사회적기업진흥원 채용공고를 어디서 볼지 모름 → 공식 확인 경로와 게시 여부 안내",
+          "한국사회적기업진흥원 채용에 지원 가능한지 모름 → 직군별 자격·가점 체크리스트"
+        ],
+        "actionTitles": [
+          "한국사회적기업진흥원 채용공고 확인하는 법과 지원자격 체크",
+          "한국사회적기업진흥원 채용 2027, 지원 전 자격·전형 확인",
+          "한국사회적기업진흥원 채용 준비, 직전 공고와 비교하는 법"
+        ]
+      },
+      "at": "2027-01-01T18:33:24.403Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "경찰 공무원 시험",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40601&docId=396201320&answerNo=4&qb=7ZWc6rWt7IKs7ZqM7KCB6riw7JeF7KeE7Z2l7JuQIOyxhOyaqSDrqqjsp5HrtoTslbwg7KeA7JuQ7J6Q6rKpIOyghO2YlQ==",
+          "views": 53899,
+          "answers": 7,
+          "askedAt": "2021.08.03"
+        },
+        {
+          "title": "스포츠마케팅의 분야와 어떤 학과로 가야좋....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40401&docId=33928534&answerNo=1&qb=7ZWc6rWt7IKs7ZqM7KCB6riw7JeF7KeE7Z2l7JuQIOyxhOyaqSDrqqjsp5HrtoTslbwg7KeA7JuQ7J6Q6rKpIOyghO2YlQ==",
+          "views": 39915,
+          "answers": 1,
+          "askedAt": "2004.03.03"
+        },
+        {
+          "title": "경찰 공무원질문",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40601&docId=394510278&answerNo=2&qb=7ZWc6rWt7IKs7ZqM7KCB6riw7JeF7KeE7Z2l7JuQIOyxhOyaqSDrqqjsp5HrtoTslbwg7KeA7JuQ7J6Q6rKpIOyghO2YlQ==",
+          "views": 20874,
+          "answers": 4,
+          "askedAt": "2021.07.13"
+        }
+      ]
+    },
+    {
+      "id": "53670142a7e36cdc",
+      "urls": [
+        "https://tecnobits.com/mayus-f1-en-word-que-hace-y-como-aprovecharlo/"
+      ],
+      "guide": {
+        "direction": "자동완성·지식인 자료가 없어 제목 기준으로 보면, 검색자는 Word에서 Shift+F1(스페인어 Mayús+F1)을 누르면 뜨는 창이 무엇이고 서식이 왜 어긋나는지 알고 싶은 사람이다. 고수 제목은 스페인어이고 '정부지원금' 분류와도 맞지 않으므로, 한국어 Word의 '서식 표시' 창 기준(확인 필요)으로 다시 써야 한다. 두 문단의 서식 차이를 비교해 원인을 찾고 고치는 순서를 따라 하면 끝나게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "Shift+F1의 기능: 선택한 글자의 '서식 표시' 창 열기(확인 필요: Microsoft 지원)",
+          "'다른 선택 영역과 비교'로 두 문단 서식 차이 찾기(확인 필요: 현재 Word 메뉴명)"
+        ],
+        "mustAvoid": [
+          "대소문자를 바꾸는 Shift+F3, 도움말 키 F1과 혼동하기",
+          "스페인어 메뉴명이나 원문을 그대로 번역해 한국어 Word 화면과 어긋나게 쓰기"
+        ],
+        "checkBefore": [
+          "Word 버전별 Shift+F1 동작: Microsoft 지원의 'Word 바로 가기 키' 문서와 실제 프로그램"
+        ],
+        "solves": [
+          "(제목 기준) Shift+F1을 눌러 뜬 창의 용도를 모름 → 항목별 읽는 법 설명"
+        ],
+        "actionTitles": [
+          "워드 Shift+F1 사용하는 법, 서식 표시 창으로 원인 확인하기",
+          "워드 서식이 제각각일 때 Shift+F1로 차이 비교하고 고치기"
+        ]
+      },
+      "at": "2027-01-01T18:33:24.403Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
     }
   ],
   "misses": [
@@ -80967,6 +80016,14 @@
     {
       "id": "28177e8ce8217011",
       "at": "2027-01-01T18:09:39.657Z"
+    },
+    {
+      "id": "77c042b7ee3bdaa3",
+      "at": "2027-01-01T18:33:23.364Z"
+    },
+    {
+      "id": "3281a9be1eb57b22",
+      "at": "2027-01-01T18:33:23.364Z"
     }
   ]
 }
