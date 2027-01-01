@@ -90,3 +90,14 @@ test('a guest still meets the door outside the folded board', () => {
   const html = board(false, parseBest(file, NOW));
   assert.ok(html.indexOf('LICENSE_REQUIRED') > html.lastIndexOf('</details>'));
 });
+
+test('every word carries its own writing instruction: the question first, then the words searched around it', () => {
+  const { bestPlan } = load('../src/lib/bestPlan.ts', undefined, true);
+  const known = bestPlan(row('자동차세 연납신청', { want: '자동차세 연납은 언제 신청하나', also: ['자동차세 연납 할인율', '위택스 납부'] }), MONEY_TOPIC);
+  assert.ok(known.reader && known.revisit);
+  for (const words of ['[사람들이 찾는 말]\n자동차세 연납신청', '첫 문단에서 답할 질문: 자동차세 연납은 언제 신청하나?', '1) 자동차세 연납 할인율\n2) 위택스 납부', '본문에 검색 통계를 넣지 않습니다']) assert.ok(known.prompt.includes(words), words);
+  const plain = bestPlan(row('톤틴연금보다 낯선 말', { also: [], own: true }), MONEY_TOPIC.slice(0, 2));
+  assert.ok(plain.prompt.includes('[내 경험: 무엇을 적을지]'));
+  for (const words of ['읽는 사람:', '확인 전에는 결론을']) assert.ok(!bestPlan(row('낯선말'), '취미').prompt.includes(words), words);
+  assert.equal((list(true).match(/글 방향<\/button>/g) ?? []).length, 4);
+});

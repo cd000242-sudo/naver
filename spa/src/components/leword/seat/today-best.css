@@ -16,10 +16,13 @@
 .tb-main .tb-also { margin-top: 6px; font-size: 15px; line-height: 1.55; color: #5c5648; }
 .tb-also b { color: #1d1605; }
 .tb-side { display: grid; grid-template-columns: 120px minmax(0, 1fr); grid-template-rows: auto auto; align-content: start; gap: 8px 16px; }
-.tb-side .lw-kwgraph { grid-column: 2; grid-row: 1 / 3; }
-.tb-side p { display: grid; gap: 0; margin: 0; font-size: 14px; color: #5c5648; white-space: nowrap; }
+.tb-side .lw-kwgraph { grid-column: 2; grid-row: 1; }
+.tb-side p { display: grid; align-content: start; gap: 0; margin: 0; font-size: 14px; color: #5c5648; white-space: nowrap; }
 .tb-side p b { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #1d1605; font-variant-numeric: tabular-nums; }
-.tb-side .sn-go { grid-column: 1; grid-row: 2; }
+.tb-do { grid-column: 1 / -1; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; }
+.tb-do .sn-go { grid-column: auto; grid-row: auto; width: 100%; }
+.tb-do .is-plan { border-color: #1d1605; background: #1d1605; color: #fff; }
+.tb-plan { grid-column: 1 / -1; margin: 6px 0 4px; }
 .tb-all { margin: 0 0 32px; }
 .tb-all > summary { display: flex; align-items: center; min-height: 56px; padding: 0 18px; border: 1px solid #d8d1bd; border-radius: 12px; background: #fff; font-size: 17px; font-weight: 700; color: #1d1605; cursor: pointer; }
 .tb-all > summary:hover { border-color: #1d1605; }
