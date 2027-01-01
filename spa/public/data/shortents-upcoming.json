@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T23:06:19.412Z",
+ "builtAt": "2027-01-01T23:16:22.790Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,78 @@
  "measured": 24,
  "candidates": [
   {
+   "keyword": "이란 테헤란 마슈하드 폭발음",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 38,
+   "recent20": 20,
+   "press": 31,
+   "firstArticleAt": "2027-01-01T22:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 미군, 트럼프 지시에 이란 공습 개시…\"테헤란서 폭발음\"",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2027-01-01T23:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124965?sid=104"
+    },
+    {
+     "title": "[속보] AFP \"이란 테헤란·제2도시 마슈하드서 폭발음\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-01T23:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941964?sid=104"
+    },
+    {
+     "title": "美·이스라엘, 새해 첫날 이란 공습 재개…테헤란 등서 폭발음",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-01T23:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004226009?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "중국",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2027-01-01T22:02:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "중국, 4일부터 '무사증 입국 사전신고제' 시행… 한국 포함 4개국 대상",
+     "press": "worldkorean.net",
+     "publishedAt": "2027-01-01T23:12:00.000Z",
+     "link": "http://www.worldkorean.net/news/articleView.html?idxno=58564"
+    },
+    {
+     "title": "비야디, 중국 전기차 경쟁 격화에 해외 시장 공략 가속…연간 판매 성장...",
+     "press": "jemin.com",
+     "publishedAt": "2027-01-01T23:06:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856843"
+    },
+    {
+     "title": "미·중 무역 긴장 재점화…대중국 반도체 수출 통제법 2일 시행",
+     "press": "g-enews.com",
+     "publishedAt": "2027-01-01T23:00:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202701020754309501e250e8e188_1"
+    }
+   ]
+  },
+  {
    "keyword": "트럼프 이란 공격 재개 검토",
    "sources": [
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 3,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2027-01-01T21:39:00.000Z",
+   "firstArticleAt": "2027-01-01T21:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,48 +93,16 @@
      "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250004.html"
     },
     {
+     "title": "[속보] 미, 이스라엘과 함께 이란 표적 공습",
+     "press": "joongang.co.kr",
+     "publishedAt": "2027-01-01T22:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576791?sid=104"
+    },
+    {
      "title": "영국, 미 이란 공습설에 외교관 일시 철수...\"안보상황 고려\"",
      "press": "womennews.co.kr",
      "publishedAt": "2027-01-01T22:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/310/0000143185?sid=104"
-    },
-    {
-     "title": "트럼프, 이스라엘 총리와 이란 문제 논의…새해 첫날 안보회의",
-     "press": "gokorea.kr",
-     "publishedAt": "2027-01-01T22:50:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891242"
-    }
-   ]
-  },
-  {
-   "keyword": "중국",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T22:02:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "미·중 무역 긴장 재점화…대중국 반도체 수출 통제법 2일 시행",
-     "press": "g-enews.com",
-     "publishedAt": "2027-01-01T23:00:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202701020754309501e250e8e188_1"
-    },
-    {
-     "title": "美, 중국차 판매 금지…무역휴전 ‘흔들’",
-     "press": "etoday.co.kr",
-     "publishedAt": "2027-01-01T22:50:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2667597"
-    },
-    {
-     "title": "중국, 2042년까지 중국산 자동차 막는 美 법에 “강력한 보복 조치” 예...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-01T22:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188387"
     }
    ]
   },
@@ -169,11 +201,43 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97851"
     }
    ]
+  },
+  {
+   "keyword": "치어리더",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T22:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'대만판 하주석-김연정' 184만 팔로어 국민 치어리더, 야구선수 남친 무...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2027-01-01T23:01:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/108/0003499662"
+    },
+    {
+     "title": "화이트 산타 치어리더...센터는 미모도 이름도 '우수한' [치얼UP영상]",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2027-01-01T22:58:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/117/0004137832"
+    },
+    {
+     "title": "'시선 집중' 조나현 치어리더, 이렇게 귀엽고 깜찍하면 반칙! [엑's 숏폼...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-01T22:04:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/311/0002095386"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 770,
+  "flagged": 772,
   "matched": 363,
   "avgLeadMin": 519,
   "recent": [
