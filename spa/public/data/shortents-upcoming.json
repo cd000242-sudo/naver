@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T17:04:04.725Z",
+ "builtAt": "2027-01-01T17:14:08.117Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,34 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "서울역 진입하던 선로",
+   "keyword": "영국 담배 판매 금지",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T15:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울역 진입 KTX, 선로 무단 진입자와 충돌…승객 800명 무사",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-01T15:54:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798837"
-    },
-    {
-     "title": "서울역 선로서 KTX열차·20대 충돌...승객 800명 '발동동'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T15:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455009?sid=102"
-    },
-    {
-     "title": "서울역 선로 무단 진입해 KTX와 충돌…20대 남성 중상",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2027-01-01T15:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985144?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "ai 데이터 센터",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
+   "articles90": 3,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2027-01-01T15:45:00.000Z",
+   "firstArticleAt": "2027-01-01T15:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[신년사] 두산 박정원 \"적기 투자·실행으로 AI 시대 성장 기회 선점\"",
-     "press": "apnews.kr",
-     "publishedAt": "2027-01-01T16:40:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054834"
+     "title": "영국, 2009년 이후 출생자 담배 구매 금지…전자담배는 제외",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2027-01-01T17:12:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634641"
     },
     {
-     "title": "최태원 “반도체발 성장 선순환”…박정원 “AI 성장 맞춰 적기 투자”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2027-01-01T16:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/353/0000057851?sid=102"
+     "title": "영국, 2009년생부터 담배 못 산다…\"흡연 없는 세대\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-01T16:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941953?sid=104"
     },
     {
-     "title": "우주 데이터센터 구축, 스타트업도 허가 받아",
-     "press": "chosun.com",
-     "publishedAt": "2027-01-01T15:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018840?sid=105"
+     "title": "영국, 2009년생 평생 담배 판매 금지…유럽 첫 '세대별 금연법' 시행",
+     "press": "jemin.com",
+     "publishedAt": "2027-01-01T15:56:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856811"
     }
    ]
   }
