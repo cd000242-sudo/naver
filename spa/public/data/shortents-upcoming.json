@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T15:33:30.964Z",
+ "builtAt": "2027-01-01T15:43:34.355Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
-  {
-   "keyword": "서울역 KTX 선로 사고",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 24,
-   "recent20": 1,
-   "press": 22,
-   "firstArticleAt": "2027-01-01T14:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울역 진입 KTX 사상사고, 선로 진입 20대 남성과 충돌…승객 800여 명 ...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-01T15:20:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640658"
-    },
-    {
-     "title": "새해 첫날 서울역서 20대 남성 KTX 충돌로 중상… 선로 무단 진입",
-     "press": "segye.com",
-     "publishedAt": "2027-01-01T15:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004187551?sid=102"
-    },
-    {
-     "title": "\"다리에 심각한 부상\" 서울역 무단 진입 20대男, 800명 승객 태운 KTX와 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-01T15:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173211?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "나 혼자 산다 이엘",
    "sources": [
     "daum"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2027-01-01T14:10:00.000Z",
+   "articles90": 19,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2027-01-01T14:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -71,38 +39,6 @@
      "press": "xportsnews.com",
      "publishedAt": "2027-01-01T15:15:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002095356"
-    }
-   ]
-  },
-  {
-   "keyword": "고막남친 배우 현봉식 임영웅",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T14:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'더 시즌즈' 고막남친 현봉식·임영웅 절친…신년 특집 눈길",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-01T15:30:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640657"
-    },
-    {
-     "title": "[더 시즌즈-성시경의 고막남친] ‘슬픈 인연’ 임영웅X성시경 고막 호강...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2027-01-01T15:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082872"
-    },
-    {
-     "title": "임영웅 ‘미니콘서트’ 된 ‘더 시즌즈’…성시경과 ‘슬픈 인연’·현...",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-01T15:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001152115"
     }
    ]
   },
@@ -163,42 +99,42 @@
      "link": "https://www.theguru.co.kr/news/article.html?no=111641"
     },
     {
-     "title": "스페이스X, 연환산 매출 1조 달러 도전…스타링크·AI 인프라 성장 가속",
+     "title": "[증시 프리즘] 기대와 경계 교차하는 2027년 증시…금리·AI 수익화·주도...",
      "press": "thefairnews.co.kr",
      "publishedAt": "2027-01-01T15:00:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99583"
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99444"
     }
    ]
   },
   {
-   "keyword": "이엘 라디오",
+   "keyword": "성시경의 고막남친",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 7,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T14:10:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-01T14:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"이소라를 말해야 했는데..\" 김신영, 초보DJ 이엘 앞 '아찔' 실수담 오픈",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-01T15:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005661133"
+     "title": "'더 시즌즈' 고막남친 현봉식·임영웅 절친…신년 특집 눈길",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-01T15:30:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640657"
     },
     {
-     "title": "전현무 \"라디오 절대 지각하면 안돼\"…이엘에게 경험담 고백",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-01T15:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009377108"
+     "title": "[더 시즌즈-성시경의 고막남친] ‘슬픈 인연’ 임영웅X성시경 고막 호강...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2027-01-01T15:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082872"
     },
     {
-     "title": "박하선 자리 꿰찬 이엘, 하차 새출발 김신영 앞 안정감 자랑 “출입증 ...",
-     "press": "newsen.com",
-     "publishedAt": "2027-01-01T15:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001202213"
+     "title": "임영웅, 절친 현봉식 향한 애정..\"동네 형 같아요\"[고막남친]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2027-01-01T15:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003499628"
     }
    ]
   }
