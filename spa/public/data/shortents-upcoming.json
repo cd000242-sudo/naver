@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T23:46:34.058Z",
+ "builtAt": "2027-01-01T23:56:38.188Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "미국 이스라엘 이란 공습 재개",
+   "keyword": "미국 이란 공습 재개",
    "sources": [
     "daum"
    ],
-   "articles90": 62,
-   "recent20": 20,
-   "press": 47,
+   "articles90": 78,
+   "recent20": 23,
+   "press": 55,
    "firstArticleAt": "2027-01-01T22:32:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "“美와 이스라엘, 대이란 공습 개시”… 테헤란서 폭발음",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-01T23:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173239?sid=104"
+     "title": "美·이스라엘, 새해 첫날 이란 대규모 공습 재개…쿠바 공격 닷새 만에...",
+     "press": "donga.com",
+     "publishedAt": "2027-01-01T23:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003774096?sid=104"
     },
     {
-     "title": "美·이스라엘, 새해 첫날 이란 공격 재개…여러 목표물 타격",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-01T23:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941974?sid=104"
+     "title": "미국·이스라엘, 이란에 대규모 합동 공습 재개…\"모즈타바 하메네이 표...",
+     "press": "jemin.com",
+     "publishedAt": "2027-01-01T23:54:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856855"
     },
     {
-     "title": "트럼프 \"이란에 미사일·공습·드론 공격\"…이란도 보복 미사일 발사",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-01T23:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433776?sid=104"
+     "title": "[속보] 미·이스라엘, 이란 공습 재개…트럼프 \"현대전 유례 찾기 힘공...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2027-01-01T23:54:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908881"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 18,
+   "articles90": 19,
+   "recent20": 3,
+   "press": 19,
    "firstArticleAt": "2027-01-01T23:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "노현정 전 아나운서, 20년 만에 KBS 예능 복귀",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-01T23:54:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97866"
+    },
     {
      "title": "'현대 家' 노현정 전 아나, '옥문아'로 20년 만 컴백 [공식]",
      "press": "tvdaily.co.kr",
@@ -65,12 +71,6 @@
      "press": "sportsseoul.com",
      "publishedAt": "2027-01-01T23:43:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001291311"
-    },
-    {
-     "title": "[공식] '현대 며느리' 노현정, 방송 은퇴 20년 만 복귀…'옥탑방의 문제...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T23:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095397"
     }
    ]
   },
@@ -80,7 +80,7 @@
     "daum"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 0,
    "press": 10,
    "firstArticleAt": "2027-01-01T22:30:00.000Z",
    "exclusive": false,
@@ -93,80 +93,16 @@
      "link": "https://m.entertain.naver.com/article/312/0000791532"
     },
     {
-     "title": "임영웅, 성시경과 '슬픈 인연' 듀엣…'더 시즌즈' 시청률 2.6% 역대 최고",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-01T23:20:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794255"
-    },
-    {
      "title": "임영웅 효과! '더 시즌즈' 사상 최고 시청률 경신",
      "press": "starnewskorea.com",
      "publishedAt": "2027-01-01T23:20:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003499666"
-    }
-   ]
-  },
-  {
-   "keyword": "나 혼자 산다 이엘",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T22:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "나혼자산다 이엘·서범준, 최고 8.2%",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2027-01-01T23:44:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701020058"
     },
     {
-     "title": "‘나 혼자 산다’ 이엘, 자취 15년 차의 소신…“느리게 가더라도 기대...",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-01T23:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005785881"
-    },
-    {
-     "title": "'나 혼자 산다' 서범준·채종협, 불가마→방어회 '힐링 코스'…김정우 ...",
+     "title": "임영웅, 성시경과 '슬픈 인연' 듀엣…'더 시즌즈' 시청률 2.6% 역대 최고",
      "press": "slist.kr",
-     "publishedAt": "2027-01-01T23:36:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794262"
-    }
-   ]
-  },
-  {
-   "keyword": "AI 비상사태 선포",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T22:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] \"뱅크런도 아닌데\" 현금 싹쓸이…美 5개주는 '비상사태' [글로벌...",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-01T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278218?sid=104"
-    },
-    {
-     "title": "AI 해킹 공포 확산에 보안주 관심…파수·모니터랩 수혜 기대",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2027-01-01T23:18:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519893"
-    },
-    {
-     "title": "'AI 해킹' 전방위 확산... 美 5개주 '사이버 비상사태' 선포",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-01T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627623?sid=104"
+     "publishedAt": "2027-01-01T23:20:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794255"
     }
    ]
   },
@@ -175,30 +111,94 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2027-01-01T22:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[온체인 주식선물] SK하이닉스, 정규장 종가보다 4.67% 할인",
-     "press": "tokenpost.kr",
-     "publishedAt": "2027-01-01T23:32:00.000Z",
-     "link": "https://www.tokenpost.kr/news/insights/463777"
+     "title": "SK하이닉스, 종로 서린빌딩으로 주요 부서 집결…강남 신사옥도 건립",
+     "press": "g-enews.com",
+     "publishedAt": "2027-01-01T23:50:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202701020848124353923c501012_1"
     },
     {
-     "title": "반도체 수출이 끌고 온라인 소비가 받친다…삼성전자· SK하이닉스 눈여...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2027-01-01T23:30:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519898"
+     "title": "곽노정 SK하이닉스 사장 \"AI 시대 변곡점···거안사위·초심불망으로...",
+     "press": "globale.co.kr",
+     "publishedAt": "2027-01-01T23:48:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42586"
     },
     {
-     "title": "SK하이닉스, 그룹 심장부로…반도체 중심 위상 재편",
-     "press": "kbmaeil.com",
-     "publishedAt": "2027-01-01T23:14:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20270102500024"
+     "title": "[신년사] SK하이닉스 곽노정 \"AI 시대 메모리 주도권, 변화 속도에 달렸...",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-01T23:47:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000011"
+    }
+   ]
+  },
+  {
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 5,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T22:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이엘, 무명 땐 가구 살 돈 없어 스크랩만…인왕산 3층집엔 15년 모은 가...",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-01T23:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001152131"
+    },
+    {
+     "title": "'나 혼자 산다' 시청률 6.2%…이엘 인왕산 새집 공개, 고양이 세 마리와...",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-01T23:50:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316319"
+    },
+    {
+     "title": "19년 차 배우 이엘, 사원증은 소품이었는데…이젠 SBS DJ로 월급까지",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-01T23:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001152130"
+    }
+   ]
+  },
+  {
+   "keyword": "그냥사람친구 정연 벨기에",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T22:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "그냥사람친구, 벨기에 초콜릿 3종 대결",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2027-01-01T23:54:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701020065"
+    },
+    {
+     "title": "김용건·박정수, 벨기에 사진 콘테스트 1등…초콜릿 획득 ('그사친')",
+     "press": "mhnse.com",
+     "publishedAt": "2027-01-01T23:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000503840"
+    },
+    {
+     "title": "그냥사람친구, 벨기에 마지막 밤",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2027-01-01T23:50:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701020062"
     }
    ]
   },
@@ -234,11 +234,43 @@
      "link": "https://m.entertain.naver.com/article/312/0000791524"
     }
    ]
+  },
+  {
+   "keyword": "AI 비상사태 선포",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T22:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] \"뱅크런도 아닌데\" 현금 싹쓸이…美 5개주는 '비상사태' [글로벌...",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-01T23:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278218?sid=104"
+    },
+    {
+     "title": "AI 해킹 공포 확산에 보안주 관심…파수·모니터랩 수혜 기대",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2027-01-01T23:18:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519893"
+    },
+    {
+     "title": "'AI 해킹' 전방위 확산... 美 5개주 '사이버 비상사태' 선포",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-01T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627623?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 781,
+  "flagged": 783,
   "matched": 363,
   "avgLeadMin": 519,
   "recent": [
