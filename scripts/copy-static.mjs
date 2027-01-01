@@ -755,6 +755,9 @@ try {
     'coupangGrab.js',
     // [2026-12-30] 저장해 둔 업체 정보 불러오기. 식별자 businessProfile / BUSINESS_PROFILE_ 접두사
     'businessProfile.js',
+    // [2027-01-01] 업체 명함 꾸미기. 식별자 bizCardPicture / bizCardForm 접두사
+    'businessCardPicture.js',
+    'businessCardForm.js',
     'todayHomeView.js',
     'todayHomeBlogCategories.js',
     'todayHomeImages.js',
@@ -769,6 +772,9 @@ try {
     'todayHomeLinkView.js',
     'todayHomeLink.js',
     'todayHomeBoard.js',
+    // [2027-01-01] 업체 홍보 모드의 「손님이 찾는 글감」. 식별자 custNeeds / CUST_NEEDS_ 접두사
+    'customerNeedsView.js',
+    'customerNeedsSheet.js',
     'agentModelSelect.js',
     // [2026-11-04] 에이전트 글 검수 방식 선택 (priceInfoModal 이 import)
     'agentHarmonyChoice.js',

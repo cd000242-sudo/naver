@@ -31,6 +31,14 @@ function insert(title: string, added: string, prev: string, next: string): strin
   return `${title.slice(0, at)}${added} ${title.slice(at)}`;
 }
 
+/** The region names of the shop leave the title; a title that would be nothing without them stays. */
+export function titleWithoutPlace(title: string, place: JobPlace): string {
+  const names = [place.city, place.gu, place.dong, ...place.areas.flatMap((area) => area.split(/\s+/u))].filter((name) => name.length >= 2);
+  const said = new Set(names.flatMap((name) => [name, `${name}시`, `${name}광역시`, `${name}특별시`]));
+  const made = String(title ?? '').split(/\s+/u).filter((word) => !said.has(word.replace(/,$/u, ''))).join(' ').trim();
+  return made.length >= 8 ? made : String(title ?? '').trim();
+}
+
 export function placeTitle(title: string, place: JobPlace): string {
   const start = String(title ?? '').trim();
   if (!start || !(place.city || place.gu || place.dong)) return start;

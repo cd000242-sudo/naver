@@ -9,9 +9,14 @@ import StealthPlugin from 'puppeteer-extra-plugin-stealth';
 import * as path from 'path';
 import * as fs from 'fs/promises';
 import { app } from 'electron';
-import { businessCardHtml, type BusinessCard } from './businessCard.js';
+import type { BusinessCard, BusinessCardPictures, CardPlace } from './businessCard.js';
+import { businessCardHtml } from './businessCardHtml.js';
+import { createBusinessCardPictures } from '../main/services/businessCardPictures.js';
 
 puppeteer.use(StealthPlugin());
+
+/** How long a picture waits for its web font. */
+const FONT_WAIT_MS = 12_000;
 
 export interface TableRow {
   label: string;
@@ -61,8 +66,12 @@ export class TableImageGenerator {
     try {
       // ✅ 뷰포트 높이를 넉넉하게 주어 잘림 방지
       await page.setViewport({ width: 1000, height: 1200, deviceScaleFactor: 2 });
-      await page.setContent(html, { waitUntil: 'networkidle0' });
-      await page.evaluate(async () => { await document.fonts.ready; });
+      // [2027-01-01] The web font is a nicety: when it does not arrive the picture is drawn in the computer's own font, not given up.
+      await page.setContent(html, { waitUntil: 'networkidle0', timeout: FONT_WAIT_MS }).catch((error: Error) => {
+        if (error.name !== 'TimeoutError') throw error;
+        console.warn('[TableGenerator] 글꼴이 늦어 컴퓨터에 있는 글꼴로 그립니다.');
+      });
+      await page.evaluate((limit: number) => Promise.race([document.fonts.ready.then(() => undefined), new Promise<void>((done) => { setTimeout(done, limit); })]), 3_000);
 
       const element = await page.$('.card');
       if (!element) throw new Error('Card element not found');
@@ -513,9 +522,10 @@ export async function generateProsConsTableImage(
   return generator.generateProsConsTable(productName, pros, cons, outputDir);
 }
 
-// [2026-12-30] The shop's contact table, drawn like a business card (was a product spec table with "PRODUCT SPECIFICATION" on it).
-export async function generateBusinessCardImage(card: BusinessCard, outputDir?: string): Promise<string> {
-  return generator.renderHtmlForBanner(businessCardHtml(card), 'business_card', outputDir);
+// [2026-12-30] The shop's card (was a product spec table with "PRODUCT SPECIFICATION" on it). [2027-01-01] Its face and logo are read here.
+export async function generateBusinessCardImage(card: BusinessCard, place: CardPlace = 'end', pictures?: BusinessCardPictures, outputDir?: string): Promise<string> {
+  const shown = pictures ?? await createBusinessCardPictures(() => app.getPath('userData')).load(card.name);
+  return generator.renderHtmlForBanner(businessCardHtml(card, place, shown), 'business_card', outputDir);
 }
 
 // ==========================================

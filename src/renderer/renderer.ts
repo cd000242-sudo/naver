@@ -386,6 +386,8 @@ import { collectEngineWireSelect } from './modules/imageCollectEngineConsent.js'
 import { bindSerpRewriteButton, serpRewriteButtonHtml } from './modules/serpRewrite.js';
 import { initCoupangGrab } from './modules/coupangGrab.js';
 import { initBusinessProfile, keepBusinessProfile } from './modules/businessProfile.js';
+import { bizCardFormFill, bizCardFormKeep, bizCardFormRead, initBizCardForm } from './modules/businessCardForm.js';
+import { initCustomerNeeds } from './modules/customerNeedsSheet.js';
 import { initImageLibrary, loadLibraryImages, useLibraryImage, switchToTab, generateFavoritesContent, generateTemplatesContent, getEnhancedTemplates } from './modules/contentPreviewAndLibrary.js';
 declare let thumbnailBackgroundImage: string | null;
 declare let thumbnailBackgroundDataUrl: string | null;
@@ -7731,6 +7733,7 @@ function initUnifiedModeSelection(): void {
     }
     const ownerRadio = document.getElementById(saved.blogOwner === 'agency' ? 'bgm-blog-owner-agency' : 'bgm-blog-owner-owner') as HTMLInputElement | null;
     if (ownerRadio) ownerRadio.checked = true;
+    void bizCardFormFill(saved);
     modal.style.display = 'flex';
   };
   (window as any).openBusinessGlobalModal = openBusinessGlobalModal;
@@ -7774,6 +7777,16 @@ function initUnifiedModeSelection(): void {
   document.getElementById('bgm-service-nationwide')?.addEventListener('change', updateBgmServiceArea);
   document.getElementById('bgm-service-regional')?.addEventListener('change', updateBgmServiceArea);
 
+  // [2027-01-01] 명함 꾸미기: the preview is drawn from what stands in the boxes, saved or not
+  initBizCardForm(() => {
+    const typed = (id: string) => (document.getElementById(id) as HTMLInputElement | HTMLTextAreaElement | null)?.value.trim() || '';
+    return {
+      name: typed('bgm-name'), phone: typed('bgm-phone'), kakao: typed('bgm-kakao'), address: typed('bgm-address'), hours: typed('bgm-hours'),
+      region: typed('bgm-region'), industry: typed('bgm-industry'), extra: typed('bgm-extra'), faq: typed('bgm-faq'), researchUrl: typed('bgm-research-url'),
+      serviceArea: (document.getElementById('bgm-service-nationwide') as HTMLInputElement | null)?.checked ? 'nationwide' : 'regional',
+    };
+  });
+
   // 저장 버튼
   document.getElementById('business-global-modal-save')?.addEventListener('click', () => {
     const get = (id: string) => (document.getElementById(id) as HTMLInputElement | HTMLTextAreaElement)?.value?.trim() || '';
@@ -7815,8 +7828,10 @@ function initUnifiedModeSelection(): void {
       checkFirst: get('bgm-check-first'),
       aftercare: get('bgm-aftercare'),
       blogOwner: (document.getElementById('bgm-blog-owner-agency') as HTMLInputElement | null)?.checked ? 'agency' : 'owner',
+      ...bizCardFormRead(),
     };
     void keepBusinessProfile((window as any)._businessInfo);
+    void bizCardFormKeep(name);
     closeBusinessGlobalModal();
   });
 
@@ -11015,6 +11030,7 @@ initLewordBoardPicker();
 initTodayHomeBoard();
 initCoupangGrab();
 void initBusinessProfile();
+initCustomerNeeds();
 (window as any).readPickedPlace = readPickedPlace;
 (window as any).readPickedPlaces = readPickedPlaces;
 // [2026-09-09] publishingHandlers 의 풀오토 발행 경로에서도 발행 후 초기화를 부를 수 있게 연다.

@@ -14,7 +14,7 @@ async function publish(extra: Record<string, unknown>): Promise<string[]> {
     const resolved = resolveNaverRunOptions({ runOptions: options as never, defaults: {}, log: vi.fn() });
     await insertBusinessCard(
       { log: () => undefined, delay: async () => undefined, insertBase64ImageAtCursor: async (file) => { pictures.push(file); } },
-      { keyboard: { press: async () => undefined } }, resolved, resolved.structuredContent,
+      { keyboard: { press: async () => undefined } }, resolved, resolved.structuredContent, 'end',
       async (card) => `${card.name} ${card.rows[0].value}`,
     );
     return { success: true, url: 'https://blog.naver.com/blog/124' };

@@ -4,7 +4,7 @@ import path from 'node:path';
 import { describe, expect, it, vi } from 'vitest';
 import { createBusinessProfileStore, readBusinessProfile } from '../main/services/businessProfileStore';
 
-const SHOP = { name: '한결타일', phone: '051-000-1234', region: '부산', serviceArea: 'regional', faq: '예약 없이 되나요? 평일은 가능', industry: '타일 시공', blogOwner: 'agency', promoTarget: 'business', price: '줄눈 15만 원부터', noCall: '실리콘만 떴으면 직접', checkFirst: '물 쓸 때만 새는지', aftercare: '1년 안이면 다시' };
+const SHOP = { name: '한결타일', phone: '051-000-1234', region: '부산', serviceArea: 'regional', faq: '예약 없이 되나요? 평일은 가능', industry: '타일 시공', blogOwner: 'agency', promoTarget: 'business', price: '줄눈 15만 원부터', noCall: '실리콘만 떴으면 직접', checkFirst: '물 쓸 때만 새는지', aftercare: '1년 안이면 다시', manager: '대표 김한결', email: 'help@tile.kr', fax: '051-000-1235', cardPlaces: 'end' };
 const folder = (): string => mkdtempSync(path.join(os.tmpdir(), 'bln-shop-'));
 
 describe('업체 정보 저장', () => {
@@ -38,6 +38,10 @@ describe('업체 정보 저장', () => {
     warn.mockRestore();
     expect(readBusinessProfile({ ...SHOP, password: 'x', phone: 3 })).not.toHaveProperty('password');
     expect(readBusinessProfile({ ...SHOP, phone: 3 })).not.toHaveProperty('phone');
+  });
+
+  it('명함 넣는 곳을 고른 적이 없으면 가운데와 끝이다', () => {
+    expect(readBusinessProfile({ name: '한결타일' })?.cardPlaces).toBe('both');
   });
 
   it('저장 버튼 · 앱 켜질 때 · 본체가 이어져 있다', () => {

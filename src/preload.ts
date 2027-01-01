@@ -783,6 +783,15 @@ contextBridge.exposeInMainWorld('api', {
   // [2026-12-30] 「고쳐서 다시 쓰기」 on the comparison card.
   rewriteAgainstSerp: (req: { keyword: string; mode?: string; generator?: string; content: unknown }) => ipcRenderer.invoke('serp:rewrite', req),
   stopRewriteAgainstSerp: () => ipcRenderer.invoke('serp:rewriteStop'),
+  // [2027-01-01] 「손님이 찾는 글감」 of the shop mode.
+  findCustomerNeeds: (request: unknown) => ipcRenderer.invoke('business:needs', request),
+  stopCustomerNeeds: () => ipcRenderer.invoke('business:needsStop'),
+  savedCustomerNeeds: () => ipcRenderer.invoke('business:needsSaved'),
+  onCustomerNeedsStep: (listener: (step: number, note: string) => void): (() => void) => {
+    const handler = (_event: Electron.IpcRendererEvent, step: unknown, note: unknown): void => { if (typeof step === 'number') listener(step, String(note ?? '')); };
+    ipcRenderer.on('business:needsStep', handler);
+    return () => { ipcRenderer.removeListener('business:needsStep', handler); };
+  },
   onRewriteStep: (listener: (step: number) => void): (() => void) => {
     const handler = (_event: Electron.IpcRendererEvent, step: unknown): void => { if (typeof step === 'number') listener(step); };
     ipcRenderer.on('serp:rewriteStep', handler);
@@ -1002,6 +1011,10 @@ contextBridge.exposeInMainWorld('api', {
   // [2026-12-30] 업체 정보: 저장 버튼을 누르면 파일로 남고, 앱이 켜질 때 불러온다.
   loadBusinessProfile: (): Promise<{ name?: string } | null> => ipcRenderer.invoke('business-profile:load'),
   saveBusinessProfile: (info: unknown): Promise<{ success: boolean; message?: string }> => ipcRenderer.invoke('business-profile:save', info),
+  // [2027-01-01] 업체 명함: 얼굴 · 로고 사진과 미리보기
+  loadBusinessCardPictures: (shop: string): Promise<{ face?: string; logo?: string }> => ipcRenderer.invoke('business-card:pictures', shop),
+  saveBusinessCardPictures: (shop: string, pictures: unknown): Promise<{ success: boolean; message?: string }> => ipcRenderer.invoke('business-card:savePictures', shop, pictures),
+  previewBusinessCard: (info: unknown, pictures: unknown): Promise<{ ok: boolean; error?: string; cards?: Array<{ place: 'middle' | 'end'; url: string }> }> => ipcRenderer.invoke('business-card:preview', info, pictures),
   // ✅ [100점 개선] AI 이미지 검색어 최적화 API
   optimizeImageSearchQuery: (title: string, heading: string): Promise<{
     success: boolean;

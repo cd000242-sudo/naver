@@ -23,6 +23,8 @@
     <!-- [2026-12-28] First tab 「오늘의 홈판」 and its publish window (theme tokens only). -->
     <link rel="stylesheet" href="today-home.css">
     <link rel="stylesheet" href="serp-rewrite.css">
+    <link rel="stylesheet" href="customer-needs.css">
+    <link rel="stylesheet" href="business-card-form.css">
     <link rel="stylesheet" href="coupang-grab.css">
     <!-- [2026-11-03] White page + NAVER green. Keep these LAST: they override the sheets above. -->
     <link rel="stylesheet" href="theme-naver.css">
@@ -45,6 +47,8 @@
     <dialog id="today-home-sheet" class="today-home-sheet" aria-label="바로 발행하기"></dialog>
     <!-- [2026-12-29] 제휴 황금키워드 「내 링크로 글쓰기」 창 (src/renderer/modules/todayHomeLink.ts). -->
     <dialog id="today-home-link" class="today-home-sheet" aria-label="내 링크로 글쓰기"></dialog>
+    <!-- [2027-01-01] 업체 홍보 모드 「손님이 찾는 글감」 창 (src/renderer/modules/customerNeedsSheet.ts). -->
+    <dialog id="customer-needs" class="today-home-sheet" aria-label="손님이 찾는 글감"></dialog>
     <!-- [2026-12-01] [매일 예약발행] 바로 왼쪽, 같은 모양(floating-buttons.css). -->
     <button type="button" id="open-login-manage">로그인 관리</button>
     <!-- [2026-11-03] 오른쪽 위 "도구 접기" 토글 바로 왼쪽(floating-buttons.css). 헤더의 필터 안에서는 fixed 가 화면이 아니라 헤더에 붙어서 body 바로 아래에 둔다. -->
@@ -988,6 +992,7 @@
                             
                                 <button type="button" id="open-business-info-btn" style="margin-top: 0.6rem; padding: 0.5rem 1rem; background: linear-gradient(135deg, #f59e0b, #ea580c); color: white; border: none; border-radius: 8px; font-size: 0.82rem; font-weight: 700; cursor: pointer;">🏢 업체 정보 설정 열기 (홍보 대상·리서치 URL 포함)</button>
                                 <button type="button" id="open-work-photos-btn" style="margin: 0.6rem 0 0 0.4rem; padding: 0.5rem 1rem; background: var(--bg-primary); color: var(--text-strong); border: 1px solid var(--border-medium); border-radius: 8px; font-size: 0.82rem; font-weight: 700; cursor: pointer;">📸 내 시공 사진으로 쓰기</button>
+                                <button type="button" id="open-customer-needs-btn" style="margin: 0.6rem 0 0 0.4rem; padding: 0.5rem 1rem; background: var(--nv-fill, #00873C); color: #fff; border: 1px solid var(--nv-fill, #00873C); border-radius: 8px; font-size: 0.82rem; font-weight: 700; cursor: pointer;">🔎 손님이 찾는 글감</button>
 </div>
                         </div>
 
@@ -13268,6 +13273,53 @@
                 <input type="text" id="bgm-research-url" placeholder="예: https://내업체.imweb.me/shop/?idx=14" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
                 <p style="margin: 0.3rem 0 0 0; font-size: 0.68rem; color: #9ca3af;">💡 키워드 발행 시 이 페이지의 실제 정보(가격/조건/혜택)를 자동 수집해 글 재료로 사용합니다. 자료 URL을 따로 입력하면 그쪽이 우선됩니다.</p>
             </div>
+
+            <!-- [2027-01-01] 명함 꾸미기 — 비워도 명함은 만들어진다. 적은 것만 명함에 나온다. -->
+            <details id="bgm-card" class="biz-card-form">
+                <summary>📇 명함 꾸미기 (선택)</summary>
+                <div class="biz-card-grid">
+                    <div>
+                        <label for="bgm-manager" style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">🙋 담당자</label>
+                        <input type="text" id="bgm-manager" maxlength="24" placeholder="예: 대표 김한결" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
+                    </div>
+                    <div>
+                        <label for="bgm-email" style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">✉️ 메일</label>
+                        <input type="text" id="bgm-email" maxlength="60" placeholder="예: help@shop.co.kr" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
+                    </div>
+                    <div>
+                        <label for="bgm-fax" style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">📠 팩스</label>
+                        <input type="text" id="bgm-fax" maxlength="20" placeholder="예: 051-123-4568" style="width: 100%; padding: 0.6rem; background: rgba(0,0,0,0.3); border: 1px solid var(--nv-line); border-radius: 6px; color: #fff; font-size: 0.9rem; box-sizing: border-box;" />
+                    </div>
+                    <div>
+                        <span style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">📍 넣는 곳</span>
+                        <div class="biz-card-place">
+                            <label><input type="radio" name="bgm-card-place" id="bgm-card-place-both" value="both" checked /> 가운데와 끝</label>
+                            <label><input type="radio" name="bgm-card-place" id="bgm-card-place-end" value="end" /> 끝에만</label>
+                        </div>
+                    </div>
+                    <div>
+                        <span style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">🙂 얼굴 · 캐릭터</span>
+                        <div class="biz-card-pick">
+                            <img id="bgm-card-face-shown" alt="" hidden>
+                            <button type="button" id="bgm-card-face-pick">사진 고르기</button>
+                            <button type="button" id="bgm-card-face-drop" hidden>빼기</button>
+                            <input type="file" id="bgm-card-face" accept="image/png,image/jpeg,image/webp" hidden>
+                        </div>
+                    </div>
+                    <div>
+                        <span style="display: block; margin-bottom: 0.25rem; font-size: 0.75rem; color: #d1d5db; font-weight: 600;">🏷️ 로고</span>
+                        <div class="biz-card-pick">
+                            <img id="bgm-card-logo-shown" alt="" hidden>
+                            <button type="button" id="bgm-card-logo-pick">사진 고르기</button>
+                            <button type="button" id="bgm-card-logo-drop" hidden>빼기</button>
+                            <input type="file" id="bgm-card-logo" accept="image/png,image/jpeg,image/webp" hidden>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" id="bgm-card-preview-btn">명함 미리보기</button>
+                <span id="bgm-card-note" role="status"></span>
+                <div id="bgm-card-preview"></div>
+            </details>
 
             <!-- 키워드 가이드 -->
             <div style="margin-bottom: 0.75rem; padding: 0.6rem; background: rgba(59, 130, 246, 0.1); border-radius: 6px; font-size: 0.78rem; color: #93c5fd; line-height: 1.5;">

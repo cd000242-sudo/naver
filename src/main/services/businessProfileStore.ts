@@ -7,7 +7,7 @@ import { promises as fs } from 'node:fs';
 import path from 'node:path';
 
 const FILE_NAME = 'business-profile-v1.json';
-const TEXT_FIELDS = ['name', 'phone', 'kakao', 'address', 'hours', 'region', 'extra', 'researchUrl', 'industry', 'faq', 'price', 'noCall', 'checkFirst', 'aftercare'] as const;
+const TEXT_FIELDS = ['name', 'phone', 'kakao', 'address', 'hours', 'region', 'extra', 'researchUrl', 'industry', 'faq', 'price', 'noCall', 'checkFirst', 'aftercare', 'manager', 'email', 'fax'] as const;
 /** Longer than any field of the form lets a person type. */
 const MAX_CHARS = 6_000;
 
@@ -16,6 +16,8 @@ export interface BusinessProfile extends Partial<Record<(typeof TEXT_FIELDS)[num
   readonly serviceArea: 'nationwide' | 'regional';
   readonly promoTarget: 'business' | 'product';
   readonly blogOwner: 'owner' | 'agency';
+  /** Where the card stands in an article (image/businessCard.ts). */
+  readonly cardPlaces: 'both' | 'end';
 }
 
 /** null when there is no shop in it. */
@@ -33,6 +35,7 @@ export function readBusinessProfile(value: unknown): BusinessProfile | null {
     serviceArea: raw.serviceArea === 'nationwide' ? 'nationwide' : 'regional',
     promoTarget: raw.promoTarget === 'product' ? 'product' : 'business',
     blogOwner: raw.blogOwner === 'agency' ? 'agency' : 'owner',
+    cardPlaces: raw.cardPlaces === 'end' ? 'end' : 'both',
   };
 }
 

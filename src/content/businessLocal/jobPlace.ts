@@ -28,6 +28,8 @@ export interface JobPlace extends Place {
   readonly nationwide: boolean;
   /** Everything the person wrote about places, for telling a foreign region from an own one. */
   readonly written: string;
+  /** The request asks for a title without a region: the post is for people who still work it out alone (customerNeeds/needsRequest.ts). */
+  readonly noPlaceTitle?: boolean;
 }
 export interface PlaceSources {
   readonly info?: BusinessInfoPromptInput | null;
@@ -139,6 +141,7 @@ export function jobPlaceBlock(place: JobPlace): string {
     place.site && `장소: ${place.site}${place.complex ? `(${place.complex})` : ''}`,
     !area && place.areas.length === 0 && (place.nationwide ? '곳: 전국. 제목과 해시태그에 지역 이름을 넣지 않는다' : '곳: 적어 준 것이 없다. 지역 이름을 짐작해 넣지 않는다'),
     (area || place.areas.length > 0) && !place.site && '장소: 적어 준 것이 없다. 다녀온 현장처럼 아파트나 식당을 지어내지 않는다',
+    place.noPlaceTitle && '제목: 이 글은 아직 혼자 알아보는 사람이 읽는다. 그 사람은 지역을 치지 않는다. 제목과 첫머리에 지역 이름을 넣지 않고, 제목 규칙에서 곳과 장소는 건너뛰어 겪는 일의 이름을 맨 앞에 둔다. 지역은 연락 대목에서만 말한다',
   ].filter(Boolean);
   return `[이 글의 곳 — 여기 적힌 이름만 쓴다]\n${rows.join('\n')}`;
 }

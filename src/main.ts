@@ -4845,6 +4845,11 @@ registerCoupangPageHandlers();
 // [2026-12-30] 업체 정보: 앱을 껐다 켜도, 새 버전을 깔아도 남는다
 import { registerBusinessProfileHandlers } from './main/ipc/businessProfileHandlers.js';
 registerBusinessProfileHandlers();
+import { registerBusinessCardHandlers } from './main/ipc/businessCardHandlers.js';
+registerBusinessCardHandlers();
+// [2027-01-01] 「손님이 찾는 글감」
+import { registerCustomerNeedsHandlers } from './main/ipc/customerNeedsHandlers.js';
+registerCustomerNeedsHandlers();
 // [v2.10.242] file:* 8개 IPC 핸들러 — main.ts에서 main/ipc/fileHandlers.ts 로 분리
 import { registerFileHandlers } from './main/ipc/fileHandlers.js';
 registerFileHandlers();

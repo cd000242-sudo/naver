@@ -3,11 +3,13 @@ import path from 'node:path';
 import { describe, expect, it, vi } from 'vitest';
 import { insertBusinessCard } from '../automation/businessCardTail';
 import { resolveNaverRunOptions } from '../automation/runOptionsPolicy';
-import { businessCardHtml, businessCardOf, phoneWithDashes } from '../image/businessCard';
+import { businessCardOf, phoneWithDashes } from '../image/businessCard';
+import { businessCardHtml } from '../image/businessCardHtml';
 import { snapshotScheduledPublication } from '../main/services/previousPostBoundary';
 
 /**
- * [2026-06-12 → 2026-12-30] The shop's contact table at the end of its article, drawn like a business card.
+ * [2026-06-12 → 2026-12-30 → 2027-01-01] The shop's contact card, halfway through its article and at the end.
+ * Its look and its pictures: businessCardPictures0101.test.ts.
  * The first version of this file only looked for words in the sources and stayed green while two hand-over steps dropped the shop form,
  * so no published article ever had the table.
  */
@@ -21,7 +23,7 @@ describe('the card', () => {
   it('shows what the owner typed, the phone number first and largest', () => {
     const card = businessCardOf(SHOP)!;
     expect(card.name).toBe('한결타일');
-    expect(card.line).toBe('타일 시공 · 부산, 울산');
+    expect(card.lines).toEqual(['타일 시공', '부산, 울산']);
     expect(card.rows.map(({ label, value }) => `${label} ${value}`)).toEqual([
       '전화 010-1234-5678', '카카오톡 hankyeol_tile', '운영시간 08:00 ~ 20:00', '주소 부산 해운대구 좌동순환로 123', '홈페이지 hankyeoltile.co.kr',
     ]);
@@ -31,7 +33,8 @@ describe('the card', () => {
   it('leaves out every empty field and never fills one in', () => {
     const card = businessCardOf({ name: '새봄누수', phone: '051-000-1234', address: ' ', hours: undefined, serviceArea: 'nationwide', region: '서울' })!;
     expect(card.rows).toHaveLength(1);
-    expect(card.line).toBe('');
+    expect(card.lines).toEqual([]);
+    expect(card.manager).toBeNull();
   });
 
   it('is not made without a way to reach the shop', () => {
@@ -67,13 +70,8 @@ describe('the card', () => {
     expect(html).toContain('부산 · 울산 어디든 달려갑니다</div>전화나 카카오톡으로 편하게 문의 주세요');
   });
 
-  it('keeps the colour of a shop from article to article', () => {
-    expect(businessCardOf(SHOP)!.color).toBe(businessCardOf({ ...SHOP, phone: '0510001234' })!.color);
-  });
-
-  it('is a table and does not let typed text become markup', () => {
+  it('does not let typed text become markup', () => {
     const html = businessCardHtml(businessCardOf({ name: '<b>타일</b>', phone: '01012345678', address: '"3층" & 옥상' })!);
-    expect(html).toContain('<table>');
     expect(html).toContain('&lt;b&gt;타일&lt;/b&gt;');
     expect(html).toContain('&quot;3층&quot; &amp; 옥상');
     expect(html).not.toContain('<b>');
@@ -94,33 +92,41 @@ describe('putting it in', () => {
   it('draws the card and puts it at the cursor', async () => {
     const { self, page } = editor();
     const draw = vi.fn(async () => 'card.png');
-    expect(await insertBusinessCard(self, page, { businessInfo: SHOP }, {}, draw)).toBe(true);
-    expect(draw).toHaveBeenCalledWith(expect.objectContaining({ name: '한결타일' }));
+    expect(await insertBusinessCard(self, page, { businessInfo: SHOP }, {}, 'middle', draw)).toBe(true);
+    expect(draw).toHaveBeenCalledWith(expect.objectContaining({ name: '한결타일' }), 'middle');
     expect(self.insertBase64ImageAtCursor).toHaveBeenCalledWith('card.png');
   });
 
   it('touches no other article and no strict text-only one', async () => {
     const { self, page } = editor();
     const draw = vi.fn(async () => 'card.png');
-    expect(await insertBusinessCard(self, page, {}, {}, draw)).toBe(false);
-    expect(await insertBusinessCard(self, page, { businessInfo: SHOP }, { _contentQualityV3Required: true }, draw)).toBe(false);
-    expect(await insertBusinessCard(self, page, { businessInfo: { name: '이름만' } }, {}, draw)).toBe(false);
+    expect(await insertBusinessCard(self, page, {}, {}, 'end', draw)).toBe(false);
+    expect(await insertBusinessCard(self, page, { businessInfo: SHOP }, { _contentQualityV3Required: true }, 'end', draw)).toBe(false);
+    expect(await insertBusinessCard(self, page, { businessInfo: { name: '이름만' } }, {}, 'end', draw)).toBe(false);
     expect(draw).not.toHaveBeenCalled();
     expect(page.keyboard.press).not.toHaveBeenCalled();
   });
 
   it('never stops the article when the card cannot be drawn', async () => {
     const { self, page, steps } = editor();
-    expect(await insertBusinessCard(self, page, { businessInfo: SHOP }, {}, async () => { throw new Error('브라우저 없음'); })).toBe(false);
+    expect(await insertBusinessCard(self, page, { businessInfo: SHOP }, {}, 'end', async () => { throw new Error('브라우저 없음'); })).toBe(false);
     expect(steps.join('\n')).toContain('발행은 계속');
     expect(page.keyboard.press).not.toHaveBeenCalled();
   });
 
   it('stands under the closing words, before links and hashtags', () => {
     const source = read('automation', 'editorHelpers.ts');
-    const at = source.indexOf('await insertBusinessCard(');
+    const at = source.indexOf("structured as any, 'end')");
     expect(at).toBeGreaterThan(source.indexOf("kind: 'conclusion'"));
     expect(at).toBeLessThan(source.indexOf('const tailPlan = planEditorTail('));
+  });
+
+  it('stands halfway as well, after a whole section and before the next one starts', () => {
+    const source = read('automation', 'editorHelpers.ts');
+    const at = source.indexOf('if (i === middleCardAfter(headings.length,');
+    expect(at).toBeGreaterThan(source.indexOf('for (let i = 0; i < headings.length; i++)'));
+    expect(at).toBeLessThan(source.indexOf('// e) 다음 섹션 준비'));
+    expect(source.slice(at, at + 260)).toContain("structured as any, 'middle')");
   });
 });
 

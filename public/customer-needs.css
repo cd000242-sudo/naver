@@ -1,0 +1,35 @@
+/* [2027-01-01] 「손님이 찾는 글감」 (#customer-needs, src/renderer/modules/customerNeedsSheet.ts). The window itself is .today-home-sheet.
+   Colours come from the theme tokens only, so all screens stay readable. */
+#customer-needs { width: min(760px, calc(100vw - 32px)); }
+#customer-needs[open] { height: min(860px, calc(100vh - 32px)); }
+.cust-needs-label { display: block; margin-bottom: 8px; font-size: 15px; font-weight: 700; color: var(--nv-ink, inherit); }
+.cust-needs-problem { margin: 8px 0 0; font-size: 14px; font-weight: 600; color: var(--nv-red, #d92d20); }
+.cust-needs-problem:empty { display: none; }
+.cust-needs-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 12px; }
+.cust-needs-tabs [aria-pressed="true"] { border-color: var(--nv-fill, #00873C); background: var(--nv-fill, #00873C); color: #fff; }
+.cust-needs-run { margin-top: 18px; padding: 18px 20px; border: 1px solid var(--nv-line, #62646b); border-radius: 12px; }
+.cust-needs-run strong { font-size: 17px; font-variant-numeric: tabular-nums; color: var(--nv-ink, inherit); }
+.cust-needs-run ol { display: grid; gap: 8px; margin: 14px 0 12px; padding-left: 22px; font-size: 15px; color: var(--nv-ink-3, inherit); }
+.cust-needs-run li[data-state="now"] { font-weight: 700; color: var(--nv-green-text, inherit); }
+.cust-needs-run li[data-state="done"] { color: var(--nv-ink, inherit); }
+.cust-needs-run .today-home-plain { margin-top: 12px; }
+.cust-needs-card { margin-top: 14px; padding: 16px 18px; border: 1px solid var(--nv-line, #62646b); border-radius: 12px; background: var(--nv-card, transparent); }
+.cust-needs-card header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.cust-needs-used { font-size: 13px; font-weight: 700; color: var(--nv-ink-3, inherit); }
+.cust-needs-card h4 { margin: 0; font-size: 18px; line-height: 1.45; color: var(--nv-ink, inherit); word-break: keep-all; }
+.cust-needs-card[data-used="true"] h4 { color: var(--nv-ink-3, inherit); }
+.cust-needs-card > p { margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: var(--nv-ink-2, inherit); word-break: keep-all; }
+.cust-needs-typed { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 10px; font-size: 14px; color: var(--nv-ink, inherit); }
+.cust-needs-typed small { font-size: 13px; color: var(--nv-ink-3, inherit); }
+.cust-needs-typed span { padding: 3px 10px; border-radius: 999px; background: var(--nv-green-soft, #e8f5ec); color: var(--nv-green-text, #00702F); font-weight: 600; }
+.cust-needs-inside { margin: 12px 0 0; padding: 10px 14px; border: 1px solid var(--nv-line-soft, #62646b); border-radius: 10px; background: var(--nv-sunken, transparent); }
+.cust-needs-inside summary { font-size: 14px; font-weight: 700; color: var(--nv-ink-2, inherit); cursor: pointer; }
+.cust-needs-inside h5 { margin: 14px 0 4px; font-size: 14px; color: var(--nv-ink-3, inherit); }
+.cust-needs-inside p, .cust-needs-inside li { font-size: 15px; line-height: 1.6; color: var(--nv-ink, inherit); word-break: keep-all; }
+.cust-needs-inside p { margin: 0; }
+.cust-needs-inside ul, .cust-needs-inside ol { display: grid; gap: 4px; margin: 0; padding-left: 20px; }
+.cust-needs-guide ol { margin-top: 10px; gap: 8px; }
+.cust-needs-inside blockquote { margin: 0 0 6px; padding: 8px 12px; border-left: 3px solid var(--nv-fill, #00873C); font-size: 15px; line-height: 1.55; color: var(--nv-ink, inherit); word-break: keep-all; }
+.cust-needs-card > .today-home-go { margin-top: 12px; }
+#customer-needs .today-home-more { margin-top: 14px; }
+@media (max-width: 560px) { #customer-needs .today-home-inline { flex-direction: column; } }

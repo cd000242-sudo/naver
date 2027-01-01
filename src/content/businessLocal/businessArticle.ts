@@ -6,8 +6,9 @@
 import type { BusinessInfoPromptInput } from '../businessInfoPromptBlock.js';
 import { userAuthoredPrompt } from '../../contentRequestSections.js';
 import { businessTags, coreJob } from './businessTags.js';
-import { carriesWords, placeTitle } from './businessTitle.js';
-import { jobPlaceOf, type JobPlace } from './jobPlace.js';
+import { wantsNoPlace } from '../customerNeeds/needsRequest.js';
+import { carriesWords, placeTitle, titleWithoutPlace } from './businessTitle.js';
+import { jobPlaceOf, placeOf, type JobPlace } from './jobPlace.js';
 
 export interface BusinessSource {
   readonly contentMode?: unknown;
@@ -22,12 +23,16 @@ const keywordsOf = (source: BusinessSource): readonly string[] => (Array.isArray
 /** Collected articles are left out on purpose: the places in them belong to other shops. */
 export function businessPlaceOf(source: BusinessSource, keyword?: string): JobPlace {
   const words = keywordsOf(source);
-  return jobPlaceOf({
+  const request = userAuthoredPrompt(String(source.customPrompt ?? '').trim());
+  const place = jobPlaceOf({
     info: source.businessInfo,
     keyword: keyword || words[0],
     moreKeywords: words.slice(1),
-    notes: [source.personalExperience, userAuthoredPrompt(String(source.customPrompt ?? '').trim())].filter(Boolean).join('\n'),
+    notes: [source.personalExperience, request].filter(Boolean).join('\n'),
   });
+  // A region in the keyword box is the person's own word: it stays in the title whatever the request says.
+  const typed = placeOf(keyword || words[0] || '', true);
+  return wantsNoPlace(request) && !(typed.city || typed.gu || typed.dong) ? { ...place, noPlaceTitle: true } : place;
 }
 
 /** The names of jobs the writer listed for this customer. */
@@ -67,8 +72,9 @@ export function saysJob(title: string, keyword: string, source: BusinessSource):
 export function settleBusinessTitle<T extends { selectedTitle?: string }>(content: T, source: BusinessSource, keyword: string | undefined, locked: boolean): T {
   const title = String(content.selectedTitle ?? '').trim();
   if (locked || !title) return content;
-  const made = placeTitle(title, businessPlaceOf(source, keyword));
+  const place = businessPlaceOf(source, keyword);
+  const made = place.noPlaceTitle ? titleWithoutPlace(title, place) : placeTitle(title, place);
   if (made === title) return content;
-  console.log(`[업체 제목] 적어 준 곳을 제목에 채웠습니다: "${title}" → "${made}"`);
+  console.log(`[업체 제목] ${place.noPlaceTitle ? '혼자 알아보는 사람에게 가는 글이라 지역 이름을 뺐습니다' : '적어 준 곳을 제목에 채웠습니다'}: "${title}" → "${made}"`);
   return { ...content, selectedTitle: made };
 }

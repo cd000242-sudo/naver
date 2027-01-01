@@ -47,6 +47,7 @@ import {
   selectSectionCtas,
 } from './editorTailPlan.js';
 import { insertBusinessCard } from './businessCardTail.js';
+import { middleCardAfter } from '../image/businessCard.js';
 // [v2.11.206] 장소(지도) 블록 삽입 — 앱에서 확정한 업체명/주소로만 동작한다.
 import { insertPlaceBlock } from './placeHelpers.js';
 import { isImageAlreadyUsed, registerUsedImage, seedThumbnailIdentity } from './imageIdentity.js';
@@ -2494,6 +2495,9 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
           await self.delay(self.DELAYS.MEDIUM);
         }
 
+        // d-3) [2027-01-01] The shop's card halfway through its article (the other one stands under the closing words).
+        if (i === middleCardAfter(headings.length, (resolved as any).businessInfo)) await insertBusinessCard(self, page, resolved as any, structured as any, 'middle');
+
         // e) 다음 섹션 준비 (마지막 섹션이 아니면 구분선 추가)
         if (i < headings.length - 1) {
           // [2026-12-01] The divider follows the post's format plan; the Enter below stays either way so the next subheading starts on a fresh line.
@@ -2584,7 +2588,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
       kind: 'body-source',
       text: bodyText,
     });
-    await insertBusinessCard(self, page, resolved as any, structured as any);
+    await insertBusinessCard(self, page, resolved as any, structured as any, 'end');
 
     // ✅ 본문 본체 적용 완료. 이전글/CTA/해시태그 tail이 끝나기 전까지는
     // __editorContentApplied를 켜지 않는다. 그래야 tail 단계 실패가

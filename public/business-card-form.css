@@ -1,0 +1,17 @@
+/* [2027-01-01] 「명함 꾸미기」 in the shop form (#bgm-card, src/renderer/modules/businessCardForm.ts). */
+.biz-card-form { margin-bottom: 0.75rem; padding: 0.75rem; border: 1px solid var(--nv-line, #62646b); border-radius: 8px; }
+.biz-card-form summary { font-size: 0.9rem; font-weight: 700; color: var(--nv-ink, inherit); cursor: pointer; }
+.biz-card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin: 0.75rem 0; }
+.biz-card-place { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; padding: 0.55rem 0; font-size: 0.9rem; color: var(--nv-ink, inherit); }
+.biz-card-place label { display: inline-flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+.biz-card-pick { display: flex; align-items: center; gap: 0.5rem; min-height: 56px; }
+/* The same dark ground as the card, so a white logo can be seen here too. */
+.biz-card-pick img { width: 56px; height: 56px; object-fit: contain; border-radius: 8px; background: #22333f; }
+.biz-card-pick img[hidden], .biz-card-pick button[hidden] { display: none; }
+.biz-card-form button { padding: 0.5rem 0.9rem; border: 1px solid var(--nv-line, #62646b); border-radius: 8px; background: var(--nv-card, transparent); color: var(--nv-ink, inherit); font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+.biz-card-form #bgm-card-preview-btn { border-color: var(--nv-fill, #00873C); background: var(--nv-fill, #00873C); color: #fff; }
+.biz-card-form button:disabled { opacity: 0.6; cursor: default; }
+#bgm-card-note { margin-left: 0.6rem; font-size: 0.85rem; color: var(--nv-ink-2, inherit); }
+#bgm-card-preview figure { margin: 0.75rem 0 0; }
+#bgm-card-preview figcaption { margin-bottom: 0.3rem; font-size: 0.8rem; font-weight: 700; color: var(--nv-ink-2, inherit); }
+#bgm-card-preview img { display: block; width: 100%; border-radius: 6px; }

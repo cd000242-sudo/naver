@@ -86,7 +86,7 @@ function todayHomeFillRequest(guide: (own: string) => string, topic: string): st
 export interface TodayHomeApplied { readonly keyword: string; readonly field: string; readonly blogCategory: boolean; readonly image: boolean }
 
 const todayHomeSettle = (): Promise<void> => new Promise((resolve) => { setTimeout(resolve, TODAY_HOME_MODE_SETTLE_MS); });
-async function todayHomeSetWritingMode(name: 'homefeed' | 'seo' | 'affiliate'): Promise<void> {
+async function todayHomeSetWritingMode(name: 'homefeed' | 'seo' | 'affiliate' | 'business'): Promise<void> {
   if (todayHomeField<HTMLInputElement>('unified-content-mode')?.value === name) return;
   document.querySelector<HTMLButtonElement>(`.content-mode-btn[data-mode="${name}"]`)?.click();
   await todayHomeSettle();
@@ -126,6 +126,25 @@ export async function todayHomeFillWord(word: string, topic: string): Promise<st
   todayHomeFillRequest((own) => own, topic);
   (window as any).syncPublishMode?.('semi-auto');
   return word;
+}
+
+/** 「손님이 찾는 글감」: one trouble of a customer, written in the shop mode. The category the person chose stays. */
+export async function todayHomeFillCustomer(word: string, request: string): Promise<void> {
+  const own = todayHomeOwnRequest();
+  todayHomeClearOldInputs();
+  await todayHomeSetWritingMode('business');
+  const keyword = todayHomeField<HTMLInputElement>('unified-keywords');
+  for (const mark of ['keywordOrigin', 'keywordOriginValue', 'keywordOriginText']) delete keyword?.dataset[mark];
+  todayHomeSetValue(keyword, word);
+  const area = todayHomeField<HTMLTextAreaElement>('unified-extra-request');
+  if (area) {
+    const text = [own, request].filter(Boolean).join('\n\n');
+    area.dataset.lewordFilled = text;
+    if (own) area.dataset.todayHomeOwn = own;
+    else delete area.dataset.todayHomeOwn;
+    todayHomeSetValue(area, text);
+  }
+  (window as any).syncPublishMode?.('semi-auto');
 }
 
 const TODAY_HOME_GOODS_FIELD = '상품리뷰';
