@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T20:25:17.801Z",
+ "builtAt": "2027-01-01T20:35:21.393Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,73 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
- "candidates": [
-  {
-   "keyword": "미국 사이버 비상사태",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T19:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 버지니아주, 사이버 비상사태 선포…미국 내 5번째 주",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T19:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419823?sid=104"
-    },
-    {
-     "title": "미 버지니아주도 'AI 해킹' 비상사태…미국서 5번째",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-01T19:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941956?sid=104"
-    },
-    {
-     "title": "AI해킹 위협에 버지니아주도 비상사태 선포‥미국 주서 5번째",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-01T19:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545846?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "나 혼자 산다 이엘",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T19:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"집 안에 내면존&외면존 있어\" 이엘, 종로 '이중인격' 3층집 공개",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-01T20:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005661149"
-    },
-    {
-     "title": "이엘 \"출입증 생기고 월급도 받아\"…신입 라디오 DJ 일상 [RE:TV]",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-01T20:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009377138"
-    },
-    {
-     "title": "\"절대 지각은 안 돼\" 전현무, 새내기 DJ 이엘에게 신신당부…왜?",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T19:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005462839"
-    }
-   ]
-  }
- ],
+ "measured": 26,
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 759,
