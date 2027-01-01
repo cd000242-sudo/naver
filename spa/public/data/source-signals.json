@@ -8,32 +8,11 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "테슬라 새해 가격 인상",
-          "title": "테슬라 새해 가격 인상",
-          "rawKeyword": "테슬라 새해 가격 인상",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 100,
-          "source": "naver",
-          "expansions": [
-            "테슬라 모델y",
-            "테슬라 모델3",
-            "테슬라 주가",
-            "테슬라 yL",
-            "테슬라 모델x",
-            "테슬라 모델s",
-            "테슬라 로드스터",
-            "테슬라 사이버트럭"
-          ],
-          "expansionSeed": "테슬라"
-        },
-        {
-          "id": "naver-2",
-          "rank": 2,
           "keyword": "서울역 KTX 사상사고",
           "title": "서울역 KTX 사상사고",
           "rawKeyword": "서울역 KTX 사상사고",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 100,
           "source": "naver",
           "expansions": [
             "서울역 맛집",
@@ -48,90 +27,34 @@
           "expansionSeed": "서울역"
         },
         {
+          "id": "naver-2",
+          "rank": 2,
+          "keyword": "김민석 새해 첫날 단결 행보",
+          "title": "김민석 새해 첫날 단결 행보",
+          "rawKeyword": "김민석 새해 첫날 단결 행보",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "김민석 국무총리",
+            "멜로망스 김민석",
+            "김민석 동생",
+            "김민석 사퇴",
+            "김민석 배우",
+            "김민석 가수",
+            "김민석 형",
+            "김민석 태극기"
+          ],
+          "expansionSeed": "김민석"
+        },
+        {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "장나라 굿파트너 최우수상 수상",
-          "title": "장나라 굿파트너 최우수상 수상",
-          "rawKeyword": "장나라 굿파트너 최우수상 수상",
+          "keyword": "트럼프 미국 공장 우대관세",
+          "title": "트럼프 미국 공장 우대관세",
+          "rawKeyword": "트럼프 미국 공장 우대관세",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "장나라 신랑",
-            "장나라 나무위키",
-            "장나라 아기",
-            "장나라 아빠",
-            "장나라 드라마",
-            "장나라 자녀",
-            "장나라 기부",
-            "장나라 풀쎄라"
-          ],
-          "expansionSeed": "장나라"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "미얀마 민간 행사 해명",
-          "title": "미얀마 민간 행사 해명",
-          "rawKeyword": "미얀마 민간 행사 해명",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "미얀마 수도",
-            "미얀마 내전",
-            "미얀마 환율",
-            "미얀마 여행",
-            "미얀마 시간",
-            "비 미얀마",
-            "미얀마 비",
-            "미얀마 언어"
-          ],
-          "expansionSeed": "미얀마"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "영국 담배 판매 금지",
-          "title": "영국 담배 판매 금지",
-          "rawKeyword": "영국 담배 판매 금지",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "영국 담배판매 금지"
-          ],
-          "expansionSeed": "영국 담배 판매 금지"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "임세령",
-          "title": "임세령",
-          "rawKeyword": "임세령",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "임세령 이정재",
-            "임세령 이재용",
-            "임세령 나무위키",
-            "임세령 이원주",
-            "이정재 임세령",
-            "이재용 임세령",
-            "임세령백",
-            "임세령 가방"
-          ],
-          "expansionSeed": "임세령"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "트럼프 캐나다 자동차 관세",
-          "title": "트럼프 캐나다 자동차 관세",
-          "rawKeyword": "트럼프 캐나다 자동차 관세",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
           "source": "naver",
           "expansions": [
             "트럼프 임기",
@@ -146,13 +69,34 @@
           "expansionSeed": "트럼프"
         },
         {
-          "id": "naver-8",
-          "rank": 8,
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "장나라 2년 뒤 굿파트너 최우수상 수상",
+          "title": "장나라 2년 뒤 굿파트너 최우수상 수상",
+          "rawKeyword": "장나라 2년 뒤 굿파트너 최우수상 수상",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "장나라 신랑",
+            "장나라 나무위키",
+            "장나라 아기",
+            "장나라 아빠",
+            "장나라 드라마",
+            "장나라 자녀",
+            "장나라 기부",
+            "장나라 풀쎄라"
+          ],
+          "expansionSeed": "장나라"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
           "keyword": "제주 한림항 어선 화재",
           "title": "제주 한림항 어선 화재",
           "rawKeyword": "제주 한림항 어선 화재",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 96,
           "source": "naver",
           "expansions": [
             "제주 한림항",
@@ -167,39 +111,102 @@
           "expansionSeed": "한림항"
         },
         {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "임영웅 꿈에서 복권 당첨",
+          "title": "임영웅 꿈에서 복권 당첨",
+          "rawKeyword": "임영웅 꿈에서 복권 당첨",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "복권당첨번호",
+            "임영웅 콘서트",
+            "임영웅 노래",
+            "임영웅 갤러리",
+            "임영웅 나무위키",
+            "임영웅 영화",
+            "임영웅 성시경",
+            "임영웅여자"
+          ],
+          "expansionSeed": "임영웅"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "이정재 임세령 열애 12주년",
+          "title": "이정재 임세령 열애 12주년",
+          "rawKeyword": "이정재 임세령 열애 12주년",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "이정재 임세령",
+            "임세령 이정재",
+            "이정재 화장품",
+            "이정재 피부",
+            "이정재 깡패",
+            "이정재 나무위키",
+            "이정재 정우성",
+            "이정재 영화"
+          ],
+          "expansionSeed": "이정재"
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
+          "keyword": "챔피언십",
+          "title": "챔피언십",
+          "rawKeyword": "챔피언십",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "naver",
+          "expansions": [
+            "잉글랜드 챔피언십",
+            "챔피언십 순위",
+            "원챔피언십",
+            "링챔피언십",
+            "챔피언십리그",
+            "덕신epc 챔피언십",
+            "포켓몬 월드 챔피언십",
+            "kusf 클럽챔피언십"
+          ],
+          "expansionSeed": "챔피언십"
+        },
+        {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "차기 대권 오세훈 23% 한동훈 10%",
-          "title": "차기 대권 오세훈 23% 한동훈 10%",
-          "rawKeyword": "차기 대권 오세훈 23% 한동훈 10%",
+          "keyword": "세무사 AI 계정",
+          "title": "세무사 AI 계정",
+          "rawKeyword": "세무사 AI 계정",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "오세훈 3심",
-            "오세훈 관련주",
-            "오세훈 엑소",
-            "오세훈 학력",
-            "오세훈시장",
-            "오세훈지지율",
-            "한동훈 가처분",
-            "한동훈 복당"
+            "세무사1차",
+            "세무사난이도",
+            "세무사원서접수",
+            "세무사영어",
+            "공인세무사",
+            "계정횟집",
+            "인스타 계정 삭제",
+            "애플계정"
           ],
-          "expansionSeed": "오세훈"
+          "expansionSeed": "세무사"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "성시경의 고막남친",
-          "title": "성시경의 고막남친",
-          "rawKeyword": "성시경의 고막남친",
+          "keyword": "영국 담배 판매 금지",
+          "title": "영국 담배 판매 금지",
+          "rawKeyword": "영국 담배 판매 금지",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "더 시즌즈-성시경의 고막남친"
+            "영국 담배판매 금지"
           ],
-          "expansionSeed": "성시경의 고막남친"
+          "expansionSeed": "영국 담배 판매 금지"
         }
       ]
     },
@@ -231,53 +238,32 @@
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "김현이 연기대상 추모",
-          "title": "김현이 연기대상 추모",
-          "rawKeyword": "김현이 연기대상 추모",
+          "keyword": "듄 파트3",
+          "title": "듄 파트3",
+          "rawKeyword": "듄 파트3",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "추모 뜻",
-            "부산추모공원",
-            "추모 꽃",
-            "서울추모공원",
-            "함백산추모공원",
-            "에덴추모공원",
-            "서호추모공원",
-            "sbs 연기대상"
+            "듄 파트3 쿠키",
+            "듄 파트3 나무위키",
+            "듄 파트3 예매",
+            "듄 파트3 평점",
+            "듄 파트3 결말",
+            "듄 파트3 아이맥스",
+            "듄 파트3 후기",
+            "듄 파트3 개봉일"
           ],
-          "expansionSeed": "김현"
+          "expansionSeed": "듄 파트3"
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "서울역 KTX 사상사고",
-          "title": "서울역 KTX 사상사고",
-          "rawKeyword": "서울역 KTX 사상사고",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "daum",
-          "expansions": [
-            "서울역 맛집",
-            "서울역 한정선",
-            "서울역 ktx",
-            "서울역 식당",
-            "서울역 놀거리",
-            "서울역 롯데아울렛",
-            "서울역 1호선",
-            "서울역 카페"
-          ],
-          "expansionSeed": "서울역"
-        },
-        {
-          "id": "daum-4",
-          "rank": 4,
           "keyword": "고아라 손잡은 사진 공개",
           "title": "고아라 손잡은 사진 공개",
           "rawKeyword": "고아라 손잡은 사진 공개",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 98,
           "source": "daum",
           "expansions": [
             "고아라폰",
@@ -292,55 +278,34 @@
           "expansionSeed": "고아라"
         },
         {
+          "id": "daum-4",
+          "rank": 4,
+          "keyword": "김현이 SBS 연기대상 추모",
+          "title": "김현이 SBS 연기대상 추모",
+          "rawKeyword": "김현이 SBS 연기대상 추모",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "daum",
+          "expansions": [
+            "추모 뜻",
+            "부산추모공원",
+            "추모 꽃",
+            "서울추모공원",
+            "함백산추모공원",
+            "에덴추모공원",
+            "서호추모공원",
+            "sbs 연기대상"
+          ],
+          "expansionSeed": "김현"
+        },
+        {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "윤태화 춘길 맞대결",
-          "title": "윤태화 춘길 맞대결",
-          "rawKeyword": "윤태화 춘길 맞대결",
+          "keyword": "임영웅 더 시즌즈 신년 특집",
+          "title": "임영웅 더 시즌즈 신년 특집",
+          "rawKeyword": "임영웅 더 시즌즈 신년 특집",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 96,
-          "source": "daum",
-          "expansions": [
-            "가수윤태화",
-            "가수윤태화프로필",
-            "윤태화 김영석",
-            "윤태화가족",
-            "윤태화팬카페",
-            "윤태화 나무위키",
-            "윤태화가수",
-            "종결자: 맞대결"
-          ],
-          "expansionSeed": "윤태화"
-        },
-        {
-          "id": "daum-6",
-          "rank": 6,
-          "keyword": "방탄소년단 슈가 새해 인사",
-          "title": "방탄소년단 슈가 새해 인사",
-          "rawKeyword": "방탄소년단 슈가 새해 인사",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "daum",
-          "expansions": [
-            "방탄소년단 슈가",
-            "새해 인사말",
-            "새해인사",
-            "2027년 새해인사",
-            "방탄소년단 진",
-            "방탄소년단 뷔",
-            "방탄소년단 나무위키",
-            "방탄소년단 지민"
-          ],
-          "expansionSeed": "방탄소년단"
-        },
-        {
-          "id": "daum-7",
-          "rank": 7,
-          "keyword": "더 시즌즈 현봉식 임영웅 절친",
-          "title": "더 시즌즈 현봉식 임영웅 절친",
-          "rawKeyword": "더 시즌즈 현봉식 임영웅 절친",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
           "source": "daum",
           "expansions": [
             "임영웅 콘서트",
@@ -355,34 +320,34 @@
           "expansionSeed": "임영웅"
         },
         {
-          "id": "daum-8",
-          "rank": 8,
-          "keyword": "이하이 도끼 새해 볼뽀뽀",
-          "title": "이하이 도끼 새해 볼뽀뽀",
-          "rawKeyword": "이하이 도끼 새해 볼뽀뽀",
+          "id": "daum-6",
+          "rank": 6,
+          "keyword": "박건욱 마카오 공연 추가",
+          "title": "박건욱 마카오 공연 추가",
+          "rawKeyword": "박건욱 마카오 공연 추가",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 95,
           "source": "daum",
           "expansions": [
-            "도끼 이하이",
-            "이하이",
-            "신생아 볼뽀뽀",
-            "볼뽀뽀 프랑스",
-            "볼뽀뽀 하는 나라",
-            "볼뽀뽀 영어로",
-            "도끼 래퍼",
-            "도끼병"
+            "제베원 박건욱",
+            "박건욱 나무위키",
+            "서울 공연",
+            "공연 일정",
+            "크리스마스 공연",
+            "공연 예매",
+            "대구 공연",
+            "부산 공연"
           ],
-          "expansionSeed": "이하"
+          "expansionSeed": "박건욱"
         },
         {
-          "id": "daum-9",
-          "rank": 9,
+          "id": "daum-7",
+          "rank": 7,
           "keyword": "이정재 임세령 새해 맞이",
           "title": "이정재 임세령 새해 맞이",
           "rawKeyword": "이정재 임세령 새해 맞이",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 92,
+          "priority": 94,
           "source": "daum",
           "expansions": [
             "이정재 임세령",
@@ -397,25 +362,62 @@
           "expansionSeed": "이정재"
         },
         {
+          "id": "daum-8",
+          "rank": 8,
+          "keyword": "김민수 축구선수",
+          "title": "김민수 축구선수",
+          "rawKeyword": "김민수 축구선수",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "daum",
+          "expansions": [
+            "김민수 축구선수 연봉",
+            "김민수 축구선수 군대",
+            "김민수 축구선수 나무위키"
+          ],
+          "expansionSeed": "김민수 축구선수"
+        },
+        {
+          "id": "daum-9",
+          "rank": 9,
+          "keyword": "맛있는 녀석들",
+          "title": "맛있는 녀석들",
+          "rawKeyword": "맛있는 녀석들",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "daum",
+          "expansions": [
+            "맛있는 녀석들 가양동",
+            "맛있는 녀석들 한솥밥",
+            "맛있는 녀석들 한식다이닝",
+            "맛있는 녀석들1",
+            "맛있는 녀석들 편성표",
+            "맛있는 녀석들 pd",
+            "맛있는 녀석들 영식이형",
+            "맛있는 녀석들 차태현"
+          ],
+          "expansionSeed": "맛있는 녀석들"
+        },
+        {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "전현무계획5 김연자",
-          "title": "전현무계획5 김연자",
-          "rawKeyword": "전현무계획5 김연자",
+          "keyword": "남대문 시장",
+          "title": "남대문 시장",
+          "rawKeyword": "남대문 시장",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "전현무계획5 남양주",
-            "전현무계획5 소머리국밥",
-            "전현무계획5 한우",
-            "전현무계획5 칼국수",
-            "전현무계획5 2회",
-            "전현무계획5 안산 한우",
-            "전현무계획5 1회",
-            "전현무계획5 오리주물럭"
+            "남대문 시장 운영시간",
+            "남대문 시장 맛집",
+            "남대문 시장 맛집 리스트",
+            "남대문 시장 코스",
+            "남대문 시장 일요일 휴무",
+            "남대문 시장 주차장 꿀팁",
+            "남대문 시장 휴일",
+            "남대문 시장 쇼핑리스트"
           ],
-          "expansionSeed": "전현무계획5"
+          "expansionSeed": "남대문 시장"
         }
       ]
     },
@@ -426,99 +428,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "한준호 서울대 철학과",
-          "title": "한준호 서울대 철학과",
-          "rawKeyword": "한준호 서울대 철학과",
+          "keyword": "김민석 새해 첫날",
+          "title": "김민석 새해 첫날",
+          "rawKeyword": "김민석 새해 첫날",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "서울대 철학과",
-            "행안부장관 한준호",
-            "한준호 나무위키",
-            "한준호 학력",
-            "한준호 아나운서",
-            "한준호 프로필",
-            "한준호 가족",
-            "한준호의원"
+            "새해첫날",
+            "새해 첫날 음식",
+            "새해 첫날 데이트",
+            "새해 첫날 노래",
+            "새해 첫날 날씨",
+            "김민석 국무총리",
+            "멜로망스 김민석",
+            "김민석 동생"
           ],
-          "expansionSeed": "한준호"
+          "expansionSeed": "김민석"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "야구 랭킹 5위",
-          "title": "야구 랭킹 5위",
-          "rawKeyword": "야구 랭킹 5위",
+          "keyword": "굿파트너 2",
+          "title": "굿파트너 2",
+          "rawKeyword": "굿파트너 2",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "야구 fa",
-            "야구 순위",
-            "야구여왕 시즌3",
-            "야구 드라마",
-            "야구 일정",
-            "프로야구 fa",
-            "프로야구",
-            "야구골두"
+            "굿파트너2",
+            "굿파트너 2화 등장인물",
+            "굿파트너 2화",
+            "굿파트너 2 시간",
+            "굿파트너 2 은경아빠",
+            "굿파트너 2 몇시",
+            "굿파트너 2화 조연",
+            "굿파트너 2회"
           ],
-          "expansionSeed": "야구"
+          "expansionSeed": "굿파트너 2"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "성시경의 고막남친",
-          "title": "성시경의 고막남친",
-          "rawKeyword": "성시경의 고막남친",
+          "keyword": "임영웅",
+          "title": "임영웅",
+          "rawKeyword": "임영웅",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "더 시즌즈-성시경의 고막남친"
+            "임영웅 콘서트",
+            "임영웅 노래",
+            "임영웅 갤러리",
+            "임영웅 나무위키",
+            "임영웅 영화",
+            "임영웅 성시경",
+            "임영웅여자",
+            "임영웅 팬카페"
           ],
-          "expansionSeed": "성시경의 고막남친"
+          "expansionSeed": "임영웅"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "서울역 진입하던 선로",
-          "title": "서울역 진입하던 선로",
-          "rawKeyword": "서울역 진입하던 선로",
+          "keyword": "이정재 임세령 열애",
+          "title": "이정재 임세령 열애",
+          "rawKeyword": "이정재 임세령 열애",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "서울역 맛집",
-            "서울역 한정선",
-            "서울역 ktx",
-            "서울역 식당",
-            "서울역 놀거리",
-            "서울역 롯데아울렛",
-            "서울역 1호선",
-            "서울역 카페"
+            "이정재 임세령",
+            "임세령 이정재",
+            "이정재 화장품",
+            "이정재 피부",
+            "이정재 깡패",
+            "이정재 나무위키",
+            "이정재 정우성",
+            "이정재 영화"
           ],
-          "expansionSeed": "서울역"
+          "expansionSeed": "이정재"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "SBS 연기대상",
-          "title": "SBS 연기대상",
-          "rawKeyword": "SBS 연기대상",
+          "keyword": "쿠바 라울 카스트로",
+          "title": "쿠바 라울 카스트로",
+          "rawKeyword": "쿠바 라울 카스트로",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "sbs 연기대상",
-            "2026 sbs 연기대상 후보",
-            "2026 sbs 연기대상",
-            "2025 sbs 연기대상",
-            "sbs 연기대상 축하공연",
-            "sbs 연기대상 후보",
-            "sbs 연기대상 mc"
+            "라울 카스트로",
+            "쿠바 카스트로",
+            "카스트로 쿠바",
+            "쿠바 미국",
+            "미국 쿠바",
+            "쿠바 전쟁",
+            "쿠바 수도",
+            "미국 쿠바 전쟁"
           ],
-          "expansionSeed": "SBS 연기대상"
+          "expansionSeed": "쿠바"
         }
       ]
     },
@@ -1605,11 +1615,127 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "서범준, 알고 보니 남대문시장과 남다른 인연..\"母 아동복 장사\"",
+          "title": "서범준, 알고 보니 남대문시장과 남다른 인연..\"母 아동복 장사\"",
+          "rawKeyword": "서범준, 알고 보니 남대문시장과 남다른 인연..\"母 아동복 장사\"",
+          "description": "스타뉴스 최신 기사 · 서범준, 알고 보니 남대문시장과 남다른 인연..\"母 아동복 장사\"",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/02/2027010123594297467",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "남다른감자탕",
+            "남다른대구막창",
+            "남다른돈까스",
+            "남다른뜨개",
+            "남다른가게",
+            "남다른뜨개팝업",
+            "남다른막창",
+            "남다른집"
+          ],
+          "expansionSeed": "서범준",
+          "ago": "38분 전",
+          "agoMinutes": 38,
+          "publishedLabel": "2027-01-01T15:29:55.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010123594297467_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "서범준, 알고 보니 남대문시장과 남다른 인연..\"母 아동복 장사\" 최신 이슈와 핵심 내용 정리",
+              "home": "서범준, 알고 보니 남대문시장과 남다른 인연..\"母 아동복 장사\", 서범준, 알고 보니 남대문시장과 남다른 인연..\"母 아동복 장사\" 관련 확인할 점",
+              "topic": "서범준, 알고 보니 남대문시장과 남다른 인연..\"母 아동복 장사\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 서범준, 알고 보니 남대문시장과 남다른 인연..\"母 아동복 장사\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2027/01/02/2027010123594297467",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010123594297467_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "서범준, 알고 보니 남대문시장과 남다른 인연..\"母 아동복 장사\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2027-01-01T16:09:34.539Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "임영웅, 댄스 얼마나 민망했으면..\"늘 이번이 마지막이라 생각\"",
+          "title": "임영웅, 댄스 얼마나 민망했으면..\"늘 이번이 마지막이라 생각\"",
+          "rawKeyword": "임영웅, 댄스 얼마나 민망했으면..\"늘 이번이 마지막이라 생각\"",
+          "description": "스타뉴스 최신 기사 · 임영웅, 댄스 얼마나 민망했으면..\"늘 이번이 마지막이라 생각\"",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/02/2027010120571572757",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "댄스학원",
+            "댄스 연습실",
+            "댄스복",
+            "셔플댄스",
+            "라인댄스",
+            "이상댄스",
+            "폴댄스",
+            "줌바댄스"
+          ],
+          "expansionSeed": "임영웅",
+          "ago": "48분 전",
+          "agoMinutes": 48,
+          "publishedLabel": "2027-01-01T15:19:59.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010120571572757_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "임영웅, 댄스 얼마나 민망했으면..\"늘 이번이 마지막이라 생각\" 최신 이슈와 핵심 내용 정리",
+              "home": "임영웅, 댄스 얼마나 민망했으면..\"늘 이번이 마지막이라 생각\", 임영웅, 댄스 얼마나 민망했으면..\"늘 이번이 마지막이라 생각\" 관련 확인할 점",
+              "topic": "임영웅, 댄스 얼마나 민망했으면..\"늘 이번이 마지막이라 생각\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 임영웅, 댄스 얼마나 민망했으면..\"늘 이번이 마지막이라 생각\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2027/01/02/2027010120571572757",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010120571572757_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "임영웅, 댄스 얼마나 민망했으면..\"늘 이번이 마지막이라 생각\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2027-01-01T16:09:34.539Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
           "keyword": "임영웅, 절친 현봉식 향한 애정..\"동네 형 같아요\"",
           "title": "임영웅, 절친 현봉식 향한 애정..\"동네 형 같아요\"",
           "rawKeyword": "임영웅, 절친 현봉식 향한 애정..\"동네 형 같아요\"",
           "description": "스타뉴스 최신 기사 · 임영웅, 절친 현봉식 향한 애정..\"동네 형 같아요\"",
-          "priority": 100,
+          "priority": 98,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/02/2027010120565957684",
           "sourceLabel": "스타뉴스",
@@ -1624,8 +1750,8 @@
             "절친포핀"
           ],
           "expansionSeed": "임영웅",
-          "ago": "1분 전",
-          "agoMinutes": 1,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2027-01-01T15:06:34.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010120565957684_1.jpg",
           "insight": {
@@ -1661,13 +1787,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "이엘, 인왕산 3층 집 갤러리 못지않네..수백만원대 작가 작품 곳곳에",
           "title": "이엘, 인왕산 3층 집 갤러리 못지않네..수백만원대 작가 작품 곳곳에",
           "rawKeyword": "이엘, 인왕산 3층 집 갤러리 못지않네..수백만원대 작가 작품 곳곳에",
           "description": "스타뉴스 최신 기사 · 이엘, 인왕산 3층 집 갤러리 못지않네..수백만원대 작가 작품 곳곳에",
-          "priority": 99,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010123021044115",
           "sourceLabel": "스타뉴스",
@@ -1718,13 +1844,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "채리나, '강남 칼부림' 범인과 눈 마주쳤지만..\"그냥 지나치더라\"",
           "title": "채리나, '강남 칼부림' 범인과 눈 마주쳤지만..\"그냥 지나치더라\"",
           "rawKeyword": "채리나, '강남 칼부림' 범인과 눈 마주쳤지만..\"그냥 지나치더라\"",
           "description": "스타뉴스 최신 기사 · 채리나, '강남 칼부림' 범인과 눈 마주쳤지만..\"그냥 지나치더라\"",
-          "priority": 98,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010123184190075",
           "sourceLabel": "스타뉴스",
@@ -1775,13 +1901,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "전현무, 새해부터 한턱 제대로 쐈다..사비로 스튜디오 의자 '싹' 교체",
           "title": "전현무, 새해부터 한턱 제대로 쐈다..사비로 스튜디오 의자 '싹' 교체",
           "rawKeyword": "전현무, 새해부터 한턱 제대로 쐈다..사비로 스튜디오 의자 '싹' 교체",
           "description": "스타뉴스 최신 기사 · 전현무, 새해부터 한턱 제대로 쐈다..사비로 스튜디오 의자 '싹' 교체",
-          "priority": 97,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010123013559094",
           "sourceLabel": "스타뉴스",
@@ -1832,13 +1958,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "정은채, 수감 소감 중에 '카운트다운' 수모..\"멘트 마무리하고 싶어\"",
           "title": "정은채, 수감 소감 중에 '카운트다운' 수모..\"멘트 마무리하고 싶어\"",
           "rawKeyword": "정은채, 수감 소감 중에 '카운트다운' 수모..\"멘트 마무리하고 싶어\"",
           "description": "스타뉴스 최신 기사 · 정은채, 수감 소감 중에 '카운트다운' 수모..\"멘트 마무리하고 싶어\"",
-          "priority": 96,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010122175150263",
           "sourceLabel": "스타뉴스",
@@ -1889,13 +2015,13 @@
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "'전현무계획5' 곽준빈, 김연자에 \"현무 형보다 동생?\"..나이 듣고 깜짝",
           "title": "'전현무계획5' 곽준빈, 김연자에 \"현무 형보다 동생?\"..나이 듣고 깜짝",
           "rawKeyword": "'전현무계획5' 곽준빈, 김연자에 \"현무 형보다 동생?\"..나이 듣고 깜짝",
           "description": "스타뉴스 최신 기사 · '전현무계획5' 곽준빈, 김연자에 \"현무 형보다 동생?\"..나이 듣고 깜짝",
-          "priority": 95,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010120550140053",
           "sourceLabel": "스타뉴스",
@@ -1942,17 +2068,17 @@
               "'전현무계획5' 곽준빈, 김연자에 \"현무 형보다 동생?\"..나이 듣고 깜짝"
             ],
             "extraction": "playwright",
-            "collectedAt": "2027-01-01T14:09:50.626Z"
+            "collectedAt": "2027-01-01T16:09:34.539Z"
           }
         },
         {
-          "id": "issue-7",
-          "rank": 7,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "'36세' 고아라, 깜짝 럽스타그램?..새해 첫날 공개한 의문의 손 '♥'",
           "title": "'36세' 고아라, 깜짝 럽스타그램?..새해 첫날 공개한 의문의 손 '♥'",
           "rawKeyword": "'36세' 고아라, 깜짝 럽스타그램?..새해 첫날 공개한 의문의 손 '♥'",
           "description": "스타뉴스 최신 기사 · '36세' 고아라, 깜짝 럽스타그램?..새해 첫날 공개한 의문의 손 '♥'",
-          "priority": 94,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010122072473359",
           "sourceLabel": "스타뉴스",
@@ -1999,17 +2125,17 @@
               "'36세' 고아라, 깜짝 럽스타그램?..새해 첫날 공개한 의문의 손 '♥'"
             ],
             "extraction": "playwright",
-            "collectedAt": "2027-01-01T14:09:50.626Z"
+            "collectedAt": "2027-01-01T16:09:34.539Z"
           }
         },
         {
-          "id": "issue-8",
-          "rank": 8,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "'전현무계획5' 전현무, 목포 꼬리곰탕에 감탄 \"국물 보약이다\"",
           "title": "'전현무계획5' 전현무, 목포 꼬리곰탕에 감탄 \"국물 보약이다\"",
           "rawKeyword": "'전현무계획5' 전현무, 목포 꼬리곰탕에 감탄 \"국물 보약이다\"",
           "description": "스타뉴스 최신 기사 · '전현무계획5' 전현무, 목포 꼬리곰탕에 감탄 \"국물 보약이다\"",
-          "priority": 93,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010120541334085",
           "sourceLabel": "스타뉴스",
@@ -2056,125 +2182,11 @@
               "'전현무계획5' 전현무, 목포 꼬리곰탕에 감탄 \"국물 보약이다\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2027-01-01T14:09:50.626Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "유시은♥이관희, 새해 첫날 결혼 발표 \"서로에게 소중한 사람\"",
-          "title": "유시은♥이관희, 새해 첫날 결혼 발표 \"서로에게 소중한 사람\"",
-          "rawKeyword": "유시은♥이관희, 새해 첫날 결혼 발표 \"서로에게 소중한 사람\"",
-          "description": "스타뉴스 최신 기사 · 유시은♥이관희, 새해 첫날 결혼 발표 \"서로에게 소중한 사람\"",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010122025051301",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "새해첫날",
-            "새해 첫날 음식",
-            "새해 첫날 데이트",
-            "새해 첫날 노래",
-            "새해 첫날 날씨",
-            "새해 인사말",
-            "2027년 새해인사",
-            "새해 카운트다운"
-          ],
-          "expansionSeed": "새해",
-          "ago": "2027.01.01 ・ 22:11",
-          "publishedLabel": "2027-01-01T13:11:09.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010122025051301_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "유시은♥이관희, 새해 첫날 결혼 발표 \"서로에게 소중한 사람\" 최신 이슈와 핵심 내용 정리",
-              "home": "유시은♥이관희, 새해 첫날 결혼 발표 \"서로에게 소중한 사람\", 유시은♥이관희, 새해 첫날 결혼 발표 \"서로에게 소중한 사람\" 관련 확인할 점",
-              "topic": "유시은♥이관희, 새해 첫날 결혼 발표 \"서로에게 소중한 사람\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 유시은♥이관희, 새해 첫날 결혼 발표 \"서로에게 소중한 사람\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010122025051301",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010122025051301_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "유시은♥이관희, 새해 첫날 결혼 발표 \"서로에게 소중한 사람\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2027-01-01T14:09:50.626Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "이서진, 한지민 앞 무릎 꿇고 뒷목까지 잡혔다..눈물 훔치며 '굴욕'",
-          "title": "이서진, 한지민 앞 무릎 꿇고 뒷목까지 잡혔다..눈물 훔치며 '굴욕'",
-          "rawKeyword": "이서진, 한지민 앞 무릎 꿇고 뒷목까지 잡혔다..눈물 훔치며 '굴욕'",
-          "description": "스타뉴스 최신 기사 · 이서진, 한지민 앞 무릎 꿇고 뒷목까지 잡혔다..눈물 훔치며 '굴욕'",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010121154339114",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "이서진 한지민",
-            "한지민 최정훈",
-            "한지민 나무위키",
-            "한지민 잔나비",
-            "한지민 이서진",
-            "한지민 가방",
-            "한지민 의사",
-            "한지민 드라마"
-          ],
-          "expansionSeed": "이서진",
-          "ago": "2027.01.01 ・ 22:05",
-          "publishedLabel": "2027-01-01T13:05:05.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010121154339114_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "이서진, 한지민 앞 무릎 꿇고 뒷목까지 잡혔다..눈물 훔치며 '굴욕' 최신 이슈와 핵심 내용 정리",
-              "home": "이서진, 한지민 앞 무릎 꿇고 뒷목까지 잡혔다..눈물 훔치며 '굴욕', 이서진, 한지민 앞 무릎 꿇고 뒷목까지 잡혔다..눈물 훔치며 '굴욕' 관련 확인할 점",
-              "topic": "이서진, 한지민 앞 무릎 꿇고 뒷목까지 잡혔다..눈물 훔치며 '굴욕'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 이서진, 한지민 앞 무릎 꿇고 뒷목까지 잡혔다..눈물 훔치며 '굴욕'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010121154339114",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010121154339114_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "이서진, 한지민 앞 무릎 꿇고 뒷목까지 잡혔다..눈물 훔치며 '굴욕'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2027-01-01T14:09:50.626Z"
+            "collectedAt": "2027-01-01T16:09:34.539Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2027-01-01T15:11:41.756Z"
+  "updatedAt": "2027-01-01T16:11:31.986Z"
 }
