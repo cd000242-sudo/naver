@@ -15,6 +15,22 @@ test('a broad query alone must not validate an unrelated question and travel get
   assert.match(a.lead,/소풍 공원/);
 });
 const q=(title)=>({title,link:'https://kin.naver.com/qna/detail.naver?docId=5'});
+test('a shopping channel schedule cannot turn product instructions into a TV guide',()=>{
+ const item={keyword:'씨드비 물염색 방법',topic:'패션·미용',extra:{items:[{keyword:'씨드비 물염색 홈쇼핑 일정',searchVolume:20}]}};
+ const samples=Array.from({length:10},(_,i)=>'씨드비 물염색 사용 후기 '+i);
+ const unsupported=planAngle(item,samples);
+ assert.doesNotMatch(unsupported.title,/시청|공개 일정/);
+ assert.ok(!unsupported.confidence);
+ const question=q('씨드비 물염색은 염색 부작용(알레르기)이 없나요?');
+ const plan=planAngle({...item,kinTop:[question]},samples);
+ assert.equal(plan.question?.title,question.title);
+ assert.match(plan.title,/주의사항/);assert.match(plan.steps.join(' '),/설명서/);
+ assert.doesNotMatch(plan.title,/시청|홈쇼핑|부작용 없/);
+ const other=planAngle({keyword:'솜빛 운동화',topic:'패션·미용',extra:{items:[{keyword:'솜빛 운동화 판매 일정',searchVolume:140}]}},samples);
+ assert.doesNotMatch(other.title,/시청/);
+ const broadcast=planAngle({keyword:'별빛 여름',topic:'드라마',extra:{items:[{keyword:'별빛 여름 방송 일정',searchVolume:140}]}},samples);
+ assert.match(broadcast.title,/시청/);
+});
 test('uses measured refill interest, names the tradeoff, shows evidence and gives an inline draft',()=>{
   const a=readerPlan(product,titles);
   assert.equal(a.mentions,1);

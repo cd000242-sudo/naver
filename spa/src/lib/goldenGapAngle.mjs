@@ -98,6 +98,8 @@ export function planAngle(item,titles) {
   const detail=[/서류|증빙|발급/,/대상|예외|제외|자격/,/주차|동선|대중교통/,/취소|환불|변경/,/추가 비용|총액|조건|할인 종료/,/막힐|해결|오류|안될/,/초반|초보|실수/,/공개일|시청|일정/,/공식|출처|기준/,/용도|선택|장단점/];
   const options=themes.flatMap(([re,text,angle,steps],index)=>{
     const [intent,intro,headings]=frames[index];
+    // A sales or application schedule alone is not evidence of viewing intent.
+    if(index===7&&!re.test(kw)&&!/방송|영화|드라마|애니|예능|중계|시리즈|다큐/.test(item.topic+' '+kw))return [];
     const evidence=evidenceFor(sources.filter(s=>intent.test(key(s.text).replace(key(kw),''))),intent);
     const {question,word}=evidence||{};
     const direct=re.test(kw);

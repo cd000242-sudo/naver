@@ -10,6 +10,7 @@ const modifiers=/^(?:\d{4}|가격|단점|신청|후기|장점|사용법|장단�
 function sameTask(keyword,text) {
   const kw=compact(keyword);
   const related=compact(text);
+  if(/방법$|사용법$|하는법$/.test(kw)&&!/홈쇼핑|방송|구매|예매|주문|시청/.test(kw)&&/홈쇼핑|편성표|방송일정|판매일정/.test(related))return false;
   if(/단점$|비추$/.test(kw)){
     if(/와이퍼/.test(kw)&&/리필|고무만|교체|호환|규격|어댑터|차종|연식|사이즈/.test(related))return true;
     return /단점|비추|불편|불만|후회|안맞|반품|불량|고장|소음|누수/.test(related.replace(kw,''));
