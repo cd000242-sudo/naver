@@ -6,6 +6,7 @@ import { createRequire } from 'node:module';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import * as api from '../src/lib/goldenGap.mjs';
+import * as speed from '../src/lib/goldenSpeed.mjs';
 
 const require=createRequire(import.meta.url);
 const src=fs.readFileSync(new URL('../src/components/leword/seat/GoldenTabWithSeats.tsx',import.meta.url),'utf8');
@@ -16,6 +17,7 @@ function render(view,member) {
   const exports={};
   new Function('require','exports',outputText)(id=>{
     if(id==='react-router-dom')return {useSearchParams:()=>[new URLSearchParams(view),()=>{}]};
+    if(id.endsWith('/goldenSpeed.mjs'))return speed;
     if(id==='./GoldenGaps')return {default:({topic})=>'GAP_PICKS '+topic};
     if(id==='./TomorrowTab')return {default:()=>'TOMORROW_PICKS'};
     if(id==='../GoldenTab')return {default:()=>'ORIGINAL_BOARD'};

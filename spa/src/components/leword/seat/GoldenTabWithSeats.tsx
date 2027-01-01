@@ -1,4 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { createGoldenSession } from '../../../lib/goldenSpeed.mjs';
+import { tomorrowNotes } from '../../../lib/tomorrowNotes';
 import { useSearchParams } from 'react-router-dom';
 import GoldenGaps from './GoldenGaps';
 import TomorrowTab from './TomorrowTab';
@@ -14,6 +16,18 @@ export default function GoldenTabWithSeats({ member, login, children, ...props }
     const gap = params.get('view') === 'gaps';
     const tomorrow = params.get('view') === 'tomorrow';
     const basic = !gap && !tomorrow;
+    // LewordPage keys this parent by the signed-in user. Discard on logout.
+    const session = useMemo(()=>member ? createGoldenSession(fetch,Date.now,tomorrowNotes) : null,[member]);
+    const warm = (view:'gaps'|'tomorrow')=>{ if(session) void session.warm(view); };
+    useEffect(()=>{
+        if(!session || document.hidden || (navigator as Navigator & {connection?:{saveData?:boolean}}).connection?.saveData)return;
+        const id=window.setTimeout(()=>{
+            if(document.hidden)return;
+            if(!gap)void session.warm('gaps');
+            if(!tomorrow)void session.warm('tomorrow');
+        },basic?400:1200);
+        return ()=>clearTimeout(id);
+    },[session,basic,gap,tomorrow]);
     const topic = (params.get('gapTopic') || '').slice(0,40);
     function setTopic(value:string) {
         const next=new URLSearchParams(params);
@@ -33,18 +47,18 @@ export default function GoldenTabWithSeats({ member, login, children, ...props }
     const [seatPick, setSeatPick] = useState<SeatView | null>(null);
     useEffect(() => {
         let alive = true;
-        if (!tomorrow) void loadKeywordEnrich().then((map) => { if (alive) setEnrich(map); });
+        if (basic) void loadKeywordEnrich().then((map) => { if (alive) setEnrich(map); });
         if (basic) void loadSeats().then((map) => { if (alive) setSeats(map); });
         return () => { alive = false; };
     }, [basic,tomorrow]);
     return <>
         <div className="gg-tabs" role="group" aria-label="리더남 전용 황금키워드">
             <button type="button" aria-pressed={basic} onClick={()=>select('')}>기본 황금</button>
-            <button type="button" aria-pressed={gap} onClick={()=>select('gaps')}>빈자리 실시간 황금</button>
-            <button type="button" aria-pressed={tomorrow} onClick={()=>select('tomorrow')}>내일 유입 선점</button>
+            <button type="button" aria-pressed={gap} onPointerEnter={()=>warm('gaps')} onFocus={()=>warm('gaps')} onClick={()=>select('gaps')}>빈자리 실시간 황금</button>
+            <button type="button" aria-pressed={tomorrow} onPointerEnter={()=>warm('tomorrow')} onFocus={()=>warm('tomorrow')} onClick={()=>select('tomorrow')}>내일 유입 선점</button>
         </div>
         {basic && children}
-        {!basic ? member ? tomorrow ? <TomorrowTab/> : <GoldenGaps enrich={enrich} topic={topic} setTopic={setTopic} /> :
+        {!basic ? session ? tomorrow ? <TomorrowTab session={session}/> : <GoldenGaps key={topic} session={session} topic={topic} setTopic={setTopic} /> :
             <div className="gg-empty">{tomorrow?'내일 유입 선점':'실시간 빈자리 분석'}은 회원 전용입니다. <button type="button" onClick={login}>로그인</button></div>
             : <GoldenTab {...props} enrich={enrich} seats={seats} seatPick={seatPick} onSeatPick={setSeatPick} />}
     </>;

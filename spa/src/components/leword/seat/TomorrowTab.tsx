@@ -1,34 +1,17 @@
 import { useEffect, useMemo, useState } from 'react';
 import { fetchKeywordDocs, fetchKeywordFrontal, fetchKeywordVolumes } from '../../../lib/keywordApi';
-import { parseKeywordEnrich } from '../../../lib/keywordEnrich.mjs';
-import { loadTitleSamples, type TitleSample } from '../../../lib/goldenGap.mjs';
-import { evaluateTomorrow, sortTomorrow, targetDay, titleKeys, tomorrowSeeds, type TomorrowResult, type TomorrowSeed } from '../../../lib/goldenTomorrow.mjs';
+import { mergeSamples, type GoldenSession, type Count } from '../../../lib/goldenSpeed.mjs';
+import { LIVE_TTL, type TitleSample } from '../../../lib/goldenGap.mjs';
+import { evaluateTomorrow, sortTomorrow, targetDay, titleKeys, type TomorrowResult, type TomorrowSeed } from '../../../lib/goldenTomorrow.mjs';
 import { stamp } from './GapCard';
-import { tomorrowNotes } from '../../../lib/tomorrowNotes';
+
 
 const kinds={calendar:'고정일',event:'예정 일정',weekday:'같은 요일 반복',weekend:'주말 시즌',trend:'상승세 지속 후보'};
 const number=(n?:number|null)=>typeof n==='number'&&Number.isSafeInteger(n)&&n>0?n.toLocaleString('ko-KR'):'미확인';
-type Count={vol?:number;docs?:number;many?:boolean;asOf?:string};
 type Samples=Map<string,TitleSample>;
 const volumeKey=(s:string)=>s.toUpperCase().replace(/\s+/g,'');
 const batchSize=5;
 
-async function readBoard(signal:AbortSignal) {
-    const missing:string[]=[];
-    const data=await Promise.all(['upcoming-topics','preemption-board','seasonal-keywords','keyword-enrich'].map(async(name,i)=>{
-        try{
-            const r=await fetch('/data/'+name+'.json',{cache:'no-cache',signal});
-            if(!r.ok)throw Error('http');
-            const raw=await r.json();
-            if(!raw || (i===3?!raw.entries:!Array.isArray(raw[['cards','rows','topics'][i]])))throw Error('data');
-            return raw;
-        }catch{
-            missing.push(['예정 일정','최근 검색 추이','시즌 키워드','검색 수요'][i]);
-            return null;
-        }
-    }));
-    return {pool:tomorrowSeeds({upcoming:data[0],board:data[1],seasonal:data[2],enrich:parseKeywordEnrich(data[3]),notes:tomorrowNotes}),missing};
-}
 function TomorrowCard({item:r,metric,day}:{item:TomorrowResult;metric?:Count;day:string}){
     const [copied,mark]=useState('');
     const {base,tight,brief,angle}=r;
@@ -91,30 +74,58 @@ function TomorrowCard({item:r,metric,day}:{item:TomorrowResult;metric?:Count;day
     </article>;
 }
 
-function TomorrowView({now}:{now:number}){
+function TomorrowView({now,session}:{now:number;session:GoldenSession}){
     const day=targetDay(now);
-    const [pool,setPool]=useState<TomorrowSeed[]>([]);
-    const [missing,setMissing]=useState<string[]>([]);
-    const [reading,setReading]=useState(true);
+    const [initial]=useState(()=>session.peek('tomorrow'));
+    const [pool,setPool]=useState<TomorrowSeed[]>(initial?.pool??[]);
+    const [missing,setMissing]=useState<string[]>(initial?.missing??[]);
+    const [reading,setReading]=useState(!initial);
     const [filter,setFilter]=useState('');
     const [topic,setTopic]=useState('');
     const [shown,setShown]=useState(batchSize);
-    const [samples,setSamples]=useState<Samples>(()=>new Map());
-    const [metrics,setMetrics]=useState<Map<string,Count>>(()=>new Map());
+    const [samples,setSamples]=useState<Samples>(()=>initial?.samples??new Map());
+    const [metrics,setMetrics]=useState<Map<string,Count>>(()=>new Map([...session.metrics].filter(([,v])=>now>=v.at&&now-v.at<LIVE_TTL)));
+    const [round,setRound]=useState(0);
+    const [resume,setResume]=useState(0);
     const [retrying,setRetrying]=useState(0);
     const [reload,setReload]=useState(0);
 
     useEffect(()=>{
-        let alive=true;
-        const ctrl=new AbortController();
-        const timer=window.setTimeout(()=>ctrl.abort(),20000);
-        void readBoard(ctrl.signal).then(result=>{
+        let alive=true,last=0,pending=false;
+        const read=async(first=false)=>{
+            if(pending||!first&&document.hidden)return;
+            const time=Date.now();
+            if(!first&&time-last<5*60000){
+                setSamples(old=>{
+                    const next=mergeSamples(old,new Map(),time);
+                    return next.size===old.size?old:next;
+                });
+                setRound(v=>v+1);
+                return;
+            }
+            pending=true;
+            const result=await session.read('tomorrow',first&&reload>0);
             if(!alive)return;
+            last=Date.now();pending=false;
             setPool(result.pool);setMissing(result.missing);setReading(false);
-            if(!result.pool.some(r=>(!filter||r.kind===filter)&&(!topic||r.topic===topic))){setTopic('');setFilter('');}
-        }).finally(()=>clearTimeout(timer));
-        return ()=>{alive=false;clearTimeout(timer);ctrl.abort();};
-    },[reload]);
+            setSamples(old=>mergeSamples(old,result.samples,last));
+            setMetrics(old=>new Map([...old].filter(([key])=>{
+                const m=session.metrics.get(key);
+                return m&&last>=m.at&&last-m.at<LIVE_TTL;
+            })));
+        };
+        const tick=()=>void read();
+        const onVisibility=()=>{if(!document.hidden){tick();setResume(v=>v+1);}};
+        void read(true);
+        const timer=window.setInterval(tick,60000);
+        document.addEventListener('visibilitychange',onVisibility);
+        return ()=>{alive=false;clearInterval(timer);document.removeEventListener('visibilitychange',onVisibility);};
+    },[reload,session]);
+    useEffect(()=>{
+        if(!reading&&pool.length&&!pool.some(r=>(!filter||r.kind===filter)&&(!topic||r.topic===topic))){
+            setTopic('');setFilter('');
+        }
+    },[pool,filter,topic,reading]);
 
     const matching=useMemo(()=>pool.filter(r=>!filter||filter===r.kind),[pool,filter]);
     const selected=useMemo(()=>matching.filter(r=>!topic||topic===r.topic),[matching,topic]);
@@ -123,38 +134,38 @@ function TomorrowView({now}:{now:number}){
     const countQuery=visible.filter(r=>!metrics.has(r.niche)).map(r=>r.niche).slice(0,10).join('\n');
     // Queries are keyed independently so the title scan does not wait for a count service.
     useEffect(()=>{
-        if(reading||!titleQuery)return;
+        if(reading||!titleQuery||document.hidden)return;
         let alive=true;
         const batch=titleQuery.split('\n').map(keyword=>({keyword}));
-        const timer=window.setTimeout(()=>{
-            void loadTitleSamples(batch,fetchKeywordFrontal,(part,n)=>{
-                if(!alive)return;
-                setRetrying(n);
-                setSamples(old=>new Map([...old,...part]));
-            },()=>alive&&!document.hidden);
-        },200);
-        return ()=>{alive=false;clearTimeout(timer);};
-    // A partial publish changes titleQuery while the same batch is repairing
-    // missing rows. Only a new selection should start another title request.
-    },[visible,reading]);
+        void session.scan(batch,fetchKeywordFrontal,(part,n)=>{
+            setRetrying(n);
+            setSamples(old=>new Map([...old,...part]));
+        },()=>alive).finally(()=>{
+            // A manual refresh after "more" can have several batches of ten.
+            if(alive)setRound(v=>v+1);
+        });
+        return ()=>{alive=false;};
+    // Only advance after an entire batch, including its partial retries.
+    },[visible,reading,round,session]);
 
     useEffect(()=>{
-        if(!countQuery||reading)return;
+        if(!countQuery||reading||document.hidden)return;
         let alive=true;
         const keys=countQuery.split('\n');
-        const timer=window.setTimeout(()=>{
-            void Promise.all([fetchKeywordVolumes(keys).catch(()=>null),fetchKeywordDocs(keys).catch(()=>null)]).then(([v,d])=>{
+        void Promise.all([fetchKeywordVolumes(keys).catch(()=>null),fetchKeywordDocs(keys).catch(()=>null)]).then(([v,d])=>{
                 if(!alive)return;
                 const part=new Map<string,Count>();
                 for(const k of keys){
                     const many=d?.data?.many?.includes(k);
                     part.set(k,{vol:v?.data?.volumes?.[volumeKey(k)],docs:many?undefined:d?.data?.docs?.[k],many,asOf:d?.data?.countedAt?.[k]});
                 }
+                for(const [key,value] of part){
+                    if(value.vol!=null||value.docs!=null||value.many)session.metrics.set(key,{...value,at:Date.now()});
+                }
                 setMetrics(old=>new Map([...old,...part]));
-            });
-        },200);
-        return ()=>{alive=false;clearTimeout(timer);};
-    },[countQuery,reading]);
+        });
+        return ()=>{alive=false;};
+    },[countQuery,reading,session,resume]);
     const results=sortTomorrow(visible.filter(r=>samples.has(r.keyword)&&samples.has(r.niche))
         .map(r=>evaluateTomorrow(r,samples.get(r.keyword)?.result,samples.get(r.niche)?.result)));
     const open=results.filter(r=>r.state==='open'), busy=results.filter(r=>r.state==='busy'), pending=results.filter(r=>r.state==='pending');
@@ -188,13 +199,18 @@ function TomorrowView({now}:{now:number}){
             <p>두 검색어에서 각각 상위 제목 8개 이상을 확인하고, 제안한 내용을 내건 제목이 양쪽 각각 2개 이하이며 틈새어의 모든 단어를 넣은 제목이 2개 이하일 때 빈자리로 표시합니다. 실제 글 본문과 순위는 다를 수 있습니다. 월 검색량은 내일 방문자 예측치가 아닙니다.</p></details>
         </div>
         {!reading&&!visible.length&&<p className="gg-empty">다음 날과 연결할 근거가 충분한 후보가 없습니다. 다른 근거나 새 자료를 확인해 주세요.</p>}
+        {titleQuery&&!open.length&&!busy.length&&<div className="gg-preview" role="status">
+            <b>상위 제목 비교 중</b>
+            {visible.filter(r=>!samples.has(r.keyword)||!samples.has(r.niche)).slice(0,3).map(r=>
+                <div key={r.keyword}><strong>{r.niche}</strong><span>{kinds[r.kind]} · {r.topic}</span></div>)}
+        </div>}
         {open.map(render)}
-        {busy.length>0&&<details className="gg-hold" open={!open.length&&!titleQuery}><summary>경쟁이 많은 주제 {busy.length}개 · 다른 작성 방향 보기</summary>{busy.map(render)}</details>}
+        {busy.length>0&&<details className="gg-hold" open={!open.length}><summary>경쟁이 많은 주제 {busy.length}개 · 다른 작성 방향 보기</summary>{busy.map(render)}</details>}
         {pending.length>0&&<details className="gg-hold"><summary>표본이 부족한 주제 {pending.length}개</summary>{pending.map(render)}</details>}
         {shown<selected.length&&<button className="gg-more" type="button" disabled={!!titleQuery} onClick={()=>setShown(n=>n+batchSize)}>다음 후보 {Math.min(batchSize,selected.length-shown)}개 비교</button>}
     </section>;
 }
-export default function TomorrowTab(){
+export default function TomorrowTab({session}:{session:GoldenSession}){
     const [now,setNow]=useState(Date.now);
     useEffect(()=>{
         const tick=()=>{if(!document.hidden)setNow(Date.now());};
@@ -202,5 +218,5 @@ export default function TomorrowTab(){
         document.addEventListener('visibilitychange',tick);
         return ()=>{clearInterval(timer);document.removeEventListener('visibilitychange',tick);};
     },[]);
-    return <TomorrowView key={targetDay(now).key} now={now}/>;
+    return <TomorrowView key={targetDay(now).key} now={now} session={session}/>;
 }

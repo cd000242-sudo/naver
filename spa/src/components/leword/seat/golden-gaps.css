@@ -2,6 +2,10 @@
 .gg-tabs { display:grid; grid-template-columns:1fr 1.35fr 1.2fr; margin:0 0 18px; border-bottom:2px solid var(--gg-ink); }
 .gg-tabs button:nth-child(3):not([aria-pressed=true]) { color:#69500a; background:#fff6d8; }
 .gg-tomorrow .gg-head { border-top:4px solid var(--gg-green); }
+.gg-preview { border:1px solid var(--gg-line); border-radius:12px; padding:14px 18px; background:white; }
+.gg-preview>b { display:block; color:var(--gg-green); margin-bottom:8px; font-size:14px; }
+.gg-preview>div { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:2px 12px; padding:9px 0; border-top:1px solid var(--gg-line); }
+.gg-preview span { font-size:14px; color:var(--gg-muted); }
 .gg-tomorrow .gg-when { font-weight:750; margin:9px 0; color:var(--gg-green); }
 .gg-tomorrow .gg-card .gg-title strong { display:block; font-size:clamp(18px,2vw,23px); }
 .gg-tomorrow .gg-title small { display:block; margin-bottom:4px; }
