@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T10:11:08.384Z",
+ "builtAt": "2027-01-01T10:21:13.310Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "서울대 구글 메일 해킹",
+   "keyword": "한준호 서울대 철학과 행안부 사과",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 10,
+   "articles90": 15,
    "recent20": 1,
-   "press": 9,
+   "press": 15,
    "firstArticleAt": "2027-01-01T08:52:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "서울대 이메일 해킹…학적정보 노출도 2년 가까이 몰라(종합)",
-     "press": "newsis.com",
+     "title": "한준호, 이번엔 '서울대 철학과?'...행안부 \"장관 프로필 수정 중 노출\"",
+     "press": "jasm.co.kr",
      "publishedAt": "2027-01-01T10:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419730?sid=102"
+     "link": "https://www.jasm.co.kr/news/view/329719/?sc=Naver"
     },
     {
-     "title": "서울대, 한 달 만에 또 개인정보 유출…메일 업체 해킹",
-     "press": "etoday.co.kr",
-     "publishedAt": "2027-01-01T09:46:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2667580"
+     "title": "한준호 이번엔 “서울대 철학과 학사”?…행안부 홈피 황당 실수",
+     "press": "seoul.co.kr",
+     "publishedAt": "2027-01-01T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003714228?sid=102"
     },
     {
-     "title": "객원교수 실수로…서울대생 1974명 정보 23개월간 노출돼",
-     "press": "hankyung.com",
-     "publishedAt": "2027-01-01T09:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005372309?sid=102"
+     "title": "서울대 철학과? 한준호 장관 영문 프로필에 전임 장관 학력 표기 행안부...",
+     "press": "public25.com",
+     "publishedAt": "2027-01-01T09:40:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=61566"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2027-01-01T09:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "프로배구 대한항공, 삼성화재 3-0 제압…하루 만에 2위 복귀",
+     "press": "g-enews.com",
+     "publishedAt": "2027-01-01T10:20:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202701011918002833056c162803_1"
+    },
     {
      "title": "'오드리아나 19점' 최하위 SOOP, 풀세트 끝 GS칼텍스 제압…창단 첫 연승",
      "press": "stoo.com",
@@ -65,22 +71,80 @@
      "press": "jemin.com",
      "publishedAt": "2027-01-01T09:50:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=856784"
-    },
-    {
-     "title": "‘16점이나 덜 내고도 승리’ SOOP…디펜딩 챔피언 잡고 창단 첫 연승",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-01T09:48:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/119/0003173205"
     }
    ]
   },
   {
-   "keyword": "DB 4연패 탈출",
+   "keyword": "문재인 전 대통령 예방한 민주당 지도부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2027-01-01T08:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스추적] 여권 위기감…새해 반전 꾀하는 민주당",
+     "press": "mbn.co.kr",
+     "publishedAt": "2027-01-01T10:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985126?sid=100"
+    },
+    {
+     "title": "이 대통령, 현충원 참배로 새해 시작…“양극화 해소로 민생 역전”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-01T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324530?sid=100"
+    },
+    {
+     "title": "문재인 “당내 분란에 성과 묻혀 아쉬워”…김민석 “화합하겠다”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-01T09:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324528?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁",
+   "sources": [
+    "google"
+   ],
+   "articles90": 13,
+   "recent20": 7,
+   "press": 8,
+   "firstArticleAt": "2027-01-01T08:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁 국민의힘 대표, 무료급식소 찾아 떡국 나눔 배식봉사",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-01T10:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014419732?sid=100"
+    },
+    {
+     "title": "새해 첫 날 무료 급식소 찾은 장동혁 대표",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-01T10:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014419735?sid=100"
+    },
+    {
+     "title": "장동혁 국민의힘 대표, 새해맞이 사랑의 떡국 나눔 배식봉사",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-01T10:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014419731?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "4연패 탈출 DB",
    "sources": [
     "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2027-01-01T09:07:00.000Z",
    "exclusive": false,
@@ -107,81 +171,23 @@
    ]
   },
   {
-   "keyword": "장동혁",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T08:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새해 첫날 장동혁 때렸다…오세훈 “윤리위·법원 정치 지양하라” [지...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-01T09:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324529?sid=121"
-    },
-    {
-     "title": "[맞수토론] 버티는 장동혁? 아니면 새 흐름?…국민의힘 얼굴, 과연 누가",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-01T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528425?sid=100"
-    },
-    {
-     "title": "신년인사회 생략한 장동혁 \"8월까지 임기 채울 것\"…사퇴 요구에 꿈쩍 ...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2027-01-01T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985117?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 영문 프로필 오류",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T08:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 장관 영문 프로필 오류...행안부 \"수정 중인 파일 노출\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T09:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454931?sid=102"
-    },
-    {
-     "title": "'학력 누락' 사과한 한준호, 영문 프로필에 '서울대 철학과' 표기 오류",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2027-01-01T09:10:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/01/2027010150068.html"
-    },
-    {
-     "title": "한준호 이번엔 ‘서울대 철학과’?…행안부 “전임 장관 프로필 남은 것...",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-01T09:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005785847?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "김밥",
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2027-01-01T09:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김밥 한 줄 사 먹으려다 “이 가격 맞아요?”…만원 한 장으로 먹을 수...",
+     "press": "sedaily.com",
+     "publishedAt": "2027-01-01T10:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004698736?sid=102"
+    },
     {
      "title": "지난해 김밥값 5.4%↑…1만 원 이하 메뉴 3개 뿐",
      "press": "news.kbs.co.kr",
@@ -193,12 +199,6 @@
      "press": "newsclaim.co.kr",
      "publishedAt": "2027-01-01T09:40:00.000Z",
      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089642"
-    },
-    {
-     "title": "\"김밥 한 줄 3,923원…가격표 멈춘 채 4,000원 문턱\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-01T09:16:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798711"
     }
    ]
   },
@@ -233,75 +233,11 @@
      "link": "http://www.4th.kr/news/articleView.html?idxno=2125363"
     }
    ]
-  },
-  {
-   "keyword": "김정은, 신년 행사 참석",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T09:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北, 김정은 참석 대규모 신년공연…딸 주애 올해도 중앙석에",
-     "press": "ajunews.com",
-     "publishedAt": "2027-01-01T10:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20270101185719314"
-    },
-    {
-     "title": "北, 5월1일경기장서 대규모 신년 행사…김주애 또 정중앙 '존재감'",
-     "press": "jnilbo.com",
-     "publishedAt": "2027-01-01T09:45:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102248"
-    },
-    {
-     "title": "北 올해도 김정은 참석 대대적 신년공연…주애, 관람석 중앙에(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-01T09:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016531845?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "육군 새해 첫 사격",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T08:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "육군, 정미년 새해 첫날 철원서 K9 12문 '전투형 포탄사격'",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-01T09:41:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270101000199"
-    },
-    {
-     "title": "K9 자주포 12문 일제히 사격‥육군, 새해 첫 포탄 사격훈련",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-01T09:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545797?sid=100"
-    },
-    {
-     "title": "새해 첫날 철원서 K9 자주포 12문 일제히 불 뿜었다",
-     "press": "the-today.com",
-     "publishedAt": "2027-01-01T08:46:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=96035"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 714,
+  "flagged": 717,
   "matched": 304,
   "avgLeadMin": 369,
   "recent": [
