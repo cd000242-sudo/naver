@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T23:16:22.790Z",
+ "builtAt": "2027-01-01T23:26:27.065Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "이란 테헤란 마슈하드 폭발음",
+   "keyword": "이란 테헤란 폭발음",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 38,
-   "recent20": 20,
-   "press": 31,
+   "articles90": 59,
+   "recent20": 23,
+   "press": 40,
    "firstArticleAt": "2027-01-01T22:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 미군, 트럼프 지시에 이란 공습 개시…\"테헤란서 폭발음\"",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2027-01-01T23:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124965?sid=104"
+     "title": "미국·이스라엘 이란 공습... 새해 첫날 테헤란 마슈하드 등 곳곳서 폭발...",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-01T23:24:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97859"
     },
     {
-     "title": "[속보] AFP \"이란 테헤란·제2도시 마슈하드서 폭발음\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-01T23:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941964?sid=104"
+     "title": "[속보] 미국, 트럼프 지시로 이란 공습 개시…테헤란에 폭발음",
+     "press": "dgmbc.com",
+     "publishedAt": "2027-01-01T23:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/657/0000059347?sid=104"
     },
     {
-     "title": "美·이스라엘, 새해 첫날 이란 공습 재개…테헤란 등서 폭발음",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-01T23:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004226009?sid=104"
+     "title": "美·이스라엘, 이란 공습 재개…테헤란·마슈하드서 폭발",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-01T23:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433773?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 이란 공격 재개 검토",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2027-01-01T22:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 승인에 美·이스라엘 이란 공격 재개…중동 긴장 재고조(상보)",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-01T23:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377272?sid=104"
+    },
+    {
+     "title": "美·이스라엘, 새해 첫날 이란 공습 재개…테헤란서 폭발음",
+     "press": "etoday.co.kr",
+     "publishedAt": "2027-01-01T23:18:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2667602"
+    },
+    {
+     "title": "美·이스라엘, 이란 공습 재개 보도 … 테헤란 등서 폭발음",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2027-01-01T23:04:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250004.html"
     }
    ]
   },
@@ -48,7 +80,7 @@
     "google"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2027-01-01T22:02:00.000Z",
    "exclusive": false,
@@ -75,76 +107,12 @@
    ]
   },
   {
-   "keyword": "트럼프 이란 공격 재개 검토",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T21:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美·이스라엘, 이란 공습 재개 보도 … 테헤란 등서 폭발음",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2027-01-01T23:04:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250004.html"
-    },
-    {
-     "title": "[속보] 미, 이스라엘과 함께 이란 표적 공습",
-     "press": "joongang.co.kr",
-     "publishedAt": "2027-01-01T22:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576791?sid=104"
-    },
-    {
-     "title": "영국, 미 이란 공습설에 외교관 일시 철수...\"안보상황 고려\"",
-     "press": "womennews.co.kr",
-     "publishedAt": "2027-01-01T22:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000143185?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "나 혼자 산다 이엘",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T21:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이엘 \"프리랜서라 긴장도 높았는데\"...라디오DJ가 준 안정감 고백 (나 혼...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T23:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095392"
-    },
-    {
-     "title": "나 혼자 산다 이엘 인왕산 3층집 최초 공개… 사원증 걸고 라디오 DJ 출...",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2027-01-01T22:36:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089691"
-    },
-    {
-     "title": "이엘, 인왕산 새집 공개… 15년 차 싱글 라이프와 고양이 셋 (나혼산) [T...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2027-01-01T22:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058820"
-    }
-   ]
-  },
-  {
    "keyword": "너의 그라운드",
    "sources": [
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2027-01-01T22:34:00.000Z",
    "exclusive": false,
@@ -171,14 +139,46 @@
    ]
   },
   {
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이엘 \"프리랜서라 긴장도 높았는데\"...라디오DJ가 준 안정감 고백 (나 혼...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-01T23:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095392"
+    },
+    {
+     "title": "나 혼자 산다 이엘 인왕산 3층집 최초 공개… 사원증 걸고 라디오 DJ 출...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2027-01-01T22:36:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089691"
+    },
+    {
+     "title": "이엘, 인왕산 새집 공개… 15년 차 싱글 라이프와 고양이 셋 (나혼산) [T...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2027-01-01T22:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058820"
+    }
+   ]
+  },
+  {
    "keyword": "이엘 인왕산 집 공개",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T21:52:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-01T22:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,7 +208,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-01T22:04:00.000Z",
    "exclusive": false,
@@ -237,7 +237,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 772,
+  "flagged": 773,
   "matched": 363,
   "avgLeadMin": 519,
   "recent": [
