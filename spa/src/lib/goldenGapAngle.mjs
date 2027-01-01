@@ -103,7 +103,9 @@ export function planAngle(item,titles) {
     const evidence=evidenceFor(sources.filter(s=>intent.test(key(s.text).replace(key(kw),''))),intent);
     const {question,word}=evidence||{};
     const direct=re.test(kw);
-    if(!question&&!direct&&!word || index===3 && /사전예약/.test(kw))return [];
+    if(!question&&!direct&&!word)return [];
+    // Cancellation or change alone is not evidence of a booking.
+    if(index===3&&(/사전예약/.test(kw)||!re.test(kw)&&!/공연|콘서트|뮤지컬|연극|축제|전시회|박람회|관람권/.test(kw)))return [];
     return [{re,text,angle,steps,lead:kw+', '+intro,headings,...evidence,terms:terms(detail[index]),mentions:matches(titles,detail[index]),strength:evidence?.confidence||0}];
   });
   const best=options.filter(o=>o.mentions<=2).sort((a,b)=>b.strength-a.strength||a.mentions-b.mentions)[0];

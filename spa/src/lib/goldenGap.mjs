@@ -1,6 +1,6 @@
 import { enrichKey } from './keywordEnrich.mjs';
 import { planAngle } from './goldenGapAngle.mjs';
-import { readerSources } from './goldenReader.mjs';
+import { readerSources, readerTopic } from './goldenReader.mjs';
 export { compileBrief, recurringFormats } from './goldenReader.mjs';
 export { planAngle };
 
@@ -26,7 +26,7 @@ function fresher(rows) {
     const keyword = clean(r?.keyword), key = enrichKey(keyword);
     if (!key || keyword.length>80 || !clean(r?.topic) || !Number.isFinite(readTime(r.measuredAt))) continue;
     const old = seen.get(key);
-    if (!old || readTime(r.measuredAt)>readTime(old.measuredAt)) seen.set(key,{ ...r,keyword,topic:clean(r.topic),
+    if (!old || readTime(r.measuredAt)>readTime(old.measuredAt)) seen.set(key,{ ...r,keyword,topic:readerTopic(keyword,clean(r.topic)),
       // A newer volume measurement must never refresh an older set of titles.
       serp:r.serp && { ...r.serp,measuredAt:r.serp.measuredAt ?? r.measuredAt } });
   }

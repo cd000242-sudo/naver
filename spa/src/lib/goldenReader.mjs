@@ -3,6 +3,13 @@ import { guides } from './goldenGuides.mjs';
 const clean=v=>typeof v==='string'?v.trim().replace(/\s+/g,' '):'';
 const compact=s=>clean(s).toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 const list=x=>Array.isArray(x)?x:[];
+// Some daily feeds put free trials in health. Only correct explicit study-app
+// account tasks. Company news and share prices retain their source category.
+export function readerTopic(keyword,topic){
+  const k=compact(keyword);
+  return /^(?:듀오링고|말해보카|스픽|유하다요|영어회화앱|어학앱)(?:패밀리|슈퍼|맥스)?(?:무료체험|구독|요금제|멤버십|유료전환|자동결제|환불|해지|결제|초대)/.test(k)
+    && !/종목|주가|실적|주식|매출|투자/.test(k)?'어학·외국어':topic;
+}
 const safe=s=>s.length<=130 && !/https?:|[<>]|010[-.\s]?\d{3,4}|@\w+[.]|무조건|완치|확정수익/.test(s);
 const modifiers=/^(?:\d{4}|가격|단점|신청|후기|장점|사용법|장단점|지원금|비용|요금|요금제|무료|사전예약|날짜|비교|방법|예약|환불|렌터카|vod|ott|추천|일정|주차|대상|신청방법|서류|준비물|증빙|해지|취소|반품|자격)$/i;
 // Sharing a product or programme name does not establish the same task.

@@ -1,6 +1,6 @@
 import { normalizeUpcoming } from './upcomingTopicsModel.mjs';
 import { enrichKey } from './keywordEnrich.mjs';
-import { compileBrief,readerPlan } from './goldenReader.mjs';
+import { compileBrief,readerPlan,readerTopic } from './goldenReader.mjs';
 import { eventIdea,seasonIdeas,demandIdea,validText,localTarget,filmName } from './tomorrowAngles.mjs';
 const DAY=86400000;
 const kst=t=>new Date(t+32400000).toISOString().slice(0,10);
@@ -93,10 +93,10 @@ function dailyRows(board,enrich,now){
    const signal=dailySignal(row,now);
    if(!signal||!validText(row.keyword)||!count(row.searchVolume)||!count(row.documentCount)||row.searchVolume<100||
      row.revalidation?.status==='rejected'||row.searchVolumeLt10||row.manyPosts)continue;
-   const item={...row,enrich:enrich.get(enrichKey(row.keyword))};
+   const item={...row,topic:readerTopic(row.keyword,row.topic),enrich:enrich.get(enrichKey(row.keyword))};
    const idea=demandIdea(item);
    if(!idea)continue;
-   out.push({...idea,...signal,item,keyword:row.keyword,topic:row.topic||'일반',searchVolume:row.searchVolume,
+   out.push({...idea,...signal,item,keyword:row.keyword,topic:item.topic||'일반',searchVolume:row.searchVolume,
      documentCount:row.documentCount,measuredAt:row.measuredAt,url:idea.angle.question?.link||null,when:'오늘 발행 · 내일 오전 검색 결과와 변동 사항 확인'});
  }
  return out;

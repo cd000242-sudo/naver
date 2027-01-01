@@ -60,6 +60,25 @@ const row = {keyword:'도서 지원금',topic:'생활경제',searchVolume:803,do
 const titles = Array.from({length:10},(_,i)=> i<2?'도서 지원금 신청 '+i:'도서 구매 방법 '+i);
 const prepare = (r={},s=seat,e={})=>candidates([ {...row,...r} ],new Map([[r.keyword||row.keyword,s]]),new Map([['도서지원금',e]]),now);
 const selected=()=>prepare()[0];
+test('a language subscription retains the language topic when a source assigns health',()=>{
+ const item={topic:'건강·의학',keyword:'듀오링고 무료체험 취소'};
+ const [r]=prepare(item);
+ assert.equal(r.topic,'어학·외국어');
+ assert.equal(r.ratio,row.searchVolume/row.documentCount);
+ assert.equal(prepare({...item,keyword:'건강관리 무료체험 취소'})[0].topic,item.topic);
+ assert.equal(prepare({...item,keyword:'듀오링고 주가',topic:'비즈니스·경제'})[0].topic,'비즈니스·경제');
+});
+test('cancellation is not evidence of a ticket purchase or seat selection',()=>{
+ const make=(keyword,query,t=[])=>planAngle({keyword,topic:'생활',extra:{items:[{keyword:query,searchVolume:20}]}},t);
+ const claim=make('메디홈 실비청구','메디홈 실비청구 취소');
+ assert.match(claim.title,/취소/);
+ assert.match(claim.steps.join(' '),/접수/);
+ assert.equal(claim.volume,20);
+ for(const result of [claim,make('통신 요금제','통신 요금제 변경'),make('온라인 주문','온라인 주문 취소'),make('메디홈 실비청구','메디홈 실비청구 취소',['청구 취소1','청구 취소2','청구 취소3'])]){
+   assert.doesNotMatch(JSON.stringify(result),/예매|좌석|예약처/);
+ }
+ assert.match(make('별빛 공연 예매','별빛 공연 예매 취소').title,/취소/);
+});
 test('uses raw ratio, positive verified counts and valid dates, never stale or locked pages',()=>{
  for(const patch of [{searchVolume:800},{documentCount:0},{documentCount:804},{searchVolume:null},{searchVolumeLt10:true},{measuredAt:earlier(169)},{measuredAt:'2027-02-30'},{documentCountMeasuredAt:earlier(169)},{measuredAt:earlier(-1)},{revalidation:{status:'rejected'}},{keyword:' '},{topic:''}]) assert.equal(prepare(patch).length,0);
  for(const s of [null,{...seat,week:0},{...seat,seat:'shut'},{...seat,at:earlier(48)},{...seat,at:earlier(-1)}])assert.equal(prepare({},s).length,0);
