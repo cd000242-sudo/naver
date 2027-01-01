@@ -59,7 +59,14 @@ test('the page shows the trades, one topic with its two copy buttons, and rememb
     const { CustomerNeedsView } = load('../../src/components/leword/CustomerNeedsTab.tsx');
     const draw = () => renderToStaticMarkup(createElement(CustomerNeedsView, { data }));
     const first = draw();
-    for (const one of data.trades) assert.ok(first.includes(`>${one.label}</button>`), one.label);
+    for (const one of data.trades) {
+      localStorage.setItem('leword.needs.trade', JSON.stringify(one.id));
+      const current = draw();
+      assert.ok(current.includes(`>${one.label}</button>`), one.label);
+      assert.ok(current.includes(one.cards[0].trouble));
+    }
+    assert.match(first, /IT · 소프트웨어/);
+    assert.doesNotMatch(first, />치과<\/button>/);
     assert.match(first, /작성 지시문 복사/);
     assert.match(first, /자동화 앱 요청문 복사/);
     assert.ok(first.includes(`키워드 칸에 <b>${data.trades[0].cards[0].keyword}</b>`));
