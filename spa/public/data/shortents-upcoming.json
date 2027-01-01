@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T13:02:32.763Z",
+ "builtAt": "2027-01-01T13:12:36.500Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "트럼프 미국 공장 우대관세",
@@ -43,22 +43,22 @@
    ]
   },
   {
-   "keyword": "주헌 그냥사람친구 여행",
+   "keyword": "그냥사람친구 주헌 벨기에",
    "sources": [
     "daum"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T11:36:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2027-01-01T11:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주헌·정연, 사진 대결서 옷 맞춰입고 ‘연인’ 분위기..“오해하지 마...",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-01T12:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005661097"
+     "title": "이서진, 벨기에 여행 중 차 사고 내고 무릎 꿇었다… 놀란 한지민 비명...",
+     "press": "mhnse.com",
+     "publishedAt": "2027-01-01T13:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000503787"
     },
     {
      "title": "주헌·정연, 커플 트렌치코트 입고 찰칵... 제작진 \"우정 아닌 연인 같아...",
@@ -107,50 +107,23 @@
    ]
   },
   {
-   "keyword": "볼보코리아 개인정보 유출 사과",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T11:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"진심으로 사과\" 볼보자동차코리아 해킹 당해⋯고객 개인정보 유출 여부...",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2027-01-01T12:30:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603314"
-    },
-    {
-     "title": "볼보코리아, 고객 개인정보 유출 가능성…“진심으로 사과”",
-     "press": "segye.com",
-     "publishedAt": "2027-01-01T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004187540?sid=101"
-    },
-    {
-     "title": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 우려",
-     "press": "dailyt.co.kr",
-     "publishedAt": "2027-01-01T12:00:00.000Z",
-     "link": "https://www.dailyt.co.kr/article/view/dlt202701010014"
-    }
-   ]
-  },
-  {
    "keyword": "영국 담배 판매 금지",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2027-01-01T12:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"담배 없는 세대 시작\"…영국, 2009년 이후 출생자에 담배 판매 금지",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462829?sid=104"
+    },
     {
      "title": "영국, 2009년생부터 평생 담배 못 산다…세대별 금연법 시행",
      "press": "newsis.com",
@@ -162,22 +135,46 @@
      "press": "wowtv.co.kr",
      "publishedAt": "2027-01-01T12:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001278204?sid=104"
-    },
-    {
-     "title": "최대 420만원 벌금형…英, 2009년생 이후 출생자 담배 못 산다",
-     "press": "joongang.co.kr",
-     "publishedAt": "2027-01-01T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576759?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 738,
-  "matched": 320,
-  "avgLeadMin": 451,
+  "flagged": 739,
+  "matched": 325,
+  "avgLeadMin": 446,
   "recent": [
+   {
+    "keyword": "세무사 수석 AI 부정행위",
+    "hitKeyword": "세무사 AI 계정 동원",
+    "hitAt": "2027-01-01T22:00:00+09:00",
+    "leadMin": 242
+   },
+   {
+    "keyword": "세무사 수석 부정행위",
+    "hitKeyword": "세무사 AI 계정 동원",
+    "hitAt": "2027-01-01T22:00:00+09:00",
+    "leadMin": 232
+   },
+   {
+    "keyword": "볼보코리아 개인정보 유출",
+    "hitKeyword": "볼보코리아 정보 유출 가능성",
+    "hitAt": "2027-01-01T22:00:00+09:00",
+    "leadMin": 78
+   },
+   {
+    "keyword": "볼보코리아 해킹",
+    "hitKeyword": "볼보코리아 정보 유출 가능성",
+    "hitAt": "2027-01-01T22:00:00+09:00",
+    "leadMin": 28
+   },
+   {
+    "keyword": "볼보코리아 개인정보 유출 사과",
+    "hitKeyword": "볼보코리아 정보 유출 가능성",
+    "hitAt": "2027-01-01T22:00:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "폭설",
     "hitKeyword": "서해안 한파 폭설",
@@ -207,36 +204,6 @@
     "hitKeyword": "이정재 임세령 새해맞이",
     "hitAt": "2027-01-01T20:30:00+09:00",
     "leadMin": 5634
-   },
-   {
-    "keyword": "트럼프 이란 공격 재개 검토",
-    "hitKeyword": "정용진 트럼프 행사 참석",
-    "hitAt": "2027-01-01T20:30:00+09:00",
-    "leadMin": 142
-   },
-   {
-    "keyword": "김정은, 신년 행사 참석",
-    "hitKeyword": "정용진 트럼프 행사 참석",
-    "hitAt": "2027-01-01T20:30:00+09:00",
-    "leadMin": 89
-   },
-   {
-    "keyword": "이정재 임세령, 새해 12년 맞이",
-    "hitKeyword": "이정재 임세령 새해맞이",
-    "hitAt": "2027-01-01T20:30:00+09:00",
-    "leadMin": 49
-   },
-   {
-    "keyword": "이정재 임세령 새해 맞이",
-    "hitKeyword": "이정재 임세령 새해맞이",
-    "hitAt": "2027-01-01T20:30:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "진도 기름 유출",
-    "hitKeyword": "제주 기름 유출 방제",
-    "hitAt": "2027-01-01T20:00:00+09:00",
-    "leadMin": 3108
    }
   ]
  }
