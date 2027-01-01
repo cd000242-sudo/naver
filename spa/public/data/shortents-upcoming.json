@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T11:01:35.659Z",
+ "builtAt": "2027-01-01T11:11:40.075Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "라울 카스트로 모든 장애 극복",
+   "keyword": "서울대 구글 메일 해킹",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2027-01-01T09:45:00.000Z",
+   "firstArticleAt": "2027-01-01T09:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "라울 카스트로 \"모든 장애물 극복할 것\"…美 공습 후 국민 단결 촉구",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2027-01-01T10:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000567279?sid=104"
+     "title": "9개월 전 경고 놓친 서울대…개인정보 줄줄이 유출, 관리 책임 도마",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-01T11:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627582?sid=102"
     },
     {
-     "title": "쿠바 실세 라울 카스트로, 美 공습 후 첫 메시지…“단결해 극복”",
-     "press": "sedaily.com",
-     "publishedAt": "2027-01-01T10:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004698737?sid=104"
+     "title": "서울대 또 개인정보 유출… 이름·소속·이메일 등 유출",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-01T10:40:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462922"
     },
     {
-     "title": "쿠바 실세 라울 카스트로 \"모든 장애물 극복할 것\"… 미 공습 후 첫 메시...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2027-01-01T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000975020?sid=104"
+     "title": "서울대 구글 메일 이용자 개인정보 유출…한 달 만에 또 해킹",
+     "press": "gokorea.kr",
+     "publishedAt": "2027-01-01T10:34:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891232"
     }
    ]
   },
@@ -51,10 +50,16 @@
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2027-01-01T09:41:00.000Z",
+   "firstArticleAt": "2027-01-01T09:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "무대 오른 北 김정은 일가…몸 들썩이며 노래",
+     "press": "ichannela.com",
+     "publishedAt": "2027-01-01T11:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000372628?sid=100"
+    },
     {
      "title": "올해도 중앙에 앉은 주애…김정은 얼굴 감싸고 '볼 맞대기'",
      "press": "wowtv.co.kr",
@@ -66,33 +71,53 @@
      "press": "mbn.co.kr",
      "publishedAt": "2027-01-01T10:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001985130?sid=100"
-    },
-    {
-     "title": "北 대규모 신년공연…김정은 딸 주애, 올해도 관람석 중앙에",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-01T10:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744265?sid=100"
     }
    ]
   },
   {
-   "keyword": "이정재 임세령 새해 맞이",
+   "keyword": "장동혁",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 5,
+   "articles90": 10,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T09:54:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2027-01-01T09:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이정재♥임세령, 벌써 공개 열애 12주년..지드래곤·장동건♥고소영과 ...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2027-01-01T10:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003499601"
+     "title": "장동혁 또 '나 홀로' 행보에…오세훈, 직격하며 한 말",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-01T10:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528439?sid=100"
     },
+    {
+     "title": "국힘, 새해에도 탄핵 규탄…장동혁 \"임기 채울 것...한동훈은 재징계\"",
+     "press": "mbn.co.kr",
+     "publishedAt": "2027-01-01T10:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985129?sid=100"
+    },
+    {
+     "title": "남양주 무료 급식소 찾은 장동혁 국민의힘 대표",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-01T10:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014419734?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이정재 임세령, 새해 12년 맞이",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T09:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
      "title": "벌써 12년째 열애 중…이정재·임세령, 새해도 함께 맞았다",
      "press": "mt.co.kr",
@@ -104,6 +129,12 @@
      "press": "xportsnews.com",
      "publishedAt": "2027-01-01T10:09:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002095320"
+    },
+    {
+     "title": "‘벌써 12년’ 이정재♥임세령, 여전한 핑크빛 근황…새해 첫날 포착",
+     "press": "sportsseoul.com",
+     "publishedAt": "2027-01-01T09:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001291275"
     }
    ]
   },
@@ -112,10 +143,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T09:40:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-01T10:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,9 +174,39 @@
  "hitRate": {
   "days": 7,
   "flagged": 723,
-  "matched": 306,
-  "avgLeadMin": 367,
+  "matched": 311,
+  "avgLeadMin": 372,
   "recent": [
+   {
+    "keyword": "진도 기름 유출",
+    "hitKeyword": "제주 기름 유출 방제",
+    "hitAt": "2027-01-01T20:00:00+09:00",
+    "leadMin": 3108
+   },
+   {
+    "keyword": "쿠바 카스트로 장애 극복 가능",
+    "hitKeyword": "카스트로 공습 후 메시지",
+    "hitAt": "2027-01-01T20:00:00+09:00",
+    "leadMin": 59
+   },
+   {
+    "keyword": "SOOP 창단 첫 연승",
+    "hitKeyword": "SOOP 첫 연승",
+    "hitAt": "2027-01-01T20:00:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "너의 그라운드",
+    "hitKeyword": "너의 그라운드 쇼케이스",
+    "hitAt": "2027-01-01T20:00:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "라울 카스트로 모든 장애 극복",
+    "hitKeyword": "카스트로 공습 후 메시지",
+    "hitAt": "2027-01-01T20:00:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "SOOP GS칼텍스 승리",
     "hitKeyword": "SOOP 창단 첫 연승",
@@ -175,36 +236,6 @@
     "hitKeyword": "대한항공 2위 탈환",
     "hitAt": "2027-01-01T18:30:00+09:00",
     "leadMin": 5424
-   },
-   {
-    "keyword": "가격",
-    "hitKeyword": "테슬라 새해 가격 인상",
-    "hitAt": "2027-01-01T18:30:00+09:00",
-    "leadMin": 4584
-   },
-   {
-    "keyword": "SBS 연기대상",
-    "hitKeyword": "소지섭 SBS 대상",
-    "hitAt": "2027-01-01T18:30:00+09:00",
-    "leadMin": 42
-   },
-   {
-    "keyword": "2027시즌 역대 최대",
-    "hitKeyword": "한국 수출 역대 최대",
-    "hitAt": "2027-01-01T18:00:00+09:00",
-    "leadMin": 4594
-   },
-   {
-    "keyword": "홍진경 최우수상 수상",
-    "hitKeyword": "서강준 최우수상 수상",
-    "hitAt": "2027-01-01T18:00:00+09:00",
-    "leadMin": 3894
-   },
-   {
-    "keyword": "세무냥이 부정행위",
-    "hitKeyword": "세무냥이 계정 20여개",
-    "hitAt": "2027-01-01T18:00:00+09:00",
-    "leadMin": 22
    }
   ]
  }
