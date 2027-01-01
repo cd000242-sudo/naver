@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T14:23:04.445Z",
+ "builtAt": "2027-01-01T14:33:07.765Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "서울역 KTX 사상사고",
    "sources": [
+    "signal.bz",
     "daum"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2027-01-01T13:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 서울역 진입하던 KTX에 사상 사고로 정차… \"선로 무단진입\"",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-01T14:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462963"
+    },
     {
      "title": "[속보]서울역 진입하던 KTX에 사상사고로 정차…“선로 무단진입”",
      "press": "donga.com",
@@ -33,12 +40,38 @@
      "press": "biz.chosun.com",
      "publishedAt": "2027-01-01T14:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001215263?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "대구 경북 정전",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T13:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "새해 첫날 전국 '꽁꽁'…한파에 대구·경북 연쇄 정전·고양 난방 중단...",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-01T14:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627591?sid=102"
     },
     {
-     "title": "[속보] 서울역 진입하던 KTX에 사상사고로 정차…\"선로 무단진입\"",
-     "press": "hankyung.com",
-     "publishedAt": "2027-01-01T13:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005372329?sid=102"
+     "title": "한파 속 잇단 정전…새해 첫날 1,900여 가구 '날벼락'",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-01T13:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278207?sid=102"
+    },
+    {
+     "title": "새해 첫날 대구·경북서 잇단 정전…2천여 가구 불편",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-01T13:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004225985?sid=102"
     }
    ]
   },
@@ -73,14 +106,77 @@
      "link": "https://n.news.naver.com/mnews/article/014/0005627589?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "현금",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T13:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설]양극화 해소에 등장한 ‘기본시리즈’… ‘현금 살포’ 변질 안 ...",
+     "press": "donga.com",
+     "publishedAt": "2027-01-01T14:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003774036?sid=110"
+    },
+    {
+     "title": "'스타일난다' 6000억에 팔더니…김소희, 성수동 빌딩 470억 전액 현금 매...",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T13:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462832?sid=101"
+    },
+    {
+     "title": "새해 울산, 혼인지원금 100만 원…시내버스는 ‘현금 없이’",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-01T13:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324592?sid=101"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 745,
-  "matched": 332,
-  "avgLeadMin": 449,
+  "flagged": 747,
+  "matched": 337,
+  "avgLeadMin": 460,
   "recent": [
+   {
+    "keyword": "자동차",
+    "hitKeyword": "미국 자동차 공장 증설 우대",
+    "hitAt": "2027-01-01T23:30:00+09:00",
+    "leadMin": 5301
+   },
+   {
+    "keyword": "서울대 구글 메일 해킹",
+    "hitKeyword": "서울대 메일 정보 유출",
+    "hitAt": "2027-01-01T23:30:00+09:00",
+    "leadMin": 259
+   },
+   {
+    "keyword": "한준호 서울대 철학과 행안부 사과",
+    "hitKeyword": "서울대 메일 정보 유출",
+    "hitAt": "2027-01-01T23:30:00+09:00",
+    "leadMin": 249
+   },
+   {
+    "keyword": "한준호 서울대 철학과?",
+    "hitKeyword": "서울대 메일 정보 유출",
+    "hitAt": "2027-01-01T23:30:00+09:00",
+    "leadMin": 27
+   },
+   {
+    "keyword": "굿파트너2 박해진 리봄",
+    "hitKeyword": "굿파트너2 리봄 위기",
+    "hitAt": "2027-01-01T23:30:00+09:00",
+    "leadMin": 17
+   },
    {
     "keyword": "남편 흉기 위협 30대 여성 체포",
     "hitKeyword": "동거녀 살해 30대 체포",
@@ -110,36 +206,6 @@
     "hitKeyword": "전현무계획5 목포 맛집",
     "hitAt": "2027-01-01T23:00:00+09:00",
     "leadMin": 27
-   },
-   {
-    "keyword": "중국차 미국 판매 금지",
-    "hitKeyword": "중국차 판매 금지 반발",
-    "hitAt": "2027-01-01T22:30:00+09:00",
-    "leadMin": 199
-   },
-   {
-    "keyword": "영국 담배 판매 금지",
-    "hitKeyword": "중국차 판매 금지 반발",
-    "hitAt": "2027-01-01T22:30:00+09:00",
-    "leadMin": 27
-   },
-   {
-    "keyword": "세무사 수석 AI 부정행위",
-    "hitKeyword": "세무사 AI 계정 동원",
-    "hitAt": "2027-01-01T22:00:00+09:00",
-    "leadMin": 242
-   },
-   {
-    "keyword": "세무사 수석 부정행위",
-    "hitKeyword": "세무사 AI 계정 동원",
-    "hitAt": "2027-01-01T22:00:00+09:00",
-    "leadMin": 232
-   },
-   {
-    "keyword": "볼보코리아 개인정보 유출",
-    "hitKeyword": "볼보코리아 정보 유출 가능성",
-    "hitAt": "2027-01-01T22:00:00+09:00",
-    "leadMin": 78
    }
   ]
  }
