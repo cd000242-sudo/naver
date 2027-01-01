@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T19:45:00.110Z",
+ "builtAt": "2027-01-01T20:05:06.607Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,11 +8,44 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
- "candidates": [],
+ "measured": 28,
+ "candidates": [
+  {
+   "keyword": "미국 사이버 비상사태",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T19:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 버지니아주, 사이버 비상사태 선포…미국 내 5번째 주",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-01T19:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014419823?sid=104"
+    },
+    {
+     "title": "미 버지니아주도 'AI 해킹' 비상사태…미국서 5번째",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-01T19:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941956?sid=104"
+    },
+    {
+     "title": "AI해킹 위협에 버지니아주도 비상사태 선포‥미국 주서 5번째",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-01T19:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545846?sid=104"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 758,
+  "flagged": 759,
   "matched": 339,
   "avgLeadMin": 479,
   "recent": [
