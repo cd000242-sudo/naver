@@ -15,6 +15,13 @@ test('fills a thin first batch once, never retries a failed provider or exhausts
   }
 });
 const now = Date.parse('2027-01-01T10:30:00Z');
+test('a VOD search is a viewing question even under a book category',()=>{
+ const item={keyword:'암살자들 vod',topic:'문학·책',enrich:{solves:['어디서 볼지 모름 → 대여·구매·구독 가능 여부 안내']}};
+ const plan=planAngle(item,['제공처 소식','대여 가격']);
+ assert.match(plan.title,/대여/);assert.match(plan.steps.join(' '),/구독/);
+ assert.equal(plan.mentions,1);
+ assert.doesNotMatch(planAngle({keyword:'신형 스마트폰 사전예약',topic:'IT·컴퓨터'},[]).title,/보상/);
+});
 const earlier = (hours) => new Date(now - hours*3600000).toISOString();
 const seat = {seat:'open',week:4,blogCount:12,small:{visitors:108},at:earlier(2)};
 const row = {keyword:'도서 지원금',topic:'생활경제',searchVolume:803,documentCount:800,measuredAt:earlier(3)};

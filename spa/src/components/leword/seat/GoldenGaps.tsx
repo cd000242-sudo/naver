@@ -30,8 +30,7 @@ async function fetchBoard(signal:AbortSignal):Promise<Data> {
 }
 
 type Actions = { onAnalyze:(keyword:string)=>void; onPlan?:(keyword:string)=>void; enrich:Map<string,KeywordEnrich> };
-export default function GoldenGaps({onAnalyze,onPlan,enrich}:Actions){
-    const [topic,setTopic]=useState('');
+export default function GoldenGaps({onAnalyze,onPlan,enrich,topic,setTopic}:Actions & {topic:string; setTopic:(topic:string)=>void}){
     const [shown,setShown]=useState(GROUP);
     const [data,setData]=useState<Data>(emptyData);
     const [detail,setDetail]=useState(enrich);
@@ -112,6 +111,7 @@ export default function GoldenGaps({onAnalyze,onPlan,enrich}:Actions){
         const c=cell(r.keyword);
         return assess(r,c?.error?undefined:c?.result,clock);
     }));
+    const priority=results.filter(r=>r.tier==='priority').length;
     const expand=!query && !reading && !running && shouldExpand(shown,total,checked,results.filter(r=>r.source==='live').length);
     useEffect(()=>{ if(expand) setShown(GROUP*2); },[expand]);
     const retry=()=>{
@@ -135,7 +135,7 @@ export default function GoldenGaps({onAnalyze,onPlan,enrich}:Actions){
             </div>
             <div className="gg-status" role="status">
                 {reading?'검색 수요와 모바일 첫 화면을 확인하고 있습니다.':
-                    <><b>{results.length}개 추천</b> · 후보 {selected.length}개 중 상위 제목 조회 {checked}개
+                    <><b>★ 먼저 검토 {priority}개</b> · 추가 검토 {results.length-priority}개 · 후보 {selected.length}개 중 상위 제목 조회 {checked}개
                         {failed>0 && ' · 표본 부족 또는 조회 실패 '+failed+'개'}
                         {query && ' · 조회 중…'}</>}
             </div>

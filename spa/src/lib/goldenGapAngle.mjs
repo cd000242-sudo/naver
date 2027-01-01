@@ -46,6 +46,7 @@ function matchedBrief(kw,solves,suggestions,titles) {
   return null;
 }
 const researchRules=[
+ [/vod|ott|다시보기/i,/대여|구매|구독/, '구독으로 볼 수 있을까? 대여·구매 조건 비교', '시청 가능한 곳과 별도 결제 여부', ['동명 작품을 구분할 수 있게 작품명과 공개 연도를 적습니다.','공식 제공처에서 구독 포함 여부, 대여료와 시청 기간, 구매 조건을 같은 날짜 기준으로 비교합니다.','공개가 예정된 곳과 지금 재생할 수 있는 곳을 나누고 원문 링크를 붙입니다.']],
  [/사전예약|게임/,/사양|기기|호환/, '내 기기에서 될까? 최소·권장 사양 확인법', '기기별 지원 여부', ['공식 출시 공지에서 지원 플랫폼과 기준일을 확인합니다.','기기별 최소·권장 사양을 나란히 놓고 내 기기의 사양 확인 경로를 표시합니다.','예약 보상 수령 조건과 실제 플레이 가능 조건을 구분합니다.'],true],
  [/렌터카|렌트카|카셰어링/,/주행요금|주행료|주행거리|거리별/, '대여료에 주행요금을 합치면 얼마일까', '이동 거리에 따른 총비용', ['차종·시간·보험 조건을 동일하게 맞춥니다.','공식 요금표로 짧은 거리와 장거리의 예상 금액을 따로 계산합니다.','결제 때 내는 돈과 반납 후 정산하는 항목을 구분합니다.']],
  [/와이퍼/,/차종|규격|호환|어댑터/, '내 차에 맞을까? 교체 전 볼 규격과 호환표', '차종별 호환 조건', ['차종과 연식을 먼저 적습니다.','운전석과 조수석 길이, 연결부 규격을 제조사 표와 대조합니다.','장착이 어려운 조건과 반품 전 확인할 사항을 나눕니다.']],
@@ -61,6 +62,7 @@ function researched(item,titles) {
     if(!context.test(kw) || matches(titles,re)>2)continue;
     const source=solves.find(s=>re.test(s));
     if(gameOnly && (!source || !/게임/.test(item.topic+' '+kw)))continue;
+    if(text.startsWith('보상') && !source && !/게임|보상|혜택/.test(item.topic+' '+kw))continue;
     const title=kw+', '+text;
     if(titles.some(v=>key(v)===key(title)))continue;
     return {title,angle,steps,mentions:matches(titles,re),terms:terms(re),signal:source?'검색 의도 분석':'검색어의 의도'};
