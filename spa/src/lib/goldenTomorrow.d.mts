@@ -4,7 +4,7 @@ export type TomorrowSeed={
  keyword:string; niche:string; kind:'event'|'calendar'|'weekday'|'trend'|'weekend';
  topic:string;origin:string;reason:string;url:string|null;when:string;checkedBy?:string;also?:string;
  searchVolume:number|null; documentCount:number|null;measuredAt?:string;
- angle:{title:string;need:string;terms:string;mentions:number};power:number;
+ angle:{title:string;need:string;terms:string;mentions:number;writingFocus?:string;focusHits?:number[]};power:number;
 };
 export type TomorrowResult=TomorrowSeed & {
  state:'open'|'busy'|'pending';base?:Proof|null;tight?:Proof|null;nicheHits:number;overlap?:boolean;

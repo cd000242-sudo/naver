@@ -11,7 +11,7 @@ import GoldenTab from '../GoldenTab';
 import './seat.css';
 
 /** Reads what is joined to the golden board (search trend, first-page seats) and hands it over: state added inside GoldenTab would shift the hook order its screen tests rely on. */
-export default function GoldenTabWithSeats({ member, login, children, ...props }: { member: boolean; login: () => void; children: React.ReactNode; onAnalyze: (keyword: string) => void; onPlan?: (keyword: string) => void }) {
+export default function GoldenTabWithSeats({ member, bucket=0, login, children, ...props }: { member: boolean; bucket?:number; login: () => void; children: React.ReactNode; onAnalyze: (keyword: string) => void; onPlan?: (keyword: string) => void }) {
     const [params, setParams] = useSearchParams();
     const gap = params.get('view') === 'gaps';
     const tomorrow = params.get('view') === 'tomorrow';
@@ -58,7 +58,7 @@ export default function GoldenTabWithSeats({ member, login, children, ...props }
             <button type="button" aria-pressed={tomorrow} onPointerEnter={()=>warm('tomorrow')} onFocus={()=>warm('tomorrow')} onClick={()=>select('tomorrow')}>내일 유입 선점</button>
         </div>
         {basic && children}
-        {!basic ? session ? tomorrow ? <TomorrowTab session={session}/> : <GoldenGaps key={topic} session={session} topic={topic} setTopic={setTopic} /> :
+        {!basic ? session ? tomorrow ? <TomorrowTab session={session} bucket={bucket}/> : <GoldenGaps key={topic} session={session} bucket={bucket} topic={topic} setTopic={setTopic} /> :
             <div className="gg-empty">{tomorrow?'내일 유입 선점':'실시간 빈자리 분석'}은 회원 전용입니다. <button type="button" onClick={login}>로그인</button></div>
             : <GoldenTab {...props} enrich={enrich} seats={seats} seatPick={seatPick} onSeatPick={setSeatPick} />}
     </>;

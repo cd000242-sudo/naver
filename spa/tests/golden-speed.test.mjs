@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { compact, warmSamples, firstPage } from '../scripts/build-golden-start.mjs';
 import { createGoldenSession, decodeStart, mergeSamples } from '../src/lib/goldenSpeed.mjs';
-import { candidates, LIVE_TTL, shortlist } from '../src/lib/goldenGap.mjs';
+import { candidates, LIVE_TTL, shortlist, reviewOrder } from '../src/lib/goldenGap.mjs';
 import { parseSeats } from '../src/lib/seatNow.mjs';
 import { parseKeywordEnrich } from '../src/lib/keywordEnrich.mjs';
 import { targetDay, tomorrowSeeds } from '../src/lib/goldenTomorrow.mjs';
@@ -43,10 +43,23 @@ test('compact public inputs preserve the exact category and next-day choices, wi
     return ok({ok:true,titles:Object.fromEntries(keys.map(k=>[k,titles]))});
   };
   const front=await firstPage(inputs.gaps,send,now);
-  assert.deepEqual(front.map(([keyword])=>keyword),[...shortlist(expected,''),...shortlist(expected,'',10)].map(r=>r.keyword));
+  assert.deepEqual(front.map(([keyword])=>keyword),reviewOrder(expected,'').slice(0,20).map(r=>r.keyword));
   assert.equal((await firstPage(inputs.gaps,async()=>ok({ok:false}),now)).length,0);
   await firstPage(inputs.tomorrow,send,now);
-  assert.ok(fetched.length<=3);
+  assert.ok(fetched.length<=4);
+});
+test('verify grounded angles first across topics, keeping all other candidates available and scores unchanged',()=>{
+  const known={keyword:'소카 렌터카 요금',topic:'자동차',weight:1,subKeywords:[{keyword:'소카 주행요금',searchVolume:10}]};
+  const other={keyword:'씨드비 물염색 방법',topic:'패션·미용',weight:1,subKeywords:[{keyword:'씨드비 물염색 사용법',searchVolume:140}]};
+  const top=Array.from({length:40},(_,i)=>({keyword:'예시 '+i,weight:99,topic:i%2?'자동차':'일반'}));
+  const input=[...top,known,other];
+  const first=reviewOrder(input,'');
+  assert.equal(first[0].keyword,known.keyword);
+  assert.equal(first.length,input.length);
+  assert.equal(new Set(first).size,input.length);
+  assert.equal(input[0].keyword,'예시 0');
+  assert.equal(first[0].weight,1);
+  assert.deepEqual(reviewOrder(input,'자동차'),[known,...top.filter(r=>r.topic==='자동차')]);
 });
 test('a day boundary or invalid feed forces a fresh read. old, future, thin title samples are never a recommendation',()=>{
   assert.throws(()=>decodeStart(pack('tomorrow',at-46*60000),'tomorrow',at));

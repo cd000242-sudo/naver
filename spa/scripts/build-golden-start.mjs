@@ -2,7 +2,7 @@
 // responses, recommended titles or ranks are written. A failed warm-up is optional.
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
-import { candidates, shortlist, liveEvidence, GROUP } from '../src/lib/goldenGap.mjs';
+import { candidates, reviewOrder, liveEvidence, GROUP } from '../src/lib/goldenGap.mjs';
 import { dailySignal, tomorrowSeeds, targetDay, titleKeys } from '../src/lib/goldenTomorrow.mjs';
 import { parseSeats } from '../src/lib/seatNow.mjs';
 import { enrichKey, parseKeywordEnrich } from '../src/lib/keywordEnrich.mjs';
@@ -62,13 +62,18 @@ export async function warmSamples(keys,fetcher=fetch,signal=AbortSignal.timeout(
 
 export async function firstPage(feed,fetcher=fetch,now=Date.now()){
   const data=decodeStart(feed,feed.view,now);
-  const limit=AbortSignal.timeout(18000);
-  if(feed.view==='tomorrow')return warmSamples(titleKeys(data.pool.slice(0,5)),fetcher,limit);
-  const rows=candidates(data.rows,parseSeats(data.seats,feed.at),data.enrich,feed.at);
-  const first=await warmSamples(shortlist(rows,'').map(r=>r.keyword),fetcher,limit);
-  if(first.length<GROUP/2)return first;
-  const more=await warmSamples(shortlist(rows,'',GROUP).map(r=>r.keyword),fetcher,limit);
-  return first.concat(more);
+  const limit=AbortSignal.timeout(22000);
+  const keys=feed.view==='tomorrow'?titleKeys(data.pool.slice(0,10)):
+    reviewOrder(candidates(data.rows,parseSeats(data.seats,feed.at),data.enrich,feed.at),'')
+      .slice(0,2*GROUP).map(r=>r.keyword);
+  const first=await warmSamples(keys.slice(0,GROUP),fetcher,limit);
+  if(!first.length)return first;
+  const more=await warmSamples(keys.slice(GROUP),fetcher,limit);
+  const ready=first.concat(more);
+  const done=new Set(ready.map(([keyword])=>keyword));
+  const missing=keys.filter(k=>!done.has(k));
+  if(!missing.length||missing.length>GROUP||limit.aborted||(!more.length&&keys.length>GROUP))return ready;
+  return ready.concat(await warmSamples(missing,fetcher,limit));
 }
 async function build(){
   const dir=new URL('../dist/data/',import.meta.url);

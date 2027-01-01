@@ -11,6 +11,7 @@ import AffiliateTab from '../components/leword/AffiliateTab';
 import AnalyzeTab from '../components/leword/AnalyzeTab';
 import PostPlanTab from '../components/leword/PostPlanTab';
 import GoldenTabWithSeats from '../components/leword/seat/GoldenTabWithSeats';
+import { memberBucket } from '../lib/goldenDiversity.mjs';
 import IssueNicheTab from '../components/leword/IssueNicheTab';
 import { loadAdvisorDaily } from '../lib/homefeedEvidenceLoad';
 import HomefeedTab from '../components/leword/homefeed/HomefeedTab';
@@ -445,7 +446,7 @@ function LewordPage() {
                     </section>
                 )}
                 {!lockedTab && activeTab === 'golden' && (
-                    <GoldenTabWithSeats key={session ? session.userId : 'guest'} member={Boolean(session)} login={()=>setAuthOpen(true)} onAnalyze={sendToAnalyze} onPlan={sendToPlan}>
+                    <GoldenTabWithSeats key={session ? session.userId : 'guest'} member={Boolean(session)} bucket={memberBucket(session?.userId)} login={()=>setAuthOpen(true)} onAnalyze={sendToAnalyze} onPlan={sendToPlan}>
                         <LewordHero masked={!session} action={(count) => <button type="button" className="is-main" onClick={() => { if (session) selectTab('affiliate'); else setAuthOpen(true); }}>오늘 쓸 제휴 글감 {count}개 보기</button>} />
                     </GoldenTabWithSeats>
                 )}

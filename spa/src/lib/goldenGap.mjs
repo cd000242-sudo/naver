@@ -1,5 +1,6 @@
 import { enrichKey } from './keywordEnrich.mjs';
 import { planAngle } from './goldenGapAngle.mjs';
+import { readerSources } from './goldenReader.mjs';
 export { compileBrief, recurringFormats } from './goldenReader.mjs';
 export { planAngle };
 
@@ -61,14 +62,30 @@ export function candidates(rows,seats,details,now) {
 }
 
 /** Round-robin in the mixed view, so one busy category cannot fill the first request. */
-export function shortlist(rows,topic,offset=0) {
-  if(topic) return rows.filter(r=>r.topic===topic).slice(offset,offset+GROUP);
+function interleave(rows,topic) {
+  if(topic) return rows.filter(r=>r.topic===topic);
   const count=new Map();
   return rows.map(row=>{
     const occurrence=count.get(row.topic)||0;
     count.set(row.topic,occurrence+1);
     return {row,occurrence};
-  }).sort((a,b)=>a.occurrence-b.occurrence).slice(offset,offset+GROUP).map(x=>x.row);
+  }).sort((a,b)=>a.occurrence-b.occurrence).map(x=>x.row);
+}
+export function shortlist(rows,topic,offset=0) {
+  return interleave(rows,topic).slice(offset,offset+GROUP);
+}
+
+// Choose what to measure first. This is not an eligibility check: assess()
+// still requires a real sample and evaluates the angle again against its titles.
+export function reviewOrder(rows,topic) {
+  const planned=[],linked=[],remaining=[];
+  for(const r of rows){
+    if(topic && r.topic!==topic)continue;
+    if(!readerSources(r).length)remaining.push(r);
+    else if(planAngle(r,[]).confidence)planned.push(r);
+    else linked.push(r);
+  }
+  return [planned,linked,remaining].flatMap(group=>interleave(group,topic));
 }
 
 function evidence(item,titles,at,source) {

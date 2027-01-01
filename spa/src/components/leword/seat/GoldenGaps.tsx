@@ -2,11 +2,13 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { parseSeats } from '../../../lib/seatNow.mjs';
 import { mergeSamples, type GoldenSession, type Cell } from '../../../lib/goldenSpeed.mjs';
 import { fetchKeywordFrontal,fetchKeywordExpansions,searchKinQuestions } from '../../../lib/keywordApi';
-import { candidates, shortlist, rankGaps, assess, GROUP, LIVE_TTL, shouldExpand } from '../../../lib/goldenGap.mjs';
+import { candidates, reviewOrder, rankGaps, assess, GROUP, LIVE_TTL, shouldExpand } from '../../../lib/goldenGap.mjs';
 import { GapCard } from './GapCard';
+import { arrange, personalize } from '../../../lib/goldenDiversity.mjs';
+import { targetDay } from '../../../lib/goldenTomorrow.mjs';
 
-type Actions = { session:GoldenSession; topic:string; setTopic:(topic:string)=>void };
-export default function GoldenGaps({session,topic,setTopic}:Actions){
+type Actions = { session:GoldenSession; bucket:number; topic:string; setTopic:(topic:string)=>void };
+export default function GoldenGaps({session,bucket,topic,setTopic}:Actions){
     const [initial]=useState(()=>session.peek('gaps'));
     const [shown,setShown]=useState(GROUP);
     const [data,setData]=useState(initial);
@@ -48,12 +50,17 @@ export default function GoldenGaps({session,topic,setTopic}:Actions){
         if(topic && !counts.has(topic))counts.set(topic,0);
         return [...counts].sort(([a],[b])=>a.localeCompare(b,'ko'));
     },[all,topic]);
-    const total=topic?all.filter(r=>r.topic===topic).length:all.length;
-    const selected=useMemo(()=>Array.from({length:shown/GROUP},(_,n)=>shortlist(all,topic,n*GROUP)).flat(),[all,topic,shown]);
+    const order=useMemo(()=>reviewOrder(all,topic),[all,topic]);
+    const total=order.length;
     function cell(k:string){
         const c=cells.get(k);
         return c && clock>=c.at && clock-c.at<(c.error?5*60000:LIVE_TTL)?c:undefined;
     }
+    const prepared=shown===GROUP && order.slice(GROUP,2*GROUP).some(r=>{
+        const c=cell(r.keyword);
+        return c?.result && assess({...r,extra:c.extra},c.result,clock)?.angle.confidence;
+    });
+    const selected=useMemo(()=>order.slice(0,prepared?2*GROUP:shown),[order,shown,prepared]);
     const need=selected.filter(r=>!cell(r.keyword)).slice(0,GROUP);
     const query=need.map(r=>r.keyword).join('\n');
     useEffect(()=>{
@@ -102,11 +109,12 @@ export default function GoldenGaps({session,topic,setTopic}:Actions){
                 });
         }
     },[probe,reading,clock,cells,session]);
-    const supported=results.filter(r=>r.angle.confidence);
+    const dateKey=targetDay(clock).key;
+    const supported=arrange(results.filter(r=>r.angle.confidence),bucket,dateKey)
+        .map(item=>personalize(item,bucket,dateKey));
     const inferred=results.filter(r=>!r.angle.confidence && (r.source==='saved'||r.extra));
     const priority=supported.filter(r=>r.tier==='priority').length;
-    const hasSecondPage=shown===GROUP && shortlist(all,topic,GROUP).some(r=>cell(r.keyword)?.result);
-    const expand=!reading && (hasSecondPage||(!query&&!running)) && shouldExpand(shown,total,checked,supported.filter(r=>r.source==='live').length);
+    const expand=!reading && (prepared || (!query&&!running && shouldExpand(shown,total,checked,supported.filter(r=>r.source==='live').length)));
     useEffect(()=>{ if(expand) setShown(GROUP*2); },[expand]);
     const retry=()=>{
         setCells(new Map());
@@ -115,7 +123,7 @@ export default function GoldenGaps({session,topic,setTopic}:Actions){
     return <section className="gg-view" aria-label="리더남 빈자리 추천키워드">
         <div className="gg-head">
             <h2>리더남 빈자리 추천키워드</h2>
-            <p>사람들이 실제로 묻거나 함께 검색하는 말과 상위 글 제목을 대조합니다. 독자가 결정해야 할 것부터 제목과 본문 순서까지 한 번에 확인하세요.</p>
+            <p>실제 질문과 상위 제목을 대조합니다. 같은 등급 안에서는 회원마다 순서를 나누고, 근거가 충분하면 제목과 글의 방향도 다르게 제안합니다.</p>
             <div className="gg-tools">
                 <label>카테고리<select value={topic} onChange={e=>{setTopic(e.target.value);setShown(GROUP);}}>
                     <option value="">전체 카테고리 · 후보 {all.length}개</option>
@@ -133,7 +141,7 @@ export default function GoldenGaps({session,topic,setTopic}:Actions){
             {!!data?.missing.length && <p role="alert">{data.missing.join(' · ')} 자료를 불러오지 못했습니다. 다시 확인을 눌러 주세요.</p>}
             <details><summary>5화의 빈자리 확인법과 추천 기준</summary>
               <p>최근 7일 이내 측정한 월 검색량 100 이상, 검색량이 블로그 문서 수보다 큰 말만 후보에 올립니다. 최근 48시간 안에 확인한 모바일 첫 화면에 지난 7일 글이 있어야 합니다.</p>
-              <p>10개씩 살펴보고 추천이 적으면 10개를 더 조회합니다. 실제 질문 또는 월 검색량이 확인된 관련어로 독자의 고민을 뒷받침하고, 상위 제목 8~10개 중 검색어를 모두 담은 제목이 2개 이하이고 제안 소재를 언급한 제목이 1개 이하일 때만 별을 붙입니다. 제목의 절반이 넘게 정면 경쟁하면 제외합니다.</p>
+              <p>실제 질문이나 연관 검색량이 있는 후보부터 10개씩 비교합니다. 다음 10개에 이미 검증한 추천이 있거나 첫 추천이 적으면 함께 보여 줍니다. 상위 제목 8~10개 중 검색어를 모두 담은 제목이 2개 이하이고 제안 소재를 언급한 제목이 1개 이하일 때만 별을 붙입니다. 제목의 절반이 넘게 정면 경쟁하면 제외합니다.</p>
               <p>상위 제목은 30분간 재사용합니다. 조회 전이나 실패 시 24시간 이내에 저장한 상위 제목이 6개 이상 있으면 추가 검토로만 표시합니다. 모바일 첫 화면의 전체 블로그 글 수는 수집된 경우에만 표시합니다. 발행 전후 같은 기기에서 날짜와 순위를 기록해 보세요. 노출 순위를 보장하지 않습니다.</p>
             </details>
         </div>

@@ -45,6 +45,7 @@ export function GapCard({item:g}: {item:Gap}) {
           </section>
         </div>
         <div className="gg-writing">
+            {angle.writingFocus&&<p className="gg-caption">추가 비교 · ‘{angle.writingFocus}’ 관련 표현은 상위 제목 {g.total}개 중 {angle.focusHits?.[0]}개에 나옵니다.</p>}
             <div className="gg-title"><div><small>추천 제목</small><strong>{angle.title}</strong></div>
                 <button type="button" onClick={()=>copyText(angle.title)}>{copy===angle.title?'복사됨':'제목 복사'}</button></div>
             <h4>첫 문단 예시</h4>

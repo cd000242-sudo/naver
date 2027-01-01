@@ -4,6 +4,7 @@ import { mergeSamples, type GoldenSession, type Count } from '../../../lib/golde
 import { LIVE_TTL, type TitleSample } from '../../../lib/goldenGap.mjs';
 import { evaluateTomorrow, sortTomorrow, targetDay, titleKeys, type TomorrowResult, type TomorrowSeed } from '../../../lib/goldenTomorrow.mjs';
 import { stamp } from './GapCard';
+import { arrange, personalize, tomorrowOrder } from '../../../lib/goldenDiversity.mjs';
 
 
 const kinds={calendar:'고정일',event:'예정 일정',weekday:'같은 요일 반복',weekend:'주말 시즌',trend:'상승세 지속 후보'};
@@ -56,6 +57,7 @@ function TomorrowCard({item:r,metric,day}:{item:TomorrowResult;metric?:Count;day
             </section>
         </div>
         {showTitle&&<div className="gg-writing">
+            {angle.writingFocus&&<p className="gg-caption">추가 비교 · ‘{angle.writingFocus}’ 관련 표현은 대표어 제목 {angle.focusHits?.[0]}개, 틈새어 제목 {angle.focusHits?.[1]}개에 나옵니다.</p>}
             <div className="gg-title">
                 <div><small>{direct?'오늘 쓸 제목':'참고용 제목'}</small><strong>{angle.title}</strong></div>
                 <button type="button" onClick={()=>copy(angle.title)}>{copied===angle.title?'복사됨':'제목 복사'}</button>
@@ -74,10 +76,16 @@ function TomorrowCard({item:r,metric,day}:{item:TomorrowResult;metric?:Count;day
     </article>;
 }
 
-function TomorrowView({now,session}:{now:number;session:GoldenSession}){
+function TomorrowView({now,session,bucket}:{now:number;session:GoldenSession;bucket:number}){
     const day=targetDay(now);
     const [initial]=useState(()=>session.peek('tomorrow'));
-    const [pool,setPool]=useState<TomorrowSeed[]>(initial?.pool??[]);
+    const prepare=(items:TomorrowSeed[],sample:Samples)=>tomorrowOrder(items,bucket,day.key,r=>{
+        const base=sample.get(r.keyword)?.result,tight=sample.get(r.niche)?.result;
+        if(!base||!tight)return 'unknown';
+        const result=evaluateTomorrow(r,base,tight);
+        return result.overlap?'pending':result.state;
+    });
+    const [pool,setPool]=useState<TomorrowSeed[]>(()=>initial?prepare(initial.pool,initial.samples):[]);
     const [missing,setMissing]=useState<string[]>(initial?.missing??[]);
     const [reading,setReading]=useState(!initial);
     const [filter,setFilter]=useState('');
@@ -107,7 +115,7 @@ function TomorrowView({now,session}:{now:number;session:GoldenSession}){
             const result=await session.read('tomorrow',first&&reload>0);
             if(!alive)return;
             last=Date.now();pending=false;
-            setPool(result.pool);setMissing(result.missing);setReading(false);
+            setPool(prepare(result.pool,result.samples));setMissing(result.missing);setReading(false);
             setSamples(old=>mergeSamples(old,result.samples,last));
             setMetrics(old=>new Map([...old].filter(([key])=>{
                 const m=session.metrics.get(key);
@@ -166,8 +174,9 @@ function TomorrowView({now,session}:{now:number;session:GoldenSession}){
         });
         return ()=>{alive=false;};
     },[countQuery,reading,session,resume]);
-    const results=sortTomorrow(visible.filter(r=>samples.has(r.keyword)&&samples.has(r.niche))
-        .map(r=>evaluateTomorrow(r,samples.get(r.keyword)?.result,samples.get(r.niche)?.result)));
+    const results=arrange(sortTomorrow(visible.filter(r=>samples.has(r.keyword)&&samples.has(r.niche))
+        .map(r=>evaluateTomorrow(r,samples.get(r.keyword)?.result,samples.get(r.niche)?.result))),bucket,day.key)
+        .map(item=>personalize(item,bucket,day.key));
     const open=results.filter(r=>r.state==='open'), busy=results.filter(r=>r.state==='busy'), pending=results.filter(r=>r.state==='pending');
     const render=(r:TomorrowResult)=><TomorrowCard key={r.keyword} item={r} metric={metrics.get(r.niche)} day={day.display}/>;
     const allKinds=[...new Set(pool.map(r=>r.kind))];
@@ -177,7 +186,7 @@ function TomorrowView({now,session}:{now:number;session:GoldenSession}){
     return <section className="gg-view gg-tomorrow" aria-label="내일 유입 선점">
         <div className="gg-head">
             <h2>{day.display} 유입을 노린다면</h2>
-            <p>오늘 글을 준비하고 내일 다시 확인할 주제입니다. 대표어와 더 좁은 검색어의 상위 제목을 따로 비교합니다.</p>
+            <p>대표어와 틈새어의 상위 제목을 따로 비교합니다. 검증한 글감부터 보여주고, 같은 판정 안에서 날짜가 확실한 일정을 우선해 회원별로 순서를 나눕니다.</p>
             <div className="gg-tools">
               <label>근거<select disabled={reading} value={filter} onChange={e=>{setFilter(e.target.value);setTopic('');setShown(batchSize);setRetrying(0);}}>
                 <option value="">전체 후보 · {pool.length}개</option>
@@ -210,7 +219,7 @@ function TomorrowView({now,session}:{now:number;session:GoldenSession}){
         {shown<selected.length&&<button className="gg-more" type="button" disabled={!!titleQuery} onClick={()=>setShown(n=>n+batchSize)}>다음 후보 {Math.min(batchSize,selected.length-shown)}개 비교</button>}
     </section>;
 }
-export default function TomorrowTab({session}:{session:GoldenSession}){
+export default function TomorrowTab({session,bucket}:{session:GoldenSession;bucket:number}){
     const [now,setNow]=useState(Date.now);
     useEffect(()=>{
         const tick=()=>{if(!document.hidden)setNow(Date.now());};
@@ -218,5 +227,5 @@ export default function TomorrowTab({session}:{session:GoldenSession}){
         document.addEventListener('visibilitychange',tick);
         return ()=>{clearInterval(timer);document.removeEventListener('visibilitychange',tick);};
     },[]);
-    return <TomorrowView key={targetDay(now).key} now={now} session={session}/>;
+    return <TomorrowView key={targetDay(now).key} now={now} session={session} bucket={bucket}/>;
 }
