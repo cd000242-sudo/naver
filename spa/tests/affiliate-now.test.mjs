@@ -4,7 +4,7 @@ import test from 'node:test';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { boughtText, categoriesOf, isRising, measuredLabel, parseAffiliateNow, perSale, proofLine, reasonTags, rowLine, spokenAge, withinDays } from '../src/lib/affiliateNow.mjs';
-import { createLoader, fakeBrowser, restoreBrowser } from './helpers/load-ts.mjs';
+import { createLoader, fakeBrowser, React, restoreBrowser } from './helpers/load-ts.mjs';
 
 const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
 const row = (more = {}) => ({
@@ -23,6 +23,27 @@ test('the sentence only says what was measured', () => {
   assert.match(proofLine(row({ seat: 'narrow', week: 1 })), /자리는 좁습니다/);
   assert.deepEqual(reasonTags(row({ up: 1.4, season: '겨울' })), ['이번 주 검색 40% 늘어남', '찾는 사람이 글보다 많음', '겨울 철']);
   assert.deepEqual(reasonTags(row({ docs: 90_000, up: 0.7 })), [], 'an unmeasured or falling trend is not dressed up');
+});
+
+test('상품 후기는 있지만 구매 건수가 비공개인 경우 판매를 단정하지 않는다', () => {
+  const data = parseAffiliateNow({ schemaVersion: 1, builtAt: new Date().toISOString(), rows: [
+    row({ product: { name: '해창과메기', price: 41000, reviews: 4408, sold: 0 }, keyword: '해창과메기' }),
+    row({ keyword: '귤10KG', category: '50000006' }),
+  ] });
+  let first = true;
+  const hooks = { ...React, useState(initial) {
+    if (!first) return React.useState(initial);
+    first = false;
+    return [data, () => {}];
+  } };
+  fakeBrowser();
+  try {
+    const Board = createLoader(hooks)('../../src/components/leword/now/AffiliateNow.tsx').default;
+    const html = renderToStaticMarkup(createElement(Board, {}));
+    assert.match(html, /후기 4,408개/);
+    assert.match(html, /구매 건수는 공개된 경우에만/);
+    assert.doesNotMatch(html, /실제로 팔리는 상품|구매 0건/);
+  } finally { restoreBrowser(); }
 });
 
 test('purchases are said only when Naver shows them', () => {

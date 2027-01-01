@@ -25,10 +25,30 @@ function load(path, hooks, unlocked) {
  },output,output.exports);
  return output.exports;
 }
-const rows=Array.from({length:30},(_,index)=>({keyword:`후보 ${index+1}`,searchVolume:500,documentCount:1000,ratio:index<10?2:0.5,depth:2,comp:null,source:'hint',...(index===0?{freshness:{status:'repeated',lastShownAt:'2026-09-27T00:00:00Z'}}:{freshness:{status:'new'}}),...(index>=10&&index<15?{seasonPeakMonth:10}:{})}));
+const rows=Array.from({length:30},(_,index)=>({keyword:`후보 ${index+1}`,searchVolume:index<10?2000:500,documentCount:1000,ratio:index<10?2:0.5,depth:2,comp:null,source:'hint',...(index===0?{freshness:{status:'repeated',lastShownAt:'2026-09-27T00:00:00Z'}}:{freshness:{status:'new'}}),...(index>=10&&index<15?{seasonPeakMonth:10}:{})}));
 const data={builtAt:'2026-09-28T00:00:00Z',keep:30,perTopic:200,topics:[{topic:'경제',rows,targetCount:30,shortfall:0}],novelty:{windowDays:7,newCount:29,repeatedCount:1}};
 // '지금'은 판 시각 1시간 뒤로 고정 — 픽스처 날짜가 벽시계에 밀려 "늦고 있다" 문구가 끼어들지 않게(픽스처 달력 부패 방지)
 function render(unlocked, input=data, nowMs=Date.parse('2026-09-28T01:00:00Z')){let stateIndex=0;const hooks={...React,useState:initial=>{const index=stateIndex++;return [index===0?input:typeof initial==='function'?initial():initial,()=>{}];},useEffect:()=>{},useMemo:fn=>fn()};const Board=load('../src/components/leword/TodayPicksBoard.tsx',hooks,unlocked).default;return renderToStaticMarkup(React.createElement(Board,{onTopicChange:()=>{},nowMs}));}
+
+test('지난 판 수치 또는 연관어 한 줄이 비어도 나머지 키워드를 정상 표시한다', () => {
+ const html=render(true, {...data, topics:[null, {topic:'기타',rows:[null]}, {topic:'경제',rows:[
+  {keyword:'구판추천',ratio:1.2},
+  {keyword:'문서미확인',searchVolume:900,documentCount:null,ratio:3,related:[null,{}, {keyword:'연관추천',searchVolume:10,documentCount:2}]},
+ ]}]});
+ for (const word of ['구판추천','문서미확인','연관추천','1.20','—']) assert.ok(html.includes(word), word);
+ assert.doesNotMatch(html,/NaN|Infinity/);
+});
+
+test('황금비 경계의 반올림은 표와 합계, 초황금 칩과 연관 황금에 반영하지 않는다', () => {
+ const below = {keyword:'밍크뮤수면조끼', searchVolume:800, documentCount:803, ratio:1};
+ const nearUltra = {keyword:'후보', searchVolume:1499, documentCount:500, ratio:3, ultra:true, related:[below]};
+ const html = render(true, {...data, topics:[{topic:'육아·결혼', rows:[below, nearUltra]}]});
+ assert.match(html, /전체 2개 중 황금 1개/);
+ assert.match(html, /황금 1 · 시즌 앞 0 · 일반 1/);
+ assert.match(html, /<td class="n">1 미만<\/td>/);
+ assert.doesNotMatch(html, /lw-picks-ultra|연관 황금/);
+ assert.equal((html.match(/class="n lw-picks-gold"/g) ?? []).length, 1);
+});
 
 test('unlocked board renders thirty rows, totals, truthful class counts and recent-repeat badge',()=>{
  const html=render(true);

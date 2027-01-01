@@ -55,12 +55,12 @@ function clipFor(content: SiteContent | null, id: string, fallback: BandClip | n
     return fallback;
 }
 
-function BandLinks({ detail, product, trial }: { detail: string; product: Product | null; trial?: boolean }) {
+function BandLinks({ detail, product, trial }: { detail: string; product: Product | null; trial?: 'naver' | 'orbit' }) {
     return (
         <div className="pp-pb-links">
             <Link to={detail} className="pp-btn pp-btn-line">자세히 보기<ArrowRight /></Link>
-            {product && <Link to="/pricing" className="pp-pb-link">상점에서 담기<ArrowRight /></Link>}
-            {trial && <Link to="/download" className="pp-pb-link">30일 체험 받기<ArrowRight /></Link>}
+            {product && <Link to={`/pricing?product=${encodeURIComponent(product.id)}`} className="pp-pb-link">상점에서 담기<ArrowRight /></Link>}
+            {trial && <Link to={`/download?product=${trial}`} className="pp-pb-link">30일 체험 받기<ArrowRight /></Link>}
         </div>
     );
 }
@@ -206,7 +206,7 @@ function ProductsPage() {
                         flip
                     >
                         {naver && <BandPrice product={naver} />}
-                        <BandLinks detail="/detail" product={naver} trial />
+                        <BandLinks detail="/detail" product={naver} trial="naver" />
                     </ProductBand>
 
                     <ProductBand
@@ -218,7 +218,7 @@ function ProductsPage() {
                         film={{ src: '/videos/pricing-showcase/site-orbit.mp4', poster: '/videos/pricing-showcase/site-orbit.jpg', alt: 'Leadernam Orbit 소개 영상' }}
                     >
                         {orbit && <BandPrice product={orbit} />}
-                        <BandLinks detail="/orbit" product={orbit} trial />
+                        <BandLinks detail="/orbit" product={orbit} trial="orbit" />
                     </ProductBand>
                     <LdbShowcase />
                 </div>
@@ -233,7 +233,7 @@ function ProductsPage() {
                     <p className="pp-source">‘부가세 포함’ 표시가 없는 값은 모두 부가세 별도입니다.</p>
                     <div className="pp-price-cta">
                         <Link to="/pricing" className="pp-btn pp-btn-gold lp-sheen">상점에서 고르기<ArrowRight /></Link>
-                        <Link to="/bank-order" className="pp-btn pp-btn-line">계좌이체로 사기<ArrowRight /></Link>
+                        <p className="pp-source">상점에서 제품을 담고 결제하기를 누르면 카드 또는 계좌이체를 선택할 수 있습니다.</p>
                     </div>
                 </div>
             </section>

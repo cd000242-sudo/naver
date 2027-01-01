@@ -23,7 +23,8 @@ test('download still requires typing the password (not unlocked by revealing)', 
 });
 
 test('reveal button is large enough for senior users', () => {
-    const block = src.slice(src.indexOf('비밀번호 보기') - 900, src.indexOf('비밀번호 보기'));
-    assert.match(block, /minHeight: 44/);
+    const end = src.indexOf('비밀번호 보기');
+    const block = src.slice(src.lastIndexOf('<button', end), end);
+    assert.ok(Number(/minHeight:\s*(\d+)/.exec(block)?.[1]) >= 44, '비밀번호 표시 버튼은 최소 44px');
     assert.match(block, /aria-expanded=\{showPw\}/);
 });

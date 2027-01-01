@@ -5,7 +5,7 @@ import ProductPageStyles from '../components/products/ProductPageStyles';
 import OrbitExtras from '../components/products/OrbitExtras';
 import DetailFilm from '../components/products/DetailFilm';
 import {
-    CloseBand, FaqList, FeatureBand, HeroActions, PriceBlock, ProofStrip, ReviewQuotes, VsPanel, useProduct,
+    CloseBand, FaqList, FeatureBand, HeroActions, PriceBlock, ProofStrip, ReviewQuotes, VsPanel, monthlyOffer, useProduct,
 } from '../components/products/ProductBlocks';
 import { ArrowRight } from '../components/products/ProductIcons';
 import { won } from '../lib/productCatalog';
@@ -122,7 +122,7 @@ function OrbitPage() {
                         <div>
                             <h1><SplitWords text="블로그마다" /><br /><SplitWords text="따로 하던 일," offset={1} /><br /><em><SplitWords text="Orbit 한 번에" offset={4} /></em></h1>
                             <p className="pp-hero-sub">워드프레스 · 티스토리 · 블로그스팟 발행부터 지난 글 정리, 외부 유입용 글까지 한 프로그램에서 합니다</p>
-                            <HeroActions primary={{ to: '/download', label: '30일 무료 체험' }} secondary={{ to: '/pricing', label: `월 ${won(monthly)}원으로 시작` }} />
+                            <HeroActions primary={{ to: '/download?product=orbit', label: '30일 무료 체험' }} secondary={monthlyOffer(product)} />
                         </div>
                         <VsPanel
                             label="블로그마다 따로 할 때와 Leadernam Orbit 으로 할 때 비교"
@@ -141,7 +141,7 @@ function OrbitPage() {
                     </div>
                     <ProofStrip items={[
                         { to: '/reviews', title: '구매 후기', desc: '실제 구매자가 남긴 후기', icon: 'review' },
-                        { to: '/download', title: '30일 무료 체험', desc: 'PC 프로그램 · 하루 3편까지', icon: 'devices' },
+                        { to: '/download?product=orbit', title: '30일 무료 체험', desc: 'PC 프로그램 · 하루 3편까지', icon: 'devices' },
                     ]} />
                 </div>
             </section>
@@ -183,7 +183,7 @@ function OrbitPage() {
                     <div className="pp-wrap">
                         <h2 className="pp-h2">요금</h2>
                         <p className="pp-lead">상점에서 Orbit만 따로 삽니다. 사기 전에 30일 동안 하루 3편까지 무료로 써 볼 수 있습니다. 체험에서는 예약 발행과 다중계정 발행이 막혀 있고, 이용권을 사면 열립니다.</p>
-                        <PriceBlock product={product} cta={{ to: '/pricing', label: 'Orbit 담으러 가기' }} />
+                        <PriceBlock product={product} />
                     </div>
                 </section>
             )}
@@ -198,7 +198,7 @@ function OrbitPage() {
                 <div className="pp-wrap">
                     <h2 className="pp-h2">자주 묻는 질문</h2>
                     <FaqList items={faqs} />
-                    <CloseBand title="블로그 세 곳, 이제 한 번에" primary={{ to: '/download', label: '30일 무료 체험' }} secondary={{ to: '/pricing', label: `월 ${won(monthly)}원으로 시작` }} />
+                    <CloseBand title="블로그 세 곳, 이제 한 번에" primary={{ to: '/download?product=orbit', label: '30일 무료 체험' }} secondary={monthlyOffer(product)} />
                 </div>
             </section>
         </main>

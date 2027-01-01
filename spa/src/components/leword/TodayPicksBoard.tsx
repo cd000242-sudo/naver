@@ -8,7 +8,7 @@ import { naverSearchUrl } from './preemptionMeta';
 import { TabIntro } from './LewordShared';
 import { formatKst, formatMinutes, judgeFreshness } from '../../lib/boardFreshness';
 import { moneyTitle, won, type MoneyBid } from './moneyBid';
-import { FREE_PICK_ROWS, pickCountText, pickFreshnessLabel, summarizePickTopic, visiblePickRows } from '../../lib/todayPicksModel';
+import { FREE_PICK_ROWS, measuredPick, pickCountText, pickFreshnessLabel, pickRatioText, summarizePickTopic, visiblePickRows } from '../../lib/todayPicksModel';
 import { archiveDays } from '../../lib/todayPicksArchive.mjs';
 import Reveal from '../motion/Reveal';
 import KeywordGraph from './shared/KeywordGraph';
@@ -80,8 +80,8 @@ interface TodayPicks {
     topics: PickTopic[];
 }
 
-const num = (value: number) => value.toLocaleString('ko-KR');
-const ratioText = (ratio: number) => (ratio >= 100 ? Math.round(ratio).toLocaleString('ko-KR') : ratio >= 10 ? ratio.toFixed(1) : ratio.toFixed(2));
+const num = (value: number) => Number.isFinite(value) ? value.toLocaleString('ko-KR') : '—';
+const hasKeyword = (item: { keyword: string }) => typeof item?.keyword === 'string' && item.keyword.trim().length > 0;
 const SOURCE_LABEL: Record<string, string> = { hint: '힌트', biztp: '업종', month: '월', event: '시즌', section: '블로그섹션', shopping: '쇼핑', preemption: '황금 보드', related: '연관 확장' };
 const kst = (iso: string) => new Date(iso).toLocaleString('ko-KR', {
     timeZone: 'Asia/Seoul', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit',
@@ -146,7 +146,17 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     const dayLabel = pastDays.find((item) => item.day === day)?.label ?? '';
 
     const minRatio = data?.minRatio ?? 1;
-    const topics = useMemo(() => (data?.topics ?? []).filter((topic) => topic.rows.length > 0), [data]);
+    const topics = useMemo(() => (Array.isArray(data?.topics) ? data.topics : [])
+        .filter((item) => typeof item?.topic === 'string' && Array.isArray(item.rows))
+        .map((item) => ({
+            ...item,
+            rows: item.rows.filter(hasKeyword).map((row) => ({
+                ...measuredPick(row),
+                related: Array.isArray(row.related)
+                    ? row.related.filter(hasKeyword).map(measuredPick).filter((r) => r.ratio >= minRatio)
+                    : undefined,
+            })),
+        })).filter((item) => item.rows.length > 0), [data, minRatio]);
     const goldenOf = (topic: PickTopic) => summarizePickTopic(topic, minRatio).golden;
     const total = topics.reduce((sum, topic) => sum + topic.rows.length, 0);
     const golden = topics.reduce((sum, topic) => sum + goldenOf(topic), 0);
@@ -281,7 +291,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                                                                 <a href={naverSearchUrl(r.keyword)} target="_blank" rel="noreferrer">{r.keyword}</a>
                                                                 {r.ultra && <span className="lw-picks-chip lw-picks-ultra">초황금</span>}
                                                                 <KeywordGraph keyword={r.keyword} />
-                                                                <span className="lw-picks-related-num">월 {num(r.searchVolume)} · 문서 {num(r.documentCount)} · 황금비 {ratioText(r.ratio)}</span>
+                                                                <span className="lw-picks-related-num">월 {num(r.searchVolume)} · 문서 {num(r.documentCount)} · 황금비 {pickRatioText(r.ratio, minRatio)}</span>
                                                                 {onAnalyze && <button type="button" className="lw-picks-btn" style={{ minHeight: 44 }} onClick={() => onAnalyze(r.keyword)}>분석</button>}
                                                             </li>
                                                         ))}
@@ -291,7 +301,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                                         </td>
                                         <td className="n">{num(row.searchVolume)}</td>
                                         <td className="n" title={row.measuredAt ? `문서수 실측: ${kst(row.measuredAt)}` : '문서수 실측 시각 미기록'}>{num(row.documentCount)}</td>
-                                        <td className={`n${row.ratio >= minRatio ? ' lw-picks-gold' : ''}`}>{ratioText(row.ratio)}</td>
+                                        <td className={`n${row.ratio >= minRatio ? ' lw-picks-gold' : ''}`}>{pickRatioText(row.ratio, minRatio)}</td>
                                         <td className="n">{row.depth == null ? '—' : num(row.depth)}</td>
                                         <td
                                             className={`n${row.money?.tier === 'high' ? ' lw-picks-bid-high' : row.money?.tier === 'none' ? ' lw-picks-bid-none' : ''}`}

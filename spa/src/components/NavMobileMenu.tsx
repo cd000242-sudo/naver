@@ -1,6 +1,6 @@
 import { Fragment } from 'react';
 import { Link } from 'react-router-dom';
-import { NAV_CTA, NAV_MOBILE_SECTIONS, isNavPathActive } from '../lib/navMenu.mjs';
+import { NAV_MOBILE_SECTIONS, isNavPathActive } from '../lib/navMenu.mjs';
 import type { BoardNewMap } from '../lib/boardNew.mjs';
 import type { MenuNews } from '../lib/useCommunityNews';
 import MenuIcon from './MenuIcon';
@@ -33,7 +33,7 @@ function NavMobileMenu({ open, pathname, search, news, newBoards = {}, account, 
                 <NavSheetWho who={account.who} />
                 <div className="site-nav-sheet-actions">
                     <NavSheetAccount account={account} onDone={onClose} />
-                    <Link className="site-nav-btn site-nav-btn-cta" to={NAV_CTA.to} onClick={onClose}>{NAV_CTA.label}</Link>
+                    <Link className="site-nav-btn site-nav-btn-cta" to={account.cta.to} onClick={onClose}>{account.cta.label}</Link>
                 </div>
                 {account.who?.community ? (
                     <Link className="site-nav-sheet-item" to="/me" aria-current={isNavPathActive('/me', pathname) ? 'page' : undefined} onClick={onClose}>

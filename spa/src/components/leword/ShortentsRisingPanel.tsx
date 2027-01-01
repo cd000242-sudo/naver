@@ -1,5 +1,7 @@
-import { useEffect, useState } from 'react';
-import { freshness, groupByCategory, loadShortentsRising, type ShortentsRising, type ShortentsTopic } from '../../lib/shortentsRising.mjs';
+import { useState } from 'react';
+import { publicationStamp, snapshotLabel } from '../../lib/shortentsRefresh.mjs';
+import { useShortentsSnapshot } from './useShortentsSnapshot';
+import { freshness, groupByCategory, loadShortentsRising, type ShortentsTopic } from '../../lib/shortentsRising.mjs';
 import KeywordGraph from './shared/KeywordGraph';
 
 /**
@@ -12,12 +14,6 @@ import KeywordGraph from './shared/KeywordGraph';
  * 분야 칩으로 거르거나, '전체'면 분야별 묶음(각 묶음도 접기)으로 보여 준다.
  */
 const OPEN_KEY = 'lw-shortents-open';
-const readOpen = () => { try { return localStorage.getItem(OPEN_KEY) !== '0'; } catch { return true; } };
-const writeOpen = (open: boolean) => { try { localStorage.setItem(OPEN_KEY, open ? '1' : '0'); } catch { /* 저장 못 해도 화면은 동작 */ } };
-
-const fmtTime = (iso?: string | null) => (iso && Number.isFinite(Date.parse(iso))
-    ? new Intl.DateTimeFormat('ko-KR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(iso))
-    : '');
 
 function agoText(minutes: number): string {
     if (minutes < 1) return '방금';
@@ -36,7 +32,7 @@ const BADGE = {
 export function badgeText(t: ShortentsTopic, nowMs: number): string {
     if (t.status === 'new') {
         const first = Date.parse(t.firstSeenAt || '');
-        return Number.isFinite(first) ? `방금 등장 ${agoText(Math.max(0, Math.floor((nowMs - first) / 60000)))}` : '방금 등장';
+        return Number.isFinite(first) ? `첫 등장 ${agoText(Math.max(0, Math.floor((nowMs - first) / 60000)))}` : '신규';
     }
     const n = t.rankDelta == null ? null : Math.abs(t.rankDelta);
     if (t.status === 'rising') return n ? `▲${n} 상승` : '▲ 상승';
@@ -45,24 +41,16 @@ export function badgeText(t: ShortentsTopic, nowMs: number): string {
 }
 
 export default function ShortentsRisingPanel({ onAnalyze }: { onAnalyze?: (keyword: string) => void }) {
-    const [data, setData] = useState<ShortentsRising | null>(null);
-    const [open, setOpen] = useState(readOpen);
+    const { data, nowMs, open, toggle, stale, stamp } = useShortentsSnapshot(
+        OPEN_KEY, loadShortentsRising, freshness, item => publicationStamp(item),
+    );
     const [category, setCategory] = useState('전체');
-    const [nowMs, setNowMs] = useState(() => Date.now());
-    useEffect(() => {
-        let alive = true;
-        void loadShortentsRising().then((r) => { if (alive) { setData(r); setNowMs(Date.now()); } });
-        return () => { alive = false; };
-    }, []);
 
     if (!data || data.topics.length === 0) return null;
-    const fresh = freshness(data.builtAt, nowMs);
-    const published = fmtTime(data.latest?.publishTime || data.builtAt);
     const groups = groupByCategory(data.topics);
     const activeCategory = category === '전체' || groups.some((g) => g.category === category) ? category : '전체';
     const shown = activeCategory === '전체' ? groups : groups.filter((g) => g.category === activeCategory);
     const link = { display: 'inline-flex', alignItems: 'center', minHeight: 44, padding: '0 4px', color: 'var(--lw-accent-ink)', fontSize: 13, textDecoration: 'underline', textUnderlineOffset: 3 } as const;
-    const toggle = () => setOpen((v) => { writeOpen(!v); return !v; });
     const chip = (on: boolean) => ({ minHeight: 44, padding: '0 16px', borderRadius: 999, fontSize: 13, fontVariantNumeric: 'tabular-nums' as const, cursor: 'pointer', color: on ? 'var(--lw-text)' : 'var(--lw-text-secondary)', background: on ? 'var(--lw-accent-soft)' : 'var(--lw-surface)', border: `1px solid ${on ? 'var(--lw-accent)' : 'var(--lw-line)'}` });
     const renderTopic = (t: ShortentsTopic, i: number) => {
         const b = BADGE[t.status];
@@ -84,14 +72,14 @@ export default function ShortentsRisingPanel({ onAnalyze }: { onAnalyze?: (keywo
 
     return (
         <section aria-label="숏텐츠 급상승" style={{ margin: '0 0 16px', padding: '12px 16px', border: '1px solid var(--lw-line)', borderRadius: 14, background: 'var(--lw-surface)', boxShadow: 'var(--lw-shadow-sm)' }}>
-            <button type="button" onClick={toggle} aria-expanded={open} style={{ display: 'flex', alignItems: 'center', gap: 8, width: '100%', minHeight: 44, padding: 0, border: 'none', background: 'none', cursor: 'pointer', textAlign: 'left' }}>
+            <button type="button" onClick={toggle} aria-expanded={open} style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', width: '100%', minHeight: 44, padding: 0, border: 'none', background: 'none', cursor: 'pointer', textAlign: 'left' }}>
                 <span style={{ fontSize: 17, fontWeight: 600, color: 'var(--lw-text)' }}>{open ? '▾' : '▸'} 숏텐츠 급상승</span>
-                <small style={{ fontSize: 13, color: 'var(--lw-text-muted)' }}>{published ? `${published} 발행 · ` : ''}30분마다 갱신 · {data.topics.length}개</small>
-                <span style={{ marginLeft: 'auto', fontSize: 13, color: 'var(--lw-accent-ink)' }}>{open ? '접기' : '펼치기'}</span>
+                <small style={{ fontSize: 13, color: 'var(--lw-text-muted)' }}>{snapshotLabel(stamp)} 발행 · {data.topics.length}개</small>
+                <span style={{ marginLeft: 'auto', fontSize: 13, color: 'var(--lw-accent-ink)' }}>{open ? '접기' : stale ? '지난 목록' : '펼치기'}</span>
             </button>
-            {fresh.stale && (
+            {stale && (
                 <p role="status" style={{ margin: '4px 0 0', fontSize: 13, color: 'var(--lw-accent-ink)' }}>
-                    앱이 꺼져 있어 {fresh.minutes == null ? '예전' : agoText(fresh.minutes)} 목록입니다 — LEWORD 앱이 켜져 있어야 30분마다 갱신됩니다
+                    갱신 지연 · 지난 목록입니다. 펼쳐서 당시 결과를 볼 수 있습니다.
                 </p>
             )}
             {open && <>

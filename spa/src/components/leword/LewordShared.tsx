@@ -11,9 +11,9 @@ export function UsageBar({ usage }: { usage: KeywordUsage | null }) {
         <div className={`lw-usage${nearLimit ? ' warn' : ''}`}>
             <span>
                 {usage.ownKeys
-                    ? '내 API 키로 조회 · 횟수 제한 없음'
+                    ? '내 API 키로 조회 · 제공처 한도 적용'
                     : usage.licensed
-                        ? '라이선스 확인됨 · 무제한'
+                        ? '라이선스 확인됨 · 공용 API 한도 적용'
                         : `무료 조회 ${usage.visitorUsed}/${usage.visitorLimit}회 (${usage.visitorWindowHours}시간 기준)`}
             </span>
             {!usage.ownKeys && (

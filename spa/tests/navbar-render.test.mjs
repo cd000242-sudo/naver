@@ -282,6 +282,18 @@ test('accent classes: 구매하기 trigger and its phone row are green, the 시�
     assert.deepEqual(hrefsWith(sheet, 'a', 'site-nav-sheet-item-silver'), ['/community?board=secret']);
 });
 
+test('LEWORD 이용권이 있으면 PC와 모바일에서 무료체험 대신 이용 또는 설치로 바로 간다', () => {
+    const session = { userId: 'reader', expiresAt: null, licenseType: 'LIFE', savedAt: '2026-12-20T00:00:00Z' };
+    for (const [path, expected] of [['/leword', '/download?product=leword'], ['/leword.html', '/download?product=leword'], ['/community', '/leword']]) {
+        const { bar, sheet } = regions(render(path, { session, forced: { mobileOpen: true } }));
+        for (const region of [bar, sheet]) {
+            const cta = tagsOf(region, 'a').find(tag => /site-nav-btn-cta/.test(tag));
+            assert.equal(attr(cta, 'href'), expected);
+            assert.doesNotMatch(region, /무료체험 시작/);
+        }
+    }
+});
+
 test('logged out: login button in bar and sheet, no logout anywhere', () => {
     const html = render('/', { forced: { mobileOpen: true } });
     assert.equal((html.match(/site-nav-login/g) || []).length >= 1, true);

@@ -36,6 +36,18 @@ const read = (path) => fs.readFileSync(at(path), 'utf8');
 const html = (component, props) => renderToStaticMarkup(React.createElement(component, props));
 const NOW = Date.parse('2026-12-24T21:00:00+09:00');
 
+test('뉴스 글감이 비었거나 날짜가 깨져도 이전 회차를 오늘로 오인하지 않고 대기 상태를 보여 준다', () => {
+    const { pickBriefs } = load(at('lib/briefPicks.ts'));
+    for (const data of [{}, {rounds:[]}, {rounds:[{day:'오류', briefs:[{coreKeyword:'신청'}]}]}]) {
+        assert.deepEqual(pickBriefs(data), {day:'', rows:[], waiting:0});
+    }
+    const empty = {day:'2027-01-01', briefs:[]};
+    assert.deepEqual(pickBriefs({builtAt:'2026-12-31T15:00:00Z', briefs:[]}), {day:'2027-01-01', rows:[], waiting:0});
+    assert.deepEqual(pickBriefs({rounds:[{ day:'2027-02-30', briefs:[] }]}), {day:'', rows:[], waiting:0});
+    const yesterday = {day:'2026-12-31', briefs:[{coreKeyword:'새해맞이', timing:'NOW'}]};
+    assert.deepEqual(pickBriefs({rounds:[yesterday, empty]}), {day:'2027-01-01', rows:[], waiting:0});
+});
+
 const video = { videoId: 'abc123', title: '조선의 황제를 무시한 대좌 #미스터션샤인', channel: '명장면', publishedAt: '2026-12-22T03:00:00Z', thumbnail: 'https://i.ytimg.com/vi/abc123/mqdefault.jpg', viewCount: 6402125, categoryId: '24', form: 'short', genre: '' };
 const pick = (more = {}) => ({ keyword: '미스터션샤인 촬영지', expansions: ['미스터션샤인 촬영지', '미스터션샤인 등장인물'], searchVolume: 15540, documentCount: 3737, weekPosts: 4, compIdx: '낮음', topics: [], since: '2026-12-24T09:00:00Z', video, ...more });
 

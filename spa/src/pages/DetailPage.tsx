@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import SplitWords from '../components/motion/SplitWords';
 import ProductPageStyles from '../components/products/ProductPageStyles';
 import {
-    CloseBand, FaqList, FeatureBand, HeroActions, PriceBlock, ProofStrip, ReviewQuotes, VsPanel, useProduct,
+    CloseBand, FaqList, FeatureBand, HeroActions, PriceBlock, ProofStrip, ReviewQuotes, VsPanel, monthlyOffer, useProduct,
 } from '../components/products/ProductBlocks';
 import { DetailExtrasStyles, LewordCompanion, NaverProofShots } from '../components/products/DetailExtras';
 import DetailFilm from '../components/products/DetailFilm';
@@ -65,7 +65,6 @@ const PUBLISH_FEATURES: Array<[string, string]> = [
 function DetailPage() {
     const product = useProduct('naver');
     const prices = product?.prices;
-    const startLabel = prices?.monthly ? `월 ${won(prices.monthly)}원으로 시작` : '요금 보기';
 
     useEffect(() => {
         const prev = document.title;
@@ -101,7 +100,7 @@ function DetailPage() {
                         <div>
                             <h1><SplitWords text="쓰고, 꾸미고, 올리는 일을" /><br /><em><SplitWords text="키워드 하나로" offset={4} /></em></h1>
                             <p className="pp-hero-sub">제목과 본문, 이미지, 표, 해시태그까지 채워 네이버 블로그에 예약 발행합니다</p>
-                            <HeroActions primary={{ to: '/download', label: '30일 무료 체험' }} secondary={{ to: '/pricing', label: startLabel }} />
+                            <HeroActions primary={{ to: '/download?product=naver', label: '30일 무료 체험' }} secondary={monthlyOffer(product)} />
                         </div>
                         <VsPanel
                             label="네이버 블로그 글 한 편 — 직접 할 때와 Better Life Naver 비교"
@@ -128,7 +127,7 @@ function DetailPage() {
                     </div>
                     <ProofStrip items={[
                         { to: '/reviews', title: '구매 후기', desc: '실제 구매자가 남긴 후기', icon: 'review' },
-                        { to: '/download', title: 'PC 앱 설치', desc: '내려받아 30일 무료 체험', icon: 'devices' },
+                        { to: '/download?product=naver', title: 'PC 앱 설치', desc: '내려받아 30일 무료 체험', icon: 'devices' },
                     ]} />
                 </div>
             </section>
@@ -159,7 +158,7 @@ function DetailPage() {
                     <div className="pp-wrap">
                         <h2 className="pp-h2">요금</h2>
                         <p className="pp-lead">30일 무료 체험(하루 3편)으로 먼저 써 보고 고르셔도 됩니다. 체험에서는 연속 발행과 풀오토 다중계정 발행이 막혀 있고, 이용권을 사면 열립니다. Better Life Naver만 따로 살 수 있습니다.</p>
-                        <PriceBlock product={product} cta={{ to: '/pricing', label: 'Better Life Naver 담으러 가기' }} />
+                        <PriceBlock product={product} />
                     </div>
                 </section>
             )}
@@ -175,7 +174,7 @@ function DetailPage() {
                 <div className="pp-wrap">
                     <h2 className="pp-h2">자주 묻는 질문</h2>
                     <FaqList items={faqs} />
-                    <CloseBand title="오늘 한 편부터 맡겨 보세요" primary={{ to: '/download', label: '30일 무료 체험' }} secondary={{ to: '/pricing', label: startLabel }} />
+                    <CloseBand title="오늘 한 편부터 맡겨 보세요" primary={{ to: '/download?product=naver', label: '30일 무료 체험' }} secondary={monthlyOffer(product)} />
                 </div>
             </section>
         </main>

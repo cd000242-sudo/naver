@@ -1,7 +1,7 @@
 import { useEffect, useReducer, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
-    INITIAL_MENU_STATE, NAV_BREAKPOINT, NAV_CTA, NAV_ITEMS,
+    INITIAL_MENU_STATE, NAV_BREAKPOINT, NAV_ITEMS,
     isNavPathActive, menuReducer, type NavLinkItem,
 } from '../lib/navMenu.mjs';
 import { useCommunityNews, type MenuNews } from '../lib/useCommunityNews';
@@ -106,9 +106,9 @@ function Navbar() {
 
                 <div className="site-nav-actions">
                     <NavAccountBar account={account} open={state.dropdown === 'account'} dispatch={dispatch} />
-                    <Link className="site-nav-btn site-nav-btn-cta" to={NAV_CTA.to} onClick={closeAll}>
-                        <span className="site-nav-cta-long">{NAV_CTA.label}</span>
-                        <span className="site-nav-cta-short">{NAV_CTA.shortLabel}</span>
+                    <Link className="site-nav-btn site-nav-btn-cta" to={account.cta.to} onClick={closeAll}>
+                        <span className="site-nav-cta-long">{account.cta.label}</span>
+                        <span className="site-nav-cta-short">{account.cta.shortLabel}</span>
                     </Link>
                     <button
                         ref={burgerRef}

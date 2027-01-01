@@ -2,7 +2,7 @@ import type { Dispatch } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { signOutAll } from '../lib/communityAuth';
 import { daysLeft, type LewordSession } from '../lib/lewordAuth';
-import { resolveLoginAction, type MenuAction } from '../lib/navMenu.mjs';
+import { NAV_CTA, normalizeNavPath, resolveLoginAction, type MenuAction } from '../lib/navMenu.mjs';
 import { useSiteSession, type SiteSession } from '../lib/useSiteSession';
 import MenuIcon from './MenuIcon';
 import { NavDropdownShell } from './NavDropdown';
@@ -18,6 +18,7 @@ export type NavWho = {
 export type NavAccountApi = {
     /** The logged-in person (either login), or null when logged out / expired. */
     who: NavWho | null;
+    cta: typeof NAV_CTA;
     login: () => void;
     logout: () => void;
 };
@@ -52,7 +53,11 @@ export function useNavAccount(pathname: string): NavAccountApi {
     const login = () => navigate(resolveLoginAction(pathname, location.search).to);
     const logout = () => { void signOutAll(); };
 
-    return { who: describeWho(site), login, logout };
+    const cta = !site.leword || site.userId !== site.leword.userId ? NAV_CTA
+        : normalizeNavPath(pathname) === '/leword'
+            ? { label: 'PC 앱 받기', shortLabel: '앱 받기', to: '/download?product=leword' }
+            : { label: 'LEWORD 열기', shortLabel: 'LEWORD', to: '/leword' };
+    return { who: describeWho(site), cta, login, logout };
 }
 
 type BarProps = {

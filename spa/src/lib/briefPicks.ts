@@ -32,20 +32,32 @@ const homeKitOf = (field: string) => HOME_KIT.find(([match]) => match.test(field
 const DAY = 86_400_000;
 const kstDay = (ms: number) => new Date(ms + 9 * 3_600_000).toISOString().slice(0, 10);
 
-function rowsOf(data: BriefSnapshot): BriefRow[] {
-    const rounds = data.rounds?.length ? data.rounds : [data];
-    return rounds.map((round) => ({ builtAt: round.builtAt || data.builtAt || '', day: round.day || kstDay(Date.parse(round.builtAt || data.builtAt || '') || 0), briefs: round.briefs ?? [] }))
-        .sort((a, b) => b.day.localeCompare(a.day) || b.builtAt.localeCompare(a.builtAt))
-        .flatMap(({ day, builtAt, briefs }) => briefs.map((raw) => { const brief = normalizeTopicBrief(raw); return { key: `${builtAt}-${brief.id}`, day, brief }; }));
+function recentRounds(data: BriefSnapshot) {
+    const rounds = Array.isArray(data.rounds) && data.rounds.length ? data.rounds : [data];
+    return rounds.map((round) => {
+        const builtAt = String(round?.builtAt || data.builtAt || '');
+        const time = Date.parse(builtAt);
+        const day = round?.day || (Number.isFinite(time) ? kstDay(time) : '');
+        const midnight = Date.parse(`${day}T00:00:00+09:00`);
+        return { builtAt, day, midnight, briefs: Array.isArray(round?.briefs) ? round.briefs : [] };
+    }).filter(({ day, midnight }) => Number.isFinite(midnight) && kstDay(midnight) === day)
+        .sort((a, b) => b.midnight - a.midnight || b.builtAt.localeCompare(a.builtAt));
 }
 
 /** Checked topics of the newest day. A thin morning is filled from the day before with topics that do not hang on one day. */
 export function pickBriefs(data: BriefSnapshot, enough = 15): { day: string; rows: BriefRow[]; waiting: number } {
-    const all = distinctBriefs(rowsOf(data));
-    const day = all[0]?.day ?? '';
+    const rounds = recentRounds(data);
+    if (!rounds.length) return { day: '', rows: [], waiting: 0 };
+    const { day, midnight } = rounds[0];
+    const before = kstDay(midnight - DAY);
+    // The older archive belongs to the full board. Only these two days can contribute here.
+    const all = distinctBriefs(rounds.filter((round) => round.day === day || round.day === before)
+        .flatMap(({ day, builtAt, briefs }) => briefs.map((raw) => {
+            const brief = normalizeTopicBrief(raw);
+            return { key: `${builtAt}-${brief.id}`, day, brief };
+        })));
     const today = all.filter((row) => row.day === day);
     const checked = today.filter((row) => row.brief.status === 'supported');
-    const before = kstDay(Date.parse(`${day}T00:00:00+09:00`) - DAY);
     const spare = checked.length >= enough ? [] : all.filter((row) => row.day === before && row.brief.status === 'supported' && row.brief.timing !== 'NOW');
     const ranked = rankBriefs([...checked, ...spare], { day });
     const searched = (row: BriefRow) => demandFloor(row.brief.core) ?? 0;

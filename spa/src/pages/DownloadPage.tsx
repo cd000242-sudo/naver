@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import SplitWords from '../components/motion/SplitWords';
 import ZoomableImage from '../components/ZoomableImage';
 import downloadCatalog from '../data/download-catalog.json';
@@ -92,8 +93,9 @@ function DownloadPage() {
         fetchSiteContent().then(setSiteContent);
     }, []);
 
-    // ?product=leword — 구매 완료 화면 · 메일의 [설치 파일 받기]가 산 제품을 짚어 준다(2026-10-07).
-    const [picked] = useState(() => { try { const searchParams = new URLSearchParams(window.location.search); return searchParams.get('product') || ''; } catch { return ''; } });
+    // 체험과 구매 후 설치 링크 모두 같은 제품을 가리킨다.
+    const [searchParams] = useSearchParams();
+    const picked = searchParams.get('product');
     const page = siteContent?.downloads?.page || {};
     // Light theme (2026-11): the admin photo background (theme.downloadBgImage) is no longer drawn.
     // An admin eyebrow is shown as a plain line; the old default 'DOWNLOAD' label is dropped.
@@ -194,7 +196,11 @@ function LeadCapture() {
 function DownloadCard({ productKey, siteContent, picked = false }: { productKey: ProductKey; siteContent: SiteContent | null; picked?: boolean }) {
     const product = applyDownloadOverrides(productKey, siteContent);
     const cardRef = useRef<HTMLDivElement | null>(null);
-    useEffect(() => { if (picked) cardRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, [picked]);
+    useEffect(() => {
+        if (!picked) return;
+        const frame = window.requestAnimationFrame(() => cardRef.current?.scrollIntoView({ block: 'center' }));
+        return () => window.cancelAnimationFrame(frame);
+    }, [picked]);
     const [pw, setPw] = useState('');
     const [error, setError] = useState(false);
     const [shake, setShake] = useState(false);
@@ -257,7 +263,7 @@ function DownloadCard({ productKey, siteContent, picked = false }: { productKey:
         >
             {picked && (
                 <div style={{ padding: '12px 24px', background: light.accentSoft, borderBottom: `1px solid ${light.accentLine}`, color: light.accentInk, fontSize: typeScale.small, fontWeight: 600, lineHeight: 1.6, wordBreak: 'keep-all' }}>
-                    구매하신 제품입니다. 아래 칸에 비밀번호({DOWNLOAD_PASSWORD})를 넣고 받으세요
+                    선택한 제품입니다. 아래에서 비밀번호를 확인한 뒤 입력해 주세요.
                 </div>
             )}
             <div style={{

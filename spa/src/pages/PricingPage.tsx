@@ -2,7 +2,7 @@ import LdbStoreCard from '../components/products/LdbStoreCard';
 import EbookOffer from '../components/store/EbookOffer';
 import FounderOffer from '../components/store/FounderOffer';
 import StoreQuestions from '../components/store/StoreQuestions';
-import { applyStoreOverrides } from '../lib/productCatalog';
+import { applyStoreOverrides, singleProducts, TERMS } from '../lib/productCatalog';
 import { Fragment, useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import ProofShowcase from '../components/ProofShowcase';
@@ -207,6 +207,8 @@ function applyPlanOverrides(plans: Plan[], siteContent: SiteContent | null): Pla
 
 function PricingPage() {
     const [searchParams] = useSearchParams();
+    const entry = singleProducts().find(product => product.id === searchParams.get('product'));
+    const initialTerm = TERMS.find(({ id }) => id === searchParams.get('term') && (entry?.prices[id] || 0) > 0)?.id;
     const initialTab = (searchParams.get('tab') as TabKey | null);
     const [tab, setTab] = useState<TabKey>(TAB_KEYS.includes(initialTab as TabKey) ? (initialTab as TabKey) : 'naver');
     const [selected, setSelected] = useState<Plan | null>(null);
@@ -811,6 +813,9 @@ function buildCustomerKey(email: string): string {
                   */}
                 <div>
                 <ProductStore
+                    key={`${entry?.id || ''}-${initialTerm || 'yearly'}`}
+                    focusProduct={entry?.id}
+                    initialTerm={initialTerm}
                     headingLevel={1}
                     /*
                      * 증거를 진열대 **위**에 둔다(사장님 지시 2026-08-21 "먼저
@@ -830,16 +835,12 @@ function buildCustomerKey(email: string): string {
                      * 나고 오른쪽 구멍은 그대로였다 — 실측 스크린샷으로 확인했다.
                      */
                     bundleMedia={<PurchaseVideoShowcase />}
-                    /*
-                     * 신뢰 지표는 값 **바로 옆**에 선다(사장님 지시 2026-08-21).
-                     * 판 아래 따로 떠 있을 때는 값을 보고 결정하는 순간에 눈에
-                     * 안 들어왔다 — 별점·사용자 수·환불 보장은 그 순간 필요한 재료다.
-                     */
+                    /* 고정 통계 대신 구매 전에 직접 확인할 수 있는 근거를 연결한다. */
                     trust={(
                         <div className="st-trust">
-                            <div><b><StoreIcon name="star" size={16} />4.9 / 5</b><span>실사용 후기 기반</span></div>
-                            <div><b>2,847명</b><span>현재 활성 사용자</span></div>
-                            <div><b><StoreIcon name="shield" size={16} />7일 환불</b><span>미사용 시 전액 환불</span></div>
+                            <div><Link to="/reviews"><b><StoreIcon name="star" size={16} />사용 후기</b><span>회원 후기 보기 →</span></Link></div>
+                            <div><Link to="/products"><b>제품 비교</b><span>기능과 요금 보기 →</span></Link></div>
+                            <div><Link to="/refund"><b><StoreIcon name="shield" size={16} />환불 기준</b><span>기간과 조건 보기 →</span></Link></div>
                         </div>
                     )}
                     lead={<FounderOffer />}

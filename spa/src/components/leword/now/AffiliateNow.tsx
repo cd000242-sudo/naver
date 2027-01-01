@@ -43,7 +43,7 @@ export default function AffiliateNow({ onPlan, onAnalyze }: { onPlan: (keyword: 
         <section className="nw" aria-labelledby="nw-title">
             <header className="nw-head">
                 <h1 id="nw-title">오늘 쓸 제휴 글감 <b>{data.rows.length}</b></h1>
-                <p>네이버 첫 화면을 직접 열어, 이번 주에 쓴 글이 올라가 있고 실제로 팔리는 상품의 검색어만 골랐습니다. <span className={measured.old ? 'is-old' : ''}>{measured.text}</span></p>
+                <p>네이버 첫 화면에서 이번 주에 쓴 블로그 글을 확인한 상품 검색어입니다. 구매 건수는 공개된 경우에만 표시합니다. <span className={measured.old ? 'is-old' : ''}>{measured.text}</span></p>
             </header>
             {measured.old && <p className="nw-note" role="status">매일 아침 바뀌는 목록인데 아직 새로 확인하지 못했습니다. 쓰기 전에 「첫 화면 직접 보기」로 한 번 더 보세요.</p>}
             <div className="nw-chips" role="group" aria-label="상품 종류">

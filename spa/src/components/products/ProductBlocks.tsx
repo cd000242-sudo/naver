@@ -13,6 +13,15 @@ import type { VsSample } from './useAdsenseVs';
 
 export type Cta = { to: string; label: string };
 
+export function monthlyOffer(product: Product | null): Cta {
+    if (!product) return { to: '/pricing', label: '요금 보기' };
+    const to = `/pricing?product=${encodeURIComponent(product.id)}`;
+    const price = product.prices.monthly;
+    return price && price > 0
+        ? { to: `${to}&term=monthly`, label: `월 ${won(price)}원으로 시작` }
+        : { to, label: '요금 보기' };
+}
+
 export function HeroActions({ primary, secondary }: { primary: Cta; secondary?: Cta }) {
     return (
         <div className="pp-actions">
@@ -145,8 +154,10 @@ export function useProduct(id: string): Product | null {
 }
 
 /** 기간별 값 — 팔지 않는 기간(값 0)은 칸을 만들지 않는다. 부가세는 칸마다 밝힌다. */
-export function PriceBlock({ product, cta }: { product: Product; cta: Cta }) {
+export function PriceBlock({ product }: { product: Product }) {
     const cells = TERMS.map((term) => ({ term, price: product.prices[term.id] || 0 })).filter((cell) => cell.price > 0);
+    if (!cells.length) return null;
+    const id = encodeURIComponent(product.id);
     return (
         <>
             <div className="pp-price pp-num">
@@ -158,15 +169,17 @@ export function PriceBlock({ product, cta }: { product: Product; cta: Cta }) {
                             <small>{term.label}</small>
                             <strong><CountUp value={price} format={won} reserve /><span>{unit}</span></strong>
                             <p>{taxIncluded
-                                ? `부가세 포함${term.id === 'monthly' && product.id === 'leword' ? ' · 30일마다 자동결제' : ''}`
+                                ? `부가세 포함${term.id === 'monthly' && product.id === 'leword' ? ' · 카드 30일마다 자동결제' : ''}`
                                 : `부가세 별도 · 카드 결제 ${won(productCardAmount(product, term.id, price))}원`}</p>
+                            <Link to={`/bank-order?items=${id}&term=${term.id}`} className="pp-btn pp-btn-line" style={{ marginTop: 16 }}>
+                                {term.label} 계좌이체<ArrowRight />
+                            </Link>
                         </div>
                     );
                 })}
             </div>
             <div className="pp-price-cta">
-                <Link to={cta.to} className="pp-btn pp-btn-gold lp-sheen">{cta.label}<ArrowRight /></Link>
-                <Link to="/bank-order" className="pp-btn pp-btn-line">계좌이체로 사기<ArrowRight /></Link>
+                <Link to={`/pricing?product=${id}`} className="pp-btn pp-btn-gold lp-sheen">{product.name} 담으러 가기<ArrowRight /></Link>
             </div>
         </>
     );

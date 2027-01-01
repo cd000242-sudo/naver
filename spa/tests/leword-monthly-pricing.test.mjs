@@ -188,7 +188,8 @@ test('checkout dialog mounts on document body beyond the filtered pricing contai
 });
 test('the store opens on the one-year term and marks the bundle body that carries media',()=>{
  const source=fs.readFileSync(new URL('../src/components/store/ProductStore.tsx',import.meta.url),'utf8');
- assert.match(source,/useState<TermId>\('yearly'\)/);
+ const Store=load('../src/components/store/ProductStore.tsx',{...React,useLayoutEffect:React.useEffect}).default;
+ assert.match(renderToStaticMarkup(React.createElement(Store)),/aria-pressed="true">1년/);
  assert.match(source,/st-has-media/);
 });
 test('each single product carries a clip whose files exist, and the bundle keeps its own showcase',()=>{

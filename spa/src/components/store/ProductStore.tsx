@@ -34,7 +34,9 @@ function daysToSwitch(): number | null {
 export type StorePick = { id: string; name: string; amount: number; amountCard: number; desc: string };
 export type RecurringConsent = { productId: string; amount: number; version: 'trial-7d-30d-v1' | 'paid-30d-v1' };
 
-function ProductStore({ onPick, onCardPay, lead, proof, bundleMedia, notes, trust, headingLevel = 2 }: {
+function ProductStore({ onPick, onCardPay, lead, proof, bundleMedia, notes, trust, headingLevel = 2, focusProduct, initialTerm = 'yearly' }: {
+    focusProduct?: string;
+    initialTerm?: TermId;
     onPick?: (pick: StorePick | null) => void;
     /** 결제창에서 카드를 고르면 이메일과 함께 부른다 — 결제 실행은 바깥이 맡는다. */
     onCardPay?: (email: string, consent?: RecurringConsent) => void;
@@ -62,7 +64,7 @@ function ProductStore({ onPick, onCardPay, lead, proof, bundleMedia, notes, trus
 }) {
     const Heading = headingLevel === 1 ? 'h1' : 'h2';
     // [2026-11-17 owner] The store opens on the one-year term (was one month).
-    const [term, setTerm] = useState<TermId>('yearly');
+    const [term, setTerm] = useState<TermId>(initialTerm);
     // The dark pill behind the chosen term glides between the three segments (transform only).
     const [cart, setCart] = useState<string[]>([]);
     const dday = daysToSwitch();
@@ -80,6 +82,17 @@ function ProductStore({ onPick, onCardPay, lead, proof, bundleMedia, notes, trus
         return () => { cancelled = true; };
     }, []);
     const products = useMemo(() => sellableProducts(catalog), [catalog]);
+
+    // 레이아웃이 페이지 맨 위로 이동한 뒤, 단품 링크로 들어온 경우에만 해당 카드를 짚는다.
+    useEffect(() => {
+        if (!focusProduct) return;
+        const frame = window.requestAnimationFrame(() => {
+            const card = document.getElementById('store-focus-product');
+            card?.focus({ preventScroll: true });
+            card?.scrollIntoView({ block: 'center' });
+        });
+        return () => window.cancelAnimationFrame(frame);
+    }, [focusProduct]);
 
     const toggle = (product: Product) => {
         setCart((was) => {
@@ -188,6 +201,7 @@ function ProductStore({ onPick, onCardPay, lead, proof, bundleMedia, notes, trus
                             key={item.id}
                             type="button"
                             className={term === item.id ? 'on' : ''}
+                            aria-pressed={term === item.id}
                             onClick={() => {
                                 setTerm(item.id);
                                 if (item.id === 'monthly') setCart((was) => was.includes('leword') ? ['leword'] : was);
@@ -220,10 +234,14 @@ function ProductStore({ onPick, onCardPay, lead, proof, bundleMedia, notes, trus
                     const price = priceOf(product, term, normalActive);
                     if (!price) return null;
                     const inCart = cart.includes(product.id);
+                    const focused = product.id === focusProduct;
                     const monthly = perMonth(price, term);
                     return (
                         <article
                             key={product.id}
+                            id={focused ? 'store-focus-product' : undefined}
+                            tabIndex={focused ? -1 : undefined}
+                            aria-label={focused ? `${product.name} ${termLabel}` : undefined}
                             className={`st-card${product.bundle ? ' st-bundle' : ''}${inCart ? ' on' : ''}`}
                         >
                             {product.bundle && proof && (
@@ -246,6 +264,7 @@ function ProductStore({ onPick, onCardPay, lead, proof, bundleMedia, notes, trus
                                 <h3>
                                     <span aria-hidden="true" style={{ color: product.accent }}>{product.glyph}</span>
                                     {product.name}
+                                    {focused && <em className="st-evt">{termLabel}</em>}
                                     {product.bundle && Date.now() < EVENT_PRICE_UNTIL_MS && <em className="st-evt">특별 이벤트가 · 11월까지</em>}
                                 </h3>
                                 <p className="st-tag">{product.tagline}</p>

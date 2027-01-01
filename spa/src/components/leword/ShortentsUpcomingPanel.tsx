@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { snapshotLabel } from '../../lib/shortentsRefresh.mjs';
+import { useShortentsSnapshot } from './useShortentsSnapshot';
 import { loadShortentsUpcoming, upcomingFreshness, type ShortentsUpcoming, type UpcomingCandidate } from '../../lib/shortentsUpcoming.mjs';
 import { isUnlocked } from './LicenseGate';
 import KeywordGraph from './shared/KeywordGraph';
@@ -10,8 +11,6 @@ import KeywordGraph from './shared/KeywordGraph';
  * 비로그인은 후보 개수와 적중 장부만 보고, 목록은 로그인하면 열린다(다른 보드와 같은 화면 잠금).
  */
 const OPEN_KEY = 'lw-shortents-upcoming-open';
-const readOpen = () => { try { return localStorage.getItem(OPEN_KEY) !== '0'; } catch { return true; } };
-const writeOpen = (open: boolean) => { try { localStorage.setItem(OPEN_KEY, open ? '1' : '0'); } catch { /* 저장 못 해도 화면은 동작 */ } };
 
 const SOURCE_NAME: Record<string, string> = { 'signal.bz': '시그널', nate: '네이트', google: '구글', daum: '다음' };
 const SURGE_RECENT = 3;
@@ -19,13 +18,6 @@ const SURGE_RECENT = 3;
 const clock = (iso?: string | null) => (iso && Number.isFinite(Date.parse(iso))
     ? new Intl.DateTimeFormat('ko-KR', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Seoul' }).format(new Date(iso))
     : '');
-
-function agoText(minutes: number): string {
-    if (minutes < 1) return '방금';
-    if (minutes < 60) return `${minutes}분 전`;
-    const h = Math.floor(minutes / 60);
-    return h < 24 ? `${h}시간 전` : `${Math.floor(h / 24)}일 전`;
-}
 
 export function factsText(c: UpcomingCandidate, windowMin = 90, recentMin = 20): string {
     const parts: string[] = [];
@@ -48,21 +40,14 @@ export function hitRateText(h: ShortentsUpcoming['hitRate']): string {
 const pill = (color: string, bg: string) => ({ padding: '4px 8px', borderRadius: 999, fontSize: 13, whiteSpace: 'nowrap' as const, color, background: bg });
 
 export default function ShortentsUpcomingPanel({ onAnalyze }: { onAnalyze?: (keyword: string) => void }) {
-    const [data, setData] = useState<ShortentsUpcoming | null>(null);
-    const [open, setOpen] = useState(readOpen);
-    const [nowMs, setNowMs] = useState(() => Date.now());
-    useEffect(() => {
-        let alive = true;
-        void loadShortentsUpcoming().then((r) => { if (alive) { setData(r); setNowMs(Date.now()); } });
-        return () => { alive = false; };
-    }, []);
+    const { data, open, toggle, stale, stamp } = useShortentsSnapshot(
+        OPEN_KEY, loadShortentsUpcoming, upcomingFreshness, item => item.builtAt,
+    );
 
     if (!data || !data.builtAt) return null;
     const unlocked = isUnlocked();
-    const fresh = upcomingFreshness(data.builtAt, nowMs);
     const windowMin = data.rule?.windowMin ?? 90;
     const recentMin = data.rule?.recentMin ?? 20;
-    const toggle = () => setOpen((v) => { writeOpen(!v); return !v; });
     const hit = hitRateText(data.hitRate);
 
     const renderCandidate = (c: UpcomingCandidate, i: number) => (
@@ -98,14 +83,14 @@ export default function ShortentsUpcomingPanel({ onAnalyze }: { onAnalyze?: (key
 
     return (
         <section aria-label="곧 뜰 숏텐츠 후보" style={{ margin: '0 0 16px', padding: '12px 16px', border: '1px solid var(--lw-line)', borderRadius: 14, background: 'var(--lw-surface)', boxShadow: 'var(--lw-shadow-sm)' }}>
-            <button type="button" onClick={toggle} aria-expanded={open} style={{ display: 'flex', alignItems: 'center', gap: 8, width: '100%', minHeight: 44, padding: 0, border: 'none', background: 'none', cursor: 'pointer', textAlign: 'left' }}>
+            <button type="button" onClick={toggle} aria-expanded={open} style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', width: '100%', minHeight: 44, padding: 0, border: 'none', background: 'none', cursor: 'pointer', textAlign: 'left' }}>
                 <span style={{ fontSize: 17, fontWeight: 600, color: 'var(--lw-text)' }}>{open ? '▾' : '▸'} 곧 뜰 숏텐츠 후보</span>
-                <small style={{ fontSize: 13, color: 'var(--lw-text-muted)' }}>{clock(data.builtAt) ? `${clock(data.builtAt)} 측정 · ` : ''}10분마다 갱신 · {data.candidates.length}개</small>
-                <span style={{ marginLeft: 'auto', fontSize: 13, color: 'var(--lw-accent-ink)' }}>{open ? '접기' : '펼치기'}</span>
+                <small style={{ fontSize: 13, color: 'var(--lw-text-muted)' }}>{snapshotLabel(stamp)} 측정 · {data.candidates.length}개</small>
+                <span style={{ marginLeft: 'auto', fontSize: 13, color: 'var(--lw-accent-ink)' }}>{open ? '접기' : stale ? '지난 목록' : '펼치기'}</span>
             </button>
-            {fresh.stale && (
+            {stale && (
                 <p role="status" style={{ margin: '4px 0 0', fontSize: 13, color: 'var(--lw-accent-ink)' }}>
-                    앱이 꺼져 있어 {fresh.minutes == null ? '예전' : agoText(fresh.minutes)} 목록입니다 — LEWORD 앱이 켜져 있어야 10분마다 갱신됩니다
+                    갱신 지연 · 지난 목록입니다. 펼쳐서 당시 결과를 볼 수 있습니다.
                 </p>
             )}
             {open && <>

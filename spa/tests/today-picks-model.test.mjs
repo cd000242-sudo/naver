@@ -8,6 +8,32 @@ const compiled = ts.transpileModule(source, { compilerOptions: { module: ts.Modu
 const model = await import(`data:text/javascript;base64,${Buffer.from(compiled).toString('base64')}`);
 const rows = Array.from({length: 30}, (_, index) => ({ keyword: `검색어 ${index}`, ratio: index < 12 ? 2 : 0.4, ...(index >= 12 && index < 17 ? {seasonPeakMonth: 10} : {}) }));
 
+test('황금 기준은 반올림 전에 적용하고 구판의 비율 전용 행은 유지한다', () => {
+  const cases = [
+    {searchVolume:800, documentCount:803, ratio:1},
+    {searchVolume:800, documentCount:800, ratio:1},
+    {searchVolume:800, documentCount:799, ratio:1},
+    {ratio:1},
+  ];
+  assert.equal(model.summarizePickTopic({rows:cases}).golden, 3);
+  assert.equal(model.summarizePickTopic({rows:cases}, 1.001).golden, 1);
+  assert.equal(cases[0].ratio, 1);
+});
+
+test('양수인 비율이 0.00으로 보이거나 기준 미달이 1.00으로 보이지 않는다', () => {
+  const unknown = model.measuredPick({searchVolume:800, documentCount:0, ratio:800, ultra:true});
+  assert.equal(model.pickRatioText(unknown.ratio), '—');
+  assert.equal(unknown.ultra, false);
+  assert.equal(model.measuredPick({searchVolume:1480, documentCount:494, ratio:3, ultra:true}).ultra, false);
+  assert.equal(model.measuredPick({searchVolume:1500, documentCount:500, ratio:3, ultra:true}).ultra, true);
+  assert.equal(model.pickRatioText(1 / 12000), '0.01 미만');
+  assert.equal(model.pickRatioText(800 / 803), '1 미만');
+  assert.equal(model.pickRatioText(1), '1.00');
+  assert.equal(model.pickRatioText(0.67), '0.67');
+  assert.equal(model.pickRatioText(12.34), '12.3');
+  assert.equal(model.pickRatioText(123.45), '123');
+});
+
 test('all thirty published rows are visible when unlocked, while free preview remains three', () => {
   assert.equal(model.visiblePickRows(rows, true).length, 30);
   assert.equal(model.visiblePickRows(rows, false).length, 3);
