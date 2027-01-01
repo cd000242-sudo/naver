@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T16:23:49.984Z",
+ "builtAt": "2027-01-01T16:33:53.592Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "나 혼자 산다 이엘",
    "sources": [
     "daum"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2027-01-01T14:57:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T15:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,14 +43,46 @@
    ]
   },
   {
+   "keyword": "임영웅 더 시즌즈 신년 특집",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T15:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“왜 이렇게 잘해?” 성시경도 놀랐다…현봉식 노래에 숨겨진 임영웅의...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2027-01-01T16:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001291298"
+    },
+    {
+     "title": "임영웅, 더 시즌즈 출연해 성시경과 '슬픈 인연' 듀엣",
+     "press": "jnilbo.com",
+     "publishedAt": "2027-01-01T15:53:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102347"
+    },
+    {
+     "title": "'더 시즌즈' 고막남친 현봉식·임영웅 절친…신년 특집 눈길",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-01T15:30:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640657"
+    }
+   ]
+  },
+  {
    "keyword": "서울역 KTX 선로충돌",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T15:00:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2027-01-01T15:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,10 +111,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
+   "articles90": 3,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T15:00:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2027-01-01T15:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,7 +141,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 756,
+  "flagged": 757,
   "matched": 339,
   "avgLeadMin": 479,
   "recent": [
