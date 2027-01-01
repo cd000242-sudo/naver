@@ -494,6 +494,7 @@ import { PartialResponseError } from './jsonParser.js';
 import { STRUCTURED_CONTENT_SCHEMA, assertResponseComplete, describeCompleteness, writerStopReason } from './content/structuredResponseContract.js';
 import { describeIntegrity, evaluatePipelineIntegrity } from './content/pipelineIntegrityGate.js';
 import { findProbe, rememberProbe, rememberWriting } from './content/rivalRewrite/recentWriting.js';
+import { wordsForFirstPage } from './content/rivalRewrite/rivalWords.js';
 import { buildEndingFinalBlock, withSentenceEnding, type SentenceEnding } from './content/sentenceEnding.js';
 import { keptEnding } from './content/deskEdit/keptEnding.js';
 import { withInstructionTitle } from './content/instructionTitle.js';
@@ -9162,7 +9163,9 @@ async function generateStructuredContentInternal(
           const _serpClientId = (_autoCfg as any).naverSearchClientId || (_autoCfg as any).naverDatalabClientId || '';
           const _serpSecret = (_autoCfg as any).naverSearchClientSecret || (_autoCfg as any).naverDatalabClientSecret || '';
           if (_autoEnabled && _serpClientId && _serpSecret && optimized.bodyPlain && optimized.bodyPlain.length >= 100) {
-            const _autoKw = getPrimaryKeywordFromSource(source) || (optimized.selectedTitle || '').split(/\s+/).slice(0, 2).join(' ');
+            // [2027-01-01] A title in the keyword's place has no first page; the words the article is about do.
+            const { fetchSerpTitles } = await import('./analytics/serpProbe.js');
+            const _autoKw = await wordsForFirstPage(getPrimaryKeywordFromSource(source), { title: optimized.selectedTitle || '', text: optimized.bodyPlain }, fetchSerpTitles);
             if (_autoKw && _autoKw.length >= 2) {
               // ✅ [v2.10.196 Phase 3.13] probeSerp → probeUnifiedSerp 업그레이드
               //   정적(API) + 동적(통합탭 HTML) 통합 분석 — 키워드 진입 난이도까지 산출
@@ -9180,7 +9183,7 @@ async function generateStructuredContentInternal(
               rememberProbe(_serpReport);
               console.log(`[AutoSerpBenchmark] 🎯 검색 첫 화면: ${_unifiedReport.difficulty.reasoning}`);
 
-              if (_gateResult) {
+              if (_gateResult && _serpReport.baseline) {
                 // [2026-12-30] The gate marks ours against its material; the posts have none to be marked against. Compare on one sheet.
                 const { evaluateForComparison } = await import('./analytics/comparisonSheet.js');
                 const _ours = evaluateForComparison({ title: optimized.selectedTitle || '', body: optimized.bodyPlain, keyword: _autoKw, mode: _autoMode as any });

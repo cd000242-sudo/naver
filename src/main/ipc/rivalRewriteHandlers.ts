@@ -5,10 +5,11 @@
 import { ipcMain } from 'electron';
 import type { StructuredContent } from '../../contentGenerator';
 import type { CompactMode } from '../../content/compactPrompt/compactOutput.js';
-import { probeSerp } from '../../analytics/serpProbe.js';
+import { fetchSerpTitles, probeSerp } from '../../analytics/serpProbe.js';
 import { loadConfig } from '../../configManager.js';
 import { findProbe, findWriting, rememberProbe } from '../../content/rivalRewrite/recentWriting.js';
-import { sheetOf } from '../../content/rivalRewrite/rivalScore.js';
+import { sheetOf, wholeText } from '../../content/rivalRewrite/rivalScore.js';
+import { wordsForFirstPage } from '../../content/rivalRewrite/rivalWords.js';
 import { runRivalRewrite, type RivalRewriteResult } from '../../content/rivalRewrite/runRivalRewrite.js';
 import { searchWith } from '../../content/searchStudy/studySource.js';
 import type { Mode } from '../../content/qualityEvaluator.js';
@@ -68,13 +69,15 @@ export function registerRivalRewriteHandlers(): void {
       const source = findWriting(request.content);
       const mode = source?.mode || request.mode;
       const sheet = sheetOf(mode);
-      const known = findProbe(request.keyword, sheet);
-      const report = known ?? await probeSerp(request.keyword, keys.clientId, keys.clientSecret, { display: 10, mode: sheet });
+      const words = findProbe(request.keyword, sheet) ? request.keyword
+        : await wordsForFirstPage(request.keyword, { title: request.content.selectedTitle || '', text: wholeText(request.content) }, fetchSerpTitles);
+      const known = findProbe(words, sheet);
+      const report = known ?? await probeSerp(words, keys.clientId, keys.clientSecret, { display: 10, mode: sheet });
       if (!known) rememberProbe(report);
       signal.throwIfAborted();
       const now = new Date();
       const result = await runRivalRewrite({
-        content: request.content, keyword: request.keyword, mode, report, signal, source,
+        content: request.content, keyword: report.keyword, mode, report, signal, source,
         today: `${now.getFullYear()}년 ${now.getMonth() + 1}월 ${now.getDate()}일`,
         subscription: route.subscription === true,
         ask: (prompt) => route.callModel(prompt, { timeoutMs: CALL_TIMEOUT_MS, maxTokens: MAX_TOKENS, signal }),

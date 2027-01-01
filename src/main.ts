@@ -163,7 +163,7 @@ import { naverSearchAvailable } from './naver/index.js';
 import type { ContentSource, StructuredContent, ContentGeneratorProvider, ArticleType } from './contentGenerator.js';
 import { assembleContentSource, type SourceAssemblyInput } from './sourceAssembler.js';
 import { applyConfigToEnv, loadConfig, saveConfig, validateApiKeyFormat, type AppConfig } from './configManager.js';
-import { generateBlogContent, setGeminiModel, flushGeminiUsage, getGeminiUsageSnapshot } from './gemini.js';
+import { setGeminiModel, flushGeminiUsage, getGeminiUsageSnapshot } from './gemini.js';
 import { flushAllApiUsage, getApiUsageSnapshot, resetApiUsage, type ApiProvider } from './apiUsageTracker.js';
 import { getChromiumExecutablePath } from './browserUtils.js';
 import { resolveCategoryBrowserLaunch } from './main/blogCategoryBrowser.js';
@@ -4393,25 +4393,15 @@ ipcMain.handle('automation:generateContent', async (_event, prompt: string) => {
   if (!check.valid) return check.response;
 
   try {
-    // ✅ [2026-03-20 FIX] defaultAiProvider에 따라 올바른 엔진 선택
-    // 기존: generateBlogContent() (Gemini 전용)만 호출 → 다른 provider 무시
-    // 수정: config.defaultAiProvider를 확인하여 generateStructuredContent 사용
-    const config = await loadConfig();
-    const provider = config.defaultAiProvider || 'gemini';
-    let content: string;
-
-    if (provider === 'gemini') {
-      // Gemini: 기존 레거시 경로 유지 (폴백 모델 체인 포함)
-      content = await generateBlogContent(prompt ?? '');
-    } else {
-      // OpenAI/Claude/Perplexity: generateStructuredContent의 provider-aware 경로 사용
-      const source = { rawText: prompt ?? '', title: '', contentMode: 'seo' as const, sourceType: 'custom_text' as const };
-      const result = await generateStructuredContentWithProductPolicy(source, { provider } as any);
-      content = result?.bodyPlain || result?.bodyHtml || '';
-      if (!content?.trim()) {
-        throw new Error(`${provider} 엔진으로 콘텐츠를 생성하지 못했습니다.`);
-      }
-    }
+    // [2027-01-01] The callers ask one small thing (which word is the keyword, a picture prompt) and read the reply as it comes.
+    // Both old paths wrapped the question in the article prompt: the engine wrote a whole post for a minute and the answer was never found.
+    const config = (await loadConfig()) as unknown as Record<string, unknown>;
+    const provider = String(config.defaultAiProvider || 'gemini');
+    const { resolveSelectedEngineRoute } = await import('./main/ipc/paraphraseAnalysisHandlers.js');
+    const route = resolveSelectedEngineRoute(provider, config, { tier: 'utility' });
+    if (!route) throw new Error('고른 글쓰기 엔진이 연결되어 있지 않습니다.');
+    const content = String(await route.callModel(prompt ?? '', { timeoutMs: 60_000 }) || '').trim();
+    if (!content) throw new Error(`${route.engine} 엔진이 답을 주지 않았습니다.`);
 
     if (await isFreeTierUser()) {
       await consumeQuota('content', 1);

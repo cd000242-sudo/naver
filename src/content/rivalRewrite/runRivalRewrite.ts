@@ -99,7 +99,12 @@ export async function runRivalRewrite(input: RivalRewriteInput): Promise<RivalRe
   const score = (next: StructuredContent): RivalScore => scoreAgainst(next, report, keyword);
   const before = score(content);
   const rivals: readonly RivalPost[] = readablePosts(report.posts.map((post) => ({ title: post.item.title, body: post.body })));
-  if (rivals.length === 0) throw new Error('첫 화면의 글을 읽지 못했습니다. 잠시 뒤에 다시 눌러 주세요.');
+  if (rivals.length === 0) {
+    log(`읽은 글 없음 — 찾은 말 "${keyword}" · 나온 글 ${report.posts.length}편 · ${report.posts.find((post) => post.fetchError)?.fetchError ?? '까닭 없음'}`);
+    throw new Error(report.posts.length === 0
+      ? `네이버에서 견줄 글을 찾지 못했습니다. 찾아본 말은 「${keyword}」입니다.`
+      : '첫 화면의 글을 열지 못했습니다. 잠시 뒤에 다시 눌러 주세요.');
+  }
 
   step(0);
   const titles = report.posts.map((post) => post.item.title.replace(/<[^>]+>/gu, ''));

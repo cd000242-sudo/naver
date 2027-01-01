@@ -1106,8 +1106,15 @@ export async function normalizeKeywordsForGeneration(title: string, rawKeywords:
     return v;
   };
 
+  // [2027-01-01] "키워드를 제목으로 사용": the box holds a finished title, and nobody searches for a sentence.
+  const titleOption = (window as any)._keywordTitleOptions;
+  const rawIsTitle = titleOption?.useKeywordAsTitle === true && raw.replace(/\s+/g, ' ') === titleOption.keyword && raw.length > 20;
+
   const needsAutoPick = (() => {
     if (!raw) return false;
+    if (rawIsTitle) return true;
+    // A list of short words is already the answer: the first one leads and the engine must not swap the person's words for its own.
+    if (!candidates.some((part) => part.length > 20)) return false;
     if (candidates.length >= 3) return true;
     if (raw.length >= 60) return true;
     if ((raw.match(/,/g) || []).length >= 1 && raw.split(',').some((p) => String(p).trim().length > 25)) return true;
@@ -1128,7 +1135,8 @@ Title (optional): ${String(title || '').trim()}
 Raw keywords (may contain multiple unrelated topics): ${raw}
 
 [Task]
-1) Choose ONLY ONE main topic keyword phrase that best represents what the user likely wants.
+1) Choose ONLY ONE main topic keyword phrase that best represents what the user likely wants.${rawIsTitle ? `
+   The raw keywords are ONE finished article title. Answer with the 2-4 words a person would type into Naver to find this article: its subject (product, person, policy) plus what is told about it. Never the title itself, never a hook phrase.` : ''}
 2) Provide 3-6 supporting keywords that are tightly related to that ONE main topic.
 3) Do NOT mix unrelated topics.
 

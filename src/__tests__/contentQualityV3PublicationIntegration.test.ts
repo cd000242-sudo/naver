@@ -41,14 +41,14 @@ describe('Content Quality V3 publication-boundary main wiring', () => {
     expect(primary).toMatch(/collectedImages[\s\S]*?enforceContentQualityV3PublicationBoundary\(\s*content,[\s\S]*?return \{ success: true, content, imageCount \}/);
   });
 
-  it('keeps the auxiliary Gemini path on its dedicated legacy generator', () => {
+  it('answers the auxiliary question with one plain call, never with an article (2027-01-01)', () => {
     const auxiliary = between(
       "ipcMain.handle('automation:generateContent'",
       "ipcMain.handle('apiKey:validate'",
     );
 
-    expect(auxiliary).toMatch(/if \(provider === 'gemini'\) \{[\s\S]*?generateBlogContent\(/);
-    expect(auxiliary).toMatch(/else \{[\s\S]*?generateStructuredContentWithProductPolicy\(/);
+    expect(auxiliary).toContain('resolveSelectedEngineRoute(provider, config');
+    expect(auxiliary).not.toMatch(/generateBlogContent\(|generateStructuredContentWithProductPolicy\(/);
     expect(auxiliary).not.toContain('beginContentQualityV3Publication(');
     expect(auxiliary).not.toContain('enforceContentQualityV3PublicationBoundary(');
   });

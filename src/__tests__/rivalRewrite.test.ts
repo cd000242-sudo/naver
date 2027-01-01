@@ -126,7 +126,7 @@ describe('고쳐서 다시 쓰기', () => {
     await expect(result).rejects.toThrow('REWRITE_STOPPED');
     expect(asked).toEqual(['compare']);
     await expect(play({ compare: () => '잘 모르겠습니다' }).result).rejects.toThrow('답을 읽지 못했습니다');
-    await expect(play({}, { report: { ...report, posts: [] } }).result).rejects.toThrow('첫 화면의 글을 읽지 못했습니다');
+    await expect(play({}, { report: { ...report, posts: [] } }).result).rejects.toThrow('네이버에서 견줄 글을 찾지 못했습니다');
   });
 
   it('제목은 바꾸지 않고 권하기만 한다. 글에 없는 숫자가 든 제목은 권하지 않는다', async () => {
