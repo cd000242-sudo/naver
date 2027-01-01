@@ -16,6 +16,8 @@ import KeywordGraph from './shared/KeywordGraph';
 import SeatLine from './seat/SeatLine';
 import SeatPicks from './seat/SeatPicks';
 import { bySeat, loadSeats, type SeatMap } from '../../lib/seatNow.mjs';
+import TodayBest from './seat/TodayBest';
+import { countBest, loadBest, moneyFirst, type BestBoard } from '../../lib/todayBest.mjs';
 
 /**
  * 오늘의 네이버 추천키워드 — 사이드 메뉴에서 실검 틈새키워드와 키워드 분석 **사이의 서브탭**,
@@ -88,7 +90,8 @@ const kst = (iso: string) => new Date(iso).toLocaleString('ko-KR', {
     timeZone: 'Asia/Seoul', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit',
 });
 
-export interface PicksTopicMeta { topic: string; golden: number; rowCount: number }
+/** today: how many words the short list "오늘 쓸 말" has for this topic; absent while that list is not there. */
+export interface PicksTopicMeta { topic: string; golden: number; rowCount: number; today?: number }
 
 export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicChange, nowMs, loadAdvisor }: {
     loadAdvisor?: () => Promise<{daily:unknown}|null>;
@@ -117,6 +120,9 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     const [enrich, setEnrich] = useState<Map<string,KeywordEnrich>>(() => new Map());
     const [seats, setSeats] = useState<SeatMap>(() => new Map());
     useEffect(() => { let alive = true; void loadSeats().then((map) => { if (alive) setSeats(map); }); return () => { alive = false; }; }, []);
+    // The short list of the day leads; the full board stays one click away under it. Without the file the page is the full board, as before.
+    const [best, setBest] = useState<BestBoard | null>(null);
+    useEffect(() => { let alive = true; void loadBest().then((board) => { if (alive) setBest(board); }); return () => { alive = false; }; }, []);
 
     useEffect(() => {
         if (day || !unlocked) return;
@@ -147,7 +153,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     const dayLabel = pastDays.find((item) => item.day === day)?.label ?? '';
 
     const minRatio = data?.minRatio ?? 1;
-    const topics = useMemo(() => (Array.isArray(data?.topics) ? data.topics : [])
+    const topics = useMemo(() => moneyFirst((Array.isArray(data?.topics) ? data.topics : [])
         .filter((item) => typeof item?.topic === 'string' && Array.isArray(item.rows))
         .map((item) => ({
             ...item,
@@ -157,7 +163,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                     ? row.related.filter(hasKeyword).map(measuredPick).filter((r) => r.ratio >= minRatio)
                     : undefined,
             })),
-        })).filter((item) => item.rows.length > 0), [data, minRatio]);
+        })).filter((item) => item.rows.length > 0)), [data, minRatio]);
     const goldenOf = (topic: PickTopic) => summarizePickTopic(topic, minRatio).golden;
     const total = topics.reduce((sum, topic) => sum + topic.rows.length, 0);
     const golden = topics.reduce((sum, topic) => sum + goldenOf(topic), 0);
@@ -191,13 +197,34 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     const freshness = judgeFreshness(ROUNDS, data?.builtAt ?? null, currentTime);
 
     useEffect(() => {
-        if (onTopics && topics.length > 0) onTopics(topics.map((item) => ({ topic: item.topic, golden: goldenOf(item), rowCount: item.rows.length })));
+        if (onTopics && topics.length > 0) onTopics(topics.map((item) => ({ topic: item.topic, golden: goldenOf(item), rowCount: item.rows.length, ...(best ? { today: countBest(best, item.topic) } : {}) })));
         // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [topics]);
+    }, [topics, best]);
 
-    return (
-        <section className="lw-picks lw-picks-tab" aria-labelledby="lw-picks-title">
-            <h2 id="lw-picks-title" hidden>오늘의 네이버 추천키워드</h2>
+    const lead = best !== null && !day && active !== null;
+    // 모바일 전용 주제 칩 — PC 에서는 사이드 메뉴 하위 항목이 같은 역할이라 CSS 로 숨긴다.
+    const chips = onTopicChange && topics.length > 0 && (
+        <div className="lw-picks-topics lw-picks-topics-mobile" role="tablist" aria-label="주제">
+            {topics.map((item) => (
+                <button
+                    key={item.topic}
+                    type="button"
+                    role="tab"
+                    aria-selected={active?.topic === item.topic}
+                    className={`lw-picks-topic-btn${active?.topic === item.topic ? ' is-active' : ''}`} style={{ minHeight: 44 }}
+                    onClick={() => onTopicChange(item.topic)}
+                >
+                    {item.topic}<b>{lead ? countBest(best, item.topic) : item.rows.length}</b>
+                </button>
+            ))}
+        </div>
+    );
+    const gate = data && !unlocked && total > shown && (
+        <LicenseGate onUnlock={() => setUnlocked(true)} remaining={total - shown} freeRows={FREE_PICK_ROWS} boardLabel="오늘의 네이버 추천키워드" />
+    );
+
+    const board = (
+        <>
             {!day && <SeatPicks topics={topics} open={openTopics} seats={seats} active={active?.topic ?? null} onAnalyze={onAnalyze} />}
             {unlocked && !day && <DailyTen mode="search" onAnalyze={onAnalyze} loadAdvisor={loadAdvisor} />}
             <TabIntro title={unlocked && !day ? '분야별 검색 자료' : '오늘의 네이버 추천키워드'} desc={summary} source={SOURCE_LINE} />
@@ -223,23 +250,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
 
             {!error && (!unlocked || day) && <PickHighlights key={editionDay+String(unlocked)} items={highlights} dated={dated} onAnalyze={onAnalyze} />}
 
-            {/* 모바일 전용 주제 칩 — PC 에서는 사이드 메뉴 하위 항목이 같은 역할이라 CSS 로 숨긴다. */}
-            {onTopicChange && topics.length > 0 && (
-                <div className="lw-picks-topics lw-picks-topics-mobile" role="tablist" aria-label="주제">
-                    {topics.map((item) => (
-                        <button
-                            key={item.topic}
-                            type="button"
-                            role="tab"
-                            aria-selected={active?.topic === item.topic}
-                            className={`lw-picks-topic-btn${active?.topic === item.topic ? ' is-active' : ''}`} style={{ minHeight: 44 }}
-                            onClick={() => onTopicChange(item.topic)}
-                        >
-                            {item.topic}<b>{item.rows.length}</b>
-                        </button>
-                    ))}
-                </div>
-            )}
+            {!lead && chips}
 
             {active && (
                 <div className="lw-picks-panel" role="tabpanel" aria-label={active.topic}>
@@ -330,15 +341,16 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                     </Reveal>
                 </div>
             )}
+        </>
+    );
 
-            {data && !unlocked && total > shown && (
-                <LicenseGate
-                    onUnlock={() => setUnlocked(true)}
-                    remaining={total - shown}
-                    freeRows={FREE_PICK_ROWS}
-                    boardLabel="오늘의 네이버 추천키워드"
-                />
-            )}
+    return (
+        <section className="lw-picks lw-picks-tab" aria-labelledby="lw-picks-title">
+            <h2 id="lw-picks-title" hidden>오늘의 네이버 추천키워드</h2>
+            {lead && chips}
+            {lead && <TodayBest key={active.topic} board={best} topic={active.topic} seats={seats} unlocked={unlocked} onAnalyze={onAnalyze} />}
+            {lead ? <details className="tb-all"><summary>분야별 전체 자료 보기 — 검색량 · 문서수 · 입찰가 {num(total)}개</summary>{board}</details> : board}
+            {gate}
         </section>
     );
 }

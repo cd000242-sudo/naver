@@ -1,0 +1,32 @@
+/* 오늘 쓸 말: one word a row, the question of the reader under it, then the measured reason. */
+.tb-list { margin: 16px 0 0; padding: 0; list-style: none; border-top: 2px solid #1d1605; }
+.tb-list > li { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 8px 32px; padding: 18px 4px; border-bottom: 1px solid #ddd6c4; }
+.tb-main p { margin: 0; }
+.tb-name { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.tb-name a { font-size: 22px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.3; color: inherit; text-decoration: none; overflow-wrap: anywhere; }
+.tb-name a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.tb-name a:focus-visible { outline: 3px solid #1d1605; outline-offset: 2px; }
+.tb-kind { padding: 2px 8px; border-radius: 6px; background: #ece7d8; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.tb-kind.is-new { background: #d9ebe4; }
+.tb-kind.is-rising { background: #f5b40a; }
+.tb-kind.is-today { background: #1d1605; color: #fff; }
+.tb-main .tb-want { margin-top: 4px; font-size: 18px; font-weight: 600; line-height: 1.45; }
+.tb-main .tb-why { margin-top: 6px; font-size: 16px; line-height: 1.5; color: #4a453a; }
+.tb-main .sn-line { margin-top: 6px; }
+.tb-main .tb-also { margin-top: 6px; font-size: 15px; line-height: 1.55; color: #5c5648; }
+.tb-also b { color: #1d1605; }
+.tb-side { display: grid; grid-template-columns: 120px minmax(0, 1fr); grid-template-rows: auto auto; align-content: start; gap: 8px 16px; }
+.tb-side .lw-kwgraph { grid-column: 2; grid-row: 1 / 3; }
+.tb-side p { display: grid; gap: 0; margin: 0; font-size: 14px; color: #5c5648; white-space: nowrap; }
+.tb-side p b { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #1d1605; font-variant-numeric: tabular-nums; }
+.tb-side .sn-go { grid-column: 1; grid-row: 2; }
+.tb-all { margin: 0 0 32px; }
+.tb-all > summary { display: flex; align-items: center; min-height: 56px; padding: 0 18px; border: 1px solid #d8d1bd; border-radius: 12px; background: #fff; font-size: 17px; font-weight: 700; color: #1d1605; cursor: pointer; }
+.tb-all > summary:hover { border-color: #1d1605; }
+.tb-all > summary:focus-visible { outline: 3px solid #1d1605; outline-offset: 2px; }
+.tb-all[open] > summary { margin-bottom: 28px; }
+
+@media (max-width: 760px) {
+    .tb-list > li { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 18px 0; }
+    .tb-side { grid-template-columns: 104px minmax(0, 1fr); }
+}
