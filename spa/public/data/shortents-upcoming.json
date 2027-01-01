@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T21:55:53.251Z",
+ "builtAt": "2027-01-01T22:05:56.772Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,111 +8,135 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 21,
  "candidates": [
   {
-   "keyword": "더 시즌즈 임영웅 출연",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T20:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임영웅, 더 시즌즈 접수",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2027-01-01T21:34:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701020012"
-    },
-    {
-     "title": "“저 자세로 노래한다고?” 임영웅, 쭈그려 앉아서도 완벽한 라이브..발...",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-01T21:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005661154"
-    },
-    {
-     "title": "임영웅, 성시경 시청자 다 속인 대국민 사기극‥현봉식 당장 데뷔할 노...",
-     "press": "newsen.com",
-     "publishedAt": "2027-01-01T21:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001202235"
-    }
-   ]
-  },
-  {
-   "keyword": "2027년 1월 2일 운세",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 운세] 2027년 1월 2일 (토) 띠별운세 '남은 재료에서 다음 한 끼...",
-     "press": "dailypop.kr",
-     "publishedAt": "2027-01-01T21:30:00.000Z",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106349"
-    },
-    {
-     "title": "[오늘의 운세] 2027년 1월 2일 띠별 운세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-01T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433757?sid=103"
-    },
-    {
-     "title": "[오늘의 운세] 2027년 1월 2일 별자리 운세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-01T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433758?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "영국 담배 판매 금지",
+   "keyword": "미국 사이버 비상사태",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 9,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2027-01-01T20:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AI 해킹에 美 5개 주 ‘사이버 비상사태’ 선포...주방위군 투입까지",
+     "press": "kyeonggi.com",
+     "publishedAt": "2027-01-01T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000139091?sid=104"
+    },
+    {
+     "title": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462861?sid=104"
+    },
+    {
+     "title": "AI 활용 해킹 확산에 미국 5개 주 ‘사이버 비상사태’ 선포",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-01T21:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005785868?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2027-01-01T20:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "영국 ‘흡연 없는 세대’ 실험…2009년생부터 평생 담배 못 산다",
-     "press": "kbmaeil.com",
-     "publishedAt": "2027-01-01T21:18:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20270102500010"
+     "title": "'나 혼자 산다' 이엘, 인왕산 집에서 로봇 청소기 애정 각별",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-01T22:02:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97849"
     },
     {
-     "title": "영국 2009년 이후 출생자, 올해부터 평생 담배 구매 금지",
-     "press": "sidae.com",
+     "title": "'나 혼자 산다' 이엘, 서울 한복판서 시골 감성 만끽…인왕산 복층집 공...",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-01T21:52:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110659691472"
+    },
+    {
+     "title": "이엘, 박하선 후임 DJ 두 달…사원증에 월급까지 받고 신났다",
+     "press": "sportsseoul.com",
+     "publishedAt": "2027-01-01T21:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001291301"
+    }
+   ]
+  },
+  {
+   "keyword": "엄지성",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "韓 축구 초대박! '5경기 연속 공격P' 엄지성, 6경기 만에 드디어 승리! ...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2027-01-01T22:04:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000229104"
+    },
+    {
+     "title": "'미친 활약' 엄지성, 리그 8호골에 최고 평점 '9.2점'",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2027-01-01T21:38:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250001.html"
+    },
+    {
+     "title": "'기회창출 3회+최다 슈팅 6회' 엄지성의 환상 감아 차기→또 최고 평점...",
+     "press": "fourfourtwo.co.kr",
      "publishedAt": "2027-01-01T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169939?sid=104"
-    },
-    {
-     "title": "영국, 2009년 출생자부터 담배 판매 영구 금지",
-     "press": "g-enews.com",
-     "publishedAt": "2027-01-01T20:44:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2027010205192823988c1ed9d56c_1"
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000092257"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 763,
-  "matched": 357,
-  "avgLeadMin": 525,
+  "flagged": 764,
+  "matched": 361,
+  "avgLeadMin": 522,
   "recent": [
+   {
+    "keyword": "성시경의 고막남친",
+    "hitKeyword": "임영웅 고막남친 출연",
+    "hitAt": "2027-01-02T07:00:00+09:00",
+    "leadMin": 427
+   },
+   {
+    "keyword": "임영웅 더 시즌즈 신년 특집",
+    "hitKeyword": "임영웅 고막남친 출연",
+    "hitAt": "2027-01-02T07:00:00+09:00",
+    "leadMin": 326
+   },
+   {
+    "keyword": "더 시즌즈 임영웅 출연",
+    "hitKeyword": "임영웅 고막남친 출연",
+    "hitAt": "2027-01-02T07:00:00+09:00",
+    "leadMin": 14
+   },
+   {
+    "keyword": "2027년 1월 2일 운세",
+    "hitKeyword": "2027년 제도 변화",
+    "hitAt": "2027-01-02T07:00:00+09:00",
+    "leadMin": 14
+   },
    {
     "keyword": "카스트로 모든 장애 극복",
     "hitKeyword": "카스트로 공습 후 성명",
@@ -148,30 +172,6 @@
     "hitKeyword": "조희대 탄핵 공방",
     "hitAt": "2027-01-02T06:00:00+09:00",
     "leadMin": 4232
-   },
-   {
-    "keyword": "헌재 조희대 탄핵심판",
-    "hitKeyword": "조희대 탄핵 공방",
-    "hitAt": "2027-01-02T06:00:00+09:00",
-    "leadMin": 4131
-   },
-   {
-    "keyword": "김의겸 조희대 탄핵 인용",
-    "hitKeyword": "조희대 탄핵 공방",
-    "hitAt": "2027-01-02T06:00:00+09:00",
-    "leadMin": 4010
-   },
-   {
-    "keyword": "조희대 탄핵심판",
-    "hitKeyword": "조희대 탄핵 공방",
-    "hitAt": "2027-01-02T06:00:00+09:00",
-    "leadMin": 4000
-   },
-   {
-    "keyword": "국회 조희대 탄핵소추위원단",
-    "hitKeyword": "조희대 탄핵 공방",
-    "hitAt": "2027-01-02T06:00:00+09:00",
-    "leadMin": 3940
    }
   ]
  }
