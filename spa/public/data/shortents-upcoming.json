@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T22:36:08.422Z",
+ "builtAt": "2027-01-01T22:46:11.728Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 0,
    "press": 11,
    "firstArticleAt": "2027-01-01T21:19:00.000Z",
    "exclusive": false,
@@ -48,13 +48,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2027-01-01T21:10:00.000Z",
+   "firstArticleAt": "2027-01-01T21:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "중국, 2042년까지 중국산 자동차 막는 美 법에 “강력한 보복 조치” 예...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-01T22:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188387"
+    },
     {
      "title": "칩 통제·중국차 美판매 금지 시행…연초부터 미중관계 먹구름",
      "press": "yna.co.kr",
@@ -66,12 +72,6 @@
      "press": "ddaily.co.kr",
      "publishedAt": "2027-01-01T22:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/138/0002253976?sid=105"
-    },
-    {
-     "title": "\"방어용 드론 시설\"‥\"중국 의존 역량 강화\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-01T22:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545851?sid=104"
     }
    ]
   },
@@ -108,17 +108,55 @@
    ]
   },
   {
-   "keyword": "나 혼자 산다 이엘",
+   "keyword": "너의 그라운드",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 5,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T22:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'너의 그라운드' 공명, 미라클즈 복귀→첫사랑 한효주와 로맨스 시동",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T22:42:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794233"
+    },
+    {
+     "title": "한효주 어쩌나…또 지상파 1%대 굴욕 썼다, '너의 그라운드' 3회째 2% 벽...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-01T22:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791524"
+    },
+    {
+     "title": "너의 그라운드 정순원, 공명에 읍소",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2027-01-01T22:36:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701020025"
+    }
+   ]
+  },
+  {
+   "keyword": "나 혼자 산다 이엘 일상",
    "sources": [
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2027-01-01T21:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "나 혼자 산다 이엘 인왕산 3층집 최초 공개… 사원증 걸고 라디오 DJ 출...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2027-01-01T22:36:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089691"
+    },
     {
      "title": "이엘, 인왕산 새집 공개… 15년 차 싱글 라이프와 고양이 셋 (나혼산) [T...",
      "press": "tvdaily.co.kr",
@@ -130,6 +168,32 @@
      "press": "mediafine.co.kr",
      "publishedAt": "2027-01-01T22:16:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97852"
+    }
+   ]
+  },
+  {
+   "keyword": "이엘 인왕산 집 공개",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T21:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "나 혼자 산다 이엘 인왕산 3층집 최초 공개… 사원증 걸고 라디오 DJ 출...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2027-01-01T22:36:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089691"
+    },
+    {
+     "title": "이엘, 인왕산 새집 공개… 15년 차 싱글 라이프와 고양이 셋 (나혼산) [T...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2027-01-01T22:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058820"
     },
     {
      "title": "'나 혼자 산다' 이엘, 인왕산 집-외계인 공포 영화 분위기?",
@@ -142,7 +206,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 768,
+  "flagged": 770,
   "matched": 362,
   "avgLeadMin": 520,
   "recent": [
