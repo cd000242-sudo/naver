@@ -1,4 +1,5 @@
-import { parseRequestSections, positiveRequestText, userAuthoredPrompt, type RequestSections } from './contentRequestSections.js';
+import { mentionsTopicWord } from './content/joinedKeyword.js';
+import { parseRequestSections, positiveRequestText, readWorkOrder, userAuthoredPrompt, type RequestSections } from './contentRequestSections.js';
 
 export type PromptAdherenceReport = {
   checked: boolean;
@@ -393,6 +394,25 @@ function assessSectionedReport(a: SectionedAssessment): PromptAdherenceReport {
   return { ...reportBase, retryInstruction: passed ? '' : buildPromptAdherenceRetryInstruction(reportBase, missingItems) };
 }
 
+/** A pasted guide: the article has to be about the searched words; how it was written is not measured by word matching. */
+function assessWorkOrder(targets: string[], generatedText: string): PromptAdherenceReport {
+  const spoken = (target: string): boolean => target.split(/\s+/).every((word) => mentionsTopicWord(generatedText, word));
+  const missingTerms = targets.filter((target) => !spoken(target));
+  const passed = missingTerms.length === 0;
+  const reportBase = {
+    checked: true,
+    passed,
+    score: passed ? 100 : 0,
+    requiredTerms: targets,
+    missingTerms,
+    forbiddenTerms: [],
+    foundForbiddenTerms: [],
+    missingFeatures: [],
+    issues: passed ? [] : [`요청 핵심어 누락: ${missingTerms.slice(0, 5).join(', ')}`],
+  };
+  return { ...reportBase, retryInstruction: passed ? '' : buildPromptAdherenceRetryInstruction(reportBase) };
+}
+
 export function assessCustomPromptAdherence(
   content: PromptAdherenceContent,
   source: PromptAdherenceSource,
@@ -415,6 +435,8 @@ export function assessCustomPromptAdherence(
   }
 
   const generatedText = generatedTextForPromptAdherence(content);
+  const workOrder = readWorkOrder(customPrompt);
+  if (workOrder) return assessWorkOrder(workOrder.targets, generatedText);
   const generatedProbe = normalizePromptProbe(generatedText);
   const sections = parseRequestSections(customPrompt);
   if (sections) return assessSectionedReport(assessSectionedRequest(sections, generatedText, generatedProbe));

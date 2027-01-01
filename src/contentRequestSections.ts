@@ -60,6 +60,25 @@ export function parseRequestSections(prompt: string | undefined): RequestSection
   return headerCount > 0 ? sections : null;
 }
 
+/** Part headings of a guide: a line that opens with "[1. 먼저 조사]", "[제목]", "[내보낼 모양]" … */
+const WORK_ORDER_HEADING = /^\[(?:\d+\.\s*)?[가-힣][^\]]{1,40}\]/;
+const WORK_ORDER_TARGET = /^\[사람들이 찾는 말\]/;
+const WORK_ORDER_MIN_HEADINGS = 4;
+
+/**
+ * [2027-01-01] The guide LEWORD copies is a work order: how to research, write and check, with examples of wording to
+ * avoid. Read as a wish list, "확인" became a banned word and "몇 시간 전" (quoted as a phrase NOT to use) a required
+ * one, so every article written from a guide was written twice. Only the searched words in it can be looked for in the text.
+ */
+export function readWorkOrder(prompt: string | undefined): { targets: string[] } | null {
+  const lines = String(prompt || '').split(/\r?\n/).map((line) => line.trim());
+  const start = lines.findIndex((line) => WORK_ORDER_TARGET.test(line));
+  if (start < 0 || lines.filter((line) => WORK_ORDER_HEADING.test(line)).length < WORK_ORDER_MIN_HEADINGS) return null;
+  const rest = lines.slice(start + 1);
+  const end = rest.findIndex((line) => WORK_ORDER_HEADING.test(line));
+  return { targets: rest.slice(0, end < 0 ? rest.length : end).filter(Boolean) };
+}
+
 /** 지켜야 할 쪽(방향 · 검색어 · 반드시 들어갈 내용) 글 — 금지 구간의 낱말이 요구로 읽히지 않게 따로 뗀다. */
 export function positiveRequestText(sections: RequestSections): string {
   return [...sections.direction, ...sections.targets, ...sections.mustInclude].join('\n');
