@@ -214,7 +214,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                     className={`lw-picks-topic-btn${active?.topic === item.topic ? ' is-active' : ''}`} style={{ minHeight: 44 }}
                     onClick={() => onTopicChange(item.topic)}
                 >
-                    {item.topic}<b>{lead ? countBest(best, item.topic) : item.rows.length}</b>
+                    {item.topic}<b>{lead ? countBest(best, item.topic) || '' : item.rows.length}</b>
                 </button>
             ))}
         </div>

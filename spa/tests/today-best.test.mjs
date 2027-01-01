@@ -83,7 +83,7 @@ test('the short list leads the page and the full board is folded under it; witho
   assert.ok(html.indexOf('오늘 쓸 말 <b>') < html.indexOf('<details class="tb-all">'));
   assert.ok(html.indexOf('<details class="tb-all">') < html.indexOf(`${MONEY_TOPIC} 전체 자료 1`));
   assert.equal((html.match(/aria-label="주제"/g) ?? []).length, 1);
-  assert.match(html, /음악<b>0<\/b>/);
+  assert.match(html, /음악<b><\/b>/);
   const before = board(true, null);
   assert.doesNotMatch(before, /tb-all|오늘 쓸 말/);
   assert.match(before, /음악<b>5<\/b>/);

@@ -358,7 +358,7 @@ function LewordPage() {
                             >
                                 <em className="lw-navi-full">{topic.topic}</em>
                                 <em className="lw-navi-short">{topic.topic}</em>
-                                <b className="lw-navi-count" title={`${topic.today === undefined ? '' : `오늘 쓸 말 ${topic.today}개 · `}전체 ${topic.rowCount}개 · 황금 ${topic.golden}개`}>{topic.today ?? topic.rowCount}</b>
+                                <b className="lw-navi-count" title={`${topic.today === undefined ? '' : `오늘 쓸 말 ${topic.today}개 · `}전체 ${topic.rowCount}개 · 황금 ${topic.golden}개`}>{topic.today === 0 ? '' : topic.today ?? topic.rowCount}</b>
                             </button>
                         ))}
                         </Fragment>
