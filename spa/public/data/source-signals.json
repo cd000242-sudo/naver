@@ -8,11 +8,74 @@
         {
           "id": "naver-1",
           "rank": 1,
+          "keyword": "어벤져스 500만 관객 돌파",
+          "title": "어벤져스 500만 관객 돌파",
+          "rawKeyword": "어벤져스 500만 관객 돌파",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "naver",
+          "expansions": [
+            "중독자들 어벤져스",
+            "어벤져스 둠스데이",
+            "어벤져스 시리즈 순서",
+            "어벤져스 엔드게임",
+            "어벤져스 시크릿 워즈",
+            "어벤져스 인피니티 워",
+            "어벤져스 쿠키",
+            "어벤져스 등장인물"
+          ],
+          "expansionSeed": "어벤져스"
+        },
+        {
+          "id": "naver-2",
+          "rank": 2,
+          "keyword": "2026 SBS 연기대상 성과와 추모",
+          "title": "2026 SBS 연기대상 성과와 추모",
+          "rawKeyword": "2026 SBS 연기대상 성과와 추모",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "성과와 실적",
+            "성과와 실적 차이",
+            "성과와 결과 차이",
+            "성과와 실적의 차이",
+            "2026년 띠",
+            "2026 연말시상식",
+            "2026 가요대전",
+            "2026 최저시급"
+          ],
+          "expansionSeed": "성과와"
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "북한 지대공미사일 공개",
+          "title": "북한 지대공미사일 공개",
+          "rawKeyword": "북한 지대공미사일 공개",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "북한 전쟁",
+            "북한산",
+            "북한 김정은",
+            "북한 국기",
+            "북한 날씨",
+            "북한 미사일",
+            "북한 김주애",
+            "sk북한산시티"
+          ],
+          "expansionSeed": "북한"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
           "keyword": "중국차 미국 판매 금지",
           "title": "중국차 미국 판매 금지",
           "rawKeyword": "중국차 미국 판매 금지",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 97,
           "source": "naver",
           "expansions": [
             "미국 중국차",
@@ -27,130 +90,67 @@
           "expansionSeed": "중국차"
         },
         {
-          "id": "naver-2",
-          "rank": 2,
-          "keyword": "트럼프 캐나다 자동차 관세",
-          "title": "트럼프 캐나다 자동차 관세",
-          "rawKeyword": "트럼프 캐나다 자동차 관세",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "naver",
-          "expansions": [
-            "트럼프 임기",
-            "트럼프 쿠바",
-            "트럼프 탄핵",
-            "트럼프 나무위키",
-            "트럼프 이란",
-            "트럼프 이재명",
-            "트럼프카드",
-            "트럼프 김정은"
-          ],
-          "expansionSeed": "트럼프"
-        },
-        {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "2026 SBS 연기대상 추모와 성과",
-          "title": "2026 SBS 연기대상 추모와 성과",
-          "rawKeyword": "2026 SBS 연기대상 추모와 성과",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "2026년 띠",
-            "2026 연말시상식",
-            "2026 가요대전",
-            "2026 최저시급",
-            "2026 가요대축제",
-            "2026 가요대제전",
-            "2026년 달력",
-            "2026 mbc 연예대상"
-          ],
-          "expansionSeed": "2026"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "이관희 유시은 연내 결혼",
-          "title": "이관희 유시은 연내 결혼",
-          "rawKeyword": "이관희 유시은 연내 결혼",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "이관희 유시은",
-            "유시은 이관희",
-            "이관희 연봉",
-            "이관희 이정현",
-            "이정현 이관희",
-            "이관희 최혜선",
-            "이관희 나무위키",
-            "이관희인스타"
-          ],
-          "expansionSeed": "이관희"
-        },
-        {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "김밥이 가격 1위",
-          "title": "김밥이 가격 1위",
-          "rawKeyword": "김밥이 가격 1위",
+          "keyword": "김밥 가격 1위 상승률",
+          "title": "김밥 가격 1위 상승률",
+          "rawKeyword": "김밥 가격 1위 상승률",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "naver",
           "expansions": [
-            "1위안",
-            "1위안 환율",
-            "1위안 한국돈",
-            "베스티 1위",
-            "탈모 샴퓨 1위",
-            "세계 미모 1위",
-            "넷플릭스 1위",
-            "남자향수1위"
+            "김밥천국",
+            "김밥 만들기",
+            "김밥집",
+            "고봉민김밥",
+            "김밥나라",
+            "오공김밥",
+            "싸다김밥",
+            "꼬마김밥"
           ],
           "expansionSeed": "김밥"
         },
         {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "강원 박장한결 영입",
-          "title": "강원 박장한결 영입",
-          "rawKeyword": "강원 박장한결 영입",
+          "keyword": "탄핵소추단 격려금 무관 궤변",
+          "title": "탄핵소추단 격려금 무관 궤변",
+          "rawKeyword": "탄핵소추단 격려금 무관 궤변",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "강원대학교",
-            "강원도 날씨",
-            "강원랜드",
-            "강원fc",
-            "강원도",
-            "강원대",
-            "강원도 눈",
-            "강원도청"
+            "탄핵소추단뜻",
+            "국회 탄핵소추단",
+            "탄핵소추단 명단",
+            "탄핵소추단장",
+            "민주당 탄핵소추단",
+            "탄핵소추단 사임",
+            "국회 탄핵소추단 명단",
+            "탄핵소추단의뜻"
           ],
-          "expansionSeed": "강원"
+          "expansionSeed": "탄핵소추단"
         },
         {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "다시보기",
-          "title": "다시보기",
-          "rawKeyword": "다시보기",
+          "keyword": "엘니뇨",
+          "title": "엘니뇨",
+          "rawKeyword": "엘니뇨",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "티비다시보기",
-            "듄 다시보기",
-            "kbs 다시보기",
-            "가요대전 다시보기",
-            "듄 1 다시보기",
-            "1박2일 다시보기",
-            "sbs 연예대상 다시보기",
-            "듄 파트1 다시보기"
+            "엘니뇨 현상",
+            "엘니뇨 라니냐",
+            "엘니뇨 뜻",
+            "슈퍼엘니뇨",
+            "엘니뇨 겨울",
+            "엘니뇨 원인",
+            "엘리뇨 엘니뇨",
+            "엘니뇨 영어로"
           ],
-          "expansionSeed": "다시보기"
+          "expansionSeed": "엘니뇨"
         },
         {
           "id": "naver-8",
@@ -175,45 +175,24 @@
         },
         {
           "id": "naver-9",
-          "rank": 9,
-          "keyword": "김연경",
-          "title": "김연경",
-          "rawKeyword": "김연경",
+          "rank": 10,
+          "keyword": "트럼프 이란 공격 재개 검토",
+          "title": "트럼프 이란 공격 재개 검토",
+          "rawKeyword": "트럼프 이란 공격 재개 검토",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "신인감독 김연경2",
-            "김연경 나무위키",
-            "신인감독 김연경",
-            "김연경 대상",
-            "김연경 연봉",
-            "김연경 포지션",
-            "신인감독 김연경 ott",
-            "김연경 mbti"
+            "트럼프 이란",
+            "트럼프 임기",
+            "트럼프 쿠바",
+            "트럼프 탄핵",
+            "트럼프 나무위키",
+            "트럼프 이재명",
+            "트럼프카드",
+            "트럼프 김정은"
           ],
-          "expansionSeed": "김연경"
-        },
-        {
-          "id": "naver-10",
-          "rank": 10,
-          "keyword": "제주 한림항 어선 화재",
-          "title": "제주 한림항 어선 화재",
-          "rawKeyword": "제주 한림항 어선 화재",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 91,
-          "source": "naver",
-          "expansions": [
-            "제주 한림항",
-            "한림항공우주고",
-            "한림항 맛집",
-            "한림항정육식당",
-            "한림항 숙소",
-            "한림항 도선 대합실",
-            "한림항 횟집",
-            "한림항 비양도 배편"
-          ],
-          "expansionSeed": "한림항"
+          "expansionSeed": "트럼프"
         }
       ]
     },
@@ -224,116 +203,137 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "김연경 MBC 대상 수상",
-          "title": "김연경 MBC 대상 수상",
-          "rawKeyword": "김연경 MBC 대상 수상",
+          "keyword": "남지현 최우수상",
+          "title": "남지현 최우수상",
+          "rawKeyword": "남지현 최우수상",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
           "expansions": [
-            "김연경 대상",
-            "연예대상 수상자",
-            "신인감독 김연경2",
-            "김연경 나무위키",
-            "신인감독 김연경",
-            "김연경 연봉",
-            "김연경 포지션",
-            "신인감독 김연경 ott"
+            "남지현 나무위키",
+            "굿파트너2 남지현",
+            "남지현 굿파트너2",
+            "남지현갤러리",
+            "남지현 굿파트너",
+            "남지현 김재영",
+            "남지현 드라마",
+            "남지현 심은경"
           ],
-          "expansionSeed": "김연경"
+          "expansionSeed": "남지현"
         },
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "탄핵소추단 조희대 궤변",
-          "title": "탄핵소추단 조희대 궤변",
-          "rawKeyword": "탄핵소추단 조희대 궤변",
+          "keyword": "조희대 탄핵심판",
+          "title": "조희대 탄핵심판",
+          "rawKeyword": "조희대 탄핵심판",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
+            "조희대 탄핵심판",
             "조희대 탄핵 이유",
             "조희대 탄핵",
             "조희대 대법원장",
             "조희대 나무위키",
             "조희대 윤석열",
             "조희대 탄핵 반대",
-            "조희대 탄핵 가결",
-            "조희대 임기"
+            "조희대 탄핵 가결"
           ],
           "expansionSeed": "조희대"
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "이관희 유시은 결혼",
-          "title": "이관희 유시은 결혼",
-          "rawKeyword": "이관희 유시은 결혼",
+          "keyword": "윤경호 김부장 우수연기상",
+          "title": "윤경호 김부장 우수연기상",
+          "rawKeyword": "윤경호 김부장 우수연기상",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "daum",
           "expansions": [
-            "이관희 유시은",
-            "유시은 이관희",
-            "이관희 연봉",
-            "이관희 이정현",
-            "이정현 이관희",
-            "이관희 최혜선",
-            "이관희 나무위키",
-            "이관희인스타"
+            "배우 윤경호",
+            "윤경호 나무위키",
+            "윤경호 와이프",
+            "윤경호 김혜윤",
+            "윤경호 대상",
+            "윤경호 영화",
+            "도깨비 윤경호",
+            "김부장 등장인물"
           ],
-          "expansionSeed": "이관희"
+          "expansionSeed": "윤경호"
         },
         {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "한림항 어선 화재",
-          "title": "한림항 어선 화재",
-          "rawKeyword": "한림항 어선 화재",
+          "keyword": "대한항공 삼성화재 완파",
+          "title": "대한항공 삼성화재 완파",
+          "rawKeyword": "대한항공 삼성화재 완파",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "daum",
           "expansions": [
-            "제주 한림항",
-            "한림항공우주고",
-            "한림항 맛집",
-            "한림항정육식당",
-            "한림항 숙소",
-            "한림항 도선 대합실",
-            "한림항 횟집",
-            "한림항 비양도 배편"
+            "대한항공 마일리지",
+            "대한항공 고객센터",
+            "대한항공 주가",
+            "대한항공 예약",
+            "대한항공 스카이샵",
+            "대한항공 채용",
+            "대한항공 배구단",
+            "대한항공 마일리지몰"
           ],
-          "expansionSeed": "한림항"
+          "expansionSeed": "대한항공"
         },
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "남궁민 지상파 3사 대상 석권",
-          "title": "남궁민 지상파 3사 대상 석권",
-          "rawKeyword": "남궁민 지상파 3사 대상 석권",
+          "keyword": "DB LG전 역전승",
+          "title": "DB LG전 역전승",
+          "rawKeyword": "DB LG전 역전승",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "daum",
           "expansions": [
-            "남궁민 대상",
-            "남궁민 드라마",
-            "남궁민 와이프",
-            "남궁민 나무위키",
-            "남궁민 진아름",
-            "남궁민 안은진",
-            "남궁민 벌크업",
-            "남궁민 김대명"
+            "제2회 DB증권 직장인 골프챔피언십",
+            "역전승 뜻",
+            "역전승 영어로",
+            "역전승부",
+            "db손해보험",
+            "db자동차보험",
+            "db다이렉트",
+            "db하이텍"
           ],
-          "expansionSeed": "남궁민"
+          "expansionSeed": "DB"
         },
         {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "이재명 작심 선언",
-          "title": "이재명 작심 선언",
-          "rawKeyword": "이재명 작심 선언",
+          "keyword": "이영애 새해 인사",
+          "title": "이영애 새해 인사",
+          "rawKeyword": "이영애 새해 인사",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
+          "source": "daum",
+          "expansions": [
+            "새해 인사말",
+            "새해인사",
+            "2027년 새해인사",
+            "이영애 효소",
+            "이영애 정호영",
+            "이영애 나무위키",
+            "이영애신랑",
+            "이영애 리즈"
+          ],
+          "expansionSeed": "이영애"
+        },
+        {
+          "id": "daum-7",
+          "rank": 7,
+          "keyword": "이재명 지지율",
+          "title": "이재명 지지율",
+          "rawKeyword": "이재명 지지율",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
           "source": "daum",
           "expansions": [
             "이재명 지지율",
@@ -348,88 +348,67 @@
           "expansionSeed": "이재명"
         },
         {
-          "id": "daum-7",
-          "rank": 7,
-          "keyword": "송필근 올하트",
-          "title": "송필근 올하트",
-          "rawKeyword": "송필근 올하트",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "daum",
-          "expansions": [
-            "송필근 병",
-            "송필근 나무위키",
-            "송필근 미스터트롯",
-            "개그맨 송필근",
-            "송필근 나현영",
-            "송필근 노래",
-            "송필근 숙녀에게",
-            "미스터트롯 송필근"
-          ],
-          "expansionSeed": "송필근"
-        },
-        {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "김준수 하니 10년만 재회",
-          "title": "김준수 하니 10년만 재회",
-          "rawKeyword": "김준수 하니 10년만 재회",
+          "keyword": "김연경 작전판 사과",
+          "title": "김연경 작전판 사과",
+          "rawKeyword": "김연경 작전판 사과",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "김준수 국악인",
-            "김준수 갤러리",
-            "김준수 콘서트",
-            "김준수 나무위키",
-            "김준수 뮤지컬",
-            "김준수 연기대상",
-            "kbs 연기대상 김준수",
-            "김준수 갤"
+            "김연경 작전판",
+            "신인감독 김연경2",
+            "김연경 나무위키",
+            "신인감독 김연경",
+            "김연경 대상",
+            "김연경 연봉",
+            "김연경 포지션",
+            "신인감독 김연경 ott"
           ],
-          "expansionSeed": "김준수"
+          "expansionSeed": "김연경"
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "핑계고 유재석 새해 덕담",
-          "title": "핑계고 유재석 새해 덕담",
-          "rawKeyword": "핑계고 유재석 새해 덕담",
+          "keyword": "장동혁 임기 주장",
+          "title": "장동혁 임기 주장",
+          "rawKeyword": "장동혁 임기 주장",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "새해 덕담",
-            "유재석 나무위키",
-            "유재석 프로그램",
-            "유재석 kbs",
-            "유재석 대상",
-            "유재석 프로필",
-            "유재석 mbti",
-            "유재석 집"
+            "장동혁 임기",
+            "장동혁프로필",
+            "장동혁 한동훈",
+            "장동혁학력",
+            "한동훈 장동혁",
+            "장동혁고향",
+            "주장 뜻",
+            "주장 영어로"
           ],
-          "expansionSeed": "유재석"
+          "expansionSeed": "장동혁"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "송중기 11년 만 KBS 복귀",
-          "title": "송중기 11년 만 KBS 복귀",
-          "rawKeyword": "송중기 11년 만 KBS 복귀",
+          "keyword": "미스터트롯4 초면들 최태성",
+          "title": "미스터트롯4 초면들 최태성",
+          "rawKeyword": "미스터트롯4 초면들 최태성",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "송중기 재이혼",
-            "송중기 송혜교",
-            "송중기 케이티",
-            "송중기 나무위키",
-            "송중기 와이프",
-            "송중기 근황",
-            "송중기 드라마",
-            "송혜교 송중기"
+            "최태성 한능검 교재",
+            "최태성 한국사",
+            "최태성 별별한국사",
+            "최태성 한능검",
+            "최태성 나무위키",
+            "최태성 강의",
+            "최태성 이투스",
+            "한능검 최태성"
           ],
-          "expansionSeed": "송중기"
+          "expansionSeed": "최태성"
         }
       ]
     },
@@ -440,107 +419,106 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "中 보복",
-          "title": "中 보복",
-          "rawKeyword": "中 보복",
+          "keyword": "장동혁 대표 시위",
+          "title": "장동혁 대표 시위",
+          "rawKeyword": "장동혁 대표 시위",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "보복 뜻",
-            "보복운전",
-            "중국 보복",
-            "보보경심",
-            "보보경심려",
-            "보보갤",
-            "보보경양식",
-            "보보경심 중국"
+            "장동혁프로필",
+            "장동혁 임기",
+            "장동혁 한동훈",
+            "장동혁학력",
+            "한동훈 장동혁",
+            "장동혁고향",
+            "대학생 시위",
+            "광화문 시위"
           ],
-          "expansionSeed": "보복"
+          "expansionSeed": "장동혁"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "친척 충북대생 김민석에",
-          "title": "친척 충북대생 김민석에",
-          "rawKeyword": "친척 충북대생 김민석에",
+          "keyword": "SBS 연기대상",
+          "title": "SBS 연기대상",
+          "rawKeyword": "SBS 연기대상",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "친척 뜻",
-            "친척 사촌",
-            "친척 영어로",
-            "친척 호칭",
-            "사촌 친척",
-            "함덕 친척집",
-            "친척집",
-            "친척할아버지"
+            "sbs 연기대상",
+            "2026 sbs 연기대상 후보",
+            "2026 sbs 연기대상",
+            "2025 sbs 연기대상",
+            "sbs 연기대상 축하공연",
+            "sbs 연기대상 후보",
+            "sbs 연기대상 mc"
           ],
-          "expansionSeed": "김민석"
+          "expansionSeed": "SBS 연기대상"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "해명 순수 민간",
-          "title": "해명 순수 민간",
-          "rawKeyword": "해명 순수 민간",
+          "keyword": "가격 상승률 1위",
+          "title": "가격 상승률 1위",
+          "rawKeyword": "가격 상승률 1위",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "해명 뜻",
-            "해명산",
-            "해명하다",
-            "해명당",
-            "육해명가",
-            "입은있지만 해명",
-            "전주 육해명가",
-            "이즈해명"
+            "가격비교",
+            "마운자로 가격",
+            "빕스 가격",
+            "금가격",
+            "애슐리 퀸즈 가격",
+            "순금 1돈 가격",
+            "샤브올데이 가격",
+            "쿠우쿠우 가격"
           ],
-          "expansionSeed": "해명"
+          "expansionSeed": "가격"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "공짜로 준 부부 전국서",
-          "title": "공짜로 준 부부 전국서",
-          "rawKeyword": "공짜로 준 부부 전국서",
+          "keyword": "탄핵소추단 격려금 무관",
+          "title": "탄핵소추단 격려금 무관",
+          "rawKeyword": "탄핵소추단 격려금 무관",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "웹툰 공짜로 보는법",
-            "공짜로 즐기는 세상",
-            "공짜로 돈 얻는법",
-            "공짜로 밥먹는법",
-            "공짜로 돈",
-            "공짜로 노는법",
-            "공짜로 주세요",
-            "부부의세계"
+            "탄핵소추단뜻",
+            "국회 탄핵소추단",
+            "탄핵소추단 명단",
+            "탄핵소추단장",
+            "민주당 탄핵소추단",
+            "탄핵소추단 사임",
+            "국회 탄핵소추단 명단",
+            "탄핵소추단의뜻"
           ],
-          "expansionSeed": "공짜로"
+          "expansionSeed": "탄핵소추단"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "제주 어선 화재",
-          "title": "제주 어선 화재",
-          "rawKeyword": "제주 어선 화재",
+          "keyword": "박하선 스태프에 선물이",
+          "title": "박하선 스태프에 선물이",
+          "rawKeyword": "박하선 스태프에 선물이",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "제주 날씨",
-            "제주항공",
-            "제주 항공권",
-            "제주 렌트카",
-            "제주 가볼만한곳",
-            "제주도 날씨",
-            "제주 맛집",
-            "제주공항"
+            "박하선 류수영",
+            "박하선 아이크림",
+            "박하선 나무위키",
+            "박하선 명품",
+            "박하선 자녀",
+            "박하선 하이킥",
+            "류수영 박하선",
+            "박하선의 씨네타운"
           ],
-          "expansionSeed": "제주"
+          "expansionSeed": "박하선"
         }
       ]
     },
@@ -1627,11 +1605,69 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "동기들도 몰랐는데..허경환 '혼전 임신'..유재석이 먼저 알았다",
+          "title": "동기들도 몰랐는데..허경환 '혼전 임신'..유재석이 먼저 알았다",
+          "rawKeyword": "동기들도 몰랐는데..허경환 '혼전 임신'..유재석이 먼저 알았다",
+          "description": "스타뉴스 최신 기사 · 동기들도 몰랐는데..허경환 '혼전 임신'..유재석이 먼저 알았다",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010116514832782",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "먼저 그의 나라와",
+            "먼저귀",
+            "먼저선",
+            "먼저 온 미래",
+            "맛이먼저농장",
+            "키스 먼저 할까요",
+            "사람이 먼저다",
+            "동기들 뜻"
+          ],
+          "expansionSeed": "동기들",
+          "ago": "8분 전",
+          "agoMinutes": 8,
+          "publishedLabel": "2027-01-01T08:00:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010116514832782_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "동기들도 몰랐는데..허경환 '혼전 임신'..유재석이 먼저 알았다 최신 이슈와 핵심 내용 정리",
+              "home": "동기들도 몰랐는데..허경환 '혼전 임신'..유재석이 먼저 알았다, 동기들도 몰랐는데..허경환 '혼전 임신'..유재석이 먼저 알았다 관련 확인할 점",
+              "topic": "동기들도 몰랐는데..허경환 '혼전 임신'..유재석이 먼저 알았다",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 동기들도 몰랐는데..허경환 '혼전 임신'..유재석이 먼저 알았다",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010116514832782",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010116514832782_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "동기들도 몰랐는데..허경환 '혼전 임신'..유재석이 먼저 알았다"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2027-01-01T08:09:24.828Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
           "keyword": "슈퍼주니어 동해·은혁, 소금과 후추같은 26년지기..경쾌한 에너지",
           "title": "슈퍼주니어 동해·은혁, 소금과 후추같은 26년지기..경쾌한 에너지",
           "rawKeyword": "슈퍼주니어 동해·은혁, 소금과 후추같은 26년지기..경쾌한 에너지",
           "description": "스타뉴스 최신 기사 · 슈퍼주니어 동해·은혁, 소금과 후추같은 26년지기..경쾌한 에너지",
-          "priority": 100,
+          "priority": 99,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/music/2027/01/01/2027010115585767543",
           "sourceLabel": "스타뉴스",
@@ -1646,8 +1682,8 @@
             "슈퍼주니어 동해"
           ],
           "expansionSeed": "슈퍼주니어",
-          "ago": "4분 전",
-          "agoMinutes": 4,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2027-01-01T07:04:46.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010115585767543_1.jpg",
           "insight": {
@@ -1683,13 +1719,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-3",
+          "rank": 3,
           "keyword": "이관희♥유시은, 새해 첫날 결혼 발표..2세까지 언급 \"딩크인지 땡큐인지 아직\"",
           "title": "이관희♥유시은, 새해 첫날 결혼 발표..2세까지 언급 \"딩크인지 땡큐인지 아직\"",
           "rawKeyword": "이관희♥유시은, 새해 첫날 결혼 발표..2세까지 언급 \"딩크인지 땡큐인지 아직\"",
           "description": "스타뉴스 최신 기사 · 이관희♥유시은, 새해 첫날 결혼 발표..2세까지 언급 \"딩크인지 땡큐인지 아직\"",
-          "priority": 99,
+          "priority": 98,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010115352871589",
           "sourceLabel": "스타뉴스",
@@ -1704,8 +1740,8 @@
             "새해 카운트다운"
           ],
           "expansionSeed": "새해",
-          "ago": "23분 전",
-          "agoMinutes": 23,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2027-01-01T06:45:08.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010115352871589_1.jpg",
           "insight": {
@@ -1741,13 +1777,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "이관희♥유시은, '민폐 하객' 논란 두 달만..깜짝 결혼 소식 \"연내 결혼\"",
           "title": "이관희♥유시은, '민폐 하객' 논란 두 달만..깜짝 결혼 소식 \"연내 결혼\"",
           "rawKeyword": "이관희♥유시은, '민폐 하객' 논란 두 달만..깜짝 결혼 소식 \"연내 결혼\"",
           "description": "스타뉴스 최신 기사 · 이관희♥유시은, '민폐 하객' 논란 두 달만..깜짝 결혼 소식 \"연내 결혼\"",
-          "priority": 98,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010114281073934",
           "sourceLabel": "스타뉴스",
@@ -1762,8 +1798,8 @@
             "결혼식 하객룩"
           ],
           "expansionSeed": "민폐",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2027-01-01T05:44:19.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010114281073934_1.jpg",
           "insight": {
@@ -1799,13 +1835,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "비, 미얀마 공연 강행 입장..\"주최측 확인 결과 문제 없다\"",
           "title": "비, 미얀마 공연 강행 입장..\"주최측 확인 결과 문제 없다\"",
           "rawKeyword": "비, 미얀마 공연 강행 입장..\"주최측 확인 결과 문제 없다\"",
           "description": "스타뉴스 최신 기사 · 비, 미얀마 공연 강행 입장..\"주최측 확인 결과 문제 없다\"",
-          "priority": 97,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010111275283224",
           "sourceLabel": "스타뉴스",
@@ -1820,8 +1856,8 @@
             "미얀마 언어"
           ],
           "expansionSeed": "미얀마",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2027-01-01T05:25:58.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010111275283224_1.jpg",
           "insight": {
@@ -1857,13 +1893,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "'신민아♥' 김우빈, 새해 첫날 전한 감사한 소식..부부 동반 기부 천사",
           "title": "'신민아♥' 김우빈, 새해 첫날 전한 감사한 소식..부부 동반 기부 천사",
           "rawKeyword": "'신민아♥' 김우빈, 새해 첫날 전한 감사한 소식..부부 동반 기부 천사",
           "description": "스타뉴스 최신 기사 · '신민아♥' 김우빈, 새해 첫날 전한 감사한 소식..부부 동반 기부 천사",
-          "priority": 96,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010113150661466",
           "sourceLabel": "스타뉴스",
@@ -1878,8 +1914,8 @@
             "고은아 신민아"
           ],
           "expansionSeed": "신민아",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2027-01-01T04:56:40.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010113150661466_1.jpg",
           "insight": {
@@ -1913,125 +1949,9 @@
             "extraction": "playwright",
             "collectedAt": "2027-01-01T07:09:55.940Z"
           }
-        },
-        {
-          "id": "issue-6",
-          "rank": 6,
-          "keyword": "이하늬, 딸과 투샷 최초 공개..등에 업고 등산 \"둘째 업고 다시 가야죠\"",
-          "title": "이하늬, 딸과 투샷 최초 공개..등에 업고 등산 \"둘째 업고 다시 가야죠\"",
-          "rawKeyword": "이하늬, 딸과 투샷 최초 공개..등에 업고 등산 \"둘째 업고 다시 가야죠\"",
-          "description": "스타뉴스 최신 기사 · 이하늬, 딸과 투샷 최초 공개..등에 업고 등산 \"둘째 업고 다시 가야죠\"",
-          "priority": 95,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010113081442910",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "딸과 떠나자",
-            "딸과 갈만한곳",
-            "재벌집 외동딸과 하룻밤을 보냈다",
-            "딸과 싸우는 꿈",
-            "딸과 엄마 갈등",
-            "딸과 화해방법",
-            "딸과 여행지",
-            "딸과 아들 영어로"
-          ],
-          "expansionSeed": "이하늬",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2027-01-01T04:15:02.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010113081442910_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "이하늬, 딸과 투샷 최초 공개..등에 업고 등산 \"둘째 업고 다시 가야죠\" 최신 이슈와 핵심 내용 정리",
-              "home": "이하늬, 딸과 투샷 최초 공개..등에 업고 등산 \"둘째 업고 다시 가야죠\", 이하늬, 딸과 투샷 최초 공개..등에 업고 등산 \"둘째 업고 다시 가야죠\" 관련 확인할 점",
-              "topic": "이하늬, 딸과 투샷 최초 공개..등에 업고 등산 \"둘째 업고 다시 가야죠\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 이하늬, 딸과 투샷 최초 공개..등에 업고 등산 \"둘째 업고 다시 가야죠\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010113081442910",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010113081442910_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "이하늬, 딸과 투샷 최초 공개..등에 업고 등산 \"둘째 업고 다시 가야죠\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2027-01-01T07:09:55.940Z"
-          }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "여심 빼앗은 박진영..다정한 효자였다 \"고마워 아들\"",
-          "title": "여심 빼앗은 박진영..다정한 효자였다 \"고마워 아들\"",
-          "rawKeyword": "여심 빼앗은 박진영..다정한 효자였다 \"고마워 아들\"",
-          "description": "스타뉴스 최신 기사 · 여심 빼앗은 박진영..다정한 효자였다 \"고마워 아들\"",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010111143093696",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "여심위",
-            "여심리사",
-            "여심강림",
-            "여심폭포",
-            "여심폭포 뜻",
-            "여심뷰티",
-            "여심바위",
-            "고마워토토"
-          ],
-          "expansionSeed": "고마워",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
-          "publishedLabel": "2027-01-01T04:00:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010111143093696_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "여심 빼앗은 박진영..다정한 효자였다 \"고마워 아들\" 최신 이슈와 핵심 내용 정리",
-              "home": "여심 빼앗은 박진영..다정한 효자였다 \"고마워 아들\", 여심 빼앗은 박진영..다정한 효자였다 \"고마워 아들\" 관련 확인할 점",
-              "topic": "여심 빼앗은 박진영..다정한 효자였다 \"고마워 아들\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 여심 빼앗은 박진영..다정한 효자였다 \"고마워 아들\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010111143093696",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010111143093696_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "여심 빼앗은 박진영..다정한 효자였다 \"고마워 아들\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2027-01-01T07:09:55.940Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2027-01-01T07:11:51.395Z"
+  "updatedAt": "2027-01-01T08:11:09.657Z"
 }
