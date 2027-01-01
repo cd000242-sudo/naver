@@ -8,53 +8,32 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "새해 가자지구 15명 사망",
-          "title": "새해 가자지구 15명 사망",
-          "rawKeyword": "새해 가자지구 15명 사망",
+          "keyword": "새해 첫날 가자 15명 사망",
+          "title": "새해 첫날 가자 15명 사망",
+          "rawKeyword": "새해 첫날 가자 15명 사망",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
+            "새해첫날",
+            "새해 첫날 음식",
+            "새해 첫날 데이트",
+            "새해 첫날 노래",
+            "새해 첫날 날씨",
             "새해 인사말",
             "2027년 새해인사",
-            "새해 카운트다운",
-            "새해 일출 명소",
-            "새해 일출",
-            "새해 이미지",
-            "새해인사",
-            "새해 짤"
+            "새해 카운트다운"
           ],
           "expansionSeed": "새해"
         },
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "장나라 굿파트너 대상 수상에 감격",
-          "title": "장나라 굿파트너 대상 수상에 감격",
-          "rawKeyword": "장나라 굿파트너 대상 수상에 감격",
+          "keyword": "서울역 KTX 선로 진입 사고",
+          "title": "서울역 KTX 선로 진입 사고",
+          "rawKeyword": "서울역 KTX 선로 진입 사고",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
-          "source": "naver",
-          "expansions": [
-            "장나라 신랑",
-            "장나라 나무위키",
-            "장나라 아기",
-            "장나라 아빠",
-            "장나라 드라마",
-            "장나라 자녀",
-            "장나라 기부",
-            "장나라 풀쎄라"
-          ],
-          "expansionSeed": "장나라"
-        },
-        {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "서울역 KTX 사상사고",
-          "title": "서울역 KTX 사상사고",
-          "rawKeyword": "서울역 KTX 사상사고",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
           "source": "naver",
           "expansions": [
             "서울역 맛집",
@@ -69,25 +48,46 @@
           "expansionSeed": "서울역"
         },
         {
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "미국 사이버 비상사태",
+          "title": "미국 사이버 비상사태",
+          "rawKeyword": "미국 사이버 비상사태",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "미국 비상사태 선언",
+            "미국 비상사태",
+            "미국 환율",
+            "미국증시",
+            "미국 쿠바",
+            "미국시간",
+            "미국구글",
+            "미국 이란 전쟁"
+          ],
+          "expansionSeed": "미국"
+        },
+        {
           "id": "naver-4",
           "rank": 4,
-          "keyword": "트럼프 캐나다 자동차 관세",
-          "title": "트럼프 캐나다 자동차 관세",
-          "rawKeyword": "트럼프 캐나다 자동차 관세",
+          "keyword": "서울대 구글 메일 해킹",
+          "title": "서울대 구글 메일 해킹",
+          "rawKeyword": "서울대 구글 메일 해킹",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "naver",
           "expansions": [
-            "트럼프 임기",
-            "트럼프 쿠바",
-            "트럼프 탄핵",
-            "트럼프 나무위키",
-            "트럼프 이란",
-            "트럼프 이재명",
-            "트럼프카드",
-            "트럼프 김정은"
+            "구글 해킹",
+            "서울대학교",
+            "서울대학교병원",
+            "서울대 10개 만들기",
+            "서울대 시국선언",
+            "서울대 입학처",
+            "서울대 학생총회",
+            "서울대병원"
           ],
-          "expansionSeed": "트럼프"
+          "expansionSeed": "서울대"
         },
         {
           "id": "naver-5",
@@ -106,11 +106,32 @@
         {
           "id": "naver-6",
           "rank": 6,
+          "keyword": "장나라 굿파트너 최우수상 수상",
+          "title": "장나라 굿파트너 최우수상 수상",
+          "rawKeyword": "장나라 굿파트너 최우수상 수상",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "장나라 신랑",
+            "장나라 나무위키",
+            "장나라 아기",
+            "장나라 아빠",
+            "장나라 드라마",
+            "장나라 자녀",
+            "장나라 기부",
+            "장나라 풀쎄라"
+          ],
+          "expansionSeed": "장나라"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
           "keyword": "임영웅 반전 노래",
           "title": "임영웅 반전 노래",
           "rawKeyword": "임영웅 반전 노래",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
+          "priority": 94,
           "source": "naver",
           "expansions": [
             "임영웅 노래",
@@ -125,13 +146,34 @@
           "expansionSeed": "임영웅"
         },
         {
-          "id": "naver-7",
-          "rank": 7,
+          "id": "naver-8",
+          "rank": 8,
+          "keyword": "트럼프 캐나다 자동차 관세",
+          "title": "트럼프 캐나다 자동차 관세",
+          "rawKeyword": "트럼프 캐나다 자동차 관세",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "naver",
+          "expansions": [
+            "트럼프 임기",
+            "트럼프 쿠바",
+            "트럼프 탄핵",
+            "트럼프 나무위키",
+            "트럼프 이란",
+            "트럼프 이재명",
+            "트럼프카드",
+            "트럼프 김정은"
+          ],
+          "expansionSeed": "트럼프"
+        },
+        {
+          "id": "naver-9",
+          "rank": 9,
           "keyword": "엄지성",
           "title": "엄지성",
           "rawKeyword": "엄지성",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 92,
           "source": "naver",
           "expansions": [
             "엄지성 나무위키",
@@ -146,67 +188,25 @@
           "expansionSeed": "엄지성"
         },
         {
-          "id": "naver-8",
-          "rank": 8,
-          "keyword": "채종협 사우나 극과 극",
-          "title": "채종협 사우나 극과 극",
-          "rawKeyword": "채종협 사우나 극과 극",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "naver",
-          "expansions": [
-            "채종협 나무위키",
-            "김소현 채종협",
-            "극과극",
-            "웃찾사 극과극",
-            "극과 극 뜻",
-            "근처 사우나",
-            "프라이빗 사우나",
-            "1인 사우나"
-          ],
-          "expansionSeed": "채종협"
-        },
-        {
-          "id": "naver-9",
-          "rank": 9,
-          "keyword": "종합병원",
-          "title": "종합병원",
-          "rawKeyword": "종합병원",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "naver",
-          "expansions": [
-            "상급종합병원",
-            "종합병원 기준",
-            "엄재두 종합병원",
-            "당진종합병원",
-            "장흥종합병원",
-            "상급종합병원 발표",
-            "부산 종합병원",
-            "6기 상급종합병원"
-          ],
-          "expansionSeed": "종합병원"
-        },
-        {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "이엘 인왕산 집 공개",
-          "title": "이엘 인왕산 집 공개",
-          "rawKeyword": "이엘 인왕산 집 공개",
+          "keyword": "서범준 즐기고 채종협 넋 나가고 극과 극 반응",
+          "title": "서범준 즐기고 채종협 넋 나가고 극과 극 반응",
+          "rawKeyword": "서범준 즐기고 채종협 넋 나가고 극과 극 반응",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "이엘리야",
-            "이엘 배우",
-            "이엘의 씨네타운",
-            "이엘치과",
-            "이엘 나무위키",
-            "이엘씨",
-            "인왕산 등산코스",
-            "인왕산 일출"
+            "서범준 빵투어",
+            "나혼자산다 서범준",
+            "서범준 유지태",
+            "서범준 나무위키",
+            "나혼산 서범준",
+            "서범준 연준",
+            "극과극",
+            "웃찾사 극과극"
           ],
-          "expansionSeed": "이엘"
+          "expansionSeed": "서범준"
         }
       ]
     },
@@ -428,74 +428,11 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "새해 15명 사망",
-          "title": "새해 15명 사망",
-          "rawKeyword": "새해 15명 사망",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
-          "source": "nate",
-          "expansions": [
-            "새해 인사말",
-            "2027년 새해인사",
-            "새해 카운트다운",
-            "새해 일출 명소",
-            "새해 일출",
-            "새해 이미지",
-            "새해인사",
-            "새해 짤"
-          ],
-          "expansionSeed": "새해"
-        },
-        {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "굿파트너 2",
-          "title": "굿파트너 2",
-          "rawKeyword": "굿파트너 2",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "굿파트너2",
-            "굿파트너 2화 등장인물",
-            "굿파트너 2화",
-            "굿파트너 2 시간",
-            "굿파트너 2 은경아빠",
-            "굿파트너 2 몇시",
-            "굿파트너 2화 조연",
-            "굿파트너 2회"
-          ],
-          "expansionSeed": "굿파트너 2"
-        },
-        {
-          "id": "nate-3",
-          "rank": 3,
-          "keyword": "서울역 진입하던 선로",
-          "title": "서울역 진입하던 선로",
-          "rawKeyword": "서울역 진입하던 선로",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "서울역 맛집",
-            "서울역 한정선",
-            "서울역 ktx",
-            "서울역 식당",
-            "서울역 놀거리",
-            "서울역 롯데아울렛",
-            "서울역 1호선",
-            "서울역 카페"
-          ],
-          "expansionSeed": "서울역"
-        },
-        {
-          "id": "nate-4",
-          "rank": 4,
           "keyword": "임영웅",
           "title": "임영웅",
           "rawKeyword": "임영웅",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 100,
           "source": "nate",
           "expansions": [
             "임영웅 콘서트",
@@ -510,19 +447,88 @@
           "expansionSeed": "임영웅"
         },
         {
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "9분 삭제한 인생",
+          "title": "9분 삭제한 인생",
+          "rawKeyword": "9분 삭제한 인생",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "9분할 액자",
+            "9분도미",
+            "9분위 소득",
+            "9시9분",
+            "9분위",
+            "9분할",
+            "인생네컷",
+            "인생맥주"
+          ],
+          "expansionSeed": "9분"
+        },
+        {
+          "id": "nate-3",
+          "rank": 3,
+          "keyword": "오세훈 23% 한동훈",
+          "title": "오세훈 23% 한동훈",
+          "rawKeyword": "오세훈 23% 한동훈",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "nate",
+          "expansions": [
+            "오세훈 3심",
+            "오세훈 관련주",
+            "오세훈 엑소",
+            "오세훈 학력",
+            "오세훈시장",
+            "오세훈지지율",
+            "한동훈 가처분",
+            "한동훈 복당"
+          ],
+          "expansionSeed": "오세훈"
+        },
+        {
+          "id": "nate-4",
+          "rank": 4,
+          "keyword": "서울대 철학과 행안부",
+          "title": "서울대 철학과 행안부",
+          "rawKeyword": "서울대 철학과 행안부",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "nate",
+          "expansions": [
+            "서울대 철학과",
+            "서울대학교",
+            "서울대학교병원",
+            "서울대 10개 만들기",
+            "서울대 시국선언",
+            "서울대 입학처",
+            "서울대 학생총회",
+            "서울대병원"
+          ],
+          "expansionSeed": "서울대"
+        },
+        {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "채종협",
-          "title": "채종협",
-          "rawKeyword": "채종협",
+          "keyword": "테슬라 전기차 170만원",
+          "title": "테슬라 전기차 170만원",
+          "rawKeyword": "테슬라 전기차 170만원",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "채종협 나무위키",
-            "김소현 채종협"
+            "전기차 순위",
+            "전기차 보조금",
+            "전기차 충전소",
+            "전기차 suv",
+            "전기차 충전요금",
+            "환경부 전기차 카드",
+            "전기차 추천",
+            "byd 전기차"
           ],
-          "expansionSeed": "채종협"
+          "expansionSeed": "전기차"
         }
       ]
     },
@@ -1744,8 +1750,8 @@
             "절친포핀"
           ],
           "expansionSeed": "임영웅",
-          "ago": "4시간 전",
-          "agoMinutes": 240,
+          "ago": "5시간 전",
+          "agoMinutes": 300,
           "publishedLabel": "2027-01-01T15:06:34.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010120565957684_1.jpg",
           "insight": {
@@ -2182,5 +2188,5 @@
       ]
     }
   ],
-  "updatedAt": "2027-01-01T19:53:17.073Z"
+  "updatedAt": "2027-01-01T20:11:19.639Z"
 }
