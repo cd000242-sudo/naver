@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T11:41:59.388Z",
+ "builtAt": "2027-01-01T11:52:03.724Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "볼보코리아 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 14,
    "recent20": 2,
-   "press": 12,
+   "press": 14,
    "firstArticleAt": "2027-01-01T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "볼보코리아 고객정보 유출 가능성, 해킹 사고에 피해 범위 조사 착수",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-01T11:48:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97847"
+    },
+    {
+     "title": "볼보코리아, 딜러관리시스템 해킹… “고객 개인정보 유출 조사 중”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2027-01-01T11:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001215260?sid=103"
+    },
+    {
      "title": "볼보자동차코리아, 개인정보 유출 가능성…“외부서 비인가 접근”",
      "press": "ekn.kr",
      "publishedAt": "2027-01-01T11:30:00.000Z",
      "link": "https://www.ekn.kr/web/view.php?key=20270101024190458"
+    }
+   ]
+  },
+  {
+   "keyword": "서울대 구글 메일 해킹",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T10:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "도서관 이어 구글 메일까지…서울대 개인정보 또 유출",
+     "press": "ekn.kr",
+     "publishedAt": "2027-01-01T11:46:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20270101028380461"
     },
     {
-     "title": "볼보자동차코리아도 해킹… 개인정보 유출 가능성",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-01T11:24:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462933"
+     "title": "휴학 사유까지 누구나 볼 수 있었다…서울대생 1974명 개인정보 노출",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T11:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462825?sid=102"
     },
     {
-     "title": "볼보코리아 개인정보 유출 의심 사과..접근 차단·피해 구제 착수",
-     "press": "kpenews.com",
-     "publishedAt": "2027-01-01T11:16:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4383041"
+     "title": "서울대 메일 업체 해킹…학적정보 노출도 2년간 방치",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T11:20:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794198"
+    }
+   ]
+  },
+  {
+   "keyword": "카스트로 모든 장애 극복",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T10:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 쿠바 공습 후 첫 메시지 낸 라울 카스트로 \"모든 장애물 극복할 것\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-01T11:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004225984?sid=104"
+    },
+    {
+     "title": "쿠바 실권자 카스트로 “모든 장애물 극복할 수 있어”…美 공습 후 첫...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2027-01-01T11:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165521?sid=104"
+    },
+    {
+     "title": "라울 카스트로 \"모든 장애 극복\"…미국 퇴진 압박에 쿠바 항전 선언, 주...",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-01T11:32:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316140"
     }
    ]
   },
@@ -47,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T10:17:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T10:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,130 +139,34 @@
    ]
   },
   {
-   "keyword": "서울대 구글 메일 해킹",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T10:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "또 뚫린 서울대 개인정보…객원교수 정보 유출에 이메일 업체 해킹까지",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T11:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462825?sid=102"
-    },
-    {
-     "title": "서울대 메일 업체 해킹…학적정보 노출도 2년간 방치",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-01T11:20:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794198"
-    },
-    {
-     "title": "9개월 전 경고 놓친 서울대…개인정보 줄줄이 유출, 관리 책임 도마",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-01T11:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627582?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "카스트로 모든 장애 극복",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T10:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "라울 카스트로 \"모든 장애 극복\"…미국 퇴진 압박에 쿠바 항전 선언, 주...",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-01T11:32:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316140"
-    },
-    {
-     "title": "라울 카스트로 \"모든 장애물 극복할 것\"…美 공습 후 국민 단결 촉구",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2027-01-01T10:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000567279?sid=104"
-    },
-    {
-     "title": "쿠바 실세 라울 카스트로, 美 공습 후 첫 메시지…“단결해 극복”",
-     "press": "sedaily.com",
-     "publishedAt": "2027-01-01T10:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004698737?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "장동혁",
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T10:12:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T10:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "원희룡의 작심 비판…장동혁 사퇴론에 \"밥그릇 싸움 아니냐\"",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-01T11:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627586?sid=100"
+    },
+    {
+     "title": "새해 맞은 양당…김민석은 통합 행보·장동혁은 피켓 시위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-01T11:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414713?sid=100"
+    },
     {
      "title": "장동혁 또 '나 홀로' 행보에…오세훈, 직격하며 한 말",
      "press": "news.jtbc.co.kr",
      "publishedAt": "2027-01-01T10:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000528439?sid=100"
-    },
-    {
-     "title": "국힘, 새해에도 탄핵 규탄…장동혁 \"임기 채울 것...한동훈은 재징계\"",
-     "press": "mbn.co.kr",
-     "publishedAt": "2027-01-01T10:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985129?sid=100"
-    },
-    {
-     "title": "장동혁 국민의힘 대표, 새해맞이 사랑의 떡국 나눔 배식봉사",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T10:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419731?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 딸 주애와 공연 관람",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T10:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 육성으로 밝힌 신년 인사…'가죽코트' 존재감 드러낸 주애",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-01T10:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528441?sid=100"
-    },
-    {
-     "title": "올해도 중앙에 앉은 주애…김정은 얼굴 감싸고 '볼 맞대기'",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-01T10:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278200?sid=100"
-    },
-    {
-     "title": "김정은, 딸 주애와 축포 쏘며 새해맞이…\"우리는 쿠바와 다르다\"",
-     "press": "mbn.co.kr",
-     "publishedAt": "2027-01-01T10:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985130?sid=100"
     }
    ]
   },
@@ -208,7 +176,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 3,
+   "recent20": 2,
    "press": 3,
    "firstArticleAt": "2027-01-01T11:28:00.000Z",
    "exclusive": false,
@@ -263,6 +231,38 @@
      "press": "jibs.co.kr",
      "publishedAt": "2027-01-01T11:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/661/0000089003?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 딸 주애와 공연 관람",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T10:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 육성으로 밝힌 신년 인사…'가죽코트' 존재감 드러낸 주애",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-01T10:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528441?sid=100"
+    },
+    {
+     "title": "올해도 중앙에 앉은 주애…김정은 얼굴 감싸고 '볼 맞대기'",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-01T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278200?sid=100"
+    },
+    {
+     "title": "김정은, 딸 주애와 축포 쏘며 새해맞이…\"우리는 쿠바와 다르다\"",
+     "press": "mbn.co.kr",
+     "publishedAt": "2027-01-01T10:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985130?sid=100"
     }
    ]
   }
