@@ -56,8 +56,8 @@ test('the shortlist is diverse, traceable and restricted to the chosen preview',
  assert.ok(a.every(x=>lists.flat().includes(x)&&!x.row.keyword.includes('콤프레샤')));
  assert.deepEqual(shortlist([[],rankPicks(board('게임',pick('xqzx',high)),day)]),[]);
  const text=pickPrompt(a.find(x=>x.topic==='국내여행'));
- for(const part of ['태백눈꽃열차예약','첫 문단','검색','홈판','사진','발행 후','신청','확인']) assert.ok(text.includes(part),part);
- assert.doesNotMatch(text,/상위노출 보장|무조건|급상승/);
+ for(const part of ['태백눈꽃열차예약','첫 문단','완성본만','언제 예약해야','사진','취소 기준','[확인할 것]']) assert.ok(text.includes(part),part);
+ assert.doesNotMatch(text,/상위노출 보장|무조건|급상승|보류/);
 });
 
 test('volume snapshots, dated search trend, season and repeats cannot be mistaken for one another',()=>{

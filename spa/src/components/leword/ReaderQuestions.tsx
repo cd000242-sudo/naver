@@ -40,7 +40,7 @@ export function PickPlan({item,onAnalyze}: {item:Selection;onAnalyze?:(keyword:s
             {onAnalyze && <button type="button" onClick={()=>onAnalyze(row.keyword)}>검색어 분석</button>}
             <a href={'https://kin.naver.com/search/list.naver?query='+encodeURIComponent(row.keyword)}
                 target="_blank" rel="noopener noreferrer">지식iN 질문 찾아보기 ↗</a>
-            <span role="status">{state==='copied'?'복사했습니다. 글쓰기 프롬프트에 붙여 넣으세요.':state==='manual'?'아래 내용을 직접 복사하세요.':''}</span>
+            <span role="status">{state==='copied'?'복사했습니다. 인터넷 검색이 되는 챗GPT나 클로드에 붙여 넣으세요.':state==='manual'?'아래 내용을 직접 복사하세요.':''}</span>
         </div>
         {state==='manual' && <textarea aria-label="직접 복사할 작성 지시문" readOnly value={prompt} onFocus={e=>e.currentTarget.select()} />}
     </section>;
