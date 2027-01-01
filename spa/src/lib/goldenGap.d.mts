@@ -13,6 +13,10 @@ export type Candidate = {
   demand?: KeywordEnrich['demand']; seat: Seat & { blogCount?: number }; metricsAt: number;
 };
 export type Proof = { source:'live'|'saved'; at: number; total: number; facing: number; partial: number; titles: string[] };
+export type TitleSample = {at:number; result:Proof|null; error:boolean};
+export function loadTitleSamples(items:Candidate[],
+  fetchTitles:(keys:string[])=>Promise<{ok:boolean;data:{titles:Record<string,string[]>}|null}>,
+  publish:(samples:Map<string,TitleSample>,retrying:number)=>void,canRetry:()=>boolean):Promise<void>;
 export type Gap = Candidate & Proof & { tier:'priority'|'review'; angle: {
   title:string; angle:string; steps: string[]; mentions:number; signal:string; terms:string;
   question?: {title:string; link:string}; word?:string; confidence?:number; volume?:number;

@@ -84,6 +84,29 @@ function evidence(item,titles,at,source) {
   return {source,at,total:sample.length,titles:sample,facing,partial};
 }
 export const liveEvidence=(item,titles,at)=>evidence(item,titles,at,'live');
+// Publish usable samples immediately. Retry only the gaps of a partially
+// successful response, never an outage, an authorization error or the whole set.
+export async function loadTitleSamples(items,fetchTitles,publish,canRetry){
+  let batch=items;
+  for(let attempt=0;attempt<2;attempt++){
+    const reply=await fetchTitles(batch.map(r=>r.keyword)).catch(()=>null);
+    const at=Date.now(), samples=new Map(), missing=[];
+    for(const item of batch){
+      const titles=reply?.ok?reply.data?.titles?.[item.keyword]:undefined;
+      const result=liveEvidence(item,titles,at);
+      if(result)samples.set(item.keyword,{at,result,error:false});
+      else missing.push(item);
+    }
+    if(attempt===0 && missing.length && samples.size && canRetry()){
+      publish(samples,missing.length);
+      batch=missing;
+      continue;
+    }
+    for(const item of missing)samples.set(item.keyword,{at,result:null,error:true});
+    publish(samples,0);
+    return;
+  }
+}
 function archived(item, now) {
   const s=item.serp;
   if (!Array.isArray(s?.slots) || item.frontalSaturated || ['LOCKED','CONTESTED','NO_DATA'].includes(s.verdict)) return null;

@@ -15,6 +15,38 @@ test('fills a thin first batch once, never retries a failed provider or exhausts
   }
 });
 const now = Date.parse('2027-01-01T10:30:00Z');
+test('a partial title response shows valid rows immediately and checks only missing rows once',async()=>{
+  const {loadTitleSamples}=await import('../src/lib/goldenGap.mjs');
+  const keys=['가을비','봄비','여름비'], rows=keys.map(keyword=>({keyword}));
+  const titles=key=>Array.from({length:10},(_,i)=>key+' 기록 '+i);
+  const seen=[],batches=[];
+  await loadTitleSamples(rows,async batch=>{
+    seen.push(batch);
+    if(seen.length===1)return {ok:true,data:{titles:{가을비:titles('가을비'),봄비:['한건']}}};
+    assert.equal(batches.length,1);
+    return {ok:true,data:{titles:{가을비:titles('무관'),봄비:titles('봄비')}}};
+  },(sample,retrying)=>batches.push({sample,retrying}),()=>true);
+  assert.deepEqual(seen,[keys,keys.slice(1)]);
+  assert.equal(batches[0].retrying,2);
+  assert.equal(batches[0].sample.get('가을비').result.facing,10);
+  assert.equal(batches[0].sample.size,1);
+  assert.equal(batches[1].sample.size,2);
+  assert.equal(batches[1].sample.get('봄비').result.facing,10);
+  assert.equal(batches[1].sample.get('여름비').error,true);
+  assert.equal(batches[1].retrying,0);
+});
+test('title repair respects provider failure, full outages and leaving a category',async()=>{
+  const {loadTitleSamples}=await import('../src/lib/goldenGap.mjs');
+  const items=[{keyword:'가을비'},{keyword:'봄비'}];
+  const one={ok:true,data:{titles:{가을비:Array.from({length:9},(_,i)=>'사례 '+i)}}};
+  for (const response of [one,{ok:false},{ok:true,data:{titles:{}}},null]){
+    let calls=0;
+    await loadTitleSamples(items,async()=>{calls++;if(!response)throw Error('network');return response},(sample,retrying)=>{
+      assert.equal(sample.size,2);assert.equal(sample.get('봄비').error,true);assert.equal(retrying,0);
+    },()=>response!==one);
+    assert.equal(calls,1);
+  }
+});
 test('a VOD search is a viewing question even under a book category',()=>{
  const item={keyword:'암살자들 vod',topic:'문학·책',enrich:{solves:['어디서 볼지 모름 → 대여·구매·구독 가능 여부 안내']}};
  const plan=planAngle(item,['제공처 소식','대여 가격']);

@@ -2,11 +2,11 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { parseSeats } from '../../../lib/seatNow.mjs';
 import { loadKeywordEnrich, type KeywordEnrich } from '../../../lib/keywordEnrich.mjs';
 import { fetchKeywordFrontal,fetchKeywordExpansions,searchKinQuestions } from '../../../lib/keywordApi';
-import { candidates, shortlist, rankGaps, assess, liveEvidence, GROUP, LIVE_TTL, shouldExpand, type Proof, type Extra } from '../../../lib/goldenGap.mjs';
+import { candidates, shortlist, rankGaps, assess, loadTitleSamples, GROUP, LIVE_TTL, shouldExpand, type TitleSample, type Extra } from '../../../lib/goldenGap.mjs';
 import { GapCard } from './GapCard';
 
 type Data = { rows: unknown[]; seats: unknown; problems: string[] };
-type Cell = { at:number; result:Proof|null; error:boolean; extra?:Extra };
+type Cell = TitleSample & {extra?:Extra};
 const FEEDS = ['preemption-board','today-picks','seat-now'];
 const emptyData:Data = { rows:[], seats:null, problems:[] };
 
@@ -38,6 +38,9 @@ export default function GoldenGaps({enrich,topic,setTopic}:Actions & {topic:stri
     const [refresh,setRefresh]=useState(0);
     const [clock,setClock]=useState(Date.now);
     const [running,setRunning]=useState(false);
+    const [retrying,setRetrying]=useState<{topic:string;count:number}|null>(null);
+    const viewed=useRef<string|null>(topic);
+    useEffect(()=>{viewed.current=topic;return ()=>{viewed.current=null;};},[topic]);
     const [cells,setCells]=useState<Map<string,Cell>>(()=>new Map());
     const active=useRef(false);
     const lookup=useRef(new Set<string>());
@@ -85,26 +88,22 @@ export default function GoldenGaps({enrich,topic,setTopic}:Actions & {topic:stri
     const query=need.map(r=>r.keyword).join('\n');
     useEffect(()=>{
         if(!query || running || reading || document.hidden)return;
-        const keys=query.split('\n');
         const timer=window.setTimeout(async()=>{
             if(active.current || document.hidden)return;
             active.current=true;
             setRunning(true);
-            const res=await fetchKeywordFrontal(keys).catch(()=>null);
-            const at=Date.now();
-            setCells(old=>{
-                const next=new Map(old);
-                for(const item of need){
-                    const titles=res?.data?.titles?.[item.keyword];
-                    const result=liveEvidence(item,titles,at);
-                    next.set(item.keyword,{at,result,error:!res?.ok || !result});
-                }
-                return next;
-            });
-            active.current=false;setClock(at);setRunning(false);
+            try{
+                await loadTitleSamples(need,fetchKeywordFrontal,(batch,count)=>{
+                    setCells(old=>new Map([...old,...batch]));
+                    setRetrying(count?{topic,count}:null);
+                    setClock(Date.now());
+                },()=>!document.hidden && viewed.current===topic);
+            }finally{
+                active.current=false;setRunning(false);setRetrying(null);
+            }
         },300);
         return ()=>clearTimeout(timer);
-    },[query,running,clock,reading]);
+    },[query,running,clock,reading,topic]);
 
     const checked=selected.filter(r=>cell(r.keyword)?.result).length;
     const failed=selected.filter(r=>cell(r.keyword)?.error).length;
@@ -167,7 +166,7 @@ export default function GoldenGaps({enrich,topic,setTopic}:Actions & {topic:stri
                 {reading?'검색 수요와 모바일 첫 화면을 확인하고 있습니다.':
                     <><b>★ 먼저 검토 {priority}개</b> · 추가 검토 {supported.length-priority}개 · 후보 {selected.length}개 중 상위 제목 조회 {checked}개
                         {failed>0 && ' · 표본 부족 또는 조회 실패 '+failed+'개'}
-                        {query && ' · 조회 중…'}</>}
+                        {query && (retrying?.topic===topic?' · 부족한 제목 표본 '+retrying.count+'개 재확인 중…':' · 조회 중…')}</>}
                 {!!pending.length && ' · 독자 질문과 관련 검색어 확인 중 '+pending.length+'개'}
             </div>
             {data.problems.length>0 && <p role="alert">{data.problems.join(' · ')} 자료를 불러오지 못했습니다. 다시 확인을 눌러 주세요.</p>}
