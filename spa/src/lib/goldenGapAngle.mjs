@@ -46,7 +46,7 @@ function matchedBrief(kw,solves,suggestions,titles) {
   return null;
 }
 const researchRules=[
- [/사전예약|게임/,/사양|기기|호환/, '신청 전 내 기기에서 실행할 수 있을까', '기기별 지원 여부', ['공식 출시 공지에서 지원 플랫폼과 기준일을 확인합니다.','기기별 최소·권장 사양을 나란히 놓고 내 기기의 사양 확인 경로를 표시합니다.','예약 보상 수령 조건과 실제 플레이 가능 조건을 구분합니다.']],
+ [/사전예약|게임/,/사양|기기|호환/, '내 기기에서 될까? 최소·권장 사양 확인법', '기기별 지원 여부', ['공식 출시 공지에서 지원 플랫폼과 기준일을 확인합니다.','기기별 최소·권장 사양을 나란히 놓고 내 기기의 사양 확인 경로를 표시합니다.','예약 보상 수령 조건과 실제 플레이 가능 조건을 구분합니다.'],true],
  [/렌터카|렌트카|카셰어링/,/주행요금|주행료|주행거리|거리별/, '대여료에 주행요금을 합치면 얼마일까', '이동 거리에 따른 총비용', ['차종·시간·보험 조건을 동일하게 맞춥니다.','공식 요금표로 짧은 거리와 장거리의 예상 금액을 따로 계산합니다.','결제 때 내는 돈과 반납 후 정산하는 항목을 구분합니다.']],
  [/와이퍼/,/차종|규격|호환|어댑터/, '내 차에 맞을까? 교체 전 볼 규격과 호환표', '차종별 호환 조건', ['차종과 연식을 먼저 적습니다.','운전석과 조수석 길이, 연결부 규격을 제조사 표와 대조합니다.','장착이 어려운 조건과 반품 전 확인할 사항을 나눕니다.']],
  [/사전예약/,/보상|지급|수령/, '보상은 언제 어떻게 받을까', '보상 지급과 수령 조건', ['공식 공지의 사전예약 기간을 확인합니다.','플랫폼별로 신청부터 보상 확인까지 순서를 나눕니다.','수령 기한과 계정 제한은 공지에 적힌 범위만 설명합니다.']],
@@ -57,12 +57,13 @@ function researched(item,titles) {
   const kw=item.keyword;
   const solves=list(item.enrich?.solves).map(clean);
   const suggestions=list(item.enrich?.actionTitles).map(clean);
-  for(const [context,re,text,angle,steps] of researchRules){
+  for(const [context,re,text,angle,steps,gameOnly] of researchRules){
     if(!context.test(kw) || matches(titles,re)>2)continue;
     const source=solves.find(s=>re.test(s));
-    if(!source && context.source==='사전예약|게임')continue;
-    const title=suggestions.find(t=>key(t).includes(key(kw)) && re.test(t) && safe(t) && !titles.some(v=>key(v)===key(t)));
-    return {title:title || kw+' '+text,angle,steps,mentions:matches(titles,re),terms:terms(re),signal:source?'검색 의도 분석':'검색어의 의도'};
+    if(gameOnly && (!source || !/게임/.test(item.topic+' '+kw)))continue;
+    const title=kw+', '+text;
+    if(titles.some(v=>key(v)===key(title)))continue;
+    return {title,angle,steps,mentions:matches(titles,re),terms:terms(re),signal:source?'검색 의도 분석':'검색어의 의도'};
   }
   return matchedBrief(kw,solves,suggestions,titles);
 }

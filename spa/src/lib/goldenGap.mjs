@@ -83,6 +83,23 @@ function evidence(item,titles,at,source) {
   return {source,at,total:sample.length,titles:sample,facing,partial};
 }
 export const liveEvidence=(item,titles,at)=>evidence(item,titles,at,'live');
+// Each title can contain multiple signals, but is counted once per group.
+const formats = [
+  ['가격·비용',/가격|비용|요금|할인|최저가|금액/],
+  ['비교',/비교|차이|장단점|\bvs\b/i],
+  ['후기',/후기|리뷰|사용기|방문기|체험기/],
+  ['일정',/일정|출시일|오픈일|개봉일|공개일|마감일|신청기간/],
+  ['취소·환불',/취소|환불|반품/],
+  ['자격·서류',/대상자|신청대상|자격|서류|제출처/],
+  ['방법·순서',/방법|순서|하는법|설정법|가이드|공략/],
+  ['추천·순위',/추천|순위|베스트|top\d/i],
+  ['위치·교통',/위치|주차|교통|가는길|가는법/],
+];
+export function recurringFormats(titles) {
+  const values=titles.map(t=>clean(t).replace(/\s/g,''));
+  return formats.map(([name,re])=>({name,n:values.filter(t=>re.test(t)).length}))
+    .filter(group=>group.n>=2).sort((a,b)=>b.n-a.n).slice(0,3).map(({name,n})=>name+' '+n+'개');
+}
 function archived(item, now) {
   const s=item.serp;
   if (!Array.isArray(s?.slots) || item.frontalSaturated || ['LOCKED','CONTESTED','NO_DATA'].includes(s.verdict)) return null;

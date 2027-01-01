@@ -1,6 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { candidates, shortlist, assess, rankGaps, liveEvidence, planAngle, shouldExpand } from '../src/lib/goldenGap.mjs';
+import { candidates, shortlist, assess, rankGaps, liveEvidence, planAngle, shouldExpand, recurringFormats } from '../src/lib/goldenGap.mjs';
+test('5화 · counts repeated wording by title without inferring the contents of posts',()=>{
+  const sample=['차량 요금 비교, 가격 비교','요금별 비교와 후기','대여 비용, 허용 거리','신청 방법','후기 및 조건',null];
+  assert.deepEqual(recurringFormats(sample),['가격·비용 3개','비교 2개','후기 2개']);
+  assert.deepEqual(recurringFormats(['신청 서류','후기 후기 후기']),[]);
+  assert.deepEqual(recurringFormats(['오픈일은 언제?', '출시일 발표', '환불 조건', '취소 방법']),['일정 2개','취소·환불 2개']);
+});
 test('fills a thin first batch once, never retries a failed provider or exhausts the entire category',()=>{
   assert.equal(shouldExpand(10,11,10,0),true);
   assert.equal(shouldExpand(10,300,7,1),true);
@@ -73,7 +79,8 @@ test('uses actual keyword research before generic templates and shows what was c
  const item={...selected(),keyword:'오딘큐 사전예약',topic:'게임',
   enrich:{solves:['내 폰에서 되는지 모름 → 최소·권장 사양과 기기 확인 방법 제시'],actionTitles:['오딘큐 사전예약 전에 확인할 출시일·사양·직업 비교']}};
  const p=planAngle(item,['오딘큐 최소 사양',...titles]);
- assert.match(p.title,/사양/);assert.doesNotMatch(p.title,/취소/);assert.equal(p.mentions,1);
+ assert.match(p.title,/사양/);assert.doesNotMatch(p.title,/취소|출시일|직업/);assert.equal(p.mentions,1);
+ assert.doesNotMatch(planAngle({...item,keyword:'스마트폰 사전예약',topic:'IT·컴퓨터'},titles).steps.join(' '),/플레이/);
  assert(p.terms.includes('사양'));assert.match(p.steps.join(' '),/기기/);
  assert.doesNotMatch(planAngle({...item,enrich:null},titles).title,/취소/);
  assert.match(planAngle({...item,keyword:'차량 와이퍼 단점',topic:'자동차',enrich:null},titles).steps.join(' '),/차종/);

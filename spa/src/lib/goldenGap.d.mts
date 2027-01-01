@@ -3,6 +3,7 @@ import type { KeywordEnrich } from './keywordEnrich.mjs';
 import type { SeatMap, Seat } from './seatNow.mjs';
 
 export const GROUP: number;
+export function recurringFormats(titles: string[]):string[];
 export function shouldExpand(shown:number,total:number,checked:number,liveMatches:number):boolean;
 export const LIVE_TTL: number;
 export type Candidate = {

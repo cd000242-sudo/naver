@@ -2,7 +2,7 @@
   "_comment": "다운로드 기본 카탈로그. 관리자(GAS site-content)가 비워 두거나 잘못 넣었을 때 실제로 서빙되는 최종 안전망이다. scripts/status/probe-purchase.mjs 가 이 파일을 그대로 읽어 링크 생존을 검사하므로, 여기와 화면이 갈라지면 검사도 같이 헛돈다. 새 버전을 낼 때 여기만 고치면 화면과 하네스가 함께 따라온다. [2026-08-27] 폴백에 버전을 박아 두면 릴리즈 정리 때 404 가 된다 — 실제로 v2.11.195/v2.11.67 이 그렇게 죽었다. 각 플랫폼의 공개 자산이 확인된 현재 버전 링크를 함께 갱신한다.",
   "naver": {
     "name": "Better Life Naver",
-    "version": "네이버 블로그 자동화 · v2.11.388",
+    "version": "네이버 블로그 자동화 · v2.11.467",
     "image": "/images/feature-auto-publish.png",
     "accent": "#FFD700",
     "borderColor": "rgba(255,215,0,0.25)",
@@ -10,26 +10,26 @@
       {
         "key": "windows",
         "label": "Windows",
-        "detail": "2.11.388 · exe",
-        "url": "https://github.com/cd000242-sudo/naver/releases/download/v2.11.388/Better-Life-Naver-Setup-2.11.388.exe"
+        "detail": "2.11.467 · exe",
+        "url": "https://github.com/cd000242-sudo/naver/releases/download/v2.11.467/Better-Life-Naver-Setup-2.11.467.exe"
       },
       {
         "key": "mac-arm",
         "label": "Mac M1-M4",
-        "detail": "2.11.326 · arm64 dmg",
-        "url": "https://github.com/cd000242-sudo/naver/releases/download/v2.11.326/Better-Life-Naver-2.11.326-arm64.dmg"
+        "detail": "2.11.467 · arm64 dmg",
+        "url": "https://github.com/cd000242-sudo/naver/releases/download/v2.11.467/Better-Life-Naver-2.11.467-arm64.dmg"
       },
       {
         "key": "mac-intel",
         "label": "Mac Intel",
-        "detail": "2.11.326 · x64 dmg",
-        "url": "https://github.com/cd000242-sudo/naver/releases/download/v2.11.326/Better-Life-Naver-2.11.326-x64.dmg"
+        "detail": "2.11.467 · x64 dmg",
+        "url": "https://github.com/cd000242-sudo/naver/releases/download/v2.11.467/Better-Life-Naver-2.11.467-x64.dmg"
       }
     ]
   },
   "leword": {
     "name": "LEWORD",
-    "version": "AI 키워드 인텔리전스 · Windows/macOS v2.49.147",
+    "version": "AI 키워드 인텔리전스 · Windows/macOS v2.49.183",
     "image": "/images/leword/hero-banner-fast.jpg",
     "accent": "#A78BFA",
     "borderColor": "rgba(124,58,237,0.25)",
@@ -37,8 +37,8 @@
       {
         "key": "windows",
         "label": "Windows",
-        "detail": "2.49.147 · exe",
-        "url": "https://github.com/cd000242-sudo/leword-app/releases/download/v2.49.147/LEWORD-2.49.147.exe"
+        "detail": "2.49.183 · exe",
+        "url": "https://github.com/cd000242-sudo/leword-app/releases/download/v2.49.183/LEWORD-2.49.183.exe"
       },
       {
         "key": "android",
@@ -49,14 +49,14 @@
       {
         "key": "mac-arm",
         "label": "Mac M1-M4",
-        "detail": "2.49.147 · arm64 dmg",
-        "url": "https://github.com/cd000242-sudo/leword-app/releases/download/v2.49.147/LEWORD-2.49.147-arm64.dmg"
+        "detail": "2.49.183 · arm64 dmg",
+        "url": "https://github.com/cd000242-sudo/leword-app/releases/download/v2.49.183/LEWORD-2.49.183-arm64.dmg"
       },
       {
         "key": "mac-intel",
         "label": "Mac Intel",
-        "detail": "2.49.147 · x64 dmg",
-        "url": "https://github.com/cd000242-sudo/leword-app/releases/download/v2.49.147/LEWORD-2.49.147-x64.dmg"
+        "detail": "2.49.183 · x64 dmg",
+        "url": "https://github.com/cd000242-sudo/leword-app/releases/download/v2.49.183/LEWORD-2.49.183-x64.dmg"
       }
     ]
   },

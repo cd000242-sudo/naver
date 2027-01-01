@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { Gap } from '../../../lib/goldenGap.mjs';
+import { recurringFormats, type Gap } from '../../../lib/goldenGap.mjs';
 
 const dateFormat = new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
 export const stamp = (t:number|string)=>dateFormat.format(new Date(t));
@@ -15,6 +15,7 @@ export function GapCard({item:g,onAnalyze,onPlan}:Actions & {item:Gap}) {
         catch { setCopy('제목을 직접 선택해 주세요'); }
     };
     const blogCount=seat.blogCount;
+    const formats=recurringFormats(g.titles);
     const ratio=g.ratio<1.01?'1배 초과':g.ratio.toLocaleString('ko-KR',{maximumFractionDigits:2})+'배';
     return <article className="gg-card">
         <header>
@@ -36,7 +37,9 @@ export function GapCard({item:g,onAnalyze,onPlan}:Actions & {item:Gap}) {
                 ? '블로그 글 '+blogCount+'개가 보이고, 그중 ':''}최근 7일 글이 <b>{seat.week}개</b> 있습니다. {seat.small && seat.small.visitors>0 && <>하루 방문자 {units(seat.small.visitors)}명인 블로그도 보였습니다. </>}
                 <small>{stamp(seat.at)} 확인</small></p>
             {g.demand?.fact && <p>{g.demand.fact} <small>{g.demand.asOf} 기준</small></p>}
-            <p>블로그 탭 상위 {g.total}개 중 검색어를 모두 담은 제목은 <b>{g.facing}개</b>입니다. ‘{angle.terms}’ 중 하나라도 담은 제목은 <b>{angle.mentions}개</b>입니다.</p>
+            <p>블로그 탭 상위 {g.total}개 중 검색어를 모두 담은 제목은 <b>{g.facing}개</b>입니다.</p>
+            {formats.length>0 && <p>상위 제목에 반복된 표현　{formats.join(' / ')} <small>중복 집계</small></p>}
+            <p>‘{angle.terms}’ 중 하나라도 담은 제목은 <b>{angle.mentions}개</b>입니다.</p>
         </div>
         <div className="gg-writing">
             <div className="gg-sub">{angle.signal} <span>·</span> {angle.angle}</div>
