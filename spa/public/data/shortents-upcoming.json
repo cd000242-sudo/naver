@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T12:22:17.426Z",
+ "builtAt": "2027-01-01T12:32:20.808Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,55 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "볼보코리아 개인정보 유출",
+   "keyword": "트럼프 미국 공장 우대관세",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2027-01-01T11:00:00.000Z",
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2027-01-01T11:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 미국에 자동차 공장 신·증설하는 기업에 '10% 우대관세'",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-01T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545833?sid=104"
+    },
+    {
+     "title": "트럼프, 車공장 미국에 신·증설하면 '10% 우대관세'",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-01T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627587?sid=101"
+    },
+    {
+     "title": "트럼프, 美 공장 신·증설 글로벌 車기업 관세 낮춘다",
+     "press": "jnilbo.com",
+     "publishedAt": "2027-01-01T12:24:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102284"
+    }
+   ]
+  },
+  {
+   "keyword": "볼보코리아 해킹",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2027-01-01T11:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"진심으로 사과\" 볼보자동차코리아 해킹 당해⋯고객 개인정보 유출 여부...",
+     "press": "autodaily.co.kr",
+     "publishedAt": "2027-01-01T12:30:00.000Z",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603314"
+    },
     {
      "title": "볼보코리아, 고객 개인정보 유출 가능성…“진심으로 사과”",
      "press": "segye.com",
@@ -33,44 +71,38 @@
      "press": "dailyt.co.kr",
      "publishedAt": "2027-01-01T12:00:00.000Z",
      "link": "https://www.dailyt.co.kr/article/view/dlt202701010014"
-    },
-    {
-     "title": "볼보코리아 고객정보 유출 가능성, 해킹 사고에 피해 범위 조사 착수",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2027-01-01T11:48:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97847"
     }
    ]
   },
   {
-   "keyword": "트럼프 캐나다 자동차 관세",
+   "keyword": "김정은",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2027-01-01T11:19:00.000Z",
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T11:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공습 재개하나? 관세도 인상?…'트럼프'에 달린 2027년",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-01T12:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414719?sid=104"
+     "title": "北, 대규모 신년 행사 개최… 김정은 “국력 한층 높아졌다”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2027-01-01T12:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001215261?sid=100"
     },
     {
-     "title": "트럼프, 美 車공장 신·증설시 관세 10%…현대차 수혜 주목",
-     "press": "ajunews.com",
-     "publishedAt": "2027-01-01T12:16:00.000Z",
-     "link": "https://www.ajunews.com/view/20270101211223371"
+     "title": "김정은 주애 공연 관람…왜 또 관람석 중앙에 앉았나",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-01T12:24:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316159"
     },
     {
-     "title": "미, 캐 차관세 35%로…무역 갈등 격화",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2027-01-01T12:10:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549067"
+     "title": "새해 첫날부터 화전양면 김정은 \"쿠바, 침략 맞서야\"…美 정조준 비난",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-01T12:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661054?sid=104"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T11:01:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-01T11:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,47 +139,14 @@
    ]
   },
   {
-   "keyword": "김정은",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T10:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은 “적대세력 맞서 자주권 수호하자”…쿠바 혁명 68주년에 축전",
-     "press": "donga.com",
-     "publishedAt": "2027-01-01T12:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003774026?sid=100"
-    },
-    {
-     "title": "주애와 '커플룩' 입은 김정은‥뒤늦은 '요격 성공' 주장도",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-01T11:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545825?sid=100"
-    },
-    {
-     "title": "무대 오른 北 김정은 일가…몸 들썩이며 노래",
-     "press": "ichannela.com",
-     "publishedAt": "2027-01-01T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000372628?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "이란 쿠바 드론 지원 부인",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T11:02:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-01T11:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -174,6 +173,7 @@
   {
    "keyword": "욕망의 덫",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
@@ -204,41 +204,41 @@
    ]
   },
   {
-   "keyword": "아버지",
+   "keyword": "문재인 김민석 당내 분란",
    "sources": [
-    "google"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2027-01-01T11:00:00.000Z",
+   "firstArticleAt": "2027-01-01T11:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'K-조선산업의 아버지·영원한 현역' 신동식 한국해사기술회장 영면…향...",
-     "press": "kado.net",
-     "publishedAt": "2027-01-01T11:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000220145?sid=102"
+     "title": "文 전 대통령, 김민석 만나 \"성과가 당내 분란에 묻혀 아쉽다\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2027-01-01T11:16:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101556"
     },
     {
-     "title": "'韓 조선업 아버지' 신동식 한국해사기술 회장 별세",
-     "press": "ajunews.com",
-     "publishedAt": "2027-01-01T11:34:00.000Z",
-     "link": "https://www.ajunews.com/view/20270101202620347"
+     "title": "김민석, 새해 첫날 '4통 통합' 행보…문재인 \"대학생 '선동 규정' 안돼\"...",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-01T11:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377087?sid=100"
     },
     {
-     "title": "아버지가 심은 나무 곁에서 아들도 늙었다… 제주 정원에서 태어난 여섯...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2027-01-01T11:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000089003?sid=103"
+     "title": "DJ·盧 묘역 거쳐 文 찾은 김민석…새해 첫 화두는 ‘화합과 소통’",
+     "press": "ekn.kr",
+     "publishedAt": "2027-01-01T11:04:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20270101028560456"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 732,
+  "flagged": 735,
   "matched": 319,
   "avgLeadMin": 436,
   "recent": [
