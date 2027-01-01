@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T21:25:41.838Z",
+ "builtAt": "2027-01-01T21:35:45.189Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,72 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 23,
  "candidates": [
-  {
-   "keyword": "나 혼자 산다 배우 이엘",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T20:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이엘, 박하선 후임 DJ 두 달…사원증에 월급까지 받고 신났다",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-01T21:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291301"
-    },
-    {
-     "title": "이엘, 알고보니 '고교 자퇴·검정고시' 출신 \"남들 안가는 길 가보니\" 소...",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-01T21:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004480270"
-    },
-    {
-     "title": "이엘, 3층 집인데 두층만 번지르르‥남들 못 보여줄 내면존 치우다 포기...",
-     "press": "newsen.com",
-     "publishedAt": "2027-01-01T20:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001202229"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 사이버 비상사태",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T20:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'비상사태 선포·현금 인출 쇄도'…AI 해킹 공포",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-01T21:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414744?sid=104"
-    },
-    {
-     "title": "AI에 뚫린 美정부…비상사태 선포에 군 병력 투입",
-     "press": "kmib.co.kr",
-     "publishedAt": "2027-01-01T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001894824?sid=102"
-    },
-    {
-     "title": "트럼프, 신년 메시지로 \"미국 초강대국 지위 확고히\"...AI 해킹 위협에 ...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T20:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455054?sid=104"
-    }
-   ]
-  },
   {
    "keyword": "영국 담배 판매 금지",
    "sources": [
@@ -110,9 +46,39 @@
  "hitRate": {
   "days": 7,
   "flagged": 760,
-  "matched": 352,
-  "avgLeadMin": 527,
+  "matched": 357,
+  "avgLeadMin": 525,
   "recent": [
+   {
+    "keyword": "카스트로 모든 장애 극복",
+    "hitKeyword": "카스트로 공습 후 성명",
+    "hitAt": "2027-01-02T06:30:00+09:00",
+    "leadMin": 588
+   },
+   {
+    "keyword": "카스트로 美 공습",
+    "hitKeyword": "카스트로 공습 후 성명",
+    "hitAt": "2027-01-02T06:30:00+09:00",
+    "leadMin": 568
+   },
+   {
+    "keyword": "나 혼자 산다 이엘",
+    "hitKeyword": "나 혼자 산다 이엘 출연",
+    "hitAt": "2027-01-02T06:30:00+09:00",
+    "leadMin": 387
+   },
+   {
+    "keyword": "나 혼자 산다",
+    "hitKeyword": "나 혼자 산다 이엘 출연",
+    "hitAt": "2027-01-02T06:30:00+09:00",
+    "leadMin": 336
+   },
+   {
+    "keyword": "나 혼자 산다 배우 이엘",
+    "hitKeyword": "나 혼자 산다 이엘 출연",
+    "hitAt": "2027-01-02T06:30:00+09:00",
+    "leadMin": 4
+   },
    {
     "keyword": "조희대 탄핵 반대 결의안",
     "hitKeyword": "조희대 탄핵 공방",
@@ -142,36 +108,6 @@
     "hitKeyword": "조희대 탄핵 공방",
     "hitAt": "2027-01-02T06:00:00+09:00",
     "leadMin": 3940
-   },
-   {
-    "keyword": "장동혁 서울역 시위",
-    "hitKeyword": "서울역 선로 진입 사고",
-    "hitAt": "2027-01-02T06:00:00+09:00",
-    "leadMin": 669
-   },
-   {
-    "keyword": "서울역 KTX 사상사고",
-    "hitKeyword": "서울역 선로 진입 사고",
-    "hitAt": "2027-01-02T06:00:00+09:00",
-    "leadMin": 397
-   },
-   {
-    "keyword": "서울역 KTX 선로사고",
-    "hitKeyword": "서울역 선로 진입 사고",
-    "hitAt": "2027-01-02T06:00:00+09:00",
-    "leadMin": 377
-   },
-   {
-    "keyword": "굿파트너2",
-    "hitKeyword": "굿파트너2 친부 보복",
-    "hitAt": "2027-01-02T06:00:00+09:00",
-    "leadMin": 357
-   },
-   {
-    "keyword": "고막남친 배우 현봉식 임영웅",
-    "hitKeyword": "현봉식 립싱크 반전",
-    "hitAt": "2027-01-02T06:00:00+09:00",
-    "leadMin": 326
    }
   ]
  }
