@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T15:53:39.041Z",
+ "builtAt": "2027-01-01T16:03:42.477Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -10,6 +10,70 @@
  },
  "measured": 24,
  "candidates": [
+  {
+   "keyword": "서울역 진입하던 선로",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2027-01-01T14:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울역 진입 KTX, 선로 무단 진입자와 충돌…승객 800명 무사",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-01T15:54:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798837"
+    },
+    {
+     "title": "서울역 선로서 KTX열차·20대 충돌...승객 800명 '발동동'",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T15:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455009?sid=102"
+    },
+    {
+     "title": "서울역 선로 무단 진입해 KTX와 충돌…20대 남성 중상",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2027-01-01T15:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985144?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 18,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2027-01-01T14:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이엘, 진짜 사원증 공개 \"월급 받고 주차 등록, 소속감 생겨 좋아\"",
+     "press": "sportschosun.com",
+     "publishedAt": "2027-01-01T15:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004480258"
+    },
+    {
+     "title": "\"이소라를 말해야 했는데..\" 김신영, 초보DJ 이엘 앞 '아찔' 실수담 오픈",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-01T15:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005661133"
+    },
+    {
+     "title": "'나혼산' 이엘, 냉털 우동으로 0.5 배속 저녁식사...여유로운 하루 마무...",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T15:18:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794222"
+    }
+   ]
+  },
   {
    "keyword": "ai 데이터 센터",
    "sources": [
@@ -23,16 +87,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "우주 데이터센터 구축, 스타트업도 허가 받아",
-     "press": "chosun.com",
-     "publishedAt": "2027-01-01T15:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018840?sid=105"
-    },
-    {
      "title": "“AI로 근본부터 재설계” “판 바꿔 신시장 개척하라”",
      "press": "chosun.com",
      "publishedAt": "2027-01-01T15:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004018838?sid=101"
+    },
+    {
+     "title": "우주 데이터센터 구축, 스타트업도 허가 받아",
+     "press": "chosun.com",
+     "publishedAt": "2027-01-01T15:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018840?sid=105"
     },
     {
      "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
@@ -43,46 +107,14 @@
    ]
   },
   {
-   "keyword": "나 혼자 산다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T14:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서범준X'협사마' 채종협 뭉쳤다!… 단골 불가마 사우나 데이트 ('나 혼자...",
-     "press": "mhnse.com",
-     "publishedAt": "2027-01-01T15:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000503809"
-    },
-    {
-     "title": "이엘, '여자 코쿤'의 등장...코쿤도 인정 \"똑같다\" (나 혼자 산다)",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T15:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095356"
-    },
-    {
-     "title": "이엘, 이사한 지 석 달된 '3층집 공개'...\"블랙&화이트 콘셉트\" (나 혼자...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T15:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095355"
-    }
-   ]
-  },
-  {
    "keyword": "굿파트너2",
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T14:25:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-01T14:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,43 +137,11 @@
      "link": "https://m.entertain.naver.com/article/312/0000791510"
     }
    ]
-  },
-  {
-   "keyword": "성시경의 고막남친",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T14:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'더 시즌즈' 고막남친 현봉식·임영웅 절친…신년 특집 눈길",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-01T15:30:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640657"
-    },
-    {
-     "title": "[더 시즌즈-성시경의 고막남친] ‘슬픈 인연’ 임영웅X성시경 고막 호강...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2027-01-01T15:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082872"
-    },
-    {
-     "title": "임영웅, 절친 현봉식 향한 애정..\"동네 형 같아요\"[고막남친]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2027-01-01T15:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003499628"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 754,
+  "flagged": 755,
   "matched": 339,
   "avgLeadMin": 479,
   "recent": [
