@@ -85,8 +85,11 @@
         if (/^\/(products|detail|leword-detail|orbit|pricing|bank-order|lookup|download)\/?$/.test(window.location.pathname)) return;
         // 첫 화면: 자동 광고가 제목을 화면 아래로 483px 밀고 소개 문장 안에 광고 링크를 넣었다(2026-12-23 실측).
         if (/^\/(index\.html)?$/.test(window.location.pathname)) return;
+        // 커뮤니티 목록에서 하단 고정 광고가 글과 페이지 이동을 가리지 않도록 한다.
         var loadAds = function () {
+          if (/^\/(community|notice|news|updates|tips)(\.html)?\/*$/i.test(window.location.pathname)) return;
           var s = document.createElement('script');
+          s.id = 'site-auto-ads';
           s.async = true;
           s.crossOrigin = 'anonymous';
           s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4008574892672964';

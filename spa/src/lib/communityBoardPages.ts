@@ -12,7 +12,7 @@ import { GUEST_BOARDS } from './communityGuest.mjs';
 import { BOARD_ORDER } from './communityModel.mjs';
 import { askRoutes, edgeRoute } from './communityTransport';
 
-const KEEP_MS = 5 * 60 * 1000;
+export const MEMBER_PAGE_MS = 60_000;
 let broughtFor = '';
 let broughtAt = 0;
 
@@ -20,7 +20,8 @@ const firstPage = (board: string) => ({ board, sort: 'latest', page: 1 });
 
 /** True when this reader's other boards are not kept yet, or were brought a while ago. */
 export function boardPagesDue(userId: string, board: string): boolean {
-    if (broughtFor !== userId || Date.now() - broughtAt > KEEP_MS) return true;
+    const ttl = userId === GUEST_ID ? 5 * 60_000 : MEMBER_PAGE_MS;
+    if (broughtFor !== userId || Date.now() - broughtAt >= ttl) return true;
     return !readFeedCache(userId, firstPage(board === 'news' ? 'notice' : 'news'));   // emptied by a logout meanwhile
 }
 
@@ -33,13 +34,13 @@ const toList = (raw: unknown, counts: Record<string, number>): CachedFeed => {
 };
 
 /** Saves the `boardPages` of a feed answer. An older server sends none: nothing happens. */
-export function keepBoardPages(userId: string, answer: Record<string, unknown>, startedAt = Date.now()): boolean {
+export function keepBoardPages(userId: string, answer: Record<string, unknown>, startedAt = Date.now(), onSaved?: (board: string) => void): boolean {
     const pages = answer.boardPages;
     if (!userId || !pages || typeof pages !== 'object') return false;
     const counts = pickCounts(answer.counts);
     for (const board of BOARD_ORDER) {
         const page = (pages as Record<string, unknown>)[board];
-        if (page) writeFeedCache(userId, firstPage(board), toList(page, counts), startedAt);
+        if (page && writeFeedCache(userId, firstPage(board), toList(page, counts), startedAt)) onSaved?.(board);
     }
     broughtFor = userId;
     broughtAt = Date.now();

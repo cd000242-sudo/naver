@@ -29,6 +29,7 @@ type Props = {
     id: string;
     boards: readonly BoardConfig[];
     boardId: string;
+    platform?: string;
     profile: CommunityProfile;
     reportConfig: { reportReasons?: Array<Record<string, unknown>> } | null;
     /** What the list already showed of this post: drawn at once while the full text is read. */
@@ -44,7 +45,7 @@ type ReportTarget = { targetType: 'post' | 'comment'; targetId: string };
 type ReportInput = { reason: string; detail: string };
 
 /** One post with its comments: reads it, and carries the like / report / delete actions. */
-function PostDetail({ id, boards, boardId, profile, reportConfig, preview = null, onEdit, onDeleted, onVisit, onModerated }: Props) {
+function PostDetail({ id, boards, boardId, platform, profile, reportConfig, preview = null, onEdit, onDeleted, onVisit, onModerated }: Props) {
     const navigate = useNavigate();
     const [post, setPost] = useState<PostItem | null>(null);
     const [comments, setComments] = useState<CommentItem[]>([]);
@@ -84,12 +85,12 @@ function PostDetail({ id, boards, boardId, profile, reportConfig, preview = null
 
     // A post of an open board is also published as a file: its text is drawn while the member's own read (2-3 s) is out.
     const copy = usePublishedPost(id, isReadingBoard(boardId) || isReadingBoard(preview?.board ?? ''));
-    const back = communityPath({ board: boardId });
+    const back = communityPath({ board: boardId, platform });
 
     if (status === 'loading') {
         return (
             <PublishedPictures.Provider value={copy.pictures}>
-                <PostPreview post={copy.post ?? preview} boards={boards} boardId={boardId} />
+                <PostPreview post={copy.post ?? preview} boards={boards} boardId={boardId} platform={platform} />
             </PublishedPictures.Provider>
         );
     }
@@ -152,14 +153,14 @@ function PostDetail({ id, boards, boardId, profile, reportConfig, preview = null
 
     return (
         <div className="cm-detail">
-            <BackLink boardId={boardId} boards={boards} />
+            <BackLink boardId={boardId} platform={platform} boards={boards} />
             {notice ? <p className="lp-note" role="status">{notice}</p> : null}
             <PublishedPictures.Provider value={copy.pictures}>
                 <PostView post={post} boards={boards} busy={busy} onLike={like} onEdit={() => onEdit(post)}
                 onDelete={() => { void remove(); }} onVisit={() => onVisit(post)} onShare={() => { void share(); }} shareNote={shareNote} reportMode={reportAction(post, profile)}
                 onReport={() => {
                     // Nobody logged in: the report starts at the login page and comes back here.
-                    if (reportAction(post, profile) === 'login') { navigate(loginPath(communityPath({ board: boardId, post: post.id }))); return; }
+                    if (reportAction(post, profile) === 'login') { navigate(loginPath(communityPath({ board: boardId, platform, post: post.id }))); return; }
                     setReportError(''); setReportDraft(undefined); setReport({ targetType: 'post', targetId: post.id });
                 }} />
             </PublishedPictures.Provider>

@@ -7,6 +7,49 @@ const page = (...posts) => ({ pinned: [], posts, total: posts.length, totalPages
 const at = (board) => ({ board, sort: 'latest', page: 1 });
 const pages = { notice: page(raw('nt_9', 'notice')), news: page(raw('n1', 'news')), qna: page(raw('q1', 'qna'), raw('q2', 'qna')), greeting: page() };
 
+test('member snapshots cover the batch and Google separately, never another session, and expire', async () => {
+    await withFeed({ 'community-feed': (body) => body.platform === 'google'
+        ? feedReply({ board: 'promo', pinned: [], posts: [], total: 0 })
+        : feedReply({ boardPages: pages }) }, async ({ feed, session, browser }) => {
+        await feed.loadCommunityFeed(VIEW);
+        assert.equal(feed.recentMemberPage(at('greeting')), true);
+        assert.equal(feed.recentMemberPage({ ...at('qna'), page: 2 }), false);
+        assert.equal(feed.recentMemberPage(at('greeting'), Date.now() + 61_000), false);
+        await Promise.all([feed.prepareGooglePromo(), feed.prepareGooglePromo()]);
+        await feed.prepareGooglePromo();
+        assert.equal(browser.calls.length, 2);
+        assert.equal(browser.calls[1].platform, 'google');
+        assert.equal(feed.recentMemberPage({ ...at('promo'), platform: 'google' }), true);
+        assert.equal(feed.recentMemberPage(at('promo')), false);
+        session.saveCommunitySession(session.toCommunitySession(member('member1', 'rotated')));
+        assert.equal(feed.recentMemberPage(at('greeting')), false);
+    });
+});
+
+test('Google warmup never takes the all-board batch from a delayed first view', async () => {
+    await withFeed({ 'community-feed': (body) => feedReply({ board: body.board }) }, async ({ browser, feed }) => {
+        await Promise.all([feed.prepareGooglePromo(), feed.loadCommunityFeed(at('notice'))]);
+        assert.deepEqual(browser.calls.map((call) => [call.board, Boolean(call.withBoards)]), [['promo', false], ['notice', true]]);
+    });
+});
+
+test('a forced screen reload invalidates in-flight preloads even for other keys', async () => {
+    await withFeed({ 'community-feed': (body) => feedReply(body.board === 'all' ? { boardPages: pages } : { board: body.board }) }, async ({ feed }) => {
+        const before = feed.loadCommunityFeed(VIEW);
+        const after = feed.loadCommunityFeed(at('notice'), undefined, true);
+        assert.equal((await before).ok, false);
+        assert.equal((await after).ok, true);
+        assert.equal(feed.recentMemberPage(at('greeting')), false);
+    });
+});
+
+test('visitors do not preload either members-only promo list', async () => {
+    await withFeed({}, async ({ feed, browser }) => {
+        await feed.prepareGooglePromo();
+        assert.equal(browser.calls.length, 0);
+    }, null);
+});
+
 test('rapid tab switches share a read and ask for all boards only once, but a reload reads again', async () => {
     await withFeed({ 'community-feed': (body) => feedReply({ board: body.board }) }, async ({ browser, feed }) => {
         await Promise.all([feed.loadCommunityFeed(VIEW), feed.loadCommunityFeed(at('qna')), feed.loadCommunityFeed(VIEW)]);

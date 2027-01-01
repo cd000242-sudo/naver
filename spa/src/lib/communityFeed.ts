@@ -5,7 +5,7 @@
  */
 import { boardApi, callReader, type ApiFailure } from './communityApi';
 import { keepToken } from './communityAuth';
-import { boardPagesDue, keepBoardPages, warmGuestBoards } from './communityBoardPages';
+import { boardPagesDue, keepBoardPages, MEMBER_PAGE_MS, warmGuestBoards } from './communityBoardPages';
 import { COMMUNITY_ACTIONS, NOTICE_BOARD } from './communityContract.mjs';
 import { normalizePosts, type PostItem } from './communityData';
 import { GUEST_ID, findCachedPost, readFeedCache, writeFeedCache, type CachedFeed } from './communityFeedCache';
@@ -126,6 +126,29 @@ const pending = new Map<string, { token?: string; result: Promise<FeedLoad> }>()
 let bulk: { token: string } | undefined;
 const superseded: FeedLoad = { ok: false, code: 'SUPERSEDED', message: '' };
 const arrivals = new Set<() => void>();
+const googlePromo: FeedView = { board: 'promo', platform: 'google', page: 1, sort: 'latest' };
+// Only pages actually returned during THIS login can skip a read. Persisted rows alone never qualify.
+let verifiedToken: string | undefined;
+const verified = new Map<string, number>();
+
+function rememberPage(token: string, view: FeedView) {
+    if (verifiedToken !== token) verified.clear();
+    verifiedToken = token;
+    if (view.page === 1) verified.set(feedViewKey(view), Date.now());
+}
+
+export function recentMemberPage(view: FeedView, now = Date.now()): boolean {
+    if (!verifiedToken || verifiedToken !== loadCommunitySession()?.communityToken) return false;
+    const at = verified.get(feedViewKey(view));
+    return at !== undefined && now >= at && now - at < MEMBER_PAGE_MS;
+}
+
+/** The all-board reply only carries the Naver promo page. Keep the two platform results separate. */
+export async function prepareGooglePromo() {
+    if (!loadCommunitySession() || serverIsOld() || recentMemberPage(googlePromo)) return;
+    const result = await loadCommunityFeed(googlePromo, undefined, false, 'warmup');
+    if (result.ok) arrivals.forEach((notify) => notify());
+}
 
 /** A request started in the menu can finish after a different board has already mounted. */
 export function onBoardPagesReady(listener: () => void) {
@@ -137,17 +160,25 @@ export function onBoardPagesReady(listener: () => void) {
  * One screen from the server. Never throws. On success the answer is also saved for the next visit.
  * `wants` only matters for an old server (which needs separate calls for the settings and the weekly top).
  */
-export function loadCommunityFeed(view: FeedView, wants: LegacyWants = { config: true, weekly: true }, force = false): Promise<FeedLoad> {
+export function loadCommunityFeed(view: FeedView, wants: LegacyWants = { config: true, weekly: true }, force = false, mode: 'screen' | 'warmup' = 'screen'): Promise<FeedLoad> {
     const session = loadCommunitySession();
     const reader = session?.userId || GUEST_ID;
     const token = session?.communityToken;
     const key = feedViewKey(view);
     const previous = pending.get(key);
     if (!force && previous && previous.token === token) return previous.result;
+    if (force) {
+        verified.clear();
+        pending.clear();
+        bulk = undefined;
+    }
     const current = (): boolean => pending.get(key)?.result === result && loadCommunitySession()?.communityToken === token;
-    const result: Promise<FeedLoad> = loadFresh(view, wants, current).then((loaded) => {
+    const result: Promise<FeedLoad> = loadFresh(view, wants, current, mode === 'screen').then((loaded) => {
         if (loaded.ok && !current()) return superseded;
-        if (loaded.ok) writeFeedCache(reader, view, loaded.bundle);
+        if (loaded.ok) {
+            const saved = writeFeedCache(reader, view, loaded.bundle);
+            if (saved && token && loaded.source === 'feed') rememberPage(token, view);
+        }
         return loaded;
     }).finally(() => {
         if (pending.get(key)?.result === result) pending.delete(key);
@@ -163,9 +194,9 @@ export const warmOtherBoards = (view: FeedView): Promise<boolean> => (readerId()
 const isMixedBoard = (view: FeedView): boolean => view.board === NOTICE_BOARD || view.board === 'news';
 
 /** One call of the new action. */
-async function askFeed(view: FeedView) {
+async function askFeed(view: FeedView, allowBatch = true) {
     const session = loadCommunitySession();
-    const batch = session && bulk?.token !== session.communityToken && boardPagesDue(session.userId, view.board)
+    const batch = allowBatch && session && bulk?.token !== session.communityToken && boardPagesDue(session.userId, view.board)
         ? { token: session.communityToken } : null;
     if (batch) bulk = batch;
     try {
@@ -192,17 +223,21 @@ async function loadOldNotices(view: FeedView, wants: LegacyWants, current: () =>
     return { ok: true, bundle: fromFeedAnswer(result), source: 'feed' };
 }
 
-async function loadFresh(view: FeedView, wants: LegacyWants, current: () => boolean): Promise<FeedLoad> {
+async function loadFresh(view: FeedView, wants: LegacyWants, current: () => boolean, screen: boolean): Promise<FeedLoad> {
     if (isMixedBoard(view) && (noticeBoardIsOld() || serverIsOld())) return loadOldNotices(view, wants, current);
     if (serverIsOld()) return loadLegacy(view, wants);
     const startedAt = Date.now();
-    const result = await askFeed(view);
+    const result = await askFeed(view, screen);
     if (result.ok && !current()) return superseded;
     const verdict = judgeFeedReply(result);
     if (verdict === 'use' && result.ok) {
-        adoptProfile((result as { profile?: unknown }).profile);
-        noteScreenAnswer(result);
-        if (loadCommunitySession() && keepBoardPages(readerId(), result, startedAt)) {
+        if (screen) {
+            adoptProfile((result as { profile?: unknown }).profile);
+            noteScreenAnswer(result);
+        }
+        const member = loadCommunitySession();
+        if (member && keepBoardPages(member.userId, result, startedAt, (board) =>
+            rememberPage(member.communityToken, { board, page: 1, sort: 'latest' }))) {
             arrivals.forEach((notify) => notify());
         }
         const bundle = fromFeedAnswer(result);

@@ -79,13 +79,13 @@ function remember(area: Storage, keys: string[]): void {
     area.setItem(INDEX_KEY, JSON.stringify(next));
 }
 
-export function writeFeedCache(userId: string, view: View, feed: CachedFeed, batchStartedAt?: number): void {
+export function writeFeedCache(userId: string, view: View, feed: CachedFeed, batchStartedAt?: number): boolean {
     const area = store();
-    if (!area || !userId) return;
+    if (!area || !userId) return false;
     try {
         const savedAt = Date.now();
         // A direct read may have finished while the slower all-board request was in flight.
-        if (batchStartedAt !== undefined && (parse<ListEntry>(area.getItem(listKey(userId, view)))?.savedAt ?? 0) > batchStartedAt) return;
+        if (batchStartedAt !== undefined && (parse<ListEntry>(area.getItem(listKey(userId, view)))?.savedAt ?? 0) > batchStartedAt) return false;
         const previous = parse<MetaEntry>(area.getItem(metaKey(userId)));
         const list: ListEntry = {
             v: 1, savedAt, pinned: rows(feed.pinned), posts: rows(feed.posts),
@@ -100,8 +100,10 @@ export function writeFeedCache(userId: string, view: View, feed: CachedFeed, bat
         area.setItem(listKey(userId, view), JSON.stringify(list));
         area.setItem(metaKey(userId), JSON.stringify(meta));
         remember(area, [listKey(userId, view), metaKey(userId)]);
+        return true;
     } catch {
         // Storage may be full or blocked; the screen simply has nothing saved to draw first.
+        return false;
     }
 }
 

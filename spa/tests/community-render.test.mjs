@@ -145,6 +145,31 @@ test('list: hostile titles and nicknames are text, never markup', () => {
     assert.ok(html.includes('&lt;script&gt;'));
 });
 
+test('a board highlights only its own liked, visible posts for the selected platform', () => {
+    const select = load().loader('../../src/lib/boardHighlights.ts').boardHighlights;
+    const items = posts(...['other', 'zero', 'private', 'hidden', 'google', 'best'].map((id) =>
+        rawPost(id, id === 'other' ? 'free' : 'promo', {
+            likes: id === 'zero' ? 0 : 2, isPrivate: id === 'private', hidden: id === 'hidden', platform: id === 'google' ? 'google' : 'naver',
+        })));
+    assert.deepEqual(select(items, 'promo', 'naver').map(p => p.id), ['best']);
+    assert.deepEqual(select(items, 'promo', 'google').map(p => p.id), ['google']);
+    assert.deepEqual(select(items, 'all').map(p => p.id), ['other', 'google', 'best']);
+    assert.deepEqual(select(items, 'request'), []);
+});
+
+test('Google promo stays selected from the list to the post and back for rows without a platform field', () => {
+    const props = listProps({ boardId: 'promo', platform: 'google', posts: posts(rawPost('old', 'promo')), pinned: [] });
+    assert.match(render('../../src/components/community/PostList.tsx', props), /board=promo&amp;platform=google&amp;post=old/);
+    assert.match(render('../../src/components/community/BackLink.tsx', props), /board=promo&amp;platform=google/);
+});
+
+test('empty boards give a specific next step and preserve the chosen promo platform for writing', () => {
+    const draw = (boardId) => render('../../src/components/community/PostList.tsx', listProps({ boardId, platform: 'google', compose: true, posts: [], pinned: [], total: 0 }));
+    assert.match(text(draw('inquiry')), /오류 문구/);
+    assert.match(text(draw('request')), /기능/);
+    assert.match(draw('promo'), /board=promo&amp;platform=google&amp;write=1/);
+});
+
 test('weekly top: ranked list with like counts, first three highlighted; empty message otherwise', () => {
     const items = posts(...Array.from({ length: 4 }, (_, index) => rawPost(`p_${index}`, 'free', { title: `인기 ${index}`, likes: 10 - index })));
     const html = render('../../src/components/community/WeeklyTop.tsx', { posts: items, boardId: 'all' });

@@ -1,3 +1,4 @@
+import { boardHighlights } from '../lib/boardHighlights';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import CommunitySidebar, { BoardTabs } from '../components/community/CommunitySidebar';
@@ -69,7 +70,7 @@ function CommunityPage() {
     const boards = useMemo(() => boardList(config), [config]);
     const grades = useMemo(() => gradeGuide(config), [config]);
     const scoreRules = useMemo(() => scoreRulesText(config?.scoreRules), [config]);
-    const weekly = feed.weekly;
+    const weekly = boardHighlights(feed.weekly, view.board, view.platform);
     const refresh = useCallback(() => setReloadKey((value) => value + 1), []);
     const outbox = usePostOutbox(refresh);
     const serverIds = useMemo(() => new Set([...feed.pinned, ...feed.posts].map((post) => post.id)), [feed.pinned, feed.posts]);
@@ -123,7 +124,7 @@ function CommunityPage() {
 
     // [신고] from a list row; nobody logged in is sent to the login page first.
     const startReport = (post: PostItem) => {
-        if (reportAction(post, profile) === 'login') { navigate(loginPath(communityPath({ board: view.board, post: post.id }))); return; }
+        if (reportAction(post, profile) === 'login') { navigate(loginPath(communityPath({ board: view.board, platform: view.platform, post: post.id }))); return; }
         setReporting(post);
     };
 
@@ -159,8 +160,8 @@ function CommunityPage() {
             <ReadingShell post>
                 {noticeLine}
                 {nickCard}
-                <PostDetail key={view.post} id={view.post} boards={boards} boardId={view.board} profile={profile} reportConfig={config}
-                    preview={preview} onEdit={setEditing} onDeleted={() => { refresh(); navigate(communityPath({ board: view.board })); }} onVisit={visit} onModerated={refresh} />
+                <PostDetail key={view.post} id={view.post} boards={boards} boardId={view.board} platform={view.platform} profile={profile} reportConfig={config}
+                    preview={preview} onEdit={setEditing} onDeleted={() => { refresh(); navigate(communityPath({ board: view.board, platform: view.platform })); }} onVisit={visit} onModerated={refresh} />
             </ReadingShell>
         );
     }
@@ -172,7 +173,7 @@ function CommunityPage() {
                 {noticeLine}
                 {nickCard}
                 <ReadingList key={view.board} board={view.board} page={view.page} feed={feed} moderator={moderator}
-                    hrefOf={(post) => communityPath({ board: view.board, post: post.id })}
+                    hrefOf={(post) => communityPath({ board: view.board, platform: view.platform, post: post.id })}
                     local={local} onRetryLocal={(post) => outbox.retry(post.id)} onDiscardLocal={(post) => outbox.discard(post.id)}
                     actions={<>{deskLinks}{canWriteHere ? <Link className="lp-btn lp-btn-dark" to={communityPath({ board: view.board, write: true })}>글쓰기</Link> : null}</>} />
             </ReadingShell>
@@ -181,7 +182,7 @@ function CommunityPage() {
 
     const actions = (
         <>
-            {moderator && deskView ? <Link className="lp-btn lp-btn-line" to={communityPath({ board: view.board })}>← 커뮤니티로</Link> : null}
+            {moderator && deskView ? <Link className="lp-btn lp-btn-line" to={communityPath({ board: view.board, platform: view.platform })}>← 커뮤니티로</Link> : null}
             {deskLinks}
             {!showList || secretLocked || !showWriteButton(view.board, boards) ? null : writeState.open ? (
                 <Link className="lp-btn lp-btn-dark" to={communityPath({ board: view.board, platform: view.platform, write: true })}>글쓰기</Link>
@@ -232,17 +233,15 @@ function CommunityPage() {
                     {showList && !secretLocked ? (
                         <>
                             {view.board === LEVELUP_BOARD && view.page === 1 ? <LevelUpBoardHead profile={profile} onDone={refresh} /> : null}
-                            {view.page === 1 && feed.status !== 'loading'
-                                ? view.board === ALL_BOARD
-                                    ? <TopGrid posts={weekly} boardId={view.board} boards={boards} />
-                                    : <WeeklyTop posts={weekly.slice(0, 6)} boardId={view.board} />
-                                : null}
-                            <PostList title="게시글" boardId={view.board} boards={boards} pinned={feed.pinned} posts={feed.posts}
+                            <PostList platform={view.platform} compose={writeState.open && showWriteButton(view.board, boards)} title="게시글" boardId={view.board} boards={boards} pinned={feed.pinned} posts={feed.posts}
                                 total={feed.total} page={view.page} totalPages={feed.totalPages} sort={view.sort}
                                 loading={feed.status === 'loading'} refreshing={feed.refreshing} error={feed.status === 'error' ? feed.message : ''}
                                 local={local} onRetryLocal={(post) => outbox.retry(post.id)} onDiscardLocal={(post) => outbox.discard(post.id)}
                                 moderator={moderator} onVisit={visit} onRetry={feed.reload}
                                 onReport={startReport} reportMode={(post) => reportAction(post, profile)} />
+                            {view.page === 1 && weekly.length > 0 && feed.status === 'ready' && (view.board === ALL_BOARD
+                                ? <TopGrid posts={weekly} boardId={view.board} boards={boards} />
+                                : <WeeklyTop posts={weekly} boardId={view.board} platform={view.platform} />)}
                         </>
                     ) : null}
                     {reporting ? (

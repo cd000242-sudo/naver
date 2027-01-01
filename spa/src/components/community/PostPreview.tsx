@@ -10,6 +10,7 @@ type Props = {
     post: PostItem | null;
     boards: readonly BoardConfig[];
     boardId: string;
+    platform?: string;
     now?: number;
 };
 
@@ -18,10 +19,10 @@ type Props = {
  * else the title and the summary the list showed.
  * No buttons: like, report and edit wait for the real post, so nothing can be done on stale numbers.
  */
-function PostPreview({ post, boards, boardId, now = Date.now() }: Props) {
+function PostPreview({ post, boards, boardId, platform, now = Date.now() }: Props) {
     return (
         <div className="cm-detail">
-            <BackLink boardId={boardId} boards={boards} />
+            <BackLink boardId={boardId} platform={platform} boards={boards} />
             <article className="lp-box cm-post" aria-busy="true">
                 {post ? <PostHead post={post} boards={boards} now={now} /> : null}
                 {post?.body

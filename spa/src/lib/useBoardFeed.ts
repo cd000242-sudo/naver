@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { refreshCommunityProfile } from './communityAuth';
 import type { PostItem } from './communityData';
-import { loadCommunityFeed, onBoardPagesReady, peekCommunityFeed, warmOtherBoards, type FeedBundle, type FeedView } from './communityFeed';
+import { loadCommunityFeed, onBoardPagesReady, peekCommunityFeed, prepareGooglePromo, recentMemberPage, warmOtherBoards, type FeedBundle, type FeedView } from './communityFeed';
 import type { FeedConfig } from './communityFeedModel.mjs';
 
 export type Feed = {
@@ -37,7 +37,7 @@ export function useBoardFeed(view: FeedView, reloadKey: number, sessionToken?: s
     const key = `${view.board}|${view.sort}|${view.page}|${view.board === 'promo' ? view.platform ?? 'naver' : ''}`;
     // Counts the answers that may have saved other boards too: a tab opened meanwhile looks again and stops waiting.
     const [arrivals, setArrivals] = useState(0);
-    const saved = useMemo(() => peekCommunityFeed(view)?.bundle ?? null, [key, arrivals]); // eslint-disable-line react-hooks/exhaustive-deps
+    const saved = useMemo(() => peekCommunityFeed(view)?.bundle ?? null, [key, arrivals, sessionToken]); // eslint-disable-line react-hooks/exhaustive-deps
     const [fresh, setFresh] = useState<Fresh | null>(null);
     const [extras, setExtras] = useState<Extras>({ config: null, weekly: null, counts: {} });
     const [lastRead, setRead] = useState({ key, refreshing: true, error: '', code: '' });
@@ -55,11 +55,21 @@ export function useBoardFeed(view: FeedView, reloadKey: number, sessionToken?: s
 
     useEffect(() => {
         let alive = true;
-        setRead({ key, refreshing: true, error: '', code: '' });
         const force = revision.current.reloadKey !== reloadKey || revision.current.again !== again;
         revision.current = { reloadKey, again };
+        const reuse = () => {
+            if (force || !sessionToken || !recentMemberPage(view)) return false;
+            const cached = peekCommunityFeed(view);
+            if (!cached) return false;
+            setFresh({ key, bundle: cached.bundle });
+            setRead({ key, refreshing: false, error: '', code: '' });
+            return true;
+        };
+        if (reuse()) return;
+        setRead({ key, refreshing: true, error: '', code: '' });
         const wants = { config: !settingsRead.current, weekly: weeklyFor.current !== reloadKey };
         const update = async () => {
+            if (!alive || reuse()) return;
             const result = await loadCommunityFeed(view, wants, force);
             if (mounted.current && result.ok) {
                 void warmOtherBoards(view).then((more) => { if (more && mounted.current) setArrivals((value) => value + 1); });
@@ -87,6 +97,10 @@ export function useBoardFeed(view: FeedView, reloadKey: number, sessionToken?: s
         else void update();
         return () => { alive = false; window.clearTimeout(timer); };
     }, [view.board, view.sort, view.page, view.platform, reloadKey, again, sessionToken]); // eslint-disable-line react-hooks/exhaustive-deps
+
+    useEffect(() => {
+        if (sessionToken && !(view.board === 'promo' && view.platform === 'google')) void prepareGooglePromo();
+    }, [sessionToken, view.board === 'promo']); // eslint-disable-line react-hooks/exhaustive-deps
 
     const shown = fresh && fresh.key === key ? fresh.bundle : saved;
     const status = read.error ? 'error' : shown ? 'ready' : 'loading';

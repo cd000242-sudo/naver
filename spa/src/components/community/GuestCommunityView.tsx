@@ -1,3 +1,4 @@
+import { boardHighlights } from '../../lib/boardHighlights';
 import { useMemo } from 'react';
 import { isReadingBoard } from '../../lib/boardArchive.mjs';
 import { Link, useNavigate } from 'react-router-dom';
@@ -80,6 +81,7 @@ function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false,
             </ReadingShell>
         );
     }
+    const weekly = boardHighlights(feed.weekly, view.board, view.platform);
     const title = view.board === ALL_BOARD ? '전체글' : boardLabel(view.board, boards);
     const note = view.board === ALL_BOARD ? ALL_NOTE : boards.find((board) => board.id === view.board)?.note;
     return (
@@ -98,14 +100,12 @@ function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false,
                 <div className="cm-main">
                     {locked ? <SecretLockCard /> : (
                         <>
-                            {/* An empty ranking at the top only says "nobody is here"; it comes back with the first liked post. */}
-                            {view.page === 1 && feed.status !== 'loading' && feed.weekly.length > 0
-                                ? <TopGrid posts={feed.weekly} boardId={view.board} boards={boards} />
-                                : null}
                             <PostList title="게시글" boardId={view.board} boards={boards} pinned={feed.pinned} posts={feed.posts}
                                 total={feed.total} page={view.page} totalPages={feed.totalPages} sort={view.sort}
                                 loading={feed.status === 'loading'} refreshing={feed.refreshing} error={feed.status === 'error' ? feed.message : ''}
                                 onVisit={nothing} onRetry={feed.reload} onReport={toLogin} reportMode={(post) => reportAction(post, null)} />
+                            {view.page === 1 && feed.status === 'ready' && weekly.length > 0 &&
+                                <TopGrid posts={weekly} boardId={view.board} boards={boards} />}
                         </>
                     )}
                 </div>
