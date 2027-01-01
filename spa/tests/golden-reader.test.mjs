@@ -75,3 +75,24 @@ test('a real question outranks mere overlap with a templated category',()=>{
  const brief=compileBrief({...item,angle:a,titles:['도서 A','도서 B']});
  assert.doesNotMatch(brief.focus,/0개|대부분/);
 });
+test('a previously unseen topic earns a specific title only when the reader request and editorial comparison agree',()=>{
+ const r={keyword:'노을축제',topic:'행사',subKeywords:[{keyword:'노을축제 셔틀버스',searchVolume:410}],
+   enrich:{solves:['셔틀버스를 어디서 탈지 모름 → 승차장·배차간격·막차 표로 정리']}};
+ const p=readerPlan(r,['노을축제 입장료 안내','축제 공연 순서','노을축제 막차 안내']);
+ assert.match(p.title,/노을축제.*셔틀버스.*승차장.*막차/);
+ assert.equal(p.volume,410);assert.equal(p.mentions,1);
+ assert.deepEqual(p.headings,['승차장','배차간격','막차']);
+ assert(!readerPlan({...r,subKeywords:[{keyword:'노을축제 주차',searchVolume:500}]},titles));
+ assert(!readerPlan({...r,enrich:{solves:['셔틀버스를 어디서 탈지 모름 → 5월·확정·보장 표로 정리']}},titles));
+ assert(!readerPlan(r,['노을축제 승차장','노을축제 배차 간격','막차']));
+});
+test('a vague question without a clear anchor must not support specific claims',()=>{
+ const r={keyword:'서비스 후기',topic:'앱',kinTop:[q('서비스 궁금해요')],enrich:{solves:['출금이 가능한가 → 최소액·수단·지급일 확인']}};
+ assert(!readerPlan(r,titles));
+});
+test('a comparison particle or adjective cannot be its own topic',()=>{
+ for(const [keyword,word] of [['환장 RPG','비슷한 게임'],['토장 된장 차이','토장과'],['석박지 깍두기 차이','깍두기랑 무슨']]){
+   const r={keyword,kinTop:[q(keyword+' '+word+' 알려주세요')],enrich:{solves:[word+' 궁금 → 재료·모양·절임 비교']}};
+   assert(!readerPlan(r,titles));
+ }
+});

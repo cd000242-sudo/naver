@@ -48,6 +48,40 @@ export function evidenceFor(sources,clue) {
     signal:question?'실제 질문':'관련 검색 수요',
     confidence:(question?4:0)+(term?2+Math.min(2,Math.log10(term.volume)/2):0)};
 }
+// Unseen products and events may have an editorial checklist in the board.
+// A checklist does not establish demand. A separate measured phrase or question
+// must name the task, and real titles must leave room for its comparison axes.
+function checklistPlan(item,titles,sources) {
+  const plans=[];
+  for(const raw of list(item.enrich?.solves)) {
+    const [problem,answer]=clean(raw).split(/\s*→\s*/);
+    if(!answer||!safe(raw)||/\d|[<>]|확정|최고|최저가/.test(answer))continue;
+    const group=answer.match(/(?:^|\s)([가-힣a-zA-Z]{2,10}(?:[·,]\s*[가-힣a-zA-Z]{2,10}){2})(?=\s|$)/);
+    if(!group)continue;
+    const fields=group[1].split(/[·,]\s*/).map(s=>s.replace(/(으로|에서|까지|별|을|를)$/,''));
+    if(new Set(fields).size!==3 || fields.some(s=>s.length<2||/^(안내|정리|방법|비교|확인|정보|제공|기준|제시)$/.test(s)))continue;
+    const mentions=titles.filter(t=>fields.some(w=>compact(t).includes(compact(w)))).length;
+    if(mentions>2)continue;
+    const words=problem.split(/\s+/).map(w=>w.replace(/(에서|에게|으로|하고|처럼|이랑|랑|과|와|을|를|은|는|이|가|에|의)$/,''))
+      .filter(w=>/^[가-힣a-zA-Z]{2,15}$/.test(w)&&!compact(item.keyword).includes(compact(w))&&
+        !/^(누구|누가|어떻게|어디|모름|모르|궁금|어떤|가능|얼마|무엇|언제|있는|고민|여부|해야|찾는|필요|헷갈|비슷|같은|다른|다르|왜|정도|관련|많은|없는|어려|쉬운)/.test(w));
+    for(const word of words){
+      if(/^(무슨|게임|사람|지금|현재|어느|관련|일반|이것|저것|무엇|다시|주로|내용|문제|확인|가격|정보|언제|가장|처음|어떻|인지|종류|하고|어떤|차이|대한|질문|방법|추천)$/.test(word))continue;
+      const support=evidenceFor(sources,new RegExp(word,'i'));
+      if(!support)continue;
+      const title=item.keyword+(/후기$/.test(item.keyword)?', '+word+' 전에 볼 ':' '+word+', ')+fields.join('·')+' 한눈에 확인하기';
+      if(title.length>65||titles.some(t=>titleKey(t)===titleKey(title)))continue;
+      const need=support.question?.title||word+' 관련해서 '+fields.join(', ')+' 정보를 한곳에서 확인하고 싶어요.';
+      const lead=item.keyword+' '+word+' 정보를 찾고 계신가요? '+fields.join(', ')+' 순서로 살펴볼게요.';
+      plans.push({...support,title,angle:need,need,lead,terms:fields.join(' · '),mentions,headings:fields,
+        steps:['공식 안내에서 ‘'+fields[0]+'’ 항목의 정확한 표기와 적용 대상을 옮기고 원문 위치를 표시합니다.',
+          '‘'+fields[1]+'’ 값이 달라지는 조건을 두 가지로 나눠 독자가 자기 경우를 찾을 수 있는 표를 넣습니다.',
+          '‘'+fields[2]+'’ 확인 경로와 예외를 적고, 적용 기준일과 바뀐 사항을 확인할 공식 링크를 남깁니다.']});
+      break;
+    }
+  }
+  return plans.sort((a,b)=>b.confidence-a.confidence||a.mentions-b.mentions)[0]||null;
+}
 export function readerPlan(item,titles) {
   const sources=readerSources(item);
   const context=compact(item.topic+' '+item.keyword);
@@ -66,7 +100,7 @@ export function readerPlan(item,titles) {
       secondary,base:base.length,
       headings:g.sections.map(([name])=>name),steps:g.sections.map(([,body])=>body)});
   }
-  return matches.sort((a,b)=>(b.confidence-b.mentions*.6)-(a.confidence-a.mentions*.6))[0]||null;
+  return matches.sort((a,b)=>(b.confidence-b.mentions*.6)-(a.confidence-a.mentions*.6))[0]||checklistPlan(item,titles,sources);
 }
 
 export const formats = [
