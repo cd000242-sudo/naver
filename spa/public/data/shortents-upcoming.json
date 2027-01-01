@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T18:04:25.064Z",
+ "builtAt": "2027-01-01T18:54:39.591Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,7 +9,40 @@
   "minPress": 2
  },
  "measured": 26,
- "candidates": [],
+ "candidates": [
+  {
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2027-01-01T18:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'라디오 DJ 데뷔' 이엘, 월급 받고 차량 등록까지 \"마음이 안정돼\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T18:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005462838"
+    },
+    {
+     "title": "'이사 3개월 차' 이엘, 인왕산 산자락 집 공개…코쿤 \"나랑 똑같아\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T18:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005462837"
+    },
+    {
+     "title": "'라디오 DJ 데뷔' 이엘, 사원증에 월급까지..\"자신감 생겨\" ('나혼산')",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-01T18:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005661147"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
   "flagged": 758,
