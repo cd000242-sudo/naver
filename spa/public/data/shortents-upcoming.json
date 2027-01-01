@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T11:31:55.744Z",
+ "builtAt": "2027-01-01T11:41:59.388Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,72 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "볼보코리아 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2027-01-01T10:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "볼보자동차코리아, 개인정보 유출 가능성…“외부서 비인가 접근”",
+     "press": "ekn.kr",
+     "publishedAt": "2027-01-01T11:30:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20270101024190458"
+    },
+    {
+     "title": "볼보자동차코리아도 해킹… 개인정보 유출 가능성",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-01T11:24:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462933"
+    },
+    {
+     "title": "볼보코리아 개인정보 유출 의심 사과..접근 차단·피해 구제 착수",
+     "press": "kpenews.com",
+     "publishedAt": "2027-01-01T11:16:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4383041"
+    }
+   ]
+  },
+  {
+   "keyword": "이란 쿠바 드론 지원 부인",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2027-01-01T10:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이란 외무부 \"이란의 쿠바 지원설은 완전한 거짓말\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454942?sid=104"
+    },
+    {
+     "title": "이란, 쿠바 군사지원설 부인...\"원하는 나라와 국방 협력\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454943?sid=104"
+    },
+    {
+     "title": "美 공습 명분 된 드론 지원설…이란·쿠바 나란히 전면 부인",
+     "press": "sedaily.com",
+     "publishedAt": "2027-01-01T11:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004698738?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "서울대 구글 메일 해킹",
    "sources": [
@@ -18,10 +82,16 @@
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2027-01-01T10:08:00.000Z",
+   "firstArticleAt": "2027-01-01T10:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "또 뚫린 서울대 개인정보…객원교수 정보 유출에 이메일 업체 해킹까지",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T11:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462825?sid=102"
+    },
     {
      "title": "서울대 메일 업체 해킹…학적정보 노출도 2년간 방치",
      "press": "slist.kr",
@@ -33,12 +103,38 @@
      "press": "fnnews.com",
      "publishedAt": "2027-01-01T11:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005627582?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "카스트로 모든 장애 극복",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T10:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "라울 카스트로 \"모든 장애 극복\"…미국 퇴진 압박에 쿠바 항전 선언, 주...",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-01T11:32:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316140"
     },
     {
-     "title": "서울대 또 개인정보 유출… 이름·소속·이메일 등 유출",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-01T10:40:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462922"
+     "title": "라울 카스트로 \"모든 장애물 극복할 것\"…美 공습 후 국민 단결 촉구",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2027-01-01T10:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000567279?sid=104"
+    },
+    {
+     "title": "쿠바 실세 라울 카스트로, 美 공습 후 첫 메시지…“단결해 극복”",
+     "press": "sedaily.com",
+     "publishedAt": "2027-01-01T10:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004698737?sid=104"
     }
    ]
   },
@@ -67,22 +163,22 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001985129?sid=100"
     },
     {
-     "title": "새해 첫 날 무료 급식소 찾은 장동혁 대표",
+     "title": "장동혁 국민의힘 대표, 새해맞이 사랑의 떡국 나눔 배식봉사",
      "press": "newsis.com",
      "publishedAt": "2027-01-01T10:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419735?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014419731?sid=100"
     }
    ]
   },
   {
    "keyword": "김정은 딸 주애와 공연 관람",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T10:02:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-01T10:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,44 +203,124 @@
    ]
   },
   {
-   "keyword": "트럼프 캐나다 자동차 관세",
+   "keyword": "욕망의 덫",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 3,
    "press": 3,
-   "firstArticleAt": "2027-01-01T10:40:00.000Z",
+   "firstArticleAt": "2027-01-01T11:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 캐나다 車관세 35%로 인상…부품도 35%",
-     "press": "etnews.com",
-     "publishedAt": "2027-01-01T11:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003502909?sid=103"
+     "title": "장서희, 母 죽인 범인이라 확신하는 전혜원에 \"증거 있어?\" ('욕망의 덫...",
+     "press": "mhnse.com",
+     "publishedAt": "2027-01-01T11:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000503776"
     },
     {
-     "title": "새해 벽두부터 '관세' 포문‥올해도 '트럼프 쇼크'에 험난",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-01T11:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545819?sid=104"
+     "title": "김광영, 장서희 납치·감금…전혜원 복수 칼 빼들었다('욕망의덫')[종합...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2027-01-01T11:34:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1798802502533658006"
     },
     {
-     "title": "트럼프, 캐나다산 자동차·부품 관세 35%로 인상… 북미 공급망 균열과...",
-     "press": "eroun.net",
-     "publishedAt": "2027-01-01T10:40:00.000Z",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=101379"
+     "title": "'욕망의 덫' 전혜원, 뻔뻔한 장서희 태도에 분노...\"욕심에 눈 먼 괴물\"",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T11:28:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794199"
+    }
+   ]
+  },
+  {
+   "keyword": "아버지",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T11:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'K-조선산업의 아버지·영원한 현역' 신동식 한국해사기술회장 영면…향...",
+     "press": "kado.net",
+     "publishedAt": "2027-01-01T11:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000220145?sid=102"
+    },
+    {
+     "title": "'韓 조선업 아버지' 신동식 한국해사기술 회장 별세",
+     "press": "ajunews.com",
+     "publishedAt": "2027-01-01T11:34:00.000Z",
+     "link": "https://www.ajunews.com/view/20270101202620347"
+    },
+    {
+     "title": "아버지가 심은 나무 곁에서 아들도 늙었다… 제주 정원에서 태어난 여섯...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2027-01-01T11:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000089003?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 726,
-  "matched": 311,
-  "avgLeadMin": 372,
+  "flagged": 731,
+  "matched": 319,
+  "avgLeadMin": 436,
   "recent": [
+   {
+    "keyword": "이정재 58억 승소",
+    "hitKeyword": "이정재 임세령 새해맞이",
+    "hitAt": "2027-01-01T20:30:00+09:00",
+    "leadMin": 5946
+   },
+   {
+    "keyword": "이정재 아티스트컴퍼니 승소!",
+    "hitKeyword": "이정재 임세령 새해맞이",
+    "hitAt": "2027-01-01T20:30:00+09:00",
+    "leadMin": 5906
+   },
+   {
+    "keyword": "생생정보 가격파괴 WHY",
+    "hitKeyword": "생생정보 육개장칼국수",
+    "hitAt": "2027-01-01T20:30:00+09:00",
+    "leadMin": 5836
+   },
+   {
+    "keyword": "이정재 최종 승소",
+    "hitKeyword": "이정재 임세령 새해맞이",
+    "hitAt": "2027-01-01T20:30:00+09:00",
+    "leadMin": 5634
+   },
+   {
+    "keyword": "트럼프 이란 공격 재개 검토",
+    "hitKeyword": "정용진 트럼프 행사 참석",
+    "hitAt": "2027-01-01T20:30:00+09:00",
+    "leadMin": 142
+   },
+   {
+    "keyword": "김정은, 신년 행사 참석",
+    "hitKeyword": "정용진 트럼프 행사 참석",
+    "hitAt": "2027-01-01T20:30:00+09:00",
+    "leadMin": 89
+   },
+   {
+    "keyword": "이정재 임세령, 새해 12년 맞이",
+    "hitKeyword": "이정재 임세령 새해맞이",
+    "hitAt": "2027-01-01T20:30:00+09:00",
+    "leadMin": 49
+   },
+   {
+    "keyword": "이정재 임세령 새해 맞이",
+    "hitKeyword": "이정재 임세령 새해맞이",
+    "hitAt": "2027-01-01T20:30:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "진도 기름 유출",
     "hitKeyword": "제주 기름 유출 방제",
@@ -156,54 +332,6 @@
     "hitKeyword": "카스트로 공습 후 메시지",
     "hitAt": "2027-01-01T20:00:00+09:00",
     "leadMin": 59
-   },
-   {
-    "keyword": "SOOP 창단 첫 연승",
-    "hitKeyword": "SOOP 첫 연승",
-    "hitAt": "2027-01-01T20:00:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "너의 그라운드",
-    "hitKeyword": "너의 그라운드 쇼케이스",
-    "hitAt": "2027-01-01T20:00:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "라울 카스트로 모든 장애 극복",
-    "hitKeyword": "카스트로 공습 후 메시지",
-    "hitAt": "2027-01-01T20:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "SOOP GS칼텍스 승리",
-    "hitKeyword": "SOOP 창단 첫 연승",
-    "hitAt": "2027-01-01T19:30:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "SOOP GS칼텍스 제압",
-    "hitKeyword": "SOOP 창단 첫 연승",
-    "hitAt": "2027-01-01T19:30:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "라울 카스트로 생포 지시",
-    "hitKeyword": "카스트로 공습 후 메시지",
-    "hitAt": "2027-01-01T19:00:00+09:00",
-    "leadMin": 3229
-   },
-   {
-    "keyword": "최주환",
-    "hitKeyword": "최주환 자진 방출 요청",
-    "hitAt": "2027-01-01T19:00:00+09:00",
-    "leadMin": 9
-   },
-   {
-    "keyword": "대한항공 단체전 2연패",
-    "hitKeyword": "대한항공 2위 탈환",
-    "hitAt": "2027-01-01T18:30:00+09:00",
-    "leadMin": 5424
    }
   ]
  }
