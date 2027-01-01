@@ -100,14 +100,13 @@ describe('generateWithCodexImage — 한 세션에 한 장, 한도 안에서 동
   });
 
   it('끝나는 순서가 뒤섞여도 각 세션의 파일은 그 세션의 항목에만 붙고 결과는 항목 순서다', async () => {
-    // Item 1 is the slowest, item 4 the fastest: completion order is the reverse of item order.
-    const delays = new Map([['1', 40], ['2', 30], ['3', 20], ['4', 5]]);
+    // Item 4 goes first and each earlier item waits for the one after it, so the order never depends on timer precision.
+    const finished: string[] = [];
     const h = makeRuntime(async (prompts) => {
       const n = promptNumber(prompts[0]);
-      await new Promise((resolve) => setTimeout(resolve, delays.get(n) ?? 1));
+      await vi.waitFor(() => expect(finished).toHaveLength(4 - Number(n)), { interval: 1, timeout: 4000 });
       return [`C:/codex/${n}.png`];
     }, 1);
-    const finished: string[] = [];
     const images = await run(items(4), h, {}, undefined, (img) => finished.push(img.heading));
     expect(finished).toEqual(['소제목 4', '소제목 3', '소제목 2', '소제목 1']);
     expect(images.map((i) => [i.heading, i.filePath])).toEqual([
