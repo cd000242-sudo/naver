@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T12:42:24.246Z",
+ "builtAt": "2027-01-01T12:52:28.656Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 4,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2027-01-01T12:01:00.000Z",
    "exclusive": false,
@@ -47,10 +47,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T11:16:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T11:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,7 +80,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2027-01-01T11:31:00.000Z",
    "exclusive": false,
@@ -103,38 +103,6 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2027-01-01T12:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000661054?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "서울대 구글 메일 해킹",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T11:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "개인정보 줄줄이 새나간 서울대…학적정보 관리도 허술",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-01T12:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278203?sid=102"
-    },
-    {
-     "title": "도서관 이어 구글 메일까지…서울대 개인정보 또 유출",
-     "press": "ekn.kr",
-     "publishedAt": "2027-01-01T11:46:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20270101028380461"
-    },
-    {
-     "title": "휴학 사유까지 누구나 볼 수 있었다…서울대생 1974명 개인정보 노출",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T11:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462825?sid=102"
     }
    ]
   },
@@ -172,6 +140,38 @@
    ]
   },
   {
+   "keyword": "서울대 구글 메일 해킹",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T11:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "개인정보 줄줄이 새나간 서울대…학적정보 관리도 허술",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-01T12:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278203?sid=102"
+    },
+    {
+     "title": "도서관 이어 구글 메일까지…서울대 개인정보 또 유출",
+     "press": "ekn.kr",
+     "publishedAt": "2027-01-01T11:46:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20270101028380461"
+    },
+    {
+     "title": "휴학 사유까지 누구나 볼 수 있었다…서울대생 1974명 개인정보 노출",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T11:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462825?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "이란 쿠바 드론 지원 부인",
    "sources": [
     "signal.bz"
@@ -190,16 +190,16 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014419753?sid=104"
     },
     {
-     "title": "이란, 쿠바 군사지원설 부인...\"원하는 나라와 국방 협력\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-01T11:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454943?sid=104"
-    },
-    {
      "title": "이란 외무부 \"이란의 쿠바 지원설은 완전한 거짓말\"",
      "press": "ytn.co.kr",
      "publishedAt": "2027-01-01T11:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002454942?sid=104"
+    },
+    {
+     "title": "이란, 쿠바 군사지원설 부인...\"원하는 나라와 국방 협력\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T11:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454943?sid=104"
     }
    ]
   }
