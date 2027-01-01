@@ -2,7 +2,7 @@
 // responses, recommended titles or ranks are written. A failed warm-up is optional.
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
-import { candidates, reviewOrder, liveEvidence, GROUP } from '../src/lib/goldenGap.mjs';
+import { candidates, reviewOrder, liveEvidence, GROUP, LIVE_TTL } from '../src/lib/goldenGap.mjs';
 import { dailySignal, tomorrowSeeds, targetDay, titleKeys } from '../src/lib/goldenTomorrow.mjs';
 import { parseSeats } from '../src/lib/seatNow.mjs';
 import { enrichKey, parseKeywordEnrich } from '../src/lib/keywordEnrich.mjs';
@@ -60,13 +60,53 @@ export async function warmSamples(keys,fetcher=fetch,signal=AbortSignal.timeout(
   }catch{return [];}
 }
 
-export async function firstPage(feed,fetcher=fetch,now=Date.now()){
+export async function lastPublished(feed,fetcher=fetch){
+  if(!['gaps','tomorrow'].includes(feed.view))return null;
+  try{
+    const response=await fetcher('https://leaderspro.kr/data/golden-start-'+feed.view+'.json',{
+      signal:AbortSignal.timeout(4000),credentials:'omit',redirect:'error',cache:'no-cache'
+    });
+    if(!response.ok||!response.headers.get('content-type')?.includes('application/json'))return null;
+    const chunks=[];
+    let size=0;
+    for await(const chunk of response.body){
+      size+=chunk.length;
+      if(size>1500000)return null;
+      chunks.push(chunk);
+    }
+    return JSON.parse(Buffer.concat(chunks).toString('utf8'));
+  }catch{return null;}
+}
+// Recover only a missing public sample, never a decision, member, or metric.
+// Retain the actual query time so successive builds cannot extend freshness.
+export function carrySamples(feed,fresh,previous,keys,now=Date.now()){
+  if(previous?.schema!==1||previous.view!==feed.view||previous.day!==feed.day||
+     !Array.isArray(previous.titles)||previous.titles.length>30)return fresh;
+  const wanted=new Set(keys);
+  for(const [key] of fresh)wanted.delete(key);
+  const kept=[];
+  for(const entry of previous.titles){
+    if(!Array.isArray(entry)||entry.length!==3)continue;
+    const [key,at,titles]=entry;
+    if(!wanted.has(key)||!Number.isSafeInteger(at)||now<at||now-at>=LIVE_TTL||
+       !Array.isArray(titles)||titles.length>10||titles.some(s=>typeof s!=='string'||s.length>500))continue;
+    const hit=liveEvidence({keyword:key},titles,at);
+    if(!hit)continue;
+    kept.push([key,at,hit.titles]);wanted.delete(key);
+  }
+  return fresh.concat(kept);
+}
+function plannedKeys(feed,now){
   const data=decodeStart(feed,feed.view,now);
-  const limit=AbortSignal.timeout(22000);
   const pairs=feed.view==='tomorrow'?data.pool:[];
   const keys=feed.view==='tomorrow'?titleKeys(pairs.slice(0,10)):
     reviewOrder(candidates(data.rows,parseSeats(data.seats,feed.at),data.enrich,feed.at),'')
       .slice(0,2*GROUP).map(r=>r.keyword);
+  return {keys,pairs};
+}
+export async function firstPage(feed,fetcher=fetch,now=Date.now(),plan=plannedKeys(feed,now)){
+  const {keys,pairs}=plan;
+  const limit=AbortSignal.timeout(22000);
   const first=await warmSamples(keys.slice(0,GROUP),fetcher,limit);
   if(!first.length)return first;
   const more=await warmSamples(keys.slice(GROUP),fetcher,limit);
@@ -83,6 +123,13 @@ export async function firstPage(feed,fetcher=fetch,now=Date.now()){
   if(!missing.length)return ready;
   return ready.concat(await warmSamples(missing,fetcher,limit));
 }
+export async function publishSamples(feed,fetcher=fetch,now=Date.now(),clock=Date.now){
+  const plan=plannedKeys(feed,now);
+  const {keys,pairs}=plan;
+  const allowed=pairs.length?titleKeys(pairs.slice(0,15)):keys;
+  const [fresh,previous]=await Promise.all([firstPage(feed,fetcher,now,plan),lastPublished(feed,fetcher)]);
+  return carrySamples(feed,fresh,previous,allowed,clock());
+}
 async function build(){
   const dir=new URL('../dist/data/',import.meta.url);
   const load=async name=>JSON.parse(await readFile(new URL(name+'.json',dir),'utf8'));
@@ -91,7 +138,7 @@ async function build(){
   const feeds=compact({board,picks,seats,details,upcoming,seasonal},Date.now());
   await Promise.all(Object.values(feeds).map(async feed=>{
     const titles=process.argv.includes('--warm')||process.env.GITHUB_ACTIONS==='true'&&process.env.GITHUB_EVENT_NAME==='push'&&process.env.GITHUB_REF==='refs/heads/main'
-      ?await firstPage(feed):[];
+      ?await publishSamples(feed):[];
     const out=JSON.stringify({...feed,titles:[...titles].sort(([a],[b])=>a.localeCompare(b,'ko'))});
     await writeFile(new URL('golden-start-'+feed.view+'.json',dir),out);
     console.log('golden-start',feed.view,Buffer.byteLength(out),'bytes, title sets',titles.length);

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { compact, warmSamples, firstPage } from '../scripts/build-golden-start.mjs';
+import { compact, warmSamples, firstPage, carrySamples, lastPublished, publishSamples } from '../scripts/build-golden-start.mjs';
 import { createGoldenSession, decodeStart, mergeSamples } from '../src/lib/goldenSpeed.mjs';
 import { candidates, LIVE_TTL, shortlist, reviewOrder } from '../src/lib/goldenGap.mjs';
 import { parseSeats } from '../src/lib/seatNow.mjs';
@@ -15,6 +15,37 @@ const pack=(view='gaps',t=at)=>({schema:1,view,at:t,day:targetDay(t).key,
   rows:[{keyword:kw}],seats:{schemaVersion:1,seats:{}},entries:{},
   upcoming:{cards:[]},seasonal:{topics:[]},titles:[[kw,t,titles]]});
 const ok=data=>({ok:true,json:async()=>data});
+test('a thin publication retains only current exact matches and cannot reset age or replace new samples',async()=>{
+ const feed=pack('tomorrow'),old=at-9*60000;
+ const valid=[kw,old,titles];
+ const earlier={...feed,titles:[valid,['unrelated',old,titles],['stale',at-LIVE_TTL,titles],['future',at+1,titles],['thin',old,titles.slice(0,7)],['stolen',old,titles.concat('extra')]]};
+ const wanted=[kw,'stale','future','thin','stolen'];
+ const retained=carrySamples(feed,[],earlier,wanted,at);
+ assert.deepEqual(retained,[valid]);
+ assert.equal(decodeStart({...feed,titles:retained},'tomorrow',old+LIVE_TTL).samples.size,0);
+ const recent=[kw,at,titles.map(s=>s+' 새 글')];
+ assert.deepEqual(carrySamples(feed,[recent],earlier,wanted,at),[recent]);
+ for(const bad of [null,{...earlier,view:'gaps'},{...earlier,day:'2027-01-01'},{...earlier,titles:'bad'}])
+    assert.deepEqual(carrySamples(feed,[],bad,wanted,at),[]);
+ const prior=await lastPublished(feed,async(url,request)=>{
+   assert.equal(url,'https://leaderspro.kr/data/golden-start-tomorrow.json');
+   assert.equal(request.credentials,'omit');assert.equal(request.redirect,'error');
+   return new Response(JSON.stringify(earlier),{headers:{'content-type':'application/json'}});
+ });
+ assert.deepEqual(prior,earlier);
+ assert.equal(await lastPublished(feed,async()=>{throw Error('timeout')}),null);
+ assert.equal(await lastPublished(feed,async()=>new Response('x'.repeat(1800000))),null);
+});
+test('an outage during warm-up retains both pieces of a recent current pair, never a removed query',async()=>{
+ const time=Date.parse('2027-01-02T00:40:00+09:00');
+ const feed={...pack('tomorrow'),seasonal:{topics:[{keyword:'딸기 체험',month:1}]},entries:{딸기체험:{demand:{asOf:'2026-12-30',recentChangePct:55,verdict:'rising',fact:'상승'}}}};
+ const [item]=decodeStart(feed,'tomorrow',at).pool;
+ const expected=[item.keyword,item.niche].map(k=>[k,time,titles]);
+ const older={...feed,titles:[...expected,['이전 후보',time,titles]]};
+ const read=async(url,opts)=>opts.method==='POST'?ok({ok:false}):new Response(JSON.stringify(older),{headers:{'content-type':'application/json'}});
+ assert.deepEqual(await publishSamples(feed,read,at,()=>at),expected);
+ assert.deepEqual(await publishSamples(feed,read,at,()=>time+LIVE_TTL),[]);
+});
 test('compact public inputs preserve the exact category and next-day choices, without publishing a verdict',async()=>{
   const [board,picks,seats,details,upcoming,seasonal]=await Promise.all(['preemption-board','today-picks','seat-now','keyword-enrich','upcoming-topics','seasonal-keywords']
     .map(async name=>JSON.parse(await readFile(new URL('../public/data/'+name+'.json',import.meta.url),'utf8'))));
