@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T08:58:00.970Z",
+ "builtAt": "2027-01-01T09:08:04.540Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "세무사 수석 AI 부정행위",
+   "keyword": "세무사 수석 부정행위",
    "sources": [
     "daum"
    ],
    "articles90": 27,
-   "recent20": 3,
+   "recent20": 4,
    "press": 27,
-   "firstArticleAt": "2027-01-01T07:40:00.000Z",
+   "firstArticleAt": "2027-01-01T07:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'세무냥이', 여친·가족 AI 계정 20여개로 범행",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-01T08:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004225978?sid=102"
+     "title": "'AI 부정행위' 세무사 수석 합격자, 여자친구·가족에게 계정 20여 개 빌...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2027-01-01T09:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124940?sid=102"
     },
     {
-     "title": "세무사 수석 합격자, 여자친구·가족 AI 계정 빌려 범행",
-     "press": "hankyung.com",
-     "publishedAt": "2027-01-01T08:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005372266?sid=102"
+     "title": "'세무냥이' 부정행위, 40대 여친이 도왔나…여친·가족 계정 20개 빌려",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T09:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462820?sid=102"
     },
     {
-     "title": "'세무냥이', 여자친구·가족 AI 계정 20여개 빌려 범행",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2027-01-01T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985111?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "사고",
-   "sources": [
-    "google"
-   ],
-   "articles90": 19,
-   "recent20": 7,
-   "press": 15,
-   "firstArticleAt": "2027-01-01T07:59:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "강원도 고속도로 사고 잇따라…10여 명 경상",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-01T08:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324523?sid=102"
-    },
-    {
-     "title": "서울 경부고속도로 양재천교 인근에서 4중 추돌사고…4명 병원 이송",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-01T08:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661032?sid=102"
-    },
-    {
-     "title": "서울 마포대교에서 4중 추돌사고…일부 차로 통제로 한때 정체",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-01T08:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661031?sid=102"
+     "title": "'AI 부정행위' 세무사 수석, 여친·가족에 계정 빌려 범행",
+     "press": "segyebiz.com",
+     "publishedAt": "2027-01-01T08:58:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20270101507807?OutUrl=naver"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 17,
-   "recent20": 3,
+   "articles90": 15,
+   "recent20": 1,
    "press": 15,
-   "firstArticleAt": "2027-01-01T07:29:00.000Z",
+   "firstArticleAt": "2027-01-01T07:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[맞수토론] 장동혁 '노쇼 만찬' 떠올리며…면담 가능성 묻자 전부 'X'",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-01T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528422?sid=100"
+    },
     {
      "title": "진종오 \"장동혁, 결국 한동훈 죽이러…李에게 고마운 국민의힘 대표\"",
      "press": "dailian.co.kr",
@@ -97,12 +71,102 @@
      "press": "sisajournal.com",
      "publishedAt": "2027-01-01T08:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/586/0000145492?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "사고",
+   "sources": [
+    "google"
+   ],
+   "articles90": 18,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2027-01-01T08:02:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "이서진, 제대로 사고 쳤다! 한지민 부글부글 (그냥사람친구)",
+     "press": "enews.imbc.com",
+     "publishedAt": "2027-01-01T09:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000333281"
     },
     {
-     "title": "장동혁 \"누구와 통합하자는 건가\"…오세훈 \"張, 포용력 발휘하길\"",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T08:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419669?sid=100"
+     "title": "강원도 고속도로 사고 잇따라…10여 명 경상",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-01T08:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324523?sid=102"
+    },
+    {
+     "title": "서울 경부고속도로 양재천교 인근에서 4중 추돌사고…4명 병원 이송",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-01T08:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661032?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 영문 프로필 오류",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2027-01-01T08:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 이번엔 '서울대 철학과'?…행안부 \"관리 소홀 사과\"",
+     "press": "sidae.com",
+     "publishedAt": "2027-01-01T09:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001169934?sid=100"
+    },
+    {
+     "title": "한준호 ‘서울대 철학과’ 표기 오류···행안부 “장관 프로필 수정 중...",
+     "press": "khan.co.kr",
+     "publishedAt": "2027-01-01T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003492689?sid=100"
+    },
+    {
+     "title": "한준호 학력에 '서울대 철학과'…영문 프로필 오류 고개 숙였다",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-01T08:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278194?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "지난해 수출 1조1931억달러",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2027-01-01T07:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수출 1조 달러 시대…영일만항, 새해 도약 모색",
+     "press": "kbmaeil.com",
+     "publishedAt": "2027-01-01T08:58:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20270101500082"
+    },
+    {
+     "title": "[데일리안 오늘뉴스 종합] 수출 사상 첫 1조달러 돌파…이 대통령 “양...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2027-01-01T08:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003173200?sid=100"
+    },
+    {
+     "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞",
+     "press": "hankyung.com",
+     "publishedAt": "2027-01-01T08:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005372258?sid=101"
     }
    ]
   },
@@ -111,13 +175,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T07:30:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T07:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'닥터X' 김지원이 김지원했다..'SBS 연기대상' 2관왕 저력",
+     "press": "starnewskorea.com",
+     "publishedAt": "2027-01-01T09:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003499582"
+    },
     {
      "title": "‘쪼개기 시상’ 지적 나온 SBS, 장나라의 눈물은 빛났던 이유 [왓IS]",
      "press": "isplus.com",
@@ -129,87 +199,72 @@
      "press": "gukjenews.com",
      "publishedAt": "2027-01-01T08:30:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798734"
-    },
-    {
-     "title": "“목숨 걸고 연기하겠다” 손현주, 12년 만의 SBS 복귀작으로 우수상 수...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2027-01-01T08:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000333275"
     }
    ]
   },
   {
-   "keyword": "월세 집 불 지른 20대",
+   "keyword": "트럼프 이란 공격 재개 검토",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T07:42:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T08:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "월세 밀려 퇴거 요구 받자 앙심 품고 방화한 20대 실형 선고",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-01T08:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545789?sid=102"
+     "title": "쿠바 이어 이란까지?…미국 두 개의 전쟁 우려",
+     "press": "theopiniontimes.news",
+     "publishedAt": "2027-01-01T09:03:00.000Z",
+     "link": "https://theopiniontimes.news/%eb%af%b8%ea%b5%ad-%eb%91%90-%ea%b0%9c%ec%9d%98-%ec%a0%84%ec%9f%81-%ec%9a%b0%eb%a0%a4-%ec%bf%a0%eb%b0%94-%ec%9d%b4%ec%96%b4-%ec%9d%b4%eb%9e%80/"
     },
     {
-     "title": "“밀린 월세 못내면 방 빼” 말에 ‘발끈’…집에 불 지른 20대 女, 결국",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-01T08:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005785781?sid=102"
+     "title": "이스라엘군 이란 보복 경계 격상…휴전 뒤 공습 압박하던 이스라엘 대신...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-01T08:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188305"
     },
     {
-     "title": "‘월세 안 내면 나가라’ 말에 또 방화…20대 징역 2년",
-     "press": "hani.co.kr",
-     "publishedAt": "2027-01-01T08:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002839581?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "롯데월드타워 더 카운트다운",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2027-01-01T07:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "롯데월드타워, 2만8000발 불꽃으로 2027년 새해 열었다… 35만명 함께 환...",
-     "press": "viva100.com",
-     "publishedAt": "2027-01-01T08:30:00.000Z",
-     "link": "https://www.viva100.com/article/20270101500191"
-    },
-    {
-     "title": "명동 한복판서 5만명 새해 카운트다운… 롯데백화점, 새해 도심 밝혔다",
-     "press": "viva100.com",
-     "publishedAt": "2027-01-01T08:20:00.000Z",
-     "link": "https://www.viva100.com/article/20270101500184"
-    },
-    {
-     "title": "롯데월드타워 더 카운트다운",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-01T07:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016531772?sid=101"
+     "title": "트럼프 \"이란 못되게 굴고 있어\"... 이란 \"전쟁 준비 돼 있다\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2027-01-01T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002541383?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 695,
-  "matched": 295,
-  "avgLeadMin": 307,
+  "flagged": 699,
+  "matched": 299,
+  "avgLeadMin": 331,
   "recent": [
+   {
+    "keyword": "2027시즌 역대 최대",
+    "hitKeyword": "한국 수출 역대 최대",
+    "hitAt": "2027-01-01T18:00:00+09:00",
+    "leadMin": 4594
+   },
+   {
+    "keyword": "홍진경 최우수상 수상",
+    "hitKeyword": "서강준 최우수상 수상",
+    "hitAt": "2027-01-01T18:00:00+09:00",
+    "leadMin": 3894
+   },
+   {
+    "keyword": "세무냥이 부정행위",
+    "hitKeyword": "세무냥이 계정 20여개",
+    "hitAt": "2027-01-01T18:00:00+09:00",
+    "leadMin": 22
+   },
+   {
+    "keyword": "미스터 트롯4",
+    "hitKeyword": "미스터트롯4 본선 돌입",
+    "hitAt": "2027-01-01T18:00:00+09:00",
+    "leadMin": 12
+   },
    {
     "keyword": "코스피 올해 하락 마감",
     "hitKeyword": "코스피 전망 엇갈려",
@@ -245,30 +300,6 @@
     "hitKeyword": "공공기관 AI 민원 지침",
     "hitAt": "2026-12-30T15:30:00+09:00",
     "leadMin": 1850
-   },
-   {
-    "keyword": "공공기관 이전",
-    "hitKeyword": "공공기관 AI 민원 지침",
-    "hitAt": "2026-12-30T15:30:00+09:00",
-    "leadMin": 1830
-   },
-   {
-    "keyword": "서울 사무실 주택 비라고 공공기관 이전",
-    "hitKeyword": "공공기관 AI 민원 지침",
-    "hitAt": "2026-12-30T15:30:00+09:00",
-    "leadMin": 1780
-   },
-   {
-    "keyword": "공공기관",
-    "hitKeyword": "공공기관 AI 민원 지침",
-    "hitAt": "2026-12-30T15:30:00+09:00",
-    "leadMin": 1464
-   },
-   {
-    "keyword": "공공기관 2차 이전 반대 집회",
-    "hitKeyword": "공공기관 AI 민원 지침",
-    "hitAt": "2026-12-30T15:30:00+09:00",
-    "leadMin": 1343
    }
   ]
  }
