@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T14:33:07.765Z",
+ "builtAt": "2027-01-01T14:43:11.205Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,35 +11,66 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "서울역 KTX 사상사고",
+   "keyword": "서울역 KTX 선로사고",
    "sources": [
-    "signal.bz",
-    "daum"
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 32,
+   "recent20": 9,
+   "press": 29,
    "firstArticleAt": "2027-01-01T13:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 서울역 진입하던 KTX에 사상 사고로 정차… \"선로 무단진입\"",
-     "press": "newscj.com",
+     "title": "서울역서 KTX 진입 중 선로에 들어간 20대 남성 중상",
+     "press": "hankookilbo.com",
+     "publishedAt": "2027-01-01T14:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000975024?sid=102"
+    },
+    {
+     "title": "서울역에 진입하는 KTX와 충돌…20대 남성 중상",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-01T14:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000941951?sid=102"
+    },
+    {
+     "title": "서울역 진입 KTX, 선로 무단 진입자와 충돌…20대 남성 중상",
+     "press": "news.sbs.co.kr",
      "publishedAt": "2027-01-01T14:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462963"
+     "link": "https://n.news.naver.com/mnews/article/055/0001414731?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "영국 담배 판매 금지",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T13:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "2009년생부터 평생 담배 못 산다…英 초강수에 갑론을박",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2027-01-01T14:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000064317?sid=104"
     },
     {
-     "title": "[속보]서울역 진입하던 KTX에 사상사고로 정차…“선로 무단진입”",
-     "press": "donga.com",
-     "publishedAt": "2027-01-01T14:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003774029?sid=102"
+     "title": "새해부터 ‘이것’ 평생 금지…“자유 국가에서 왜” vs “좋은 일” 난...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2027-01-01T13:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003714243?sid=104"
     },
     {
-     "title": "[속보] 서울역 진입하던 KTX, 사상사고로 정차…“선로 무단 진입”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2027-01-01T14:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001215263?sid=102"
+     "title": "2009년 생부터는 평생 담배 못 삽니다[아하영국]",
+     "press": "munhwa.com",
+     "publishedAt": "2027-01-01T13:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843959?sid=104"
     }
    ]
   },
@@ -48,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T13:09:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T13:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -74,76 +105,11 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004225985?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "영국 담배 판매 금지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T13:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새해부터 ‘이것’ 평생 금지…“자유 국가에서 왜” vs “좋은 일” 난...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2027-01-01T13:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003714243?sid=104"
-    },
-    {
-     "title": "2009년 생부터는 평생 담배 못 삽니다[아하영국]",
-     "press": "munhwa.com",
-     "publishedAt": "2027-01-01T13:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843959?sid=104"
-    },
-    {
-     "title": "영국, 새해부터 '담배 없는 세대' 법 시행…2009년생부터 평생 담배 못 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-01T13:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627589?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "현금",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T13:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설]양극화 해소에 등장한 ‘기본시리즈’… ‘현금 살포’ 변질 안 ...",
-     "press": "donga.com",
-     "publishedAt": "2027-01-01T14:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003774036?sid=110"
-    },
-    {
-     "title": "'스타일난다' 6000억에 팔더니…김소희, 성수동 빌딩 470억 전액 현금 매...",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T13:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462832?sid=101"
-    },
-    {
-     "title": "새해 울산, 혼인지원금 100만 원…시내버스는 ‘현금 없이’",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-01T13:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324592?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 747,
+  "flagged": 748,
   "matched": 337,
   "avgLeadMin": 460,
   "recent": [
