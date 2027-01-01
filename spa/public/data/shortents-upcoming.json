@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T11:21:44.768Z",
+ "builtAt": "2027-01-01T11:31:55.744Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -47,10 +47,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T09:55:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2027-01-01T10:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -67,10 +67,10 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001985129?sid=100"
     },
     {
-     "title": "장동혁 국민의힘 대표, 새해맞이 사랑의 떡국 나눔 배식봉사",
+     "title": "새해 첫 날 무료 급식소 찾은 장동혁 대표",
      "press": "newsis.com",
      "publishedAt": "2027-01-01T10:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419731?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014419735?sid=100"
     }
    ]
   },
@@ -107,105 +107,41 @@
    ]
   },
   {
-   "keyword": "이정재 임세령, 새해 12년 맞이",
+   "keyword": "트럼프 캐나다 자동차 관세",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2027-01-01T09:54:00.000Z",
+   "firstArticleAt": "2027-01-01T10:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "벌써 12년째 열애 중…이정재·임세령, 새해도 함께 맞았다",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T10:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005462822"
+     "title": "트럼프, 캐나다 車관세 35%로 인상…부품도 35%",
+     "press": "etnews.com",
+     "publishedAt": "2027-01-01T11:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003502909?sid=103"
     },
     {
-     "title": "이정재♥임세령, 열애 인정 딱 12년…지드래곤까지 함께한 새해 첫날 [엑...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-01T10:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095320"
+     "title": "새해 벽두부터 '관세' 포문‥올해도 '트럼프 쇼크'에 험난",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-01T11:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545819?sid=104"
     },
     {
-     "title": "‘벌써 12년’ 이정재♥임세령, 여전한 핑크빛 근황…새해 첫날 포착",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-01T09:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291275"
-    }
-   ]
-  },
-  {
-   "keyword": "김밥",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T10:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 가격 상승률 1위 외식메뉴 '김밥'",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-01T10:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005785850?sid=101"
-    },
-    {
-     "title": "김밥 한 줄 사 먹으려다 “이 가격 맞아요?”…만원 한 장으로 먹을 수...",
-     "press": "sedaily.com",
-     "publishedAt": "2027-01-01T10:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004698736?sid=102"
-    },
-    {
-     "title": "지난해 김밥값 5.4%↑…1만 원 이하 메뉴 3개 뿐",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-01T10:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324532?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "문재인 김민석 당내 분란 우려",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T10:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"더는 안 참겠다\"던 김민석에…\"당 화합\" 당부한 문 전 대통령",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-01T11:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528442?sid=100"
-    },
-    {
-     "title": "문재인 \"당내 분란 안타깝다\"…탄핵 반대 대학생과도 소통 당부",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-01T11:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627581?sid=100"
-    },
-    {
-     "title": "文, 김민석에 \"당내 단결 우선돼야\"…탄핵 반발 대학생과 소통 당부",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-01T10:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004225982?sid=100"
+     "title": "트럼프, 캐나다산 자동차·부품 관세 35%로 인상… 북미 공급망 균열과...",
+     "press": "eroun.net",
+     "publishedAt": "2027-01-01T10:40:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=101379"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 725,
+  "flagged": 726,
   "matched": 311,
   "avgLeadMin": 372,
   "recent": [
