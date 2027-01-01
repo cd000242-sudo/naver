@@ -26,6 +26,7 @@ import { voiceOnlyProfile } from './compactRecentPosts.js';
 import type { SearchStudy } from '../searchStudy/studyTypes.js';
 import { isSentenceEnding } from '../sentenceEnding.js';
 import type { LivedStory } from '../livedStories/livedStories.js';
+import type { TitleWords } from '../shoppingTitle/shoppingTitleRules.js';
 
 /** The part of ContentSource this module reads. Loose on purpose: contentGenerator.ts owns the real type. */
 export interface CompactSource {
@@ -54,6 +55,8 @@ export interface CompactSource {
   readonly searchStudy?: SearchStudy | null;
   /** Read before writing (content/livedStories/livedSource.ts). */
   readonly livedStories?: readonly LivedStory[] | null;
+  /** Asked before writing (content/shoppingTitle/searchedSource.ts). */
+  readonly searchedWords?: TitleWords | null;
 }
 
 const MIN_MATERIAL_CHARS = 200;
@@ -151,6 +154,7 @@ export function buildCompactPromptFromSource(source: CompactSource, mode: Compac
     engineNote: gptEngineNote(mode, extra.provider),
     study: source.searchStudy,
     stories: source.livedStories,
+    searched: source.searchedWords,
     businessInfo: mode === 'business' ? buildBusinessInfoBlock(source.businessInfo ?? undefined, { title: source.title, primaryKeyword: extra.keyword, place: businessPlaceOf(source, extra.keyword) }) : '',
   });
 }

@@ -23,6 +23,7 @@ import type { LivedStory } from '../livedStories/livedStories.js';
 import { buildStoryBlock } from '../livedStories/storyBlock.js';
 import { endingCards, endingLine } from './compactEndings.js';
 import { buildShapeBlock } from './compactShapes.js';
+import { buildSearchedWordsBlock, type TitleWords } from '../shoppingTitle/shoppingTitleRules.js';
 import { COMPACT_ANGLE_RULES } from './compactAngleRules.js';
 import { buildTitleShapeBlock } from './compactTitleShape.js';
 import { buildUsedAnglesBlock } from './compactUsedAngles.js';
@@ -70,6 +71,8 @@ export interface CompactPromptInput {
   readonly stories?: readonly LivedStory[] | null;
   /** Business posts: the filled-in business form, rendered. */
   readonly businessInfo?: string;
+  /** Shopping: what people type into the search box for this product (content/shoppingTitle). */
+  readonly searched?: TitleWords | null;
   readonly now?: Date;
 }
 
@@ -176,7 +179,8 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
     ownRules && COMPACT_CUSTOM_NOTE,
     requestBlock(input),
     clean(input.confirmedTitle) && `[정해진 제목] "${clean(input.confirmedTitle)}"\n사용자가 정한 제목이다. selectedTitle 에 그대로 쓰고, 글 전체가 이 제목에 답한다. 후보 하나는 이 제목으로 둔다.`,
-    clean(input.keyword) && `[찾는 말] ${clean(input.keyword)}\n글은 이 이야기 하나만 다룬다. 자료에 섞여 있는 다른 사건, 다른 상품은 쓰지 않는다${shopping ? '(견주려고 모아 둔 [같은 종류로 같이 뜨는 상품]만 예외)' : ''}. ${info ? '이 말로 찾아온 사람이 자기 이야기인 줄 알게 제목 앞쪽에 자연스럽게 넣고, 본문에서는 억지로 되풀이하지 않는다.' : '이 말로 찾아온 사람이 알아볼 이름은 제목에 남기고, 검색어를 그대로 베낀 제목은 쓰지 않는다.'}`,
+    clean(input.keyword) && `[찾는 말] ${clean(input.keyword)}\n글은 이 이야기 하나만 다룬다. 자료에 섞여 있는 다른 사건, 다른 상품은 쓰지 않는다${shopping ? '(견주려고 모아 둔 [같은 종류로 같이 뜨는 상품]만 예외)' : ''}. ${info ? '이 말로 찾아온 사람이 자기 이야기인 줄 알게 제목 앞쪽에 자연스럽게 넣고, 본문에서는 억지로 되풀이하지 않는다.' : shopping ? '' : '이 말로 찾아온 사람이 알아볼 이름은 제목에 남기고, 검색어를 그대로 베낀 제목은 쓰지 않는다.'}`,
+    shopping && !clean(input.confirmedTitle) && buildSearchedWordsBlock(input.searched),
     moreKeywordsLine(input),
     clean(input.category) && `[블로그 카테고리] ${clean(input.category)}`,
     clean(input.originalTitle) && !clean(input.confirmedTitle) && `[원래 제목] ${clean(input.originalTitle)}`,

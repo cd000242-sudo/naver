@@ -83,6 +83,8 @@ import { screenTitles } from './content/searchStudy/studyBlock.js';
 import type { SearchStudy } from './content/searchStudy/studyTypes.js';
 import type { LivedStory } from './content/livedStories/livedStories.js';
 import { livedStoriesFor, withLivedStories } from './content/livedStories/livedSource.js';
+import { searchedWordsFor } from './content/shoppingTitle/searchedSource.js';
+import { buildSearchedWordsBlock, type TitleWords } from './content/shoppingTitle/shoppingTitleRules.js';
 import { passTimeoutMs } from './content/deskEdit/passTime.js';
 import { withoutSupplement } from './crawler/textResearch/supplementMark.js';
 import { createHarmonySwapGuard, handleAgentHarmonyResponse, readAgentHarmony, recallAgentHarmony, resolveAgentHarmonyRequest, restoreAgentHarmony, updateAgentHarmonyPacket } from './content/agentHarmony/harmonyRuntime.js';
@@ -2493,6 +2495,8 @@ export interface ContentSource {
   searchStudy?: SearchStudy | null;
   /** [2026-12-30] What people going through this really wrote (content/livedStories). */
   livedStories?: readonly LivedStory[] | null;
+  /** [2027-01-01] Shopping: what people type into the search box for this product (content/shoppingTitle). */
+  searchedWords?: TitleWords | null;
   businessInfo?: {
     name?: string;       // 업체명
     phone?: string;      // 전화번호
@@ -3385,6 +3389,7 @@ export function buildModeBasedPrompt(
       // 쇼핑 분기에 빠져 있던 공백(특히 리뷰 0건 SPEC_ONLY·전문가형) 봉인.
       `[근거 메타 노출 금지]\n${buildEvidenceMetaLeakRule()}`,
       isExpertAnalysis ? '' : buildAffiliateReviewIntentContract(source),
+      buildSearchedWordsBlock(source.searchedWords),
     ].filter(Boolean).join('\n\n');
     console.log(`[PromptBuilder] 쇼핑 진정성 계약 적용: ${classifyAffiliateEvidence(source).mode}${isExpertAnalysis ? ' (expert — 후기 구조 계약 제외)' : ''}`);
   }
@@ -9791,8 +9796,10 @@ async function generateStructuredContentWithRun(
     credentials: await loadSearchCredentials(),
     signal: options.signal,
   };
-  const [studied, stories] = await Promise.all([studySource(source, studyWiring), livedStoriesFor(source, studyWiring)]);
+  // [2027-01-01 owner] Shopping titles are found by search too: the search box says which words people type for this product.
+  const [studied, stories, searchedWords] = await Promise.all([studySource(source, studyWiring), livedStoriesFor(source, studyWiring), searchedWordsFor(source, runKeyword)]);
   source = withLivedStories(studied, stories);
+  if (searchedWords) source = { ...source, searchedWords };
   throwIfContentGenerationAborted(options.signal);
   if (source.searchStudy || source.livedStories) run.writeResearchInput(String(source.rawText || ''));
   const activation = resolveProductionContentQualityV3Activation(
@@ -9959,6 +9966,25 @@ async function generateStructuredContentWithRun(
       if (after !== before) {
         const { followDeskEdits } = await import('./content/deskEdit/deskHarmony.js');
         updateAgentHarmonyPacket(settled, run, (packet) => followDeskEdits(packet, before, after, []));
+      }
+    }
+    if (source.searchedWords) {
+      const before = String(settled.selectedTitle || '');
+      const { settleShoppingTitle, SHOPPING_TITLE_TIMEOUT_MS } = await import('./content/shoppingTitle/settleShoppingTitle.js');
+      settled = await settleShoppingTitle(settled, {
+        found: source.searchedWords,
+        locked: Boolean(resolveKeywordAsTitleValue(source) || normalizeManualTitleOverride((source as any).manualTitleOverride)),
+        timeoutMs: passTimeoutMs({ provider: selectedProvider, startedAt, wantedMs: SHOPPING_TITLE_TIMEOUT_MS }),
+        resolveCall: async () => {
+          const route = await resolveSideTaskRoute(source, 'title-mend', 'utility');
+          return route ? (prompt: string, timeoutMs: number) => route.callModel(prompt, { timeoutMs, signal: options.signal }) : null;
+        },
+      });
+      throwIfContentGenerationAborted(options.signal);
+      const after = String(settled.selectedTitle || '');
+      if (after !== before) {
+        const { followDeskEdits } = await import('./content/deskEdit/deskHarmony.js');
+        updateAgentHarmonyPacket(settled, run, (packet) => followDeskEdits(packet, before, after, [{ why: '제목', find: before, replace: after, proof: '' }]));
       }
     }
     // [2026-11-04 Release C1] Post-processing may have cloned the article; put the harmony record back (no-op when flag OFF).
