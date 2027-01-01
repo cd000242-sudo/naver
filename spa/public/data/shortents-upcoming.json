@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T16:03:42.477Z",
+ "builtAt": "2027-01-01T16:13:45.729Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,46 @@
  "measured": 24,
  "candidates": [
   {
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 17,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2027-01-01T14:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'수백만 원 공예품' 3층집, 1층 열자 '옷 무덤'…이엘 \"영원히 정리되지...",
+     "press": "jemin.com",
+     "publishedAt": "2027-01-01T16:12:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856813"
+    },
+    {
+     "title": "이엘, 진짜 사원증 공개 \"월급 받고 주차 등록, 소속감 생겨 좋아\"",
+     "press": "sportschosun.com",
+     "publishedAt": "2027-01-01T15:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004480258"
+    },
+    {
+     "title": "'나혼산' 이엘, 냉털 우동으로 0.5 배속 저녁식사...여유로운 하루 마무...",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T15:18:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794222"
+    }
+   ]
+  },
+  {
    "keyword": "서울역 진입하던 선로",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2027-01-01T14:38:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2027-01-01T14:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,46 +75,14 @@
    ]
   },
   {
-   "keyword": "나 혼자 산다 이엘",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 18,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2027-01-01T14:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이엘, 진짜 사원증 공개 \"월급 받고 주차 등록, 소속감 생겨 좋아\"",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-01T15:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004480258"
-    },
-    {
-     "title": "\"이소라를 말해야 했는데..\" 김신영, 초보DJ 이엘 앞 '아찔' 실수담 오픈",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-01T15:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005661133"
-    },
-    {
-     "title": "'나혼산' 이엘, 냉털 우동으로 0.5 배속 저녁식사...여유로운 하루 마무...",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-01T15:18:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794222"
-    }
-   ]
-  },
-  {
    "keyword": "ai 데이터 센터",
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T14:34:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T15:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -99,42 +99,10 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004018840?sid=105"
     },
     {
-     "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
-     "press": "joongang.co.kr",
+     "title": "美데이터센터, 전력망 비용 부담 떠안는다...블루웨이브發 정책 현실화",
+     "press": "theguru.co.kr",
      "publishedAt": "2027-01-01T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/353/0000057813?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너2",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T14:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'굿파트너2' 차은경·강혜성·전은호, 법무법인 리봄 사수 나섰다…박해...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-01T15:30:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640655"
-    },
-    {
-     "title": "장나라, '2026 SBS 연기대상' 최우수연기상…'굿파트너2'로 \"잘 끝내는 게...",
-     "press": "jemin.com",
-     "publishedAt": "2027-01-01T15:24:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856808"
-    },
-    {
-     "title": "'굿파트너2' 장나라, 127명 의뢰인 '개인정보 유출 사건'…박해진 녹음...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-01T15:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791510"
+     "link": "https://www.theguru.co.kr/news/article.html?no=111641"
     }
    ]
   }
