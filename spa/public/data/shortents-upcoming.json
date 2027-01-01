@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T14:43:11.205Z",
+ "builtAt": "2027-01-01T14:53:16.530Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "서울역 KTX 선로사고",
    "sources": [
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 9,
-   "press": 29,
+   "articles90": 34,
+   "recent20": 4,
+   "press": 31,
    "firstArticleAt": "2027-01-01T13:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "서울역 진입 KTX, 선로 무단진입자와 충돌… 1명 병원 이송",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-01T14:52:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462971"
+    },
+    {
+     "title": "서울역 진입하던 KTX, 선로 무단 진입 20대와 충돌…800명 1시간 대기",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2027-01-01T14:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000064318?sid=102"
+    },
+    {
      "title": "서울역서 KTX 진입 중 선로에 들어간 20대 남성 중상",
      "press": "hankookilbo.com",
      "publishedAt": "2027-01-01T14:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000975024?sid=102"
-    },
-    {
-     "title": "서울역에 진입하는 KTX와 충돌…20대 남성 중상",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-01T14:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000941951?sid=102"
-    },
-    {
-     "title": "서울역 진입 KTX, 선로 무단 진입자와 충돌…20대 남성 중상",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-01T14:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414731?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "영국 담배 판매 금지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T13:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "2009년생부터 평생 담배 못 산다…英 초강수에 갑론을박",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2027-01-01T14:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000064317?sid=104"
-    },
-    {
-     "title": "새해부터 ‘이것’ 평생 금지…“자유 국가에서 왜” vs “좋은 일” 난...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2027-01-01T13:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003714243?sid=104"
-    },
-    {
-     "title": "2009년 생부터는 평생 담배 못 삽니다[아하영국]",
-     "press": "munhwa.com",
-     "publishedAt": "2027-01-01T13:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002843959?sid=104"
     }
    ]
   },
@@ -79,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T13:22:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-01T13:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,11 +73,44 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004225985?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "성시경의 고막남친",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 2,
+   "firstArticleAt": "2027-01-01T14:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[더 시즌즈-성시경의 고막남친] 스텔라장, 플루트 연주 더한 ‘Winter Dre...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2027-01-01T14:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082869"
+    },
+    {
+     "title": "[더 시즌즈-성시경의 고막남친] 이원석X페퍼톤스, 객석 누비며 관객과 ...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2027-01-01T14:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082868"
+    },
+    {
+     "title": "데이브레이크 이원석, 올해 52세라니… 성시경도 '깜짝' (고막남친) [TV나...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2027-01-01T14:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058818"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 748,
+  "flagged": 749,
   "matched": 337,
   "avgLeadMin": 460,
   "recent": [
