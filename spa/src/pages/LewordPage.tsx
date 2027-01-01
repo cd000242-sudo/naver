@@ -30,6 +30,7 @@ import TodayPicksBoard from '../components/leword/TodayPicksBoard';
 import BriefsNow from '../components/leword/now/BriefsNow';
 import { installKeySyncListener } from '../lib/keySync';
 import YoutubeTab from '../components/leword/YoutubeTab';
+import CustomerNeedsTab from '../components/leword/CustomerNeedsTab';
 import AssistantPanel from '../components/leword/AssistantPanel';
 import AssistantFab from '../components/leword/AssistantFab';
 
@@ -60,6 +61,8 @@ const TABS = [
     // 글 한 편 유입 설계실(2026-10-06 4차) — 사이트만으로 ①~④, 앱 설계가 있으면 덧붙인다.
     { id: 'plan', label: '글 한 편 유입 설계실', short: '설계실', icon: '✚' },
     { id: 'kin', label: '지식인 황금질문', short: '황금질문', icon: '✦' },
+    // 업체 사장님용(2027-01-01 사장님 "리워드에도 손님이 찾는 글감을 찾을 수 있는 탭이 있어야지"). 이용권 탭.
+    { id: 'needs', label: '업체 · 손님이 찾는 글감', short: '업체 글감', icon: '⌂' },
     { id: 'affiliate', label: '제휴 황금키워드', short: '제휴', icon: '◇' },
     { id: 'youtube', label: '유튜브 급상승 글감', short: '유튜브 글감', icon: '▶' },
     { id: 'radar', label: '외부유입 레이더', short: '레이더', icon: '⊚' },
@@ -449,6 +452,7 @@ function LewordPage() {
                 {/* 오늘의 글감 — NOW/NEXT/ALWAYS 브리프(사장님 예시 형식 2026-09-09). */}
                 {!lockedTab && activeTab === 'briefs' && <BriefsNow key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} />}
                 {!lockedTab && activeTab === 'kin' && <KinGoldenTab onAnalyze={sendToAnalyze} />}
+                {!lockedTab && activeTab === 'needs' && <CustomerNeedsTab />}
                 {!lockedTab && activeTab === 'analyze' && <AnalyzeTab initialKeyword={handoffKeyword} />}
                 {!lockedTab && activeTab === 'plan' && <PostPlanTab initialKeyword={handoffKeyword} />}
                 {!lockedTab && activeTab === 'affiliate' && <div key={session?.userId}>

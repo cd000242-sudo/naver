@@ -1,0 +1,19 @@
+.cn-trades{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 12px}
+.ab-root .cn-trades button{border-radius:999px;padding:9px 16px}
+.ab-root .cn-trades [aria-pressed=true]{background:#115b4d;border-color:#115b4d;color:#fff}
+.cn-shop{margin:0 0 16px;font-size:14px}
+.cn-shop summary{color:var(--lw-accent-ink);padding:8px 0}
+.cn-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:6px 0}
+.cn-fields label,.cn-own{display:block;font-weight:650;font-size:14px}
+.cn-fields :is(input,textarea),.cn-own :is(input,textarea){display:block;margin-top:5px;font-weight:450}
+.cn-wide{grid-column:1/-1}
+.cn-root .ab-list{max-height:none;overflow:visible;border-bottom:0;margin-bottom:14px}
+.cn-root .ab-list>p{margin:2px 0 8px}
+.cn-root .ab-list button strong{display:block;line-height:1.5}
+.cn-words{display:flex;flex-wrap:wrap;gap:6px 14px}
+.cn-root dd ul{margin:0;padding-left:18px}
+.cn-root dd li+li{margin-top:5px}
+.cn-root .ab-menu{scroll-margin-top:94px}
+.cn-alone{border-top:1px solid var(--lw-line);padding-top:19px;max-width:720px}
+.cn-own{margin-top:14px}
+@container(max-width:740px){.cn-fields{grid-template-columns:1fr}}

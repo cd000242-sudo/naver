@@ -16,7 +16,7 @@ const kebab = (key: string) => key.replace(/[A-Z]/g, (letter) => `-${letter.toLo
  */
 const TAB_INKS: Record<string, string> = {
     golden: light.accentInk, issue: light.negative, homefeed: '#7651c4', adsense: light.accentInk, analyze: '#2f6db5',
-    plan: light.accentInk, kin: light.positive, affiliate: '#b55a17', youtube: light.negative,
+    plan: light.accentInk, kin: light.positive, needs: light.accentInk, affiliate: '#b55a17', youtube: light.negative,
     radar: light.positive, rank: '#b23c78', keys: light.textMuted,
 };
 

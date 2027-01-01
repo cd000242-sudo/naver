@@ -83,6 +83,7 @@ function LewordStyles() {
             .lw-navi-analyze { --tabc: var(--lw-tab-analyze); }
             .lw-navi-plan { --tabc: var(--lw-tab-plan); }
             .lw-navi-kin { --tabc: var(--lw-tab-kin); }
+            .lw-navi-needs { --tabc: var(--lw-tab-needs); }
             .lw-navi-affiliate { --tabc: var(--lw-tab-affiliate); }
             .lw-navi-youtube { --tabc: var(--lw-tab-youtube); }
             .lw-navi-radar { --tabc: var(--lw-tab-radar); }
