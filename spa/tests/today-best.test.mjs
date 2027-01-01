@@ -24,9 +24,12 @@ test('the list of another day is not shown as today, and a broken row is left ou
   assert.equal(parseBest({ ...file, topics: [{ topic: '경제', rows: [{ keyword: '이유 없음' }] }] }, NOW), null);
 });
 
-test('a first page that new posts cannot enter is left out and one a small blog entered leads', () => {
+test('a first page that new posts cannot enter is left out, and one a small blog entered moves up a few places only', () => {
   const { rows } = bestTopic(parseBest(file, NOW), MONEY_TOPIC, seats);
   assert.deepEqual(rows.map(({ keyword }) => keyword), ['부가세 신고기간', '연말정산 기간', '자동차세 연납신청', '국민연금 인상률']);
+  const long = { ...file, topics: [{ topic: MONEY_TOPIC, rows: ['연말정산', '민생지원금', '자동차세 연납', '부가세', '실업급여', '톤틴연금'].map((word) => row(word)), still: [] }] };
+  const moved = bestTopic(parseBest(long, NOW), MONEY_TOPIC, new Map([['톤틴연금', seat('open', { age: 3, visitors: 163 })]])).rows.map(({ keyword }) => keyword);
+  assert.deepEqual(moved, ['연말정산', '민생지원금', '자동차세 연납', '톤틴연금', '부가세', '실업급여']);
 });
 
 test('money leads the topics, a topic without a list counts zero, and a size from the trend says 약', () => {

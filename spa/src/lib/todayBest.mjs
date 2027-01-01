@@ -2,7 +2,7 @@
  * "오늘 쓸 말": the short list at the top of the recommended board. leword-app (scripts/today-best) measures and picks it twice a day;
  * the screen adds only what the first page of each search shows (seatNow) and words nothing that was not measured.
  */
-import { bySeat } from './seatNow.mjs';
+import { seatRank } from './seatNow.mjs';
 
 const HOUR = 3_600_000;
 /** Two rounds a day. Older than this it is not "today" any more, and the page goes back to the full board. */
@@ -25,10 +25,15 @@ export function parseBest(data, now) {
   return topics.length ? { builtAt: data.builtAt, topics } : null;
 }
 
-/** One topic as the reader sees it now: a first page that new posts cannot enter is left out, one that small blogs entered leads. */
+/** An open first page lifts a word a few places. It does not carry a small word over the one everybody looks for today. */
+const LIFT = { smallBlog: 3, thisWeek: 2 };
+const lift = (seat) => { const rank = seatRank(seat); return rank < 2 ? LIFT.smallBlog : rank < 4 ? LIFT.thisWeek : 0; };
+
+/** One topic as the reader sees it now: a first page that new posts cannot enter is left out. */
 export function bestTopic(board, topic, seats) {
   const found = board.topics.find((each) => each.topic === topic) ?? { topic: topic ?? '', rows: [], still: [] };
-  const open = (rows) => bySeat(rows.filter(({ keyword }) => seats?.get(keyword)?.seat !== 'shut'), seats);
+  const open = (rows) => rows.filter(({ keyword }) => seats?.get(keyword)?.seat !== 'shut')
+    .map((row, index) => [index - lift(seats?.get(row.keyword)), index, row]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(([, , row]) => row);
   return { topic: found.topic, rows: open(found.rows), still: open(found.still) };
 }
 
