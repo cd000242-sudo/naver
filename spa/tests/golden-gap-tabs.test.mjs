@@ -17,6 +17,7 @@ function render(view,member) {
   new Function('require','exports',outputText)(id=>{
     if(id==='react-router-dom')return {useSearchParams:()=>[new URLSearchParams(view),()=>{}]};
     if(id==='./GoldenGaps')return {default:({topic})=>'GAP_PICKS '+topic};
+    if(id==='./TomorrowTab')return {default:()=>'TOMORROW_PICKS'};
     if(id==='../GoldenTab')return {default:()=>'ORIGINAL_BOARD'};
     if(id.startsWith('.'))return {};
     return require(id);
@@ -30,6 +31,14 @@ test('the two switches precede the original banner, and gaps open without an aff
   assert.doesNotMatch(gaps,/AFFILIATE_BANNER|ORIGINAL_BOARD/);
   assert.doesNotMatch(render('view=gaps',false),/GAP_PICKS|AFFILIATE_BANNER/);
   assert.match(render('view=gaps',false),/로그인/);
+});
+test('tomorrow is a separate member view without the original board or handoff',()=>{
+ const member=render('view=tomorrow',true),guest=render('view=tomorrow',false);
+ assert.match(member,/내일.*TOMORROW_PICKS/);
+ assert.equal(member.match(/aria-pressed="true"/g).length,1);
+ assert.doesNotMatch(member,/GAP_PICKS|ORIGINAL_BOARD|AFFILIATE_BANNER/);
+ assert.doesNotMatch(guest,/TOMORROW_PICKS|ORIGINAL_BOARD/);
+ assert.match(guest,/로그인/); assert.match(render('view=other',true),/ORIGINAL_BOARD/);
 });
 test('a bookmarked category reaches the gap report, never the original list',()=>{
   assert.match(render('view=gaps&gapTopic=자동차',true),/GAP_PICKS 자동차/);

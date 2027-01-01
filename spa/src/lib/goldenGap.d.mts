@@ -14,7 +14,7 @@ export type Candidate = {
 };
 export type Proof = { source:'live'|'saved'; at: number; total: number; facing: number; partial: number; titles: string[] };
 export type TitleSample = {at:number; result:Proof|null; error:boolean};
-export function loadTitleSamples(items:Candidate[],
+export function loadTitleSamples(items:{keyword:string}[],
   fetchTitles:(keys:string[])=>Promise<{ok:boolean;data:{titles:Record<string,string[]>}|null}>,
   publish:(samples:Map<string,TitleSample>,retrying:number)=>void,canRetry:()=>boolean):Promise<void>;
 export type Gap = Candidate & Proof & { tier:'priority'|'review'; angle: {

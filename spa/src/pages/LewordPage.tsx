@@ -215,7 +215,7 @@ function LewordPage() {
     const selectTab = (tab: TabId, keyword?: string) => {
         const next = new URLSearchParams(searchParams);
         next.set('tab', tab);
-        if (tab !== 'golden' && next.get('view') === 'gaps') {
+        if (tab !== 'golden' && (next.get('view') === 'gaps'||next.get('view') === 'tomorrow')) {
             next.delete('view');
             next.delete('gapTopic');
         }

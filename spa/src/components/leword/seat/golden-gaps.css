@@ -1,5 +1,14 @@
 .gg-tabs,.gg-view { --gg-ink:#242117; --gg-line:#d9d8ce; --gg-muted:#5c5a50; --gg-green:#00644a; --gg-gold:#ffc338; color:var(--gg-ink); }
-.gg-tabs { display:grid; grid-template-columns:1fr 1.35fr; margin:0 0 18px; border-bottom:2px solid var(--gg-ink); }
+.gg-tabs { display:grid; grid-template-columns:1fr 1.35fr 1.2fr; margin:0 0 18px; border-bottom:2px solid var(--gg-ink); }
+.gg-tabs button:nth-child(3):not([aria-pressed=true]) { color:#69500a; background:#fff6d8; }
+.gg-tomorrow .gg-head { border-top:4px solid var(--gg-green); }
+.gg-tomorrow .gg-when { font-weight:750; margin:9px 0; color:var(--gg-green); }
+.gg-tomorrow .gg-card .gg-title strong { display:block; font-size:clamp(18px,2vw,23px); }
+.gg-tomorrow .gg-title small { display:block; margin-bottom:4px; }
+.gg-tomorrow .gg-card details ol { font-size:14px; }
+.gg-tomorrow .gg-writing { margin-top:14px; }
+.gg-tomorrow .gg-card h3 { margin-bottom:6px; }
+@media (max-width:580px){.gg-tabs.gg-tabs button{font-size:14px; padding:8px 4px; line-height:1.35; word-break:keep-all;}}
 .gg-tabs button,.gg-view button,.gg-tools select,.gg-card footer a { min-height:42px; padding:9px 15px; border-radius:7px; border:1px solid #c7c6bc; background:white; color:var(--gg-ink); font:inherit; font-weight:700; font-size:15px; cursor:pointer; }
 .gg-tabs button { border-radius:8px 8px 0 0; border-bottom:none; min-height:50px; font-size:clamp(15px,2vw,18px); padding:8px; }
 .gg-tabs button[aria-pressed=true],.gg-card .gg-go { color:white; background:var(--gg-ink); border-color:var(--gg-ink); }
