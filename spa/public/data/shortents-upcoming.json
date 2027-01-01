@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T18:54:39.591Z",
+ "builtAt": "2027-01-01T19:04:43.924Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "나 혼자 산다 이엘",
    "sources": [
     "daum"
    ],
-   "articles90": 3,
-   "recent20": 1,
+   "articles90": 4,
+   "recent20": 2,
    "press": 2,
    "firstArticleAt": "2027-01-01T18:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"절대 지각은 안 돼\" 전현무, 새내기 DJ 이엘에게 신신당부…왜?",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T19:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005462839"
+    },
     {
      "title": "'라디오 DJ 데뷔' 이엘, 월급 받고 차량 등록까지 \"마음이 안정돼\"",
      "press": "mt.co.kr",
@@ -33,12 +39,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2027-01-01T18:16:00.000Z",
      "link": "https://m.entertain.naver.com/article/008/0005462837"
-    },
-    {
-     "title": "'라디오 DJ 데뷔' 이엘, 사원증에 월급까지..\"자신감 생겨\" ('나혼산')",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-01T18:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005661147"
     }
    ]
   }
