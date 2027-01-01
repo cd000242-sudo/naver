@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T14:53:16.530Z",
+ "builtAt": "2027-01-01T15:03:20.096Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 21,
  "candidates": [
   {
-   "keyword": "서울역 KTX 선로사고",
+   "keyword": "서울역 KTX 선로 사고",
    "sources": [
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 4,
-   "press": 31,
+   "articles90": 36,
+   "recent20": 3,
+   "press": 32,
    "firstArticleAt": "2027-01-01T13:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"다리에 심각한 부상\" 서울역 무단 진입한 20대男, 800명 승객 태운 KTX와...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2027-01-01T15:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003173211?sid=102"
+    },
     {
      "title": "서울역 진입 KTX, 선로 무단진입자와 충돌… 1명 병원 이송",
      "press": "newscj.com",
@@ -29,48 +35,138 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3462971"
     },
     {
-     "title": "서울역 진입하던 KTX, 선로 무단 진입 20대와 충돌…800명 1시간 대기",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2027-01-01T14:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000064318?sid=102"
-    },
-    {
-     "title": "서울역서 KTX 진입 중 선로에 들어간 20대 남성 중상",
-     "press": "hankookilbo.com",
-     "publishedAt": "2027-01-01T14:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000975024?sid=102"
+     "title": "서울역 승강장서 1명 열차 접촉사고...\"선로 무단 진입\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T14:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454997?sid=100"
     }
    ]
   },
   {
-   "keyword": "대구 경북 정전",
+   "keyword": "나 혼자 산다 이엘",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T13:28:00.000Z",
+   "articles90": 11,
+   "recent20": 6,
+   "press": 8,
+   "firstArticleAt": "2027-01-01T14:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "새해 첫날 전국 '꽁꽁'…한파에 대구·경북 연쇄 정전·고양 난방 중단...",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-01T14:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627591?sid=102"
+     "title": "이엘, 인왕산 자락 고급 인테리어 집 공개... \"고양이 밥그릇 매일 소독...",
+     "press": "mhnse.com",
+     "publishedAt": "2027-01-01T15:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000503806"
     },
     {
-     "title": "한파 속 잇단 정전…새해 첫날 1,900여 가구 '날벼락'",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-01T13:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278207?sid=102"
+     "title": "이엘, 인왕산 3층 집 갤러리 못지않네..수백만원대 작가 작품 곳곳에 [나...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2027-01-01T14:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003499626"
     },
     {
-     "title": "새해 첫날 대구·경북서 잇단 정전…2천여 가구 불편",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-01T13:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004225985?sid=102"
+     "title": "이엘, 주차장 차 안에서 립스틱 하나로 화장 끝 “수염도 그려?” 코쿤...",
+     "press": "newsen.com",
+     "publishedAt": "2027-01-01T14:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001202212"
+    }
+   ]
+  },
+  {
+   "keyword": "ai 데이터 센터",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T14:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
+     "press": "joongang.co.kr",
+     "publishedAt": "2027-01-01T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/353/0000057813?sid=101"
+    },
+    {
+     "title": "美데이터센터, 전력망 비용 부담 떠안는다...블루웨이브發 정책 현실화",
+     "press": "theguru.co.kr",
+     "publishedAt": "2027-01-01T15:02:00.000Z",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111641"
+    },
+    {
+     "title": "스페이스X, 연환산 매출 1조 달러 도전…스타링크·AI 인프라 성장 가속",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2027-01-01T15:00:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99583"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너2",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T13:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 권해효, 불륜녀 이항나 손절…\"3000만원 위자료+생활비 달라...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-01T14:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791507"
+    },
+    {
+     "title": "‘굿파트너2’ 권해효에 ‘버릴 패’ 취급 당한 박해진, 장나라와 반격...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2027-01-01T14:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001157821"
+    },
+    {
+     "title": "'굿파트너2' 박해진, 권해효 아닌 장나라 손 잡았다...\"같이 합시다\" [종...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-01T14:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095349"
+    }
+   ]
+  },
+  {
+   "keyword": "현금",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T13:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "모든 자산, 물가보다 올랐다…김영익 교수 \"현금 쥐고 있어선 안 돼\"",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-01T15:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014419773?sid=101"
+    },
+    {
+     "title": "[사설]양극화 해소에 등장한 ‘기본시리즈’… ‘현금 살포’ 변질 안 ...",
+     "press": "donga.com",
+     "publishedAt": "2027-01-01T14:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003774036?sid=110"
+    },
+    {
+     "title": "'스타일난다' 6000억에 팔더니…김소희, 성수동 빌딩 470억 전액 현금 매...",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T13:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462832?sid=101"
     }
    ]
   },
@@ -80,13 +176,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 2,
    "press": 2,
    "firstArticleAt": "2027-01-01T14:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[더 시즌즈-성시경의 고막남친] “왜 이렇게 잘 불러?” 성시경 동공지...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2027-01-01T14:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082870"
+    },
     {
      "title": "[더 시즌즈-성시경의 고막남친] 스텔라장, 플루트 연주 더한 ‘Winter Dre...",
      "press": "kstar.kbs.co.kr",
@@ -98,22 +200,28 @@
      "press": "kstar.kbs.co.kr",
      "publishedAt": "2027-01-01T14:41:00.000Z",
      "link": "https://m.entertain.naver.com/article/438/0000082868"
-    },
-    {
-     "title": "데이브레이크 이원석, 올해 52세라니… 성시경도 '깜짝' (고막남친) [TV나...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2027-01-01T14:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058818"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 749,
-  "matched": 337,
-  "avgLeadMin": 460,
+  "flagged": 751,
+  "matched": 339,
+  "avgLeadMin": 479,
   "recent": [
+   {
+    "keyword": "정미년",
+    "hitKeyword": "정미년 첫아기 탄생",
+    "hitAt": "2027-01-02T00:00:00+09:00",
+    "leadMin": 3922
+   },
+   {
+    "keyword": "아이유 KBS 부적격",
+    "hitKeyword": "KBS 공동 대상",
+    "hitAt": "2027-01-02T00:00:00+09:00",
+    "leadMin": 3519
+   },
    {
     "keyword": "자동차",
     "hitKeyword": "미국 자동차 공장 증설 우대",
@@ -161,18 +269,6 @@
     "hitKeyword": "정용진 트럼프 행사 참석",
     "hitAt": "2027-01-01T23:00:00+09:00",
     "leadMin": 148
-   },
-   {
-    "keyword": "트럼프 미국 공장 우대관세",
-    "hitKeyword": "정용진 트럼프 행사 참석",
-    "hitAt": "2027-01-01T23:00:00+09:00",
-    "leadMin": 88
-   },
-   {
-    "keyword": "전현무계획5 김연자",
-    "hitKeyword": "전현무계획5 목포 맛집",
-    "hitAt": "2027-01-01T23:00:00+09:00",
-    "leadMin": 27
    }
   ]
  }
