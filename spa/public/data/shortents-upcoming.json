@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T14:02:56.922Z",
+ "builtAt": "2027-01-01T14:13:00.420Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "트럼프 미국 공장 우대관세",
+   "keyword": "영국 담배 판매 금지",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T12:35:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T12:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 캐나다 車 관세 35%로 인상하며 韓 지적… 美 공장 신설 시 10%P...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2027-01-01T13:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001215262?sid=104"
+     "title": "새해부터 ‘이것’ 평생 금지…“자유 국가에서 왜” vs “좋은 일” 난...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2027-01-01T13:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003714243?sid=104"
     },
     {
-     "title": "트럼프 “美 공장 늘리면 車 관세 10%로 인하”…현대차 수혜 주목",
-     "press": "joongang.co.kr",
-     "publishedAt": "2027-01-01T13:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576762?sid=104"
-    },
-    {
-     "title": "트럼프, 미국에 자동차 공장 신·증설 기업 '10% 우대관세'",
-     "press": "ytn.co.kr",
+     "title": "2009년 생부터는 평생 담배 못 삽니다[아하영국]",
+     "press": "munhwa.com",
      "publishedAt": "2027-01-01T13:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002454962?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/021/0002843959?sid=104"
+    },
+    {
+     "title": "영국, 새해부터 '담배 없는 세대' 법 시행…2009년생부터 평생 담배 못 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-01T13:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627589?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너2 박해진 리봄",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T12:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장나라, 김석훈 취임식 날 뉴스 등장...박해진, 결정적 증거 넘겨 [굿파...",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T14:04:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794215"
+    },
+    {
+     "title": "박해진, 이제 장나라와 같은 편... 권해효 부정 증거 모아 장나라에게 ...",
+     "press": "mhnse.com",
+     "publishedAt": "2027-01-01T14:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000503797"
+    },
+    {
+     "title": "피오 불러낸 박해진 \"리봄이랑 같은 편\"...권해효, 재판 청탁 판사들과...",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T13:56:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794214"
     }
    ]
   },
@@ -48,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-01T12:46:00.000Z",
    "exclusive": false,
@@ -77,10 +109,40 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 742,
-  "matched": 327,
-  "avgLeadMin": 444,
+  "flagged": 744,
+  "matched": 332,
+  "avgLeadMin": 449,
   "recent": [
+   {
+    "keyword": "남편 흉기 위협 30대 여성 체포",
+    "hitKeyword": "동거녀 살해 30대 체포",
+    "hitAt": "2027-01-01T23:00:00+09:00",
+    "leadMin": 3358
+   },
+   {
+    "keyword": "사고",
+    "hitKeyword": "이서진 렌터카 사고",
+    "hitAt": "2027-01-01T23:00:00+09:00",
+    "leadMin": 322
+   },
+   {
+    "keyword": "트럼프 캐나다 자동차 관세",
+    "hitKeyword": "정용진 트럼프 행사 참석",
+    "hitAt": "2027-01-01T23:00:00+09:00",
+    "leadMin": 148
+   },
+   {
+    "keyword": "트럼프 미국 공장 우대관세",
+    "hitKeyword": "정용진 트럼프 행사 참석",
+    "hitAt": "2027-01-01T23:00:00+09:00",
+    "leadMin": 88
+   },
+   {
+    "keyword": "전현무계획5 김연자",
+    "hitKeyword": "전현무계획5 목포 맛집",
+    "hitAt": "2027-01-01T23:00:00+09:00",
+    "leadMin": 27
+   },
    {
     "keyword": "중국차 미국 판매 금지",
     "hitKeyword": "중국차 판매 금지 반발",
@@ -110,36 +172,6 @@
     "hitKeyword": "볼보코리아 정보 유출 가능성",
     "hitAt": "2027-01-01T22:00:00+09:00",
     "leadMin": 78
-   },
-   {
-    "keyword": "볼보코리아 해킹",
-    "hitKeyword": "볼보코리아 정보 유출 가능성",
-    "hitAt": "2027-01-01T22:00:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "볼보코리아 개인정보 유출 사과",
-    "hitKeyword": "볼보코리아 정보 유출 가능성",
-    "hitAt": "2027-01-01T22:00:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "폭설",
-    "hitKeyword": "서해안 한파 폭설",
-    "hitAt": "2027-01-01T21:30:00+09:00",
-    "leadMin": 5151
-   },
-   {
-    "keyword": "이정재 58억 승소",
-    "hitKeyword": "이정재 임세령 새해맞이",
-    "hitAt": "2027-01-01T20:30:00+09:00",
-    "leadMin": 5946
-   },
-   {
-    "keyword": "이정재 아티스트컴퍼니 승소!",
-    "hitKeyword": "이정재 임세령 새해맞이",
-    "hitAt": "2027-01-01T20:30:00+09:00",
-    "leadMin": 5906
    }
   ]
  }
