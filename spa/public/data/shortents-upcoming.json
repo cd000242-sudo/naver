@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T20:55:30.500Z",
+ "builtAt": "2027-01-01T21:05:34.134Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,47 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 26,
  "candidates": [
+  {
+   "keyword": "미국 사이버 비상사태",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T19:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AI에 뚫린 美정부…비상사태 선포에 군 병력 투입",
+     "press": "kmib.co.kr",
+     "publishedAt": "2027-01-01T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001894824?sid=102"
+    },
+    {
+     "title": "美정부 전산망 노리는 AI 해킹…버지니아 등 5개 주 비상사태 선포",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-01T20:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377142?sid=104"
+    },
+    {
+     "title": "AI 해킹 위협 확산...미국 5개 주에서 비상사태 선포",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T20:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455050?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "나 혼자 산다 이엘",
    "sources": [
     "daum"
    ],
    "articles90": 6,
-   "recent20": 4,
+   "recent20": 3,
    "press": 3,
    "firstArticleAt": "2027-01-01T20:10:00.000Z",
    "exclusive": false,
@@ -46,68 +78,68 @@
  "hitRate": {
   "days": 7,
   "flagged": 759,
-  "matched": 339,
-  "avgLeadMin": 479,
+  "matched": 352,
+  "avgLeadMin": 527,
   "recent": [
    {
-    "keyword": "정미년",
-    "hitKeyword": "정미년 첫아기 탄생",
-    "hitAt": "2027-01-02T00:00:00+09:00",
-    "leadMin": 3922
+    "keyword": "조희대 탄핵 반대 결의안",
+    "hitKeyword": "조희대 탄핵 공방",
+    "hitAt": "2027-01-02T06:00:00+09:00",
+    "leadMin": 4232
    },
    {
-    "keyword": "아이유 KBS 부적격",
-    "hitKeyword": "KBS 공동 대상",
-    "hitAt": "2027-01-02T00:00:00+09:00",
-    "leadMin": 3519
+    "keyword": "헌재 조희대 탄핵심판",
+    "hitKeyword": "조희대 탄핵 공방",
+    "hitAt": "2027-01-02T06:00:00+09:00",
+    "leadMin": 4131
    },
    {
-    "keyword": "자동차",
-    "hitKeyword": "미국 자동차 공장 증설 우대",
-    "hitAt": "2027-01-01T23:30:00+09:00",
-    "leadMin": 5301
+    "keyword": "김의겸 조희대 탄핵 인용",
+    "hitKeyword": "조희대 탄핵 공방",
+    "hitAt": "2027-01-02T06:00:00+09:00",
+    "leadMin": 4010
    },
    {
-    "keyword": "서울대 구글 메일 해킹",
-    "hitKeyword": "서울대 메일 정보 유출",
-    "hitAt": "2027-01-01T23:30:00+09:00",
-    "leadMin": 259
+    "keyword": "조희대 탄핵심판",
+    "hitKeyword": "조희대 탄핵 공방",
+    "hitAt": "2027-01-02T06:00:00+09:00",
+    "leadMin": 4000
    },
    {
-    "keyword": "한준호 서울대 철학과 행안부 사과",
-    "hitKeyword": "서울대 메일 정보 유출",
-    "hitAt": "2027-01-01T23:30:00+09:00",
-    "leadMin": 249
+    "keyword": "국회 조희대 탄핵소추위원단",
+    "hitKeyword": "조희대 탄핵 공방",
+    "hitAt": "2027-01-02T06:00:00+09:00",
+    "leadMin": 3940
    },
    {
-    "keyword": "한준호 서울대 철학과?",
-    "hitKeyword": "서울대 메일 정보 유출",
-    "hitAt": "2027-01-01T23:30:00+09:00",
-    "leadMin": 27
+    "keyword": "장동혁 서울역 시위",
+    "hitKeyword": "서울역 선로 진입 사고",
+    "hitAt": "2027-01-02T06:00:00+09:00",
+    "leadMin": 669
    },
    {
-    "keyword": "굿파트너2 박해진 리봄",
-    "hitKeyword": "굿파트너2 리봄 위기",
-    "hitAt": "2027-01-01T23:30:00+09:00",
-    "leadMin": 17
+    "keyword": "서울역 KTX 사상사고",
+    "hitKeyword": "서울역 선로 진입 사고",
+    "hitAt": "2027-01-02T06:00:00+09:00",
+    "leadMin": 397
    },
    {
-    "keyword": "남편 흉기 위협 30대 여성 체포",
-    "hitKeyword": "동거녀 살해 30대 체포",
-    "hitAt": "2027-01-01T23:00:00+09:00",
-    "leadMin": 3358
+    "keyword": "서울역 KTX 선로사고",
+    "hitKeyword": "서울역 선로 진입 사고",
+    "hitAt": "2027-01-02T06:00:00+09:00",
+    "leadMin": 377
    },
    {
-    "keyword": "사고",
-    "hitKeyword": "이서진 렌터카 사고",
-    "hitAt": "2027-01-01T23:00:00+09:00",
-    "leadMin": 322
+    "keyword": "굿파트너2",
+    "hitKeyword": "굿파트너2 친부 보복",
+    "hitAt": "2027-01-02T06:00:00+09:00",
+    "leadMin": 357
    },
    {
-    "keyword": "트럼프 캐나다 자동차 관세",
-    "hitKeyword": "정용진 트럼프 행사 참석",
-    "hitAt": "2027-01-01T23:00:00+09:00",
-    "leadMin": 148
+    "keyword": "고막남친 배우 현봉식 임영웅",
+    "hitKeyword": "현봉식 립싱크 반전",
+    "hitAt": "2027-01-02T06:00:00+09:00",
+    "leadMin": 326
    }
   ]
  }
