@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T22:26:04.459Z",
+ "builtAt": "2027-01-01T22:36:08.422Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "미국 사이버 비상사태",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2027-01-01T21:02:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2027-01-01T21:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -45,14 +45,15 @@
   {
    "keyword": "중국",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 3,
+   "articles90": 9,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2027-01-01T21:06:00.000Z",
+   "firstArticleAt": "2027-01-01T21:10:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
      "title": "칩 통제·중국차 美판매 금지 시행…연초부터 미중관계 먹구름",
@@ -75,14 +76,46 @@
    ]
   },
   {
+   "keyword": "트럼프 이란 공격 재개 검토",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T21:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체·금리 4대...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2027-01-01T22:34:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690"
+    },
+    {
+     "title": "쿠바 이어 이란?…트럼프, 새해부터 군사작전 재개 검토[오늘아침]",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-01T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004226004?sid=104"
+    },
+    {
+     "title": "이란 전쟁 새해엔 끝날까…전문가들 \"교착 길어질 것\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-01T22:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433765?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "나 혼자 산다 이엘",
    "sources": [
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T21:05:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T21:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,78 +138,20 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97851"
     }
    ]
-  },
-  {
-   "keyword": "엄지성",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지성의 활약은 2027년에도 이어졌다!… 시즌 8호 골 작렬시키며 팀 승...",
-     "press": "besteleven.com",
-     "publishedAt": "2027-01-01T22:23:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/343/0000150275"
-    },
-    {
-     "title": "\"GK 막을 방법 없었다\" 엄지성 새해부터 또 터졌다, 환상 감아차기 골.....",
-     "press": "starnewskorea.com",
-     "publishedAt": "2027-01-01T22:18:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/108/0003499652"
-    },
-    {
-     "title": "韓 축구 초대박! '5경기 연속 공격P' 엄지성, 6경기 만에 드디어 승리! ...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2027-01-01T22:04:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000229104"
-    }
-   ]
-  },
-  {
-   "keyword": "이엘 인왕산 집 공개",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T21:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이엘, 인왕산 새집 공개… 15년 차 싱글 라이프와 고양이 셋 (나혼산) [T...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2027-01-01T22:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058820"
-    },
-    {
-     "title": "'나 혼자 산다' 이엘, 인왕산 집-외계인 공포 영화 분위기?",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2027-01-01T22:12:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97851"
-    },
-    {
-     "title": "'나 혼자 산다' 이엘, 고교 자퇴 검정고시 소신",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2027-01-01T22:06:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97850"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 767,
-  "matched": 361,
-  "avgLeadMin": 522,
+  "flagged": 768,
+  "matched": 362,
+  "avgLeadMin": 520,
   "recent": [
+   {
+    "keyword": "엄지성",
+    "hitKeyword": "엄지성 찰튼전 득점",
+    "hitAt": "2027-01-02T07:30:00+09:00",
+    "leadMin": 44
+   },
    {
     "keyword": "성시경의 고막남친",
     "hitKeyword": "임영웅 고막남친 출연",
@@ -230,12 +205,6 @@
     "hitKeyword": "나 혼자 산다 이엘 출연",
     "hitAt": "2027-01-02T06:30:00+09:00",
     "leadMin": 4
-   },
-   {
-    "keyword": "조희대 탄핵 반대 결의안",
-    "hitKeyword": "조희대 탄핵 공방",
-    "hitAt": "2027-01-02T06:00:00+09:00",
-    "leadMin": 4232
    }
   ]
  }
