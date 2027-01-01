@@ -46,7 +46,19 @@ test('compact public inputs preserve the exact category and next-day choices, wi
   assert.deepEqual(front.map(([keyword])=>keyword),reviewOrder(expected,'').slice(0,20).map(r=>r.keyword));
   assert.equal((await firstPage(inputs.gaps,async()=>ok({ok:false}),now)).length,0);
   await firstPage(inputs.tomorrow,send,now);
-  assert.ok(fetched.length<=4);
+  assert.ok(fetched.length<=5);
+});
+test('last bounded request checks missing samples first then uses remaining capacity for new pairs',async()=>{
+ const topics=Array.from({length:15},(_,i)=>({keyword:'딸기 체험 '+i,month:1}));
+ const feed={...pack('tomorrow'),seasonal:{topics},entries:Object.fromEntries(topics.map(({keyword})=>[keyword.replaceAll(' ',''),{demand:{asOf:'2026-12-30',recentChangePct:55,verdict:'rising',fact:'수요 상승'}}]))};
+ const keys=decodeStart(feed,'tomorrow',at).pool.flatMap(r=>[r.keyword,r.niche]);
+ assert.equal(keys.length,30);
+ const batches=[];
+ await firstPage(feed,async(url,init)=>{
+    const words=JSON.parse(init.body).keywords.split('\n');batches.push(words);
+    return ok({ok:true,titles:Object.fromEntries(words.slice(batches.length===1?1:0).map(k=>[k,titles]))});
+ },at);
+ assert.deepEqual(batches,[keys.slice(0,10),keys.slice(10,20),[keys[0],...keys.slice(20,28)]]);
 });
 test('verify grounded angles first across topics, keeping all other candidates available and scores unchanged',()=>{
   const known={keyword:'소카 렌터카 요금',topic:'자동차',weight:1,subKeywords:[{keyword:'소카 주행요금',searchVolume:10}]};

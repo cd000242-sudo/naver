@@ -32,11 +32,15 @@ export function arrange(rows,id,day){
 }
 export function tomorrowOrder(pool,id,day,state=()=> 'unknown'){
   // Keep opening queries inside the published set, even on a different account.
-  const batch=pool.slice(0,10);
-  const grouped=batch.map(item=>({item,grade:state(item)}));
+  const deferred=[];
+  const grouped=pool.slice(0,15).map(item=>({item,grade:state(item)})).filter(({item,grade},i)=>{
+    if(i<10||grade!=='unknown')return true;
+    deferred.push(item);
+    return false;
+  });
   const first=['open','busy','unknown','pending'].flatMap(grade=>
     withinBands(grouped.filter(x=>x.grade===grade).map(x=>x.item),id,day,dated));
-  return [...first,...pool.slice(10)];
+  return [...first,...deferred,...pool.slice(15)];
 }
 
 // A second independently observed question can only replace the first if its
@@ -64,6 +68,20 @@ function alternative(item,id,day){
 // Writing assignments use only the topic already checked in both samples.
 // The extra comparison is an instruction for the writer, never a factual claim.
 const assignments=[
+  [/취사.*조리.*버너/,[
+    [/공용|취사장|조리실/,'자리에서 취사할 수 있을까? 공용 취사장과 비교하기','내 자리와 공용 시설에서 가능한 조리 방식은 어떻게 다를까요?',
+      '배치도에서 내 자리와 공용 시설을 먼저 찾고, 각 구역의 취사 안내를 비교해 보겠습니다.',
+      '자리에서 공용 시설까지','관리 주체의 배치도와 이용 수칙을 대조해 구역별 허용 범위를 나눠 적으세요.'],
+    [/화기|일시 제한|금지 기간/,'취사 장비 챙기기 전, 방문일 공지 확인법','평소 이용 수칙 외에 예약한 날에만 적용되는 제한이 있을까요?',
+      '평소 이용 안내와 방문할 날짜의 공지에 적힌 장비 제한을 함께 확인해 보겠습니다.',
+      '방문 날짜와 적용 구역','최근 공지의 적용 기간과 대상 구역을 예약 내역에 대조하고, 불확실한 항목은 관리 사무소에 확인하도록 안내하세요.']]],
+  [/보호자.*동반 비용.*가족 요금/,[
+    [/동반 입장|참여 비용|동반만/,'같이 들어갈 때와 직접 딸 때 비용이 다를까?','아이 옆에서 지켜보기만 하는 어른도 체험권이 필요한가요?',
+      '아이만 체험하는 경우와 가족이 같이 참여하는 경우를 예약 화면에서 비교해 볼게요.',
+      '동반만 할 때의 비용','농장별로 단순 입장과 체험 참가를 구분하는지 살펴보고 실제로 판매하는 선택지만 비교하세요.'],
+    [/두 명|연령별|가족 구성/,'어른 한 명 더 가면 예약은 몇 명으로 할까?','아이 한 명에 어른 두 명이 가면 예약할 인원이 어떻게 달라지나요?',
+      '아이의 나이와 보호자 수에 따라 예약 인원에 누구를 넣는지 한 칸씩 짚어 볼게요.',
+      '보호자 한 명과 두 명 비교','같은 회차와 같은 연령으로 보호자 수만 바꿔 예약 가능 인원과 안내 금액을 비교하세요.']]],
   [/주행요금|거리별/,[
     [/반납|정산/,'반납 뒤 주행요금은 어디서 확인할까?','처음 결제한 금액과 반납 뒤 청구액을 어떻게 구분하나요?',
       '예약할 때 본 금액과 반납 뒤 내역을 두 칸에 놓고, 어느 항목에서 차이가 났는지 따라가 볼게요.',
@@ -134,6 +152,7 @@ export function personalize(item,id,day){
   const key=row.niche||row.keyword;
   const choices=[row];
   for(const [match,suffix,need,lead,heading,instruction] of options){
+    if(/동반 비용.*가족 요금/.test(a.terms)&&!/딸기/.test(key))continue;
     const title=key+', '+suffix;
     const limit=row.tier==='priority'?1:2;
     if(title.length>68||samples.some(titles=>titles.filter(t=>match.test(t)).length>limit||

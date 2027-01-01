@@ -2,6 +2,27 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { assess, liveEvidence, planAngle } from '../src/lib/goldenGap.mjs';
 import { readerPlan, compileBrief, readerSources } from '../src/lib/goldenReader.mjs';
+test('additional subjects require a matching reader task, specific steps and room in the checked titles',()=>{
+ const question=(title)=>({title,link:'https://kin.naver.com/qna/detail.naver?id=1'});
+ for(const [keyword,text,needle] of [
+  ['별빛 기숙','별빛 기숙 대기 문의','대기'],
+  ['마켓컬리 알바 신청','마켓컬리 알바 신청 후 확정 문자 언제 오나요','확정'],
+  ['듀오링고 패밀리 요금제','듀오링고 패밀리 초대 요청','초대'],
+  ['군포 초막골 캠핑장 예약','군포 초막골 캠핑장 취사되나요','취사'],
+  ['노을 넷플릭스','넷플릭스 노을 회차','회차'],
+  ['교외체험학습 보고서 양식','교외체험학습 보고서 양식 사진 첨부','사진'],
+  ['중드 별빛','중드 별빛 몇부작','회차'],
+  ['샘플 노래 신청','샘플 노래방 노래 신청 후 등록 시기','등록'],
+ ]){
+   const item={keyword,topic:'일반',kinTop:[question(text)]};
+   const p=readerPlan(item,[]);
+   assert.ok(p?.title.includes(needle),keyword);
+   assert.equal(p.question.title,text);assert.equal(p.steps.length,3);
+   assert.equal(readerPlan({...item,kinTop:[question('다른 주제 '+needle)]},[]),null);
+   assert.equal(readerPlan(item,[1,2,3].map(n=>needle+n)),null);
+   assert.equal(readerPlan({...item,kinTop:[question(keyword+' 문의합니다')]},[]),null);
+ }
+});
 const product={keyword:'웁시 와이퍼 단점',topic:'자동차',subKeywords:[
   {keyword:'타사 와이퍼 리필',searchVolume:50000},{keyword:'웁시 와이퍼 리필',searchVolume:830},
   {keyword:'웁시 와이퍼 후기',searchVolume:330},{keyword:'웁시 와이퍼 교체 방법',searchVolume:100}]};

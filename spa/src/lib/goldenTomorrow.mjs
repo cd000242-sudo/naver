@@ -1,7 +1,7 @@
 import { normalizeUpcoming } from './upcomingTopicsModel.mjs';
 import { enrichKey } from './keywordEnrich.mjs';
 import { compileBrief,readerPlan } from './goldenReader.mjs';
-import { eventIdea,seasonIdea,demandIdea,validText,localTarget,filmName } from './tomorrowAngles.mjs';
+import { eventIdea,seasonIdeas,demandIdea,validText,localTarget,filmName } from './tomorrowAngles.mjs';
 const DAY=86400000;
 const kst=t=>new Date(t+32400000).toISOString().slice(0,10);
 const recent=(date,now,days)=>typeof date==='string'&&Date.parse(date)<=now&&now-Date.parse(date)<=days*DAY;
@@ -47,11 +47,10 @@ function seasons(seasonal,enrich,day,now){
    const active=recent(d?.asOf,kstMidnight(now),14)&&d?.verdict==='rising'&&Number.isFinite(d.recentChangePct)&&d.recentChangePct>=30;
    if(!fixed && (annualKeys.has(k)||/해돋이|해넘이|제야|새해|설날|추석|선물|케이크|추모|크리스마스|어린이날/.test(k)||
      ![0,6].includes(day.weekday)||row.month!==Number(day.key.slice(5,7))||!active))continue;
-   const idea=seasonIdea(row,day.label,fixed);
-   if(!idea)continue;
+   const ideas=seasonIdeas(row,day.label,fixed).filter(Boolean);
    const reason=(fixed?day.label+'에 맞춰 매년 반복되는 검색 주제입니다.':'내일은 주말로, 이달 나들이를 준비하는 독자를 겨냥합니다.')+
      (active?' '+d.asOf+' 기준 최근 4주 검색 관심이 직전 8주보다 '+d.recentChangePct+'% 높습니다.':'');
-   found.push({...idea,keyword:k,topic:row.category||'생활',kind:fixed?'calendar':'weekend',reason,
+   for(const idea of ideas)found.push({...idea,keyword:k,topic:row.category||'생활',kind:fixed?'calendar':'weekend',reason,
      power:active?d.recentChangePct/100:1,when:fixed?'오늘 저녁 발행 · 출발 또는 수령 전 정보 갱신':'오늘 저녁 발행 · 내일 아침 운영 공지 확인',
      searchVolume:null,documentCount:null,url:null});
  }
@@ -135,11 +134,17 @@ function distinctAssignments(rows){
 export function tomorrowSeeds({upcoming,seasonal,board,enrich=new Map(),notes=[]},now=Date.now()){
  const day=targetDay(now);
  const pool=[...eventRows(upcoming,day,now).map(r=>sourceCheck(r,day,notes)),...seasons(seasonal,enrich,day,now),...dailyRows(board,enrich,now)];
- const seen=new Set();
+ const seen=new Map(),niches=new Set();
  const rows=pool.sort((a,b)=>order[a.kind]-order[b.kind]||b.power-a.power).filter(r=>{
    const key=flat(r.keyword);
-   if(!key||!validText(r.niche)||seen.has(key))return false;
-   seen.add(key);return true;
+   const niche=flat(r.niche);
+   if(!key||!validText(r.niche)||!niche||niches.has(niche))return false;
+   const place=r.kind==='weekend'&&localTarget(r.keyword,r.niche);
+   const regions=seen.get(key);
+   if(regions&&(!place||!regions.size||regions.has(place)||regions.size>=3))return false;
+   if(!regions)seen.set(key,new Set());
+   if(place)seen.get(key).add(place);
+   niches.add(niche);return true;
  });
  const picked=new Set();
  const first=rows.filter(r=>{
@@ -147,7 +152,14 @@ export function tomorrowSeeds({upcoming,seasonal,board,enrich=new Map(),notes=[]
     if(picked.has(r.kind))return false;
     picked.add(r.kind);return true;
  });
- return distinctAssignments([...first,...rows.filter(r=>!first.includes(r))]);
+ const unique=new Set(),more=[];
+ const ordered=distinctAssignments([...first,...rows.filter(r=>!first.includes(r))]);
+ const primary=ordered.filter(r=>{
+    const key=flat(r.keyword);
+    if(unique.has(key)){more.push(r);return false;}
+    unique.add(key);return true;
+ });
+ return [...primary,...more];
 }
 export function titleKeys(rows){
  return [...new Set(rows.flatMap(r=>[r.keyword,r.niche]))];

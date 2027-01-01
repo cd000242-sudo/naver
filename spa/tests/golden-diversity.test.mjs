@@ -64,6 +64,14 @@ test('tomorrow keeps dated events ahead of trends and all prepared pairs ahead o
   }
   assert.ok(new Set(order.map(rows=>rows[1])).size>=7);
 });
+test('later verified pairs are considered without drawing in unchecked topics',()=>{
+  const rows=Array.from({length:16},(_,i)=>({keyword:'주제'+i,niche:'틈새'+i,kind:'trend'}));
+  for(const id of users.slice(0,10)){
+    const sorted=tomorrowOrder(rows,id,day,r=>r===rows[14]?'open':'unknown');
+    assert.equal(sorted[0],rows[14]);assert.equal(sorted[15],rows[15]);assert.equal(sorted[11],rows[10]);
+    assert.equal(new Set(sorted).size,rows.length);
+  }
+});
 test('tomorrow keeps the same confirmed niche and uses the selected outline in card and copy',()=>{
   const item={...gap,keyword:'봄 축제',niche:'봄 축제 예약',angle:{...gap.angle,title:'봄 축제 예약, 당일 입장 조건',terms:'당일 예약 · 현장 접수 · 보호자 · 총비용 · 동반 요금'},state:'busy',base:{titles},tight:{titles}};
   const variants=users.map(id=>personalize(item,id,day));

@@ -43,6 +43,36 @@ test('weekend ideas require recent seasonal growth and an outing, never imply an
  assert.match(feb[0].angle.title,/수령/);
 });
 const seeds=(props={})=>tomorrowSeeds({...context,...props},now);
+test('each observed destination has its own title sample and the proposed question is not a claimed autocomplete',()=>{
+ const keyword='딸기 체험';
+ const topics=[{keyword,month:1,suggestions:['딸기체험농장','논산 딸기체험','양평딸기체험','양평 딸기 체험','가평 여행','포천 딸기체험','서울 딸기 체험 취소']}];
+ const enrich=new Map([['딸기체험',{demand:{asOf:'2026-12-28',verdict:'rising',recentChangePct:100}}]]);
+ const rows=seeds({board:{},seasonal:{topics},enrich});
+ assert.equal(rows.length,3);assert.equal(new Set(titleKeys(rows)).size,4);
+ const r=rows.find(s=>s.niche.startsWith('양평'));
+ assert.match(r.niche,/보호자 요금/);assert.match(r.angle.title,/보호자/);
+ assert.match(r.origin,/‘양평딸기체험’/);assert.doesNotMatch(r.origin,/보호자 요금’/);
+ const sample=(word,n=9)=>({total:n,facing:0,titles:Array.from({length:n},(_,i)=>word+i)});
+ const base=sample('딸기 체험 농장');
+ assert.equal(evaluateTomorrow(r,base,sample('포천 딸기 체험')).state,'pending');
+ assert.equal(evaluateTomorrow(r,base,sample('양평 딸기 체험',7)).state,'pending');
+ assert.equal(evaluateTomorrow(r,base,sample('양평 딸기 체험')).state,'open');
+ assert.equal(evaluateTomorrow(r,base,sample('양평 딸기 체험 동반 요금')).state,'busy');
+ assert.equal(evaluateTomorrow(r,base,{...sample('양평 딸기 체험'),facing:3}).state,'busy');
+ const [noPlace]=seeds({board:{},seasonal:{topics:[{keyword,month:1,suggestions:['서울 딸기 체험 취소']}]},enrich});
+ assert.doesNotMatch(noPlace.niche,/서울|취소/);
+});
+test('current bloom and family cost questions have distinct checks and never recycle an occupied phrase',()=>{
+ const topics=[{keyword:'동백꽃 명소',month:1,suggestions:['제주도 동백꽃 명소']}];
+ const enrich=new Map([['동백꽃명소',{demand:{asOf:'2026-12-28',verdict:'rising',recentChangePct:100}}]]);
+ const [r]=seeds({board:{},seasonal:{topics},enrich});
+ assert.match(r.niche,/제주도 동백꽃 명소 개화 현황/);
+ const sample=words=>({total:10,facing:0,titles:Array.from({length:10},(_,i)=>'제주 동백꽃 명소 '+(words[i]||'방문')+i)});
+ assert.equal(evaluateTomorrow(r,sample([]),sample(['개화 현황','개화 상황','개화율'])).state,'busy');
+ enrich.set('제주도동백꽃명소',enrich.get('동백꽃명소'));
+ topics.push({keyword:'제주도 동백꽃 명소',month:1,suggestions:[]});
+ assert.equal(seeds({board:{},seasonal:{topics},enrich}).length,1);
+});
 test('KST tomorrow crosses month, year, leap day and midnight',()=>{
  assert.equal(targetDay(now).key,'2027-01-02');assert.equal(targetDay(now).weekday,6);
  assert.equal(targetDay(Date.parse('2026-12-31T14:59:59Z')).key,'2027-01-01');

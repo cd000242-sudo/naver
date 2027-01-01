@@ -178,7 +178,7 @@ function TomorrowView({now,session,bucket}:{now:number;session:GoldenSession;buc
         .map(r=>evaluateTomorrow(r,samples.get(r.keyword)?.result,samples.get(r.niche)?.result))),bucket,day.key)
         .map(item=>personalize(item,bucket,day.key));
     const open=results.filter(r=>r.state==='open'), busy=results.filter(r=>r.state==='busy'), pending=results.filter(r=>r.state==='pending');
-    const render=(r:TomorrowResult)=><TomorrowCard key={r.keyword} item={r} metric={metrics.get(r.niche)} day={day.display}/>;
+    const render=(r:TomorrowResult)=><TomorrowCard key={r.keyword+'|'+r.niche} item={r} metric={metrics.get(r.niche)} day={day.display}/>;
     const allKinds=[...new Set(pool.map(r=>r.kind))];
     function retry(){
         setReading(true);setRetrying(0);setSamples(new Map());setMetrics(new Map());setReload(x=>x+1);
@@ -211,7 +211,7 @@ function TomorrowView({now,session,bucket}:{now:number;session:GoldenSession;buc
         {titleQuery&&!open.length&&!busy.length&&<div className="gg-preview" role="status">
             <b>상위 제목 비교 중</b>
             {visible.filter(r=>!samples.has(r.keyword)||!samples.has(r.niche)).slice(0,3).map(r=>
-                <div key={r.keyword}><strong>{r.niche}</strong><span>{kinds[r.kind]} · {r.topic}</span></div>)}
+                <div key={r.keyword+'|'+r.niche}><strong>{r.niche}</strong><span>{kinds[r.kind]} · {r.topic}</span></div>)}
         </div>}
         {open.map(render)}
         {busy.length>0&&<details className="gg-hold" open={!open.length}><summary>경쟁이 많은 주제 {busy.length}개 · 다른 작성 방향 보기</summary>{busy.map(render)}</details>}

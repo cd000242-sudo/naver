@@ -7,7 +7,7 @@ const suggestions=a=>Array.isArray(a)?a.filter(validText):[];
 function proposal(niche,title,need,terms,lead,sections,origin){
   return {niche,origin,angle:{title,need,terms:terms.join(' · '),lead,headings:sections.map(x=>x[0]),steps:sections.map(x=>x[1])},matches:terms};
 }
-const regionNames='서울 부산 대구 대전 인천 울산 광주 제주 제주도 경기 강원 강릉 정동진 속초 양양 포천 양평 여수 당진 수원 경주 창원 전주 춘천 천안 고양 대부도'.split(' ');
+const regionNames='서울 부산 대구 대전 인천 울산 광주 제주 제주도 경기 강원 강릉 정동진 속초 양양 논산 포천 양평 여수 당진 수원 경주 창원 전주 춘천 천안 고양 대부도'.split(' ');
 export const localTarget=(k,niche)=>regionNames.find(p=>niche.includes(p)&&!k.includes(p));
 function placeQuery(keyword,options,source=''){
   return suggestions(options).find(s=>has(s,keyword)&&regionNames.some(place=>s.includes(place)&&(!source||source.includes(place))));
@@ -63,6 +63,21 @@ export function eventIdea(card,watch,label){
   return null;
 }
 
+// Split only unambiguous, observed place + outing completions. A location
+// inside a different query (e.g. cancellation) cannot stand for a new visit.
+export function seasonIdeas(row,label,fixed){
+  const k=row.keyword;
+  if(fixed||!/체험|꽃|단풍/.test(k))return [seasonIdea(row,label,fixed)];
+  const places=new Map();
+  for(const s of suggestions(row.suggestions)){
+    const region=regionNames.find(p=>compact(s)===p+compact(k));
+    const key=region==='제주도'?'제주':region;
+    if(key&&!places.has(key))places.set(key,s);
+    if(places.size===3)break;
+  }
+  if(!places.size)return [seasonIdea({...row,suggestions:[]},label,fixed)];
+  return Array.from(places.values(),s=>seasonIdea({...row,suggestions:[s]},label,fixed));
+}
 export function seasonIdea(row,label,fixed=false){
   const k=row.keyword,place=placeQuery(k,row.suggestions);
   const origin=place?cue(place):'시즌 일정에서 예상한 질문';
@@ -81,13 +96,23 @@ export function seasonIdea(row,label,fixed=false){
     const niche=place||k+' 예약';
     if(/꽃|단풍/.test(k)){
       const state=/단풍/.test(k)?'단풍':'개화';
-      return proposal(place||k+' '+state,(place||k)+', 이번 주말 '+state+' 상태는? 사진 날짜와 입장료 확인법',
+      return proposal((place||k)+' '+state+' 현황',(place||k)+', 이번 주말 '+state+' 상태는? 사진 날짜와 입장료 확인법',
         '지금 가도 볼 수 있을까? 작년 사진과 이번 주 모습을 구분하고 싶어요.',
-        ['촬영일','사진 날짜','실시간','이번 주','오늘 상태'],
+        ['촬영일','사진 날짜','실시간','이번 주','오늘 상태',state+' 현황',state+' 상황',state+' 상태',state+'율'],
         '사진 속 풍경만으로 이번 주말 모습을 알기는 어렵습니다. 같은 장소에서 언제 찍은 사진인지 먼저 확인해 볼게요.',
         [['촬영일 확인','공식 소식에서 촬영 날짜와 게시 날짜를 구분해 최근 사진의 원문을 연결합니다.'],['어느 구간을 볼까','주요 관람 구간의 상태와 입구까지 동선을 비교합니다.'],['방문 전 점검','방문일 운영 시간, 입장료, 임시 휴무를 공식 안내에서 대조합니다.']],origin);
     }
     const when=fixed?label:'이번 주말';
+    if(!fixed&&/체험/.test(k)&&place){
+      return proposal(place+' 보호자 요금',place+', 아이와 갈 때 보호자 요금도 따로 낼까?',
+        '아이 한 명을 예약하면 함께 들어가는 보호자 비용은 어떻게 계산하나요?',
+        ['보호자','동반 요금','동반 비용','가족 요금','성인 요금','부모 입장료','가족 총액'],
+        '아이만 체험할 때와 보호자도 참여할 때, 예약 화면에서 골라야 하는 인원부터 짚어볼게요.',
+        [['이번 주말 예약이 가능한 곳','지역과 체험명을 확인하고 공식 예약표에 남은 회차와 확인 시각을 적습니다.'],
+        ['동반과 참여는 어떻게 다를까','동반 입장과 직접 참여를 구분하고 나이별 보호자 동행 조건을 공식 안내와 대조합니다.'],
+        ['두 가족의 총액 비교','같은 회차에 아이 한 명과 보호자 한 명 또는 두 명일 때를 표로 비교합니다. 요금 표기가 없으면 무료로 추정하지 않습니다.']],
+        origin+' · 보호자 요금은 방문 전 확인할 질문');
+    }
     return proposal(niche,(place||k)+', '+when+' 당일 예약이 될까? 아이와 갈 때 드는 총비용',
       '지금 예약할 수 있는지, 보호자까지 몇 명분을 결제해야 하는지 알고 싶어요.',
       ['당일 예약','현장 접수','보호자','총비용','동반 요금'],

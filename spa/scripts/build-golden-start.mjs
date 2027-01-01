@@ -63,7 +63,8 @@ export async function warmSamples(keys,fetcher=fetch,signal=AbortSignal.timeout(
 export async function firstPage(feed,fetcher=fetch,now=Date.now()){
   const data=decodeStart(feed,feed.view,now);
   const limit=AbortSignal.timeout(22000);
-  const keys=feed.view==='tomorrow'?titleKeys(data.pool.slice(0,10)):
+  const pairs=feed.view==='tomorrow'?data.pool:[];
+  const keys=feed.view==='tomorrow'?titleKeys(pairs.slice(0,10)):
     reviewOrder(candidates(data.rows,parseSeats(data.seats,feed.at),data.enrich,feed.at),'')
       .slice(0,2*GROUP).map(r=>r.keyword);
   const first=await warmSamples(keys.slice(0,GROUP),fetcher,limit);
@@ -72,7 +73,14 @@ export async function firstPage(feed,fetcher=fetch,now=Date.now()){
   const ready=first.concat(more);
   const done=new Set(ready.map(([keyword])=>keyword));
   const missing=keys.filter(k=>!done.has(k));
-  if(!missing.length||missing.length>GROUP||limit.aborted||(!more.length&&keys.length>GROUP))return ready;
+  if(missing.length>GROUP||limit.aborted||(!more.length&&keys.length>GROUP))return ready;
+  // Never submit half a new comparison or retry the same key twice.
+  for(const pair of pairs.slice(10,15)){
+    const extra=titleKeys([pair]).filter(k=>!done.has(k)&&!missing.includes(k));
+    if(missing.length+extra.length>GROUP)continue;
+    missing.push(...extra);
+  }
+  if(!missing.length)return ready;
   return ready.concat(await warmSamples(missing,fetcher,limit));
 }
 async function build(){
