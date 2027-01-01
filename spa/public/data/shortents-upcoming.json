@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T21:15:37.813Z",
+ "builtAt": "2027-01-01T21:25:41.838Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,12 +11,12 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "나 혼자 산다 이엘",
+   "keyword": "나 혼자 산다 배우 이엘",
    "sources": [
     "daum"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2027-01-01T20:10:00.000Z",
    "exclusive": false,
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2027-01-01T20:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'비상사태 선포·현금 인출 쇄도'…AI 해킹 공포",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-01T21:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414744?sid=104"
+    },
     {
      "title": "AI에 뚫린 美정부…비상사태 선포에 군 병력 투입",
      "press": "kmib.co.kr",
@@ -65,19 +71,45 @@
      "press": "ytn.co.kr",
      "publishedAt": "2027-01-01T20:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002455054?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "영국 담배 판매 금지",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T20:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "영국 ‘흡연 없는 세대’ 실험…2009년생부터 평생 담배 못 산다",
+     "press": "kbmaeil.com",
+     "publishedAt": "2027-01-01T21:18:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20270102500010"
     },
     {
-     "title": "美정부 전산망 노리는 AI 해킹…버지니아 등 5개 주 비상사태 선포",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-01T20:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377142?sid=104"
+     "title": "영국 2009년 이후 출생자, 올해부터 평생 담배 구매 금지",
+     "press": "sidae.com",
+     "publishedAt": "2027-01-01T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001169939?sid=104"
+    },
+    {
+     "title": "영국, 2009년 출생자부터 담배 판매 영구 금지",
+     "press": "g-enews.com",
+     "publishedAt": "2027-01-01T20:44:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2027010205192823988c1ed9d56c_1"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 759,
+  "flagged": 760,
   "matched": 352,
   "avgLeadMin": 527,
   "recent": [
