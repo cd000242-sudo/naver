@@ -8,9 +8,9 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "새해 첫날 현충원 참배하는 이 대통령",
-          "title": "새해 첫날 현충원 참배하는 이 대통령",
-          "rawKeyword": "새해 첫날 현충원 참배하는 이 대통령",
+          "keyword": "새해 첫날 현충원 참배",
+          "title": "새해 첫날 현충원 참배",
+          "rawKeyword": "새해 첫날 현충원 참배",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
@@ -29,11 +29,32 @@
         {
           "id": "naver-2",
           "rank": 2,
+          "keyword": "제주 한림항 어선 화재",
+          "title": "제주 한림항 어선 화재",
+          "rawKeyword": "제주 한림항 어선 화재",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "제주 한림항",
+            "한림항공우주고",
+            "한림항 맛집",
+            "한림항정육식당",
+            "한림항 숙소",
+            "한림항 도선 대합실",
+            "한림항 횟집",
+            "한림항 비양도 배편"
+          ],
+          "expansionSeed": "한림항"
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
           "keyword": "김정은 군수공장 현지지도",
           "title": "김정은 군수공장 현지지도",
           "rawKeyword": "김정은 군수공장 현지지도",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 98,
           "source": "naver",
           "expansions": [
             "김정은",
@@ -48,38 +69,38 @@
           "expansionSeed": "김정"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "12월 기름값 최저",
-          "title": "12월 기름값 최저",
-          "rawKeyword": "12월 기름값 최저",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "12월 달력",
-            "12월 영어로",
-            "12월 축제",
-            "12월 제철음식",
-            "12월 날씨",
-            "12월 여행지 추천",
-            "12월 31일 날씨",
-            "12월 31일 주식장"
-          ],
-          "expansionSeed": "12월"
-        },
-        {
           "id": "naver-4",
           "rank": 4,
-          "keyword": "트럼프 캐나다 자동차 관세",
-          "title": "트럼프 캐나다 자동차 관세",
-          "rawKeyword": "트럼프 캐나다 자동차 관세",
+          "keyword": "서울대 구글 메일 해킹",
+          "title": "서울대 구글 메일 해킹",
+          "rawKeyword": "서울대 구글 메일 해킹",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "naver",
           "expansions": [
-            "트럼프 임기",
+            "구글 해킹",
+            "서울대학교",
+            "서울대학교병원",
+            "서울대 10개 만들기",
+            "서울대 시국선언",
+            "서울대 입학처",
+            "서울대 학생총회",
+            "서울대병원"
+          ],
+          "expansionSeed": "서울대"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "트럼프 쿠바 반공법",
+          "title": "트럼프 쿠바 반공법",
+          "rawKeyword": "트럼프 쿠바 반공법",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
             "트럼프 쿠바",
+            "트럼프 임기",
             "트럼프 탄핵",
             "트럼프 나무위키",
             "트럼프 이란",
@@ -90,130 +111,102 @@
           "expansionSeed": "트럼프"
         },
         {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "한국 야구 2026년 5위 마감",
-          "title": "한국 야구 2026년 5위 마감",
-          "rawKeyword": "한국 야구 2026년 5위 마감",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "한국장학재단",
-            "한국금거래소",
-            "한국은행",
-            "한국시간",
-            "한국외대",
-            "한국전력",
-            "한국사능력검정",
-            "마감 승부사"
-          ],
-          "expansionSeed": "한국"
-        },
-        {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "지난해 수출 1조1931억달러",
-          "title": "지난해 수출 1조1931억달러",
-          "rawKeyword": "지난해 수출 1조1931억달러",
+          "keyword": "꽃사슴 황연주 신기록상 수상",
+          "title": "꽃사슴 황연주 신기록상 수상",
+          "rawKeyword": "꽃사슴 황연주 신기록상 수상",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "지난해마리앙바드",
-            "지난해도",
-            "중고차수출",
-            "수출입은행",
-            "세계 수출 순위",
-            "수출 뜻",
-            "반도체 수출통제",
-            "한국수출입은행"
+            "배구선수 황연주",
+            "황연주 은퇴식",
+            "황연주 가족",
+            "황연주 인스타",
+            "황연주 박경상",
+            "황연주 프로필",
+            "배구 황연주",
+            "황연주 해설"
           ],
-          "expansionSeed": "지난해"
+          "expansionSeed": "황연주"
         },
         {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "비 피 묻은 돈 강행",
-          "title": "비 피 묻은 돈 강행",
-          "rawKeyword": "비 피 묻은 돈 강행",
+          "keyword": "김상환",
+          "title": "김상환",
+          "rawKeyword": "김상환",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "강행하다",
-            "강행군",
-            "강행군 뜻",
-            "강행규정",
-            "강해연",
-            "강해원",
-            "강해영",
-            "강해인"
+            "김상환 헌재소장"
           ],
-          "expansionSeed": "강행"
+          "expansionSeed": "김상환"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "인천국제공항",
-          "title": "인천국제공항",
-          "rawKeyword": "인천국제공항",
+          "keyword": "여자 월드컵",
+          "title": "여자 월드컵",
+          "rawKeyword": "여자 월드컵",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "인천국제공항 1터미널",
-            "인천국제공항 2터미널",
-            "인천국제공항 주차장 예약",
-            "인천국제공항 장기주차장",
-            "인천국제공항공사",
-            "인천국제공항보안",
-            "인천국제공항 주차대행",
-            "인천국제공항 주차"
+            "2027 여자 월드컵",
+            "여자 월드컵 조추첨",
+            "여자 월드컵 조",
+            "여자 월드컵 조편성",
+            "여자 월드컵 나무위키",
+            "여자 월드컵 총상금",
+            "여자 월드컵 순위",
+            "여자 월드컵 트로피"
           ],
-          "expansionSeed": "인천국제공항"
+          "expansionSeed": "여자 월드컵"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "김준수",
-          "title": "김준수",
-          "rawKeyword": "김준수",
+          "keyword": "2027년 띠",
+          "title": "2027년 띠",
+          "rawKeyword": "2027년 띠",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "김준수 국악인",
-            "김준수 갤러리",
-            "김준수 콘서트",
-            "김준수 나무위키",
-            "김준수 뮤지컬",
-            "김준수 연기대상",
-            "kbs 연기대상 김준수",
-            "김준수 갤"
+            "2027년 띠는 무슨 띠",
+            "2027년 띠별 운세",
+            "2027년 띠 색깔",
+            "2027년 띠 해",
+            "2027년 띠 삼재",
+            "2027년 띠 무슨 띠",
+            "올해 띠 2027년 띠",
+            "2027년 띠 운세"
           ],
-          "expansionSeed": "김준수"
+          "expansionSeed": "2027년 띠"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "휘발유 최고가격 해제",
-          "title": "휘발유 최고가격 해제",
-          "rawKeyword": "휘발유 최고가격 해제",
+          "keyword": "용인반도체클러스터",
+          "title": "용인반도체클러스터",
+          "rawKeyword": "용인반도체클러스터",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "휘발유 최고가격제",
-            "최고가격제 해제",
-            "휘발유가격",
-            "휘발유 최저가",
-            "휘발유가격비교",
-            "고급휘발유",
-            "가솔린 휘발유",
-            "무연 휘발유"
+            "용인 반도체 클러스터",
+            "용인 반도체 클러스터 아파트",
+            "용인 반도체 클러스터 위치",
+            "용인 반도체 클러스터 완공",
+            "용인 반도체 클러스터 사고",
+            "용인 반도체 클러스터 삼성",
+            "용인 반도체 클러스터 완공 시기",
+            "용인반도체클러스터 동일하이빌"
           ],
-          "expansionSeed": "휘발유"
+          "expansionSeed": "용인반도체클러스터"
         }
       ]
     },
@@ -224,114 +217,46 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "김민석 조희대 탄핵",
-          "title": "김민석 조희대 탄핵",
-          "rawKeyword": "김민석 조희대 탄핵",
+          "keyword": "한림항 어선 2척 화재",
+          "title": "한림항 어선 2척 화재",
+          "rawKeyword": "한림항 어선 2척 화재",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
           "expansions": [
-            "조희대 탄핵 이유",
-            "조희대 탄핵",
-            "조희대 탄핵 반대",
-            "조희대 탄핵 가결",
-            "김민석 국무총리",
-            "멜로망스 김민석",
-            "김민석 동생",
-            "김민석 사퇴"
+            "제주 한림항",
+            "한림항공우주고",
+            "한림항 맛집",
+            "한림항정육식당",
+            "한림항 숙소",
+            "한림항 도선 대합실",
+            "한림항 횟집",
+            "한림항 비양도 배편"
           ],
-          "expansionSeed": "김민석"
+          "expansionSeed": "한림항"
         },
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "에스파 윈터 2억원 기부",
-          "title": "에스파 윈터 2억원 기부",
-          "rawKeyword": "에스파 윈터 2억원 기부",
+          "keyword": "소지섭 대상",
+          "title": "소지섭 대상",
+          "rawKeyword": "소지섭 대상",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "에스파 윈터",
-            "에스파 나무위키",
-            "에스파 카리나",
-            "에스파 지젤",
-            "에스파 데뷔",
-            "에스파 닝닝",
-            "에스파파",
-            "에스파냐"
+            "소지섭 대상이력"
           ],
-          "expansionSeed": "에스파"
+          "expansionSeed": "소지섭 대상"
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "남궁민 지상파 3사 대상 석권",
-          "title": "남궁민 지상파 3사 대상 석권",
-          "rawKeyword": "남궁민 지상파 3사 대상 석권",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "daum",
-          "expansions": [
-            "남궁민 대상",
-            "남궁민 드라마",
-            "남궁민 와이프",
-            "남궁민 나무위키",
-            "남궁민 진아름",
-            "남궁민 안은진",
-            "남궁민 벌크업",
-            "남궁민 김대명"
-          ],
-          "expansionSeed": "남궁민"
-        },
-        {
-          "id": "daum-4",
-          "rank": 4,
-          "keyword": "대학가 탄핵 규탄",
-          "title": "대학가 탄핵 규탄",
-          "rawKeyword": "대학가 탄핵 규탄",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "daum",
-          "expansions": [
-            "대학가 탄핵 규탄 결의",
-            "대학가 탄핵 규탄 총회",
-            "대학가 탄핵 규탄 확산",
-            "대학가 탄핵 규탄 집회",
-            "대학가 탄핵 규탄 인원",
-            "대학가탄핵규탄 정족수"
-          ],
-          "expansionSeed": "대학가 탄핵 규탄"
-        },
-        {
-          "id": "daum-5",
-          "rank": 5,
-          "keyword": "이 대통령 현충원 참배",
-          "title": "이 대통령 현충원 참배",
-          "rawKeyword": "이 대통령 현충원 참배",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "daum",
-          "expansions": [
-            "역대 대통령 순서",
-            "대통령 임기",
-            "대통령 지지율",
-            "대통령선거",
-            "이재명 대통령 임기",
-            "대통령 월급",
-            "쿠바 대통령",
-            "대통령 순서"
-          ],
-          "expansionSeed": "대통령"
-        },
-        {
-          "id": "daum-6",
-          "rank": 6,
           "keyword": "정승원 FC서울 작별",
           "title": "정승원 FC서울 작별",
           "rawKeyword": "정승원 FC서울 작별",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
+          "priority": 98,
           "source": "daum",
           "expansions": [
             "정승원 이적",
@@ -346,13 +271,34 @@
           "expansionSeed": "정승원"
         },
         {
-          "id": "daum-7",
-          "rank": 7,
+          "id": "daum-4",
+          "rank": 4,
+          "keyword": "한국 수출 역대 최대",
+          "title": "한국 수출 역대 최대",
+          "rawKeyword": "한국 수출 역대 최대",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "daum",
+          "expansions": [
+            "한국수출입은행",
+            "한국장학재단",
+            "한국금거래소",
+            "한국은행",
+            "한국시간",
+            "한국외대",
+            "한국전력",
+            "한국사능력검정"
+          ],
+          "expansionSeed": "한국"
+        },
+        {
+          "id": "daum-5",
+          "rank": 5,
           "keyword": "디스패치",
           "title": "디스패치",
           "rawKeyword": "디스패치",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 96,
           "source": "daum",
           "expansions": [
             "디스패치 1월1일",
@@ -367,67 +313,107 @@
           "expansionSeed": "디스패치"
         },
         {
+          "id": "daum-6",
+          "rank": 6,
+          "keyword": "쯔위 개인 활동 시작",
+          "title": "쯔위 개인 활동 시작",
+          "rawKeyword": "쯔위 개인 활동 시작",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "daum",
+          "expansions": [
+            "쯔위 국적",
+            "쯔위 나무위키",
+            "트와이스 쯔위",
+            "쯔위 재계약",
+            "쯔위프트",
+            "쯔위 드레스",
+            "쯔위 사주",
+            "쯔위 리즈"
+          ],
+          "expansionSeed": "쯔위"
+        },
+        {
+          "id": "daum-7",
+          "rank": 7,
+          "keyword": "이 대통령 현충원 참배",
+          "title": "이 대통령 현충원 참배",
+          "rawKeyword": "이 대통령 현충원 참배",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "daum",
+          "expansions": [
+            "역대 대통령 순서",
+            "대통령 임기",
+            "대통령 지지율",
+            "대통령선거",
+            "이재명 대통령 임기",
+            "대통령 월급",
+            "쿠바 대통령",
+            "대통령 순서"
+          ],
+          "expansionSeed": "대통령"
+        },
+        {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "은퇴요원 관리팀 김도훈 호흡",
-          "title": "은퇴요원 관리팀 김도훈 호흡",
-          "rawKeyword": "은퇴요원 관리팀 김도훈 호흡",
+          "keyword": "약한사람들",
+          "title": "약한사람들",
+          "rawKeyword": "약한사람들",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "은퇴요원+관리팀",
-            "김도훈 배우",
-            "김도훈 투어스",
-            "오나라 김도훈",
-            "김도훈 감독",
-            "김도훈 나무위키",
-            "김도훈 오나라",
-            "배우 김도훈"
+            "하이 코리아: 약한 사람들",
+            "넷플릭스 약한사람들",
+            "약한사람들 김수진",
+            "약한 사람들 나무위키",
+            "약한사람들 한서희",
+            "넷플 약한사람들",
+            "한서희 약한사람들",
+            "약한사람들 감독"
           ],
-          "expansionSeed": "김도훈"
+          "expansionSeed": "약한사람들"
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "가요대제전 미나미 무대",
-          "title": "가요대제전 미나미 무대",
-          "rawKeyword": "가요대제전 미나미 무대",
+          "keyword": "대학가 탄핵 규탄",
+          "title": "대학가 탄핵 규탄",
+          "rawKeyword": "대학가 탄핵 규탄",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "2026 가요대제전",
-            "2026 가요대제전 라인업",
-            "mbc 가요대제전",
-            "가요대제전 방청",
-            "2026 가요대제전 방청",
-            "2026 가요대제전 mbc",
-            "2026 가요대제전 티켓팅",
-            "가요대제전 라인업"
+            "대학가 탄핵 규탄 결의",
+            "대학가 탄핵 규탄 총회",
+            "대학가 탄핵 규탄 확산",
+            "대학가 탄핵 규탄 집회",
+            "대학가 탄핵 규탄 인원",
+            "대학가탄핵규탄 정족수"
           ],
-          "expansionSeed": "가요대제전"
+          "expansionSeed": "대학가 탄핵 규탄"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "이재명 신년사",
-          "title": "이재명 신년사",
-          "rawKeyword": "이재명 신년사",
+          "keyword": "남궁민 3사 대상 석권",
+          "title": "남궁민 3사 대상 석권",
+          "rawKeyword": "남궁민 3사 대상 석권",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "이재명 지지율",
-            "이재명 탄핵",
-            "이재명 임기",
-            "이재명 대통령",
-            "이재명 탄핵 집회",
-            "이재명 재판",
-            "이재명 계엄",
-            "이재명 형"
+            "남궁민 대상",
+            "3사 연예대상",
+            "3사 대상",
+            "남궁민 드라마",
+            "남궁민 와이프",
+            "남궁민 나무위키",
+            "남궁민 진아름",
+            "남궁민 안은진"
           ],
-          "expansionSeed": "이재명"
+          "expansionSeed": "남궁민"
         }
       ]
     },
@@ -438,100 +424,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "비 피 돈 비판에도",
-          "title": "비 피 돈 비판에도",
-          "rawKeyword": "비 피 돈 비판에도",
+          "keyword": "새해 첫날 현충원",
+          "title": "새해 첫날 현충원",
+          "rawKeyword": "새해 첫날 현충원",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "비판에 뜻"
+            "새해첫날",
+            "새해 첫날 음식",
+            "새해 첫날 데이트",
+            "새해 첫날 노래",
+            "새해 첫날 날씨",
+            "새해 인사말",
+            "2027년 새해인사",
+            "새해 카운트다운"
           ],
-          "expansionSeed": "비판에"
+          "expansionSeed": "새해"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "권오갑 총재 건전화",
-          "title": "권오갑 총재 건전화",
-          "rawKeyword": "권오갑 총재 건전화",
+          "keyword": "디스패치",
+          "title": "디스패치",
+          "rawKeyword": "디스패치",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "유통질서건전화",
-            "건전화폐",
-            "건전화 뜻",
-            "통신건전화",
-            "한국은행 총재",
-            "총재 뜻",
-            "한은총재",
-            "신현송총재"
+            "디스패치 1월1일",
+            "디스패치 열애설",
+            "디스패치 뜻",
+            "1월1일 디스패치",
+            "프렌치 디스패치",
+            "태연 백현 디스패치",
+            "2026 디스패치",
+            "장원영 디스패치"
           ],
-          "expansionSeed": "건전화"
+          "expansionSeed": "디스패치"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "회장 AI 성장",
-          "title": "회장 AI 성장",
-          "rawKeyword": "회장 AI 성장",
+          "keyword": "김정은 군수공장 현지지도",
+          "title": "김정은 군수공장 현지지도",
+          "rawKeyword": "김정은 군수공장 현지지도",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "신입사원 강회장",
-            "신세계 회장",
-            "조석래회장",
-            "김정률 회장",
-            "효성 회장",
-            "삼양 회장",
-            "한화 회장",
-            "육회장"
+            "김정은",
+            "현지지도 뜻",
+            "군수공장 뜻",
+            "김정우",
+            "김정현",
+            "김정진",
+            "김정우 배우",
+            "김정률"
           ],
-          "expansionSeed": "회장"
+          "expansionSeed": "김정"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "부자 이재용 95위",
-          "title": "부자 이재용 95위",
-          "rawKeyword": "부자 이재용 95위",
+          "keyword": "꽃사슴 황연주 신기록상",
+          "title": "꽃사슴 황연주 신기록상",
+          "rawKeyword": "꽃사슴 황연주 신기록상",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "이재용 와이프",
-            "이재용 자녀",
-            "이재용 임세령",
-            "이재용 나무위키",
-            "이재용 립밤",
-            "이재용 이건희",
-            "이재용 신발",
-            "이재용 차"
+            "배구선수 황연주",
+            "황연주 은퇴식",
+            "황연주 가족",
+            "황연주 인스타",
+            "황연주 박경상",
+            "황연주 프로필",
+            "배구 황연주",
+            "황연주 해설"
           ],
-          "expansionSeed": "이재용"
+          "expansionSeed": "황연주"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "차예련 주상욱 언급",
-          "title": "차예련 주상욱 언급",
-          "rawKeyword": "차예련 주상욱 언급",
+          "keyword": "제주 어선 화재",
+          "title": "제주 어선 화재",
+          "rawKeyword": "제주 어선 화재",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "주상욱 차예련",
-            "차예련 주상욱",
-            "차예련 김치찜",
-            "차예련 계란찜",
-            "차예련 나무위키",
-            "차예련 사주",
-            "차예련 본명",
-            "차예련 두부조림"
+            "제주 날씨",
+            "제주항공",
+            "제주 항공권",
+            "제주 렌트카",
+            "제주 가볼만한곳",
+            "제주도 날씨",
+            "제주 맛집",
+            "제주공항"
           ],
-          "expansionSeed": "차예련"
+          "expansionSeed": "제주"
         }
       ]
     },
@@ -1618,11 +1611,127 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "김소현♥손준호, '0.1% 영재' 아들과 해돋이 여행..행복한 가족",
+          "title": "김소현♥손준호, '0.1% 영재' 아들과 해돋이 여행..행복한 가족",
+          "rawKeyword": "김소현♥손준호, '0.1% 영재' 아들과 해돋이 여행..행복한 가족",
+          "description": "스타뉴스 최신 기사 · 김소현♥손준호, '0.1% 영재' 아들과 해돋이 여행..행복한 가족",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010110340098106",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "해돋이",
+            "해돋이 명소",
+            "해돋이 시간",
+            "서울 해돋이 명소",
+            "동해 해돋이 명소",
+            "부산 해돋이 명소",
+            "해돋이힐링센터",
+            "해돋이 날씨"
+          ],
+          "expansionSeed": "영재",
+          "ago": "7분 전",
+          "agoMinutes": 7,
+          "publishedLabel": "2027-01-01T03:00:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010110340098106_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "김소현♥손준호, '0.1% 영재' 아들과 해돋이 여행..행복한 가족 최신 이슈와 핵심 내용 정리",
+              "home": "김소현♥손준호, '0.1% 영재' 아들과 해돋이 여행..행복한 가족, 김소현♥손준호, '0.1% 영재' 아들과 해돋이 여행..행복한 가족 관련 확인할 점",
+              "topic": "김소현♥손준호, '0.1% 영재' 아들과 해돋이 여행..행복한 가족",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 김소현♥손준호, '0.1% 영재' 아들과 해돋이 여행..행복한 가족",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010110340098106",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010110340098106_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "김소현♥손준호, '0.1% 영재' 아들과 해돋이 여행..행복한 가족"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2027-01-01T03:09:05.525Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "'꽃보다 남자' 무대 선 문상민, 직접 찍은 'AAA 2026' 필름 사진 공개",
+          "title": "'꽃보다 남자' 무대 선 문상민, 직접 찍은 'AAA 2026' 필름 사진 공개",
+          "rawKeyword": "'꽃보다 남자' 무대 선 문상민, 직접 찍은 'AAA 2026' 필름 사진 공개",
+          "description": "스타뉴스 최신 기사 · '꽃보다 남자' 무대 선 문상민, 직접 찍은 'AAA 2026' 필름 사진 공개",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010111454371383",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "가요무대",
+            "무대뽀",
+            "가요무대출연진",
+            "연말무대",
+            "실조찬 무대인사",
+            "가요무대김동건",
+            "무대인사",
+            "수지 무대인사"
+          ],
+          "expansionSeed": "문상민",
+          "ago": "21분 전",
+          "agoMinutes": 21,
+          "publishedLabel": "2027-01-01T02:46:44.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010111454371383_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'꽃보다 남자' 무대 선 문상민, 직접 찍은 'AAA 2026' 필름 사진 공개 최신 이슈와 핵심 내용 정리",
+              "home": "'꽃보다 남자' 무대 선 문상민, 직접 찍은 'AAA 2026' 필름 사진 공개, '꽃보다 남자' 무대 선 문상민, 직접 찍은 'AAA 2026' 필름 사진 공개 관련 확인할 점",
+              "topic": "'꽃보다 남자' 무대 선 문상민, 직접 찍은 'AAA 2026' 필름 사진 공개",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '꽃보다 남자' 무대 선 문상민, 직접 찍은 'AAA 2026' 필름 사진 공개",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010111454371383",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010111454371383_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'꽃보다 남자' 무대 선 문상민, 직접 찍은 'AAA 2026' 필름 사진 공개"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2027-01-01T03:09:05.525Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
           "keyword": "김유정의 필름엔 뭐가 담겼을까? 'AAA 2026' 대상 받은 날의 기록",
           "title": "김유정의 필름엔 뭐가 담겼을까? 'AAA 2026' 대상 받은 날의 기록",
           "rawKeyword": "김유정의 필름엔 뭐가 담겼을까? 'AAA 2026' 대상 받은 날의 기록",
           "description": "스타뉴스 최신 기사 · 김유정의 필름엔 뭐가 담겼을까? 'AAA 2026' 대상 받은 날의 기록",
-          "priority": 100,
+          "priority": 98,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010111043371002",
           "sourceLabel": "스타뉴스",
@@ -1637,8 +1746,8 @@
             "kbs 연예대상"
           ],
           "expansionSeed": "김유정",
-          "ago": "2분 전",
-          "agoMinutes": 2,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2027-01-01T02:05:46.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010111043371002_1.jpg",
           "insight": {
@@ -1674,13 +1783,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "안은진, '다른 연애로 2관왕'",
           "title": "안은진, '다른 연애로 2관왕'",
           "rawKeyword": "안은진, '다른 연애로 2관왕'",
           "description": "스타뉴스 최신 기사 · 안은진, '다른 연애로 2관왕'",
-          "priority": 99,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010110534417935",
           "sourceLabel": "스타뉴스",
@@ -1695,8 +1804,8 @@
             "이상이 안은진"
           ],
           "expansionSeed": "안은진",
-          "ago": "12분 전",
-          "agoMinutes": 12,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2027-01-01T01:55:10.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010110534417935_1.jpg",
           "insight": {
@@ -1732,13 +1841,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "이하이♥도끼, 쇼핑 중 다정한 키스 포착..2027년 결혼 임박설 '솔솔'",
           "title": "이하이♥도끼, 쇼핑 중 다정한 키스 포착..2027년 결혼 임박설 '솔솔'",
           "rawKeyword": "이하이♥도끼, 쇼핑 중 다정한 키스 포착..2027년 결혼 임박설 '솔솔'",
           "description": "스타뉴스 최신 기사 · 이하이♥도끼, 쇼핑 중 다정한 키스 포착..2027년 결혼 임박설 '솔솔'",
-          "priority": 98,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010110444656684",
           "sourceLabel": "스타뉴스",
@@ -1753,8 +1862,8 @@
             "우체국쇼핑"
           ],
           "expansionSeed": "쇼핑",
-          "ago": "13분 전",
-          "agoMinutes": 13,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2027-01-01T01:54:14.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010110444656684_1.jpg",
           "insight": {
@@ -1790,13 +1899,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "남지현, '홍복조가 훔친 트로피 3개'",
           "title": "남지현, '홍복조가 훔친 트로피 3개'",
           "rawKeyword": "남지현, '홍복조가 훔친 트로피 3개'",
           "description": "스타뉴스 최신 기사 · 남지현, '홍복조가 훔친 트로피 3개'",
-          "priority": 97,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010110523127985",
           "sourceLabel": "스타뉴스",
@@ -1811,8 +1920,8 @@
             "남지현 심은경"
           ],
           "expansionSeed": "남지현",
-          "ago": "14분 전",
-          "agoMinutes": 14,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2027-01-01T01:53:41.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010110523127985_1.jpg",
           "insight": {
@@ -1848,13 +1957,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "하석진, '최우수상도 베커상도 접수'",
           "title": "하석진, '최우수상도 베커상도 접수'",
           "rawKeyword": "하석진, '최우수상도 베커상도 접수'",
           "description": "스타뉴스 최신 기사 · 하석진, '최우수상도 베커상도 접수'",
-          "priority": 96,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010110511237328",
           "sourceLabel": "스타뉴스",
@@ -1869,8 +1978,8 @@
             "이시원 하석진"
           ],
           "expansionSeed": "하석진",
-          "ago": "15분 전",
-          "agoMinutes": 15,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2027-01-01T01:52:27.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010110511237328_1.jpg",
           "insight": {
@@ -1906,13 +2015,13 @@
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "장혁, '대길에서 연개소문까지 16년'",
           "title": "장혁, '대길에서 연개소문까지 16년'",
           "rawKeyword": "장혁, '대길에서 연개소문까지 16년'",
           "description": "스타뉴스 최신 기사 · 장혁, '대길에서 연개소문까지 16년'",
-          "priority": 95,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010110495396804",
           "sourceLabel": "스타뉴스",
@@ -1927,8 +2036,8 @@
             "문무 장혁"
           ],
           "expansionSeed": "장혁",
-          "ago": "16분 전",
-          "agoMinutes": 16,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2027-01-01T01:51:09.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010110495396804_1.jpg",
           "insight": {
@@ -1964,13 +2073,13 @@
           }
         },
         {
-          "id": "issue-7",
-          "rank": 7,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "남궁민, 'KBS 연기 대상으로 완성한 그랜드슬램'",
           "title": "남궁민, 'KBS 연기 대상으로 완성한 그랜드슬램'",
           "rawKeyword": "남궁민, 'KBS 연기 대상으로 완성한 그랜드슬램'",
           "description": "스타뉴스 최신 기사 · 남궁민, 'KBS 연기 대상으로 완성한 그랜드슬램'",
-          "priority": 94,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010110430859124",
           "sourceLabel": "스타뉴스",
@@ -1985,8 +2094,8 @@
             "남궁민 벌크업"
           ],
           "expansionSeed": "남궁민",
-          "ago": "18분 전",
-          "agoMinutes": 18,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2027-01-01T01:49:49.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010110430859124_1.jpg",
           "insight": {
@@ -2022,13 +2131,13 @@
           }
         },
         {
-          "id": "issue-8",
-          "rank": 8,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "이서진 결국..한지민 앞에서 무릎 꿇었다..사건의 전말",
           "title": "이서진 결국..한지민 앞에서 무릎 꿇었다..사건의 전말",
           "rawKeyword": "이서진 결국..한지민 앞에서 무릎 꿇었다..사건의 전말",
           "description": "스타뉴스 최신 기사 · 이서진 결국..한지민 앞에서 무릎 꿇었다..사건의 전말",
-          "priority": 93,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2027/01/01/2027010109544559705",
           "sourceLabel": "스타뉴스",
@@ -2043,8 +2152,8 @@
             "이서진 가방"
           ],
           "expansionSeed": "이서진",
-          "ago": "40분 전",
-          "agoMinutes": 40,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2027-01-01T01:27:39.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010109544559705_1.jpg",
           "insight": {
@@ -2078,125 +2187,9 @@
             "extraction": "playwright",
             "collectedAt": "2027-01-01T02:09:34.898Z"
           }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "'적게 일하고 돈은 많이 버세요!!' KBS연기대상 스타들의 새해 인사",
-          "title": "'적게 일하고 돈은 많이 버세요!!' KBS연기대상 스타들의 새해 인사",
-          "rawKeyword": "'적게 일하고 돈은 많이 버세요!!' KBS연기대상 스타들의 새해 인사",
-          "description": "스타뉴스 최신 기사 · '적게 일하고 돈은 많이 버세요!!' KBS연기대상 스타들의 새해 인사",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010110011077355",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "새해 인사말",
-            "새해인사",
-            "더 많이 더 적게",
-            "디시인사이드",
-            "인사돌",
-            "디시인사이드갤",
-            "인사동",
-            "인사혁신처"
-          ],
-          "expansionSeed": "적게",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2027-01-01T01:02:09.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010110011077355_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'적게 일하고 돈은 많이 버세요!!' KBS연기대상 스타들의 새해 인사 최신 이슈와 핵심 내용 정리",
-              "home": "'적게 일하고 돈은 많이 버세요!!' KBS연기대상 스타들의 새해 인사, '적게 일하고 돈은 많이 버세요!!' KBS연기대상 스타들의 새해 인사 관련 확인할 점",
-              "topic": "'적게 일하고 돈은 많이 버세요!!' KBS연기대상 스타들의 새해 인사",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '적게 일하고 돈은 많이 버세요!!' KBS연기대상 스타들의 새해 인사",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010110011077355",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010110011077355_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'적게 일하고 돈은 많이 버세요!!' KBS연기대상 스타들의 새해 인사"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2027-01-01T02:09:34.898Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "MC몽, 결혼식 하나? 하루 남았는데..\"결혼은 없던 일\" 황급히 다시 해명 \"해킹\"",
-          "title": "MC몽, 결혼식 하나? 하루 남았는데..\"결혼은 없던 일\" 황급히 다시 해명 \"해킹\"",
-          "rawKeyword": "MC몽, 결혼식 하나? 하루 남았는데..\"결혼은 없던 일\" 황급히 다시 해명 \"해킹\"",
-          "description": "스타뉴스 최신 기사 · MC몽, 결혼식 하나? 하루 남았는데..\"결혼은 없던 일\" 황급히 다시 해명 \"해킹\"",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2027/01/01/2027010109313594284",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "황급히 뜻",
-            "황급히 황급히",
-            "mc몽",
-            "mc몽 와이프",
-            "mc몽 콘서트",
-            "mc몽 차가원",
-            "mc몽 이빨",
-            "mc몽 노래"
-          ],
-          "expansionSeed": "황급히",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2027-01-01T00:46:52.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010109313594284_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "MC몽, 결혼식 하나? 하루 남았는데..\"결혼은 없던 일\" 황급히 다시 해명 \"해킹\" 최신 이슈와 핵심 내용 정리",
-              "home": "MC몽, 결혼식 하나? 하루 남았는데..\"결혼은 없던 일\" 황급히 다시 해명 \"해킹\", MC몽, 결혼식 하나? 하루 남았는데..\"결혼은 없던 일\" 황급히 다시 해명 \"해킹\" 관련 확인할 점",
-              "topic": "MC몽, 결혼식 하나? 하루 남았는데..\"결혼은 없던 일\" 황급히 다시 해명 \"해킹\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · MC몽, 결혼식 하나? 하루 남았는데..\"결혼은 없던 일\" 황급히 다시 해명 \"해킹\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2027/01/01/2027010109313594284",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2027/01/2027010109313594284_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "MC몽, 결혼식 하나? 하루 남았는데..\"결혼은 없던 일\" 황급히 다시 해명 \"해킹\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2027-01-01T02:09:34.898Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2027-01-01T02:11:45.168Z"
+  "updatedAt": "2027-01-01T03:10:52.963Z"
 }
