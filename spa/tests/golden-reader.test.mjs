@@ -90,6 +90,44 @@ test('a vague question without a clear anchor must not support specific claims',
  const r={keyword:'서비스 후기',topic:'앱',kinTop:[q('서비스 궁금해요')],enrich:{solves:['출금이 가능한가 → 최소액·수단·지급일 확인']}};
  assert(!readerPlan(r,titles));
 });
+const pillow={keyword:'모니브 베개 단점',topic:'상품리뷰',
+  enrich:{solves:['남대문과 공구 중 어디서 살지 고민 → 가격·구성·반품 조건을 나란히 비교']},
+  subKeywords:[{keyword:'모니브 베개 후기',searchVolume:320},{keyword:'모니브 베개 남대문 가격',searchVolume:40}]};
+const reviews=Array.from({length:10},(_,i)=>'모니브 베개 내돈내산 후기 '+i);
+test('a store or discount query cannot explain a reader asking about disadvantages',()=>{
+  assert(!readerPlan(pillow,reviews));
+  for (const name of ['모니브 베개','작은집 가습기','하루 의자']) {
+    const item={...pillow,keyword:name+' 단점',subKeywords:[{keyword:name+' 남대문 할인',searchVolume:9500}]};
+    assert(!planAngle(item,reviews).confidence);
+    assert(!planAngle({...item,subKeywords:[{keyword:item.keyword+' 남대문 할인',searchVolume:9500}]},reviews).confidence);
+  }
+});
+test('a concrete concern and a separate return query yield an actionable buying decision',()=>{
+  const item={...pillow,extra:{items:[
+    {keyword:'모니브 베개 비추',searchVolume:110},{keyword:'모니브 베개 반품',searchVolume:20}]}};
+  const angle=readerPlan(item,reviews);
+  assert.match(angle.title,/모니브 베개 단점,.*반품/);
+  assert.doesNotMatch(angle.title,/남대문|가격|공구/);
+  const b=compileBrief({...item,angle,titles:reviews});
+  assert.match(b.source,/비추.*110.*반품.*20/);
+  assert.match(b.focus,/후기/);assert.doesNotMatch(b.contrast,/리필/);
+  assert.match(b.lead,/높이/);assert.match(b.copy,/개봉/);
+  assert.match(b.outline[0].text,/모델/);
+  const noReturn={...item,extra:{items:item.extra.items.slice(0,1)}};
+  assert.doesNotMatch(readerPlan(noReturn,reviews)?.title||'',/반품/);
+  const crowded=reviews.map((t,i)=>i<3?t+' 반품':t);
+  assert.doesNotMatch(readerPlan(item,crowded)?.title||'',/반품/);
+});
+test('an explicit request for documents should not be answered with broad eligibility criteria',()=>{
+  const item={keyword:'바다 지원금 서류',topic:'경제',subKeywords:[{keyword:'바다 지원금 대상',searchVolume:910}]};
+  assert(!planAngle(item,reviews).confidence);
+  assert.match(readerPlan({...item,kinTop:[q('바다 지원금 증빙은 어디서 발급하나요?')]},reviews).title,/발급/);
+});
+test('a request for eligibility cannot be answered by documentation demand alone',()=>{
+  const item={keyword:'바다 지원금 자격',topic:'경제',subKeywords:[{keyword:'바다 지원금 서류',searchVolume:990}]};
+  assert(!planAngle(item,reviews).confidence);
+  assert.match(readerPlan({...item,subKeywords:[{keyword:'바다 지원금 소득 조건',searchVolume:60}]},reviews).title,/조건/);
+});
 test('a comparison particle or adjective cannot be its own topic',()=>{
  for(const [keyword,word] of [['환장 RPG','비슷한 게임'],['토장 된장 차이','토장과'],['석박지 깍두기 차이','깍두기랑 무슨']]){
    const r={keyword,kinTop:[q(keyword+' '+word+' 알려주세요')],enrich:{solves:[word+' 궁금 → 재료·모양·절임 비교']}};

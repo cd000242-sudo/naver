@@ -4,7 +4,22 @@ const clean=v=>typeof v==='string'?v.trim().replace(/\s+/g,' '):'';
 const compact=s=>clean(s).toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 const list=x=>Array.isArray(x)?x:[];
 const safe=s=>s.length<=130 && !/https?:|[<>]|010[-.\s]?\d{3,4}|@\w+[.]|무조건|완치|확정수익/.test(s);
-const modifiers=/^(?:\d{4}|가격|단점|신청|후기|장점|사용법|장단점|지원금|비용|요금|요금제|무료|사전예약|날짜|비교|방법|예약|환불|렌터카|vod|ott|추천|일정|주차|대상|신청방법)$/i;
+const modifiers=/^(?:\d{4}|가격|단점|신청|후기|장점|사용법|장단점|지원금|비용|요금|요금제|무료|사전예약|날짜|비교|방법|예약|환불|렌터카|vod|ott|추천|일정|주차|대상|신청방법|서류|준비물|증빙|해지|취소|반품|자격)$/i;
+// Sharing a product or programme name does not establish the same task.
+// Keep broad exploratory queries open, but respect an explicit decision.
+function sameTask(keyword,text) {
+  const kw=compact(keyword);
+  const related=compact(text);
+  if(/단점$|비추$/.test(kw)){
+    if(/와이퍼/.test(kw)&&/리필|고무만|교체|호환|규격|어댑터|차종|연식|사이즈/.test(related))return true;
+    return /단점|비추|불편|불만|후회|안맞|반품|불량|고장|소음|누수/.test(related.replace(kw,''));
+  }
+  if(/자격$|신청대상$/.test(kw))return /자격|대상|조건|소득|해당|중복|제외|신청가능/.test(related);
+  if(/서류$|준비물$|증빙$/.test(kw))return /서류|증빙|발급|제출|준비물/.test(related);
+  if(/환불$|해지$|취소$|반품$/.test(kw))return /취소|환불|해지|반품|자동결제|철회/.test(related);
+  if(/주차$/.test(kw))return /주차|만차|주차비|대중교통/.test(related);
+  return true;
+}
 function sameSubject(kw,text) {
   const years=kw.match(/20\d{2}/g)||[];
   if(years.length && (text.match(/20\d{2}/g)||[]).some(year=>!years.includes(year)))return false;
@@ -22,7 +37,7 @@ export function readerSources(item) {
   const sources=[],seen=new Set();
   const add=(text,record)=>{
     const id=(record.question?'q:':'v:')+compact(text);
-    if(!text||!safe(text)||compact(text)===compact(item.keyword)||seen.has(id)||!sameSubject(item.keyword,text))return;
+    if(!text||!safe(text)||compact(text)===compact(item.keyword)||seen.has(id)||!sameSubject(item.keyword,text)||!sameTask(item.keyword,text))return;
     seen.add(id); sources.push({text,...record});
   };
   for(const q of [...list(item.enrich?.kinQuestions),...list(item.kinTop),...list(item.extra?.questions)]){
@@ -92,12 +107,12 @@ export function readerPlan(item,titles) {
     if(!evidence)continue;
     const base=titles.filter(t=>g.count.test(compact(t)));
     const secondary=g.secondary && evidenceFor(sources.filter(s=>s.text!==evidence.word&&s.text!==evidence.question?.title),g.secondary);
-    if(g.secondary && (base.length<3||!secondary?.volume||!evidence.volume))continue;
+    if(g.secondary && (!secondary?.volume||!evidence.volume||g.detail&&base.length<3))continue;
     const mentions=g.detail?base.filter(t=>g.detail.test(compact(t))).length:base.length;
     const title=item.keyword+', '+g.headline;
     if(mentions>2||titles.some(t=>titleKey(t)===titleKey(title)))continue;
     matches.push({...evidence,title,angle:g.need,need:g.need,lead:g.lead,terms:g.terms,mentions,
-      secondary,base:base.length,
+      secondary,base:base.length,narrowed:!!g.detail,
       headings:g.sections.map(([name])=>name),steps:g.sections.map(([,body])=>body)});
   }
   return matches.sort((a,b)=>(b.confidence-b.mentions*.6)-(a.confidence-a.mentions*.6))[0]||checklistPlan(item,titles,sources);
@@ -141,7 +156,7 @@ export function compileBrief({angle:a,keyword,titles}) {
   const need=a.need||a.question?.title||a.angle;
   const signals=[a,a.secondary].filter(v=>v?.word&&v.volume).map(v=>'‘'+v.word+'’ 월 '+v.volume.toLocaleString('ko-KR')+'회');
   const source=signals.length?'관련 검색어 '+signals.join(' · '):'';
-  const contrast=a.secondary?'리필이나 고무만 교체하는 표현이 '+a.base+'개에 나오지만, 그중 교체 방법이나 순서까지 내건 제목은 '+a.mentions+'개입니다.':
+  const contrast=a.narrowed?'리필이나 고무만 교체하는 표현이 '+a.base+'개에 나오지만, 그중 교체 방법이나 순서까지 내건 제목은 '+a.mentions+'개입니다.':
     '‘'+a.terms+'’ 중 한 가지라도 언급한 제목은 '+a.mentions+'개입니다.';
   const lead=a.lead||'‘'+keyword+'’ 검색에서 먼저 짚어볼 부분은 '+a.angle+'입니다. '+(a.word?'특히 ‘'+a.word+'’도 함께 확인해 보겠습니다.':'확인한 내용과 조건에 따라 달라지는 부분을 나눠 살펴봅니다.');
   const outline=a.steps.map((text,i)=>({heading:a.headings?.[i]||[keyword+' 핵심 질문',a.angle,'예외와 확인 방법'][i],text}));
