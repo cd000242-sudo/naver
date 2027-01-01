@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T17:34:15.647Z",
+ "builtAt": "2027-01-01T17:54:21.870Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,42 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
- "candidates": [
-  {
-   "keyword": "엄지성",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2027-01-01T16:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'7G 6골 2도움' 엄지성, 새해 첫 경기부터 골 폭발…스완지 5경기 무승 ...",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-01T17:28:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000003"
-    },
-    {
-     "title": "[ec.review] '환상 감아차기' 엄지성 리그 8호골 폭발! 스완지, 찰튼에 3...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2027-01-01T16:59:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000092251"
-    },
-    {
-     "title": "'환상 감아차기' 엄지성, 리그 8호골 폭발!...5경기 연속 공격 포인트 성...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2027-01-01T16:22:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000092249"
-    }
-   ]
-  }
- ],
+ "measured": 24,
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 758,
