@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T15:23:27.265Z",
+ "builtAt": "2027-01-01T15:33:30.964Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "서울역 KTX 선로 사고",
    "sources": [
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 2,
-   "press": 30,
-   "firstArticleAt": "2027-01-01T13:54:00.000Z",
+   "articles90": 24,
+   "recent20": 1,
+   "press": 22,
+   "firstArticleAt": "2027-01-01T14:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,6 +43,102 @@
    ]
   },
   {
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2027-01-01T14:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'나혼산' 이엘, 냉털 우동으로 0.5 배속 저녁식사...여유로운 하루 마무...",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-01T15:18:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794222"
+    },
+    {
+     "title": "\"이소라를 말해야 했는데..\" 김신영, 초보DJ 이엘 앞 '아찔' 실수담 오픈",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-01T15:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005661133"
+    },
+    {
+     "title": "이엘, '여자 코쿤'의 등장...코쿤도 인정 \"똑같다\" (나 혼자 산다)",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-01T15:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095356"
+    }
+   ]
+  },
+  {
+   "keyword": "고막남친 배우 현봉식 임영웅",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T14:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'더 시즌즈' 고막남친 현봉식·임영웅 절친…신년 특집 눈길",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-01T15:30:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640657"
+    },
+    {
+     "title": "[더 시즌즈-성시경의 고막남친] ‘슬픈 인연’ 임영웅X성시경 고막 호강...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2027-01-01T15:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082872"
+    },
+    {
+     "title": "임영웅 ‘미니콘서트’ 된 ‘더 시즌즈’…성시경과 ‘슬픈 인연’·현...",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-01T15:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001152115"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너2",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T14:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 차은경·강혜성·전은호, 법무법인 리봄 사수 나섰다…박해...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-01T15:30:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640655"
+    },
+    {
+     "title": "장나라, '2026 SBS 연기대상' 최우수연기상…'굿파트너2'로 \"잘 끝내는 게...",
+     "press": "jemin.com",
+     "publishedAt": "2027-01-01T15:24:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856808"
+    },
+    {
+     "title": "'굿파트너2' 장나라, 127명 의뢰인 '개인정보 유출 사건'…박해진 녹음...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-01T15:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791510"
+    }
+   ]
+  },
+  {
    "keyword": "ai 데이터 센터",
    "sources": [
     "google"
@@ -55,126 +151,61 @@
    "capped": false,
    "samples": [
     {
-     "title": "美데이터센터, 전력망 비용 부담 떠안는다...블루웨이브發 정책 현실화",
-     "press": "theguru.co.kr",
-     "publishedAt": "2027-01-01T15:02:00.000Z",
-     "link": "https://www.theguru.co.kr/news/article.html?no=111641"
-    },
-    {
      "title": "AI 투자 더 늘어난다…데이터센터 암초에도 K반도체는 ‘이상 무’",
      "press": "joongang.co.kr",
      "publishedAt": "2027-01-01T15:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/353/0000057813?sid=101"
     },
     {
-     "title": "[김대호 진단] 미리 가 본 CES 2027... 인공지능 AI 운명의 갈림길",
-     "press": "g-enews.com",
+     "title": "美데이터센터, 전력망 비용 부담 떠안는다...블루웨이브發 정책 현실화",
+     "press": "theguru.co.kr",
+     "publishedAt": "2027-01-01T15:02:00.000Z",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111641"
+    },
+    {
+     "title": "스페이스X, 연환산 매출 1조 달러 도전…스타링크·AI 인프라 성장 가속",
+     "press": "thefairnews.co.kr",
      "publishedAt": "2027-01-01T15:00:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612261115204453906806b77b_1"
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99583"
     }
    ]
   },
   {
-   "keyword": "굿파트너2",
+   "keyword": "이엘 라디오",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T14:16:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T14:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'굿파트너2' 장나라, 127명 의뢰인 '개인정보 유출 사건'…박해진 녹음...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-01T15:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791510"
+     "title": "\"이소라를 말해야 했는데..\" 김신영, 초보DJ 이엘 앞 '아찔' 실수담 오픈",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-01T15:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005661133"
     },
     {
-     "title": "‘굿파트너2’ 권해효, 친딸 장나라에 보복하고 ‘활짝’ 웃었다…비정...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2027-01-01T15:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001157824"
+     "title": "전현무 \"라디오 절대 지각하면 안돼\"…이엘에게 경험담 고백",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-01T15:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009377108"
     },
     {
-     "title": "'굿파트너2' 권해효, 불륜녀 이항나 손절…\"3000만원 위자료+생활비 달라...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-01T14:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791507"
-    }
-   ]
-  },
-  {
-   "keyword": "성시경의 고막남친",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T14:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[더 시즌즈-성시경의 고막남친] ‘슬픈 인연’ 임영웅X성시경 고막 호강...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2027-01-01T15:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082872"
-    },
-    {
-     "title": "임영웅, 절친 현봉식 향한 애정..\"동네 형 같아요\"[고막남친]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2027-01-01T15:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003499628"
-    },
-    {
-     "title": "[더 시즌즈-성시경의 고막남친] “왜 이렇게 잘 불러?” 성시경 동공지...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2027-01-01T14:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082870"
-    }
-   ]
-  },
-  {
-   "keyword": "현금",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T13:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "모든 자산, 물가보다 올랐다…김영익 교수 \"현금 쥐고 있어선 안 돼\"",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T15:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419773?sid=101"
-    },
-    {
-     "title": "[사설]양극화 해소에 등장한 ‘기본시리즈’… ‘현금 살포’ 변질 안 ...",
-     "press": "donga.com",
-     "publishedAt": "2027-01-01T14:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003774036?sid=110"
-    },
-    {
-     "title": "'스타일난다' 6000억에 팔더니…김소희, 성수동 빌딩 470억 전액 현금 매...",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T13:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462832?sid=101"
+     "title": "박하선 자리 꿰찬 이엘, 하차 새출발 김신영 앞 안정감 자랑 “출입증 ...",
+     "press": "newsen.com",
+     "publishedAt": "2027-01-01T15:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001202213"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 751,
+  "flagged": 753,
   "matched": 339,
   "avgLeadMin": 479,
   "recent": [
