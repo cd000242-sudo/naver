@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T10:21:13.310Z",
+ "builtAt": "2027-01-01T10:31:18.923Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,55 @@
  "measured": 27,
  "candidates": [
   {
+   "keyword": "SOOP 창단 첫 연승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 18,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2027-01-01T09:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SOOP 창단 첫 연승·친정팀 GS 상대 첫 승…유가람 \"기쁨 두 배\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-01T10:26:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/001/0016531853"
+    },
+    {
+     "title": "프로배구 대한항공, 새해 첫날 삼성화재 완파...SOOP, 창단 첫 2연승",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T10:18:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/052/0002454938"
+    },
+    {
+     "title": "'이변 발생' 신생팀 창단 첫 연승 제물...유서연 선발 카드 실패→사령...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2027-01-01T10:09:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/117/0004137770"
+    }
+   ]
+  },
+  {
    "keyword": "한준호 서울대 철학과 행안부 사과",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 12,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2027-01-01T08:52:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2027-01-01T09:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "행안부, 한준호 영문 프로필에 ‘서울대 철학과’…“수정 중 파일 노출...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2027-01-01T10:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576754?sid=102"
+    },
     {
      "title": "한준호, 이번엔 '서울대 철학과?'...행안부 \"장관 프로필 수정 중 노출\"",
      "press": "jasm.co.kr",
@@ -33,44 +71,6 @@
      "press": "seoul.co.kr",
      "publishedAt": "2027-01-01T09:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003714228?sid=102"
-    },
-    {
-     "title": "서울대 철학과? 한준호 장관 영문 프로필에 전임 장관 학력 표기 행안부...",
-     "press": "public25.com",
-     "publishedAt": "2027-01-01T09:40:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=61566"
-    }
-   ]
-  },
-  {
-   "keyword": "SOOP GS칼텍스 제압",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2027-01-01T09:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "프로배구 대한항공, 삼성화재 3-0 제압…하루 만에 2위 복귀",
-     "press": "g-enews.com",
-     "publishedAt": "2027-01-01T10:20:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202701011918002833056c162803_1"
-    },
-    {
-     "title": "'오드리아나 19점' 최하위 SOOP, 풀세트 끝 GS칼텍스 제압…창단 첫 연승",
-     "press": "stoo.com",
-     "publishedAt": "2027-01-01T10:06:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110657793731"
-    },
-    {
-     "title": "'오드리아나 19점·이즈쉬에 15점' SOOP, GS칼텍스 3-2 제압…창단 첫 2연...",
-     "press": "jemin.com",
-     "publishedAt": "2027-01-01T09:50:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856784"
     }
    ]
   },
@@ -80,12 +80,18 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2027-01-01T08:52:00.000Z",
+   "firstArticleAt": "2027-01-01T09:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 문재인 “경제 성과, 당내 분란에 묻혀 안타깝다…무엇보다 단결...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2027-01-01T10:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001241966?sid=100"
+    },
     {
      "title": "[뉴스추적] 여권 위기감…새해 반전 꾀하는 민주당",
      "press": "mbn.co.kr",
@@ -97,44 +103,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2027-01-01T09:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012324530?sid=100"
-    },
-    {
-     "title": "문재인 “당내 분란에 성과 묻혀 아쉬워”…김민석 “화합하겠다”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-01T09:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324528?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁",
-   "sources": [
-    "google"
-   ],
-   "articles90": 13,
-   "recent20": 7,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T08:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁 국민의힘 대표, 무료급식소 찾아 떡국 나눔 배식봉사",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T10:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419732?sid=100"
-    },
-    {
-     "title": "새해 첫 날 무료 급식소 찾은 장동혁 대표",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T10:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419735?sid=100"
-    },
-    {
-     "title": "장동혁 국민의힘 대표, 새해맞이 사랑의 떡국 나눔 배식봉사",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T10:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419731?sid=100"
     }
    ]
   },
@@ -176,7 +144,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2027-01-01T09:07:00.000Z",
    "exclusive": false,
@@ -203,12 +171,44 @@
    ]
   },
   {
+   "keyword": "너의 그라운드",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T09:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘너의 그라운드’ 정다은 ‘GIFT’ 먼저 공개…OST Part.3, 오늘 밤 3회...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-01T10:18:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188308"
+    },
+    {
+     "title": "가족관계증명서 결방…너의 그라운드 재방송",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2027-01-01T10:02:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701010195"
+    },
+    {
+     "title": "‘가족관계증명서’ 결방, '너의 그라운드' 재방송",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2027-01-01T09:30:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/307484"
+    }
+   ]
+  },
+  {
    "keyword": "중국차 미국 판매 금지",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-01T09:08:00.000Z",
    "exclusive": false,
@@ -237,7 +237,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 717,
+  "flagged": 719,
   "matched": 304,
   "avgLeadMin": 369,
   "recent": [
