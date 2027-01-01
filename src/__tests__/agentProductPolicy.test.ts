@@ -79,7 +79,17 @@ describe('main-process policy wiring', () => {
     const unguardedCalls = mainSource.match(/\bgenerateStructuredContent\(/g) ?? [];
     const guardedCalls = mainSource.match(/\bgenerateStructuredContentWithProductPolicy\(/g) ?? [];
     expect(unguardedCalls).toHaveLength(1);
-    expect(guardedCalls.length).toBeGreaterThanOrEqual(5);
+    // The wrapper itself plus the three handlers that write an article.
+    expect(guardedCalls.length).toBeGreaterThanOrEqual(4);
+  });
+
+  it('answers a small question through the selected engine, not through the article writer', () => {
+    const handlerStart = mainSource.indexOf("ipcMain.handle('automation:generateContent'");
+    const handlerSource = mainSource.slice(handlerStart, mainSource.indexOf("\nipcMain.handle(", handlerStart + 1));
+    expect(handlerStart).toBeGreaterThan(-1);
+    expect(handlerSource).toContain("resolveSelectedEngineRoute(provider, config, { tier: 'utility' })");
+    expect(handlerSource).not.toContain('generateStructuredContent');
+    expect(handlerSource).not.toContain('generateBlogContent');
   });
 
   it('guards the standalone vision narrative IPC and propagates the trusted context', () => {
