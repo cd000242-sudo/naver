@@ -8,6 +8,7 @@ import { stripReviewOptionLabel } from '../content/reviewMaterialHygiene.js';
 import { looksLikeStoreErrorPage } from './storeCrawlSanity.js';
 import { StoreProductGoneError, waitForStoreProduct } from './storeProductGone.js';
 import { type StoreFirstPageProduct, watchStoreFirstPage } from './storeFirstPage.js';
+import { fillFromFirstPage } from './storePageFill.js';
 import { holdStoreRefusal, STORE_ANSWER_WAIT_MS } from './storeRefusalHold.js';
 import puppeteer from 'puppeteer-extra';
 import StealthPlugin from 'puppeteer-extra-plugin-stealth';
@@ -2887,7 +2888,7 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
 
           if (productData.productName && productData.productName.length > 2) {
             console.log(`[AffiliateCrawler] ✅ brandconnect 크롤링 성공! "${productData.productName}" (${priceNum.toLocaleString()}원, 이미지 ${allImages.length}장, 리뷰 ${collectedReviewTexts.length}건)`);
-            return {
+            return fillFromFirstPage({
               name: productData.productName,
               price: priceNum,
               stock: 1,
@@ -2901,7 +2902,7 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
               reviewTexts: collectedReviewTexts,
               reviewCount: jsonLdInfo.reviewCount,
               rating: jsonLdInfo.rating,
-            };
+            }, await firstPage.read(resolvedUrl));
           }
         }
 
@@ -3374,7 +3375,7 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
                 if (!isErrorPage && productInfo.productName) {
                     console.log(`[AffiliateCrawler] ✅ Playwright 성공: [${productInfo.productName.substring(0, 40)}...]`);
                     await cleanupResources();
-                    return {
+                    return fillFromFirstPage({
                         name: productInfo.productName,
                         price: parseInt(productInfo.price.replace(/[^0-9]/g, '')) || 0,
                         stock: 1,
@@ -3385,7 +3386,7 @@ export async function crawlFromAffiliateLink(rawUrl: string): Promise<AffiliateP
                         detailImages: [],
                         description: productInfo.productDetails || '',
                         reviewTexts: collectedReviewTexts,
-                    };
+                    }, await firstPage.read(resolvedUrl));
                 }
 
                 console.log(`[AffiliateCrawler] ⚠️ Playwright에서도 유효한 상품명 없음`);

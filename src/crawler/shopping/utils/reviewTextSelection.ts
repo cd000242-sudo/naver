@@ -62,6 +62,8 @@ function stripReviewEdgeMetadata(value: string): string {
   // Same badge block can render AFTER the body (masked id + date).
   return text
     .replace(/(?:[\w가-힣-]{2,10}\*{2,}\s*)?\d{2,4}\.\s*\d{1,2}\.\s*\d{1,2}\.?\s*$/, '')
+    // [2027-01-01 live] The photo and video marks also follow the body, which made one review count as two.
+    .replace(/(?:(?:동영상|포토)\s*컨텐츠|사진\s*\/\s*비디오\s*수\s*\d+)\s*$/, '')
     .trim();
 }
 
