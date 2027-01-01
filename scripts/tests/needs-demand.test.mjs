@@ -9,6 +9,14 @@ const make=(title, id=3312211)=>({title,url:url.replace('3312211',String(id))});
 const question=make('변기 막힘 출장 견적 요청은 어떻게 하나요?');
 const ac=['변기 막힘 비용','변기 막힘 업체 추천','변기 막힘','변기 막힘 후기','화장실 조명 비용','변기막힘 비용'];
 
+test('rejects abusive shorthand and profanity in public questions and autocomplete including stored rows',()=>{
+ for(const ending of ['ㅆㅂ','ㅆ ㅂ','시발','씨발','ㅅ.ㅂ']) {
+   const phrase='변기 막힘 견적 요청 '+ending;
+   assert.equal(intentOf(phrase),null);
+   assert.deepEqual(measure(by('drain'),'변기 막힘',[phrase],[make(phrase)],now),[]);
+ }
+});
+
 test('classification uses intent in observed text, rejects irrelevant or unsafe questions',()=>{
  assert.equal(intentOf('회의실 홈페이지 제작 견적 요청').intent,'quote');
  assert.equal(intentOf('공방 단체 예약 문의').intent,'booking');

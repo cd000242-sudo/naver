@@ -25,6 +25,14 @@ const trade = (rows, id = 'drain') => ({
 const feed = (...trades) => ({ version: 1, updatedAt, trades });
 const parse = (...rows) => parseLive(feed(trade(rows)), now).byTrade.drain ?? [];
 
+test('discard vulgar questions even from a previous snapshot and match an actual tuition question to fee guidance', () => {
+  assert.equal(parse(kin(1234, '변기 막힘 비용 ㅆㅂ')).length,0);
+  const row = {...kin(123,'동네 미술학원 수강료 알려주세요','수강료'), keyword:'학원 수강료'};
+  const card = parseLive(feed(trade([row],'academy')),now).byTrade.academy[0];
+  assert.match(card.title,/미술 학원 수강료/);
+  assert.match(card.tips.join(' '),/재료비/);
+});
+
 test('keeps observed fields, publication order and trade-specific evidence separate from derived advice', () => {
   const first = { ...kin(), related: '하수구 막힘', volume: 0, volumeAt: date(-5) };
   const second = kin(357, '막힌 변기 수리할 때 추가 비용이 있나요?', '추가 비용');

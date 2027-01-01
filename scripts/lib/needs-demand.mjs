@@ -15,13 +15,14 @@ const patterns = [
 const afterSale = /(?:구매|구입|주문|예약|결제|계약|신청|체험|의뢰|맡김)(?:한?후|한뒤|하고나서|했|완료|내역|실패|오류|문제|불가|안됨|변경|정정|중복)|중복예약|예약성공|보상|예약금환급|맡겼는데|반품|오류|구매자변심|취소|해지|환불|위약금/;
 const seller = /용도변경|얼마(?:정도|를|나|씩)?받|견적.{0,6}받아야|판매자|판매중|판매하려|판매하고|사업자등록|사업시작|사업자업종|업태문의|세금처리|세무처리|종합소득세에|알바|만드는법|자체개발|부가가치세면세|수익인증|중고거래|미성년|미자혼자/;
 const unsafe = /[<>\p{Cc}\p{Cs}\p{Cf}\u2028\u2029]|www\.|오픈톡|계좌번호|텔레그램|상세주소|주민등록|이전지시|ignoreprevious|(?:아이디|연락처|주문번호|인증코드|주소|이름|성명)[:=]|(?:동|읍|면|리)\d+-\d+번지|동\d+호|번길\d+/iu;
-const safe = (s, max) => typeof s==='string' && s.length>0 && s.length<=max &&
+export const unsuitable = s => /[ᄊᄉ]ᄇ|씨발|시발(?!점|역|행)|개새끼|병신|좆/.test(compact(s).replace(/[^\p{L}]/gu,''));
+const safe = (s, max) => typeof s==='string' && s.length>0 && s.length<=max && !unsuitable(s) &&
   !unsafe.test(s) && !unsafe.test(compact(s)) && compact(s).replace(/\D/g,'').length<7 && !reject.test(compact(s));
 const unrelated = /치앙마이|노쇼|뜻$|가챠|무료나눔|재판매|일할때|법적대응|과다청구|입금받은|누가(?:책임|부담|내야)|비용은누가|수리비부담|신청했|변경문의|미사용.{0,8}이용권|과외교습|자체제작|배선문의|설치법문의|고수님들|책정방법|고지안함|출고안되|연말정산/;
 const blocked = s => afterSale.test(s) || seller.test(s) || unrelated.test(s);
 export function intentOf(value) {
   const text = compact(value);
-  if (blocked(text)) return null;
+  if (blocked(text) || unsuitable(text)) return null;
   if (reject.test(text) || /취소|해지|위약금|결제오류|구독취소|환불|폐업|분쟁|오류해결|예약변경|결제취소|중고거래|내역조회|수익인증|변경가능|예약금반환|뜻$|청소년|미성년|미납|신고해야|고객관리|관련법률상담|취소수수료|세액공제|소득공제|회계처리|대리납부|구매팀|저작권|영수증발급|얼마로받|배상책임|강제집행|개인간거래/.test(text)) return null;
   for (const [intent, pattern] of patterns) {
     const signal = text.match(pattern)?.[0];
