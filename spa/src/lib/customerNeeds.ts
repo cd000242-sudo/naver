@@ -5,9 +5,10 @@
  * compared with its source before it was kept. What the page adds is the text to copy: for any writing tool, and for the writing app.
  */
 import { BODY_BOUNDS, BOUND_CHECKS } from './writingBounds';
+import type { LiveRow } from './needsLive';
 
 export type NeedsKind = 'help' | 'hire';
-export interface NeedsCard { kind: NeedsKind; trouble: string; title: string; keyword: string; request: string; who: string; fear: string; shop: string; askShop: string; photo: string; typed: string[]; tips: string[]; quotes: { said: string; url: string }[] }
+export interface NeedsCard { kind: NeedsKind; trouble: string; title: string; keyword: string; request: string; who: string; fear: string; shop: string; askShop: string; photo: string; typed: string[]; tips: string[]; quotes: { said: string; url: string }[]; live?: LiveRow }
 export interface NeedsTrade { id: string; label: string; careful: boolean; cards: NeedsCard[] }
 export interface CustomerNeeds { checkedOn: string; trades: NeedsTrade[] }
 export interface NeedsShop { name?: string; region?: string; facts?: string }
@@ -86,7 +87,8 @@ export function needsGuide(card: NeedsCard, trade: Pick<NeedsTrade, 'careful'>, 
     [`[글감] ${card.trouble}`, audience && `읽는 사람: ${audience}`, card.fear && `결정을 미루는 이유: ${card.fear}`,
       `중심 검색어: ${card.keyword}. 필요할 때만 자연스럽게 쓴다.`,
       !app && `관련 표현 후보: ${card.typed.join(', ')}`,
-      !app && card.quotes.length > 0 && `지식인 질문은 고민만 파악하고 인용하지 않는다.\n${card.quotes.map(q => '- ' + q.said).join('\n')}`,
+      !app && !card.live && card.quotes.length > 0 && `지식인 질문은 고민만 파악하고 인용하지 않는다.\n${card.quotes.map(q => '- ' + q.said).join('\n')}`,
+      card.live && `근거 유형: ${card.live.kind === 'kin' ? '지식iN 질문' : '네이버 자동완성'}. ‘${card.live.signal}’라는 표현으로 추정한 결정 단계다. 고객을 특정하거나 실제 구매 사실로 쓰지 않는다.`,
     ].filter(Boolean).join('\n'),
     ['[제목] ' + titleDirection(card, shop.region, brief),
       brief && `[목표] ${brief.goal}. ${brief.reason}`,

@@ -1,4 +1,17 @@
 .cn-root { --cn-ink:#104d42; --cn-bg:#f0f8f4; --cn-border:#a7d1bd; }
+.cn-fresh { display:flex; align-items:center; flex-wrap:wrap; gap:4px 12px; font-size:13px; color:var(--lw-text-secondary); margin:0 0 14px; }
+.cn-fresh b,.cn-fresh summary { color:var(--cn-ink); }
+.cn-fresh strong { color:#8e4f10; }
+.cn-fresh details[open] { width:100%; padding:10px 14px; border:1px solid var(--lw-line); border-radius:12px; }
+.cn-sources { display:flex; flex-wrap:wrap; gap:5px; margin-top:12px; }
+.cn-root .cn-sources button { min-height:36px; padding:6px 9px; font-size:13px; }
+.cn-sources [aria-pressed=true] { color:white; border-color:var(--cn-ink); background:var(--cn-ink); }
+.cn-root .ab-list button.cn-more { text-align:center; color:var(--cn-ink); border-style:dashed; }
+.cn-proof { border:1px solid var(--lw-line); border-radius:14px; padding:14px 17px; margin:16px 0 12px; }
+.cn-article .cn-proof h4 { font-size:13px; color:var(--lw-text-secondary); }
+.cn-article .cn-proof a { display:inline-block; font-weight:700; margin:6px 0; font-size:16px; color:var(--cn-ink); }
+.cn-proof small { display:block; margin-top:5px; }
+.cn-root .cn-proof + .cn-focus { margin-top:0; }
 .cn-root .ab-board { padding:clamp(16px,2.2vw,32px); }
 .cn-heading,.cn-menu-title,.cn-eyebrow,.cn-meta,.cn-goals,.cn-words,.cn-trades { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
 .cn-heading,.cn-menu-title { justify-content:space-between; }

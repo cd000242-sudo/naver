@@ -44,7 +44,7 @@ export function ShopForm({ shop, trade, change }: { shop: Details; trade: NeedsT
 }
 
 function ResultForm({ trade, card, scope }: { trade: NeedsTrade; card: NeedsCard; scope: string }) {
-    const key = scope + '.result.' + trade.id + '.' + card.title;
+    const key = scope + '.result.' + trade.id + '.' + (card.live?.id ?? card.title);
     const remember = trade.id !== 'own';
     const [saved, setSaved] = useState(remember);
     const [metrics, setMetrics] = useState<Results>(() => {
@@ -73,6 +73,7 @@ function Words({ words }: { words: string[] }) {
 }
 
 function Evidence({ trade, card, checked }: { trade: NeedsTrade; card: NeedsCard; checked?: string }) {
+    if (card.live) return null;
     const samples = Object.prototype.hasOwnProperty.call(searchSamples, trade.id) ? searchSamples[trade.id] : [];
     return <details className="cn-evidence" open={card.quotes.length > 0}>
         <summary>네이버에서 확인하기{samples.length > 0 && ' · 업종 자동완성'}{card.quotes.length > 0 && ` · 지식iN ${card.quotes.length}건`}</summary>
@@ -88,17 +89,35 @@ function Evidence({ trade, card, checked }: { trade: NeedsTrade; card: NeedsCard
     </details>;
 }
 
+export const checkedKst = (time: string) => new Date(Date.parse(time) + 9 * 3600_000).toISOString().slice(0, 16).replace('T', ' ');
+
+function DemandSource({ card }: { card: NeedsCard }) {
+    const row = card.live;
+    if (!row) return null;
+    const question = row.kind === 'kin';
+    const term = row.autocomplete || row.keyword;
+    return <section className="cn-proof">
+        <h4>{question ? '실제 지식iN 질문' : '네이버 자동완성에서 확인한 표현'}</h4>
+        <a target="_blank" rel="noreferrer" href={row.url ?? ('https://search.naver.com/search.naver?' + new URLSearchParams({ query: term }))}>
+            {row.question || term} ↗
+        </a>
+        <p>‘{row.signal}’ 표현이 있어 {goals[row.intent]} 전에 답할 주제로 골랐습니다.</p>
+        <small>{checkedKst(row.seenAt)} 확인 · {question && !row.autocomplete ? '질문을 찾은 검색어' : '네이버 자동완성'} ‘{term}’</small>
+        {row.volume !== undefined && row.volumeAt && <small>‘{row.keyword}’ 월간 검색 {row.volume.toLocaleString('ko-KR')}회 · PC와 모바일 합계 · {checkedKst(row.volumeAt).slice(0,10)} 확인</small>}
+    </section>;
+}
+
 interface TopicProps {
     trade: NeedsTrade; card: NeedsCard; shop: Details; goal: Goal; checked?: string; scope: string;
     answer: string; setAnswer: (value: string) => void;
 }
 export function Topic({ trade, card, shop, goal, checked, answer, setAnswer, scope }: TopicProps) {
     const plan = makePlan(trade, card, shop, goal, answer);
-    const origin = checked ? (card.quotes.length ? '검색창 · 지식iN 질문' : '검색창 확인') : trade.id === 'own' ? '직접 입력 기반' : '기획 예시';
+    const origin = card.live ? '수집 자료로 제안한 제목' : checked ? (card.quotes.length ? '검색창 · 지식iN 질문' : '검색창 확인') : trade.id === 'own' ? '직접 입력 기반' : '기획 예시';
     return <article className="cn-article">
         <div className="cn-meta"><span>{origin}</span> {trade.label} · {goals[plan.goal]}</div>
         <h3>{plan.headline}</h3>
-        <p className="cn-trouble">{card.trouble}</p>
+        {card.live ? <DemandSource card={card} /> : <p className="cn-trouble">{card.trouble}</p>}
         <section className="cn-focus">
             <h4>손님이 망설이는 이유</h4>
             <p>{card.fear || card.trouble}</p><p>{plan.reason}</p>

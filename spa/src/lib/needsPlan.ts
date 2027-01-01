@@ -72,7 +72,14 @@ export function availableGoals(trade: NeedsTrade) {
         (profile ? Boolean(profile[g]) : !trade.careful || g === 'ask' || g === 'booking'));
 }
 
-export function orderCards(cards: NeedsCard[], goal: Goal, tradeId = '') {
+export function orderCards(cards: NeedsCard[], goal: Goal, tradeId = ''): NeedsCard[] {
+    const demand = cards.filter(c => c.live);
+    if (demand.length) {
+        const examples = cards.filter(c => !c.live);
+        if (goal === 'all') return [...demand, ...examples];
+        const direct = demand.filter(c => c.live?.intent === goal);
+        return [...direct, ...orderCards(examples, goal, tradeId), ...demand.filter(c => c.live?.intent !== goal)];
+    }
     if (goal === 'all') return cards;
     const first = cards.find(c => c.keyword === targets[tradeId]?.[goal]);
     const rest = cards.filter(c => c !== first);
@@ -90,7 +97,8 @@ function locationPrefix(region: string, remote: boolean, card: NeedsCard) {
 export function makePlan(trade: NeedsTrade, card: NeedsCard, details: Details, selected: Goal, answer: string) {
     const profile = infoFor(trade.id);
     const suggested = availableGoals(trade).find((g): g is Exclude<Goal, 'all'> => g !== 'all' && targets[trade.id]?.[g] === card.keyword);
-    const goal = selected === 'all' ? suggested ?? profile.goal : selected;
+    const actual = card.live?.intent;
+    const goal = selected === 'all' ? (actual && (!trade.careful || availableGoals(trade).includes(actual)) ? actual : suggested ?? profile.goal) : selected;
     const shop = cleanShop(details);
     const remote = details.remote ?? profile.remote;
     const headline = locationPrefix(shop.region, remote, card) + card.title;
