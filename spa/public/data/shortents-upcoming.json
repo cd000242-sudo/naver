@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T13:12:36.500Z",
+ "builtAt": "2027-01-01T13:22:41.253Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,31 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "트럼프 미국 공장 우대관세",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
    "firstArticleAt": "2027-01-01T12:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "트럼프, 美 공장 짓는 자동차 업체에 관세 우대…일부 10%",
+     "press": "kookje.co.kr",
+     "publishedAt": "2027-01-01T13:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165523?sid=101"
+    },
+    {
      "title": "트럼프, 미국에 車공장 신·증설하는 기업에 '10% 우대관세'",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2027-01-01T12:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000941948?sid=101"
-    },
-    {
-     "title": "트럼프, 미국에 자동차 공장 신·증설하는 기업에 '10% 우대관세'",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-01T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545833?sid=104"
     },
     {
      "title": "트럼프, 車공장 미국에 신·증설하면 '10% 우대관세'",
@@ -43,34 +43,34 @@
    ]
   },
   {
-   "keyword": "그냥사람친구 주헌 벨기에",
+   "keyword": "영국 담배 판매 금지",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
+   "articles90": 6,
+   "recent20": 3,
    "press": 6,
-   "firstArticleAt": "2027-01-01T11:47:00.000Z",
+   "firstArticleAt": "2027-01-01T12:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이서진, 벨기에 여행 중 차 사고 내고 무릎 꿇었다… 놀란 한지민 비명...",
-     "press": "mhnse.com",
-     "publishedAt": "2027-01-01T13:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000503787"
+     "title": "영국, 새해부터 '담배 없는 세대' 법 시행…2009년생부터 평생 담배 못 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-01T13:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627589?sid=104"
     },
     {
-     "title": "주헌·정연, 커플 트렌치코트 입고 찰칵... 제작진 \"우정 아닌 연인 같아...",
-     "press": "mhnse.com",
-     "publishedAt": "2027-01-01T12:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000503786"
+     "title": "영국, 새해부터 '흡연 없는 세대' 법 시행… 2009년생부터 평생 담배 구...",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-01T13:12:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462936"
     },
     {
-     "title": "그냥사람친구 5회, 이서진·한지민, 90분 만에 사고 두 번…\"작살났다\" ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-01T12:32:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316160"
+     "title": "\"담배 없는 세대 시작\"…영국, 2009년 이후 출생자에 담배 판매 금지",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462829?sid=104"
     }
    ]
   },
@@ -80,7 +80,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2027-01-01T12:07:00.000Z",
    "exclusive": false,
@@ -107,41 +107,41 @@
    ]
   },
   {
-   "keyword": "영국 담배 판매 금지",
+   "keyword": "대통령 신년사 양극화",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T12:12:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-01T12:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"담배 없는 세대 시작\"…영국, 2009년 이후 출생자에 담배 판매 금지",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T13:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462829?sid=104"
+     "title": "이 대통령, 새해 화두는 '양극화 해소'...\"통합 앞장설 것\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T13:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454961?sid=100"
     },
     {
-     "title": "영국, 2009년생부터 평생 담배 못 산다…세대별 금연법 시행",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-01T12:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419757?sid=104"
+     "title": "[신년사] 이 대통령 \"양극화는 사회적 재난\"…'민생 역전' 승부수",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2027-01-01T12:26:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726948"
     },
     {
-     "title": "2008년생은 되고 2009년생은 안 된다…英 담배 규제 논란",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-01T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278204?sid=104"
+     "title": "이 대통령 “이제부터 민생 역전의 시간”…통합·포용도 강조",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-01T12:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324544?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 739,
+  "flagged": 740,
   "matched": 325,
   "avgLeadMin": 446,
   "recent": [
