@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T22:46:11.728Z",
+ "builtAt": "2027-01-01T22:56:15.838Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "미국 사이버 비상사태",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2027-01-01T21:19:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2027-01-01T21:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -49,12 +49,18 @@
     "google"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2027-01-01T21:18:00.000Z",
+   "firstArticleAt": "2027-01-01T21:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美, 중국차 판매 금지…무역휴전 ‘흔들’",
+     "press": "etoday.co.kr",
+     "publishedAt": "2027-01-01T22:50:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2667597"
+    },
     {
      "title": "중국, 2042년까지 중국산 자동차 막는 美 법에 “강력한 보복 조치” 예...",
      "press": "wikitree.co.kr",
@@ -66,12 +72,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2027-01-01T22:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016531959?sid=104"
-    },
-    {
-     "title": "중국 AI법, 해외 기업에도 적용한다…수출통제·대응 조치 근거 담아",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2027-01-01T22:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002253976?sid=105"
     }
    ]
   },
@@ -81,29 +81,29 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2027-01-01T21:20:00.000Z",
+   "firstArticleAt": "2027-01-01T21:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "영국, 미 이란 공습설에 외교관 일시 철수...\"안보상황 고려\"",
+     "press": "womennews.co.kr",
+     "publishedAt": "2027-01-01T22:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000143185?sid=104"
+    },
+    {
+     "title": "트럼프, 이스라엘 총리와 이란 문제 논의…새해 첫날 안보회의",
+     "press": "gokorea.kr",
+     "publishedAt": "2027-01-01T22:50:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891242"
+    },
     {
      "title": "1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체·금리 4대...",
      "press": "newsclaim.co.kr",
      "publishedAt": "2027-01-01T22:34:00.000Z",
      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690"
-    },
-    {
-     "title": "쿠바 이어 이란?…트럼프, 새해부터 군사작전 재개 검토[오늘아침]",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-01T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004226004?sid=104"
-    },
-    {
-     "title": "이란 전쟁 새해엔 끝날까…전문가들 \"교착 길어질 것\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-01T22:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433765?sid=104"
     }
    ]
   },
@@ -113,7 +113,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 5,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2027-01-01T22:34:00.000Z",
    "exclusive": false,
@@ -140,12 +140,12 @@
    ]
   },
   {
-   "keyword": "나 혼자 산다 이엘 일상",
+   "keyword": "나 혼자 산다 이엘",
    "sources": [
     "daum"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2027-01-01T21:52:00.000Z",
    "exclusive": false,
@@ -177,7 +177,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2027-01-01T21:52:00.000Z",
    "exclusive": false,
