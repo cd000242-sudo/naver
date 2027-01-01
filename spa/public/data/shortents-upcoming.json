@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T13:22:41.253Z",
+ "builtAt": "2027-01-01T13:32:44.439Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "트럼프 미국 공장 우대관세",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2027-01-01T12:01:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2027-01-01T12:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 미국에 자동차 공장 신·증설 기업 '10% 우대관세'",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-01T13:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002454962?sid=104"
+    },
     {
      "title": "트럼프, 美 공장 짓는 자동차 업체에 관세 우대…일부 10%",
      "press": "kookje.co.kr",
@@ -33,12 +39,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2027-01-01T12:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000941948?sid=101"
-    },
-    {
-     "title": "트럼프, 車공장 미국에 신·증설하면 '10% 우대관세'",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-01T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627587?sid=101"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2027-01-01T12:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "2009년 생부터는 평생 담배 못 삽니다[아하영국]",
+     "press": "munhwa.com",
+     "publishedAt": "2027-01-01T13:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002843959?sid=104"
+    },
     {
      "title": "영국, 새해부터 '담배 없는 세대' 법 시행…2009년생부터 평생 담배 못 ...",
      "press": "fnnews.com",
@@ -65,12 +71,6 @@
      "press": "newscj.com",
      "publishedAt": "2027-01-01T13:12:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3462936"
-    },
-    {
-     "title": "\"담배 없는 세대 시작\"…영국, 2009년 이후 출생자에 담배 판매 금지",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T13:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462829?sid=104"
     }
    ]
   },
@@ -107,8 +107,41 @@
    ]
   },
   {
+   "keyword": "전현무계획5 김연자",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2027-01-01T12:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'전현무계획5' 김연자 \"매 무대마다 의상 맞춤 제작…들인 비용만 10억\"...",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-01T13:30:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110659097083"
+    },
+    {
+     "title": "'엔카의 여왕' 김연자, 무대 의상에만 10억 원…전현무도 깜짝 (전현무계...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-01T13:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095339"
+    },
+    {
+     "title": "김연자, 무대 의상에만 10억 원 썼다…\"사복 입으면 몰라봐\"",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-01T13:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009377099"
+    }
+   ]
+  },
+  {
    "keyword": "대통령 신년사 양극화",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
@@ -141,7 +174,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 740,
+  "flagged": 741,
   "matched": 325,
   "avgLeadMin": 446,
   "recent": [
