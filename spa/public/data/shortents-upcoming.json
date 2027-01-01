@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T12:12:12.613Z",
+ "builtAt": "2027-01-01T12:22:17.426Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "볼보코리아 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2027-01-01T10:52:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2027-01-01T11:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 5,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 4,
+   "press": 9,
    "firstArticleAt": "2027-01-01T11:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "공습 재개하나? 관세도 인상?…'트럼프'에 달린 2027년",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-01T12:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414719?sid=104"
+    },
+    {
+     "title": "트럼프, 美 車공장 신·증설시 관세 10%…현대차 수혜 주목",
+     "press": "ajunews.com",
+     "publishedAt": "2027-01-01T12:16:00.000Z",
+     "link": "https://www.ajunews.com/view/20270101211223371"
+    },
+    {
      "title": "미, 캐 차관세 35%로…무역 갈등 격화",
      "press": "obsnews.co.kr",
      "publishedAt": "2027-01-01T12:10:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549067"
+    }
+   ]
+  },
+  {
+   "keyword": "서울대 구글 메일 해킹",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T11:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "개인정보 줄줄이 새나간 서울대…학적정보 관리도 허술",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-01T12:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278203?sid=102"
     },
     {
-     "title": "트럼프, 美 자동차 공장 신·증설 기업에 ‘10% 우대관세’…한국도 혜...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-01T12:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744278?sid=104"
+     "title": "도서관 이어 구글 메일까지…서울대 개인정보 또 유출",
+     "press": "ekn.kr",
+     "publishedAt": "2027-01-01T11:46:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20270101028380461"
     },
     {
-     "title": "트럼프 \"미국에 車공장 더 지으면 관세 10%\"…현대차 수혜 촉각",
-     "press": "4th.kr",
-     "publishedAt": "2027-01-01T12:02:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125366"
+     "title": "휴학 사유까지 누구나 볼 수 있었다…서울대생 1974명 개인정보 노출",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-01T11:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462825?sid=102"
     }
    ]
   },
@@ -80,10 +112,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T10:46:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-01T10:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -113,7 +145,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2027-01-01T11:02:00.000Z",
    "exclusive": false,
@@ -136,70 +168,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2027-01-01T11:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002454943?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "서울대 구글 메일 해킹",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T11:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "도서관 이어 구글 메일까지…서울대 개인정보 또 유출",
-     "press": "ekn.kr",
-     "publishedAt": "2027-01-01T11:46:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20270101028380461"
-    },
-    {
-     "title": "휴학 사유까지 누구나 볼 수 있었다…서울대생 1974명 개인정보 노출",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-01T11:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462825?sid=102"
-    },
-    {
-     "title": "서울대 메일 업체 해킹…학적정보 노출도 2년간 방치",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-01T11:20:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794198"
-    }
-   ]
-  },
-  {
-   "keyword": "카스트로 美 공습",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T10:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 쿠바 공습 후 첫 메시지 낸 라울 카스트로 \"모든 장애물 극복할 것\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-01T11:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004225984?sid=104"
-    },
-    {
-     "title": "쿠바 실권자 카스트로 “모든 장애물 극복할 수 있어”…美 공습 후 첫...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2027-01-01T11:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165521?sid=104"
-    },
-    {
-     "title": "“마러라고, 쿠바드론 사정권”…카스트로 아닌 트럼프 발언이라고?",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-01T11:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005785853?sid=104"
     }
    ]
   },
@@ -232,38 +200,6 @@
      "press": "slist.kr",
      "publishedAt": "2027-01-01T11:28:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=794199"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 국민의힘 대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T10:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "원희룡의 작심 비판…장동혁 사퇴론에 \"밥그릇 싸움 아니냐\"",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-01T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627586?sid=100"
-    },
-    {
-     "title": "새해 맞은 양당…김민석은 통합 행보·장동혁은 피켓 시위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-01T11:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414713?sid=100"
-    },
-    {
-     "title": "장동혁 또 '나 홀로' 행보에…오세훈, 직격하며 한 말",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-01T10:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528439?sid=100"
     }
    ]
   },
