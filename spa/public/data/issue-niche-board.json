@@ -1,21 +1,445 @@
 {
-  "publishedAt": "2027-01-01T09:50:35.718Z",
+  "publishedAt": "2027-01-01T21:30:09.534Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
-    "issues": 17,
+    "issues": 18,
     "candidates": 240,
-    "niche": 0,
-    "preemption": 4,
+    "niche": 2,
+    "preemption": 5,
     "pending": 0
   },
   "freeSample": {
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "keywords": [
+      "장나라 교회",
+      "서범준 방송",
       "wos 오라클"
     ]
   },
   "rows": [
+    {
+      "keyword": "장나라 교회",
+      "issue": "장나라",
+      "topic": "장나라",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "niche",
+      "preemptionKind": null,
+      "serp": {
+        "verdict": "WINNABLE",
+        "reason": "상위 10개 중 제목 정면 대응 0건(부분 0건) — 정면으로 답한 글 없음",
+        "exactTitleHits": 0,
+        "partialTitleHits": 0,
+        "sampledTitles": 10,
+        "topTitles": [
+          "장나라 결혼식, 박경림 사회에 정용화 축가? 6살 연하 남편은 누구길래",
+          "편스토랑·가수 겸 배우 장나라 리즈·집안·신랑 남편·자녀 아기·가족 아버지 주호성 오빠⭐️장나라 기부금 기부액 200억·재산",
+          "장나라 프로필 나이 키 남편 정하철 결혼 자녀 가족 아빠 기부 재산, 드라마 굿파트너2 차은경 근황",
+          "장나라 신랑은 누구일까? VIP 인연과 결혼 5년 차 근황 정리",
+          "연기 제안 거절하던 걸그룹 멤버.. 하필 결혼 일주일 전 파혼한 신부로 나온 드라마",
+          "서인영 재혼도 했는데.. 연기는 안 하나, 장나라랑 걸그룹 좋았는데",
+          "서인영, 이혼 2년 만에 재혼…1억 꽃 장식 대신 교회 스몰웨딩",
+          "장나라 - 눈물에 얼굴을 묻는다, Sweet Dream, 나도 여자랍니다, 고백(장나라) 외 노래 모음 [가수프로필/노래/가사/악보]",
+          "\"사람들이 다 나를 싫어하는 것 같았어요\" 장나라의 좁아진 시선을 완전히 바꿔놓은 네 컷 만화",
+          "장나라의 신앙간증"
+        ],
+        "measuredAt": "2027-01-01T21:29:13.623Z"
+      },
+      "documentCount": 1107,
+      "documentCountMeasured": true,
+      "searchVolume": 500,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": true,
+      "demandStatus": "stable",
+      "demandRatio": 0.9285713352741746,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 500",
+        "문서수 1,107",
+        "데이터랩 실측 수요",
+        "블로그탭 상위 10 정면글 0건 — 자리 있음"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "traffic",
+          "text": "검색광고 월 검색량 500 실측 — 트래픽 하한 통과"
+        },
+        {
+          "code": "demand",
+          "text": "데이터랩 최근 7일 수요 실측 — 7일/30일 0.9배"
+        },
+        {
+          "code": "slot",
+          "text": "블로그탭 상위 10 제목 중 정면 대응 0건 — 자리 있음 (실측)"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "장나라가 '굿파트너2'로 SBS 연기대상에서 최우수 연기상을 받았다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "장나라 교회 종교 확인된 내용과 굿파트너2 최우수상 소식",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "장나라 교회 찾아보던 분들이 장나라 남편 얘기까지 같이 검색하는 이유가 있네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "장나라 나이",
+          "searchVolume": 91800,
+          "frame": "generic"
+        },
+        {
+          "keyword": "장나라 남편",
+          "searchVolume": 33630,
+          "frame": "generic"
+        },
+        {
+          "keyword": "장나라 결혼",
+          "searchVolume": 19370,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "장나라 나이",
+          "searchVolume": 91800,
+          "documentCount": 16940,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "장나라 남편",
+          "searchVolume": 33630,
+          "documentCount": 23054,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "장나라 결혼",
+          "searchVolume": 19370,
+          "documentCount": 28929,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "장나라 연기대상",
+          "searchVolume": 3740,
+          "documentCount": 14170,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "장나라 종교",
+          "searchVolume": 2570,
+          "documentCount": 1513,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "장나라 오빠 장성원",
+          "searchVolume": 1440,
+          "documentCount": 1244,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "장나라 굿파트너2",
+          "searchVolume": 1020,
+          "documentCount": 36140,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "장나라 남편 직업",
+          "searchVolume": 310,
+          "documentCount": 2567,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "장나라 아버지 주호성",
+          "searchVolume": 20,
+          "documentCount": 1537,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": {
+        "series": [
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100,
+          100,
+          57,
+          15,
+          28,
+          32,
+          56,
+          65,
+          57,
+          34,
+          46,
+          21
+        ]
+      },
+      "kinCount": 154,
+      "kinTop": [
+        {
+          "title": "하나님교회. 장길자씨는 왜? 신이되었나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60901&docId=476673440&answerNo=4",
+          "views": 427,
+          "answers": 8
+        },
+        {
+          "title": "일본에 교회가 적은 이유가 몹니까 기독교가 들어가기 힘든 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60901&docId=458536147&answerNo=1",
+          "views": 127,
+          "answers": 5
+        },
+        {
+          "title": "장나라는 어떤 종교를 믿나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30104&docId=496533681&answerNo=2",
+          "views": null,
+          "answers": null
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2027-01-01T21:28:14.194Z",
+      "recommendationStatus": "recommend",
+      "exclusionReason": null
+    },
+    {
+      "keyword": "서범준 방송",
+      "issue": "서범준",
+      "topic": "서범준",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "niche",
+      "preemptionKind": null,
+      "serp": {
+        "verdict": "WINNABLE",
+        "reason": "상위 10개 중 제목 정면 대응 0건(부분 0건) — 정면으로 답한 글 없음",
+        "exactTitleHits": 0,
+        "partialTitleHits": 0,
+        "sampledTitles": 10,
+        "topTitles": [
+          "서범준 역전의 빵: 성심당의 고장 대전 MBC에서 4부작 빵 다큐",
+          "서범준 프로필 나이 키 나혼산 빵집 고향 데뷔 학력 가족 드라마 빵지순례 근황",
+          "서범준 프로필 나이, 키, 채종협, 사우나, 빵, 학력, 소속사, 작품활동, 연준, 인스타",
+          "2주 연속 1위 나혼산” 서범준, 대전까지 달려간 빵지순례 어디길래?",
+          "배우 서범준 프로필 나이 키 대학 학력 필모그래피, '나혼자산다'",
+          "나혼자산다 서범준 채종협 불한증막 사우나 찜질방 아이스동굴 소금방 촬영지",
+          "'나혼산' 빵에 진심인 서범준 누구? 알고 보니 신인상 2관왕 배우",
+          "빵오빠 서범준, 먹방 대신 4부작 다큐",
+          "배우 서범준 프로필ㅣ나혼자산다 빵지순례 나이 키 고향 학력 작품 수상",
+          "배우 서범준 프로필, 나혼산 대전 빵지순례 나이·키·학력·드라마 작품 총정리"
+        ],
+        "measuredAt": "2027-01-01T21:29:09.795Z"
+      },
+      "documentCount": 8318,
+      "documentCountMeasured": true,
+      "searchVolume": 530,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": true,
+      "demandStatus": "stable",
+      "demandRatio": 1.2666060214825692,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "검색량 530",
+        "문서수 8,318",
+        "데이터랩 실측 수요",
+        "블로그탭 상위 10 정면글 0건 — 자리 있음"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "traffic",
+          "text": "검색광고 월 검색량 530 실측 — 트래픽 하한 통과"
+        },
+        {
+          "code": "demand",
+          "text": "데이터랩 최근 7일 수요 실측 — 7일/30일 1.3배"
+        },
+        {
+          "code": "slot",
+          "text": "블로그탭 상위 10 제목 중 정면 대응 0건 — 자리 있음 (실측)"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "서범준이 '나 혼자 산다'에서 채종협과 단골 사우나를 찾아 극과 극 반응을 보였다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "서범준 방송 나혼자산다 채종협 사우나 편, 새해 첫날 장면 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "서범준 방송 보다가 채종협이랑 사우나 간 장면에서 반응이 이렇게 갈리네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "서범준 프로필",
+          "searchVolume": 1340,
+          "frame": "generic"
+        },
+        {
+          "keyword": "서범준 나이",
+          "searchVolume": 180,
+          "frame": "generic"
+        },
+        {
+          "keyword": "서범준 채종협",
+          "searchVolume": 80,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "서범준 프로필",
+          "searchVolume": 1340,
+          "documentCount": 629,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "서범준 나이",
+          "searchVolume": 180,
+          "documentCount": 1191,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "서범준 채종협",
+          "searchVolume": 80,
+          "documentCount": 171,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "서범준 키",
+          "searchVolume": 70,
+          "documentCount": 975,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "서범준 나혼자산다",
+          "searchVolume": 50,
+          "documentCount": 4250,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "서범준 드라마",
+          "searchVolume": 50,
+          "documentCount": 6897,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": {
+        "series": [
+          16,
+          18,
+          36,
+          52,
+          27,
+          23,
+          30,
+          66,
+          30,
+          14,
+          30,
+          11,
+          36,
+          32,
+          50,
+          27,
+          57,
+          23,
+          0,
+          100,
+          30,
+          18,
+          11,
+          77,
+          34,
+          32,
+          18,
+          55,
+          100
+        ],
+        "label": "❄️ 시즌성",
+        "recommendation": "시즌 임박 신호. 2주 안에 작성해서 시즌 동안 트래픽 확보"
+      },
+      "kinCount": 140,
+      "kinTop": [
+        {
+          "title": "서범준의 대전 빵지순례, 이번엔 어떤 모습 보여줄까요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=20102&docId=495606906&answerNo=1",
+          "views": 56,
+          "answers": 2
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2027-01-01T21:28:14.194Z",
+      "recommendationStatus": "recommend",
+      "exclusionReason": null
+    },
     {
       "keyword": "wos 오라클",
       "issue": "오라클",
@@ -141,7 +565,7 @@
         ],
         "label": "❄️ 시즌성",
         "recommendation": "시즌 임박 신호. 2주 안에 작성해서 시즌 동안 트래픽 확보",
-        "measuredAt": "2027-01-01T09:50:36.285Z"
+        "measuredAt": "2027-01-01T21:30:10.002Z"
       },
       "kinCount": 1,
       "kinTop": null,
@@ -153,6 +577,111 @@
     }
   ],
   "observations": [
+    {
+      "keyword": "서범준 채종협 인연",
+      "issue": "서범준",
+      "topic": "서범준",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "두 사람이 친해진 계기가 궁금",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 27,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 27",
+        "선점 후보 — 경쟁 문서 27건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — 두 사람이 친해진 계기가 궁금"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "서범준이 '나 혼자 산다'에서 채종협과 단골 사우나를 찾아 극과 극 반응을 보였다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "서범준 채종협 인연, 나혼자산다 새해 첫날 단골 사우나 동행",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "서범준 채종협 인연 나혼자산다 사우나 보다가 드라마부터 다시 찾아보게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "서범준 나이",
+          "searchVolume": 180,
+          "frame": "generic"
+        },
+        {
+          "keyword": "서범준 채종협",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "서범준 드라마",
+          "searchVolume": 50,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "서범준 나이",
+          "searchVolume": 180,
+          "documentCount": 1191,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "서범준 채종협",
+          "searchVolume": 80,
+          "documentCount": 171,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "서범준 드라마",
+          "searchVolume": 50,
+          "documentCount": 6897,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2027-01-01T21:28:14.194Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "행안부 킥스 뜻",
       "issue": "행안부",
@@ -191,7 +720,7 @@
         }
       ],
       "whySearch": {
-        "text": "행안부가 한준호 장관의 '서울대 철학과' 학력 오기를 사과했다.",
+        "text": "한준호 장관 영문 프로필에 전임 장관의 서울대 철학과 학력이 잘못 노출돼 행안부가 사과했다.",
         "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
       "intentLabel": "정보",
@@ -204,7 +733,99 @@
           "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "행안부 킥스 뜻 찾다가 형사사법포털 킥스랑 같은 건지 은근히 헷갈리네요",
+          "text": "행안부 킥스 뜻 모르고 장관 뉴스 보면 중간에 자꾸 멈추게 되더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "행안부 장관 한준호",
+          "searchVolume": 10,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "행안부 장관 한준호",
+          "searchVolume": 10,
+          "documentCount": 11128,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": {
+        "verdict": "bad",
+        "points": [
+          {
+            "text": "[1. 만족 조건] '행안부 킥스 뜻'은 '뜻'으로 끝나는 정보형 검색이다. 킥스(KICS)가 형사사법정보시스템의 약자라는 것과 행안부와 함께 언급되는 이유만 알면 대체로 만족한다. 구매처나 신청 절차를 찾는 신호는 검색어에 없다. 사건조회가 목적이라면 필요한 것은 형사사법포털 URL인데, 이 경우에도 블로그를 거쳐 공식 사이트로 바로 나간다."
+          },
+          {
+            "text": "[2. 광고 클릭 상태] 함께 확인된 검색어가 '행안부 장관 한준호'(월 10)라는 점을 보면, 상품 비교보다 뉴스나 인물을 확인하려는 맥락에 가깝다. 두 검색어 모두 가격, 추천, 비교, 신청 같은 상업적 표현이 없다. 문맥상 법률 상담 광고가 붙을 수는 있지만, 용어 뜻을 찾는 사람은 사건 당사자라는 근거가 없어 클릭 동기가 약하다. 나머지는 검색어와 무관한 개인 맞춤 광고일 가능성이 크다."
+          },
+          {
+            "text": "[3. 체류 시간] '행안부 킥스 뜻'은 한두 문장이면 풀리는 검색이라 검색 결과 화면의 요약만 보고 끝날 수 있다. '행안부 장관 한준호'도 사실 여부나 프로필만 확인하고 나가는 유형이다. 행안부와 킥스의 관계를 설명하면 조금 더 읽을 수 있지만, 실측 검색어에는 깊은 설명을 원한다는 신호가 없다."
+          },
+          {
+            "text": "[4. 확장성] 확인된 연관 검색어는 '행안부 장관 한준호' 하나뿐이고 검색량도 월 10이다. 게다가 킥스의 뜻과 의도가 달라 한 글에 묶으면 주제가 흐려진다. '행안부 킥스 뜻' 자체의 검색량은 제공되지 않아 수요가 있다고 판단할 근거도 없다."
+          }
+        ],
+        "angle": "단독 글로는 쓰지 않는다. 굳이 쓴다면 '킥스(KICS) 뜻과 형사사법포털에서 내 사건 조회하는 방법'으로 바꿔, 첫 문단에서 뜻과 행안부와의 관계를 답하고 이어서 공식 URL, 본인인증, 조회 가능한 범위, 조회되지 않을 때의 문의처를 다룬다. 다만 사건조회 수요는 이번 실측 값에 없으므로 관련 검색어의 검색량을 먼저 확인한 뒤 결정한다. '행안부 장관"
+      },
+      "measuredAt": "2027-01-01T21:28:14.194Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "그록5 AAII",
+      "issue": "그록 5",
+      "topic": "그록 5",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 66,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 66",
+        "선점 후보 — 경쟁 문서 66건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "그록 5 베타가 공개돼 지능지수 세계 4위에 올랐고, 클로드로 학습했다는 의혹도 불거졌다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "그록5 AAII 세계 4위, 오푸스 5.6과 5점 차 성능 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "그록5 AAII 세계 4위인데 오푸스 5.6이랑 성능은 여기서 갈리네요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
@@ -214,25 +835,136 @@
       "trend": null,
       "kinCount": 0,
       "kinTop": null,
-      "monetize": {
-        "verdict": "bad",
-        "points": [
-          {
-            "text": "[만족 조건] 실측 검색어 '행안부 킥스 뜻'은 '뜻'으로 끝난다. 검색자가 원하는 것은 도구 URL, 구매처, 절차가 아니라 용어 정의다. 킥스는 보통 형사사법정보시스템(KICS)을 가리키므로, 이 풀이와 행안부가 왜 함께 언급되는지 한두 문장만 얻으면 만족한다."
-          },
-          {
-            "text": "[의미 혼선] '킥스'는 보험사 지급여력제도(K-ICS)를 부르는 말이기도 하다. 그러나 '행안부 킥스 뜻'에는 '행안부'가 붙어 있어 보험 쪽보다 행정·수사기관 시스템 쪽 의도로 읽는 것이 자연스럽다. 보험 광고를 노리고 K-ICS로 끌고 가면 검색 의도와 어긋나 이탈할 가능성이 크다. 다만 검색어만으로 의도를 확정할 수는 없다."
-          },
-          {
-            "text": "[광고 클릭 상태] '행안부 킥스 뜻'에는 가격, 비교, 신청, 추천처럼 지출이나 선택을 앞둔 단어가 없다. 뉴스나 문서에서 본 낯선 용어를 확인하는 상태에 가까워 광고를 누를 동기가 약하다. 문맥상 법률 상담, 공무원 수험, IT 시스템 광고나 개인 관심사 기반 광고가 뜰 법하지만, 용어 뜻을 찾는 사람의 당장 필요와는 맞지 않는다."
-          },
-          {
-            "text": "[체류 시간] '행안부 킥스 뜻'은 한 줄 얻고 나가는 검색이다. 정의가 검색 결과 요약이나 AI 답변에서 바로 풀리면 글을 클릭하지 않을 수도 있다. 답을 글 아래에 숨겨 체류를 늘리려 하면 되돌아가기만 늘어난다."
-          }
-        ],
-        "angle": "단독 글은 쓰지 말고, 쓴다면 형사사법포털(KICS) 이용 글의 도입부 한 단락으로 흡수한다. 첫 문장에서 킥스의 뜻과 보험 K-ICS와의 차이를 바로 밝히고, 행안부와의 관계는 공식 자료로 확인해 적은 뒤, 내 사건 조회 방법과 조회가 안 될 때의 확인 사항처럼 읽어야 풀리는 절차로 넘어간다. 단, 이 절차 수요는 이번 실측 값에 없으므로 '형사사법포털"
+      "monetize": null,
+      "measuredAt": "2027-01-01T21:28:14.194Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "서범준 사우나 용품",
+      "issue": "서범준",
+      "topic": "서범준",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 145,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 3,
+      "freshFrontalCount": 2,
+      "reasons": [
+        "문서수 145",
+        "선점 후보 — 경쟁 문서 145건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 3건 (최근 2건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "서범준이 '나 혼자 산다'에서 채종협과 단골 사우나를 찾아 극과 극 반응을 보였다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
-      "measuredAt": "2027-01-01T09:49:19.979Z",
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "서범준 사우나 용품 새해 첫날 나혼자산다 채종협 선물과 사우나 준비물",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "서범준 사우나 용품 선물까지 챙겼는데 채종협 사우나 반응은 의외로 갈렸네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2027-01-01T21:28:14.194Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "그록5 오푸스 비교",
+      "issue": "그록 5",
+      "topic": "그록 5",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 148,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 148",
+        "선점 후보 — 경쟁 문서 148건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "그록 5 베타가 공개돼 지능지수 세계 4위에 올랐고, 클로드로 학습했다는 의혹도 불거졌다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "구매 검토",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "그록5 오푸스 비교 종합 점수 5점 차, 베타 성능과 세계 4위 의미",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "그록5 오푸스 비교해보니 5점 뒤진 베타가 의외로 앞선 과제가 있네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2027-01-01T21:28:14.194Z",
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified"
     },
@@ -355,131 +1087,8 @@
       "monetize": null,
       "measuredAt": "2027-01-01T09:49:19.979Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "그록5 AAII",
-      "issue": "그록 5",
-      "topic": "그록 5",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 64,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 64",
-        "선점 후보 — 경쟁 문서 64건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "그록 5 베타가 공개돼 지능지수 세계 4위에 올랐다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "그록5 AAII 세계 4위, 구글 제친 점수와 오푸스 5.6과 5점 차이 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "그록5 AAII 4위라는데 오푸스랑 5점 차이가 의외로 다른 데서 갈리네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2027-01-01T09:49:19.979Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "그록5 오푸스 비교",
-      "issue": "그록 5",
-      "topic": "그록 5",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 145,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 145",
-        "선점 후보 — 경쟁 문서 145건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "그록 5 베타가 공개돼 지능지수 세계 4위에 올랐다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "구매 검토",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "그록5 오푸스 비교, 종합 점수 5점 차이와 베타 성능·가격 정리",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "그록5 오푸스 비교 5점 차이만 보고 고르면 의외로 놓치는 게 있더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2027-01-01T09:49:19.979Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "바이트댄스 유한책임회사",
@@ -2741,30 +3350,61 @@
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "장동혁 서울역 시위",
+      "issue": "새해 첫날 사건",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
-      "isHot": false,
-      "why": "장동혁 대표가 새해 첫날 서울역에서 피켓 시위에 나섰다.",
+      "isHot": true,
+      "why": "교황의 새해 첫 미사 메시지, 이화영 옥중 편지, 있지 류진 접촉사고가 새해 첫날 전해졌다.",
       "headlines": [
         {
-          "title": "장동혁 대표, 서울역 시위",
-          "press": "yna.co.kr",
-          "publishedAt": "2027-01-01T07:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016531757?sid=100"
+          "title": "교황, 새해 첫날 \"권력 숭배·기술 발전으로 구원 얻을 수 없어\"",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2027-01-01T13:58:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004225988?sid=104"
         },
         {
-          "title": "장동혁 대표, 서울역서 피켓 시위",
+          "title": "레오 14세 교황, 새해 첫날 미사서 “권력 숭배와 기술 맹신 경계해야”",
+          "press": "khan.co.kr",
+          "publishedAt": "2027-01-01T13:16:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/032/0003492695?sid=104"
+        },
+        {
+          "title": "이화영 옥중 편지 “새해엔 대북송금 조작 실체 밝혀지길”",
+          "press": "joongang.co.kr",
+          "publishedAt": "2027-01-01T10:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/025/0003576753?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "미국 사이버 비상사태",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "AI 해킹 위협에 버지니아주가 미국에서 5번째로 사이버 비상사태를 선포했다.",
+      "headlines": [
+        {
+          "title": "점점 커지는 AI해킹 위협…미국 5개주서 비상사태 선포",
+          "press": "yna.co.kr",
+          "publishedAt": "2027-01-01T18:28:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016531896?sid=104"
+        },
+        {
+          "title": "美 버지니아주, 사이버 비상사태 선포…미국 내 5번째 주",
           "press": "newsis.com",
-          "publishedAt": "2027-01-01T07:21:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014419588?sid=100"
+          "publishedAt": "2027-01-01T19:39:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014419823?sid=104"
         },
         {
-          "title": "서울역에서 피켓시위 나선 장동혁 대표",
-          "press": "news1.kr",
-          "publishedAt": "2027-01-01T07:20:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009377000?sid=100"
+          "title": "AI 사이버 공격 받은 버지니아주…비상사태 선포 뒤 방위군 투입",
+          "press": "donga.com",
+          "publishedAt": "2027-01-01T07:16:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003774007?sid=104"
         }
       ],
       "concentrated": [],
@@ -2772,230 +3412,150 @@
       "rowCount": 0
     },
     {
-      "issue": "SBS 연기대상 수상자들",
-      "issueType": "entertainment",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "'김부장' 소지섭이 첫 SBS 연기대상 대상을 받았다.",
-      "headlines": [
-        {
-          "title": "'김부장' 소지섭 대상…\"마지막일 것 같아 받고 싶었다\" [SBS 연기대상]",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-31T16:27:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005372112?sid=103"
-        },
-        {
-          "title": "“정말 받고 싶었다” 신인상에서 대상까지 26년…소지섭, 첫 SBS 연기대...",
-          "press": "seoul.co.kr",
-          "publishedAt": "2026-12-31T23:51:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/081/0003714087?sid=103"
-        },
-        {
-          "title": "SBS 연기대상 수상 결과",
-          "press": "bntnews.co.kr",
-          "publishedAt": "2026-12-31T22:46:00.000Z",
-          "link": "https://www.bntnews.co.kr/article/view/bnt202701010053"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "중국차 미국 판매",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "중국이 미국의 중국차 판매 금지법에 보복 조치를 예고했다.",
-      "headlines": [
-        {
-          "title": "중국, 중국차 미국 판매 금지법에 보복 예고…“적시에 조치 발표”",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2027-01-01T05:37:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012324487?sid=104"
-        },
-        {
-          "title": "中, 중국차 미국 판매 금지법에 강력 보복 예고",
-          "press": "joseilbo.com",
-          "publishedAt": "2027-01-01T06:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/123/0002397298?sid=104"
-        },
-        {
-          "title": "\"단호히 대응\"…중국, 美 중국차 금지법에 보복 예고",
-          "press": "mt.co.kr",
-          "publishedAt": "2027-01-01T05:50:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005462807?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "중국차",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "중국차 미국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "이투데이",
+      "issue": "장나라",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "이투데이 인사 소식이 연합뉴스에 실렸다.",
+      "why": "장나라가 '굿파트너2'로 SBS 연기대상에서 최우수 연기상을 받았다.",
       "headlines": [
         {
-          "title": "[인사] 이투데이",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-31T02:41:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016529710?sid=102"
+          "title": "장나라, 위트 있는 브이",
+          "press": "sports.hankooki.com",
+          "publishedAt": "2026-12-31T14:00:00.000Z",
+          "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946246"
         },
         {
-          "title": "[이투데이 말투데이] 선위불가승(先爲不可勝)/부채의 덫",
-          "press": "etoday.co.kr",
-          "publishedAt": "2026-12-30T21:02:00.000Z",
-          "link": "https://www.etoday.co.kr/news/view/2667107"
+          "title": "[포토] 장나라, ‘굿파트너2’로 연기대상",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-31T10:50:00.000Z",
+          "link": "https://m.entertain.naver.com/article/009/0005785561"
         },
         {
-          "title": "[이투데이 말투데이] 업정어근(業精於勤)/칼시",
-          "press": "etoday.co.kr",
-          "publishedAt": "2026-12-29T21:02:00.000Z",
-          "link": "https://www.etoday.co.kr/news/view/2666601"
+          "title": "[SBS 연기대상] 허남준·임지연→장나라…최우수 연기상 영예",
+          "press": "news.tf.co.kr",
+          "publishedAt": "2026-12-31T16:02:00.000Z",
+          "link": "https://m.entertain.naver.com/article/629/0000567190"
         }
       ],
       "concentrated": [
         {
-          "keyword": "이투데이 인사",
+          "keyword": "장나라 신랑",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "이투데이 뉴스",
+          "keyword": "장나라 나무위키",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "이투데이 김서영",
+          "keyword": "장나라 아기",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "이투데이 본사",
+          "keyword": "장나라 아빠",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "이투데이 계열사",
+          "keyword": "장나라 드라마",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "이투데이 연봉",
+          "keyword": "장나라 자녀",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "이투데이 대표",
+          "keyword": "장나라 기부",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "이투데이 채용",
+          "keyword": "장나라 풀쎄라",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
       "nextWave": [
         {
-          "keyword": "이투데이 조직개편",
-          "reason": "인사 뒤 조직 변화에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "이투데이 신임 국장",
-          "reason": "새 보직자가 누구인지 궁금",
+          "keyword": "장나라 차기작",
+          "reason": "굿파트너2 다음 작품에 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         }
       ],
-      "rowCount": 0
+      "rowCount": 1
     },
     {
-      "issue": "광주광역시",
+      "issue": "리즈 유나이티드",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "광주광역시 신가동 재개발과 체육 40년 결산 소식이 나왔다.",
+      "why": "리즈가 헐시티를 5-0으로 꺾고 24년 만에 4위권에 올랐고 파르케 감독과 계약을 연장했다.",
       "headlines": [
         {
-          "title": "[카드] 삼성물산, 광주광역시 신가동 재개발 '지역 1호 래미안 재탄생'...",
-          "press": "newsprime.co.kr",
-          "publishedAt": "2026-12-30T02:34:00.000Z",
-          "link": "http://www.newsprime.co.kr/news/article.html?no=761263"
+          "title": "[오피셜] 리즈 유나이티드, 파르케 감독과 2029년까지 계약 연장…\"영광...",
+          "press": "mydaily.co.kr",
+          "publishedAt": "2026-12-31T17:10:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/117/0004137655"
         },
         {
-          "title": "광주광역시체육 40년 여정 결산…통합체육 새 시대 연다",
-          "press": "sportsseoul.com",
-          "publishedAt": "2026-12-28T07:24:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/468/0001290371?sid=102"
+          "title": "리즈, 헐시티 5-0 완파…조규성 침묵",
+          "press": "bntnews.co.kr",
+          "publishedAt": "2026-12-29T21:54:00.000Z",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202612300013"
         },
         {
-          "title": "한춘옥 전남광주광역시의원, 농정 기금 43억원...결산액·통장 잔액 어긋...",
-          "press": "etoday.co.kr",
-          "publishedAt": "2026-12-29T05:06:00.000Z",
-          "link": "https://www.etoday.co.kr/news/view/2666383"
+          "title": "'칼버트-르윈 선제 PK·슈타흐 멀티골' 리즈, 헐 시티 5-0 완파…4위 도...",
+          "press": "jemin.com",
+          "publishedAt": "2026-12-30T13:58:00.000Z",
+          "link": "https://www.jemin.com/news/articleView.html?idxno=856400"
         }
       ],
       "concentrated": [
         {
-          "keyword": "광주광역시 날씨",
+          "keyword": "리즈 유나이티드 선수",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "광주광역시 인구",
+          "keyword": "리즈 유나이티드 AFC",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "광주광역시 맛집",
+          "keyword": "리즈 유나이티드 나무위키",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "광주광역시 인구수",
+          "keyword": "리즈 유나이티드 일정",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "광주광역시 지도",
+          "keyword": "리즈 유나이티드 레전드",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "광주광역시 북구청",
+          "keyword": "리즈 유나이티드 홈구장",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "광주광역시 비",
+          "keyword": "리즈 유나이티드 갤러리",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "광주광역시 이름 변경",
+          "keyword": "리즈 유나이티드 역대감독",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -3004,35 +3564,35 @@
       "rowCount": 0
     },
     {
-      "issue": "한준호 영문 프로필",
+      "issue": "영국 담배 판매",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "행안부가 한준호 장관 영문 프로필의 학력 오기를 사과했다.",
+      "why": "영국이 새해부터 2009년 이후 출생자에게 담배 판매를 평생 금지하는 법을 시행했다.",
       "headlines": [
         {
-          "title": "행안부, 한준호 영문 프로필 오류 해명…\"수정 중 파일 노출\"",
+          "title": "영국, 새해부터 '흡연 없는 세대' 법 시행…평생 담배 못산다",
           "press": "yna.co.kr",
-          "publishedAt": "2027-01-01T08:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016531786?sid=100"
+          "publishedAt": "2027-01-01T09:54:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016531849?sid=104"
         },
         {
-          "title": "행안부, 한준호 영문 프로필 오류 해명…\"임시파일 노출\"",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2027-01-01T08:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005863370?sid=102"
+          "title": "영국, 2009년생부터 평생 담배 못 산다…세대별 금연법 시행",
+          "press": "newsis.com",
+          "publishedAt": "2027-01-01T12:44:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014419757?sid=104"
         },
         {
-          "title": "한준호 학력에 '서울대 철학과'…영문 프로필 오류 고개 숙였다",
-          "press": "wowtv.co.kr",
-          "publishedAt": "2027-01-01T08:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/215/0001278194?sid=100"
+          "title": "2009년 생부터는 평생 담배 못 삽니다[아하영국]",
+          "press": "munhwa.com",
+          "publishedAt": "2027-01-01T13:22:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/021/0002843959?sid=104"
         }
       ],
       "concentrated": [
         {
-          "keyword": "한준호",
+          "keyword": "영국 담배판매 금지",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -3041,70 +3601,35 @@
       "rowCount": 0
     },
     {
-      "issue": "롯데월드타워",
+      "issue": "이엘 인왕산",
       "issueType": "fresh",
       "lane": "realtime",
-      "issueStatus": "rising",
+      "issueStatus": "stable",
       "isHot": true,
-      "why": "롯데월드타워에서 2027 새해 카운트다운 불꽃쇼가 열렸다.",
+      "why": "이엘이 이사 3개월 차인 인왕산 자락 3층 집을 방송에서 최초 공개했다.",
       "headlines": [
         {
-          "title": "화려하게",
-          "press": "yna.co.kr",
-          "publishedAt": "2027-01-01T07:36:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016531771?sid=101"
-        },
-        {
-          "title": "2027 롯데월드타워 더 카운트다운",
+          "title": "이엘, 인왕산 3층 하우스 공개…\"코드 쿤스트와 똑같다\"",
           "press": "news1.kr",
-          "publishedAt": "2027-01-01T03:29:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009376566?sid=102"
+          "publishedAt": "2027-01-01T14:38:00.000Z",
+          "link": "https://m.entertain.naver.com/article/421/0009377104"
         },
         {
-          "title": "롯데월드타워 2만 8000발 불꽃",
+          "title": "이엘, 인왕산 자락 새집 최초 공개 \"평생 살고 싶을 정도\" 감탄",
+          "press": "sportschosun.com",
+          "publishedAt": "2027-01-01T14:44:00.000Z",
+          "link": "https://m.entertain.naver.com/article/076/0004480248"
+        },
+        {
+          "title": "이엘, 인왕산 자락 복층 자택 공개",
           "press": "newsis.com",
-          "publishedAt": "2026-12-31T15:33:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014418438?sid=102"
+          "publishedAt": "2026-12-31T03:55:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014417262"
         }
       ],
       "concentrated": [
         {
-          "keyword": "롯데월드타워 맛집",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데월드타워 불꽃놀이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데월드타워 전망대",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데월드타워 롯데시네마",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데월드타워 크리스마스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데월드타워 식당",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데월드타워 주차",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데월드타워 카운트다운",
+          "keyword": "이엘",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -3113,30 +3638,253 @@
       "rowCount": 0
     },
     {
-      "issue": "미얀마 돈 논란",
-      "issueType": "entertainment",
+      "issue": "서울역",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "서울역으로 진입하던 KTX가 선로에 무단 진입한 20대 남성과 충돌해 남성이 중상을 입었다.",
+      "headlines": [
+        {
+          "title": "KTX 진입중인 서울역 선로에 들어간 20대 남성 중상(종합)",
+          "press": "yna.co.kr",
+          "publishedAt": "2027-01-01T14:28:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016531882?sid=102"
+        },
+        {
+          "title": "서울역 승강장서 1명 열차 접촉사고...\"선로 무단 진입\"",
+          "press": "ytn.co.kr",
+          "publishedAt": "2027-01-01T14:51:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/052/0002454997?sid=100"
+        },
+        {
+          "title": "서울역 진입 KTX, 선로 무단 진입자와 충돌…20대 남성 중상",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2027-01-01T14:32:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001414731?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "서울역 맛집",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서울역 한정선",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서울역 식당",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서울역 ktx",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서울역 놀거리",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서울역 롯데아울렛",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서울역 카페",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서울역 1호선",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "서울역 사고 원인",
+          "reason": "선로에 들어간 경위가 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "서울역 스크린도어",
+          "reason": "승강장 안전시설 논의로 확대",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "서범준",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "서범준이 '나 혼자 산다'에서 채종협과 단골 사우나를 찾아 극과 극 반응을 보였다.",
+      "headlines": [
+        {
+          "title": "서범준·채종협, 새해 첫날 사우나서 극과 극",
+          "press": "newsis.com",
+          "publishedAt": "2027-01-01T10:41:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014419744"
+        },
+        {
+          "title": "서범준, '횹사마' 채종협과 단골 사우나 방문…사우나 용품 선물까지",
+          "press": "news1.kr",
+          "publishedAt": "2027-01-01T15:44:00.000Z",
+          "link": "https://m.entertain.naver.com/article/421/0009377110"
+        },
+        {
+          "title": "나혼자산다 서범준X채종협, 사우나 데이트 #나혼산",
+          "press": "bntnews.co.kr",
+          "publishedAt": "2027-01-01T06:54:00.000Z",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202701010169"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "나혼자산다 서범준",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서범준 빵투어",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서범준 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서범준 유지태",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "나혼산 서범준",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서범준 채종협",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서범준 연준",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "김우석 서범준",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "서범준 채종협 인연",
+          "reason": "두 사람이 친해진 계기가 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "서범준 차기작",
+          "reason": "예능 화제 뒤 작품 활동에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "서범준 남대문 가게",
+          "reason": "어머니가 장사한 곳에 대한 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 1
+    },
+    {
+      "issue": "트럼프 이란 공격",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "트럼프가 이란 대규모 공격 재개를 검토하며 각료회의를 열었으나 최종 결정은 내리지 않았다.",
+      "headlines": [
+        {
+          "title": "\"트럼프, 이란 대규모 공격재개 검토…각료회의 열어\"(종합2보)",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-31T11:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016530631?sid=104"
+        },
+        {
+          "title": "이란 “다음 주 파키스탄 등 중재국과 회담”…미-이란 협상 재개?",
+          "press": "hani.co.kr",
+          "publishedAt": "2027-01-01T13:50:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/028/0002839600?sid=104"
+        },
+        {
+          "title": "\"트럼프, 이란 대규모 공격 재개 검토…최종 결정은 아직\"",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-31T14:16:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001414570?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "트럼프",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 이란",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "9분 삭제 인생",
+      "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "가수 비가 '피 묻은 돈' 비난 속 미얀마 새해 공연에 나섰다.",
+      "why": "교수직에서 해임된 이수정이 9분 만에 삭제한 글로 인생을 박탈당했다고 심경을 밝혔다.",
       "headlines": [
         {
-          "title": "‘피 묻은 돈’ 행사 비난에 비 “순수 민간 주최” 반박",
+          "title": "‘이재명 아들 군면제’ 이수정 “9분 만에 삭제한 글로 인생 박탈”",
           "press": "mk.co.kr",
-          "publishedAt": "2027-01-01T00:37:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005785671?sid=102"
+          "publishedAt": "2027-01-01T01:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005785674?sid=100"
         },
         {
-          "title": "가수 비, 논란 속 미얀마 도착…새해맞이 공연 예정",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-31T08:33:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016530368?sid=104"
+          "title": "'교수 해임' 이수정 심경글 \"9분만에 삭제한 글로 내 인생 박탈\"",
+          "press": "inews24.com",
+          "publishedAt": "2027-01-01T10:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/031/0001088826?sid=102"
         },
         {
-          "title": "[공식] 비, '미얀마 피 묻은 돈' 논란 적극 해명…\"새해맞이 순수 민간 ...",
-          "press": "sportschosun.com",
-          "publishedAt": "2027-01-01T01:38:00.000Z",
-          "link": "https://m.entertain.naver.com/article/076/0004480150"
+          "title": "'경기대 교수 해임' 이수정 \"9분 만에 삭제한 글에 내 인생 박탈\"",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-31T09:07:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005863192?sid=102"
         }
       ],
       "concentrated": [],
@@ -3149,7 +3897,7 @@
       "lane": "tech",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "xAI를 떠난 창립 멤버 3명이 '미래 예측 AI'를 선보였다.",
+      "why": "머스크를 떠난 xAI 창립 멤버 3명이 '미래 예측 AI'를 선보였다.",
       "headlines": [
         {
           "title": "챗GPT 클로드 제미나이 그록 딥시크 AI전쟁… 올트먼 아모데이 머스크 ...",
@@ -3180,7 +3928,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "MS AI 수장이 내년 AI 통제불능 사고 가능성을 경고했다.",
+      "why": "MS AI 수장이 내년에 AI 통제불능 사고가 벌어질 것이라고 경고했다.",
       "headlines": [
         {
           "title": "MS AI 수장 \"내년에 통제불능 사고 벌어질 것\"",
@@ -3209,12 +3957,12 @@
         },
         {
           "keyword": "ms 오피스",
-          "searchVolume": 25400,
+          "searchVolume": 24900,
           "origin": "autocomplete"
         },
         {
           "keyword": "ms 오피스 365",
-          "searchVolume": 7360,
+          "searchVolume": 7300,
           "origin": "autocomplete"
         },
         {
@@ -3228,7 +3976,7 @@
           "origin": "autocomplete"
         },
         {
-          "keyword": "ms office",
+          "keyword": "MS 계정 비용",
           "searchVolume": null,
           "origin": "autocomplete"
         },
@@ -3252,7 +4000,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "스페이스X가 앤트로픽 AI를 그록 학습에 무단 활용한 의혹이 불거졌다.",
+      "why": "스페이스X가 앤트로픽 AI를 무단 활용해 그록을 학습시켰다는 의혹으로 접속이 차단됐다.",
       "headlines": [
         {
           "title": "스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단",
@@ -3300,12 +4048,12 @@
           "origin": "autocomplete"
         },
         {
-          "keyword": "앤트로픽 뜻",
+          "keyword": "앤트로픽 관련주",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "앤트로픽 관련주",
+          "keyword": "앤트로픽 뜻",
           "searchVolume": null,
           "origin": "autocomplete"
         },
@@ -3324,15 +4072,8 @@
           "onBoard": false
         },
         {
-          "keyword": "머스크 앤트로픽 합의",
-          "reason": "빠른 해결을 언급해 결과에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
           "keyword": "앤트로픽 스페이스X 계약",
-          "reason": "기존 계약이 유지될지 궁금",
+          "reason": "두 회사의 거래 관계 영향",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3346,7 +4087,7 @@
       "lane": "tech",
       "issueStatus": "declining",
       "isHot": false,
-      "why": "고점 대비 급락한 엔비디아를 월가가 낙관하는 이유가 주목받았다.",
+      "why": "엔비디아가 고점 대비 43% 추락했지만 월가는 낙관하고, 오라클은 오픈AI 칩 구매에 나섰다.",
       "headlines": [
         {
           "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
@@ -3374,23 +4115,23 @@
           "origin": "autocomplete"
         },
         {
-          "keyword": "엔비디아 전망",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
           "keyword": "엔비디아 주식",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "엔비디아 그래픽카드",
-          "searchVolume": 3400,
+          "keyword": "엔비디아 전망",
+          "searchVolume": null,
           "origin": "autocomplete"
         },
         {
           "keyword": "엔비디아 ai",
           "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 그래픽카드",
+          "searchVolume": 3370,
           "origin": "autocomplete"
         },
         {
@@ -3404,7 +4145,7 @@
           "origin": "autocomplete"
         },
         {
-          "keyword": "엔비디아 종토방",
+          "keyword": "엔비디아 시총",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -3412,21 +4153,21 @@
       "nextWave": [
         {
           "keyword": "엔비디아 실적발표일",
-          "reason": "반등 여부를 가를 다음 일정",
+          "reason": "반등 여부를 가를 일정 확인",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
           "keyword": "엔비디아 반등 시점",
-          "reason": "급락 뒤 회복 시기에 관심",
+          "reason": "급락 이후 회복 시기가 궁금",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "SK하이닉스 엔비디아 영향",
-          "reason": "국내 반도체주로 번질지 걱정",
+          "keyword": "엔비디아 물타기",
+          "reason": "손실 투자자의 대응 고민",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3440,7 +4181,7 @@
       "lane": "tech",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "한국 연구진의 '생각만으로 대화하는 기술'이 소개됐다.",
+      "why": "생각만으로 대화하는 기술, 우주 쓰레기 제거 위성 등 국내 연구 소식이 잇따라 전해졌다.",
       "headlines": [
         {
           "title": "머릿속 생각만으로 대화한다?…한국 연구진의 '꿈의 기술'",
@@ -3471,7 +4212,7 @@
       "lane": "tech",
       "issueStatus": "declining",
       "isHot": false,
-      "why": "행안부가 한준호 장관의 '서울대 철학과' 학력 오기를 사과했다.",
+      "why": "한준호 장관 영문 프로필에 전임 장관의 서울대 철학과 학력이 잘못 노출돼 행안부가 사과했다.",
       "headlines": [
         {
           "title": "행안부, 한준호 영문 프로필 오류 해명…\"수정 중 파일 노출\"",
@@ -3480,16 +4221,16 @@
           "link": "https://n.news.naver.com/mnews/article/001/0016531786?sid=100"
         },
         {
-          "title": "[단독] \"정당 현수막 뗐다고 고소, 단속 부담\" 행안부, 공무원 피소 사례...",
-          "press": "news.jtbc.co.kr",
-          "publishedAt": "2027-01-01T08:57:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/437/0000528421?sid=102"
+          "title": "한준호 영문 프로필에 서울대 졸업? 행안부 해명은",
+          "press": "kmib.co.kr",
+          "publishedAt": "2027-01-01T11:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/005/0001894793?sid=100"
         },
         {
-          "title": "한준호 장관이 서울대 철학과?…행안부 \"전임자 학력\" 사과",
-          "press": "nocutnews.co.kr",
-          "publishedAt": "2027-01-01T08:22:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/079/0004225974?sid=103"
+          "title": "한준호 학력이 ‘서울대 철학과’?…행안부 “임시파일 노출”",
+          "press": "hani.co.kr",
+          "publishedAt": "2027-01-01T11:38:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/028/0002839598?sid=102"
         }
       ],
       "concentrated": [
@@ -3509,12 +4250,12 @@
           "origin": "autocomplete"
         },
         {
-          "keyword": "행안부 인턴",
+          "keyword": "행안부 홈페이지",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "한준호 행안부",
+          "keyword": "행안부 인턴",
           "searchVolume": null,
           "origin": "autocomplete"
         },
@@ -3536,15 +4277,8 @@
       ],
       "nextWave": [
         {
-          "keyword": "행안부 재발방지 대책",
-          "reason": "사과 뒤 후속 조치에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "행안부 2027 업무보고",
-          "reason": "새해 주요 정책으로 관심 이동",
+          "keyword": "행안부 담당자 징계",
+          "reason": "임시파일 노출의 책임 소재",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3558,7 +4292,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "그록 5 베타가 공개돼 지능지수 세계 4위에 올랐다.",
+      "why": "그록 5 베타가 공개돼 지능지수 세계 4위에 올랐고, 클로드로 학습했다는 의혹도 불거졌다.",
       "headlines": [
         {
           "title": "머스크의 반격…'그록 5' 지능지수(AAII) 세계 4위, 구글 제쳤다",
@@ -3567,19 +4301,24 @@
           "link": "https://n.news.naver.com/mnews/article/018/0006433633?sid=105"
         },
         {
-          "title": "“머스크의 AI '그록', 스승이 '클로드?'…\"1년 넘게 몰래 학습했다” 스...",
-          "press": "etnews.com",
-          "publishedAt": "2026-12-31T02:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/030/0003502631?sid=104"
-        },
-        {
           "title": "그록 5 베타, 종합 점수는 오푸스 5.6에 5점 뒤졌지만 테슬라 과제는 앞...",
           "press": "wikitree.co.kr",
           "publishedAt": "2027-01-01T06:08:00.000Z",
           "link": "https://www.wikitree.co.kr/articles/1188281"
+        },
+        {
+          "title": "“머스크의 AI '그록', 스승이 '클로드?'…\"1년 넘게 몰래 학습했다” 스...",
+          "press": "etnews.com",
+          "publishedAt": "2026-12-31T02:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/030/0003502631?sid=104"
         }
       ],
       "concentrated": [
+        {
+          "keyword": "그록5 출시",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
         {
           "keyword": "그록",
           "searchVolume": null,
@@ -3589,7 +4328,7 @@
       "nextWave": [
         {
           "keyword": "그록5 정식 출시일",
-          "reason": "베타 다음은 정식 공개 시점",
+          "reason": "베타 이후 정식 공개 시점 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3602,15 +4341,22 @@
           "onBoard": false
         },
         {
-          "keyword": "그록5 한국어 성능",
-          "reason": "국내 이용자의 실사용 품질 궁금",
+          "keyword": "그록5 요금",
+          "reason": "무료로 쓸 수 있는지 확인",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "그록5 API",
+          "reason": "저비용 강조에 개발자 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
           "keyword": "그록5 학습 논란",
-          "reason": "클로드 활용 의혹의 결론에 관심",
+          "reason": "클로드 학습 의혹의 결론에 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3624,7 +4370,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "오픈AI가 복잡한 작업을 하루 넘게 수행하는 GPT-6.3을 공개했다.",
+      "why": "오픈AI가 복잡한 작업도 하루 넘게 스스로 해결하는 GPT-6.3을 공개했다.",
       "headlines": [
         {
           "title": "From a new Pro to ChatGPT: What's in store for Samsung Galaxy in 2027",
@@ -3652,12 +4398,12 @@
           "origin": "autocomplete"
         },
         {
-          "keyword": "gpt-6.3 쓰는법",
+          "keyword": "GPT-6.3 Astra 차이",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "GPT-6.3 Astra 차이",
+          "keyword": "gpt-6.3 쓰는법",
           "searchVolume": null,
           "origin": "autocomplete"
         },
@@ -3690,27 +4436,65 @@
       "nextWave": [
         {
           "keyword": "GPT-6.3 사용 한도",
-          "reason": "장시간 작업의 이용 제한이 궁금",
+          "reason": "장시간 작업의 이용 제한 확인",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
           "keyword": "GPT-6.3 그록5 비교",
-          "reason": "비슷한 시기 공개된 모델과 비교 수요",
+          "reason": "비슷한 시기 나온 모델 간 우열",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "GPT-6.3 API",
-          "reason": "개발자의 연동과 비용 확인 수요",
+          "keyword": "GPT-6.3 업무 활용",
+          "reason": "하루 넘는 자율 작업의 실제 쓰임",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         }
       ],
       "rowCount": 0
+    },
+    {
+      "issue": "한준호 영문 프로필",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "행안부가 한준호 장관 영문 프로필의 학력 오기를 사과했다.",
+      "headlines": [
+        {
+          "title": "행안부, 한준호 영문 프로필 오류 해명…\"수정 중 파일 노출\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2027-01-01T08:08:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016531786?sid=100"
+        },
+        {
+          "title": "행안부, 한준호 영문 프로필 오류 해명…\"임시파일 노출\"",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2027-01-01T08:19:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005863370?sid=102"
+        },
+        {
+          "title": "한준호 학력에 '서울대 철학과'…영문 프로필 오류 고개 숙였다",
+          "press": "wowtv.co.kr",
+          "publishedAt": "2027-01-01T08:47:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/215/0001278194?sid=100"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "한준호",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "권오갑 총재 과제",
