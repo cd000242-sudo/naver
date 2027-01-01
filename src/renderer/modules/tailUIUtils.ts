@@ -459,7 +459,7 @@ export function initContentModeHelpAndSmartPublish() {
         publishBtn.style.background = 'linear-gradient(135deg, #3b82f6, #2563eb)';
         publishBtn.style.boxShadow = '0 4px 12px rgba(59, 130, 246, 0.4)';
       }
-      if (publishBtnText) publishBtnText.textContent = '⚡ 풀오토 발행 시작';
+      if (publishBtnText) publishBtnText.textContent = '풀오토 발행 시작';
       if (publishBtnIcon) publishBtnIcon.textContent = '🚀';
 
       // 설명 텍스트
@@ -496,14 +496,14 @@ export function initContentModeHelpAndSmartPublish() {
           publishBtn.style.cursor = 'pointer';
           publishBtn.style.background = 'linear-gradient(135deg, #f59e0b, #d97706)';
           publishBtn.style.boxShadow = '0 4px 12px rgba(245, 158, 11, 0.4)';
-          if (publishBtnText) publishBtnText.textContent = '📤 반자동 발행 시작';
+          if (publishBtnText) publishBtnText.textContent = '반자동 발행 시작';
         } else {
           publishBtn.disabled = true;
           publishBtn.style.opacity = '0.4';
           publishBtn.style.cursor = 'not-allowed';
           publishBtn.style.background = 'linear-gradient(135deg, #6b7280, #4b5563)';
           publishBtn.style.boxShadow = 'none';
-          if (publishBtnText) publishBtnText.textContent = '⏳ 제목과 본문을 입력하거나 가져오세요';
+          if (publishBtnText) publishBtnText.textContent = '제목과 본문을 입력하거나 가져오세요';
         }
       }
       if (publishBtnIcon) publishBtnIcon.textContent = hasGeneratedContent ? '📤' : '⏳';
