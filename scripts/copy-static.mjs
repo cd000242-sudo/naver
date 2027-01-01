@@ -724,6 +724,7 @@ try {
     'titleGeneration.js',
     'bestProductModal.js',  // ✅ [2026-03-13] 베스트 상품 수집기 모듈 추가
     // ✅ [SPEC-IMAGE-NARRATIVE-2026 Phase 3] Image narrative mode modules
+    'photoArrangeGrid.js',
     'imageNarrativeUpload.js',
     'imageNarrativeReview.js',
     // [2026-09-10] 사진 추론 중지(requestId 슬롯) — imageNarrativeMode/QuickMode/formAndAutomation 이 import

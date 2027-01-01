@@ -20,8 +20,9 @@ const squash = (part: string | undefined): string => (part ?? '').replace(/\s+/g
 /** "욕실 바닥" and "욕실 바닥 배수구 둘레" are one spot; a photo without a named spot belongs to none. */
 const sameSpot = (a: string, b: string): boolean => a !== '' && b !== '' && (a.includes(b) || b.includes(a));
 
-/** `sections` are those of the finished article, so "first" means the first photo a reader meets. */
-export function pickCover(plan: Pick<NarrativePlan, 'mode' | 'orderedResults'>, sections: ReadonlyArray<{ readonly imageRefs: readonly string[] }>): CoverPick | null {
+/** `sections` are those of the finished article, so "first" means the first photo a reader meets. `chosen`: the photo the person picked. */
+export function pickCover(plan: Pick<NarrativePlan, 'mode' | 'orderedResults'>, sections: ReadonlyArray<{ readonly imageRefs: readonly string[] }>, chosen?: string): CoverPick | null {
+  if (chosen) return { kind: 'single', id: chosen };
   const byId = new Map(plan.orderedResults.map((item) => [item.imageId, item]));
   const placed = sections.flatMap(({ imageRefs }) => imageRefs).flatMap((id) => { const item = byId.get(id); return item ? [item] : []; });
   const photos = placed.length > 0 ? placed : plan.orderedResults;

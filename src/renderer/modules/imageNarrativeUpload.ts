@@ -9,6 +9,7 @@
  */
 
 import type { ImageExif } from '../../imageNarrative/types.js';
+import { focusPhotoStep, isPhotoCardDrag, renderPhotoArrangeGrid, type ArrangeState } from './photoArrangeGrid.js';
 
 // ---------------------------------------------------------------------------
 // Types
@@ -54,6 +55,15 @@ const ACCEPTED_MIME_TYPES = new Set([
 // ---------------------------------------------------------------------------
 
 let _uploadImages: UploadedImage[] = [];
+/** The same photos as they were added, for 「처음 순서로」. */
+let _addedOrder: readonly UploadedImage[] = [];
+const APP_ARRANGES: ArrangeState = { keepOrder: false, coverId: '' };
+let _arrange: ArrangeState = APP_ARRANGES;
+
+/** What the person set on the cards: goes with the photos to the main process. */
+export function getPhotoArrange(): ArrangeState {
+  return { ..._arrange };
+}
 
 /** Returns a defensive copy of uploaded images. */
 export function getUploadedImages(): readonly UploadedImage[] {
@@ -91,6 +101,8 @@ export function reorderUploadedImages(
 export function clearUploadedImages(): void {
   _uploadImages.forEach((img) => URL.revokeObjectURL(img.previewUrl));
   _uploadImages = [];
+  _addedOrder = [];
+  _arrange = APP_ARRANGES;
   _renderThumbnails();
 }
 
@@ -124,6 +136,7 @@ function _bindDropZone(): void {
   zone.addEventListener('drop', async (e) => {
     e.preventDefault();
     zone.classList.remove('image-narrative-upload-zone--drag-over');
+    if (isPhotoCardDrag(e)) return;
     const files = Array.from(e.dataTransfer?.files ?? []);
     await addFiles(files);
   });
@@ -204,6 +217,7 @@ export async function addFiles(files: File[]): Promise<void> {
   }
 
   _uploadImages = [..._uploadImages, ...processed];
+  _addedOrder = [..._addedOrder, ...processed];
   _renderThumbnails();
   _updateUploadStatus();
 }
@@ -331,57 +345,43 @@ function _renderThumbnails(): void {
     || document.getElementById('quick-thumbnail-grid');
   if (!grid) return;
 
-  if (_uploadImages.length === 0) {
-    grid.innerHTML = '';
-    return;
-  }
-
-  grid.innerHTML = _uploadImages
-    .map(
-      (img, idx) => {
-        const safePreviewUrl = escapeHtmlAttr(img.previewUrl);
-        const safeFileName = escapeHtmlAttr(img.fileName);
-        return `
-      <div class="image-narrative-thumbnail" data-idx="${idx}">
-        <img src="${safePreviewUrl}" alt="${safeFileName}" loading="lazy" />
-        <span style="position:absolute;top:4px;left:4px;background:rgba(15,23,42,0.85);color:#fbbf24;font-size:0.72rem;font-weight:800;padding:1px 7px;border-radius:9px;pointer-events:none;">${idx + 1}</span>
-        <button
-          class="image-narrative-thumbnail__remove"
-          aria-label="이미지 제거"
-          data-remove-idx="${idx}"
-        >×</button>
-        ${img.wasConverted ? '<span class="image-narrative-thumbnail__badge">HEIC→JPG</span>' : ''}
-      </div>`;
-      }
-    )
-    .join('');
-
-  // Bind remove buttons
-  grid.querySelectorAll<HTMLButtonElement>('[data-remove-idx]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const idx = Number(btn.dataset.removeIdx);
-      _removeImage(idx);
-    });
+  renderPhotoArrangeGrid(grid, _uploadImages, _arrange, {
+    move: _movePhoto,
+    cover: _pickCover,
+    remove: _removeImage,
+    undo: _undoPhotoOrder,
   });
 }
 
-function escapeHtmlAttr(value: string): string {
-  return value.replace(/[&<>"']/g, (ch) => {
-    switch (ch) {
-      case '&': return '&amp;';
-      case '<': return '&lt;';
-      case '>': return '&gt;';
-      case '"': return '&quot;';
-      case "'": return '&#039;';
-      default: return ch;
-    }
-  });
+/** From the grid: a photo goes to another place, and from then on the order is the person's own. */
+function _movePhoto(from: number, to: number): void {
+  const next = reorderUploadedImages(_uploadImages, from, to);
+  if (next.every((image, index) => image === _uploadImages[index])) return;
+  _uploadImages = next;
+  _arrange = { ..._arrange, keepOrder: true };
+  _renderThumbnails();
+  const grid = document.getElementById('image-narrative-thumbnail-grid') || document.getElementById('quick-thumbnail-grid');
+  if (grid && Math.abs(from - to) === 1) focusPhotoStep(grid, to, to < from ? 'back' : 'next');
+}
+
+/** Pressed again, the app picks the cover itself. */
+function _pickCover(id: string): void {
+  _arrange = { ..._arrange, coverId: _arrange.coverId === id ? '' : id };
+  _renderThumbnails();
+}
+
+function _undoPhotoOrder(): void {
+  _uploadImages = [..._addedOrder];
+  _arrange = { ..._arrange, keepOrder: false };
+  _renderThumbnails();
 }
 
 function _removeImage(idx: number): void {
   const removed = _uploadImages[idx];
   if (removed) URL.revokeObjectURL(removed.previewUrl);
   _uploadImages = _uploadImages.filter((_, i) => i !== idx);
+  _addedOrder = _addedOrder.filter((image) => image !== removed);
+  if (removed && _arrange.coverId === removed.id) _arrange = { ..._arrange, coverId: '' };
   _renderThumbnails();
   _updateUploadStatus();
 }

@@ -14,7 +14,7 @@ import type {
   VisionProvider,
   InferenceMode,
 } from '../../imageNarrative/types.js';
-import { initImageNarrativeUpload, getUploadedImages } from './imageNarrativeUpload.js';
+import { initImageNarrativeUpload, getPhotoArrange, getUploadedImages } from './imageNarrativeUpload.js';
 import {
   getReviewEdits,
   initImageNarrativeReview,
@@ -224,6 +224,7 @@ async function _startInference(): Promise<void> {
       context,
       // The article is written after the person has checked the photos, not here.
       planOnly: true,
+      arrange: getPhotoArrange(),
       requestId,
     });
 
@@ -379,6 +380,7 @@ async function _handlePublish(reviewEdits?: unknown, generateOnly = false): Prom
       searchWord: _readFormField('image-narrative-search-word'),
       plan: _modeState.plan ?? undefined,
       reviewEdits: edits,
+      arrange: getPhotoArrange(),
     },
     // Carry through any global form settings if available
     category: _readFormField('unified-category'),

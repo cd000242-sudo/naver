@@ -1,6 +1,7 @@
 import { normalizeImageNarrativeContext } from './context.js';
 import type { ImageNarrativeContext, InferenceMode, NarrativePlan } from './types.js';
 import type { NarrativeReviewEditsById } from './reviewEdits.js';
+import { normalizePhotoArrange, type PhotoArrange } from './photoArrange.js';
 import { isInferenceMode } from './sceneModes.js';
 import type { BusinessInfoPromptInput } from '../content/businessInfoPromptBlock.js';
 import { splitToneStyle, type SentenceEnding } from '../content/sentenceEnding.js';
@@ -34,6 +35,8 @@ export interface NormalizedInferAndWritePayload {
   readonly businessInfo?: BusinessInfoPromptInput;
   /** What customers type; '' = named from the photos. Used for work and promotional photos only. */
   readonly searchWord?: string;
+  /** The order and the thumbnail the person set on the screen; absent = the app decides. */
+  readonly arrange?: PhotoArrange;
 }
 
 const MIN_IMAGES = 3;
@@ -66,6 +69,7 @@ export function normalizeInferAndWritePayload(
 
   const images = rawImages.map((image, index) => normalizeImagePayload(image, index));
   const { toneStyle, sentenceEnding } = splitToneStyle(payload['toneStyle']);
+  const arrange = normalizePhotoArrange(payload['arrange'], images.map(({ imageId }) => imageId));
 
   return {
     images,
@@ -80,6 +84,7 @@ export function normalizeInferAndWritePayload(
     ...(payload['planOnly'] === true ? { planOnly: true } : {}),
     ...normalizeBusinessInfo(payload['businessInfo']),
     searchWord: readString(payload, 'searchWord')?.replace(/\s+/g, ' ').slice(0, 40),
+    ...(arrange ? { arrange } : {}),
   };
 }
 

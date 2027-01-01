@@ -11064,6 +11064,7 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
   reviewEdits?: unknown;
   manualTitle?: string;
   searchWord?: string;
+  arrange?: { keepOrder?: boolean; coverId?: string };
   requestId?: string;
 }) => {
   // Photo-mode inference can take minutes; the renderer's stop button aborts it via
@@ -11078,6 +11079,7 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
     const { buildPlacedNarrative } = await import('./imageNarrative/narrativeBuilder/builder.js');
     const { mapInferencesToImageMap } = await import('./imageNarrative/placement/inferenceImageMapper.js');
     const { applyReviewEditsToPlan } = await import('./imageNarrative/reviewEdits.js');
+    const { arrangePlan } = await import('./imageNarrative/photoArrange.js');
     const { createPhotoResearch } = await import('./imageNarrative/photoResearch.js');
     const { buildPhotoCover, pickCover } = await import('./imageNarrative/placement/photoCover.js');
 
@@ -11162,7 +11164,10 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
       });
     }
     throwIfVisionInferAborted(inferSignal);
-    const reviewedPlan = applyReviewEditsToPlan(inferredPlan, normalized.reviewEdits);
+    const screenOrder = normalized.images.map((img) => img.imageId);
+    const keepOrder = normalized.arrange?.keepOrder === true;
+    const readPlan = applyReviewEditsToPlan(inferredPlan, normalized.reviewEdits);
+    const reviewedPlan = keepOrder ? arrangePlan(readPlan, screenOrder) : readPlan;
     // A kind the person picked wins over what the engine took the photos for.
     const plan = normalized.mode === 'auto' ? reviewedPlan : { ...reviewedPlan, mode: normalized.mode };
     // "추론 시작" only looks at the photos. It used to write a whole article as well and throw it away.
@@ -11180,7 +11185,8 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
       context: normalized.context,
       businessInfo: normalized.businessInfo,
       research: createPhotoResearch(normalized.searchWord),
-      photoOrder: normalized.images.map((img) => img.imageId),
+      photoOrder: screenOrder,
+      keepOrder,
       agentProductPolicyContext: productPolicyContext,
       signal: inferSignal,
     });
@@ -11200,7 +11206,7 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
     imageMap.forEach((imgs, heading) => { imageMapObj[heading] = [...imgs]; });
 
     // The cover is a picture of its own, so no photo has to leave its paragraph to become one.
-    const cover = await buildPhotoCover(pickCover(plan, placedSections), imageInputs);
+    const cover = await buildPhotoCover(pickCover(plan, placedSections, normalized.arrange?.coverId), imageInputs);
 
     console.log(`[Main] vision:infer-and-write — 완료 (섹션 ${placedSections.length}개, 이미지 ${imageMap.size}개 소제목, 대표 사진 ${cover ? '있음' : '없음'})`);
     // [v2.11.5] Quick Mode Panel 2 review UI 는 plan (NarrativePlan) 객체를 그대로 사용한다.

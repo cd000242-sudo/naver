@@ -4245,6 +4245,7 @@ async function publishWithImageNarrative(formData) {
             manualTitle: manualTitleOverride,
             plan: formData.imageNarrative?.plan,
             reviewEdits: formData.imageNarrative?.reviewEdits,
+            arrange: formData.imageNarrative?.arrange,
         });
         if (!ipcResult.success || !ipcResult.content) {
             throw new Error(ipcResult.message ?? 'Vision 추론 또는 글 생성에 실패했습니다.');

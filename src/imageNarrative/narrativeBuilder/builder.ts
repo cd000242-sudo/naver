@@ -22,6 +22,7 @@ import type { BusinessInfoPromptInput } from '../../content/businessInfoPromptBl
 import type { SentenceEnding } from '../../content/sentenceEnding.js';
 import { tagsOf } from '../../content/businessLocal/businessArticle.js';
 import { placeTitle } from '../../content/businessLocal/businessTitle.js';
+import { keepPhotoOrder } from '../photoArrange.js';
 import { isBusinessMode } from '../sceneModes.js';
 import { photoNumbers, placeByGroups, placeByWriter, toPlanSections, type DraftSection, type PlacedArticle } from './photoPlacement.js';
 import { factsOf, polishPhotoDraft } from './photoPolish.js';
@@ -57,6 +58,8 @@ export interface BuilderOptions {
   readonly research?: (input: Omit<PhotoStudyInput, 'word'>) => Promise<PhotoStudy | null>;
   /** Photo ids in the order of the screen, so that "3번" in the notes means the same photo here. */
   readonly photoOrder?: readonly string[];
+  /** That order is the person's own: the article keeps it. */
+  readonly keepOrder?: boolean;
   /** AbortSignal to cancel a long-running generation. */
   readonly signal?: AbortSignal;
   /** Opaque main-process context required by subscription-backed agent execution. */
@@ -461,7 +464,8 @@ export async function buildPlacedNarrative(
   const draft = isBusinessMode(plan.mode) ? shopDraft(answer, options, study) : answer;
   const written = Array.isArray(draft.sections) ? draft.sections : [];
   const numbers = photoNumbers(plan, options.photoOrder);
-  const placed = isBusinessMode(plan.mode) ? placeByWriter(written, plan, numbers) : placeByGroups(written, plan, numbers, options.context?.place);
+  const byWriter = isBusinessMode(plan.mode) ? placeByWriter(written, plan, numbers) : placeByGroups(written, plan, numbers, options.context?.place);
+  const placed = options.keepOrder ? keepPhotoOrder(byWriter, options.photoOrder ?? []) : byWriter;
   const { article, introduction, conclusion } = await polishPhotoDraft({ introduction: sanitizePlainText(draft.introduction), conclusion: sanitizePlainText(draft.conclusion), article: placed }, plan, options, study, askPlainly(options));
   return { content: toStructuredContent({ ...draft, introduction, conclusion }, plan, article), sections: toPlanSections(article) };
 }

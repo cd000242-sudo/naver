@@ -1,0 +1,19 @@
+/* Photo cards of 「사진으로 글쓰기」 that can be put in order (photoArrangeGrid.ts). */
+.photo-arrange-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; margin: 14px 0 10px; }
+.photo-arrange-says { margin: 0; font-size: 14px; line-height: 1.5; color: var(--nv-ink, inherit); word-break: keep-all; }
+.photo-arrange-undo { min-height: 36px; padding: 0 14px; border: 1px solid var(--nv-line, #62646b); border-radius: 8px; background: var(--nv-card, transparent); color: var(--nv-ink, inherit); font-size: 14px; font-weight: 600; cursor: pointer; }
+.image-narrative-thumbnail-grid:has(.photo-arrange-card) { grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 12px; }
+.photo-arrange-card.image-narrative-thumbnail { display: flex; flex-direction: column; aspect-ratio: auto; border: 2px solid var(--nv-line, #62646b); border-radius: 10px; background: var(--nv-card, transparent); cursor: grab; }
+.photo-arrange-card.image-narrative-thumbnail img { height: auto; aspect-ratio: 1 / 1; }
+.photo-arrange-card.is-cover { border-color: var(--nv-fill, #00873C); }
+.photo-arrange-card.is-moving { opacity: .45; }
+.photo-arrange-card.is-target { outline: 3px solid var(--nv-fill, #00873C); outline-offset: 2px; }
+.photo-arrange-number { position: absolute; top: 6px; left: 6px; min-width: 26px; padding: 3px 8px; border-radius: 8px; background: rgba(15, 23, 42, .88); color: #fff; font-size: 14px; font-weight: 800; line-height: 1.3; text-align: center; pointer-events: none; }
+.photo-arrange-card .image-narrative-thumbnail__remove { top: 6px; right: 6px; width: 28px; min-width: 28px; height: 28px; min-height: 28px; padding: 0; font-size: 16px; }
+.photo-arrange-card .image-narrative-thumbnail__badge { bottom: 46px; }
+.photo-arrange-tools { display: grid; grid-template-columns: 40px 1fr 40px; }
+.photo-arrange-tools button { min-height: 40px; padding: 0; border: 0; border-top: 1px solid var(--nv-line, #62646b); background: transparent; color: var(--nv-ink, inherit); font-size: 14px; font-weight: 700; cursor: pointer; }
+.photo-arrange-tools button:hover:not(:disabled):not([aria-pressed="true"]) { background: var(--nv-sunken, rgba(127, 127, 127, .14)); }
+.photo-arrange-tools button:disabled { opacity: .3; cursor: default; }
+.photo-arrange-tools .photo-arrange-pick { border-right: 1px solid var(--nv-line, #62646b); border-left: 1px solid var(--nv-line, #62646b); }
+.photo-arrange-tools .photo-arrange-pick[aria-pressed="true"] { background: var(--nv-fill, #00873C); color: #fff; }

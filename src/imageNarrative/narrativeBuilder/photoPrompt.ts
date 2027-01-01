@@ -46,6 +46,8 @@ export interface PhotoPromptOptions {
   readonly study?: PhotoStudy | null;
   /** Photo ids in the order of the screen: the notes say "3번". */
   readonly photoOrder?: readonly string[];
+  /** That order is the person's own. */
+  readonly keepOrder?: boolean;
   readonly now?: Date;
   readonly random?: () => number;
 }
@@ -84,12 +86,13 @@ export function describePhoto(item: InferenceResponse, number: number | undefine
   return `- 사진 ${number ?? '?'}${tags ? ` (${tags})` : ''}: ${result.description_ko}${foods}${words}${takenLine(item)}`;
 }
 
-function photoList(plan: NarrativePlan, numbers: ReadonlyMap<string, number>, place = ''): string {
+function photoList(plan: NarrativePlan, numbers: ReadonlyMap<string, number>, place = '', keepOrder = false): string {
   const line = (id: string): string => {
     const item = plan.orderedResults.find((result) => result.imageId === id);
     return item ? describePhoto(item, numbers.get(id)) : `- 사진 ${numbers.get(id) ?? '?'}: (설명 없음)`;
   };
-  if (isBusinessMode(plan.mode)) return `[사진 ${plan.orderedResults.length}장 — 어디에 놓을지는 네가 정한다]\n${plan.orderedResults.map((item) => line(item.imageId)).join('\n')}`;
+  const who = keepOrder ? '글쓴이가 정한 차례다. 적힌 차례 그대로 놓는다' : '어디에 놓을지는 네가 정한다';
+  if (isBusinessMode(plan.mode)) return `[사진 ${plan.orderedResults.length}장 — ${who}]\n${plan.orderedResults.map((item) => line(item.imageId)).join('\n')}`;
   const groups = plan.sections.map((section, index) => {
     const title = isUnknownPlace(plan, section.imageRefs, place) ? '## 곳을 모르는 사진들 (소제목을 네가 나눈다)' : `## 묶음 ${index + 1} (${section.heading})`;
     return `${title}\n${section.imageRefs.map(line).join('\n')}`;
@@ -98,8 +101,9 @@ function photoList(plan: NarrativePlan, numbers: ReadonlyMap<string, number>, pl
 }
 
 /** Said last, where it is not forgotten: photos of unknown places are not one place. */
-function splitLine(plan: NarrativePlan, numbers: ReadonlyMap<string, number>, place = ''): string {
-  if (isBusinessMode(plan.mode)) return plan.orderedResults.length < 4 ? '' : `[소제목 나누기]\n사진이 ${plan.orderedResults.length}장이다. 사진이 든 section 을 둘 이상으로 나눈다. 소제목은 그 대목에서 벌어진 일이나 손님이 묻는 말이다.`;
+function splitLine(plan: NarrativePlan, numbers: ReadonlyMap<string, number>, place = '', keepOrder = false): string {
+  const order = keepOrder ? `[사진 차례]\n사진을 ${plan.orderedResults.map(({ imageId }) => numbers.get(imageId)).join(', ')} 차례로 놓는다. 글쓴이가 정한 차례라 위의 "사진을 놓는 법"보다 앞선다. 이야기를 이 차례에 맞춰 풀고, 어디서 소제목을 나눌지만 네가 정한다.` : '';
+  if (isBusinessMode(plan.mode)) return [plan.orderedResults.length < 4 ? '' : `[소제목 나누기]\n사진이 ${plan.orderedResults.length}장이다. 사진이 든 section 을 둘 이상으로 나눈다. 소제목은 그 대목에서 벌어진 일이나 손님이 묻는 말이다.`, order].filter(Boolean).join('\n\n');
   const lost = plan.sections.filter((section) => isUnknownPlace(plan, section.imageRefs, place)).map((section) => section.imageRefs.map((id) => numbers.get(id)).join(', '));
   return lost.length === 0 ? '' : `[소제목 나누기]\n사진 ${lost.join(' / 사진 ')}번은 어디서 찍었는지 모른다. 사진 설명과 재료를 보고 곳이나 하던 일이 바뀌는 자리마다 새 section 을 시작한다. 바다, 온천, 폭포처럼 다른 곳을 한 소제목에 넣지 않는다. 사진 차례는 바꾸지 않는다.`;
 }
@@ -161,12 +165,12 @@ export function buildPhotoPrompt(plan: NarrativePlan, options: PhotoPromptOption
     formatImageNarrativeContext(options.context),
     shopBlock(plan, options.businessInfo),
     business ? jobPlaceBlock(photoJobPlace(options)) : '',
-    photoList(plan, photoNumbers(plan, options.photoOrder), options.context?.place),
+    photoList(plan, photoNumbers(plan, options.photoOrder), options.context?.place, options.keepOrder),
     business ? photoStudyBlock(options.study) : '',
     business ? closingBlock(given, inviteOf(options.businessInfo, given, plan.mode === 'work')) : '',
     business ? voiceLine(options.context) : '',
     business ? storyReminder(options.study?.stories) : '',
-    splitLine(plan, photoNumbers(plan, options.photoOrder), options.context?.place),
+    splitLine(plan, photoNumbers(plan, options.photoOrder), options.context?.place, options.keepOrder),
     buildEndingFinalBlock(options.sentenceEnding),
     'JSON 하나만 출력한다.',
   ].filter(Boolean).join('\n\n');

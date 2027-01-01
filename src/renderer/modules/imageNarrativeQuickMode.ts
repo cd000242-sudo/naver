@@ -13,7 +13,7 @@
  * Phase 3 — SPEC-IMAGE-NARRATIVE-2026
  */
 
-import { initImageNarrativeUpload, getUploadedImages, clearUploadedImages, addFiles, UPLOAD_MIN } from './imageNarrativeUpload.js';
+import { initImageNarrativeUpload, getPhotoArrange, getUploadedImages, clearUploadedImages, addFiles, UPLOAD_MIN } from './imageNarrativeUpload.js';
 import { showReviewPanel, hideReviewPanel, isReviewComplete, getReviewEdits } from './imageNarrativeReview.js';
 import { executeFullAutoFlow } from './fullAutoFlow.js';
 import type { NarrativePlan, VisionProvider } from '../../imageNarrative/types.js';
@@ -201,6 +201,7 @@ async function _runQuickInference(): Promise<void> {
       provider,
       mode: 'auto',
       planOnly: true,
+      arrange: getPhotoArrange(),
       requestId,
     });
 
@@ -284,6 +285,7 @@ function _renderPublishPanel(): void {
           mode: _quickState.plan?.mode ?? 'auto',
           plan: _quickState.plan ?? undefined,
           reviewEdits: Object.fromEntries(getReviewEdits()),
+          arrange: getPhotoArrange(),
         },
         targetChars: 1500,
         toneStyle: 'friendly',

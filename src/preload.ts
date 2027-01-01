@@ -1483,6 +1483,8 @@ contextBridge.exposeInMainWorld('api', {
     planOnly?: boolean;
     businessInfo?: unknown;
     searchWord?: string;
+    /** The photo order and the thumbnail the person set on the screen. */
+    arrange?: { keepOrder?: boolean; coverId?: string };
     requestId?: string;
   }): Promise<{ success: boolean; cancelled?: boolean; plan?: any; content?: any; imageMap?: Record<string, any[]>; cover?: string | null; message?: string }> =>
     ipcRenderer.invoke('vision:infer-and-write', payload),
