@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T11:52:03.724Z",
+ "builtAt": "2027-01-01T12:02:07.826Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 15,
    "recent20": 2,
-   "press": 14,
+   "press": 15,
    "firstArticleAt": "2027-01-01T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 우려",
+     "press": "dailyt.co.kr",
+     "publishedAt": "2027-01-01T12:00:00.000Z",
+     "link": "https://www.dailyt.co.kr/article/view/dlt202701010014"
+    },
     {
      "title": "볼보코리아 고객정보 유출 가능성, 해킹 사고에 피해 범위 조사 착수",
      "press": "mediafine.co.kr",
@@ -33,12 +39,6 @@
      "press": "biz.chosun.com",
      "publishedAt": "2027-01-01T11:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001215260?sid=103"
-    },
-    {
-     "title": "볼보자동차코리아, 개인정보 유출 가능성…“외부서 비인가 접근”",
-     "press": "ekn.kr",
-     "publishedAt": "2027-01-01T11:30:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20270101024190458"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2027-01-01T10:34:00.000Z",
    "exclusive": false,
@@ -75,14 +75,46 @@
    ]
   },
   {
-   "keyword": "카스트로 모든 장애 극복",
+   "keyword": "김정은",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T10:27:00.000Z",
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T10:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "주애와 '커플룩' 입은 김정은‥뒤늦은 '요격 성공' 주장도",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-01T11:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545825?sid=100"
+    },
+    {
+     "title": "무대 오른 北 김정은 일가…몸 들썩이며 노래",
+     "press": "ichannela.com",
+     "publishedAt": "2027-01-01T11:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000372628?sid=100"
+    },
+    {
+     "title": "김정은, 육성으로 밝힌 신년 인사…'가죽코트' 존재감 드러낸 주애",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-01T10:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528441?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "카스트로 美 공습",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T10:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -99,10 +131,10 @@
      "link": "https://n.news.naver.com/mnews/article/658/0000165521?sid=104"
     },
     {
-     "title": "라울 카스트로 \"모든 장애 극복\"…미국 퇴진 압박에 쿠바 항전 선언, 주...",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-01T11:32:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316140"
+     "title": "“마러라고, 쿠바드론 사정권”…카스트로 아닌 트럼프 발언이라고?",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-01T11:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005785853?sid=104"
     }
    ]
   },
@@ -111,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T10:23:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-01T10:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,14 +171,14 @@
    ]
   },
   {
-   "keyword": "장동혁",
+   "keyword": "장동혁 국민의힘 대표",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T10:27:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-01T10:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,7 +208,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-01T11:28:00.000Z",
    "exclusive": false,
@@ -208,7 +240,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-01T11:00:00.000Z",
    "exclusive": false,
@@ -233,43 +265,11 @@
      "link": "https://n.news.naver.com/mnews/article/661/0000089003?sid=103"
     }
    ]
-  },
-  {
-   "keyword": "김정은 딸 주애와 공연 관람",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T10:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 육성으로 밝힌 신년 인사…'가죽코트' 존재감 드러낸 주애",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-01T10:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528441?sid=100"
-    },
-    {
-     "title": "올해도 중앙에 앉은 주애…김정은 얼굴 감싸고 '볼 맞대기'",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-01T10:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278200?sid=100"
-    },
-    {
-     "title": "김정은, 딸 주애와 축포 쏘며 새해맞이…\"우리는 쿠바와 다르다\"",
-     "press": "mbn.co.kr",
-     "publishedAt": "2027-01-01T10:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985130?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 731,
+  "flagged": 732,
   "matched": 319,
   "avgLeadMin": 436,
   "recent": [
