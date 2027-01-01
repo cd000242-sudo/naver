@@ -33,13 +33,13 @@ function candidateExample(): string {
 }
 
 const TABLE_FIELD = `
-  "summaryTable": [{"label": "사기 전에 대볼 것", "value": "자료에 있는 값"}],`;
+  "summaryTable": [{"label": "값, 별점, 들어 있는 것처럼 짧은 이름", "value": "자료에 있는 값"}],`;
 const INFO_TABLE_FIELD = `
   "summaryTable": [{"label": "갈리는 조건이나 할 일", "value": "자료에 있는 값"}],`;
 const INFO_TABLE_RULE = `
 - summaryTable 은 도입 바로 아래에 붙는 작은 표다. 조건마다 값이 달라 말로 하면 헷갈리는 것이 셋 넘게 있을 때만 세 줄에서 다섯 줄, 한 칸은 25자 안쪽으로 쓴다. 본문과 같은 값을 쓴다. 견줄 값이 없으면 빈 배열로 둔다. 본문 안에는 표를 그리지 않는다.`;
 const TABLE_RULE = `
-- summaryTable 은 도입 바로 아래에 붙는 작은 표다. 살지 말지 가르는 값만 세 줄에서 다섯 줄, 한 칸은 25자 안쪽으로 짧게 쓴다. 조건이 붙는 값은 조건까지 적고, 본문과 같은 값을 쓴다. 칭찬과 느낌, 내가 골라 준 옵션 이름처럼 본문이 뒤에서 풀 이야기는 넣지 않는다. 쓸 값이 두 개도 안 되면 빈 배열로 둔다.`;
+- summaryTable 은 도입 바로 아래에 붙는 작은 표다. 살지 말지 가르는 값만 세 줄에서 다섯 줄, 한 칸은 25자 안쪽으로 짧게 쓴다. 흠, 조심할 것, 안 맞는 경우는 본문에서 말하고 표에는 넣지 않는다. 조건이 붙는 값은 조건까지 적고, 본문과 같은 값을 쓴다. 칭찬과 느낌, 내가 골라 준 옵션 이름처럼 본문이 뒤에서 풀 이야기는 넣지 않는다. 쓸 값이 두 개도 안 되면 빈 배열로 둔다.`;
 
 export function buildCompactOutputContract(mode: CompactMode, summaryTable = false): string {
   const info = isInfoMode(mode);

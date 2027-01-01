@@ -42,7 +42,7 @@ export function parseDeskReply(reply: string): DeskEdit[] | null {
 /** What the desk wrote down before editing ("불만: … 없음"). Only for the log: it shows what was missing and whether it was mended. */
 export function readFindings(reply: string): string[] {
   const [, rest = ''] = String(reply || '').replace(/\r\n/g, '\n').split('[찾은 것]');
-  return rest.split('@@')[0].split('\n').map((line) => line.trim()).filter((line) => /^[^:：]{1,8}[:：]\s*\S/.test(line)).slice(0, 12);
+  return rest.split('@@')[0].split('\n').map((line) => line.trim()).filter((line) => /^[^:：]{1,8}[:：]\s*\S/.test(line)).slice(0, 16);
 }
 
 /** Spacing, quotation marks and sentence marks differ between a source and a post; letters and digits must not. */

@@ -13,6 +13,7 @@ import type { SentenceEnding } from '../sentenceEnding.js';
 import { CLASH_FINDING, CLASH_PROOF, CLASH_RULE } from './deskClash.js';
 import { deskEndingRule, findEndingHints } from './deskEndings.js';
 import { findDeskHints } from './deskHints.js';
+import { findOwnedOpening } from './deskOpening.js';
 import { BUSINESS_FINDINGS, INFO_FINDINGS, INFO_VOICE } from './deskInfoVoice.js';
 import { DESK_TITLE_OUTPUT, DESK_TITLE_RULES, rivalTitlesRule, titleSubjectRule } from './deskTitles.js';
 
@@ -31,7 +32,12 @@ export const MAX_RELAYS = 6;
  * What a writer leaves out without noticing. Listed as rules they were skipped (blind judges, 2026-12-25: the strongest complaint
  * about the picked option was missing in two of five shopping posts), so the desk writes them down BEFORE it edits.
  */
-const SHOPPING_FINDINGS = `불만: 골라 준 물건이나 옵션에 달린 말 가운데 제일 센 것(예전 것보다 못하다는 말도)
+const SHOPPING_FINDINGS = `신난 순간: 이 물건을 찾는 사람이 몸으로 바라던 것이 이루어져 산 사람들이 신나 한 일("구정물이 시커멓게 나오더라"처럼 눈에 보이는 것)
+반전: 모르고 고르면 벌어지는 일(색마다 원단이 다르다, 크기마다 뚜껑이 다르다)
+센 증거: 그 일로 먹고사는 사람이나 오래 써 본 사람의 말, 몇 번 만에 얼마나 됐는지 재 본 것(자료의 영상과 글까지 뒤진다). 글에 있는지
+웃긴 말: 산 사람이 적은 웃긴 말이나 엉뚱한 쓰임
+불만: 골라 준 물건이나 옵션에 달린 말 가운데 제일 센 것(예전 것보다 못하다는 말도)
+못 하는 것: 자료가 이 물건을 좋다고 한 데가 끝나는 곳("초겨울 출근길에 딱"뿐이면 한겨울은 아니다). 글에 딱 잘라 선을 그은 줄이 있는지
 대신 권한 것: 글이 "이런 분은 그쪽"으로 권한 다른 옵션에 달린 제일 센 불만
 안 겪은 것: 제일 중요한 성능을 아직 안 써 보고 썼다는 말이 여럿일 때 그 말(글에는 옮기지 않고, 글이 그 성능을 세게 말한 줄만 낮춘다)
 반대: 글이 권한 것과 반대로 말한 후기나 표시(다른 치수나 다른 종류를 사겠다는 말, 소리가 크다는 말)
@@ -63,12 +69,13 @@ const SHOPPING_VOICE = `- 사실을 말하는 문장 안에서 견주고 따지�
 - 값이 적힌 줄을 꼭 본다. 어느 구성의 값인지 자료에 없는데 골라 준 구성(PRO, 양쪽 세트)의 값으로 읽히면, 상품에 적힌 값이고 구성마다 다를 수 있다는 뜻으로 고친다. 그 말이 이미 한 번 있으면 되풀이하는 줄은 뺀다. "두 켤레 값은 아닐 수 있고요"처럼 값을 흐리는 줄은 자료에 셈해 둔 두 개 값으로 고치거나 뺀다.
 - 다른 상품의 값, 별점, 후기 수는 자료의 [같은 종류로 같이 뜨는 상품]과 숫자까지 맞춘다. 이름은 브랜드와 종류만 맞으면 짧게 부른 그대로 둔다("오프아워 겨울 잠옷"). 거기 없는 성능이나 흠을 다른 상품에 붙인 줄은 뺀다. 저쪽을 사라고 권하는 줄("그쪽을 사라고 하겠어요", "저쪽도 살펴볼 만하죠")은 어떤 쓰임이면 그쪽으로 충분한지로 고친다. 견주는 대목이 글에 없고 자료에 견줄 만한 것이 있으면, 값을 말하는 자리에 하나를 이름과 값으로 넣는다. 이미 견준 상품이 있으면 다른 상품으로 바꾸거나 하나 더 넣지 않는다. 앱이 그 고침을 버린다.
 - 후기 쓴 사람만 아는 물건("여성용 두 제품", "셋이 닮았는데", "지난번 것")이 소개 없이 나오면 처음 읽는 사람은 무슨 말인지 모른다. 무엇인지 이름으로 밝혀 고치고("같은 재킷의 여성용에는 조임끈이 있어요"), 그럴 수 없으면 이 상품 이야기만 남긴다.
-- 흠을 대신 변명하는 줄("이 값에 이 정도는 봐줘요")은 그 말을 떼고, 흠과 어떻게 하면 되는지만 남긴다.
-- 먼저 찾아 적은 불만, 반대, 돈, 안전이 글에 없거나 약하면 겁주지 않는 한두 줄로 넣고(글에 흠을 말하는 줄이 이미 여섯 줄쯤이면 더하지 말고 덜 중요한 흠과 바꾼다), 바로 뒤에서 "그래도 저는"으로 돌아오지 않고 다음 물건 이야기로 잇는다. 한 사람 말이면 "~대요"로 짧게 적는다. 똑같은 것을 두 개 권하면서 값이 하나만 적혀 있으면 자료에 셈해 둔 두 개 값을 붙인다. 알려 주기만 하고, 확인하라고 시키지 않는다.
+- 흠을 대신 변명하는 줄("이 값에 이 정도는 봐줘요")은 그 말을 떼고, 흠과 어떻게 하면 되는지만 남긴다. 못 하는 것과 센 불만은 흐리지 않고 짧게 딱 잘라 말한 줄이라야 앞의 신난 이야기까지 믿는다.
+- 광고로 읽히는 감탄("마법처럼 촥", "천국이 따로 없어요")과 별점을 두고 믿으라고 하는 줄("4.88이면 믿고 골라도 되겠다 싶고요")은 눈에 보이는 일로 바꾸거나 뺀다. 누구 일인지 헷갈리는 줄("남편이랑 맞춰 입고 거울을 보다가")은 산 분 이야기인 줄 알게 고친다.
+- 먼저 찾아 적은 불만, 반대, 돈, 안전이 글에 없거나 약하면 겁주지 않는 한두 줄로 넣고(글에 흠이나 조심하라는 줄이 이미 여섯 줄쯤이면 더하지 말고 덜 중요한 흠과 바꾼다. 흠은 이미 흠을 말한 자리에 붙이고 새 자리에 벌이지 않는다), 바로 뒤에서 "그래도 저는"으로 돌아오지 않고 다음 물건 이야기로 잇는다. 한 사람 말이면 "~대요"로 짧게 적는다. 똑같은 것을 두 개 권하면서 값이 하나만 적혀 있으면 자료에 셈해 둔 두 개 값을 붙인다. 알려 주기만 하고, 확인하라고 시키지 않는다.
 - 신발이나 옷의 치수 하나를 모두에게 권한 줄("검은색에 280mm를 권해요", "골라 드리면 라지예요")은 색이나 종류만 남기고, 치수는 자료에 있는 만큼 평소 치수에서 어떻게 고르는지로 고친다.
 - 반대로 말한 후기는 누구에게 그쪽이 맞는지로 넣는다. 치수 사례는 그 사람이 아이인지 어른인지, 평소 치수가 무엇인지까지 맞춘다.
 - 뜨거움, 다칠 일, 세탁 표시를 알리는 줄은 약하게 고치지 않는다. 상품 이름이 글에 한 번도 없으면 사람이 부르는 짧은 이름으로 앞쪽에 넣는다. 괄호 꼬리표와 모델 번호가 붙은 가게 이름을 넣으면 앱이 그 고침을 버린다.
-- 글쓴이 메모가 없으면, 내가 샀다, 써 봤다, 입어 봤다로 읽히는 줄은 고친다. 사고 싶어지게 하는 줄은 약하게 만들지 않는다.
+- 글쓴이 메모가 없으면, 내가 샀다, 써 봤다, 입어 봤다로 읽히는 줄은 고친다. 사고 싶어지게 하는 줄은 약하게 만들지 않는다. 읽고 나서 갖고 싶어지는 글이 좋은 글이다. 먼저 찾아 적은 센 증거가 글에 없으면 꼭 넣는다. 떠올려 보라는 장면이나 뻔한 설명 두어 줄을, 누가 어디서 보여 준 일인지(영상이면 영상), 얼마나 써 보고 뭐가 어땠는지 숫자까지 적은 두세 줄로 바꾼다(알맹이). 있는데 누구인지, 어디서 한 일인지가 없으면 광고로 읽히니 붙인다. 신난 순간이나 웃긴 말이 없거나 약할 때도 뻔한 줄과 바꾼다. 흠이나 다른 상품 이름을 내건 소제목은 이 물건으로 벌어지는 일로 고친다.
 - 새로 쓰는 줄에 "~라는 분이", "후기"를 늘리지 않고, "확인하세요", "같이 봐 주세요" 같은 숙제도 넣지 않는다. 값이 자료와 같으면 값 이야기는 그대로 둔다.`;
 
 export function buildDeskPrompt(input: {
@@ -89,7 +96,7 @@ export function buildDeskPrompt(input: {
   readonly request?: string;
 }): string {
   const shopping = input.mode === 'affiliate';
-  const hints = [...(input.ending ? findEndingHints(input.article, input.ending) : []), ...findDeskHints(input.article, input.mode)];
+  const hints = [...(shopping && !input.memo ? findOwnedOpening(input.article) : []), ...(input.ending ? findEndingHints(input.article, input.ending) : []), ...findDeskHints(input.article, input.mode)];
   const info = isInfoMode(input.mode);
   const retitle = input.mode === 'homefeed' && !input.titleLocked;
   const voice = shopping ? SHOPPING_VOICE : info ? INFO_VOICE : HOMEFEED_VOICE;
