@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T10:20:43.134Z",
+ "builtAt": "2027-01-02T10:30:47.815Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,63 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "긴급 NSC 실무조정회의",
    "sources": [
     "nate"
    ],
-   "articles90": 40,
-   "recent20": 3,
-   "press": 33,
-   "firstArticleAt": "2027-01-02T09:00:00.000Z",
+   "articles90": 42,
+   "recent20": 6,
+   "press": 36,
+   "firstArticleAt": "2027-01-02T09:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이란 공습에 靑 긴급회의…“국민·기업·선박 안전 최우선”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2027-01-02T10:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576841?sid=100"
+     "title": "안보실, 이란 공습에 긴급 NSC 실무조정회의…국민·기업·선박 안전 점...",
+     "press": "gokorea.kr",
+     "publishedAt": "2027-01-02T10:26:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891278"
     },
     {
-     "title": "靑, 미 이란 공격 재개에 긴급 NSC 회의‥\"현지 국민 안전 점검\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-02T10:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545895?sid=100"
+     "title": "청와대, 미 이란 공습에 긴급 NSC 회의…\"필요한 조치 계속\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-02T10:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528509?sid=100"
+    },
+    {
+     "title": "美 이란 공습에 靑·외교부 긴급회의…\"현지 상황 예의주시\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-02T10:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004226054?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 호르무즈 지원 중단",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2027-01-02T09:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"미군, 호르무즈 통항 지원 중단\"...선박 안전 어쩌나?",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-02T10:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455263?sid=104"
+    },
+    {
+     "title": "호르무즈 걸어 잠근 이란, “유조선 접안 전면 금지”…중동 곳곳엔 대...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2027-01-02T10:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576840?sid=104"
     },
     {
      "title": "호르무즈 해협 미군 통항 지원 중단… 이란 유조선 접안 금지에 긴급 NS...",
@@ -47,62 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2027-01-02T08:57:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2027-01-02T09:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이란 혁명수비대 \"美 화학무기·암살 모의 주장은 거짓말…역사적 대응...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2027-01-02T10:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005863499?sid=104"
+    },
+    {
+     "title": "이란 \"화학무기·암살모의는 트럼프의 새 거짓말\"…대대적 보복 예고",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-02T10:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661178?sid=104"
+    },
     {
      "title": "호르무즈 걸어 잠근 이란, “유조선 접안 전면 금지”…중동 곳곳엔 대...",
      "press": "joongang.co.kr",
      "publishedAt": "2027-01-02T10:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003576840?sid=104"
-    },
-    {
-     "title": "'이란 재공습'에 24시간 점검체계…최고가격제 재도입도 검토",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-02T10:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462946?sid=101"
-    },
-    {
-     "title": "이란 \"화학무기·암살모의는 트럼프의 새 거짓말\"…대대적 보복 예고",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T10:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377625?sid=104"
     }
    ]
   },
   {
-   "keyword": "미국 호르무즈 지원 중단",
+   "keyword": "폭탄",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2027-01-02T08:51:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T09:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "호르무즈 걸어 잠근 이란, “유조선 접안 전면 금지”…중동 곳곳엔 대...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2027-01-02T10:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576840?sid=104"
+     "title": "[美 이란 재공격]美, 10년 만에 '모든 폭탄의 어머니' 투하…이란전서 ...",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T10:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420357?sid=104"
     },
     {
-     "title": "호르무즈 해협 미군 통항 지원 중단… 이란 유조선 접안 금지에 긴급 NS...",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2027-01-02T10:14:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089766"
+     "title": "美, 이란 수뇌부 모이자 전격 공습…'모든 폭탄의 어머니' 투하",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-02T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661170?sid=104"
     },
     {
-     "title": "\"美, 이란 공습 재개에 호르무즈 해협 통항 지원 중단\"",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377627?sid=104"
+     "title": "\"이란 27개 주 공격받아\"...초대형 비핵폭탄도 동원",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-02T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455247?sid=104"
     }
    ]
   },
@@ -112,10 +144,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T08:53:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T09:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,10 +176,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T08:54:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-02T09:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T08:54:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-02T09:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -196,81 +228,17 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012324816?sid=102"
     },
     {
-     "title": "새해 첫날 한랭질환자 53명 최대 발생‥올겨울 총 177명 집계",
+     "title": "새해 첫날 한랭질환자 53명 최다 발생‥올겨울 총 177명 집계",
      "press": "imnews.imbc.com",
      "publishedAt": "2027-01-02T09:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001545892?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이주영 가스공사 4연승",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T08:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'이주영 종료 2.9초 전 결승 플로터' 한국가스공사, KT 84-82 제압…4연승...",
-     "press": "jemin.com",
-     "publishedAt": "2027-01-02T09:56:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856925"
-    },
-    {
-     "title": "'종료 2.9초 전 결승 점프슛' 신인 이주영, 가스공사 4연승 이끌었다",
-     "press": "maniareport.com",
-     "publishedAt": "2027-01-02T09:45:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/425/0000216585"
-    },
-    {
-     "title": "프로농구 소노·한국가스공사 나란히 승리…현재 순위?",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T09:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316546"
-    }
-   ]
-  },
-  {
-   "keyword": "주식",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T08:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T09:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420339?sid=101"
-    },
-    {
-     "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
-     "press": "chosun.com",
-     "publishedAt": "2027-01-02T08:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018935?sid=101"
-    },
-    {
-     "title": "서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-02T08:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661165?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 922,
+  "flagged": 923,
   "matched": 456,
   "avgLeadMin": 609,
   "recent": [
