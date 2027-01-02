@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T06:09:03.002Z",
+ "builtAt": "2027-01-02T06:19:09.298Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "미국 이란 공습",
+   "keyword": "미국 이스라엘 이란 공습",
    "sources": [
     "daum"
    ],
-   "articles90": 55,
-   "recent20": 29,
-   "press": 34,
-   "firstArticleAt": "2027-01-02T05:39:00.000Z",
+   "articles90": 84,
+   "recent20": 28,
+   "press": 53,
+   "firstArticleAt": "2027-01-02T05:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美·이스라엘, 새해 첫날 이란 대규모 공습",
-     "press": "dkilbo.com",
-     "publishedAt": "2027-01-02T06:08:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=566595"
+     "title": "美·이스라엘, 이란 지도부 겨냥…두바이 인명피해·항공편 결항",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2027-01-02T06:18:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99627"
     },
     {
-     "title": "이란 공습 ‘폭탄의 어머니’ MOAB…비핵무기 ‘소형 핵폭탄급’ 화력",
+     "title": "이란서 1살 아기도 공습에 숨져…테헤란-텔아비브 시민들 모두 ‘공포의...",
      "press": "donga.com",
-     "publishedAt": "2027-01-02T06:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003774116?sid=100"
+     "publishedAt": "2027-01-02T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003774117?sid=104"
     },
     {
-     "title": "백악관, 이란 공습 직후 기밀문건 공개…펜타닐·암살 의혹은 빠졌다",
-     "press": "joseilbo.com",
-     "publishedAt": "2027-01-02T06:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002397313?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 미 이스라엘 대응",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
-   "recent20": 8,
-   "press": 19,
-   "firstArticleAt": "2027-01-02T04:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이란 혁명수비대 \"페르시아만·오만해 유조선 접안 금지\" [미, 이란戰 재...",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-02T06:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627683?sid=101"
-    },
-    {
-     "title": "이란, 유엔 안보리에 긴급회의 요청…미·이스라엘 공습 대응",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-02T06:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005785939?sid=104"
-    },
-    {
-     "title": "지난해 원유 수입에만 31조원 더 썼는데…美 이란 공습에 또 비상",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T06:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420206?sid=101"
+     "title": "[박준규의 이슈언박싱] 휘발유 가격 족쇄 풀자마자 이란 공습…새해 기...",
+     "press": "pennmike.com",
+     "publishedAt": "2027-01-02T06:16:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135840"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 4,
+   "articles90": 17,
+   "recent20": 3,
    "press": 14,
-   "firstArticleAt": "2027-01-02T04:42:00.000Z",
+   "firstArticleAt": "2027-01-02T04:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "새해 충북 찾은 장동혁 \"李대통령, 지금 하는 일이 패륜\"",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2027-01-02T06:12:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=570133"
+    },
     {
      "title": "큰절하는 장동혁 대표",
      "press": "yna.co.kr",
@@ -96,45 +70,7 @@
      "title": "장동혁 대표, 충북 당원교육ㆍ탄핵 규탄대회",
      "press": "yna.co.kr",
      "publishedAt": "2027-01-02T06:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532225?sid=100"
-    },
-    {
-     "title": "장동혁 \"범죄자 한 명이 1년 반 만에 대한민국 쑥대밭 만들어\"",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2027-01-02T05:56:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369770"
-    }
-   ]
-  },
-  {
-   "keyword": "불",
-   "sources": [
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2027-01-02T04:40:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "평택 상가 주택서 불…대피하다 추락 등 5명 부상",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T05:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000942104?sid=102"
-    },
-    {
-     "title": "새해마다 멀쩡한 차 불태우는 게 전통?…佛, 올해도 821대 불탔다",
-     "press": "etnews.com",
-     "publishedAt": "2027-01-02T05:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003502961?sid=104"
-    },
-    {
-     "title": "평택 음식점 화재로 1명 중상…하남 영화관서도 불, 60여 명 대피",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-02T05:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528490?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/001/0016532226?sid=100"
     }
    ]
   },
@@ -144,13 +80,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2027-01-02T05:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[심양섭의 정론직격] 세계의 청년들을 맞이할 대한민국, 북녘에도 자유...",
+     "press": "pennmike.com",
+     "publishedAt": "2027-01-02T06:16:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135839"
+    },
     {
      "title": "국민의힘, 김어준 '꼰대식 훈계질' 비판…청년 목소리 멸시 지적",
      "press": "fntoday.co.kr",
@@ -162,12 +104,6 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2027-01-02T05:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000661136?sid=102"
-    },
-    {
-     "title": "한국폴리텍 영남융합기술캠퍼스, 청년 30명에 디지털 섬유기술 교육",
-     "press": "kbsm.net",
-     "publishedAt": "2027-01-02T05:50:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=548379"
     }
    ]
   },
@@ -208,13 +144,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2027-01-02T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전북 순창 19cm 눈…상수도 동파·정전 등 발생",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942119?sid=102"
+    },
     {
      "title": "영하 4도에 인천 논현동 정전…승강기 갇힌 7명 구조",
      "press": "dailian.co.kr",
@@ -226,44 +168,70 @@
      "press": "ytn.co.kr",
      "publishedAt": "2027-01-02T05:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002455170?sid=102"
-    },
-    {
-     "title": "[사건 24시]논현동 일대서 정전…5000여 세대 불편·승강기 갇힘 잇따라",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2027-01-02T05:02:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=925897"
     }
    ]
   },
   {
-   "keyword": "자산",
+   "keyword": "moab",
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T04:46:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T04:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美, 이란 공습에 '코인' 하락…가상자산 시장 먼저 반응해",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2027-01-02T05:40:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128229"
+     "title": "이란 공습 ‘폭탄의 어머니’ MOAB…비핵무기 ‘소형 핵폭탄급’ 화력",
+     "press": "donga.com",
+     "publishedAt": "2027-01-02T06:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003774116?sid=100"
     },
     {
-     "title": "이란 공습에 가상자산 3억달러 청산…비트코인 어디까지 밀리나",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2027-01-02T05:08:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519942"
+     "title": "美 중부사령부, 이란 섬 MOAB 투하 영상 공개…10년 만에 실전",
+     "press": "joongang.co.kr",
+     "publishedAt": "2027-01-02T05:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576828?sid=104"
     },
     {
-     "title": "순자산 상위 20%, 사는 집 빼고 부동산 보유액 얼마인가 보니",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-02T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744350?sid=101"
+     "title": "'모든 폭탄의 어머니(MOAB)' 투하된 이란 파르시섬은 어떤 곳",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T04:52:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000098"
+    }
+   ]
+  },
+  {
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T05:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'나 혼자 산다' 이엘, 인왕산 새 보금자리 첫선…소탈한 매력에 시청률...",
+     "press": "jemin.com",
+     "publishedAt": "2027-01-02T06:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856901"
+    },
+    {
+     "title": "‘나 혼자 산다’ 이엘, 로봇청소기에 말 건 순간 8.2%..인왕산 새집 공...",
+     "press": "breaknews.com",
+     "publishedAt": "2027-01-02T05:18:00.000Z",
+     "link": "http://www.breaknews.com/1266419"
+    },
+    {
+     "title": "'나 혼자 산다' 이엘, 인왕산 자락 집과 느긋한 일상 공개",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T05:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798973"
     }
    ]
   },
@@ -302,7 +270,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 857,
+  "flagged": 859,
   "matched": 420,
   "avgLeadMin": 579,
   "recent": [
