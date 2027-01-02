@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T06:59:27.423Z",
+ "builtAt": "2027-01-02T07:09:30.608Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "이란 미 이스라엘 대응",
+   "keyword": "미국 이란 공격 재개",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 40,
-   "recent20": 7,
-   "press": 27,
-   "firstArticleAt": "2027-01-02T05:34:00.000Z",
+   "articles90": 85,
+   "recent20": 19,
+   "press": 54,
+   "firstArticleAt": "2027-01-02T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미·이스라엘, 이란 최고지도자 겨냥 공습…정치권 '청해부대' 공방",
-     "press": "pointe.co.kr",
-     "publishedAt": "2027-01-02T06:56:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=90014"
+     "title": "임웅순 \"美·이란 충돌 장기화 가능성…재외국민 보호에 만전\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2027-01-02T07:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000567317?sid=100"
     },
     {
-     "title": "[美 이란공격 재개] 이란 대통령 \"침략자들에 파괴적으로 대응\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-02T06:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532269?sid=104"
+     "title": "美 중부사령부 , 이란에 '모든 폭탄의 어머니' 비핵폭탄 투하",
+     "press": "m-i.kr",
+     "publishedAt": "2027-01-02T07:08:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2037594"
     },
     {
-     "title": "[美 이란공격 재개] 국제유가 재급등 우려…\"해운·인프라 장기차질 위...",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-02T06:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532267?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 이란 지도자 사망 가능성",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2027-01-02T05:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"이란 최고지도자 사망 가능성\"…이스라엘도 美에 통보",
-     "press": "hankyung.com",
-     "publishedAt": "2027-01-02T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005372431?sid=104"
-    },
-    {
-     "title": "미·이스라엘, 이란 최고지도자 겨냥 공습…정치권 '청해부대' 공방",
-     "press": "pointe.co.kr",
-     "publishedAt": "2027-01-02T06:56:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=90014"
-    },
-    {
-     "title": "이스라엘 \"하메네이 사망 가능성\" 통보…트럼프 \"시신 나와야 확신\"",
-     "press": "joseilbo.com",
-     "publishedAt": "2027-01-02T06:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002397314?sid=104"
+     "title": "이란 대통령 \"침략자들에 파괴적 대응...美·이스라엘, 스스로 몰락\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2027-01-02T07:06:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/329748/?sc=Naver"
     }
    ]
   },
   {
    "keyword": "장동혁 대법원장 탄핵 규탄",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 10,
+   "articles90": 14,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2027-01-02T05:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[속보]장동혁 “대법원장 탄핵 즉각 기각해야…지금 정권이 하는 일은 ...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2027-01-02T07:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001241975?sid=100"
+    },
+    {
+     "title": "새해 첫 주부터 조희대 탄핵 대치…민주 '당원설득' 국힘 '장외투쟁'",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T06:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377512?sid=100"
+    },
+    {
      "title": "장동혁 \"이 대통령, 지금 하는 일이 딱 패륜\"…충북서 규탄대회",
      "press": "news.sbs.co.kr",
      "publishedAt": "2027-01-02T06:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001414820?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "아야세 하루카 11세 연하와 결혼",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T06:01:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[IS해외연예] 아야세 하루카, 11세 연하 제시와 결혼…‘리볼버 릴리’...",
+     "press": "isplus.com",
+     "publishedAt": "2027-01-02T06:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003549546"
     },
     {
-     "title": "장동혁, 새해 벽두부터 이 대통령 맹폭...K-보너스.탄핵 싸잡아 \"지금 하...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2027-01-02T06:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000089028?sid=100"
+     "title": "'호타루의 빛' 아야세 하루카, 11세 연하 아이돌과 결혼",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-02T06:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000528495"
     },
     {
-     "title": "장동혁 \"정부가 학생 명단 파악하고 겁박\"… 李대통령엔 '패륜' 직격",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T06:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463066"
+     "title": "아야세 하루카♥제시, 11세 차 커플…결혼 발표",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T06:42:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316498"
     }
    ]
   },
@@ -111,10 +111,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T05:35:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2027-01-02T05:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,34 +139,98 @@
    ]
   },
   {
-   "keyword": "장관 재외국민보호대책본부 회의",
+   "keyword": "해외 팬들에 한국",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 0,
+   "articles90": 5,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2027-01-02T05:40:00.000Z",
+   "firstArticleAt": "2027-01-02T05:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "靑, 미국 '이란 공습' 재개에 국가안보실 대책회의…\"상황 예의주시\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-02T06:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173310?sid=100"
+     "title": "BTS RM \"저는 한국 사람\"…라이브 영어 요구에 소신 발언",
+     "press": "hankookilbo.com",
+     "publishedAt": "2027-01-02T07:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000975067?sid=103"
     },
     {
-     "title": "이란 공습 재개에 靑 국가안보실 대책 회의…\"상황 예의주시\"",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T06:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420213?sid=100"
+     "title": "BTS RM, 해외 팬들 영어 요청에 “한국 사람, 한국어가 자연스러워”",
+     "press": "sportsworldi.com",
+     "publishedAt": "2027-01-02T06:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000765423"
     },
     {
-     "title": "모두발언하는 임웅순 외교장관",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377468?sid=100"
+     "title": "BTS RM, 해외 팬들 영어 요구에 일침…\"우리는 한국 사람\" 소신 발언",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-02T06:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005462926"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 파면 촛불행동",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T06:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 대법원장 파면 촉구 구호 외치는 촛불행동",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T06:53:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000122"
+    },
+    {
+     "title": "대법원장 파면 촉구하는 촛불행동",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T06:48:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000116"
+    },
+    {
+     "title": "조희대 대법원장 파면 촉구하는 촛불행동",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T06:48:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000119"
+    }
+   ]
+  },
+  {
+   "keyword": "전북 박철우 영입 성공",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T05:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜]'4부 리거'에서 '벤투 제자'로! 왼쪽 풀백 고민이던 전북, '도전...",
+     "press": "sportschosun.com",
+     "publishedAt": "2027-01-02T06:58:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004480363"
+    },
+    {
+     "title": "'약점인 측면 제대로 보강했다!' 전북현대 박철우 영입 \"녹색 유니폼 입...",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-02T06:27:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005661287"
+    },
+    {
+     "title": "'K4리그에서 전북 현대까지' 박철우... 전북과 벤투 감독이 선택한 이유",
+     "press": "ohmynews.com",
+     "publishedAt": "2027-01-02T05:41:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/047/0002541424"
     }
    ]
   },
@@ -175,10 +239,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2027-01-02T05:35:00.000Z",
+   "firstArticleAt": "2027-01-02T05:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -189,90 +253,38 @@
      "link": "https://m.sports.naver.com/volleyball/article/109/0005661283"
     },
     {
-     "title": "[사진]KB손해보험 라미레스 감독과 아히, '경기는 원점으로'",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-02T06:09:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/109/0005661275"
-    },
-    {
      "title": "[사진]KB손해보험 라미레스 감독, '승리로 가자'",
      "press": "osen.co.kr",
      "publishedAt": "2027-01-02T06:09:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/109/0005661276"
-    }
-   ]
-  },
-  {
-   "keyword": "그라운드 공명 복귀 보이콧 위기",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T05:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한효주·공명, 첫사랑에서 비즈니스 파트너로…'너의 그라운드' 본격 동...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2027-01-02T06:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000765424"
     },
     {
-     "title": "'너의 그라운드' 공명, 한효주 손 잡고 복귀했는데…보이콧 위기 [N컷]",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T06:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009377489"
-    },
-    {
-     "title": "'박보영과 초고속 ♥열애 인정' 공명, 한효주와 MBC 금토극→1%대 굴욕 ...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-02T05:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791555"
-    }
-   ]
-  },
-  {
-   "keyword": "우리는 한국 사람입니다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T06:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "BTS RM, 해외 팬들 영어 요구에 일침…\"우리는 한국 사람\" 소신 발언",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-02T06:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005462926"
-    },
-    {
-     "title": "방탄소년단 RM, 해외 팬 영어 요구에 소신 발언…\"우리는 한국 사람\"",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T06:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014420211"
-    },
-    {
-     "title": "초지능 시대, 우리는 누구와 손을 잡아야 하나 [인사이드아웃 AI]",
-     "press": "sisajournal.com",
-     "publishedAt": "2027-01-02T06:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145513?sid=101"
+     "title": "[사진]KB손해보험 라미레스 감독과 아히, '경기는 원점으로'",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-02T06:09:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/109/0005661275"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 866,
-  "matched": 424,
-  "avgLeadMin": 589,
+  "flagged": 871,
+  "matched": 426,
+  "avgLeadMin": 587,
   "recent": [
+   {
+    "keyword": "제주 폐유 방제 활동",
+    "hitKeyword": "제주 기름 유출 방제",
+    "hitAt": "2027-01-02T16:00:00+09:00",
+    "leadMin": 111
+   },
+   {
+    "keyword": "정동원 상병 새해 인사",
+    "hitKeyword": "김지원 새해 인사",
+    "hitAt": "2027-01-02T16:00:00+09:00",
+    "leadMin": 21
+   },
    {
     "keyword": "이정현 박철우 여운국 성창익 후보",
     "hitKeyword": "전북 현대 박철우 영입",
@@ -320,18 +332,6 @@
     "hitKeyword": "박지수 올스타전 불참",
     "hitAt": "2027-01-02T15:00:00+09:00",
     "leadMin": 82
-   },
-   {
-    "keyword": "박지수 부상, 박소희 대체 출전",
-    "hitKeyword": "박지수 올스타전 불참",
-    "hitAt": "2027-01-02T15:00:00+09:00",
-    "leadMin": 41
-   },
-   {
-    "keyword": "이엘 라디오",
-    "hitKeyword": "이엘 라디오DJ 안정감",
-    "hitAt": "2027-01-02T14:30:00+09:00",
-    "leadMin": 836
    }
   ]
  }
