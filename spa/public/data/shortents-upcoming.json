@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T04:38:25.256Z",
+ "builtAt": "2027-01-02T04:48:28.699Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,65 +13,32 @@
   {
    "keyword": "박보영과 공명의 열애 중",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 14,
-   "press": 22,
-   "firstArticleAt": "2027-01-02T03:18:00.000Z",
+   "articles90": 37,
+   "recent20": 12,
+   "press": 27,
+   "firstArticleAt": "2027-01-02T03:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[공식] 박보영♥공명, 열애 인정 \"선후배로 지내다 호감 가져\" (전문)",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-02T04:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095430"
+     "title": "박보영·공명 열애설에 소속사 사실관계 확인 중",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T04:46:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316449"
     },
     {
-     "title": "박보영♥공명, 열애 인정…4살 연상연하 커플 탄생 [투데이픽]",
-     "press": "enews.imbc.com",
-     "publishedAt": "2027-01-02T04:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000333319"
+     "title": "박보영·공명 열애 인정…\"서로 호감 갖고 알아가는 단계\"",
+     "press": "kado.net",
+     "publishedAt": "2027-01-02T04:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000220165?sid=103"
     },
     {
-     "title": "김희원 땐 법적 대응, ♥공명은 초고속 인정…박보영 열애설, 이번엔 부...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-02T04:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791550"
-    }
-   ]
-  },
-  {
-   "keyword": "포르도 핵시설 피격",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2027-01-02T03:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 이란 '포르도 핵시설' 또 피격…원자력청 \"방사능 오염 위험은 없...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2027-01-02T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124983?sid=104"
-    },
-    {
-     "title": "이란 포르도 핵시설 피격...\"방사능 위험 없어\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455156?sid=104"
-    },
-    {
-     "title": "이란 원자력청 \"포르도 핵시설 피격…방사능 위험 없어\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2027-01-02T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000552534?sid=104"
+     "title": "‘박보영♥’ 공명, 그때 왜 그렇게 떨었나…열애 인정에 ‘핑계고’ 시...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2027-01-02T04:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001157864"
     }
    ]
   },
@@ -82,7 +49,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2027-01-02T03:30:00.000Z",
    "exclusive": false,
@@ -109,14 +76,46 @@
    ]
   },
   {
+   "keyword": "불",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T03:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 새해 첫날부터 도박으로 수억 원 탕진하자 피시방 불 지르려 한...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2027-01-02T04:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165544?sid=102"
+    },
+    {
+     "title": "도박판서 날린 1000만원에 앙심 품고 불 지르려 한 50대",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377434?sid=102"
+    },
+    {
+     "title": "도박으로 1000만원 탕진 50대, 피시방 건물에 불내려다가 체포",
+     "press": "donga.com",
+     "publishedAt": "2027-01-02T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003774111?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "정전",
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T03:15:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T04:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,46 +140,14 @@
    ]
   },
   {
-   "keyword": "불",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T03:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "도박으로 1000만원 탕진 50대, 피시방 건물에 불내려다가 체포",
-     "press": "donga.com",
-     "publishedAt": "2027-01-02T04:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003774111?sid=102"
-    },
-    {
-     "title": "도박으로 1천만원 탕진…PC방 불지르려 한 50대 검거",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T04:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000942065?sid=102"
-    },
-    {
-     "title": "프랑스 새해 전야 차량 821대 불탔다…체포 552명·경찰 부상은 2배 급증",
-     "press": "jemin.com",
-     "publishedAt": "2027-01-02T03:46:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856883"
-    }
-   ]
-  },
-  {
    "keyword": "인천 음주운전 버스 추돌",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T03:14:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-02T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -201,39 +168,6 @@
      "press": "obsnews.co.kr",
      "publishedAt": "2027-01-02T03:54:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549086"
-    }
-   ]
-  },
-  {
-   "keyword": "박지수 부상 박소희 대체",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T03:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "WKBL 올스타전, 부상 이탈한 박지수 대신 박소희 합류",
-     "press": "rookie.co.kr",
-     "publishedAt": "2027-01-02T04:16:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/398/0000107663"
-    },
-    {
-     "title": "[농구] KB 박지수, 부상으로 여자농구 올스타전 불참… 박소희 대체 선...",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T04:12:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463040"
-    },
-    {
-     "title": "'어깨 부상' 박지수 올스타전 불참…빈자리는 하나은행 박소희",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-02T03:16:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/079/0004226030"
     }
    ]
   }
