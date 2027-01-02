@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T09:00:12.313Z",
+ "builtAt": "2027-01-02T09:10:16.045Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,81 +8,146 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "이주영 데뷔 3점슛 기록",
+   "keyword": "새해 첫날 한랭질환자",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T07:39:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2027-01-02T07:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이주영, 종료 2.9초 전 결승 플로터로 KT 잡았다…가스공사 4연승 3위 수...",
-     "press": "wikitree.co.kr",
+     "title": "\"새해 첫날 53명 응급실행\"...체감 영하 38도 한파에 줄줄이 쓰러졌다",
+     "press": "jibs.co.kr",
+     "publishedAt": "2027-01-02T08:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000089034?sid=103"
+    },
+    {
+     "title": "새해 첫날 한랭질환자 53명…올겨울 하루 최다, 고령층 비상",
+     "press": "jnilbo.com",
+     "publishedAt": "2027-01-02T08:47:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102617"
+    },
+    {
+     "title": "새해 첫날 한랭질환자 '올겨울 최다' 53명…80%는 '산' 발생",
+     "press": "newsis.com",
      "publishedAt": "2027-01-02T08:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188456"
-    },
-    {
-     "title": "[프로농구] '슈퍼루키' 이주영 데뷔 후 9경기 연속 두 자릿수 득점...한...",
-     "press": "hidomin.com",
-     "publishedAt": "2027-01-02T08:08:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=736275"
-    },
-    {
-     "title": "슈퍼루키 넘어 이제는 ‘대구 슈퍼스타’…이주영 위닝샷 가스공사 4연...",
-     "press": "kukinews.com",
-     "publishedAt": "2027-01-02T08:04:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202701020011?mtm_campaign=naver"
+     "link": "https://n.news.naver.com/mnews/article/003/0014420314?sid=102"
     }
    ]
   },
   {
-   "keyword": "박보영과 공명 데이트",
+   "keyword": "공명, 박보영과 열애 인정",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T07:48:00.000Z",
+   "articles90": 14,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2027-01-02T07:41:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "6세 연상 만났던 공명 \"♥연하남 더 좋아하도록\"…과거 인터뷰 재조명 ...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2027-01-02T09:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004137908"
+    },
+    {
+     "title": "장원영·뷔 아닌 박보영♥공명이었다…2027년 첫 연예계 커플 탄생 [종합...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-02T08:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095485"
+    },
     {
      "title": "박보영, 공명과 '열애 인정' 후 심경⋯\"기사로 알려져 마음 쓰여\"",
      "press": "etoday.co.kr",
      "publishedAt": "2027-01-02T08:46:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2667630"
+    }
+   ]
+  },
+  {
+   "keyword": "방강호 19점 5연승",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T07:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "벤치서 나온 방강호 19점 폭발…한국전력, 10년 만에 한 시즌 두 차례 5...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-02T08:33:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/018/0006433864"
     },
     {
-     "title": "박보영·공명, 열애 인정… \"선후배로 지내다 서로 호감\"",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T08:40:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463093"
+     "title": "잘 나가는 한국전력, 또 5연승 ‘선두 질주’···시즌 5연승 2회는 10년...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2027-01-02T08:28:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/144/0001157889"
     },
     {
-     "title": "한화·LG 팬이 만났다? 박보영♥공명, 새해 첫 커플 탄생 “알아가는 단...",
-     "press": "newsen.com",
-     "publishedAt": "2027-01-02T07:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001202293"
+     "title": "한국전력 방강호, KB손해보험전 19점…개인 최다 경신",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T08:28:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316544"
+    }
+   ]
+  },
+  {
+   "keyword": "주식",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T08:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-02T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661165?sid=101"
+    },
+    {
+     "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
+     "press": "chosun.com",
+     "publishedAt": "2027-01-02T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018935?sid=101"
+    },
+    {
+     "title": "지난해 마지막 달 서학개미, 美 주식보다 채권에 더 몰렸다",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-02T08:12:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640731"
     }
    ]
   },
   {
    "keyword": "한준호 장관, 제주 기름유출 방제 진행",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T07:38:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-02T07:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,76 +172,12 @@
    ]
   },
   {
-   "keyword": "BTS 해외 사람입니다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T07:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“우리는 한국 사람” BTS RM, 영어 요구에 정색…“다른 멤버들도 부담...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2027-01-02T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003714266?sid=103"
-    },
-    {
-     "title": "BTS RM, 거듭된 영어 요청에 \"한국어로 말하는 게 자연스럽다\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-02T08:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/079/0004226049"
-    },
-    {
-     "title": "BTS RM, 해외 팬들의 영어 사용 요구에 \"저희는 한국 사람..배려해달라\"",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2027-01-02T08:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000646489"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 파면 촛불행동",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T07:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"조희대를 파면하라\" \"대법원장 탄핵 반대\"…한파 속 새해 첫 주말 도심...",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-02T08:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627695?sid=102"
-    },
-    {
-     "title": "한파 몰아친 새해 첫 주말, 서울 도심 곳곳서 ‘대법원장 탄핵’ 찬반 ...",
-     "press": "chosun.com",
-     "publishedAt": "2027-01-02T07:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018927?sid=102"
-    },
-    {
-     "title": "한파 속 상반된 목소리…조희대 대법원장 탄핵 찬반 집회",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2027-01-02T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985200?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "포항시",
    "sources": [
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-02T07:54:00.000Z",
    "exclusive": false,
@@ -203,40 +204,7 @@
    ]
   },
   {
-   "keyword": "주식",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T08:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
-     "press": "chosun.com",
-     "publishedAt": "2027-01-02T08:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018935?sid=101"
-    },
-    {
-     "title": "지난해 마지막 달 서학개미, 美 주식보다 채권에 더 몰렸다",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-02T08:12:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640731"
-    },
-    {
-     "title": "\"주식 3천만원→1억\" 조현아, 재테크 노하우 밝혔다 [전참시]",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2027-01-02T08:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004137899"
-    }
-   ]
-  },
-  {
-   "keyword": "김규하 합참의장 최전방 점검",
+   "keyword": "합참의장 GP GOP부대",
    "sources": [
     "signal.bz"
    ],
@@ -270,7 +238,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 904,
+  "flagged": 908,
   "matched": 451,
   "avgLeadMin": 614,
   "recent": [
