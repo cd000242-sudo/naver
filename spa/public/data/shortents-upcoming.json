@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T01:47:19.139Z",
+ "builtAt": "2027-01-02T01:57:23.352Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,23 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "배우 박보영",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 10,
-   "press": 11,
-   "firstArticleAt": "2027-01-02T01:08:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "2027년 새해 첫 열애설 박보영♥공명…‘4살 연상연하’ 커플 탄생",
-     "press": "sports.donga.com",
-     "publishedAt": "2027-01-02T01:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001313561"
-    },
-    {
-     "title": "새해 첫 커플 탄생...'박보영♥공명', 크리스마스 이브도 함께 보내",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T01:44:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188404"
-    },
-    {
-     "title": "디스패치가 포착한 새해 첫 커플... 주인공은 '박보영♥공명'",
-     "press": "insight.co.kr",
-     "publishedAt": "2027-01-02T01:42:00.000Z",
-     "link": "https://www.insight.co.kr/news/588264"
-    }
-   ]
-  },
-  {
    "keyword": "인천 음주운전 버스 추돌",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2027-01-02T00:21:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2027-01-02T00:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "음주운전 중 시내버스 추돌해 동승자 사망…20대 입건",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-02T01:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414774?sid=102"
+    },
     {
      "title": "음주 렌터카, 정차한 버스 들이받아…동승자 사망",
      "press": "news.tvchosun.com",
@@ -65,12 +39,6 @@
      "press": "news1.kr",
      "publishedAt": "2027-01-02T01:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009377338?sid=102"
-    },
-    {
-     "title": "렌터카 타고 음주운전 하던 20대, 시내버스 추돌... 동승한 친구 '사망'",
-     "press": "insight.co.kr",
-     "publishedAt": "2027-01-02T01:06:00.000Z",
-     "link": "https://www.insight.co.kr/news/588260"
     }
    ]
   },
@@ -81,12 +49,18 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2027-01-02T00:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인과 결혼",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-02T01:28:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110660579171"
+    },
     {
      "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인 연인과 백년가약",
      "press": "insight.co.kr",
@@ -98,12 +72,38 @@
      "press": "celuvmedia.com",
      "publishedAt": "2027-01-02T01:28:00.000Z",
      "link": "http://www.celuvmedia.com/article.php?aid=1798851879533668007"
+    }
+   ]
+  },
+  {
+   "keyword": "더 시즌즈 현봉식 립싱크",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2027-01-02T00:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임영웅, 이효리·박보검도 못한 일 해냈다…'더 시즌즈' 역대 최고 시청...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2027-01-02T01:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004137853"
     },
     {
-     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인과 결혼",
-     "press": "stoo.com",
-     "publishedAt": "2027-01-02T01:28:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110660579171"
+     "title": "임영웅, '더 시즌즈'서 24인 군무부터 발라드까지...전국투어 계획 공개",
+     "press": "nc.press",
+     "publishedAt": "2027-01-02T01:26:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=634417"
+    },
+    {
+     "title": "임영웅 통했다…‘더 시즌즈’ 자체 최고 시청률 2.6%",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T01:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005785902"
     }
    ]
   },
@@ -140,14 +140,46 @@
    ]
   },
   {
+   "keyword": "의료",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T00:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중국, 사상 첫 '의료보장법' 시행…입원 분만 본인부담 제로화·무통분...",
+     "press": "jemin.com",
+     "publishedAt": "2027-01-02T01:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856870"
+    },
+    {
+     "title": "헥토이노베이션, 외국인 환자 '스테이블코인' 이용 추진...\"의료기관과 ...",
+     "press": "bizwnews.com",
+     "publishedAt": "2027-01-02T01:42:00.000Z",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156666"
+    },
+    {
+     "title": "[신년사] 백남종 서울대병원장 “대한민국 의료 발전에 기관차 역할 자...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2027-01-02T01:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/396/0000765397?sid=103"
+    }
+   ]
+  },
+  {
    "keyword": "드레스",
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T00:24:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-02T00:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -168,70 +200,6 @@
      "press": "inews24.com",
      "publishedAt": "2027-01-02T01:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/031/0001088853"
-    }
-   ]
-  },
-  {
-   "keyword": "리센느 110만 원 초호화 코스",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T00:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“한끼에 110만 원” 리센느, 출세했다‥결국 개인카드 꺼낸 대표 ‘왜...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2027-01-02T01:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003816691"
-    },
-    {
-     "title": "얼마나 잘나가길래 한 끼에 110만원을 태워…리센느, 대표 사비로 초호...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-02T00:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791537"
-    },
-    {
-     "title": "'전참시' 리센느, 가오슝 나들이 공개…초호화 만찬부터 야시장까지",
-     "press": "gpkorea.com",
-     "publishedAt": "2027-01-02T00:18:00.000Z",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=150152"
-    }
-   ]
-  },
-  {
-   "keyword": "공명 너의 그라운드 복귀",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T01:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새해 첫 커플 탄생...'박보영♥공명', 크리스마스 이브도 함께 보내",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T01:44:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188404"
-    },
-    {
-     "title": "키스오브라이프 벨, ‘너의 그라운드’ OST 가창…다시 시작된 첫사랑",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2027-01-02T01:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001413521"
-    },
-    {
-     "title": "'너의 그라운드' 시청률 1.9%…한효주, 공명 재기 도와 9개 구단 영입 경...",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T01:10:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316349"
     }
    ]
   },
@@ -273,7 +241,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 2,
    "press": 2,
    "firstArticleAt": "2027-01-02T00:48:00.000Z",
    "exclusive": false,
@@ -302,7 +270,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 805,
+  "flagged": 806,
   "matched": 382,
   "avgLeadMin": 524,
   "recent": [
