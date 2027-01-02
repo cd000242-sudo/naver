@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T03:48:05.532Z",
+ "builtAt": "2027-01-02T03:58:10.893Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "미국 이란 공격",
+   "keyword": "미국 이란 공격 재개",
    "sources": [
     "daum"
    ],
    "articles90": 88,
-   "recent20": 23,
+   "recent20": 15,
    "press": 50,
-   "firstArticleAt": "2027-01-02T02:51:00.000Z",
+   "firstArticleAt": "2027-01-02T02:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이란 매체 \"포르도 핵시설 피격…방사능 유출 위험 없어\"",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-02T03:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000067"
+     "title": "[美 이란공격 재개] '탄광 속 카나리아' 비트코인 급락세",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T03:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532173?sid=101"
     },
     {
-     "title": "이란 대권주자 사이드 잘릴리 전 핵협상 대표, 美·이스라엘 공습으로 ...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2027-01-02T03:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000975053?sid=104"
+     "title": "[美 이란공격 재개] 이란 시민들 \"지긋지긋하고 불안해…짐 싸서 떠날 ...",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T03:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532172?sid=104"
     },
     {
-     "title": "새해 첫날 이란 때린 트럼프 “역내 에너지 시설 공격 땐 초토화”",
-     "press": "economist.co.kr",
-     "publishedAt": "2027-01-02T03:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/243/0000107837?sid=101"
+     "title": "[美 이란공격 재개] 트럼프, 두 개의 전쟁 동시 진행하나…쿠바도 위기...",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532171?sid=104"
     }
    ]
   },
@@ -112,10 +112,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T02:22:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T02:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,41 +140,73 @@
    ]
   },
   {
-   "keyword": "모즈타바 암살 시도",
+   "keyword": "영국 담배 판매 금지",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T02:24:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T02:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 이란 최고지도자 참수 시도…“사망 가능성 5대 5”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2027-01-02T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001894835?sid=104"
+     "title": "英, 2009년생부터 평생 담배 못 산다…유럽 최초 '세대별 담배 판매 금지...",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2027-01-02T03:56:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634628"
     },
     {
-     "title": "모즈타바 하메네이 은신처 공습… 이란 최고지도자 생사 미확인",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2027-01-02T03:12:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089738"
+     "title": "2008년생은 되고 2009년생은 평생 담배 못 산다… 새해부터 초강수 둔 '...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T03:34:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188413"
     },
     {
-     "title": "트럼프 \"이란 공격 끝나려면 멀어\"…최고지도자 참수 시도",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000942057?sid=104"
+     "title": "영국, 2009년생부터 평생 담배 못 산다",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T02:50:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798945"
+    }
+   ]
+  },
+  {
+   "keyword": "정전",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T03:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인천 남동구 논현동 일대 정전… 엘리베이터 갇힘 신고 잇따라",
+     "press": "incheonilbo.com",
+     "publishedAt": "2027-01-02T03:16:00.000Z",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340626"
+    },
+    {
+     "title": "인천 논현동 일대 정전…5천여세대 한때 불편",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532157?sid=102"
+    },
+    {
+     "title": "한파속 인천 논현동 일대 정전…800세대 아파트 등 큰 불편",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420128?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 832,
+  "flagged": 834,
   "matched": 397,
   "avgLeadMin": 572,
   "recent": [
