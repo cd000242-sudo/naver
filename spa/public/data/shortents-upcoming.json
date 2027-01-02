@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T07:39:42.282Z",
+ "builtAt": "2027-01-02T07:49:45.557Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,23 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "미국 이란 공습",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 69,
-   "recent20": 35,
-   "press": 47,
-   "firstArticleAt": "2027-01-02T07:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 '이란 공습 재개'에 국내서 규탄 목소리…\"전쟁범죄\" \"야만적 침략\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2027-01-02T07:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000145515?sid=102"
-    },
-    {
-     "title": "[美이란재공습] 이란 대통령 \"파괴적 대응할 것…국민 의지 꺾이지 않아...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-02T07:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433859?sid=104"
-    },
-    {
-     "title": "美 “이란 생물무기 공격 땐 텔아비브서 2만명 넘게 사망”…가상 시나...",
-     "press": "sedaily.com",
-     "publishedAt": "2027-01-02T07:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004698848?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "이란 대통령 파괴적 대응",
    "sources": [
     "daum"
    ],
-   "articles90": 38,
-   "recent20": 13,
-   "press": 34,
+   "articles90": 39,
+   "recent20": 6,
+   "press": 35,
    "firstArticleAt": "2027-01-02T06:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이란 대통령 \"美·이스라엘, 이란 굴복시키려 해…파괴적 대응 나설 것...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2027-01-02T07:42:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452223"
+    },
     {
      "title": "[美이란재공습] 이란 대통령 \"파괴적 대응할 것…국민 의지 꺾이지 않아...",
      "press": "edaily.co.kr",
@@ -65,12 +39,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2027-01-02T07:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005462933?sid=102"
-    },
-    {
-     "title": "이란 대통령 “침략자들에 파괴적으로 대응” 보복 예고",
-     "press": "segye.com",
-     "publishedAt": "2027-01-02T07:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004187631?sid=104"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 30,
+   "articles90": 27,
    "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2027-01-02T06:16:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2027-01-02T06:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한파 속 상반된 목소리…조희대 대법원장 탄핵 찬반 집회",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2027-01-02T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985200?sid=100"
+    },
     {
      "title": "얼어붙는 강추위에도...새해 첫 주말 대법원장 탄핵 찬반 집회",
      "press": "munhwa.com",
@@ -97,24 +71,50 @@
      "press": "sedaily.com",
      "publishedAt": "2027-01-02T07:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004698847?sid=102"
-    },
-    {
-     "title": "영하 한파에도…새해 첫 주말 도심 대법원장 탄핵 찬반 집회",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-02T07:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532288?sid=102"
     }
    ]
   },
   {
-   "keyword": "김규하 합참의장 최전방 점검",
+   "keyword": "한준호 장관, 제주 기름유출 대응",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2027-01-02T06:12:00.000Z",
+   "articles90": 9,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2027-01-02T07:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제주 유조선 기름 유출 피해 확산…특별재난지역 선포 건의",
+     "press": "kado.net",
+     "publishedAt": "2027-01-02T07:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000220169?sid=100"
+    },
+    {
+     "title": "제주 마을어장까지 밀려든 기름…제주도, 특별재난지역 선포 건의",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T07:46:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798981"
+    },
+    {
+     "title": "[제주 해안 유류 유출사고] 제주도, 정부에 특별재난지역 선포 건의...행...",
+     "press": "newsjeju.net",
+     "publishedAt": "2027-01-02T07:38:00.000Z",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430644"
+    }
+   ]
+  },
+  {
+   "keyword": "김규하 합참의장 동부전선 점검",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2027-01-02T06:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -131,81 +131,81 @@
      "link": "https://www.newspim.com/news/view/20270102000128"
     },
     {
-     "title": "김규하 합참의장, 새해 최전방 부대 대비 태세 점검",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2027-01-02T07:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985196?sid=100"
+     "title": "동부전선 GP·GOP부대 방문해 군사대비태세 점검하는 김규하 합참의장",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T07:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420285?sid=100"
     }
    ]
   },
   {
-   "keyword": "장동혁 비판",
+   "keyword": "이란 공습 재개 관심",
    "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2027-01-02T06:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보]장동혁 “대법원장 탄핵 즉각 기각해야…지금 정권이 하는 일은 ...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2027-01-02T07:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001241975?sid=100"
-    },
-    {
-     "title": "장동혁 \"이 대통령, 지금 하는 일이 딱 패륜\"…충북서 규탄대회",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-02T06:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414820?sid=100"
-    },
-    {
-     "title": "장동혁, 새해 벽두부터 이 대통령 맹폭...K-보너스.탄핵 싸잡아 \"지금 하...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2027-01-02T06:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000089028?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "청해부대 파병 보류 요구",
-   "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
-   "firstArticleAt": "2027-01-02T06:24:00.000Z",
+   "firstArticleAt": "2027-01-02T06:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "與, 청해부대 우회 파병 철회 요구에 \"호르무즈 진출 아냐\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2027-01-02T07:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000567318?sid=100"
+     "title": "'공습 재개' 민간인 희생 속출...미 민주 \"트럼프, 통제불능\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2027-01-02T07:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985197?sid=104"
     },
     {
-     "title": "혁신·진보 \"청해부대 작전 보류해야\"…與 \"호르무즈 진출 아냐\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2027-01-02T07:16:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101587"
+     "title": "미군, 이란 공습에 '모든 폭탄의 어머니' MOAB 투하…확전 우려(종합)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2027-01-02T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005863474?sid=104"
     },
     {
-     "title": "청해부대 파병 철회 요구에…與 “우리 상선 보호하는 역할”",
-     "press": "donga.com",
-     "publishedAt": "2027-01-02T06:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003774119?sid=100"
+     "title": "기름값이 가려온 인플레 … 새해 덮친 긴축 공포 [이란戰 재점화]",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2027-01-02T06:48:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250042.html"
+    }
+   ]
+  },
+  {
+   "keyword": "이주영 국내선수 3점슛",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T06:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'[AI상보] '이주영 결승 득점' 가스공사, KT 꺾고 4연승…2위 삼성 반 경...",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T07:39:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000133"
+    },
+    {
+     "title": "'브룩스 더블더블' 소노, KCC 95-75 대파…'이주영 결승득점' 가스공사 ...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T07:30:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/422/0000942136"
+    },
+    {
+     "title": "[BK 리뷰] ‘이주영 빅 샷’ 한국가스공사, 접전 끝 KT 격파",
+     "press": "basketkorea.com",
+     "publishedAt": "2027-01-02T07:26:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000090430"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 882,
+  "flagged": 886,
   "matched": 430,
   "avgLeadMin": 582,
   "recent": [
