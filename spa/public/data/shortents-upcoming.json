@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T04:08:14.251Z",
+ "builtAt": "2027-01-02T04:18:17.627Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "원자력청 포르도",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 14,
    "recent20": 2,
-   "press": 12,
+   "press": 14,
    "firstArticleAt": "2027-01-02T03:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "이란 포르도 핵시설 피격...\"방사능 위험 없어\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-02T04:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455156?sid=104"
+    },
+    {
+     "title": "이란 원자력청 \"포르도 핵시설 피격…방사능 위험 없어\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2027-01-02T04:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000552534?sid=104"
+    },
+    {
      "title": "이란 원자력청 “포르도 지하 핵시설 피격…방사능 오염 위험 없어”",
      "press": "dt.co.kr",
      "publishedAt": "2027-01-02T03:53:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003067298?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "청년",
+   "sources": [
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2027-01-02T02:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "IPARK현대산업개발, 연말 나눔 100회 넘어···취약계층·청년 지원 확...",
+     "press": "smartbizn.com",
+     "publishedAt": "2027-01-02T04:06:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163653"
     },
     {
-     "title": "이란 \"포르도 핵시설 美·이스라엘 공습 받아 … 방사능 오염 위험 없어...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2027-01-02T03:50:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250037.html"
+     "title": "강성휘 목포시장, “목포 대전환의 원년”…민생경제·청년 도약",
+     "press": "geconomy.co.kr",
+     "publishedAt": "2027-01-02T04:06:00.000Z",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=327327"
     },
     {
-     "title": "이란 매체 \"포르도 핵시설 피격…방사능 유출 위험 없어\"",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-02T03:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000067"
+     "title": "[청년발언대] 너도나도 '디지털 디톡스'…도파민 탓보다 멈추기 어려운...",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2027-01-02T04:02:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231892"
     }
    ]
   },
@@ -47,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T02:41:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T02:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "WKBL 올스타전, 부상 이탈한 박지수 대신 박소희 합류",
+     "press": "rookie.co.kr",
+     "publishedAt": "2027-01-02T04:16:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/398/0000107663"
+    },
+    {
+     "title": "[농구] KB 박지수, 부상으로 여자농구 올스타전 불참… 박소희 대체 선...",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T04:12:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463040"
+    },
     {
      "title": "'어깨 부상' 박지수 올스타전 불참…빈자리는 하나은행 박소희",
      "press": "nocutnews.co.kr",
      "publishedAt": "2027-01-02T03:16:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/079/0004226030"
-    },
-    {
-     "title": "‘어깨 부상’ 박지수, 올스타 페스티벌 불참…박소희 대체 선발",
-     "press": null,
-     "publishedAt": "2027-01-02T03:06:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/065/0000307211"
-    },
-    {
-     "title": "'어깨 부상' KB 박지수, 올스타전 출전 불발…박소희 대체 선발",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T03:04:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/003/0014420125"
     }
    ]
   },
@@ -80,12 +112,18 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2027-01-02T02:48:00.000Z",
+   "firstArticleAt": "2027-01-02T02:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "도박으로 1천만원 탕진…PC방 불지르려 한 50대 검거",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T04:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942065?sid=102"
+    },
     {
      "title": "프랑스 새해 전야 차량 821대 불탔다…체포 552명·경찰 부상은 2배 급증",
      "press": "jemin.com",
@@ -97,44 +135,6 @@
      "press": "newsis.com",
      "publishedAt": "2027-01-02T03:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014420129?sid=102"
-    },
-    {
-     "title": "인천 영종도 복합리조트 전시 시설서 화재…전기 배선 일부 불에 타",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-02T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661116?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "아파트",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T02:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "동탄·기흥 규제 풍선효과…처인구 아파트 거래 37.5% 늘었다",
-     "press": "apnews.kr",
-     "publishedAt": "2027-01-02T04:06:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054838"
-    },
-    {
-     "title": "월세 4000만원 시대…서울 아파트 평균 월세도 170만원 넘었다",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2027-01-02T03:34:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519937"
-    },
-    {
-     "title": "전 주인 빚은 면책됐는데, 경매로 산 아파트 땅 등기는 왜 못 받을까[판...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-02T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433828?sid=102"
     }
    ]
   },
@@ -144,7 +144,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2027-01-02T03:14:00.000Z",
    "exclusive": false,
@@ -171,34 +171,66 @@
    ]
   },
   {
-   "keyword": "제주, MF 김동현 영입",
+   "keyword": "아파트",
    "sources": [
-    "nate"
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T03:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "동탄·기흥 규제 풍선효과…처인구 아파트 거래 37.5% 늘었다",
+     "press": "apnews.kr",
+     "publishedAt": "2027-01-02T04:06:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054838"
+    },
+    {
+     "title": "월세 4000만원 시대…서울 아파트 평균 월세도 170만원 넘었다",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2027-01-02T03:34:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519937"
+    },
+    {
+     "title": "전 주인 빚은 면책됐는데, 경매로 산 아파트 땅 등기는 왜 못 받을까[판...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-02T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433828?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "영국 담배 판매 금지",
+   "sources": [
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2027-01-02T03:36:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2027-01-02T02:50:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[축구] 제주, 강원에서 뛴 MF 김동현 영입",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T03:50:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463028"
-    },
-    {
-     "title": "[오피셜]여름부터 세르지우가 원했다! 올 겨울 제주의 1호 영입은 '국대...",
+     "title": "\"2009년생부터 평생 담배 구매 금지\"…초강력 금연법 통할까",
      "press": "sportschosun.com",
-     "publishedAt": "2027-01-02T03:38:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/076/0004480314"
+     "publishedAt": "2027-01-02T04:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/076/0004480317?sid=102"
     },
     {
-     "title": "[공식발표] 'K리그1 막강 중원 완성'...제주 '국가대표 출신 MF' 김동현 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2027-01-02T03:36:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/117/0004137870"
+     "title": "2008년생은 되고 2009년생은 평생 담배 못 산다… 새해부터 초강수 둔 '...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T03:34:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188413"
+    },
+    {
+     "title": "영국, 2009년생부터 평생 담배 못 산다",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T02:50:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798945"
     }
    ]
   },
@@ -236,41 +268,41 @@
    ]
   },
   {
-   "keyword": "시진핑 5중전회 연설 강조",
+   "keyword": "제주, MF 김동현 영입",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2027-01-02T02:39:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2027-01-02T03:36:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "시진핑 \"반부패 투쟁에 마침표 없다\"…새해 기강 다잡기",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377405?sid=104"
+     "title": "[축구] 제주, 강원에서 뛴 MF 김동현 영입",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T03:50:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463028"
     },
     {
-     "title": "시진핑 \"부패는 당의 최대 위험\"…당대회 앞두고 '반부패' 강조",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2027-01-02T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005863439?sid=104"
+     "title": "[오피셜]여름부터 세르지우가 원했다! 올 겨울 제주의 1호 영입은 '국대...",
+     "press": "sportschosun.com",
+     "publishedAt": "2027-01-02T03:38:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004480314"
     },
     {
-     "title": "中 시진핑 \"부패는 당의 최대 위험\"…5중전회 연설문 공개",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2027-01-02T02:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000552529?sid=104"
+     "title": "[공식발표] 'K리그1 막강 중원 완성'...제주 '국가대표 출신 MF' 김동현 ...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2027-01-02T03:36:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/117/0004137870"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 838,
+  "flagged": 839,
   "matched": 401,
   "avgLeadMin": 572,
   "recent": [
