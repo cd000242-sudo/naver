@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T13:01:46.642Z",
+ "builtAt": "2027-01-02T13:11:49.945Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,111 +8,141 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "미국 이란 공습",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 80,
+   "recent20": 11,
+   "press": 42,
+   "firstArticleAt": "2027-01-02T11:44:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이스라엘군 \"이란 나탄즈 핵시설 대규모 공습 중\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T13:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942199?sid=104"
+    },
+    {
+     "title": "[美 이란 재공격]이란 최고지도자 또 노린 트럼프…\"100명 더 죽여도 정...",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420392?sid=104"
+    },
+    {
+     "title": "靑, 美·이스라엘 이란 공습 재개에 긴급회의…“국민·기업 보호 조치...",
+     "press": "viva100.com",
+     "publishedAt": "2027-01-02T13:10:00.000Z",
+     "link": "https://www.viva100.com/article/20270102500292"
+    }
+   ]
+  },
   {
    "keyword": "1257회 로또 당첨 번호",
    "sources": [
     "daum"
    ],
    "articles90": 36,
-   "recent20": 1,
+   "recent20": 2,
    "press": 31,
-   "firstArticleAt": "2027-01-02T11:40:00.000Z",
+   "firstArticleAt": "2027-01-02T11:42:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "\"새해부터 31억 대박\"…1257회 로또 1등 ‘10명' 당첨",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-02T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433888?sid=102"
+    },
+    {
+     "title": "‘새해 첫 로또’ 1257회 로또 1등 10명…당첨금 각 31.7억원",
+     "press": "biz.chosun.com",
+     "publishedAt": "2027-01-02T13:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001215304?sid=102"
+    },
     {
      "title": "[속보] 1257회 로또 1등 당첨번호...3 6 15 25 35 42",
      "press": "jasm.co.kr",
      "publishedAt": "2027-01-02T12:44:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/329751/?sc=Naver"
-    },
-    {
-     "title": "1257회 로또 복권 1등 10명…당첨금 각 31억 7114만 원씩",
-     "press": "kookje.co.kr",
-     "publishedAt": "2027-01-02T12:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165555?sid=101"
-    },
-    {
-     "title": "1257회 로또 1등 당첨번호 '3·6·15·25·35·42'번…1등 당첨지역 어디...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-02T12:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173338?sid=102"
     }
    ]
   },
   {
-   "keyword": "이란 바게리 사망 확인",
+   "keyword": "공명 박보영 열애 중",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2027-01-02T11:34:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T11:43:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이란, 알리 바게리 카니 전 핵협상 수석대표 사망 공식 확인",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-02T12:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173337?sid=104"
+     "title": "박보영-공명, 열애 인정 \"선후배 사이서 알아가는 단계\"",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2027-01-02T13:04:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605926"
     },
     {
-     "title": "이란군 참모총장 \"최고지도자 지휘 아래 공격 진행 중\"",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-02T12:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000199"
+     "title": "\"마음에 걸려\"…'♥공명' 박보영, 직접 열애 밝혔다",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2027-01-02T12:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058841"
     },
     {
-     "title": "美·이스라엘, 이란 최고지도자 모즈타바 겨냥 공습…사망설 속 생사불...",
-     "press": "kdfnews.com",
-     "publishedAt": "2027-01-02T12:12:00.000Z",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=193033"
-    }
-   ]
-  },
-  {
-   "keyword": "아는 형님 허성범",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T12:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "허성범 공개 열애 중인데‥이미주, 손하트에 플러팅 오해하고 심쿵(아형...",
-     "press": "newsen.com",
-     "publishedAt": "2027-01-02T12:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001202311"
-    },
-    {
-     "title": "카이스트 허성범, 서장훈에 또 도발…\"성적 좋아서 연대 못 가\"",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-02T12:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004480393"
-    },
-    {
-     "title": "허성범 \"교수님이 방송 활동 장려…궤도가 만든 선례 덕분\"",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T12:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009377664"
+     "title": "박보영♥공명, 결혼설이 열애설보다 먼저였다?…지난해 11월 카톡 확산",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T12:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001152154"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 945,
-  "matched": 485,
-  "avgLeadMin": 673,
+  "flagged": 947,
+  "matched": 490,
+  "avgLeadMin": 668,
   "recent": [
+   {
+    "keyword": "폭설",
+    "hitKeyword": "수도권 폭설 예보",
+    "hitAt": "2027-01-02T22:00:00+09:00",
+    "leadMin": 642
+   },
+   {
+    "keyword": "미국 호르무즈 지원 중단",
+    "hitKeyword": "호르무즈 봉쇄 선언",
+    "hitAt": "2027-01-02T22:00:00+09:00",
+    "leadMin": 200
+   },
+   {
+    "keyword": "폭탄",
+    "hitKeyword": "미국 초대형 폭탄 투하",
+    "hitAt": "2027-01-02T22:00:00+09:00",
+    "leadMin": 149
+   },
+   {
+    "keyword": "정부 휘발유 가격제 재도입 논의",
+    "hitKeyword": "최고가격제 재도입 검토",
+    "hitAt": "2027-01-02T22:00:00+09:00",
+    "leadMin": 79
+   },
+   {
+    "keyword": "이란 바게리 사망 확인",
+    "hitKeyword": "이란 핵협상 대표 사망",
+    "hitAt": "2027-01-02T22:00:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "판결",
     "hitKeyword": "특수강간 퇴학 취소 판결",
@@ -142,36 +172,6 @@
     "hitKeyword": "박보영 공명 열애 인정",
     "hitAt": "2027-01-02T21:30:00+09:00",
     "leadMin": 19
-   },
-   {
-    "keyword": "이스라엘군 나탄즈 공습",
-    "hitKeyword": "나탄즈 핵시설 공습",
-    "hitAt": "2027-01-02T21:30:00+09:00",
-    "leadMin": 8
-   },
-   {
-    "keyword": "공명 박보영 열애 인정",
-    "hitKeyword": "박보영 공명 열애 인정",
-    "hitAt": "2027-01-02T21:30:00+09:00",
-    "leadMin": 8
-   },
-   {
-    "keyword": "미국 이란 탄저균 시나리오",
-    "hitKeyword": "미국 탄저균 문건 공개",
-    "hitAt": "2027-01-02T21:00:00+09:00",
-    "leadMin": 49
-   },
-   {
-    "keyword": "모즈타바 하메네이 생존",
-    "hitKeyword": "하메네이 생사 미확인",
-    "hitAt": "2027-01-02T21:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "부모",
-    "hitKeyword": "이란 지도부 모임 공습",
-    "hitAt": "2027-01-02T20:30:00+09:00",
-    "leadMin": 4608
    }
   ]
  }
