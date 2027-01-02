@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T00:26:49.181Z",
+ "builtAt": "2027-01-02T00:36:52.434Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,80 +8,15 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 25,
  "candidates": [
-  {
-   "keyword": "노현정, 20년 만에 KBS 옥문아 출연",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 22,
-   "recent20": 1,
-   "press": 22,
-   "firstArticleAt": "2027-01-01T23:02:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'현대家 며느리' 노현정, 은퇴 20년 만에 KBS 복귀",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-02T00:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000528467"
-    },
-    {
-     "title": "'현대家 며느리' 노현정, 20년만 방송 복귀…'옥문아들' 출연 [공식]",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2027-01-02T00:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004137842"
-    },
-    {
-     "title": "노현정 전 아나, 20년만 친정 KBS로 방송 복귀⋯'옥문아' 출격",
-     "press": "joynews24.com",
-     "publishedAt": "2027-01-01T23:56:00.000Z",
-     "link": "http://www.joynews24.com/view/9994411"
-    }
-   ]
-  },
-  {
-   "keyword": "sk하이닉스",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2027-01-01T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "곽노정 SK하이닉스 사장 “다시 긴장의 끈 조일 때”",
-     "press": "sedaily.com",
-     "publishedAt": "2027-01-02T00:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004698786?sid=101"
-    },
-    {
-     "title": "곽노정 SK하이닉스 CEO, \"2027년 AI 변곡점…본원적 경쟁력·실행 속도로...",
-     "press": "popcornnews.net",
-     "publishedAt": "2027-01-02T00:06:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=146156"
-    },
-    {
-     "title": "[신년사]곽노정 SK하이닉스 사장 \"AI 변화 속도보다 더 빠르게 변화해야...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2027-01-02T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005863420?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "나 혼자 산다 이엘 일상",
    "sources": [
     "daum"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2027-01-01T23:36:00.000Z",
    "exclusive": false,
@@ -108,79 +43,13 @@
    ]
   },
   {
-   "keyword": "성시경의 고막남친",
+   "keyword": "그냥사람친구 박정수",
    "sources": [
-    "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임영웅, '고막남친'서 전국투어 예고",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T00:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316334"
-    },
-    {
-     "title": "임영웅·현봉식 '거리에서' 천만뷰 터졌다...'고막남친' 시청률도 역대...",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-02T00:24:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794274"
-    },
-    {
-     "title": "임영웅 출연한 '성시경의 고막남친' 시청률 2.6%…전주 대비 62.5% 급등",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-01T23:04:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316278"
-    }
-   ]
-  },
-  {
-   "keyword": "너의 그라운드",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T23:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한효주·공명 '너의 그라운드', 소폭 상승에도 시청률 1.9%",
-     "press": "stoo.com",
-     "publishedAt": "2027-01-02T00:22:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110659864292"
-    },
-    {
-     "title": "'너의 그라운드' 한효주 승부수 통했다..공명 재기 신호탄→자체 최고 ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-02T00:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005661179"
-    },
-    {
-     "title": "'너의 그라운드', 한숨 돌린 시청률 부진...자체 최고 1.9% [종합]",
-     "press": "ize.co.kr",
-     "publishedAt": "2027-01-01T23:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000022069"
-    }
-   ]
-  },
-  {
-   "keyword": "그냥사람친구",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 0,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2027-01-01T23:48:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -192,10 +61,10 @@
      "link": "https://www.bntnews.co.kr/article/view/bnt202701020065"
     },
     {
-     "title": "'그냥사람친구' 벨기에 따로 여행, 시청률 동시간대 1위",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-01T23:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316320"
+     "title": "김용건·박정수, 벨기에 사진 콘테스트 1등…초콜릿 획득 ('그사친')",
+     "press": "mhnse.com",
+     "publishedAt": "2027-01-01T23:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000503840"
     },
     {
      "title": "그냥사람친구, 벨기에 초콜릿→사진 콘테스트",
@@ -208,10 +77,22 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 788,
-  "matched": 371,
-  "avgLeadMin": 509,
+  "flagged": 789,
+  "matched": 373,
+  "avgLeadMin": 506,
   "recent": [
+   {
+    "keyword": "노현정, 20년 만에 KBS 옥문아 출연",
+    "hitKeyword": "노현정 KBS 복귀",
+    "hitAt": "2027-01-02T09:30:00+09:00",
+    "leadMin": 43
+   },
+   {
+    "keyword": "美 이스라엘 이란 공격 재개",
+    "hitKeyword": "미국 이란 공격 재개",
+    "hitAt": "2027-01-02T09:30:00+09:00",
+    "leadMin": 13
+   },
    {
     "keyword": "트럼프 이란 공격 재개 검토",
     "hitKeyword": "트럼프 신년 메시지",
@@ -259,18 +140,6 @@
     "hitKeyword": "미군 이란 공습 개시",
     "hitAt": "2027-01-02T09:00:00+09:00",
     "leadMin": 3
-   },
-   {
-    "keyword": "미국 사이버 비상사태",
-    "hitKeyword": "미국 AI 해킹 비상사태",
-    "hitAt": "2027-01-02T08:00:00+09:00",
-    "leadMin": 175
-   },
-   {
-    "keyword": "엄지성",
-    "hitKeyword": "엄지성 찰튼전 득점",
-    "hitAt": "2027-01-02T07:30:00+09:00",
-    "leadMin": 44
    }
   ]
  }
