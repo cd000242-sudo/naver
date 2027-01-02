@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T12:01:23.461Z",
+ "builtAt": "2027-01-02T12:11:27.057Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,34 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "정부 유가 금융시장 점검",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2027-01-02T10:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새해 더 센 '중동發 쇼크' 오나 … ①유가 급등 ②환율 불안 ③추가 긴...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2027-01-02T11:48:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250050.html"
-    },
-    {
-     "title": "정부, 24시간 점검체계 가동…“시장 급변하면 신속 조치”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2027-01-02T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001215302?sid=100"
-    },
-    {
-     "title": "정부, 긴급 경제상황회의…\"시장 변동성 예의주시\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T11:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000942188?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "1257회 로또 당첨 번호",
    "sources": [
     "daum"
    ],
-   "articles90": 10,
-   "recent20": 8,
-   "press": 8,
+   "articles90": 27,
+   "recent20": 22,
+   "press": 24,
    "firstArticleAt": "2027-01-02T11:40:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "제1257회 로또 당첨번호조회…1등 '3·6·15·25·35·42' 보너스 '21'",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-02T11:58:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640765"
+     "title": "[오늘 로또]1,257회 1등 10명 중 자동 9·수동 1명...31억 7천만원 '잭팟...",
+     "press": "namdonews.com",
+     "publishedAt": "2027-01-02T12:10:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=933651"
     },
     {
-     "title": "1257회 로또 1등번호 당첨자 10명...31억씩 배당",
-     "press": "headlinejeju.co.kr",
-     "publishedAt": "2027-01-02T11:56:00.000Z",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604793"
+     "title": "1257회 로또 1등 10명…당첨금 각 31억7천만원",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-02T12:08:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794337"
     },
     {
-     "title": "로또 1257회 1등당첨번호조회 공식발표",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T11:56:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3799055"
+     "title": "1257회 로또, 1등 당첨자 10명⋯31억 잭팟 '당첨 지역' 어디?",
+     "press": "etoday.co.kr",
+     "publishedAt": "2027-01-02T12:08:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2667642"
     }
    ]
   },
@@ -79,30 +47,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 12,
    "recent20": 3,
-   "press": 8,
+   "press": 10,
    "firstArticleAt": "2027-01-02T11:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "이스라엘군 \"이란 '최대 우라늄 농축' 나탄즈 핵시설 공습 중\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2027-01-02T12:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000975080?sid=104"
+    },
+    {
+     "title": "[속보] 이스라엘군 \"이란 나탄즈 핵시설 대규모 공습 중\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T12:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942190?sid=104"
+    },
+    {
      "title": "미국·이스라엘, 이란 나탄즈·포르도 핵시설 잇따라 공습(종합)",
      "press": "view.asiae.co.kr",
      "publishedAt": "2027-01-02T11:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005863514?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "정부 휘발유 가격제 재도입 논의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T10:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정부, 이란 공습 여파 휘발유 최고가격제 재도입 검토",
+     "press": "kukinews.com",
+     "publishedAt": "2027-01-02T11:40:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202701020017?mtm_campaign=naver"
     },
     {
-     "title": "이스라엘군, 이란 나탄즈 우라늄 농축 시설 집중 공습 진행 중",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-02T11:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627706?sid=104"
+     "title": "美, 이란 재공습…휘발유 최고가격제 부활 검토",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2027-01-02T11:38:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309995"
     },
     {
-     "title": "이스라엘군 \"이란 나탄즈 핵시설에 공습\"…모즈타바 사망설 나와",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-02T11:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627705?sid=104"
+     "title": "정부, 이란 재공습에 24시간 경제 점검체계 가동…휘발유 최고가격제 재...",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-02T11:34:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97887"
     }
    ]
   },
@@ -111,10 +111,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-02T10:40:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T10:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,109 +139,88 @@
    ]
   },
   {
-   "keyword": "긴급 NSC 실무조정회의",
+   "keyword": "신한 3연패 탈출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T10:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "靑, 이란 공습 재개에 긴급 NSC 회의… 국민 안전·경제 영향 점검(종합...",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T12:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463104"
-    },
-    {
-     "title": "국가안보실, 중동 상황 관련 '긴급 NSC 실무조정회의' 개최",
-     "press": "etnews.com",
-     "publishedAt": "2027-01-02T11:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003502968?sid=100"
-    },
-    {
-     "title": "청와대, 긴급 NSC 실무조정회의…\"국민·기업·선박 안전 최우선 점검\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-02T11:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414841?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "결혼과 허경환",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2027-01-02T10:39:00.000Z",
+   "firstArticleAt": "2027-01-02T11:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'혼전임신' 허경환, 돌연 결혼 발표…유재석은 미리 알았다 ('놀뭐')",
-     "press": "tenasia.co.kr",
+     "title": "여자프로농구 삼성생명, BNK 꺾고 공동 선두 도약…신한은행 3연패 탈출",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-02T12:08:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97888"
+    },
+    {
+     "title": "사쿠라 '역전 해결사'…신한은행 3연패 탈출",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-02T12:04:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001414851"
+    },
+    {
+     "title": "삼성생명, BNK 꺾고 KB와 공동 선두…신한은행, 하나은행에 1점 차 역전...",
+     "press": "kyeonggi.com",
      "publishedAt": "2027-01-02T11:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791577"
-    },
-    {
-     "title": "허경환, 결혼·임신 극비였다…\"유재석만 귀뜸, 동료들 기사로 알아\" [M...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2027-01-02T11:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004137925"
-    },
-    {
-     "title": "허경환 결혼 앞두고 축의금 논쟁..유재석 10만원에 깜짝[★밤TView][놀면...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2027-01-02T11:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003499725"
+     "link": "https://m.sports.naver.com/basketball/article/666/0000139138"
     }
    ]
   },
   {
-   "keyword": "가처분",
+   "keyword": "좋은 모습 공명, 열애 인정 종방연 등장",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2027-01-02T10:40:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2027-01-02T11:08:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵소추단, 가처분 신청 가능성에 “파면 가능성 더 커질 것”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-02T11:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744401?sid=102"
+     "title": "공명, ♥박보영과 열애 인정 당일 공식 석상…\"감사드린다\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-02T11:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005462950"
     },
     {
-     "title": "민주 \"가처분 검토, 시간끌기\"...국힘 장외서 \"탄핵 즉각 기각\"",
-     "press": "mbn.co.kr",
-     "publishedAt": "2027-01-02T10:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985226?sid=100"
+     "title": "\"앞으로 좋은 모습\" 공명, 열애 인정 당일 종방연 등장..♥박보영 언급...",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-02T11:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005661379"
     },
     {
-     "title": "조희대 가처분 검토 놓고 공방…\"노골적 시간끌기\" vs \"방어권\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-02T10:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528511?sid=100"
+     "title": "공명, 열애 인정 당일 종방연 참석…'♥박보영' 언급은 無",
+     "press": "celuvmedia.com",
+     "publishedAt": "2027-01-02T11:08:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1798886407533680006"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 940,
-  "matched": 476,
-  "avgLeadMin": 674,
+  "flagged": 941,
+  "matched": 478,
+  "avgLeadMin": 672,
   "recent": [
+   {
+    "keyword": "미국 이란 탄저균 시나리오",
+    "hitKeyword": "미국 탄저균 문건 공개",
+    "hitAt": "2027-01-02T21:00:00+09:00",
+    "leadMin": 49
+   },
+   {
+    "keyword": "모즈타바 하메네이 생존",
+    "hitKeyword": "하메네이 생사 미확인",
+    "hitAt": "2027-01-02T21:00:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "부모",
     "hitKeyword": "이란 지도부 모임 공습",
@@ -289,18 +268,6 @@
     "hitKeyword": "서울 대법원장 탄핵 집회",
     "hitAt": "2027-01-02T19:30:00+09:00",
     "leadMin": 7014
-   },
-   {
-    "keyword": "대법원장 탄핵 반대 결의안",
-    "hitKeyword": "서울 대법원장 탄핵 집회",
-    "hitAt": "2027-01-02T19:30:00+09:00",
-    "leadMin": 6501
-   },
-   {
-    "keyword": "대법원장 탄핵 반대",
-    "hitKeyword": "서울 대법원장 탄핵 집회",
-    "hitAt": "2027-01-02T19:30:00+09:00",
-    "leadMin": 5504
    }
   ]
  }
