@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T04:48:28.699Z",
+ "builtAt": "2027-01-02T04:58:32.907Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "박보영과 공명의 열애 중",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 37,
-   "recent20": 12,
-   "press": 27,
+   "articles90": 40,
+   "recent20": 9,
+   "press": 29,
    "firstArticleAt": "2027-01-02T03:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "박보영·공명 열애설에 소속사 사실관계 확인 중",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T04:46:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316449"
-    },
-    {
-     "title": "박보영·공명 열애 인정…\"서로 호감 갖고 알아가는 단계\"",
-     "press": "kado.net",
-     "publishedAt": "2027-01-02T04:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000220165?sid=103"
-    },
-    {
-     "title": "‘박보영♥’ 공명, 그때 왜 그렇게 떨었나…열애 인정에 ‘핑계고’ 시...",
+     "title": "[전문] ‘공명♥’ 박보영, 열애 인정 후 직접 입 열었다…“친구가 생...",
      "press": "sports.khan.co.kr",
-     "publishedAt": "2027-01-02T04:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001157864"
+     "publishedAt": "2027-01-02T04:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001157865"
+    },
+    {
+     "title": "[공식] “나이는 상관없다”던 공명…10년 지나 4살 연상 박보영과 열애...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2027-01-02T04:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001291338"
+    },
+    {
+     "title": "박보영♥공명, 열애 인정 \"호감 가지고 알아가는 단계\" 새해 첫 커플 [공...",
+     "press": "joynews24.com",
+     "publishedAt": "2027-01-02T04:52:00.000Z",
+     "link": "http://www.joynews24.com/view/9994420"
+    }
+   ]
+  },
+  {
+   "keyword": "불",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T03:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "도박으로 1000만원 잃자 ‘홧김에’…PC방에 불 지르려 한 50대",
+     "press": "sedaily.com",
+     "publishedAt": "2027-01-02T04:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004698827?sid=102"
+    },
+    {
+     "title": "[속보] 도박으로 1000만원 잃은 50대, PC방에 불 지르려다 검거",
+     "press": "seoul.co.kr",
+     "publishedAt": "2027-01-02T04:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003714260?sid=102"
+    },
+    {
+     "title": "[속보] 새해 첫날부터 도박으로 수억 원 탕진하자 피시방 불 지르려 한...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2027-01-02T04:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165544?sid=102"
     }
    ]
   },
@@ -62,80 +94,16 @@
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459425"
     },
     {
-     "title": "강성휘 목포시장, “목포 대전환의 원년”…민생경제·청년 도약",
-     "press": "geconomy.co.kr",
-     "publishedAt": "2027-01-02T04:06:00.000Z",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=327327"
-    },
-    {
      "title": "IPARK현대산업개발, 연말 나눔 100회 넘어···취약계층·청년 지원 확...",
      "press": "smartbizn.com",
      "publishedAt": "2027-01-02T04:06:00.000Z",
      "link": "https://www.smartbizn.com/news/articleView.html?idxno=163653"
-    }
-   ]
-  },
-  {
-   "keyword": "불",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T03:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 새해 첫날부터 도박으로 수억 원 탕진하자 피시방 불 지르려 한...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2027-01-02T04:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165544?sid=102"
     },
     {
-     "title": "도박판서 날린 1000만원에 앙심 품고 불 지르려 한 50대",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T04:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377434?sid=102"
-    },
-    {
-     "title": "도박으로 1000만원 탕진 50대, 피시방 건물에 불내려다가 체포",
-     "press": "donga.com",
-     "publishedAt": "2027-01-02T04:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003774111?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "정전",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T04:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인천 남동구 논현동 일대 정전…약 5천세대 불편·승강기 갇힘 구조",
-     "press": "kyeonggi.com",
-     "publishedAt": "2027-01-02T04:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000139115?sid=102"
-    },
-    {
-     "title": "영하 4도 한파 속 인천 논현동 일대 정전…490여 호 불편",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T04:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377427?sid=102"
-    },
-    {
-     "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-02T04:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324777?sid=102"
+     "title": "강성휘 목포시장, “목포 대전환의 원년”…민생경제·청년 도약",
+     "press": "geconomy.co.kr",
+     "publishedAt": "2027-01-02T04:06:00.000Z",
+     "link": "https://www.geconomy.co.kr/news/article.html?no=327327"
     }
    ]
   },
@@ -168,6 +136,38 @@
      "press": "obsnews.co.kr",
      "publishedAt": "2027-01-02T03:54:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549086"
+    }
+   ]
+  },
+  {
+   "keyword": "정전",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T04:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인천 남동구 논현동 일대 정전…약 5천세대 불편·승강기 갇힘 구조",
+     "press": "kyeonggi.com",
+     "publishedAt": "2027-01-02T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000139115?sid=102"
+    },
+    {
+     "title": "영하 4도 한파 속 인천 논현동 일대 정전…490여 호 불편",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T04:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377427?sid=102"
+    },
+    {
+     "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-02T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324777?sid=102"
     }
    ]
   }
