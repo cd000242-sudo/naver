@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T05:38:49.723Z",
+ "builtAt": "2027-01-02T05:48:53.606Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "불",
+   "keyword": "장동혁 대법원장 탄핵 규탄",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2027-01-02T04:13:00.000Z",
-   "exclusive": true,
+   "articles90": 26,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2027-01-02T04:21:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[美 이란 재공격]사우디·UAE·요르단 등 확전…\"불길엔 국경 없다\"(종합...",
-     "press": "newsis.com",
+     "title": "[속보] 장동혁, 이재명 대통령 겨냥 \"범죄자 한 명이 대통령 된지 1년 반...",
+     "press": "pressian.com",
+     "publishedAt": "2027-01-02T05:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002473053?sid=102"
+    },
+    {
+     "title": "장동혁 \"李정부, 교복행진 학생들 불법 사찰\" 주장..대통령 '돌멩이' 소...",
+     "press": "fnnews.com",
      "publishedAt": "2027-01-02T05:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420183?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/014/0005627678?sid=100"
     },
     {
-     "title": "서울 전농동 단독주택에서 불...50대 주민 부상",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T05:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455176?sid=102"
-    },
-    {
-     "title": "300만원 못 받자 고용주 집에 불낸 60대, 징역 1년 6개월",
-     "press": "munhwa.com",
-     "publishedAt": "2027-01-02T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002844013?sid=102"
+     "title": "장동혁, 충북서 대법원장 탄핵 규탄…\"李 정권 빨리 끝내야\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2027-01-02T05:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000567314?sid=100"
     }
    ]
   },
@@ -47,30 +47,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 8,
+   "articles90": 20,
+   "recent20": 12,
+   "press": 12,
    "firstArticleAt": "2027-01-02T04:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "외교부 \"중동 충돌 확산 우려… 우리 국민 피해 없어\"",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T05:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463057"
+     "title": "재외국민보호대책본부 회의 주재하는 임웅순 외교장관",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T05:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377471?sid=100"
     },
     {
-     "title": "외교부 \"美, 이란 공습 동향 예의주시…평화 회복 희망\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2027-01-02T05:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005863456?sid=104"
+     "title": "임웅순 장관, 재외국민보호대책본부 회의",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T05:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532221?sid=100"
     },
     {
-     "title": "외교부 \"평화 회복 희망…우려 갖고 예의주시\"",
-     "press": "news.sbs.co.kr",
+     "title": "임웅순 장관, 재외국민보호대책본부 회의 주재",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T05:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532222?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "불",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2027-01-02T04:35:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "평택 상가 주택서 불…대피하다 추락 등 5명 부상",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T05:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942104?sid=102"
+    },
+    {
+     "title": "새해마다 멀쩡한 차 불태우는 게 전통?…佛, 올해도 821대 불탔다",
+     "press": "etnews.com",
+     "publishedAt": "2027-01-02T05:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003502961?sid=104"
+    },
+    {
+     "title": "평택 음식점 화재로 1명 중상…하남 영화관서도 불, 60여 명 대피",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-02T05:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528490?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 사망 확률 50~70%",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T04:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"이란 최고 지도자 겨냥 공습...회담 아닌 승리 원해\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2027-01-02T05:46:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2667622"
+    },
+    {
+     "title": "트럼프 \"이란 최고지도자·혁명수비대 수장 사망 가능성\"…미군 공습 확...",
+     "press": "jnilbo.com",
      "publishedAt": "2027-01-02T05:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414808?sid=100"
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102555"
+    },
+    {
+     "title": "트럼프 \"이란 최고지도자 회의 추정 장소 공습\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T05:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942095?sid=104"
     }
    ]
   },
@@ -144,13 +208,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2027-01-02T04:36:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "美, 이란 공습에 '코인' 하락…가상자산 시장 먼저 반응해",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2027-01-02T05:40:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128229"
+    },
     {
      "title": "이란 공습에 가상자산 3억달러 청산…비트코인 어디까지 밀리나",
      "press": "pinpointnews.co.kr",
@@ -162,28 +232,27 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2027-01-02T05:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002744350?sid=101"
-    },
-    {
-     "title": "우리기술투자 5%대 하락·위지트 강세…가상자산·STO주 방향 엇갈려",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-02T04:46:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640356"
     }
    ]
   },
   {
    "keyword": "박보영과 공명, 4세 연상연하 호감 발전",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2027-01-02T04:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "4세 차 톱배우 커플 탄생…박보영, ♥공명과 열애에 '이렇게' 심경 전했...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T05:44:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188426"
+    },
     {
      "title": "박보영, ‘♥공명’ 열애 첫 심경…쑥스럽고 미안한 마음 고백 [전문]",
      "press": "sportsseoul.com",
@@ -195,19 +264,13 @@
      "press": "hankyung.com",
      "publishedAt": "2027-01-02T04:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005372415?sid=103"
-    },
-    {
-     "title": "‘4세 연상연하’ 박보영♥공명, 열애 인정...“조심스럽게 알아가는 단...",
-     "press": "isplus.com",
-     "publishedAt": "2027-01-02T04:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003549534"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 851,
+  "flagged": 853,
   "matched": 415,
   "avgLeadMin": 574,
   "recent": [
