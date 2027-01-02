@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T08:50:08.229Z",
+ "builtAt": "2027-01-02T09:00:12.313Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2027-01-02T07:39:00.000Z",
    "exclusive": false,
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T07:24:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T07:48:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -80,14 +80,20 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2027-01-02T07:24:00.000Z",
+   "firstArticleAt": "2027-01-02T07:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“나와서 도와주고 가” 욕설 터졌다…한준호 찾은 제주 방제 현장[영상...",
+     "title": "제주도, 기름 덮친 해안가 피해 확산에 '특별재난지역 선포' 요청",
+     "press": "headlinejeju.co.kr",
+     "publishedAt": "2027-01-02T08:56:00.000Z",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604792"
+    },
+    {
+     "title": "“나와서 도와주고 가”…한준호 찾은 제주 방제 현장[영상]",
      "press": "edaily.co.kr",
      "publishedAt": "2027-01-02T07:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006433861?sid=100"
@@ -97,76 +103,38 @@
      "press": "kado.net",
      "publishedAt": "2027-01-02T07:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000220169?sid=100"
-    },
-    {
-     "title": "제주 마을어장까지 밀려든 기름…제주도, 특별재난지역 선포 건의",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T07:46:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798981"
     }
    ]
   },
   {
-   "keyword": "포항시",
+   "keyword": "BTS 해외 사람입니다",
    "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T07:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "포항 시노펙스 최대주주, 담보대출 70억 상환…본점 이전 주목",
-     "press": "kbmaeil.com",
-     "publishedAt": "2027-01-02T08:42:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20270102500147"
-    },
-    {
-     "title": "[주말 인터뷰]김병오 포항시수영연맹 회장 “아들 키우듯 포항지역 선수...",
-     "press": "yeongnam.com",
-     "publishedAt": "2027-01-02T08:16:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20270102020459558"
-    },
-    {
-     "title": "포항시, 희망찬 새해 일출 떠올라...강풍·한파 속 '호미곶 해맞이' 무사...",
-     "press": "eroun.net",
-     "publishedAt": "2027-01-02T07:56:00.000Z",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=101401"
-    }
-   ]
-  },
-  {
-   "keyword": "김규하 합참의장 최전방 점검",
-   "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2027-01-02T07:21:00.000Z",
+   "firstArticleAt": "2027-01-02T07:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "합참의장, 새해 최전방 대비태세 점검…\"적 도발시 단호히 대응\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-02T08:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414831?sid=100"
+     "title": "“우리는 한국 사람” BTS RM, 영어 요구에 정색…“다른 멤버들도 부담...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2027-01-02T08:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003714266?sid=103"
     },
     {
-     "title": "김규하 합참의장, 새해 첫 최전방 부대 점검…\"적 도발 시 단호히 대응...",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2027-01-02T08:04:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128240"
+     "title": "BTS RM, 거듭된 영어 요청에 \"한국어로 말하는 게 자연스럽다\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-02T08:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004226049"
     },
     {
-     "title": "김규하 합참의장, 새해 첫 최전방 대비태세 점검…“적 도발 시 현장에...",
-     "press": "ekn.kr",
-     "publishedAt": "2027-01-02T07:56:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20270102024380524"
+     "title": "BTS RM, 해외 팬들의 영어 사용 요구에 \"저희는 한국 사람..배려해달라\"",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2027-01-02T08:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000646489"
     }
    ]
   },
@@ -203,66 +171,99 @@
    ]
   },
   {
-   "keyword": "결혼식 핑크빛 기류",
+   "keyword": "포항시",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2027-01-02T07:25:00.000Z",
+   "firstArticleAt": "2027-01-02T07:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"'유퀴즈' 찍는 줄\"…유재석, 지예은 결혼식서 하하 딸과 1시간 수다 떤...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2027-01-02T08:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058835"
+     "title": "포항 시노펙스 최대주주, 담보대출 70억 상환…본점 이전 주목",
+     "press": "kbmaeil.com",
+     "publishedAt": "2027-01-02T08:42:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20270102500147"
     },
     {
-     "title": "지예은 결혼식 비하인드…송지효, 연하남과 핑크빛 기류",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-02T08:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005462935"
+     "title": "[주말 인터뷰]김병오 포항시수영연맹 회장 “아들 키우듯 포항지역 선수...",
+     "press": "yeongnam.com",
+     "publishedAt": "2027-01-02T08:16:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20270102020459558"
     },
     {
-     "title": "'런닝맨' 양세찬, 송지효 플러팅에 \"나 헷갈려\"…새해 핑크빛 기류",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2027-01-02T07:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000329167"
+     "title": "포항시, 희망찬 새해 일출 떠올라...강풍·한파 속 '호미곶 해맞이' 무사...",
+     "press": "eroun.net",
+     "publishedAt": "2027-01-02T07:56:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=101401"
     }
    ]
   },
   {
-   "keyword": "BTS 해외 사람입니다",
+   "keyword": "주식",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2027-01-02T07:50:00.000Z",
+   "firstArticleAt": "2027-01-02T08:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "BTS RM, 거듭된 영어 요청에 \"한국어로 말하는 게 자연스럽다\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-02T08:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/079/0004226049"
+     "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
+     "press": "chosun.com",
+     "publishedAt": "2027-01-02T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018935?sid=101"
     },
     {
-     "title": "BTS RM, 해외 팬들의 영어 사용 요구에 \"저희는 한국 사람..배려해달라\"",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2027-01-02T08:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000646489"
+     "title": "지난해 마지막 달 서학개미, 美 주식보다 채권에 더 몰렸다",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-02T08:12:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640731"
     },
     {
-     "title": "BTS RM, 해외 팬들 영어 요구에 \"난 한국 사람, 한국어가 자연스러워\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-02T07:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/119/0003173322"
+     "title": "\"주식 3천만원→1억\" 조현아, 재테크 노하우 밝혔다 [전참시]",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2027-01-02T08:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004137899"
+    }
+   ]
+  },
+  {
+   "keyword": "김규하 합참의장 최전방 점검",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T07:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "합참의장, 새해 최전방 대비태세 점검…\"적 도발시 단호히 대응\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-02T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414831?sid=100"
+    },
+    {
+     "title": "김규하 합참의장, 새해 첫 최전방 부대 점검…\"적 도발 시 단호히 대응...",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2027-01-02T08:04:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128240"
+    },
+    {
+     "title": "김규하 합참의장, 새해 첫 최전방 대비태세 점검…“적 도발 시 현장에...",
+     "press": "ekn.kr",
+     "publishedAt": "2027-01-02T07:56:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20270102024380524"
     }
    ]
   }
