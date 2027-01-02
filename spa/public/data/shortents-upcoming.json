@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T03:17:54.055Z",
+ "builtAt": "2027-01-02T03:27:58.287Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "박지수 부상, 박소희 대체",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2027-01-02T02:06:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'어깨 부상' 박지수 올스타전 불참…빈자리는 하나은행 박소희",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-02T03:16:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/079/0004226030"
+    },
+    {
+     "title": "‘어깨 부상’ 박지수, 올스타 페스티벌 불참…박소희 대체 선발",
+     "press": null,
+     "publishedAt": "2027-01-02T03:06:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/065/0000307211"
+    },
+    {
+     "title": "'어깨 부상' KB 박지수, 올스타전 출전 불발…박소희 대체 선발",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T03:04:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/003/0014420125"
+    }
+   ]
+  },
   {
    "keyword": "모즈타바 하메네이 암살 시도",
    "sources": [
     "daum"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2027-01-02T01:53:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2027-01-02T02:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 이란 최고지도자 참수 시도…“암살공작·펜타닐 화학무기” 명...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2027-01-02T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001894835?sid=104"
+    },
     {
      "title": "모즈타바 하메네이 은신처 공습… 이란 최고지도자 생사 미확인",
      "press": "newsclaim.co.kr",
@@ -33,12 +71,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2027-01-02T03:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000942057?sid=104"
-    },
-    {
-     "title": "트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-02T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414788?sid=104"
     }
    ]
   },
@@ -48,18 +80,12 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2027-01-02T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "[속보] 비트코인, 하루 만에 4% 넘게 빠지며 4만7,000달러대로…도지코...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-02T03:02:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640732"
-    },
     {
      "title": "비트코인(BTC) 공습 전 1,400달러 먼저 털렸다…낙폭 절반 넘어",
      "press": "coinreaders.com",
@@ -67,74 +93,48 @@
      "link": "http://coinreaders.com/282599"
     },
     {
-     "title": "연말 겨우 반등한 비트코인이…해킹·이란 공습에 연초 급락",
-     "press": "mk.co.kr",
+     "title": "[속보] 비트코인, 하루 만에 4% 넘게 빠지며 4만7,000달러대로…도지코...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-02T03:02:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640732"
+    },
+    {
+     "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑",
+     "press": "munhwa.com",
      "publishedAt": "2027-01-02T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005785916?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/021/0002844000?sid=101"
     }
    ]
   },
   {
-   "keyword": "인천 음주운전 버스 추돌",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T01:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "렌터카 음주 추돌 사망…안산서 술 마시고 인천까지 운전한 20대, 친구 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T03:14:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316395"
-    },
-    {
-     "title": "인천서 음주운전하다 시내버스 추돌한 20대… 함께 타고 있던 친구 사망",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T02:32:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188409"
-    },
-    {
-     "title": "인천서 음주운전 20대, 시내버스 추돌…동승자 사망",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T02:02:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798926"
-    }
-   ]
-  },
-  {
-   "keyword": "강원FC 손휘 영입",
+   "keyword": "부산공동어시장 새해 첫 경매",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T02:41:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T01:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘청룡기 MVP 출신’ 손휘, 강원 손잡고 K리그1 첫 도전",
-     "press": "sportsworldi.com",
-     "publishedAt": "2027-01-02T03:03:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/396/0000765410"
+     "title": "'부산공동어시장 초매식' 개최... \"만선 기원\"",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2027-01-02T02:26:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=319066"
     },
     {
-     "title": "[축구] 강원, 부산서 뛴 미드필더 손휘 영입",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T02:52:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463020"
+     "title": "부산공동어시장 초매식 “안전·풍어 기원”",
+     "press": "naeil.com",
+     "publishedAt": "2027-01-02T02:18:00.000Z",
+     "link": "https://www.naeil.com/news/read/614317?ref=naver"
     },
     {
-     "title": "K리그1 강원, 2004년생 미드필더 손휘 품었다",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T02:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014420101"
+     "title": "부산공동어시장 새해 첫 경매…\"만선보다 반가운 건 무사 귀환\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-02T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004226024?sid=102"
     }
    ]
   },
@@ -171,14 +171,78 @@
    ]
   },
   {
+   "keyword": "훈련 중 부상 2주 만에 사망",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T02:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "PSG와 인터콘티넨털컵 결승전까지 뛴 24세 브라질 축구선수, 훈련 중 머...",
+     "press": "sportschosun.com",
+     "publishedAt": "2027-01-02T02:48:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004480309"
+    },
+    {
+     "title": "24세 브라질 축구선수, 훈련 중 머리 부상으로 사망…두 차례 수술 끝내...",
+     "press": "segye.com",
+     "publishedAt": "2027-01-02T02:33:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/022/0004187598"
+    },
+    {
+     "title": "‘훈련 중 머리 부상’ 2002년생 브라질 축구선수, 2주 만에 사망",
+     "press": "sportsworldi.com",
+     "publishedAt": "2027-01-02T02:12:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/396/0000765402"
+    }
+   ]
+  },
+  {
+   "keyword": "인천 음주운전 버스 추돌",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T02:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "렌터카 음주 추돌 사망…안산서 술 마시고 인천까지 운전한 20대, 친구 ...",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T03:14:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316395"
+    },
+    {
+     "title": "인천서 음주운전하다 시내버스 추돌한 20대… 함께 타고 있던 친구 사망",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T02:32:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188409"
+    },
+    {
+     "title": "인천서 음주운전 20대, 시내버스 추돌…동승자 사망",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T02:02:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798926"
+    }
+   ]
+  },
+  {
    "keyword": "그라운드 공명, 한효주 복귀 결정",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 3,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2027-01-02T01:57:00.000Z",
+   "firstArticleAt": "2027-01-02T02:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,7 +269,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 825,
+  "flagged": 828,
   "matched": 393,
   "avgLeadMin": 548,
   "recent": [
