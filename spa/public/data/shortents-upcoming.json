@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T01:27:10.842Z",
+ "builtAt": "2027-01-02T01:37:15.663Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,78 +11,112 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "트럼프 규모로 이란",
+   "keyword": "인천 음주운전 버스 추돌",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 91,
-   "recent20": 20,
-   "press": 61,
-   "firstArticleAt": "2027-01-02T00:10:00.000Z",
-   "exclusive": true,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2027-01-02T00:21:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미국·이스라엘, 새해 첫날 이란 공습 재개…이란, 탄도미사일 맞대응",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2027-01-02T01:26:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231899"
+     "title": "음주 렌터카, 정차한 버스 들이받아…동승자 사망",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-02T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661099?sid=102"
     },
     {
-     "title": "美·이스라엘, 이란 공습…모즈타바 하메네이와 혁명수비대 최고사령관...",
-     "press": "hankyung.com",
-     "publishedAt": "2027-01-02T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005372393?sid=104"
+     "title": "음주운전 렌터카로 버스 추돌…친구 숨지게 한 20대 입건",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377338?sid=102"
     },
     {
-     "title": "美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채금리 동반 급등 경...",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-02T01:24:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000036"
+     "title": "렌터카 타고 음주운전 하던 20대, 시내버스 추돌... 동승한 친구 '사망'",
+     "press": "insight.co.kr",
+     "publishedAt": "2027-01-02T01:06:00.000Z",
+     "link": "https://www.insight.co.kr/news/588260"
     }
    ]
   },
   {
-   "keyword": "노현정 20년 만에 복귀",
+   "keyword": "결혼합니다 MC몽 결혼",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2027-01-02T00:05:00.000Z",
-   "exclusive": true,
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2027-01-02T00:45:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“이기적인 사람” 노현정, 현대家 ‘며느리 7계명’ 깼는데…쏟아진 쓴...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-02T01:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291320"
+     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인과 결혼",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-02T01:28:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110660579171"
     },
     {
-     "title": "‘옥탑방의 문제아들’ 노현정, “공부하세요” 하던 얼음공주가 20년 ...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T01:14:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188402"
+     "title": "MC몽, 파경설 해프닝 딛고…오늘(2일) 비연예인 연인과 결혼",
+     "press": "celuvmedia.com",
+     "publishedAt": "2027-01-02T01:28:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1798851879533668007"
     },
     {
-     "title": "'현대家 며느리' 노현정, KBS '옥문아' 출연...20년 만에 친정 나들이",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-02T01:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627642?sid=103"
+     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인 연인과 백년가약",
+     "press": "insight.co.kr",
+     "publishedAt": "2027-01-02T01:28:00.000Z",
+     "link": "https://www.insight.co.kr/news/588262"
+    }
+   ]
+  },
+  {
+   "keyword": "더 시즌즈 현봉식 립싱크",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2027-01-02T00:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임영웅, '더 시즌즈'서 24인 군무부터 발라드까지...전국투어 계획 공개",
+     "press": "nc.press",
+     "publishedAt": "2027-01-02T01:26:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=634417"
+    },
+    {
+     "title": "임영웅 통했다…‘더 시즌즈’ 자체 최고 시청률 2.6%",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T01:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005785902"
+    },
+    {
+     "title": "[영웅신문] 임영웅, '더 시즌즈' 24人 밴드·댄서와 펼친 콘서트급 무대...",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T00:58:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316340"
     }
    ]
   },
   {
    "keyword": "리센느 110만 원 초호화 코스",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T23:58:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -103,39 +137,6 @@
      "press": "sportsworldi.com",
      "publishedAt": "2027-01-02T00:18:00.000Z",
      "link": "https://m.entertain.naver.com/article/396/0000765387"
-    }
-   ]
-  },
-  {
-   "keyword": "결혼합니다 MC몽 결혼",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "결혼 앞두고 파혼설에 해킹 당했다더니…오늘(2일) 결혼하는 '유명 가수...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T01:22:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188400"
-    },
-    {
-     "title": "MC몽, 파혼설 해킹 해프닝 딛고 오늘(2일) 비연예인 연인과 결혼",
-     "press": "isplus.com",
-     "publishedAt": "2027-01-02T01:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003549524"
-    },
-    {
-     "title": "'파혼설' MC몽, 오늘(2일) 호텔서 ♥비연예인과 결혼…예식은 비공개로...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-02T00:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791540"
     }
    ]
   },
@@ -168,38 +169,6 @@
      "press": "isplus.com",
      "publishedAt": "2027-01-02T00:48:00.000Z",
      "link": "https://m.sports.naver.com/general/article/241/0003549521"
-    }
-   ]
-  },
-  {
-   "keyword": "나 혼자 산다 이엘",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"1인가구, 15년 차\" 이엘, '나혼자산다' 등판에 金 예능 1위",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2027-01-02T00:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058824"
-    },
-    {
-     "title": "‘고교 자퇴→성균관대’ 이엘, 그사이 잠시 쉬었다…‘0.5배속’으로 ...",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-02T00:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001152132"
-    },
-    {
-     "title": "이엘, 라디오 DJ로 달라진 일상…서범준은 사우나에 푹 빠졌다",
-     "press": "sportsworldi.com",
-     "publishedAt": "2027-01-02T00:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000765384"
     }
    ]
   },
@@ -266,14 +235,82 @@
      "link": "https://m.entertain.naver.com/article/477/0000646457"
     }
    ]
+  },
+  {
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T00:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"1인가구, 15년 차\" 이엘, '나혼자산다' 등판에 金 예능 1위",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2027-01-02T00:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058824"
+    },
+    {
+     "title": "‘고교 자퇴→성균관대’ 이엘, 그사이 잠시 쉬었다…‘0.5배속’으로 ...",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T00:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001152132"
+    },
+    {
+     "title": "이엘, 라디오 DJ로 달라진 일상…서범준은 사우나에 푹 빠졌다",
+     "press": "sportsworldi.com",
+     "publishedAt": "2027-01-02T00:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000765384"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 799,
-  "matched": 376,
-  "avgLeadMin": 515,
+  "flagged": 801,
+  "matched": 382,
+  "avgLeadMin": 524,
   "recent": [
+   {
+    "keyword": "푸틴 핀란드 미사일",
+    "hitKeyword": "이란 미사일 보복",
+    "hitAt": "2027-01-02T10:30:00+09:00",
+    "leadMin": 6102
+   },
+   {
+    "keyword": "그사친 박정수 벨기에",
+    "hitKeyword": "박정수 모친 자랑",
+    "hitAt": "2027-01-02T10:30:00+09:00",
+    "leadMin": 83
+   },
+   {
+    "keyword": "그냥사람친구 박정수",
+    "hitKeyword": "박정수 모친 자랑",
+    "hitAt": "2027-01-02T10:30:00+09:00",
+    "leadMin": 53
+   },
+   {
+    "keyword": "이란 미사일 발사",
+    "hitKeyword": "이란 미사일 보복",
+    "hitAt": "2027-01-02T10:30:00+09:00",
+    "leadMin": 33
+   },
+   {
+    "keyword": "노현정 20년 만에 복귀",
+    "hitKeyword": "노현정 KBS 복귀",
+    "hitAt": "2027-01-02T10:30:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "트럼프 규모로 이란",
+    "hitKeyword": "트럼프 신년 메시지",
+    "hitAt": "2027-01-02T10:30:00+09:00",
+    "leadMin": 3
+   },
    {
     "keyword": "미국 쿠바 공습 유엔",
     "hitKeyword": "미국 이란 공습",
@@ -297,42 +334,6 @@
     "hitKeyword": "노현정 KBS 복귀",
     "hitAt": "2027-01-02T09:30:00+09:00",
     "leadMin": 43
-   },
-   {
-    "keyword": "美 이스라엘 이란 공격 재개",
-    "hitKeyword": "미국 이란 공격 재개",
-    "hitAt": "2027-01-02T09:30:00+09:00",
-    "leadMin": 13
-   },
-   {
-    "keyword": "트럼프 이란 공격 재개 검토",
-    "hitKeyword": "트럼프 신년 메시지",
-    "hitAt": "2027-01-02T09:00:00+09:00",
-    "leadMin": 84
-   },
-   {
-    "keyword": "미 이스라엘 이란 공습",
-    "hitKeyword": "미군 이란 공습 개시",
-    "hitAt": "2027-01-02T09:00:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "더 시즌즈 임영웅 신년 특집",
-    "hitKeyword": "임영웅 최고 시청률",
-    "hitAt": "2027-01-02T09:00:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "미국 5개 주 비상사태 선포",
-    "hitKeyword": "미국 AI 해킹 비상사태",
-    "hitAt": "2027-01-02T09:00:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "미국 이스라엘 이란 공습 재개",
-    "hitKeyword": "미군 이란 공습 개시",
-    "hitAt": "2027-01-02T09:00:00+09:00",
-    "leadMin": 13
    }
   ]
  }
