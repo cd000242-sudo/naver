@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T14:32:20.250Z",
+ "builtAt": "2027-01-02T14:42:23.846Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "이재용 사장단 신년 만찬",
+   "keyword": "미국 이란 공습",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 76,
+   "recent20": 16,
+   "press": 39,
+   "firstArticleAt": "2027-01-02T13:14:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이스라엘 총리 “작전 제한적, 상황 따라 달라질 수도…공습 성공적”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-02T14:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324902?sid=104"
+    },
+    {
+     "title": "트럼프 \"어젯밤 공습, '장대한 분노' 압도…이란 위협 해체·파괴 목표\"",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T14:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377686?sid=104"
+    },
+    {
+     "title": "[美 이란 재공격] '사망설' 이란 혁명수비대 수장, 국영TV 전화 연결…\"...",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T14:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420406?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "전참시",
    "sources": [
     "daum"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2027-01-02T13:04:00.000Z",
+   "articles90": 5,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T14:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재용, 새해 첫 행보로 사장단 만찬…AI·로봇 전략 논의한 듯",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2027-01-02T14:24:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452226"
+     "title": "리센느 원이, 건강상 이유로 녹화 불참…미나미도 \"몸살\" ('전참시')",
+     "press": "mhnse.com",
+     "publishedAt": "2027-01-02T14:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000503987"
     },
     {
-     "title": "이재용 회장,사장단 만찬 삼성 경영진 한자리에…AI·휴머노이드 로봇 ...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-02T14:20:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640778"
+     "title": "리센느, 폭우 맞으며 무대 올랐다가 감기 몸살…원이는 결국 '전참시' 불...",
+     "press": "sportschosun.com",
+     "publishedAt": "2027-01-02T14:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004480397"
     },
     {
-     "title": "이재용 회장, 신년 사장단 만찬…미래 사업 경쟁력 강화 당부",
-     "press": "jasm.co.kr",
-     "publishedAt": "2027-01-02T14:00:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329754/?sc=Naver"
+     "title": "리센느, 전원 성인됐다…메이 \"치맥 무슨 맛인지 궁금해\"('전참시')[셀럽...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2027-01-02T14:28:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1798900053533684010"
     }
    ]
   },
@@ -81,10 +113,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T13:09:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2027-01-02T13:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,44 +141,68 @@
    ]
   },
   {
-   "keyword": "전참시",
+   "keyword": "신의 구슬",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2027-01-02T14:02:00.000Z",
+   "firstArticleAt": "2027-01-02T13:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "리센느, 전원 성인됐다…메이 \"치맥 무슨 맛인지 궁금해\"('전참시')[셀럽...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2027-01-02T14:28:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1798900053533684010"
+     "title": "안보현-이성민, 명주성 실체에 충격…최광록 덫에 걸렸다 (신의 구슬)",
+     "press": "enews.imbc.com",
+     "publishedAt": "2027-01-02T13:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000333344"
     },
     {
-     "title": "'전참시' 박주현, 정선 장칼국수 먹방→조현아와 유쾌한 만남",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2027-01-02T14:12:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/307520"
+     "title": "‘신의 구슬’ 수현-강말금 인질 됐다…참혹한 현실에 끝내 눈물",
+     "press": "enews.imbc.com",
+     "publishedAt": "2027-01-02T13:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000333343"
     },
     {
-     "title": "'전참시' 리센느, 가오슝 야시장→레스토랑 코스 요리 만끽",
+     "title": "‘신의 구슬’ 호송대 명주성 앞 망연자실…왕희·설아 위기",
      "press": "enter.etoday.co.kr",
-     "publishedAt": "2027-01-02T14:02:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/307519"
+     "publishedAt": "2027-01-02T13:30:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/307523"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 957,
-  "matched": 497,
-  "avgLeadMin": 660,
+  "flagged": 959,
+  "matched": 501,
+  "avgLeadMin": 667,
   "recent": [
+   {
+    "keyword": "경제",
+    "hitKeyword": "정부 긴급 경제상황회의",
+    "hitAt": "2027-01-02T23:30:00+09:00",
+    "leadMin": 5292
+   },
+   {
+    "keyword": "이란 대통령 보복 대응",
+    "hitKeyword": "이란 중동 보복 공격",
+    "hitAt": "2027-01-02T23:30:00+09:00",
+    "leadMin": 290
+   },
+   {
+    "keyword": "이스라엘군 대규모 공습 중",
+    "hitKeyword": "이스라엘군 핵시설 공습",
+    "hitAt": "2027-01-02T23:30:00+09:00",
+    "leadMin": 149
+   },
+   {
+    "keyword": "이재용 사장단 만찬",
+    "hitKeyword": "삼성 사장단 신년 만찬",
+    "hitAt": "2027-01-02T23:30:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "이란, 美·이스라엘 공습에 반격 중!",
     "hitKeyword": "이스라엘 전역 공습경보",
@@ -182,30 +238,6 @@
     "hitKeyword": "로또 1등 10명 당첨",
     "hitAt": "2027-01-02T22:30:00+09:00",
     "leadMin": 99
-   },
-   {
-    "keyword": "미국 이란 공습",
-    "hitKeyword": "이란 핵시설 공습",
-    "hitAt": "2027-01-02T22:30:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "폭설",
-    "hitKeyword": "수도권 폭설 예보",
-    "hitAt": "2027-01-02T22:00:00+09:00",
-    "leadMin": 642
-   },
-   {
-    "keyword": "미국 호르무즈 지원 중단",
-    "hitKeyword": "호르무즈 봉쇄 선언",
-    "hitAt": "2027-01-02T22:00:00+09:00",
-    "leadMin": 200
-   },
-   {
-    "keyword": "폭탄",
-    "hitKeyword": "미국 초대형 폭탄 투하",
-    "hitAt": "2027-01-02T22:00:00+09:00",
-    "leadMin": 149
    }
   ]
  }
