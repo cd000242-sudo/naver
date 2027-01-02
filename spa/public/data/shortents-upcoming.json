@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T03:27:58.287Z",
+ "builtAt": "2027-01-02T03:38:01.892Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "미국 이란 공격",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 87,
+   "recent20": 19,
+   "press": 48,
+   "firstArticleAt": "2027-01-02T02:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이란 \"포르도 핵시설, 미·이스라엘 공격 표적…방사능 오염 위험 없어...",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T03:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377407?sid=104"
+    },
+    {
+     "title": "이란, 이스라엘에 탄도미사일 약 30발…잘릴리 전 이란 핵협상 대표 사...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2027-01-02T03:36:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20270102010000041"
+    },
+    {
+     "title": "트럼프 \"이란 최고지도자·총사령관 사망 확률 70대 30\"",
+     "press": "hidomin.com",
+     "publishedAt": "2027-01-02T03:36:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=736256"
+    }
+   ]
+  },
   {
    "keyword": "박지수 부상, 박소희 대체",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2027-01-02T02:06:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2027-01-02T02:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -43,14 +75,47 @@
    ]
   },
   {
-   "keyword": "모즈타바 하메네이 암살 시도",
+   "keyword": "불",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T02:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "도박으로 거액 잃자 건물에 불 지르려 한 50대, 체포",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420129?sid=102"
+    },
+    {
+     "title": "인천 영종도 복합리조트 전시 시설서 화재…전기 배선 일부 불에 타",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-02T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661116?sid=102"
+    },
+    {
+     "title": "휘발유 가격 상한 풀자마자 이란전 … 1700원대 안착 '빨간불' [정미년 ...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2027-01-02T02:52:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250032.html"
+    }
+   ]
+  },
+  {
+   "keyword": "모즈타바 암살 시도",
    "sources": [
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T02:08:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,46 +140,15 @@
    ]
   },
   {
-   "keyword": "비트코인",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T02:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "비트코인(BTC) 공습 전 1,400달러 먼저 털렸다…낙폭 절반 넘어",
-     "press": "coinreaders.com",
-     "publishedAt": "2027-01-02T03:02:00.000Z",
-     "link": "http://coinreaders.com/282599"
-    },
-    {
-     "title": "[속보] 비트코인, 하루 만에 4% 넘게 빠지며 4만7,000달러대로…도지코...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-02T03:02:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640732"
-    },
-    {
-     "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑",
-     "press": "munhwa.com",
-     "publishedAt": "2027-01-02T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002844000?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "부산공동어시장 새해 첫 경매",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T01:58:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-02T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,40 +173,9 @@
    ]
   },
   {
-   "keyword": "훈련 중 사망한 24세 선수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T02:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "PSG와 인터콘티넨털컵 결승전까지 뛴 24세 브라질 축구선수, 훈련 중 머...",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-02T02:48:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/076/0004480309"
-    },
-    {
-     "title": "24세 브라질 축구선수, 훈련 중 머리 부상으로 사망…두 차례 수술 끝내...",
-     "press": "segye.com",
-     "publishedAt": "2027-01-02T02:33:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/022/0004187598"
-    },
-    {
-     "title": "브라질 축구 선수 사우리스, 훈련 중 머리 부상으로 사망…향년 24세",
-     "press": "stoo.com",
-     "publishedAt": "2027-01-02T02:26:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110661171633"
-    }
-   ]
-  },
-  {
    "keyword": "훈련 중 부상 2주 만에 사망",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -203,76 +206,68 @@
    ]
   },
   {
-   "keyword": "인천 음주운전 버스 추돌",
+   "keyword": "나 혼자 산다 이엘 일상",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T02:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "렌터카 음주 추돌 사망…안산서 술 마시고 인천까지 운전한 20대, 친구 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T03:14:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316395"
-    },
-    {
-     "title": "인천서 음주운전하다 시내버스 추돌한 20대… 함께 타고 있던 친구 사망",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T02:32:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188409"
-    },
-    {
-     "title": "인천서 음주운전 20대, 시내버스 추돌…동승자 사망",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T02:02:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798926"
-    }
-   ]
-  },
-  {
-   "keyword": "그라운드 공명, 한효주 복귀 결정",
-   "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2027-01-02T02:06:00.000Z",
+   "firstArticleAt": "2027-01-02T02:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘너의 그라운드’ 정순원, 공명에 방출 통보하더니…무릎 꿇고 애원",
+     "title": "이엘, 검정고시 졸업 언급 “남들 가지 않는 길도 괜찮더라”…최고 8....",
      "press": "enews.imbc.com",
-     "publishedAt": "2027-01-02T03:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000333313"
+     "publishedAt": "2027-01-02T02:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000333310"
     },
     {
-     "title": "‘너의 그라운드’ 공명, 미라클즈 복귀 결정…한효주 알아보고도 모른...",
+     "title": "이엘, 무명 시절부터 꿈꿔 온 집 공개…인왕산 자락 새 보금자리",
      "press": "tvreport.co.kr",
-     "publishedAt": "2027-01-02T02:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001413528"
+     "publishedAt": "2027-01-02T02:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413534"
     },
     {
-     "title": "'너의 그라운드' 3회 1.9%…자체 최고에도 3회 연속 1%대",
+     "title": "이엘, 라디오 DJ 맡고 아침형 생활…\"느리게 가도 불안하지 않아\"",
      "press": "mdtoday.co.kr",
-     "publishedAt": "2027-01-02T02:06:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634652"
+     "publishedAt": "2027-01-02T02:24:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634654"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 828,
-  "matched": 393,
-  "avgLeadMin": 548,
+  "flagged": 831,
+  "matched": 397,
+  "avgLeadMin": 572,
   "recent": [
+   {
+    "keyword": "IFRS17 도입 점검회의",
+    "hitKeyword": "원유 비상수급 점검회의",
+    "hitAt": "2027-01-02T12:30:00+09:00",
+    "leadMin": 7017
+   },
+   {
+    "keyword": "주택 신속공급 점검회의",
+    "hitKeyword": "원유 비상수급 점검회의",
+    "hitAt": "2027-01-02T12:30:00+09:00",
+    "leadMin": 4400
+   },
+   {
+    "keyword": "인천 음주운전 버스 추돌",
+    "hitKeyword": "음주운전 압수차량 증가",
+    "hitAt": "2027-01-02T12:30:00+09:00",
+    "leadMin": 113
+   },
+   {
+    "keyword": "회의",
+    "hitKeyword": "원유 비상수급 점검회의",
+    "hitAt": "2027-01-02T12:30:00+09:00",
+    "leadMin": 62
+   },
    {
     "keyword": "송일국 근황 공개",
     "hitKeyword": "차승원 딸 근황 공개",
@@ -307,30 +302,6 @@
     "keyword": "더 시즌즈 현봉식 립싱크",
     "hitKeyword": "현봉식 립싱크 무대",
     "hitAt": "2027-01-02T11:30:00+09:00",
-    "leadMin": 53
-   },
-   {
-    "keyword": "배우 박보영",
-    "hitKeyword": "박보영 공명 열애설",
-    "hitAt": "2027-01-02T11:30:00+09:00",
-    "leadMin": 43
-   },
-   {
-    "keyword": "박보영 공명",
-    "hitKeyword": "박보영 공명 열애설",
-    "hitAt": "2027-01-02T11:30:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "공명",
-    "hitKeyword": "박보영 공명 열애설",
-    "hitAt": "2027-01-02T11:30:00+09:00",
-    "leadMin": 2
-   },
-   {
-    "keyword": "드레스",
-    "hitKeyword": "손나은 드레스 화제",
-    "hitAt": "2027-01-02T11:00:00+09:00",
     "leadMin": 53
    }
   ]
