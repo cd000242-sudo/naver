@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T02:17:30.428Z",
+ "builtAt": "2027-01-02T02:27:34.582Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,102 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "박보영 공명",
+   "keyword": "공명",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 35,
-   "recent20": 13,
-   "press": 25,
+   "articles90": 40,
+   "recent20": 11,
+   "press": 28,
    "firstArticleAt": "2027-01-02T01:08:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "하루 늦게 터진 디스패치 열애설…박보영·공명이라니 “되게 잘 어울린...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-02T02:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291325"
+     "title": "‘너의 그라운드’ 공명, 미라클즈 복귀 결정…한효주 알아보고도 모른...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2027-01-02T02:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413528"
     },
     {
-     "title": "박보영♥공명, 새해 첫 열애설-소속사와 동네 공통점",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2027-01-02T02:14:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97878"
+     "title": "'4살 연상연하' 박보영♥공명, 새해 첫 열애설 터졌다 …소속사 \"확인 중...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-02T02:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095419"
     },
     {
-     "title": "새해 첫 열애설 주인공 박보영·공명…소속사 “사실 확인 중” [공식]",
-     "press": "isplus.com",
-     "publishedAt": "2027-01-02T02:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003549528"
+     "title": "박보영♥공명, 4세 연상연하 커플 탄생?…새해 첫 열애설",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2027-01-02T02:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413525"
     }
    ]
   },
   {
-   "keyword": "인천 음주운전 버스 추돌",
+   "keyword": "회의",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2027-01-02T00:48:00.000Z",
+   "articles90": 15,
+   "recent20": 6,
+   "press": 14,
+   "firstArticleAt": "2027-01-02T01:22:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "정부, 오늘 오후 美 이란 공습 관련 재외국민 보호 대책회의",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T02:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420095?sid=100"
+    },
+    {
+     "title": "[美 이란공격 재개] 외교부, 재외국민보호 대책회의로 상황점검",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532123?sid=100"
+    },
+    {
+     "title": "美 이란 공습에 새해부터 기름값 오를까… 산업부 오늘 긴급회의",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T02:16:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463012"
+    }
+   ]
+  },
+  {
+   "keyword": "의료",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T01:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인천서 음주운전 20대, 시내버스 추돌…동승자 사망",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T02:02:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798926"
+     "title": "제이브이엠, 이집트 보건의료청과 약국 자동화 MOU 체결",
+     "press": "medigatenews.com",
+     "publishedAt": "2027-01-02T02:24:00.000Z",
+     "link": "https://www.medigatenews.com/news/3413067109"
     },
     {
-     "title": "음주운전 중 시내버스 추돌해 동승자 사망…20대 입건",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-02T01:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414774?sid=102"
+     "title": "제천시, 아동 비급여 의료비 지원…새해 달라지는 시책",
+     "press": "newstnt.com",
+     "publishedAt": "2027-01-02T02:12:00.000Z",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=736754"
     },
     {
-     "title": "음주 렌터카, 정차한 버스 들이받아…동승자 사망",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-02T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661099?sid=102"
+     "title": "서울대병원, 지역완결형 필수의료 구축·AI 전환에 역량 집중",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2027-01-02T02:08:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202701021103211760204ead0791_12"
     }
    ]
   },
@@ -79,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-02T00:53:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2027-01-02T01:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,138 +140,105 @@
    ]
   },
   {
-   "keyword": "부산공동어시장 새해 경매",
+   "keyword": "인천 음주운전 버스 추돌",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 4,
+   "articles90": 6,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2027-01-02T01:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "부산공동어시장 새해 첫 경매…\"만선보다 반가운 건 무사 귀환\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-02T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004226024?sid=102"
-    },
-    {
-     "title": "해수부 장관, 부산공동어시장 초매식 참석",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-02T02:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532119?sid=103"
-    },
-    {
-     "title": "부산공동어시장 새해 첫 경매…올해 위판 목표 ‘14만t ’",
-     "press": "busan.com",
-     "publishedAt": "2027-01-02T02:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001414546?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "의료",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T01:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "제천시, 아동 비급여 의료비 지원…새해 달라지는 시책",
-     "press": "newstnt.com",
-     "publishedAt": "2027-01-02T02:12:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=736754"
-    },
-    {
-     "title": "서울대병원, 지역완결형 필수의료 구축·AI 전환에 역량 집중",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2027-01-02T02:08:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202701021103211760204ead0791_12"
-    },
-    {
-     "title": "배상금 전액 지급 시 필수의료 형사처벌 면제된다",
+     "title": "인천서 음주운전 20대, 시내버스 추돌…동승자 사망",
      "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T02:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798928"
+     "publishedAt": "2027-01-02T02:02:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798926"
+    },
+    {
+     "title": "음주운전 중 시내버스 추돌해 동승자 사망…20대 입건",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-02T01:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414774?sid=102"
+    },
+    {
+     "title": "음주 렌터카, 정차한 버스 들이받아…동승자 사망",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-02T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661099?sid=102"
     }
    ]
   },
   {
-   "keyword": "폭설",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T01:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충청권 갑작스러운 폭설에 한파까지...이면도로 '꽁꽁'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455119?sid=102"
-    },
-    {
-     "title": "전북 최대 19.4㎝ 폭설…계량기 동파, 지붕 낙하·정전까지",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2027-01-02T01:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005863431?sid=103"
-    },
-    {
-     "title": "새해 첫 주말 강추위 계속…전북 서해안 최고 10㎝ 폭설",
-     "press": "dt.co.kr",
-     "publishedAt": "2027-01-02T01:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003067288?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "코번트리 IOC 위원장",
+   "keyword": "곽노정 SK하이닉스 사장 변화 속도를 높여야",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2027-01-02T00:48:00.000Z",
+   "firstArticleAt": "2027-01-02T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코번트리 IOC 위원장 \"선수들 여권 관계 없이 실력으로 경쟁해야\"",
-     "press": "stoo.com",
-     "publishedAt": "2027-01-02T01:38:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110660711912"
+     "title": "[2027 신년사]곽노정 SK하이닉스 CEO \"AI 시대 변화 속도보다 빨라야\"",
+     "press": "press9.kr",
+     "publishedAt": "2027-01-02T02:20:00.000Z",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=91329"
     },
     {
-     "title": "코번트리 IOC 위원장, 정치적 중립성 강조 “국적 상관없이 공정한 기회...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2027-01-02T01:07:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/396/0000765393"
+     "title": "SK하이닉스 곽노정 사장 “AI 시대 변화 속도 앞서야”…기술 경쟁력 강...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2027-01-02T01:20:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202701021015582570204ead0791_12"
     },
     {
-     "title": "코번트리 IOC 위원장 신년사 “여권 상관없이 오직 경기력으로 경쟁해야...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2027-01-02T00:52:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/144/0001157851"
+     "title": "[신년사] 곽노정 SK하이닉스 사장 \"AI가 세상을 바꾸는 속도보다 우리의...",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2027-01-02T01:10:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94722"
+    }
+   ]
+  },
+  {
+   "keyword": "iran",
+   "sources": [
+    "google"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2027-01-02T01:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "Iran War",
+     "press": null,
+     "publishedAt": "2027-01-02T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/077/0007282198?sid=104"
+    },
+    {
+     "title": "IRAN USA CONFILICT",
+     "press": null,
+     "publishedAt": "2027-01-02T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/091/0010405383?sid=104"
+    },
+    {
+     "title": "MIDEAST ISRAEL IRAN CONFLICT",
+     "press": null,
+     "publishedAt": "2027-01-02T01:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/091/0010405370?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 810,
+  "flagged": 814,
   "matched": 384,
   "avgLeadMin": 521,
   "recent": [
