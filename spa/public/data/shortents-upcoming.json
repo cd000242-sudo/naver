@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T09:20:19.691Z",
+ "builtAt": "2027-01-02T09:30:23.739Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,46 @@
  "measured": 22,
  "candidates": [
   {
+   "keyword": "한준호 장관 제주 방제작업",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2027-01-02T08:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제주 해변서 한 시간 기름 닦은 한준호 \"어민 피해 최소화\"",
+     "press": "sidae.com",
+     "publishedAt": "2027-01-02T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001169969?sid=100"
+    },
+    {
+     "title": "[속보] 한준호 행안장관, 제주서 직접 기름 제거…“모든 지원 아끼지 ...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2027-01-02T09:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001241977?sid=100"
+    },
+    {
+     "title": "제주 덮친 기름, 성산일출봉·토끼섬까지…\"해녀들 다 죽게 생겨\"",
+     "press": "ajunews.com",
+     "publishedAt": "2027-01-02T09:16:00.000Z",
+     "link": "https://www.ajunews.com/view/20270102180547625"
+    }
+   ]
+  },
+  {
    "keyword": "새해 첫날 한랭질환자",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 12,
    "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2027-01-02T07:54:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2027-01-02T08:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,54 +75,22 @@
    ]
   },
   {
-   "keyword": "공명, 박보영과 열애 인정",
+   "keyword": "방강호 19점 5연승 질주",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 4,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-02T07:54:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "6세 연상 만났던 공명 \"♥연하남 더 좋아하도록\"…과거 인터뷰 재조명 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2027-01-02T09:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004137908"
-    },
-    {
-     "title": "장원영·뷔 아닌 박보영♥공명이었다…2027년 첫 연예계 커플 탄생 [종합...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-02T08:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095485"
-    },
-    {
-     "title": "박보영, 공명과 '열애 인정' 후 심경⋯\"기사로 알려져 마음 쓰여\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2027-01-02T08:46:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2667630"
-    }
-   ]
-  },
-  {
-   "keyword": "방강호 19점 5연승",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "press": 4,
    "firstArticleAt": "2027-01-02T08:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "프로배구 흥국생명, IBK기업은행에 시즌 첫 승… 한국전력 5연승",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2027-01-02T09:18:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900617"
+     "title": "'쇼·방강호 42점 합작' 선두 한국전력, 시즌 두 번째 5연승(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T09:23:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/001/0016532362"
     },
     {
      "title": "벤치서 나온 방강호 19점 폭발…한국전력, 10년 만에 한 시즌 두 차례 5...",
@@ -120,16 +120,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
-     "press": "chosun.com",
-     "publishedAt": "2027-01-02T08:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004018935?sid=101"
-    },
-    {
      "title": "서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
      "press": "news.tvchosun.com",
      "publishedAt": "2027-01-02T08:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000661165?sid=101"
+    },
+    {
+     "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
+     "press": "chosun.com",
+     "publishedAt": "2027-01-02T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018935?sid=101"
     },
     {
      "title": "지난해 마지막 달 서학개미, 美 주식보다 채권에 더 몰렸다",
@@ -140,81 +140,23 @@
    ]
   },
   {
-   "keyword": "한준호 장관 제주 방제작업 주재",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T07:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호, 새해 첫 현장 행보로 제주 방제 상황 점검…\"정부 지원 총력\"",
-     "press": "kado.net",
-     "publishedAt": "2027-01-02T08:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000220172?sid=100"
-    },
-    {
-     "title": "한준호, 제주 찾아 기름유출 피해 점검...새해 첫 현장 행보",
-     "press": "munhwa.com",
-     "publishedAt": "2027-01-02T08:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002844027?sid=102"
-    },
-    {
-     "title": "한준호 행안장관 \"제주 어민 피해 최소화…중앙정부 차원 모든 지원\"",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-02T08:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627693?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "포항시",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T07:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "포항 시노펙스 최대주주, 담보대출 70억 상환…본점 이전 주목",
-     "press": "kbmaeil.com",
-     "publishedAt": "2027-01-02T08:42:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20270102500147"
-    },
-    {
-     "title": "[주말 인터뷰]김병오 포항시수영연맹 회장 “아들 키우듯 포항지역 선수...",
-     "press": "yeongnam.com",
-     "publishedAt": "2027-01-02T08:16:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20270102020459558"
-    },
-    {
-     "title": "포항시, 희망찬 새해 일출 떠올라...강풍·한파 속 '호미곶 해맞이' 무사...",
-     "press": "eroun.net",
-     "publishedAt": "2027-01-02T07:56:00.000Z",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=101401"
-    }
-   ]
-  },
-  {
    "keyword": "합참의장 GP GOP부대",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2027-01-02T07:56:00.000Z",
+   "firstArticleAt": "2027-01-02T08:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "합참의장, 최전방 대비태세 점검…\"적 도발시 단호 대응\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T09:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942166?sid=100"
+    },
     {
      "title": "합참의장, 새해 최전방 대비태세 점검…\"적 도발시 단호히 대응\"",
      "press": "news.sbs.co.kr",
@@ -226,19 +168,13 @@
      "press": "news.bbsi.co.kr",
      "publishedAt": "2027-01-02T08:04:00.000Z",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128240"
-    },
-    {
-     "title": "김규하 합참의장, 새해 첫 최전방 대비태세 점검…“적 도발 시 현장에...",
-     "press": "ekn.kr",
-     "publishedAt": "2027-01-02T07:56:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20270102024380524"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 909,
+  "flagged": 911,
   "matched": 451,
   "avgLeadMin": 614,
   "recent": [
