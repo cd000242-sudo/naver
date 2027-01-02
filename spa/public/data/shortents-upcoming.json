@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T04:28:21.817Z",
+ "builtAt": "2027-01-02T04:38:25.256Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,57 +8,91 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "박보영과 공명의 열애 중",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 17,
-   "press": 29,
-   "firstArticleAt": "2027-01-02T03:00:00.000Z",
+   "articles90": 31,
+   "recent20": 14,
+   "press": 22,
+   "firstArticleAt": "2027-01-02T03:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "박보영X공명, 열애 인정…\"조심스럽게, 알아가는 단계\"",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2027-01-02T04:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000133619"
+     "title": "[공식] 박보영♥공명, 열애 인정 \"선후배로 지내다 호감 가져\" (전문)",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-02T04:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095430"
     },
     {
-     "title": "박보영·공명, 열애 인정… \"호감 갖고 알아가는 중\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2027-01-02T04:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000975057"
+     "title": "박보영♥공명, 열애 인정…4살 연상연하 커플 탄생 [투데이픽]",
+     "press": "enews.imbc.com",
+     "publishedAt": "2027-01-02T04:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000333319"
     },
     {
-     "title": "“서로 호감 갖고 만나” 박보영♥공명 열애 인정…새해 첫 공식 커플",
-     "press": "sedaily.com",
-     "publishedAt": "2027-01-02T04:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/011/0004698824"
+     "title": "김희원 땐 법적 대응, ♥공명은 초고속 인정…박보영 열애설, 이번엔 부...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-02T04:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791550"
+    }
+   ]
+  },
+  {
+   "keyword": "포르도 핵시설 피격",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2027-01-02T03:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 이란 '포르도 핵시설' 또 피격…원자력청 \"방사능 오염 위험은 없...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2027-01-02T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124983?sid=104"
+    },
+    {
+     "title": "이란 포르도 핵시설 피격...\"방사능 위험 없어\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-02T04:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455156?sid=104"
+    },
+    {
+     "title": "이란 원자력청 \"포르도 핵시설 피격…방사능 위험 없어\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2027-01-02T04:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000552534?sid=104"
     }
    ]
   },
   {
    "keyword": "청년",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2027-01-02T03:00:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T03:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "IPARK현대산업개발, 연말 나눔 100회 넘어···취약계층·청년 지원 확...",
-     "press": "smartbizn.com",
-     "publishedAt": "2027-01-02T04:06:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163653"
+     "title": "가족 돌보느라 자신을 잊은 청년들…세종 지역사회가 손 내민다",
+     "press": "ccdailynews.com",
+     "publishedAt": "2027-01-02T04:28:00.000Z",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459425"
     },
     {
      "title": "강성휘 목포시장, “목포 대전환의 원년”…민생경제·청년 도약",
@@ -67,107 +101,42 @@
      "link": "https://www.geconomy.co.kr/news/article.html?no=327327"
     },
     {
-     "title": "[청년발언대] 너도나도 '디지털 디톡스'…도파민 탓보다 멈추기 어려운...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2027-01-02T04:02:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231892"
-    }
-   ]
-  },
-  {
-   "keyword": "아파트",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T03:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-02T04:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324777?sid=102"
-    },
-    {
-     "title": "동탄·기흥 규제 풍선효과…처인구 아파트 거래 37.5% 늘었다",
-     "press": "apnews.kr",
+     "title": "IPARK현대산업개발, 연말 나눔 100회 넘어···취약계층·청년 지원 확...",
+     "press": "smartbizn.com",
      "publishedAt": "2027-01-02T04:06:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054838"
-    },
-    {
-     "title": "월세 4000만원 시대…서울 아파트 평균 월세도 170만원 넘었다",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2027-01-02T03:34:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519937"
-    }
-   ]
-  },
-  {
-   "keyword": "박지수 부상, 박소희 대체",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T03:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "WKBL 올스타전, 부상 이탈한 박지수 대신 박소희 합류",
-     "press": "rookie.co.kr",
-     "publishedAt": "2027-01-02T04:16:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/398/0000107663"
-    },
-    {
-     "title": "[농구] KB 박지수, 부상으로 여자농구 올스타전 불참… 박소희 대체 선...",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T04:12:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463040"
-    },
-    {
-     "title": "'어깨 부상' 박지수 올스타전 불참…빈자리는 하나은행 박소희",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-02T03:16:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/079/0004226030"
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163653"
     }
    ]
   },
   {
    "keyword": "정전",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
    "firstArticleAt": "2027-01-02T03:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "인천 남동구 논현동 일대 정전…약 5천세대 불편·승강기 갇힘 구조",
+     "press": "kyeonggi.com",
+     "publishedAt": "2027-01-02T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000139115?sid=102"
+    },
+    {
+     "title": "영하 4도 한파 속 인천 논현동 일대 정전…490여 호 불편",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T04:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377427?sid=102"
+    },
+    {
      "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
      "press": "news.kbs.co.kr",
      "publishedAt": "2027-01-02T04:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012324777?sid=102"
-    },
-    {
-     "title": "인천 남동구 논현동 일대 정전… 엘리베이터 갇힘 신고 잇따라",
-     "press": "incheonilbo.com",
-     "publishedAt": "2027-01-02T03:16:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340626"
-    },
-    {
-     "title": "한파속 인천 논현동 일대 정전…800세대 아파트 등 큰 불편",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420128?sid=102"
     }
    ]
   },
@@ -176,13 +145,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2027-01-02T03:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "도박으로 1000만원 탕진 50대, 피시방 건물에 불내려다가 체포",
+     "press": "donga.com",
+     "publishedAt": "2027-01-02T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003774111?sid=102"
+    },
     {
      "title": "도박으로 1천만원 탕진…PC방 불지르려 한 50대 검거",
      "press": "yonhapnewstv.co.kr",
@@ -194,12 +169,6 @@
      "press": "jemin.com",
      "publishedAt": "2027-01-02T03:46:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=856883"
-    },
-    {
-     "title": "도박으로 거액 잃자 건물에 불 지르려 한 50대, 체포",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T03:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420129?sid=102"
     }
    ]
   },
@@ -234,14 +203,77 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549086"
     }
    ]
+  },
+  {
+   "keyword": "박지수 부상 박소희 대체",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T03:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "WKBL 올스타전, 부상 이탈한 박지수 대신 박소희 합류",
+     "press": "rookie.co.kr",
+     "publishedAt": "2027-01-02T04:16:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/398/0000107663"
+    },
+    {
+     "title": "[농구] KB 박지수, 부상으로 여자농구 올스타전 불참… 박소희 대체 선...",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T04:12:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463040"
+    },
+    {
+     "title": "'어깨 부상' 박지수 올스타전 불참…빈자리는 하나은행 박소희",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-02T03:16:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/079/0004226030"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 840,
-  "matched": 401,
-  "avgLeadMin": 572,
+  "flagged": 842,
+  "matched": 406,
+  "avgLeadMin": 582,
   "recent": [
+   {
+    "keyword": "손경식 신년사",
+    "hitKeyword": "SK하이닉스 신년사",
+    "hitAt": "2027-01-02T13:30:00+09:00",
+    "leadMin": 5794
+   },
+   {
+    "keyword": "대통령 신년사 양극화",
+    "hitKeyword": "SK하이닉스 신년사",
+    "hitAt": "2027-01-02T13:30:00+09:00",
+    "leadMin": 907
+   },
+   {
+    "keyword": "sk하이닉스",
+    "hitKeyword": "SK하이닉스 신년사",
+    "hitAt": "2027-01-02T13:30:00+09:00",
+    "leadMin": 283
+   },
+   {
+    "keyword": "곽노정 SK하이닉스 사장 변화 속도를 높여야",
+    "hitKeyword": "SK하이닉스 신년사",
+    "hitAt": "2027-01-02T13:30:00+09:00",
+    "leadMin": 122
+   },
+   {
+    "keyword": "훈련 중 부상 2주 만에 사망",
+    "hitKeyword": "브라질 공격수 부상 사망",
+    "hitAt": "2027-01-02T13:30:00+09:00",
+    "leadMin": 62
+   },
    {
     "keyword": "문재인 사저 예방한 민주당 지도부",
     "hitKeyword": "이란 지도부 회의 공습",
@@ -271,36 +303,6 @@
     "hitKeyword": "원유 비상수급 점검회의",
     "hitAt": "2027-01-02T12:30:00+09:00",
     "leadMin": 7017
-   },
-   {
-    "keyword": "주택 신속공급 점검회의",
-    "hitKeyword": "원유 비상수급 점검회의",
-    "hitAt": "2027-01-02T12:30:00+09:00",
-    "leadMin": 4400
-   },
-   {
-    "keyword": "인천 음주운전 버스 추돌",
-    "hitKeyword": "음주운전 압수차량 증가",
-    "hitAt": "2027-01-02T12:30:00+09:00",
-    "leadMin": 113
-   },
-   {
-    "keyword": "회의",
-    "hitKeyword": "원유 비상수급 점검회의",
-    "hitAt": "2027-01-02T12:30:00+09:00",
-    "leadMin": 62
-   },
-   {
-    "keyword": "송일국 근황 공개",
-    "hitKeyword": "차승원 딸 근황 공개",
-    "hitAt": "2027-01-02T12:00:00+09:00",
-    "leadMin": 5890
-   },
-   {
-    "keyword": "수요일 영하 강추위",
-    "hitKeyword": "주말 강추위 서해안 눈",
-    "hitAt": "2027-01-02T12:00:00+09:00",
-    "leadMin": 4672
    }
   ]
  }
