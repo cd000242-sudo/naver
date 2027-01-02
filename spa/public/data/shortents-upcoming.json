@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T11:31:11.690Z",
+ "builtAt": "2027-01-02T11:41:15.310Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,109 +8,108 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "정부 유가 금융시장 점검",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2027-01-02T10:02:00.000Z",
+   "articles90": 17,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2027-01-02T10:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정부, 이란 공습 여파 휘발유 최고가격제 재도입 검토",
+     "press": "kukinews.com",
+     "publishedAt": "2027-01-02T11:40:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202701020017?mtm_campaign=naver"
+    },
+    {
+     "title": "정부, 이란 재공습에 24시간 경제 점검체계 가동…휘발유 최고가격제 재...",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-02T11:34:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97887"
+    },
     {
      "title": "美 이란 공습에 정부 비상 대응…24시간 점검체계 가동",
      "press": "ziksir.com",
      "publishedAt": "2027-01-02T11:30:00.000Z",
      "link": "https://www.ziksir.com/news/articleView.html?idxno=159304"
-    },
-    {
-     "title": "정부, 이란 공습 재개에 유가·금융시장 24시간 점검…급변시 신속 조치",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T11:22:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188471"
-    },
-    {
-     "title": "트럼프 이란 공습 재개… 환율·유가·물류비 다시 출렁이나",
-     "press": "weeklytrade.co.kr",
-     "publishedAt": "2027-01-02T11:16:00.000Z",
-     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102993"
     }
    ]
   },
   {
-   "keyword": "정부 24시간 점검체계",
+   "keyword": "정부 휘발유 가격제 재도입 논의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2027-01-02T10:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정부, 이란 공습 여파 휘발유 최고가격제 재도입 검토",
+     "press": "kukinews.com",
+     "publishedAt": "2027-01-02T11:40:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202701020017?mtm_campaign=naver"
+    },
+    {
+     "title": "美, 이란 재공습…휘발유 최고가격제 부활 검토",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2027-01-02T11:38:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309995"
+    },
+    {
+     "title": "정부, 이란 재공습에 24시간 경제 점검체계 가동…휘발유 최고가격제 재...",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2027-01-02T11:34:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97887"
+    }
+   ]
+  },
+  {
+   "keyword": "모즈타바 하메네이 생존",
    "sources": [
     "daum"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2027-01-02T10:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 이란 공습에 정부 비상 대응…24시간 점검체계 가동",
-     "press": "ziksir.com",
-     "publishedAt": "2027-01-02T11:30:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=159304"
-    },
-    {
-     "title": "정부, 이란 공습 재개에 유가·금융시장 24시간 점검…급변시 신속 조치",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T11:22:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188471"
-    },
-    {
-     "title": "美 이란공격 재개에…정부 \"금융시장 24시간 점검체계 가동\"",
-     "press": "kookje.co.kr",
-     "publishedAt": "2027-01-02T11:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165552?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "박보영과 공명 열애",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 2,
+   "articles90": 10,
+   "recent20": 3,
    "press": 10,
-   "firstArticleAt": "2027-01-02T10:05:00.000Z",
+   "firstArticleAt": "2027-01-02T10:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'공명♥' 박보영, 열애 심경 직접 전했다 \"서로 응원하는 친구 생겨...새...",
-     "press": "joynews24.com",
-     "publishedAt": "2027-01-02T11:14:00.000Z",
-     "link": "http://www.joynews24.com/view/9994455"
+     "title": "트럼프 “하메네이 사망 확률 50~70%” 주장에…이란 “살아 있다” 반...",
+     "press": "kukinews.com",
+     "publishedAt": "2027-01-02T11:38:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202701020016?mtm_campaign=naver"
     },
     {
-     "title": "‘공명♥’ 박보영, 열애 인정 후 심경고백 “조금 쑥스럽기도” [전문...",
-     "press": "sports.donga.com",
-     "publishedAt": "2027-01-02T11:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001313582"
+     "title": "이란 외무장관 “모즈타바 하메네이 생존”…美·이스라엘 공습 후 사망...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2027-01-02T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000139139?sid=104"
     },
     {
-     "title": "공명, 열애 인정 당일 종방연 참석…'♥박보영' 언급은 無",
-     "press": "celuvmedia.com",
-     "publishedAt": "2027-01-02T11:08:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1798886407533680006"
+     "title": "이란 지도자 생사 불명…이란 외무장관 \"하메네이 살아 있다\", 트럼프 사...",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T11:30:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316680"
     }
    ]
   },
   {
    "keyword": "긴급 NSC 실무조정회의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 9,
    "recent20": 1,
@@ -142,15 +141,21 @@
   {
    "keyword": "결혼과 허경환",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T10:04:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T10:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'혼전임신' 허경환, 돌연 결혼 발표…유재석은 미리 알았다 ('놀뭐')",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-02T11:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791577"
+    },
     {
      "title": "허경환, 결혼·임신 극비였다…\"유재석만 귀뜸, 동료들 기사로 알아\" [M...",
      "press": "mydaily.co.kr",
@@ -162,59 +167,28 @@
      "press": "starnewskorea.com",
      "publishedAt": "2027-01-02T11:12:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003499725"
-    },
-    {
-     "title": "'결혼 앞둔' 허경환, '집 떡국' 사진만 올려도 난리 \"예비신부랑 먹었나...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2027-01-02T10:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000646499"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 이란 탄저균 시나리오",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T10:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[뉴스특보] 트럼프, 새해 첫날 이란 재공습…이란 즉각 반격",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T11:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000942180?sid=104"
-    },
-    {
-     "title": "\"이란발 탄저균 공격시 2.3만명 사망\" 기밀 문건 공개한 백악관",
-     "press": "imaeil.com",
-     "publishedAt": "2027-01-02T10:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001049078?sid=104"
-    },
-    {
-     "title": "미국 \"이란, 텔아비브 탄저균 공격 땐 2만 3000명 사망\"",
-     "press": "hidomin.com",
-     "publishedAt": "2027-01-02T10:42:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=736277"
     }
    ]
   },
   {
    "keyword": "가처분",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2027-01-02T10:09:00.000Z",
+   "firstArticleAt": "2027-01-02T10:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵소추단, 가처분 신청 가능성에 “파면 가능성 더 커질 것”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2027-01-02T11:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002744401?sid=102"
+    },
     {
      "title": "민주 \"가처분 검토, 시간끌기\"...국힘 장외서 \"탄핵 즉각 기각\"",
      "press": "mbn.co.kr",
@@ -226,86 +200,130 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2027-01-02T10:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000528511?sid=100"
-    },
-    {
-     "title": "탄핵소추단 \"노골적 시간 끌기\"…조희대 측 가처분 검토 비판",
-     "press": "gokorea.kr",
-     "publishedAt": "2027-01-02T10:30:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891279"
     }
    ]
   },
   {
-   "keyword": "놀면 뭐하니",
+   "keyword": "신한 3연패 탈출",
    "sources": [
     "nate"
    ],
    "articles90": 5,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T10:08:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2027-01-02T10:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "허경환 결혼 앞두고 축의금 논쟁..유재석 10만원에 깜짝[★밤TView][놀면...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2027-01-02T11:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003499725"
+     "title": "삼성생명, BNK 꺾고 KB와 공동 선두…신한은행, 하나은행에 1점 차 역전...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2027-01-02T11:33:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/666/0000139138"
     },
     {
-     "title": "변우석, '놀면뭐하니' 출연 예고...\"드디어 제 시간입니다\"",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-02T10:50:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794329"
+     "title": "[AI상보] '신지현 19점' 신한은행, 15점 차 뒤집고 하나은행에 75-74 역전...",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T11:11:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000149"
     },
     {
-     "title": "'놀면 뭐하니' 허경환·유재석, 결혼 발표 전 입단속 이유⋯“입 가벼운...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2027-01-02T10:10:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2667635"
+     "title": "여자농구 삼성생명, BNK 잡고 공동 1위 도약… 신한은행 3연패 탈출",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2027-01-02T10:18:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900619"
     }
    ]
   },
   {
-   "keyword": "삼성 사장단 만찬",
+   "keyword": "김장훈 제주 방제",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T10:02:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T10:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재용 회장, 새해 첫 행보는 사장단 신년 만찬…올해 경영 구상 논의 ...",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T11:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377639?sid=101"
+     "title": "'기름 유출' 제주 찾은 김장훈…방제 인력에 도시락 200개 전달",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-02T11:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528516?sid=102"
     },
     {
-     "title": "삼성전자, 부문간 성과급 갈등 폭발⋯DX노조, 연초부터 강경 투쟁",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2027-01-02T10:36:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603317"
+     "title": "'제주 기름 오염' 성산까지 방제구역 확대…강추위·인력부족 이중고",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-02T10:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661183?sid=102"
     },
     {
-     "title": "[포토] 신년 맞아 삼성 사장단 만찬",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T10:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463099"
+     "title": "기름 범벅 된 제주 해안…김장훈도 두 팔 걷었다",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-02T10:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278250?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 장관 제주 점검",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T10:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제주도, 특별재난지역 선포 건의…행안부 \"적극 검토\"",
+     "press": "jejudomin.co.kr",
+     "publishedAt": "2027-01-02T10:56:00.000Z",
+     "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403899"
+    },
+    {
+     "title": "한준호 장관, 제주 기름 유출 현장 찾아...방제 작업 참여",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-02T10:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455267?sid=102"
+    },
+    {
+     "title": "한준호 행안부 장관, 디엘 앰버호 기름유출 피해 제주 긴급 방문... 새해...",
+     "press": "public25.com",
+     "publishedAt": "2027-01-02T10:28:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=61582"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 932,
-  "matched": 473,
-  "avgLeadMin": 669,
+  "flagged": 937,
+  "matched": 476,
+  "avgLeadMin": 674,
   "recent": [
+   {
+    "keyword": "부모",
+    "hitKeyword": "이란 지도부 모임 공습",
+    "hitAt": "2027-01-02T20:30:00+09:00",
+    "leadMin": 4608
+   },
+   {
+    "keyword": "정부 24시간 점검체계",
+    "hitKeyword": "정부 24시간 점검체계",
+    "hitAt": "2027-01-02T20:30:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "박보영과 공명 열애",
+    "hitKeyword": "박보영 공명 열애",
+    "hitAt": "2027-01-02T20:30:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "주헌 그냥사람친구 여행",
     "hitKeyword": "그냥사람친구 벨기에 여행",
@@ -347,24 +365,6 @@
     "hitKeyword": "서울 대법원장 탄핵 집회",
     "hitAt": "2027-01-02T19:30:00+09:00",
     "leadMin": 5504
-   },
-   {
-    "keyword": "대법원장 탄핵소추단 간담회",
-    "hitKeyword": "서울 대법원장 탄핵 집회",
-    "hitAt": "2027-01-02T19:30:00+09:00",
-    "leadMin": 4740
-   },
-   {
-    "keyword": "아이유 방송 부적격",
-    "hitKeyword": "아이유 컴백 심경",
-    "hitAt": "2027-01-02T19:30:00+09:00",
-    "leadMin": 4639
-   },
-   {
-    "keyword": "장동혁 대법원장 탄핵 규탄",
-    "hitKeyword": "서울 대법원장 탄핵 집회",
-    "hitAt": "2027-01-02T19:30:00+09:00",
-    "leadMin": 281
    }
   ]
  }
