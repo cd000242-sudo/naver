@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T10:40:51.212Z",
+ "builtAt": "2027-01-02T10:50:55.087Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,15 +11,47 @@
  "measured": 24,
  "candidates": [
   {
+   "keyword": "정부 유가 금융시장 점검",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 27,
+   "recent20": 3,
+   "press": 24,
+   "firstArticleAt": "2027-01-02T09:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "연휴 끝나면 중동발 충격 몰려오나…정부, 유가·금융시장 긴급 점검",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T10:40:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000196"
+    },
+    {
+     "title": "정부, 유가·금융시장 24시간 점검…휘발유 최고가격제 재도입 검토",
+     "press": "kbmaeil.com",
+     "publishedAt": "2027-01-02T10:40:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20270102500151"
+    },
+    {
+     "title": "정부, 휘발유 최고가격제 재도입 검토…중동 전운에 비상대응 돌입",
+     "press": "dailian.co.kr",
+     "publishedAt": "2027-01-02T10:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003173335?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "긴급 NSC 실무조정회의",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 4,
-   "press": 32,
-   "firstArticleAt": "2027-01-02T09:11:00.000Z",
+   "articles90": 20,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2027-01-02T09:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,46 +76,14 @@
    ]
   },
   {
-   "keyword": "정부 유가 금융시장 점검",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 26,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2027-01-02T09:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정부, 유가·금융시장 24시간 점검…휘발유 최고가격제 재도입 검토",
-     "press": "kbmaeil.com",
-     "publishedAt": "2027-01-02T10:40:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20270102500151"
-    },
-    {
-     "title": "정부, 휘발유 최고가격제 재도입 검토…중동 전운에 비상대응 돌입",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-02T10:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173335?sid=101"
-    },
-    {
-     "title": "정부 \"중동 상황 엄중… 시장 급변 시 신속 조치\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2027-01-02T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000975078?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "미국 호르무즈 지원 중단",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2027-01-02T09:15:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2027-01-02T09:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -104,38 +104,6 @@
      "press": "newsclaim.co.kr",
      "publishedAt": "2027-01-02T10:14:00.000Z",
      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089766"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 장관 제주 방제작업",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2027-01-02T09:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 행안부 장관, 디엘 앰버호 기름유출 피해 제주 긴급 방문... 새해...",
-     "press": "public25.com",
-     "publishedAt": "2027-01-02T10:28:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=61582"
-    },
-    {
-     "title": "기름 범벅 된 제주 해안…김장훈도 두 팔 걷었다",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-02T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278250?sid=102"
-    },
-    {
-     "title": "한준호 장관, 고압세척기 활용 방제작업 점검",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-02T10:13:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000192"
     }
    ]
   },
@@ -168,6 +136,38 @@
      "press": "joongang.co.kr",
      "publishedAt": "2027-01-02T10:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003576840?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 장관 제주 방제작업",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T09:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 장관, 제주 기름 유출 현장 찾아...방제 작업 참여",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-02T10:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455267?sid=102"
+    },
+    {
+     "title": "한준호 행안부 장관, 디엘 앰버호 기름유출 피해 제주 긴급 방문... 새해...",
+     "press": "public25.com",
+     "publishedAt": "2027-01-02T10:28:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=61582"
+    },
+    {
+     "title": "기름 범벅 된 제주 해안…김장훈도 두 팔 걷었다",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-02T10:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278250?sid=102"
     }
    ]
   },
@@ -209,13 +209,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2027-01-02T09:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한 달간 13명이었는데 하루 만에 42명⋯새해 첫날 산에서 무슨 일이?",
+     "press": "kormedi.com",
+     "publishedAt": "2027-01-02T10:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/296/0000109352?sid=103"
+    },
     {
      "title": "새해 첫날 몰아친 강추위…한랭질환자 올겨울 하루 최다 [세상&]",
      "press": "biz.heraldcorp.com",
@@ -227,12 +233,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2027-01-02T09:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012324816?sid=102"
-    },
-    {
-     "title": "새해 첫날 한랭질환자 53명 최다 발생‥올겨울 총 177명 집계",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-02T09:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545892?sid=102"
     }
    ]
   }
