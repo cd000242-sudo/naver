@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T14:02:09.323Z",
+ "builtAt": "2027-01-02T14:12:12.816Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,48 +8,135 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "공명 박보영 열애 인정",
+   "keyword": "이재용 사장단 만찬",
    "sources": [
-    "nate",
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T12:41:00.000Z",
+   "articles90": 13,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2027-01-02T12:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"식장 알아보고 다닌다고\" 박보영♥공명, 열애 인정 두 달 전 결혼설?",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-02T13:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004480396"
+     "title": "이재용 회장, 신년 사장단 만찬…미래 사업 경쟁력 강화 당부",
+     "press": "jasm.co.kr",
+     "publishedAt": "2027-01-02T14:00:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/329754/?sc=Naver"
     },
     {
-     "title": "\"박보영♥공명, 결혼식장 보러 다녀\"…2달 전 카톡 대화 재조명 [MD이슈...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2027-01-02T13:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004137933"
+     "title": "이재용, 삼성 사장단과 신년 만찬…AI·로봇 등 미래 사업 경쟁력 강화...",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-02T13:58:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794347"
     },
     {
-     "title": "‘열애 인정’ 박보영♥공명, 벌써 결혼설까지…두 달 앞서 나온 예식장...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-02T13:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291373"
+     "title": "이재용, 삼성 사장단과 신년 만찬…새해 첫 경영 행보",
+     "press": "biz.chosun.com",
+     "publishedAt": "2027-01-02T13:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001215305?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "살림남 박서진",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T13:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'작가' 박서진, 솔비·하정우와 나란히 밀라노 진출..임영웅과 과거 회...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2027-01-02T14:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003499735"
+    },
+    {
+     "title": "이요원, 50대 남편 갱년기 고백 \"힘들어해 전용 의자도 마련\"(살림남) [...",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-02T14:06:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110667725126"
+    },
+    {
+     "title": "박서진, 임영웅 고구마 팔던 시절 회상 “서로 잘 돼서 모른 척하지 말...",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-02T13:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005661395"
+    }
+   ]
+  },
+  {
+   "keyword": "허성범",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T12:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'공개 열애' 허성범, 괜히 손하트 날렸다가…\"오해할 짓, 미안하다\" ('아...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-02T13:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791588"
+    },
+    {
+     "title": "'공개 열애' 허성범, 이미주 러브라인 시도에 선 그었다 \"미안\" ('아형')...",
+     "press": "mhnse.com",
+     "publishedAt": "2027-01-02T13:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000503977"
+    },
+    {
+     "title": "허성범 공개 열애 중인데‥이미주, 손하트에 플러팅 오해하고 심쿵(아형...",
+     "press": "newsen.com",
+     "publishedAt": "2027-01-02T12:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001202311"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 950,
-  "matched": 493,
-  "avgLeadMin": 665,
+  "flagged": 953,
+  "matched": 497,
+  "avgLeadMin": 660,
   "recent": [
+   {
+    "keyword": "이란, 美·이스라엘 공습에 반격 중!",
+    "hitKeyword": "이스라엘 전역 공습경보",
+    "hitAt": "2027-01-02T23:00:00+09:00",
+    "leadMin": 390
+   },
+   {
+    "keyword": "아는 형님 허성범",
+    "hitKeyword": "아는 형님 AI 특집",
+    "hitAt": "2027-01-02T23:00:00+09:00",
+    "leadMin": 58
+   },
+   {
+    "keyword": "공명 박보영 열애 중",
+    "hitKeyword": "박보영 공명 열애 인정",
+    "hitAt": "2027-01-02T23:00:00+09:00",
+    "leadMin": 48
+   },
+   {
+    "keyword": "공명 박보영 열애 인정",
+    "hitKeyword": "박보영 공명 열애 인정",
+    "hitAt": "2027-01-02T23:00:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "삼성 사장단 만찬",
     "hitKeyword": "삼성 사장단 신년 만찬",
@@ -85,30 +172,6 @@
     "hitKeyword": "미국 초대형 폭탄 투하",
     "hitAt": "2027-01-02T22:00:00+09:00",
     "leadMin": 149
-   },
-   {
-    "keyword": "정부 휘발유 가격제 재도입 논의",
-    "hitKeyword": "최고가격제 재도입 검토",
-    "hitAt": "2027-01-02T22:00:00+09:00",
-    "leadMin": 79
-   },
-   {
-    "keyword": "이란 바게리 사망 확인",
-    "hitKeyword": "이란 핵협상 대표 사망",
-    "hitAt": "2027-01-02T22:00:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "판결",
-    "hitKeyword": "특수강간 퇴학 취소 판결",
-    "hitAt": "2027-01-02T21:30:00+09:00",
-    "leadMin": 4729
-   },
-   {
-    "keyword": "한준호 장관, 제주 기름유출 방제 진행",
-    "hitKeyword": "제주 기름 유출 방제",
-    "hitAt": "2027-01-02T21:30:00+09:00",
-    "leadMin": 220
    }
   ]
  }
