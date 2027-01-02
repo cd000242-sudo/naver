@@ -92,6 +92,11 @@ const SHOPPING: ShapeDeck = {
   voices: [
     '깐깐한 사람인데 이 물건 앞에서는 신난 게 티가 난다', '좋아하는 대목에서 말이 빨라지고 길어진다', '짧은 혼잣말이 두어 번 끼어든다', '하나를 대놓고 편든다. 다른 옵션을 왜 걸렀는지까지 말한다',
   ],
+  // [2027-01-02 owner] 207 of 256 saved headings ended like speech ("블랙은 ~ 색이에요"). All end on a name now, each post in its own mix.
+  heads: [
+    '맨 뒤 이름에 “ ” 를 두른 것 둘, 나머지는 그냥 이름씨로 끝', '맨 뒤 이름에 “ ” 를 두른 것 하나, "~할까"로 짧게 묻는 것 하나, 나머지는 이름씨로 끝',
+    '맨 뒤 이름에 “ ” 를 두른 것 하나, 나머지는 이름씨로 끝', '맨 뒤 이름에 “ ” 를 두른 것 둘, 하나는 서너 낱말로 짧다',
+  ],
   // None of these may read as "I bought it".
   picks: ['골라 드리면', '하나만 고르라면', '고민되면 이쪽', '저라면 이걸 권해요', '딱 하나만 담는다면', '망설이는 분은 이걸로'],
   // The legal meaning (a listed price that may differ by option) stays; ten posts must not carry the same two sentences.

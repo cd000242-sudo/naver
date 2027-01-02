@@ -5,6 +5,7 @@
  * change and the others still apply. The draft is always a valid fallback.
  */
 import { findOwnUseClaims } from '../affiliatePickerVoice.js';
+import { endsLikeTalk } from '../headingStyleRepair.js';
 import { clashProblem, leavesOpenClause } from './deskClash.js';
 import { countRelayEnds } from './deskHabits.js';
 import { countedKeys, isPriceGap, numberProblem, numbersOf } from './deskNumbers.js';
@@ -210,6 +211,7 @@ export function applyDeskEdits(
       if (traded.has(heading.id)) { skip('견주던 상품을 바꾸려던 소제목'); continue; }
       const next = edit.replace.replace(/^#+\s*/, '').replace(/\s+/g, ' ').trim();
       if (next.length < 5 || next.length > 45) { skip(`소제목 길이 ${next.length}자`); continue; }
+      if (ctx.mode === 'affiliate' && endsLikeTalk(next)) { skip('본문 말투 소제목'); continue; }
       headings = { ...headings, [heading.id]: next }; used.push(edit); continue;
     }
     const spots = editable.map((s) => ({ id: s.id, text: texts.get(s.id) ?? '', spot: locate(texts.get(s.id) ?? '', edit.find) })).filter((s) => s.spot);

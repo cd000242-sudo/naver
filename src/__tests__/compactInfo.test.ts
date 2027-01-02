@@ -113,7 +113,8 @@ describe('the headings a person would write', () => {
     const calls = generator.match(/await repairHeadingsBeforeFinalize\([^)]*\)/gu) ?? [];
     expect(calls).toHaveLength(4);
     expect(calls.every((call) => call.endsWith(', source, compactMode)'))).toBe(true);
-    expect(generator).toMatch(/if \(writtenByHand\) return;/u);
+    // Shopping headings are mended unless the person gave their own instruction (owner, 2027-01-02).
+    expect(generator).toMatch(/if \(writtenByHand && \(source\.contentMode !== 'affiliate' \|\| String\(source\.customPrompt \|\| ''\)\.trim\(\)\)\) return;/u);
   });
 });
 

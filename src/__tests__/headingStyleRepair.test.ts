@@ -19,11 +19,13 @@ describe('문장형 소제목 보정', () => {
     { title: '거창에서는 노을까지 기다려도 돼요', content: 'c' },
   ];
 
-  it('문장형 소제목만 고른다 · 쇼핑 모드는 제외', () => {
+  it('문장형 소제목만 고른다 · 사진 글은 제외', () => {
     expect(collectSentenceStyleHeadingIndexes(headings)).toEqual([1, 2]);
     expect(isHeadingRepairEligibleMode('seo')).toBe(true);
     expect(isHeadingRepairEligibleMode('custom')).toBe(true);
-    expect(isHeadingRepairEligibleMode('affiliate')).toBe(false);
+    // [2027-01-02 사장님] 쇼핑도 대상이다 — 저장본 256개 중 207개가 "~이에요" 꼴이었고, 이름을 뒤에 놓는 꼴을 원하셨다.
+    expect(isHeadingRepairEligibleMode('affiliate')).toBe(true);
+    expect(isHeadingRepairEligibleMode('image-narrative')).toBe(false);
     // [2026-09-04 실측 24편] 홈판도 대상이다 — 계약이 허용한 서술형 이정표가 편당 4/5까지 늘어 전부 같은 꼴이 됐다.
     expect(isHeadingRepairEligibleMode('homefeed')).toBe(true);
   });
@@ -45,7 +47,7 @@ describe('문장형 소제목 보정', () => {
     expect(ok.headings.map((h) => h.title)).toEqual(['9월 꽃구경 국내여행지의 순서', '출발 전 개화·혼잡 확인 포인트', '거창 노을까지 보는 동선']);
     const failed = await repairSentenceStyleHeadings({ headings }, { mode: 'custom' }, { complete: async () => { throw new Error('OpenAI 500'); } });
     expect(failed).toEqual({ headings });
-    const shop = await repairSentenceStyleHeadings({ headings }, { mode: 'affiliate' }, { complete: async () => '["x","y"]' });
+    const shop = await repairSentenceStyleHeadings({ headings }, { mode: 'image-narrative' }, { complete: async () => '["x","y"]' });
     expect(shop).toEqual({ headings });
   });
 });

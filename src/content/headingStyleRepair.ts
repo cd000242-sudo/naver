@@ -3,8 +3,9 @@
  * kept slipping through the prompt contract; the generator only warned. For search-driven modes
  * (seo / custom / mate / business / homefeed) a heading is a noun phrase or a short question, so
  * offending titles are rewritten once by the engine the user selected (the same route the
- * paraphrase analysis uses — never another vendor's key). Affiliate is excluded — its
- * first-person voice allows sentence headings on purpose.
+ * paraphrase analysis uses — never another vendor's key).
+ * [2027-01-02 owner] Affiliate was excluded for its first-person voice; 207 of 256 saved headings ended like speech and the owner
+ * asked for the name at the end instead (얼룩이 앉아도 눈이 덜 가는 색 “블랙”), so shopping headings are mended as well.
  *
  * [2026-09-04 measured, 24 posts] Homefeed was excluded outright because its contract allows
  * sentence signposts ("이 조건에서 갈립니다"). The measurement says the allowance became the rule:
@@ -36,9 +37,18 @@ export interface HeadingLike {
  */
 export function isHeadingRepairEligibleMode(mode: unknown): boolean {
   const value = String(mode || '').trim();
-  if (value === 'affiliate' || value === 'image-narrative') return false;
+  if (value === 'image-narrative') return false;
   return value.length > 0;
 }
+
+/** Spoken endings the search-mode check lets through ("순하거든요", "손이 자꾸 가요"). Things whose name ends in 요 are not speech. */
+export function endsLikeTalk(title: string): boolean {
+  const cleaned = String(title || '').trim().replace(/[.!?~\s]+$/u, '');
+  if (/(?:담요|필요|수요|중요|주요|개요|동요|민요)$/u.test(cleaned)) return false;
+  return /[가-힣](?:요|죠)$/u.test(cleaned) || isSentenceStyleHeadingTitle(cleaned);
+}
+
+const isAffiliate = (mode: unknown): boolean => String(mode || '').trim() === 'affiliate';
 
 /** Sentence-style headings a mode may keep. Homefeed keeps a minority; search modes keep none. */
 export function sentenceStyleAllowance(mode: unknown, total: number): number {
@@ -85,7 +95,7 @@ export function selectHeadingRepairTargets(headings: readonly HeadingLike[], mod
     .filter(({ title }) => title.length > 0 && isFragmentHeadingTitle(title) && (!homefeed || title.length <= HOMEFEED_FRAGMENT_MAX_CHARS))
     .map(({ index }) => index);
   const sentences = titled
-    .filter(({ title }) => title.length > 0 && isSentenceStyleHeadingTitle(title) && !isFragmentHeadingTitle(title))
+    .filter(({ title }) => title.length > 0 && (isAffiliate(mode) ? endsLikeTalk(title) : isSentenceStyleHeadingTitle(title)) && !isFragmentHeadingTitle(title))
     .map(({ index }) => index);
   const excess = sentences.slice(sentenceStyleAllowance(mode, titled.length));
   return [...fragments, ...excess].sort((a, b) => a - b);
@@ -94,6 +104,15 @@ export function selectHeadingRepairTargets(headings: readonly HeadingLike[], mod
 export function buildHeadingRepairPrompt(titles: readonly string[], keyword: string, mode?: unknown): string {
   const list = titles.map((title, index) => `${index + 1}. ${title}`).join('\n');
   const isHomefeed = String(mode || '').trim() === 'homefeed';
+  if (isAffiliate(mode)) return [
+    '다음은 쇼핑 글의 소제목인데 본문처럼 말끝("~이에요", "~해요", "~거든요")으로 끝나 눈에 안 걸린다. 말끝을 떼고 다시 써라.',
+    '- 벌어지는 일이나 궁금한 것을 앞에, 그 주인공(색, 부품, 종류)의 이름을 맨 뒤에 놓는다. 예: "블랙은 얼룩이 앉아도 눈이 덜 가는 색이에요" → "얼룩이 앉아도 눈이 덜 가는 색 “블랙”"',
+    '- 이름을 따옴표(“ ”)로 묶는 것은 많아야 둘이다. 나머지는 따옴표 없이 이름씨로 끝낸다. 예: "장갑 낀 손으로 여닫는 벨크로 덮개"',
+    `- 뜻은 그대로. 새 정보를 보태지 않는다. 8~${MAX_TITLE_CHARS + 4}자. 번호와 순서를 지킨다.`,
+    '- 출력은 JSON 배열 하나만: ["소제목1", "소제목2", ...]. 소제목 안의 따옴표는 “ ” 만 쓴다.',
+    '',
+    list,
+  ].join('\n');
   return [
     '다음은 블로그 글의 소제목인데 문장처럼 끝나거나 앞이 잘려("의 출발점"처럼 조사로 시작) 소제목으로 어색하다. 각각을 다시 써라.',
     isHomefeed
@@ -110,7 +129,7 @@ export function buildHeadingRepairPrompt(titles: readonly string[], keyword: str
   ].filter(Boolean).join('\n');
 }
 
-export function parseHeadingRepairResponse(raw: string, expectedCount: number): string[] | null {
+export function parseHeadingRepairResponse(raw: string, expectedCount: number, mode?: unknown): string[] | null {
   const text = String(raw || '').trim();
   const start = text.indexOf('[');
   const end = text.lastIndexOf(']');
@@ -123,7 +142,7 @@ export function parseHeadingRepairResponse(raw: string, expectedCount: number): 
   }
   if (!Array.isArray(parsed) || parsed.length !== expectedCount) return null;
   const titles = parsed.map((value) => String(value || '').replace(/^\s*\d+[.)]\s*/, '').replace(/[.!?。]+$/u, '').trim());
-  const valid = titles.every((title) => title.length >= 4 && title.length <= MAX_TITLE_CHARS + 4 && !isSentenceStyleHeadingTitle(title) && !isFragmentHeadingTitle(title));
+  const valid = titles.every((title) => title.length >= 4 && title.length <= MAX_TITLE_CHARS + 4 && !(isAffiliate(mode) ? endsLikeTalk(title) : isSentenceStyleHeadingTitle(title)) && !isFragmentHeadingTitle(title));
   return valid ? titles : null;
 }
 
@@ -146,7 +165,7 @@ export async function repairSentenceStyleHeadings<T extends { headings?: readonl
   const log = deps.log ?? (() => undefined);
   try {
     const raw = await deps.complete(buildHeadingRepairPrompt(titles, String(options.keyword || '').trim(), options.mode));
-    const repaired = parseHeadingRepairResponse(raw, titles.length);
+    const repaired = parseHeadingRepairResponse(raw, titles.length, options.mode);
     if (!repaired) {
       log(`[HeadingRepair] ⚠️ 응답을 쓸 수 없어 원래 소제목 유지 (${titles.length}개)`);
       return content;

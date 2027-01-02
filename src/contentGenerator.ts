@@ -1557,7 +1557,8 @@ JSON:
 async function repairHeadingsBeforeFinalize(content: StructuredContent, source: ContentSource, writtenByHand: unknown = null): Promise<void> {
   // [2026-12-27] The one-page instruction asks for headings a person would write ("전입신고가 늦었다면 그 전에 낸 월세는 빠져요") and the
   //   desk has read them. This pass exists for the long instruction and turned exactly those into noun phrases.
-  if (writtenByHand) return;
+  // [2027-01-02] Shopping is the exception: the owner wants the name at the end, not a spoken sentence. The user's own instruction still wins.
+  if (writtenByHand && (source.contentMode !== 'affiliate' || String(source.customPrompt || '').trim())) return;
   try {
     // [2026-09-03 사장님] 보정도 사용자가 고른 엔진으로 — OpenAI 키를 박아 쓰지 않는다. 고른 엔진의 키/구독이
     //   없으면 건너뛴다(다른 벤더로 조용히 넘어가지 않는다).
