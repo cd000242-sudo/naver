@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T05:28:45.061Z",
+ "builtAt": "2027-01-02T05:38:49.723Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "불",
@@ -16,14 +16,14 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 3,
+   "recent20": 2,
    "press": 9,
    "firstArticleAt": "2027-01-02T04:13:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[美 이란 재공격]사우디·UAE·요르단 등 피격…\"불길엔 국경 없다\"(종합...",
+     "title": "[美 이란 재공격]사우디·UAE·요르단 등 확전…\"불길엔 국경 없다\"(종합...",
      "press": "newsis.com",
      "publishedAt": "2027-01-02T05:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014420183?sid=104"
@@ -43,61 +43,28 @@
    ]
   },
   {
-   "keyword": "청년",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-02T04:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청년 첫 주택 취득세 300만원까지 감면…오피스텔도 포함",
-     "press": "sentv.co.kr",
-     "publishedAt": "2027-01-02T05:14:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202701020020"
-    },
-    {
-     "title": "국민의힘 “김어준, 꼰대식 청년 조롱…무자격자의 비루한 지적질”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-02T05:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744353?sid=100"
-    },
-    {
-     "title": "[2027년 청년농 지원정책] 후계농육성자금, 선발평가 절차 없이 배정",
-     "press": "nongmin.com",
-     "publishedAt": "2027-01-02T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/662/0000111859?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "외교부 재외국민 대책회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 4,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2027-01-02T04:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "외교부 \"중동 충돌 확산 우려… 우리 국민 피해 없어\"",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T05:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463057"
+    },
+    {
      "title": "외교부 \"美, 이란 공습 동향 예의주시…평화 회복 희망\"",
      "press": "view.asiae.co.kr",
      "publishedAt": "2027-01-02T05:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005863456?sid=104"
-    },
-    {
-     "title": "외교부 “이란 상황 예의주시...우리 국민 피해 없어”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2027-01-02T05:20:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2667621"
     },
     {
      "title": "외교부 \"평화 회복 희망…우려 갖고 예의주시\"",
@@ -112,13 +79,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2027-01-02T04:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "영하 4도에 인천 논현동 정전…승강기 갇힌 7명 구조",
+     "press": "dailian.co.kr",
+     "publishedAt": "2027-01-02T05:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003173300?sid=102"
+    },
     {
      "title": "인천 논현동 일대 정전...5천여 세대 한때 불편",
      "press": "ytn.co.kr",
@@ -130,44 +103,39 @@
      "press": "kgnews.co.kr",
      "publishedAt": "2027-01-02T05:02:00.000Z",
      "link": "https://www.kgnews.co.kr/news/article.html?no=925897"
-    },
-    {
-     "title": "인천 남동구 논현동에 정전‥\"승강기 갇혀\" 7명 구조",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2027-01-02T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545881?sid=102"
     }
    ]
   },
   {
-   "keyword": "이란 포르도 핵시설 공격받아",
+   "keyword": "청년",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T04:55:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2027-01-02T04:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이란 “포르도 핵시설 공습 받아…주민 위협할 방사능 위험은 없어”",
-     "press": "hani.co.kr",
-     "publishedAt": "2027-01-02T05:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002839633?sid=104"
+     "title": "비정규직 비중 상승…고령화·청년 정규직 감소",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T05:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942100?sid=101"
     },
     {
-     "title": "[美 이란공격 재개] 이란, 중동 곳곳에 대대적 보복…8개월여만 전면 확...",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-02T05:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532203?sid=104"
+     "title": "청년 첫 주택 취득세 300만원까지 감면…오피스텔도 포함",
+     "press": "sentv.co.kr",
+     "publishedAt": "2027-01-02T05:14:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202701020020"
     },
     {
-     "title": "이란 \"포르도 핵시설 공격받아\"…고농축 우라늄 행방은 미확인",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-02T04:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173292?sid=104"
+     "title": "국민의힘 “김어준, 꼰대식 청년 조롱…무자격자의 비루한 지적질”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2027-01-02T05:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002744353?sid=100"
     }
    ]
   },
@@ -204,44 +172,13 @@
    ]
   },
   {
-   "keyword": "박지수 부상, 박소희 대체 출전",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T04:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘어깨 부상’ 박지수, 결국 올스타전 불참… 박소희 대체 선발",
-     "press": "sportsworldi.com",
-     "publishedAt": "2027-01-02T05:10:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/396/0000765418"
-    },
-    {
-     "title": "WKBL 올스타전, 부상 이탈한 박지수 대신 박소희 합류",
-     "press": "rookie.co.kr",
-     "publishedAt": "2027-01-02T04:16:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/398/0000107663"
-    },
-    {
-     "title": "[농구] KB 박지수, 부상으로 여자농구 올스타전 불참… 박소희 대체 선...",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T04:12:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463040"
-    }
-   ]
-  },
-  {
    "keyword": "박보영과 공명, 4세 연상연하 호감 발전",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-02T04:20:00.000Z",
    "exclusive": false,
@@ -271,68 +208,68 @@
  "hitRate": {
   "days": 7,
   "flagged": 851,
-  "matched": 406,
-  "avgLeadMin": 582,
+  "matched": 415,
+  "avgLeadMin": 574,
   "recent": [
+   {
+    "keyword": "이엘 라디오",
+    "hitKeyword": "이엘 라디오DJ 안정감",
+    "hitAt": "2027-01-02T14:30:00+09:00",
+    "leadMin": 836
+   },
+   {
+    "keyword": "성시경의 고막남친",
+    "hitKeyword": "고막남친 자체 최고 시청률",
+    "hitAt": "2027-01-02T14:30:00+09:00",
+    "leadMin": 303
+   },
+   {
+    "keyword": "모즈타바 하메네이 암살 시도",
+    "hitKeyword": "모즈타바 사망 가능성",
+    "hitAt": "2027-01-02T14:30:00+09:00",
+    "leadMin": 142
+   },
+   {
+    "keyword": "강원FC 손휘 영입",
+    "hitKeyword": "강원FC 손휘 영입",
+    "hitAt": "2027-01-02T14:30:00+09:00",
+    "leadMin": 142
+   },
+   {
+    "keyword": "모즈타바 암살 시도",
+    "hitKeyword": "모즈타바 사망 가능성",
+    "hitAt": "2027-01-02T14:30:00+09:00",
+    "leadMin": 112
+   },
+   {
+    "keyword": "원자력청 포르도",
+    "hitKeyword": "포르도 핵시설 피격",
+    "hitAt": "2027-01-02T14:30:00+09:00",
+    "leadMin": 82
+   },
+   {
+    "keyword": "포르도 핵시설 피격",
+    "hitKeyword": "포르도 핵시설 피격",
+    "hitAt": "2027-01-02T14:30:00+09:00",
+    "leadMin": 52
+   },
+   {
+    "keyword": "박보영과 공명 열애 인정",
+    "hitKeyword": "박보영 공명 열애",
+    "hitAt": "2027-01-02T14:30:00+09:00",
+    "leadMin": 21
+   },
+   {
+    "keyword": "이란 포르도 핵시설 공격받아",
+    "hitKeyword": "포르도 핵시설 피격",
+    "hitAt": "2027-01-02T14:30:00+09:00",
+    "leadMin": 1
+   },
    {
     "keyword": "손경식 신년사",
     "hitKeyword": "SK하이닉스 신년사",
     "hitAt": "2027-01-02T13:30:00+09:00",
     "leadMin": 5794
-   },
-   {
-    "keyword": "대통령 신년사 양극화",
-    "hitKeyword": "SK하이닉스 신년사",
-    "hitAt": "2027-01-02T13:30:00+09:00",
-    "leadMin": 907
-   },
-   {
-    "keyword": "sk하이닉스",
-    "hitKeyword": "SK하이닉스 신년사",
-    "hitAt": "2027-01-02T13:30:00+09:00",
-    "leadMin": 283
-   },
-   {
-    "keyword": "곽노정 SK하이닉스 사장 변화 속도를 높여야",
-    "hitKeyword": "SK하이닉스 신년사",
-    "hitAt": "2027-01-02T13:30:00+09:00",
-    "leadMin": 122
-   },
-   {
-    "keyword": "훈련 중 부상 2주 만에 사망",
-    "hitKeyword": "브라질 공격수 부상 사망",
-    "hitAt": "2027-01-02T13:30:00+09:00",
-    "leadMin": 62
-   },
-   {
-    "keyword": "문재인 사저 예방한 민주당 지도부",
-    "hitKeyword": "이란 지도부 회의 공습",
-    "hitAt": "2027-01-02T13:00:00+09:00",
-    "leadMin": 1099
-   },
-   {
-    "keyword": "문재인 전 대통령 예방한 민주당 지도부",
-    "hitKeyword": "이란 지도부 회의 공습",
-    "hitAt": "2027-01-02T13:00:00+09:00",
-    "leadMin": 1059
-   },
-   {
-    "keyword": "미국 이란 공격",
-    "hitKeyword": "미국 이란 공습 재개",
-    "hitAt": "2027-01-02T13:00:00+09:00",
-    "leadMin": 22
-   },
-   {
-    "keyword": "미국 이란 공격 재개",
-    "hitKeyword": "미국 이란 공습 재개",
-    "hitAt": "2027-01-02T13:00:00+09:00",
-    "leadMin": 2
-   },
-   {
-    "keyword": "IFRS17 도입 점검회의",
-    "hitKeyword": "원유 비상수급 점검회의",
-    "hitAt": "2027-01-02T12:30:00+09:00",
-    "leadMin": 7017
    }
   ]
  }
