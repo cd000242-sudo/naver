@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T07:29:38.748Z",
+ "builtAt": "2027-01-02T07:39:42.282Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "미국 이란 공습",
    "sources": [
     "nate"
    ],
-   "articles90": 77,
-   "recent20": 42,
-   "press": 52,
-   "firstArticleAt": "2027-01-02T06:48:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "美·이스라엘, 이란 최고지도자 겨냥 대공습…8개월 만에 다시 불붙은 ...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-02T07:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744371?sid=104"
-    },
-    {
-     "title": "이란 대통령 \"정부, 군과 혼연일체해 승리할 것...침략자들에 압도적 대...",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-02T07:26:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000130"
-    },
-    {
-     "title": "美 \"이란발 탄저균 텔아비브 공격시 2만명 사망\" 시나리오 공개",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-02T07:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532321?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 대통령 대응 경고",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 23,
-   "recent20": 5,
-   "press": 21,
-   "firstArticleAt": "2027-01-02T06:10:00.000Z",
+   "articles90": 69,
+   "recent20": 35,
+   "press": 47,
+   "firstArticleAt": "2027-01-02T07:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美·이스라엘, 이란 최고지도자 겨냥 대공습…8개월 만에 다시 불붙은 ...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-02T07:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744371?sid=104"
+     "title": "美 '이란 공습 재개'에 국내서 규탄 목소리…\"전쟁범죄\" \"야만적 침략\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2027-01-02T07:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000145515?sid=102"
     },
     {
-     "title": "미군 초대형 폭탄 동원에 이란 보복 선언…세계 경제 초비상",
-     "press": "4th.kr",
-     "publishedAt": "2027-01-02T07:20:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125375"
+     "title": "[美이란재공습] 이란 대통령 \"파괴적 대응할 것…국민 의지 꺾이지 않아...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-02T07:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433859?sid=104"
     },
     {
-     "title": "美·이스라엘 이란 재공격에 유가 재급등 우려..국제 항공 운항 지연·결...",
-     "press": "getnews.co.kr",
-     "publishedAt": "2027-01-02T07:18:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892704"
+     "title": "美 “이란 생물무기 공격 땐 텔아비브서 2만명 넘게 사망”…가상 시나...",
+     "press": "sedaily.com",
+     "publishedAt": "2027-01-02T07:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004698848?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이란 대통령 파괴적 대응",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 38,
+   "recent20": 13,
+   "press": 34,
+   "firstArticleAt": "2027-01-02T06:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[美이란재공습] 이란 대통령 \"파괴적 대응할 것…국민 의지 꺾이지 않아...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-02T07:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433859?sid=104"
+    },
+    {
+     "title": "이란 대통령 \"파괴적으로 대응할 것\"…美·이스라엘에 항전 다짐",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-02T07:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462933?sid=102"
+    },
+    {
+     "title": "이란 대통령 “침략자들에 파괴적으로 대응” 보복 예고",
+     "press": "segye.com",
+     "publishedAt": "2027-01-02T07:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004187631?sid=104"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 33,
+   "articles90": 30,
    "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2027-01-02T06:01:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2027-01-02T06:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "얼어붙는 강추위에도...새해 첫 주말 대법원장 탄핵 찬반 집회",
+     "press": "munhwa.com",
+     "publishedAt": "2027-01-02T07:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002844026?sid=102"
+    },
     {
      "title": "조희대 탄핵 놓고 갈라진 광장…영하 한파 속 새해 첫 주말 도심",
      "press": "sedaily.com",
@@ -97,27 +103,91 @@
      "press": "yna.co.kr",
      "publishedAt": "2027-01-02T07:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016532288?sid=102"
-    },
-    {
-     "title": "조희대 측 직무정지 가처분 검토…탄핵소추단 “시간 끌어 각하 노리나...",
-     "press": "kukinews.com",
-     "publishedAt": "2027-01-02T07:08:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202701020009?mtm_campaign=naver"
     }
    ]
   },
   {
-   "keyword": "청해부대 임무 확대",
+   "keyword": "김규하 합참의장 최전방 점검",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2027-01-02T06:03:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2027-01-02T06:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김규하 합참의장, 새해 첫 최전방 점검…\"도발 시 단호히 대응\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2027-01-02T07:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000197232?sid=102"
+    },
+    {
+     "title": "김규하 합참의장, 새해 첫 전방 점검은 동부전선 GP·GOP… \"현장서 작전...",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T07:19:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000128"
+    },
+    {
+     "title": "김규하 합참의장, 새해 최전방 부대 대비 태세 점검",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2027-01-02T07:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985196?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 비판",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2027-01-02T06:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보]장동혁 “대법원장 탄핵 즉각 기각해야…지금 정권이 하는 일은 ...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2027-01-02T07:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001241975?sid=100"
+    },
+    {
+     "title": "장동혁 \"이 대통령, 지금 하는 일이 딱 패륜\"…충북서 규탄대회",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-02T06:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414820?sid=100"
+    },
+    {
+     "title": "장동혁, 새해 벽두부터 이 대통령 맹폭...K-보너스.탄핵 싸잡아 \"지금 하...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2027-01-02T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000089028?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "청해부대 파병 보류 요구",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T06:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "與, 청해부대 우회 파병 철회 요구에 \"호르무즈 진출 아냐\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2027-01-02T07:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000567318?sid=100"
+    },
     {
      "title": "혁신·진보 \"청해부대 작전 보류해야\"…與 \"호르무즈 진출 아냐\"",
      "press": "shinailbo.co.kr",
@@ -125,186 +195,44 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101587"
     },
     {
-     "title": "혁신당·진보당, 美 이란 공습에 청해부대 임무 확대 보류 촉구",
-     "press": "kookje.co.kr",
-     "publishedAt": "2027-01-02T07:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000165547?sid=100"
-    },
-    {
-     "title": "조국혁신당·진보당 \"청해부대 확대 배치 중단해야…전쟁 연루 우려\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2027-01-02T07:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005863476?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "아야세 하루카 11세 연하와 결혼",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T06:01:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[IS해외연예] 아야세 하루카, 11세 연하 제시와 결혼…‘리볼버 릴리’...",
-     "press": "isplus.com",
-     "publishedAt": "2027-01-02T06:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003549546"
-    },
-    {
-     "title": "'호타루의 빛' 아야세 하루카, 11세 연하 아이돌과 결혼",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-02T06:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000528495"
-    },
-    {
-     "title": "아야세 하루카♥제시, 11세 차 커플…결혼 발표",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T06:42:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316498"
-    }
-   ]
-  },
-  {
-   "keyword": "이란, 美·이스라엘 공습에 반격 중!",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T06:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美·이스라엘, 이란 최고지도자 겨냥 대공습…8개월 만에 다시 불붙은 ...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-02T07:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744371?sid=104"
-    },
-    {
-     "title": "[美이란 재공습]정부, 1월 원유 물량 예정대로...해제 하루만 \"휘발유 최...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-02T07:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433856?sid=101"
-    },
-    {
-     "title": "“이란 점령하지 않는 한…” 美 공습에도 왜 회의론 나올까",
-     "press": "kmib.co.kr",
-     "publishedAt": "2027-01-02T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001894839?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "법원 퇴학 취소",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T06:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "특수강간 혐의로 퇴학→법원이 처분 취소 판결..이유는?",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-02T07:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433857?sid=102"
-    },
-    {
-     "title": "\"때리면 퇴학, 성폭력은 퇴학 취소?\"...학폭 징계 뒤집은 법원 판결에 '...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2027-01-02T06:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000089029?sid=102"
-    },
-    {
-     "title": "성범죄 혐의 고교생 퇴학시켰더니…법원 \"징계 위법\" 판결 논란",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T06:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420240?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "전북 박철우 영입 성공",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T06:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'벤투호' 새 시즌 전력 보강…전북 현대, 측면 멀티 자원 박철우 영입",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-02T07:15:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/079/0004226044"
-    },
-    {
-     "title": "[오피셜]'4부 리거'에서 '벤투 제자'로! 왼쪽 풀백 고민이던 전북, '도전...",
-     "press": "sportschosun.com",
+     "title": "청해부대 파병 철회 요구에…與 “우리 상선 보호하는 역할”",
+     "press": "donga.com",
      "publishedAt": "2027-01-02T06:58:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/076/0004480363"
-    },
-    {
-     "title": "'약점인 측면 제대로 보강했다!' 전북현대 박철우 영입 \"녹색 유니폼 입...",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-02T06:27:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/109/0005661287"
-    }
-   ]
-  },
-  {
-   "keyword": "충남 아산 fc",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2027-01-02T06:02:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오피셜] 충남아산에 '천군만마가 돌아왔다...이은범 군 전역-김정현 임...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2027-01-02T06:38:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/413/0000229121"
-    },
-    {
-     "title": "[단독] 변성환 감독과 다시 함께...김지호, 수원 떠나 충남아산 이적! 안...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2027-01-02T06:35:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/413/0000229120"
-    },
-    {
-     "title": "전북 현대, 수원FC 풀백 박철우 영입 완료",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T06:02:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316487"
+     "link": "https://n.news.naver.com/mnews/article/020/0003774119?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 879,
-  "matched": 426,
-  "avgLeadMin": 587,
+  "flagged": 882,
+  "matched": 430,
+  "avgLeadMin": 582,
   "recent": [
+   {
+    "keyword": "그라운드 공명, 한효주 복귀 결정",
+    "hitKeyword": "공명 한효주 계약 난관",
+    "hitAt": "2027-01-02T16:30:00+09:00",
+    "leadMin": 282
+   },
+   {
+    "keyword": "트럼프 이란 지도자 사망 가능성",
+    "hitKeyword": "하메네이 사망 가능성",
+    "hitAt": "2027-01-02T16:30:00+09:00",
+    "leadMin": 41
+   },
+   {
+    "keyword": "아야세 하루카 11세 연하와 결혼",
+    "hitKeyword": "아야세 하루카 결혼",
+    "hitAt": "2027-01-02T16:30:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "법원 퇴학 취소",
+    "hitKeyword": "법원 특수강간 퇴학 취소",
+    "hitAt": "2027-01-02T16:30:00+09:00",
+    "leadMin": 10
+   },
    {
     "keyword": "제주 폐유 방제 활동",
     "hitKeyword": "제주 기름 유출 방제",
@@ -340,30 +268,6 @@
     "hitKeyword": "전북 현대 박철우 영입",
     "hitAt": "2027-01-02T15:30:00+09:00",
     "leadMin": 1
-   },
-   {
-    "keyword": "인천발 ktx",
-    "hitKeyword": "서울역 KTX 남성 충돌",
-    "hitAt": "2027-01-02T15:00:00+09:00",
-    "leadMin": 4399
-   },
-   {
-    "keyword": "결혼합니다 MC몽 결혼",
-    "hitKeyword": "MC몽 비공개 결혼",
-    "hitAt": "2027-01-02T15:00:00+09:00",
-    "leadMin": 313
-   },
-   {
-    "keyword": "박지수 부상, 박소희 대체",
-    "hitKeyword": "박지수 올스타전 불참",
-    "hitAt": "2027-01-02T15:00:00+09:00",
-    "leadMin": 152
-   },
-   {
-    "keyword": "박지수 부상 박소희 대체",
-    "hitKeyword": "박지수 올스타전 불참",
-    "hitAt": "2027-01-02T15:00:00+09:00",
-    "leadMin": 82
    }
   ]
  }
