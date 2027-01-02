@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T04:18:17.627Z",
+ "builtAt": "2027-01-02T04:28:21.817Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "원자력청 포르도",
+   "keyword": "박보영과 공명의 열애 중",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2027-01-02T03:15:00.000Z",
-   "exclusive": false,
+   "articles90": 37,
+   "recent20": 17,
+   "press": 29,
+   "firstArticleAt": "2027-01-02T03:00:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이란 포르도 핵시설 피격...\"방사능 위험 없어\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455156?sid=104"
+     "title": "박보영X공명, 열애 인정…\"조심스럽게, 알아가는 단계\"",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2027-01-02T04:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133619"
     },
     {
-     "title": "이란 원자력청 \"포르도 핵시설 피격…방사능 위험 없어\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2027-01-02T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000552534?sid=104"
+     "title": "박보영·공명, 열애 인정… \"호감 갖고 알아가는 중\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2027-01-02T04:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000975057"
     },
     {
-     "title": "이란 원자력청 “포르도 지하 핵시설 피격…방사능 오염 위험 없어”",
-     "press": "dt.co.kr",
-     "publishedAt": "2027-01-02T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003067298?sid=104"
+     "title": "“서로 호감 갖고 만나” 박보영♥공명 열애 인정…새해 첫 공식 커플",
+     "press": "sedaily.com",
+     "publishedAt": "2027-01-02T04:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/011/0004698824"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2027-01-02T02:58:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2027-01-02T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,15 +75,47 @@
    ]
   },
   {
+   "keyword": "아파트",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T03:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-02T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324777?sid=102"
+    },
+    {
+     "title": "동탄·기흥 규제 풍선효과…처인구 아파트 거래 37.5% 늘었다",
+     "press": "apnews.kr",
+     "publishedAt": "2027-01-02T04:06:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054838"
+    },
+    {
+     "title": "월세 4000만원 시대…서울 아파트 평균 월세도 170만원 넘었다",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2027-01-02T03:34:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519937"
+    }
+   ]
+  },
+  {
    "keyword": "박지수 부상, 박소희 대체",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T02:49:00.000Z",
-   "exclusive": true,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T03:04:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -107,14 +139,47 @@
    ]
   },
   {
+   "keyword": "정전",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T03:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-02T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324777?sid=102"
+    },
+    {
+     "title": "인천 남동구 논현동 일대 정전… 엘리베이터 갇힘 신고 잇따라",
+     "press": "incheonilbo.com",
+     "publishedAt": "2027-01-02T03:16:00.000Z",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340626"
+    },
+    {
+     "title": "한파속 인천 논현동 일대 정전…800세대 아파트 등 큰 불편",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420128?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "불",
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T02:50:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-02T03:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,7 +209,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2027-01-02T03:14:00.000Z",
    "exclusive": false,
@@ -169,140 +234,11 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549086"
     }
    ]
-  },
-  {
-   "keyword": "아파트",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T03:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "동탄·기흥 규제 풍선효과…처인구 아파트 거래 37.5% 늘었다",
-     "press": "apnews.kr",
-     "publishedAt": "2027-01-02T04:06:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054838"
-    },
-    {
-     "title": "월세 4000만원 시대…서울 아파트 평균 월세도 170만원 넘었다",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2027-01-02T03:34:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519937"
-    },
-    {
-     "title": "전 주인 빚은 면책됐는데, 경매로 산 아파트 땅 등기는 왜 못 받을까[판...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-02T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433828?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "영국 담배 판매 금지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T02:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"2009년생부터 평생 담배 구매 금지\"…초강력 금연법 통할까",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-02T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/076/0004480317?sid=102"
-    },
-    {
-     "title": "2008년생은 되고 2009년생은 평생 담배 못 산다… 새해부터 초강수 둔 '...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T03:34:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188413"
-    },
-    {
-     "title": "영국, 2009년생부터 평생 담배 못 산다",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T02:50:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798945"
-    }
-   ]
-  },
-  {
-   "keyword": "정전",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T03:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인천 남동구 논현동 일대 정전… 엘리베이터 갇힘 신고 잇따라",
-     "press": "incheonilbo.com",
-     "publishedAt": "2027-01-02T03:16:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340626"
-    },
-    {
-     "title": "한파속 인천 논현동 일대 정전…800세대 아파트 등 큰 불편",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420128?sid=102"
-    },
-    {
-     "title": "인천 논현동 일대 정전…5천여세대 한때 불편",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-02T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532157?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "제주, MF 김동현 영입",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T03:36:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[축구] 제주, 강원에서 뛴 MF 김동현 영입",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T03:50:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463028"
-    },
-    {
-     "title": "[오피셜]여름부터 세르지우가 원했다! 올 겨울 제주의 1호 영입은 '국대...",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-02T03:38:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/076/0004480314"
-    },
-    {
-     "title": "[공식발표] 'K리그1 막강 중원 완성'...제주 '국가대표 출신 MF' 김동현 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2027-01-02T03:36:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/117/0004137870"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 839,
+  "flagged": 840,
   "matched": 401,
   "avgLeadMin": 572,
   "recent": [
