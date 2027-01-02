@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T02:27:34.582Z",
+ "builtAt": "2027-01-02T02:37:37.816Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,71 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "공명",
+   "keyword": "이스라엘 이란 공습 재개",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 40,
-   "recent20": 11,
-   "press": 28,
-   "firstArticleAt": "2027-01-02T01:08:00.000Z",
+   "articles90": 87,
+   "recent20": 29,
+   "press": 58,
+   "firstArticleAt": "2027-01-02T01:40:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑",
+     "press": "munhwa.com",
+     "publishedAt": "2027-01-02T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002844000?sid=101"
+    },
+    {
+     "title": "미국·이스라엘, 이란 공습 재개…유가 충격은 월요일 개장부터",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2027-01-02T02:36:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309985"
+    },
+    {
+     "title": "연말 잘 나가던 비트코인, 해킹·이란 공습에 연초 급락",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005785916?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "공명의 열애 중입니다.",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 32,
+   "recent20": 5,
+   "press": 25,
+   "firstArticleAt": "2027-01-02T01:33:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "‘너의 그라운드’ 공명, 미라클즈 복귀 결정…한효주 알아보고도 모른...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2027-01-02T02:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001413528"
+     "title": "박보영♥공명, 2027년 새해 첫 열애설 주인공",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T02:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798938"
     },
     {
-     "title": "'4살 연상연하' 박보영♥공명, 새해 첫 열애설 터졌다 …소속사 \"확인 중...",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-02T02:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095419"
+     "title": "'4세 연상연하' 박보영·공명, 열애설…\"크리스마스이브도 함께 보내\"",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T02:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009377384"
     },
     {
-     "title": "박보영♥공명, 4세 연상연하 커플 탄생?…새해 첫 열애설",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2027-01-02T02:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001413525"
+     "title": "'함께한 작품도 없는데'…박보영♥공명 열애설, 도보 300m 아치울서 4번...",
+     "press": "jemin.com",
+     "publishedAt": "2027-01-02T02:30:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856875"
     }
    ]
   },
@@ -47,46 +81,51 @@
    "sources": [
     "google"
    ],
-   "articles90": 15,
-   "recent20": 6,
-   "press": 14,
-   "firstArticleAt": "2027-01-02T01:22:00.000Z",
+   "articles90": 19,
+   "recent20": 7,
+   "press": 17,
+   "firstArticleAt": "2027-01-02T01:48:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "정부, 오늘 오후 美 이란 공습 관련 재외국민 보호 대책회의",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T02:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420095?sid=100"
+     "title": "[속보] 트럼프 \"이란 최고지도자·혁수대 수장 회의 추정 장소 공습\"",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-02T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627658?sid=104"
     },
     {
-     "title": "[美 이란공격 재개] 외교부, 재외국민보호 대책회의로 상황점검",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-02T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532123?sid=100"
+     "title": "[속보] 트럼프 “이란 최고지도자·혁수대 수장 회의 추정 장소 공습”",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005785917?sid=104"
     },
     {
-     "title": "美 이란 공습에 새해부터 기름값 오를까… 산업부 오늘 긴급회의",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T02:16:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463012"
+     "title": "이란 공습 재개…외교부, 오늘 오후 '재외국민보호 대책회의' 개최",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2027-01-02T02:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985166?sid=102"
     }
    ]
   },
   {
    "keyword": "의료",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2027-01-02T01:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미 제이브이엠, 한국형 약국 자동화 기술 이집트로…공공의료 투약 안...",
+     "press": "e-science.co.kr",
+     "publishedAt": "2027-01-02T02:30:00.000Z",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143620"
+    },
     {
      "title": "제이브이엠, 이집트 보건의료청과 약국 자동화 MOU 체결",
      "press": "medigatenews.com",
@@ -98,91 +137,60 @@
      "press": "newstnt.com",
      "publishedAt": "2027-01-02T02:12:00.000Z",
      "link": "https://www.newstnt.com/news/articleView.html?idxno=736754"
-    },
-    {
-     "title": "서울대병원, 지역완결형 필수의료 구축·AI 전환에 역량 집중",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2027-01-02T02:08:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202701021103211760204ead0791_12"
     }
    ]
   },
   {
-   "keyword": "결혼합니다 MC몽 결혼",
+   "keyword": "폭설",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 6,
-   "recent20": 1,
+   "articles90": 7,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2027-01-02T01:10:00.000Z",
+   "firstArticleAt": "2027-01-02T01:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'파혼설 해명' MC몽, 2일 ♥비연예인 연인과 결혼...\"예쁘게 살 것\"",
-     "press": "starnewsk.com",
-     "publishedAt": "2027-01-02T02:14:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62884"
+     "title": "폭설에 선로 쪽으로 처진 나뭇가지, 가까운 역에 신고",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2027-01-02T02:36:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=435592"
     },
     {
-     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인 연인과 백년가약",
-     "press": "insight.co.kr",
-     "publishedAt": "2027-01-02T01:28:00.000Z",
-     "link": "https://www.insight.co.kr/news/588262"
+     "title": "日 내일까지 최대 90㎝ 폭설..하네다공항서만 58편 결항·지연",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-02T02:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627657?sid=104"
     },
     {
-     "title": "MC몽, 파경설 해프닝 딛고…오늘(2일) 비연예인 연인과 결혼",
-     "press": "celuvmedia.com",
-     "publishedAt": "2027-01-02T01:28:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1798851879533668007"
-    }
-   ]
-  },
-  {
-   "keyword": "인천 음주운전 버스 추돌",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T01:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인천서 음주운전 20대, 시내버스 추돌…동승자 사망",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T02:02:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798926"
-    },
-    {
-     "title": "음주운전 중 시내버스 추돌해 동승자 사망…20대 입건",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-02T01:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414774?sid=102"
-    },
-    {
-     "title": "음주 렌터카, 정차한 버스 들이받아…동승자 사망",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-02T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661099?sid=102"
+     "title": "새해벽두 한파에 폭설, 강풍...내일은 내륙에 눈",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-02T02:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455124?sid=103"
     }
    ]
   },
   {
    "keyword": "곽노정 SK하이닉스 사장 변화 속도를 높여야",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2027-01-02T01:00:00.000Z",
+   "firstArticleAt": "2027-01-02T01:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "곽노정 SK하이닉스 사장 '거안사위' 강조..HBM4E·맞춤형 메모리 속도전",
+     "press": "kpenews.com",
+     "publishedAt": "2027-01-02T02:28:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4383333"
+    },
     {
      "title": "[2027 신년사]곽노정 SK하이닉스 CEO \"AI 시대 변화 속도보다 빨라야\"",
      "press": "press9.kr",
@@ -194,12 +202,6 @@
      "press": "lawissue.co.kr",
      "publishedAt": "2027-01-02T01:20:00.000Z",
      "link": "https://www.lawissue.co.kr/view.php?ud=202701021015582570204ead0791_12"
-    },
-    {
-     "title": "[신년사] 곽노정 SK하이닉스 사장 \"AI가 세상을 바꾸는 속도보다 우리의...",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2027-01-02T01:10:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94722"
     }
    ]
   },
@@ -209,39 +211,63 @@
     "google"
    ],
    "articles90": 13,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2027-01-02T01:00:00.000Z",
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T01:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "Iran War",
-     "press": null,
-     "publishedAt": "2027-01-02T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/077/0007282198?sid=104"
-    },
-    {
-     "title": "IRAN USA CONFILICT",
-     "press": null,
-     "publishedAt": "2027-01-02T02:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/091/0010405383?sid=104"
+     "title": "Trump Declassifies Sensitive Intelligence on Iran",
+     "press": "nytimes.com",
+     "publishedAt": "2027-01-02T02:36:00.000Z",
+     "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html?partner=naver"
     },
     {
      "title": "MIDEAST ISRAEL IRAN CONFLICT",
      "press": null,
-     "publishedAt": "2027-01-02T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/091/0010405370?sid=104"
+     "publishedAt": "2027-01-02T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/091/0010405385?sid=104"
+    },
+    {
+     "title": "U.S., Israel launch fresh strikes against Iran days after U.S. attack on ...",
+     "press": "en.yna.co.kr",
+     "publishedAt": "2027-01-02T02:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532129?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 814,
-  "matched": 384,
-  "avgLeadMin": 521,
+  "flagged": 816,
+  "matched": 388,
+  "avgLeadMin": 516,
   "recent": [
+   {
+    "keyword": "더 시즌즈 현봉식 립싱크",
+    "hitKeyword": "현봉식 립싱크 무대",
+    "hitAt": "2027-01-02T11:30:00+09:00",
+    "leadMin": 53
+   },
+   {
+    "keyword": "배우 박보영",
+    "hitKeyword": "박보영 공명 열애설",
+    "hitAt": "2027-01-02T11:30:00+09:00",
+    "leadMin": 43
+   },
+   {
+    "keyword": "박보영 공명",
+    "hitKeyword": "박보영 공명 열애설",
+    "hitAt": "2027-01-02T11:30:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "공명",
+    "hitKeyword": "박보영 공명 열애설",
+    "hitAt": "2027-01-02T11:30:00+09:00",
+    "leadMin": 2
+   },
    {
     "keyword": "드레스",
     "hitKeyword": "손나은 드레스 화제",
@@ -277,30 +303,6 @@
     "hitKeyword": "이란 미사일 보복",
     "hitAt": "2027-01-02T10:30:00+09:00",
     "leadMin": 33
-   },
-   {
-    "keyword": "노현정 20년 만에 복귀",
-    "hitKeyword": "노현정 KBS 복귀",
-    "hitAt": "2027-01-02T10:30:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "트럼프 규모로 이란",
-    "hitKeyword": "트럼프 신년 메시지",
-    "hitAt": "2027-01-02T10:30:00+09:00",
-    "leadMin": 3
-   },
-   {
-    "keyword": "미국 쿠바 공습 유엔",
-    "hitKeyword": "미국 이란 공습",
-    "hitAt": "2027-01-02T10:00:00+09:00",
-    "leadMin": 3978
-   },
-   {
-    "keyword": "이란 쿠바 드론 지원 부인",
-    "hitKeyword": "쿠바 드론 시설 공개",
-    "hitAt": "2027-01-02T10:00:00+09:00",
-    "leadMin": 798
    }
   ]
  }
