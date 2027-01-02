@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T00:46:55.699Z",
+ "builtAt": "2027-01-02T00:56:59.651Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,63 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "이란 미사일 발사",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 56,
+   "recent20": 16,
+   "press": 36,
+   "firstArticleAt": "2027-01-01T23:31:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이란, 美·이스라엘 공습에 보복 공격…이스라엘 전역 공습경보",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-02T00:56:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794281"
+    },
+    {
+     "title": "미·이스라엘, 이란 공습…최고지도자 하메네이도 표적",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-02T00:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433794?sid=104"
+    },
+    {
+     "title": "[이슈 직썰] 美·이스라엘, 새해 첫날 이란 공습 재개…중동 전쟁 재점...",
+     "press": "ziksir.com",
+     "publishedAt": "2027-01-02T00:50:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=159297"
+    }
+   ]
+  },
   {
    "keyword": "리센느 110만원 코스요리",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 15,
    "recent20": 1,
-   "press": 14,
+   "press": 15,
    "firstArticleAt": "2027-01-01T23:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "리센느, 대만서 한 끼에 110만 원…어떤 음식 먹었길래",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2027-01-02T00:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413514"
+    },
+    {
      "title": "얼마나 잘나가길래 한 끼에 110만원을 태워…리센느, 대표 사비로 초호...",
      "press": "tenasia.co.kr",
      "publishedAt": "2027-01-02T00:30:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000791537"
-    },
-    {
-     "title": "리센느, 가오슝에서 특별한 하루…110만원 초호화 코스 요리에 야시장까...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2027-01-02T00:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000765387"
     },
     {
      "title": "'전참시' 리센느, 가오슝 나들이 공개…초호화 만찬부터 야시장까지",
@@ -43,17 +75,55 @@
    ]
   },
   {
+   "keyword": "결혼합니다 MC몽 결혼",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T23:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'파혼설' MC몽, 오늘(2일) 호텔서 ♥비연예인과 결혼…예식은 비공개로...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-02T00:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791540"
+    },
+    {
+     "title": "오늘(2일) 결혼하는 MC몽, 파혼설에 “해킹” 주장",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-02T00:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000528470"
+    },
+    {
+     "title": "MC몽, 오늘(2일) 비공개 결혼…파혼설 해프닝도",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T00:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005785898"
+    }
+   ]
+  },
+  {
    "keyword": "나 혼자 산다 이엘 일상",
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2027-01-01T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"1인가구, 15년 차\" 이엘, '나혼자산다' 등판에 金 예능 1위",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2027-01-02T00:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058824"
+    },
     {
      "title": "이엘, 라디오 DJ로 달라진 일상…서범준은 사우나에 푹 빠졌다",
      "press": "sportsworldi.com",
@@ -65,44 +135,6 @@
      "press": "tenasia.co.kr",
      "publishedAt": "2027-01-02T00:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000791534"
-    },
-    {
-     "title": "'나 혼자 산다' 시청률 6.2%…이엘 인왕산 새집 공개, 고양이 세 마리와...",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-01T23:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316319"
-    }
-   ]
-  },
-  {
-   "keyword": "결혼합니다 MC몽 결혼",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T23:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "MC몽, 오늘(2일) 비공개 결혼…파혼설 해프닝도",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-02T00:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005785898"
-    },
-    {
-     "title": "MC몽, 결혼 하루 전 파혼설에 \"해킹 피해\"…오늘(2일) 비공개 결혼식",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2027-01-02T00:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000646454"
-    },
-    {
-     "title": "MC몽, 오늘(2일) 결혼 맞나…‘없던 일’ 파혼설→해킹 해명 속 예식 주...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2027-01-01T23:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001157844"
     }
    ]
   },
@@ -131,17 +163,49 @@
      "link": "https://www.bntnews.co.kr/article/view/bnt202701020065"
     },
     {
-     "title": "'그냥사람친구' 벨기에 따로 여행, 시청률 동시간대 1위",
-     "press": "topstarnews.net",
+     "title": "그냥사람친구, 벨기에 초콜릿→사진 콘테스트",
+     "press": "bntnews.co.kr",
      "publishedAt": "2027-01-01T23:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316320"
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701020062"
+    }
+   ]
+  },
+  {
+   "keyword": "대구 경북 정전",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T23:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대구 경북 정전, 1900여 가구 피해…칠곡 완전 복구는 언제?",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T00:50:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316341"
+    },
+    {
+     "title": "한파 몰아친 대구·경북 5곳서 정전 '1900여 가구' 불편…모두 복구",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T00:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377309?sid=102"
+    },
+    {
+     "title": "새해 첫날 대구·경북 잇단 정전…1900여 가구 불편",
+     "press": "kbmaeil.com",
+     "publishedAt": "2027-01-01T23:36:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20270102500033"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 791,
+  "flagged": 792,
   "matched": 373,
   "avgLeadMin": 506,
   "recent": [
