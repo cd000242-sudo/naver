@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T14:42:23.846Z",
+ "builtAt": "2027-01-02T14:52:27.285Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 76,
-   "recent20": 16,
-   "press": 39,
-   "firstArticleAt": "2027-01-02T13:14:00.000Z",
+   "articles90": 74,
+   "recent20": 13,
+   "press": 37,
+   "firstArticleAt": "2027-01-02T13:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘 총리 “작전 제한적, 상황 따라 달라질 수도…공습 성공적”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-02T14:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324902?sid=104"
+     "title": "[美 이란 공격] 호르무즈 다시 막히나…이란, 유조선 접안 금지(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T14:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532448?sid=104"
     },
     {
-     "title": "트럼프 \"어젯밤 공습, '장대한 분노' 압도…이란 위협 해체·파괴 목표\"",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T14:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377686?sid=104"
+     "title": "'사망설' 이란 혁명수비대 수장, 국영TV 육성 등장…모즈타바 생사는 진...",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-02T14:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627715?sid=104"
     },
     {
-     "title": "[美 이란 재공격] '사망설' 이란 혁명수비대 수장, 국영TV 전화 연결…\"...",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T14:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420406?sid=104"
+     "title": "[속보] 트럼프 \"이란, 美대통령·의원 암살 계획... 민주당, 이란의 최대...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2027-01-02T14:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000975082?sid=104"
     }
    ]
   },
   {
-   "keyword": "전참시",
+   "keyword": "대구 화재",
    "sources": [
     "daum"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T14:02:00.000Z",
+   "articles90": 16,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2027-01-02T13:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "리센느 원이, 건강상 이유로 녹화 불참…미나미도 \"몸살\" ('전참시')",
-     "press": "mhnse.com",
+     "title": "대구 서구 섬유공장 화재에 소방 대응 2단계 발령…\"현재까지 인명피해...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-02T14:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433892?sid=102"
+    },
+    {
+     "title": "정전 잇따른 한파… 인천 논현동 490호 5시간 만에 복구·대구경북 1900여...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2027-01-02T14:48:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089784"
+    },
+    {
+     "title": "대구 서구 섬유제품 제조공장 화재…대응 2단계로 격상(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T14:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532447?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "살림남 은가은",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T13:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "은가은, 7년 안에 꼭 ‘내 집 마련’ 해야 하는 이유 “전학 다니게 하...",
+     "press": "osen.co.kr",
      "publishedAt": "2027-01-02T14:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000503987"
+     "link": "https://m.entertain.naver.com/article/109/0005661404"
     },
     {
-     "title": "리센느, 폭우 맞으며 무대 올랐다가 감기 몸살…원이는 결국 '전참시' 불...",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-02T14:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004480397"
+     "title": "이요원, 50대 남편 갱년기…\"비행기 1등석처럼 전용 좌석 있어\" ('살림남...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-02T14:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791592"
     },
     {
-     "title": "리센느, 전원 성인됐다…메이 \"치맥 무슨 맛인지 궁금해\"('전참시')[셀럽...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2027-01-02T14:28:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1798900053533684010"
+     "title": "이요원, 50대 남편 갱년기 고백 \"힘들어해 전용 의자도 마련\"(살림남) [...",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-02T14:06:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110667725126"
     }
    ]
   },
@@ -81,7 +113,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 3,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-02T14:26:00.000Z",
    "exclusive": false,
@@ -175,7 +207,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 959,
+  "flagged": 961,
   "matched": 501,
   "avgLeadMin": 667,
   "recent": [
