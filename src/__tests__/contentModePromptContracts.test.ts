@@ -22,7 +22,7 @@ describe('콘텐츠 모드 프롬프트 계약', () => {
     expect(prompt).toContain('GAMMA-7');
     expect(prompt).toContain('진짜 사람 디지털 지문');
     expect(prompt).toContain('자료 외 사실 작성 금지');
-    expect(prompt).toContain('첫 3문장');
+    expect(prompt).toContain('도입은 2~3문장');
   });
 
   it('SEO는 D.I.A 대응: 검색 의도, 경험/정보성, 어뷰징 회피를 포함한다', () => {
@@ -117,7 +117,9 @@ describe('표 생성 프롬프트 자기모순 해소 (2026-06-12 라운드2)', 
   });
 
   it('최종 조건에서도 표의 판단 가치와 입력 근거를 요구한다', () => {
-    expect(source).toContain('6. 표·체크리스트는 독자 판단을 실제로 더 쉽게 만들고 입력 근거가 충분할 때만 포함');
+    // [2026-12-09 R16] 홈판은 표·체크리스트를 쓰지 않는다 — 최종 조건 6번이 모드별로 갈린다. 다른 모드는 그대로다.
+    expect(source).toContain("'표·체크리스트는 독자 판단을 실제로 더 쉽게 만들고 입력 근거가 충분할 때만 포함한다.'");
+    expect(source).toContain("'표·체크리스트·목록은 쓰지 않는다(홈판 본문 규칙).'");
   });
 });
 
@@ -157,7 +159,7 @@ describe('official exposure prompt contract', () => {
     expect(seoOverlay).toContain('SEO 90+ QUALITY CONTRACT');
     expect(seoOverlay).toContain('검색 의도 충족');
     expect(homefeedOverlay).toContain('HOMEFEED 90+ QUALITY CONTRACT');
-    expect(homefeedOverlay).toContain('내 얘기 같은 첫 화면');
+    expect(homefeedOverlay).toContain('제목의 장면과 읽을 이유');
     expect(homefeedOverlay).toContain('저장할 이유');
     expect(homefeedOverlay).toContain('댓글 달 거리');
     expect(mateOverlay).toContain('NAVER MATE 90+ QUALITY CONTRACT');

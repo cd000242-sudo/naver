@@ -71,7 +71,7 @@ describe('wrapAsHarmonyTask', () => {
   });
 
   it('records the measured heading-count note as an observation, not a cause', () => {
-    for (const phrase of ['AUC 0.46', 'AUC 0.74', '5.4', '4.2', '5~6개', '쪼개지']) expect(envelope).toContain(phrase);
+    for (const phrase of ['AUC 0.46', 'AUC 0.74', '5.4', '4.2', '4~5개', '쪼개지']) expect(envelope).toContain(phrase);
     expect(envelope).toContain('원인 단정이 아니다');
   });
 

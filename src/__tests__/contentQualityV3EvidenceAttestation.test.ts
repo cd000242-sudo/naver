@@ -289,7 +289,9 @@ describe('Content Quality V3 evidence attestation', () => {
         // [2026-12-01 3차] 홈판 도입 금지 줄에 "피드에서 ○○를 보면 헷갈리죠" 정해진 공감 문구 · "~해 볼게요 전부" 추가(homefeed/base.prompt)로 재계산
         // [2026-12-08] homefeed/base.prompt 제목 [센 훅] 규칙 추가로 재계산
         // [2026-12-08] 홈판 강후킹 제목 규칙(promptLoader · contentJsonPromptFormat · base.prompt)으로 재계산
-        '1ba5e5323c4878ad9349c7aed376ef3121075ef9c85f1cd465c08e504c49cec8',
+        // [2026-12-09] 홈판 본문을 R16 방식으로(도입 · 소제목 · 줄기 · 의견 · 맺음 · 존댓말 · 표 없음) — base · headings-homefeed ·
+        //   homefeed-90-quality · fashion · health · life 프롬프트 + promptLoader · contentJsonPromptFormat 으로 재계산
+        '058250a5a4d354b2594f8c33db55c4a0cfd067a7dfc8d8ccf458cdf7f32e9fc5',
       candidateRuntimeSha256: CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256,
     });
 

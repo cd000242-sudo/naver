@@ -261,6 +261,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/content/homefeedIntroOpening.ts',
   'src/content/homefeedIssueHint.ts',
   'src/content/homefeedPlainRegister.ts',
+  'src/content/homefeedR16Rules.ts',
   'src/content/homefeedTitleCtrBonus.ts',
   'src/content/homefeedTitleGate.ts',
   'src/content/homefeedTitleHookFloor.ts',

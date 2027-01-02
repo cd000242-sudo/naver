@@ -232,13 +232,14 @@ describe('snapToMaterial — 문장 끝을 고쳐 옮긴 발췌', () => {
 describe('설계도 소제목 축은 모드별로 갈린다', () => {
   const base = { keyword: '재산세 납부', material: 'x'.repeat(500) };
 
-  it('홈판은 본문 계약의 역할 목록을 쓴다', () => {
+  // [2026-12-09 R16] The role list (상황과 핵심 답 · 선택이 갈리는 기준 · …) was an information-lookup frame that turned
+  //   the headings into noun labels; homefeed now asks each candidate for one reversal or new fact, in scene order.
+  it('홈판은 반전·새 사실을 하나씩 맡는 문장형 소제목 후보를 요구한다', () => {
     const p = buildBlueprintPrompt({ ...base, mode: 'homefeed' });
-    expect(p).toMatch(/상황과 핵심 답/);
-    expect(p).toMatch(/선택이 갈리는 기준/);
-    expect(p).toMatch(/실수하기 쉬운 지점/);
-    expect(p).toMatch(/안전한 다음 행동/);
+    expect(p).toMatch(/반전 또는 새 사실을 하나씩 맡는다/);
+    expect(p).toMatch(/가장 센 장면에서 시작해 한 줄기로 이어지게/);
     expect(p).toMatch(/정의나 용어 설명으로 한 칸을 쓰지 않는다/);
+    expect(p).not.toMatch(/상황과 핵심 답/);
   });
 
   it('홈판에는 SEO 전용 축(절차·비용·확인처)을 주지 않는다', () => {

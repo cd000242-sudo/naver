@@ -10,6 +10,8 @@ import type { Blueprint } from './blueprintSchema';
 export interface RenderBlueprintOptions {
   /** Minimum number of quotes the body should carry (only asked when the blueprint has that many). */
   readonly quoteFloor?: number;
+  /** Content mode; homefeed words the opening scene and the heading candidates the R16 way. */
+  readonly mode?: string;
 }
 
 function renderQuotes(blueprint: Blueprint, floor: number): string[] {
@@ -39,11 +41,16 @@ export function renderBlueprintMaterial(blueprint: Blueprint, options: RenderBlu
     '- 이 설계도는 최소선이다. 여기 적힌 것만 쓰고 끝내지 말고, 자료에 있는 다른 사실도 함께 담아 요청 분량을 채운다. 빼는 것은 아래에 제외 주제로 적은 것뿐이다.',
   ];
   if (blueprint.angle) lines.push(`- 이 글이 답할 질문: ${blueprint.angle}`);
+  const homefeed = options.mode === 'homefeed';
   if (blueprint.readerSituation) {
-    lines.push(`- 독자 상황(도입부 첫 문장은 이 장면에서 시작한다): ${blueprint.readerSituation}`);
+    lines.push(homefeed
+      ? `- 도입 첫 장면(도입부 첫 문장은 이 장면의 사건·숫자·발언으로 시작한다. 독자의 기분을 말하며 열지 않는다): ${blueprint.readerSituation}`
+      : `- 독자 상황(도입부 첫 문장은 이 장면에서 시작한다): ${blueprint.readerSituation}`);
   }
   if (blueprint.skeleton.length > 0) {
-    lines.push(`- 소제목 후보(각각 다른 질문 축, 순서·표현은 다듬어도 된다): ${blueprint.skeleton.join(' / ')}`);
+    lines.push(homefeed
+      ? `- 소제목 후보(각각 다른 반전·새 사실, 문장 한 줄로 다듬는다. 기사 순서가 아니라 가장 센 장면부터 한 줄기로 잇는다): ${blueprint.skeleton.join(' / ')}`
+      : `- 소제목 후보(각각 다른 질문 축, 순서·표현은 다듬어도 된다): ${blueprint.skeleton.join(' / ')}`);
     /*
      * [2026-09-11] 소제목과 재료를 따로 넘기면 어느 칸이 어느 재료를 맡는지 아무도 정하지
      * 않는다. 재료를 못 받은 칸은 앞에서 한 말을 바꿔 말하는 감상으로 채워진다 — 발행글을

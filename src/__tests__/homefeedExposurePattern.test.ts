@@ -23,7 +23,7 @@ describe('buildHomefeedExposureSkeleton', () => {
   const block = buildHomefeedExposureSkeleton();
 
   it('keeps the opening useful without forcing a fixed viral structure (canonical rules live in base)', () => {
-    expect(section('[GAMMA-7]')).toContain('독자가 실제로 겪는 상황');
+    expect(section('[GAMMA-7]')).toContain('제목이 앞세운 장면');
     expect(section('[TITLE]')).toContain('도입 3~5줄 안에 주체를 공개한다');
     expect(block).toContain('2문장 이하');
     expect(block).toContain('서로 다른 정보 단위');

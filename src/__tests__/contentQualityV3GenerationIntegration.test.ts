@@ -173,7 +173,7 @@ describe('Content Quality V3 production wiring', () => {
     expect(generator).toMatch(/export function finalizeStructuredContent\(\s*content: StructuredContent,\s*source: ContentSource,\s*promptVariant: ContentPromptVariant = 'legacy',\s*\)/);
     expect(generator.match(/return finalizeStructuredContent\(optimized, source, promptVariant\);/g) ?? []).toHaveLength(3);
 
-    expect(generator).toMatch(/if \(shouldRunLegacySemanticPostDraftMutation\(promptVariant, 'truncate-heading-titles'\)\) \{\s*finalContent = truncateHeadingTitles\(finalContent, 60\);\s*\}/);
+    expect(generator).toMatch(/if \(shouldRunLegacySemanticPostDraftMutation\(promptVariant, 'truncate-heading-titles'\)\) \{\s*finalContent = truncateHeadingTitles\(finalContent, 60, \{ allowSentenceStyle: source\.contentMode === 'homefeed' \}\);\s*\}/);
     expect(generator).toMatch(/const allowLegacyOrdinalHeadingMarkerFix =\s*shouldRunLegacySemanticPostDraftMutation\(promptVariant, 'apply-ordinal-heading-marker-fix'\)/);
     expect(generator.match(/if \(allowLegacyOrdinalHeadingMarkerFix\) \{[\s\S]{0,120}applyOrdinalHeadingMarkerFix\(finalContent\)/g) ?? []).toHaveLength(3);
     expect(generator.match(/shouldRunLegacySemanticPostDraftMutation\(promptVariant, 'apply-keyword-prefix-to-structured-content'\)/g) ?? []).toHaveLength(2);

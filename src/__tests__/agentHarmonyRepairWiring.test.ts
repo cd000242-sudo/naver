@@ -29,7 +29,9 @@ const B2Quoted = '김씨는 "그냥 오래 전부터 하려던 일이었다"고 
 const B2Plain = B2Quoted.replace(/"/g, '');
 const B3 = '기부금은 소아 환자 치료비로 쓰인다고 병원 관계자는 전했다.';
 const B4 = '기부는 병원 소아병동 환자 가족들의 치료비 부담을 덜기 위한 것이라고 관계자는 덧붙였다.';
-const TITLE = '70세 배우가 1억 원을 병원에 건넨 이유';
+// [2026-12-09 R16] The homefeed TitleAnswer floor is 0.5 (exactly half passes), so the fixture title carries more words the body never
+// repeats: 2 of 7 promised words are answered (29%) and the regeneration this suite covers still fires.
+const TITLE = '70세 배우가 1억 원을 병원에 건넨 이유, 그날 남긴 한마디';
 
 type Json = Record<string, unknown>;
 const article = (extra: Json = {}, quote = true): Json => ({
@@ -147,9 +149,9 @@ describe('harmony repair policy wired into generateStructuredContent (mocked age
       expect(on.has(/^\[IntroFix\] 도입부만 고쳐 씁니다 — 도입부에 "알아볼게요"류 진행 안내 예고$/)).toBe(true);
       expect(on.has(/^\[IntroFix\] 고친 도입부를 쓰지 않음\(원문 유지\) — 고친 도입부가 원문과 같음 · \d+초$/)).toBe(true);
       expect(on.has(/\[TitleAnswer\] 🔁/)).toBe(false);
-      expect(on.has(/\[TitleAnswer\] 검사: 응답 50%/)).toBe(true);
+      expect(on.has(/\[TitleAnswer\] 검사: 응답 29%/)).toBe(true);
       expect(on.skipLogs.some(line => line.includes('도입부 보정'))).toBe(false);
-      expect(on.skipLogs.some(line => /^\[AgentHarmony\] 제목 약속 재생성 생략 — 조화 세션이 같은 기준으로 자기점검: .*응답 50%/.test(line))).toBe(true);
+      expect(on.skipLogs.some(line => /^\[AgentHarmony\] 제목 약속 재생성 생략 — 조화 세션이 같은 기준으로 자기점검: .*응답 29%/.test(line))).toBe(true);
       expect(on.content.selectedTitle).toBeTruthy();
       expect(on.has(/패킷 없음 — 바깥 보정을 평소대로/)).toBe(false);
     });

@@ -128,21 +128,22 @@ describe('E4 글 끝은 답하기 쉬운 질문 하나', () => {
     const issue = read('prompts/homefeed/issue-story.prompt');
     expect(base).not.toContain('질문 1~2문장');
     expect(issue).not.toContain('질문 1~2문장');
-    expect(base).toMatch(/한 줄로 답할 수 있는 질문 하나/);
+    // [2026-12-09 R16] 끝 질문은 하나이고, base 는 "둘 중 하나를 고르게 하는" 질문으로 적는다.
+    expect(base).toMatch(/둘 중 하나를 고르게 하는 질문 하나/);
     expect(issue).toMatch(/한 줄로 답할 수 있는 질문 하나/);
     expect(base).toContain('한꺼번에 조르지 않는다');
   });
 
   it('JSON 필드 설명이 마무리의 질문을 하나로 적는다 (홈판 전용)', () => {
     const json = read('contentJsonPromptFormat.ts');
-    expect(json).toMatch(/마무리 \(finalVerdict 의 판단으로 돌아와 매듭 \+ 한 줄로 답할 수 있는 질문 하나/);
-    expect(json).toMatch(/- conclusion: 도입이 던진 질문을 finalVerdict 의 판단으로 매듭짓고[^\n]*질문 하나/);
+    expect(json).toMatch(/마무리 \(요약·교훈 없이 독자가 둘 중 하나를 고르게 하는 질문 하나/);
+    expect(json).toMatch(/- conclusion: 요약·교훈·정리 없이,[^\n]*질문 하나로 닫는다/);
   });
 
   it('홈판에서 톤을 골라도 "요약 + 다음 행동(CTA)"이 끝 질문을 덮지 않는다', () => {
     const homefeed = quiet(() => buildFullPrompt('homefeed', '건강', false, 'friendly'));
     expect(homefeed).not.toContain('핵심 요약 + 다음 행동(CTA)');
-    expect(homefeed).toContain('답하기 쉬운 질문 하나');
+    expect(homefeed).toContain('둘 중 하나를 고르게 하는 질문 하나');
     expect(quiet(() => buildFullPrompt('seo', '건강', false, 'friendly'))).toContain('핵심 요약 + 다음 행동(CTA)');
   });
 });
