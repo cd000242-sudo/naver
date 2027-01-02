@@ -1,4 +1,4 @@
-import { Fragment, useCallback, useEffect, useState } from 'react';
+import { Fragment, lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import LewordAuth from '../components/leword/LewordAuth';
 import { clearSession, daysLeft, loadSession, logoutWeb, pingWebSession, SESSION_CHANGED_EVENT, type LewordSession } from '../lib/lewordAuth';
 import { syncKeysWithApp } from '../lib/appKeySync';
@@ -36,6 +36,7 @@ import AssistantPanel from '../components/leword/AssistantPanel';
 import AssistantFab from '../components/leword/AssistantFab';
 
 const ASSIST_OPEN_KEY = 'leword.assist.open';
+const StrategyHub = lazy(()=>import('../components/leword/strategy/StrategyHub'));
 
 /**
  * /leword — 좌측 사이드탭으로 기능을 하나씩 쓰는 화면.
@@ -48,6 +49,7 @@ const ASSIST_OPEN_KEY = 'leword.assist.open';
  */
 
 const TABS = [
+    { id: 'strategy', label: '오늘의 블로그 전략', short: '오늘의 전략', icon: '◈' },
     { id: 'golden', label: '리더남 전용 황금키워드', short: '황금키워드', icon: '◆' },
     { id: 'issue', label: '실검 틈새 및 숏텐츠', short: '실검·숏텐츠', icon: '↯' },
     // 홈판 신호(사장님 명령서 STORY RADAR v2.0, 2026-09-16) — 실검 틈새 바로 옆. 이용권 탭(맛보기 목록에 넣지 않는다).
@@ -100,7 +102,6 @@ function isTabId(value: string): value is TabId {
 function LewordPage() {
     const [searchParams, setSearchParams] = useSearchParams();
     const tabParam = searchParams.get('tab') || '';
-    const activeTab: TabId = isTabId(tabParam) ? tabParam : 'golden';
     /** 탭 사이로 키워드를 넘긴다 — 황금보드에서 고른 걸 분석 탭이 이어받는다. */
     const [handoffKeyword, setHandoffKeyword] = useState(searchParams.get('keyword') || '');
     /** 모바일 햄버거 메뉴 열림 상태. 탭을 고르면 닫힌다. */
@@ -111,6 +112,8 @@ function LewordPage() {
      * 나머지 탭은 잠긴다(사장님 사양 2026-08-20).
      */
     const [session, setSession] = useState<LewordSession | null>(loadSession);
+    const activeTab: TabId = isTabId(tabParam) ? tabParam :
+        session && !tabParam && !searchParams.has('view') && !searchParams.has('keyword') ? 'strategy' : 'golden';
     const [authOpen, setAuthOpen] = useState(false);
     /*
      * 동시 로그인 막기(2026-10-07 사장님 "같은 계정으로 돌아가면서 쓰는 걸 방지") — 몇 분마다 · 탭으로 돌아올 때 서버에 확인한다.
@@ -445,6 +448,11 @@ function LewordPage() {
                         <p>일일 발굴 결과는 계정으로 로그인하면 열립니다. 이용권에 따라 열람 가능한 글감 수가 달라집니다.</p>
                         <button type="button" className="lw-acct-btn on" onClick={() => setAuthOpen(true)}>로그인 · 계정 만들기</button>
                     </section>
+                )}
+                {session && activeTab === 'strategy' && (
+                    <Suspense fallback={<div role="status">오늘의 블로그 전략을 준비하고 있습니다…</div>}>
+                        <StrategyHub key={session.userId} id={session.userId} bucket={memberBucket(session.userId)}/>
+                    </Suspense>
                 )}
                 {!lockedTab && activeTab === 'golden' && (
                     <GoldenTabWithSeats key={session ? session.userId : 'guest'} member={Boolean(session)} bucket={memberBucket(session?.userId)} login={()=>setAuthOpen(true)} onAnalyze={sendToAnalyze} onPlan={sendToPlan}>

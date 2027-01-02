@@ -62,3 +62,43 @@ test('unavailable data does not appear as zero or reuse old counts', () => {
     assert.match(html, /공개 글을 확인할 수 없/);
     assert.doesNotMatch(render({ blog: null }), /0명|0편|0위/);
 });
+
+test('nearby rankings receive concrete comparison, verified existing article and measured timeline', () => {
+    const html=render({tracked:[{
+        keyword:'소카 렌터카 요금',rank:13,previousRank:15,checked:20,updated:now,available:true,url,
+        startedAt:now-10800000,comparison:{size:7,dated:4,recent:1,counts:{price:6,comparison:4},ownTitle:'소카 렌터카 요금'},
+        history:[{at:now-10800000,rank:15,checked:20},{at:now,rank:13,checked:20}],
+    }]});
+    assert.match(html,/기존 글 보강/);
+    assert.match(html,/상위 10건.*제목 7개/);
+    assert.match(html,/4개 중 최근 7일 글 1개/);
+    assert.match(html,/비교/);assert.match(html,/같은 조건/);
+    assert.match(html,/3시간/);assert.match(html,/계획|목표/);
+    assert.match(html,/보강 요청 복사/);
+    assert.match(html,/추적 시작/);
+    assert.ok(html.includes('href="'+url+'"'));
+    assert.doesNotMatch(html,/21위|통합검색 13위|해당 글에서 .*명/);
+});
+test('outside range can link to a verified RSS post as a hint only, mismatched and failed data suppressed',()=>{
+    const noRank={keyword:'실제 공개 글',rank:null,checked:20,available:true,updated:now};
+    const html=render({tracked:[noRank]});
+    assert.match(html,/제목이 겹치는 공개 글/);
+    assert.match(html,/노출을 확인한 글은 아닙니다/);
+    assert.doesNotMatch(render({tracked:[{...noRank,keyword:'주소 검증 실패'}]}),/제목이 겹치는 공개 글/);
+    assert.doesNotMatch(render({tracked:[{...noRank,available:false,history:[{at:now,rank:2,checked:20}]}]}),/제목이 겹치는 공개 글|2위/);
+    const changed=render({tracked:[{...noRank,rank:8,url,switched:true}]});
+    assert.match(changed,/다른 글/);assert.doesNotMatch(changed,/계단 상승|첫 순위 기록/);
+    const paid=render({state:'paid',begins:0,ends:0,tracked:[]});
+    assert.match(paid,/최근 공개 글/);assert.match(paid,/실제 공개 글/);assert.doesNotMatch(paid,/체험 중 발행한/);
+});
+
+test('one late observation cannot fill three earlier milestone slots',()=>{
+    const start=now-7*3600_000;
+    const html=render({scheduled:true,tracked:[{
+        keyword:'제주 여행',rank:11,updated:now,available:true,url,checked:20,startedAt:start,
+        history:[{at:start,rank:14,checked:20},{at:now,rank:11,checked:20}],
+    }]});
+    assert.equal((html.match(/구간 기록 없음/g)||[]).length,2);
+    assert.match(html,/6시간.*11위/);assert.match(html,/다음 목표/);
+    assert.doesNotMatch(html,/30분 측정 완료|3시간 측정 완료/);
+});

@@ -179,6 +179,28 @@ test('순위권 밖·검색 0건·API 장애를 구분한다', () => {
     { rank: null, checked: 20, available: true });
   assert.deepEqual(plain(setup().api.trialReadRank_('demo_1', '여행')),
     { rank: null, checked: 0, available: true });
+
+});
+
+test('실제 상위 10개 중 다른 작성자의 공개 글 제목 특징만 집계하고 내 글 링크와 제목을 검증한다', () => {
+  const hit = (n,title,postdate='20270102') => ({ link: 'https://blog.naver.com/other/'+n,title,postdate });
+  const items = [
+    hit(1,'영업시간과 <b>가격</b> 비교'),hit(1,'중복 글'),hit(3,'제주 가격','20261228'),
+    { ...hit(4,'일정'), link:'https://other.invalid/abc/4' },
+    hit(5,'가격표와 신청','20991215'),hit(6,'신청 방법','bad'),
+    { ...hit(7,'내 <b>여행</b> 글'), link:'https://blog.naver.com/demo_1/123' },
+    { ...hit(8,'내 두 번째 가격 글'), link:'https://blog.naver.com/demo_1/456' },
+    hit(9,'<script>위험</script>'),hit(10,'       '),hit(11,'가격표')
+  ];
+  const {api,searches}=setup({items});
+  const r=api.trialReadRank_('demo_1','제주 여행');
+  assert.equal(r.rank,7);assert.equal(r.checked,11);assert.equal(searches.length,1);
+  assert.equal(r.comparison.size,4);assert.equal(r.comparison.dated,2);
+  assert.equal(r.comparison.recent,2);assert.equal(r.comparison.counts.price,3);
+  assert.equal(r.comparison.ownTitle,'내 여행 글');
+  assert.doesNotMatch(JSON.stringify(r),/중복 글|다른 작성자|other|제주 가격|<script>|두 번째/);
+  const outside=setup({items:items.filter(i=>!i.link.includes('demo_1'))}).api.trialReadRank_('demo_1','여행');
+  assert.equal(outside.rank,null);assert.equal(outside.comparison.size,5);assert.ok(!outside.comparison.ownTitle);
   for (const result of [{ ok: false }, { ok: true, data: {} }, new Error('credential details')]) {
     const { api, counters } = setup({ override: { keywordApiNaverOpen_(_path, _params, _auth, counter) {
       counter.fetches++;

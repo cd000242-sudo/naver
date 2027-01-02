@@ -1,3 +1,4 @@
+import { memberBucket } from './goldenDiversity.mjs';
 // The caller supplies only rows already visible to the member. No board fetches or local state.
 const text = value => typeof value === 'string' ? value.normalize('NFKC').replace(/\s+/g, ' ').trim() : '';
 const key = value => text(value).toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
@@ -80,8 +81,22 @@ function timestamp(value) {
     return Date.parse(value);
 }
 
+// Broad preparation windows, not claims about exact event or holiday dates.
+// Keep evergreen items (films, songs and recipes with holiday names).
+export function trialInSeason(phrase, now) {
+    const s = key(phrase);
+    const date = new Date(now + 32400000);
+    const month = date.getUTCMonth() + 1;
+    if (/추석/.test(s) && /도로비|통행료|톨비|고속도로|기차표|귀성|승차권|교통상황/.test(s)) return month >= 8 && month <= 10;
+    if (/(크리스마스|성탄절)/.test(s) && /축제|마켓|행사|트리명소|케이크예약|이모티콘|인사말|카드문구|선물추천/.test(s)) {
+        return month === 11 || (month === 12 && date.getUTCDate() <= 25);
+    }
+    return true;
+}
+
 function eligible(item, phrase, now) {
     if (!phrase || phrase.length > 80 || !clean(phrase) || key(phrase).length < 2) return false;
+    if (!trialInSeason(phrase, now)) return false;
     if (!positive(item.searchVolume) || !positive(item.documentCount) || item.documentCount > item.searchVolume) return false;
     if (item.stale || item.manyPosts || item.searchVolumeLt10 || item.revalidation?.status === 'rejected') return false;
     const dates = [item.measuredAt, item.searchVolumeMeasuredAt, item.documentCountMeasuredAt];
@@ -106,11 +121,13 @@ function related(item, posts, chosen) {
     if (chosen && fromLabel && chosen !== fromLabel) return null;
     const expected = chosen || fromLabel;
     const topic = fromLabel || (clues.length === 1 ? clues[0] : null);
-    const words = terms(phrase);
+    const words = terms(phrase).filter(w=>categoryOf(w)!==topic);
     if (!words.length) return null;
     const direct = posts.map(post => ({ post, words: words.filter(word => post.words.has(word)) }))
         .filter(match => match.words.length).sort((a, b) => b.words.length - a.words.length);
     if (!direct.length && expected && clues.length && !clues.includes(expected)) return null;
+    if (!direct.length && topic === '비즈니스·경제' && /49[제재]|사십구재|이혼서류|이혼신고서/.test(compact)) return null;
+    if (topic==='반려동물' && /파티쿠폰|쿠폰코드|게임쿠폰|방구냄새심한원인/.test(compact)) return null;
     const inTopic = topic ? posts.filter(post => post.topics.includes(topic)) : [];
     const post = direct[0]?.post || inTopic[0];
     const shared = direct[0]?.words;
@@ -128,7 +145,12 @@ function related(item, posts, chosen) {
 
 // Writing prompts are suggestions. They do not assert that the author visited,
 // tested, purchased, or obtained information that isn't in the source rows.
+const evCharging = /전기차(?:급속|완속)?충전|급속충전소|완속충전소|충전소.* 자동차|충전요금.* 자동차/;
+const albumSales = /앨범.*(?:초동|판매량)|초동.*(?:판매량|앨범|스타·연예인|음악)/;
 const prompts = [
+    [/숙소|숙박|호텔.*예약|펜션|캠핑장/, '체크인 전 확인할 숙박 조건', '숙박 날짜와 기준 인원', '체크인 시각과 늦은 도착 안내', '취소 시점별 환불 조건'],
+    [evCharging, '내 차에 맞는 충전기를 찾는 법', '충전기 종류와 커넥터 규격', '충전 가능 상태 확인 경로', '요금과 주차 조건'],
+    [albumSales, '집계 기준에 따라 숫자가 다른 이유', '발매일과 집계 마감일', '공식 차트별 포함 항목', '같은 기간의 판매량 비교'],
     [/예매|팬미팅|팬클럽|공연|콘서트/, '일정과 참여 조건은 어디서 확인할까?', '공식 공지의 행사명과 날짜', '회원 인증과 예매 순서', '준비물과 변경 공지 확인처'],
     [/스타·연예인|드라마|영화|방송|음악|만화·애니/, '처음 공개된 내용부터 살펴보기', '공식 발표 날짜와 출처', '작품이나 활동에 관한 주요 내용', '추가 소식을 확인할 공식 채널'],
     [/육아·결혼|반려동물/, '준비할 때 확인할 점', '대상과 사용 시기', '준비물과 사용 순서', '주의사항과 전문가에게 확인할 부분'],
@@ -146,11 +168,83 @@ const prompts = [
     [/.*/, '처음 알아볼 때 생기는 질문 세 가지', '어떤 상황에서 필요할까?', '조건에 따라 무엇이 달라질까?', '직접 확인하려면 어디부터 볼까?'],
 ];
 
-function describe({ item, topic, reason, matchedTitle }) {
+// A KST day's first feed draw must not be identical across every new member.
+// Preserve time-sensitive news order. For candidates of the same class interleave
+// topics, so one well-supplied category cannot consume every slot.
+export function trialShelf(items,board,account,day) {
+    if(!account || !['golden','naver','gaps','tomorrow','affiliate','adsense'].includes(board))return items;
+    const salt=[account,day,board].join('|');
+    const sorted=list(items).map(r=>{
+        const ratio=positive(r.documentCount)&&positive(r.searchVolume)?r.searchVolume/r.documentCount:0;
+        const grade=Number(ratio>1)*8+Number(positive(r.week)!==null)*4+Number(r.trend?.recentChangePct>=20)*2+Number(ratio>=3);
+        return {r,grade,slot:memberBucket(salt+'|'+key(r.keyword))};
+    }).sort((a,b)=>b.grade-a.grade||a.slot-b.slot);
+    const seen=new Map();
+    return sorted.map(x=>{
+        const id=x.grade+'|'+x.r.category;
+        const round=seen.get(id)||0;
+        seen.set(id,round+1);
+        return {...x,round};
+    }).sort((a,b)=>b.grade-a.grade||a.round-b.round||a.slot-b.slot).map(x=>x.r);
+}
+
+// Rotate display only inside comparable groups. Stronger evidence, past-post support
+// and the volume/document ratio band take priority over the account-day bucket.
+function rotatePicks(options, seed) {
+    if (!seed) return options;
+    // Keep direct matches and demonstrated performance first. Within a peer
+    // group give stronger ratios more chances without locking three slots.
+    const decorated = options.map(o => {
+        const weight=1+Number(o.ratio>=2)*0.5+Number(o.ratio>=3)*0.5+Number(o.ratio>=5)*0.5;
+        const slot=memberBucket([seed,'order',key(o.item.keyword)].join('|'));
+        return {o,slot:-Math.log(slot/4294967296)/weight};
+    });
+    return decorated.sort(({o:a,slot:x},{o:b,slot:y}) =>
+        b.overlap - a.overlap || b.proven - a.proven || b.support - a.support ||
+        Number(b.item.searchVolume >= 100) - Number(a.item.searchVolume >= 100) || x-y
+    ).map(entry => entry.o);
+}
+
+// Header and outline change together. Never imply a test drive, purchase,
+// interview or other first-hand experience the member didn't supply.
+const angles = [
+    [/숙소|숙박|호텔.*예약|펜션|캠핑장/, ['숙박료 외에 추가되는 비용은?', '기준 인원과 객실 유형', '추가 인원과 침구 비용', '숙박 총액 비교 방법'],
+        ['언제까지 무료로 취소할 수 있을까?', '체크인 날짜와 취소 마감 시각', '판매처와 숙박시설별 환불 규정', '취소 신청과 처리 확인 방법']],
+    [evCharging, ['도착 전에 빈 충전기 확인하는 법', '지도에서 찾는 커넥터 종류', '사용 중과 고장 표시 구분', '대체 충전기 위치와 운영 시간'],
+        ['회원과 비회원 요금은 어떻게 다를까?', '충전기 운영사와 결제 방식', '동일 충전량 기준 비용 비교', '주차료와 추가 요금 확인처']],
+    [albumSales, ['첫날과 첫 주 수치는 어떻게 볼까?', '공식 발매일과 집계 기간', '일별 판매량과 누적치 차이', '최종 수치 발표 경로'],
+        ['첫 주 성적을 비교할 때 확인할 조건', '차트 출처와 집계 마감 시각', '전작과 같은 기간의 수치', '판매량에 포함되는 앨범 종류']],
+    [/예매|공연|팬미팅|콘서트/, ['일반 예매와 사전 신청은 어떻게 다를까?', '신청 자격과 접수 일정', '예매처와 확인 절차', '취소 기한과 예외'],
+        ['예약 전 확인할 날짜와 취소 조건', '공식 일정과 예약 개시일', '예약 변경과 취소 가능 시점', '매진 시 확인할 재공지 경로']],
+    [/가격|비용|요금|보험|연금/, ['실제 비용을 바꾸는 조건은?', '기본 금액의 기준일', '같은 조건에서 비교한 금액', '별도 비용과 적용 예외'],
+        ['어떤 조건에서 금액이 달라질까?', '처음 제시된 금액의 기준', '한 가지 조건만 바꾼 비교표', '최종 금액 확인 경로']],
+    [/스타·연예인|영화|드라마|방송|음악/, ['공식 발표로 확인된 내용과 남은 질문', '최초 발표의 날짜와 출처', '확인된 활동이나 작품', '추가 소식을 확인할 곳'],
+        ['최근 소식은 어디서 시작됐을까?', '공식 채널과 최초 공개 시점', '후속 보도에서 새로 확인된 사실', '아직 공개되지 않은 부분']],
+    [/신차|승용차|중고차|suv|gv[0-9]/i, ['구매 전 비교할 사양과 유지비', '연식과 모델의 공식 표기', '사양별 기본 구성과 선택 품목', '같은 주행 조건의 유지 비용'],
+        ['비슷한 모델과 어떤 점이 다를까?', '공식 제원과 연식 확인', '차이가 나는 주요 사양', '사용 환경별 선택 기준']],
+    [/국내여행|세계여행|맛집/, ['언제 가야 대기 시간을 줄일 수 있을까?', '공식 운영 시간과 휴무일', '입장이나 주문 마감 시각', '혼잡 정보를 확인하는 곳'],
+        ['찾아가는 길과 주차 전 확인할 점', '출발 지점과 목적지 주소', '대중교통과 주차 위치', '방문 당일 확인할 공지']],
+    [/신청|접수|지원금/, ['누가 신청하고 어디서 접수할까?', '지원 대상을 가르는 조건', '신청 화면과 제출 순서', '접수 완료 확인 방법'],
+        ['마감 전에 챙길 서류와 예외 조건', '공식 공고와 마감일', '상황에 따라 달라지는 서류', '보완 요청 확인 경로']],
+];
+
+function describe({ item, topic, reason, matchedTitle }, variant) {
     const keyword = text(item.keyword);
-    const [, headline, ...outline] = prompts.find(([pattern]) => pattern.test(keyword + ' ' + (topic || '')));
+    const subject = keyword.replace(/\s+/g,'') + ' ' + (topic || '');
+    const [, defaultTitle, ...steps] = prompts.find(([pattern]) => pattern.test(subject));
+    const alternative = variant && angles.find(([pattern]) => pattern.test(subject))?.[variant];
+    const heading = (s, suffix) => s.endsWith('?') ? s : s + suffix;
+    const [headline, ...outline] = alternative || (variant === 1 ? [heading(steps[0],'부터 살펴보기'), ...steps] :
+        variant === 2 ? [heading(steps[1],' 한눈에 보기'), steps[1], steps[0], steps[2]] : [defaultTitle, ...steps]);
     const numbers = '월 검색량 ' + format(item.searchVolume) + '회 · 문서 ' + format(item.documentCount) + '건';
     return { ...item, matchedTitle, reason: reason + ' ' + numbers, suggestedTitle: keyword + ', ' + headline, outline };
+}
+
+function addTrackRecord(match, wins) {
+    const winner = wins.find(w => w.topics.includes(match.topic));
+    if (!winner) return {...match, proven:0};
+    return {...match, proven:1, reason:match.reason + ' 이 분야에서 ‘' + winner.keyword +
+        '’ 검색 ' + winner.rank + '위에 올랐어요. (최근 7일 블로그 검색 기준)'};
 }
 
 export function recommendForBlog(input) {
@@ -161,11 +255,26 @@ export function recommendForBlog(input) {
         title, compact: key(title), words: new Set(terms(title)), topics: themes(key(title)),
     }));
     if (!chosen && !titles.length) return [];
-    const options = list(items).filter(item => eligible(item, text(item?.keyword), now))
+    const seed = text(input.seed);
+    const tracked = list(input.tracked).filter(x => clean(text(x?.keyword)) && key(x?.keyword));
+    const excluded = new Set(tracked.map(x => key(x.keyword)));
+    const wins = tracked.filter(x => x.available === true && positive(x.rank) && x.rank <= 10 &&
+        Number.isFinite(x.updated) && x.updated <= now && x.updated > now - WEEK)
+        .map(x => ({...x,topics:themes(key(x.keyword))})).filter(x => x.topics.length===1)
+        .sort((a,b) => a.rank-b.rank);
+    const dogs = /강아지|반려견|애견/, cats = /고양이|반려묘|로얄캐닌센서블/;
+    const hasDog = titles.some(post=>dogs.test(post.compact));
+    const hasCat = titles.some(post=>cats.test(post.compact));
+    const avoid = seed && hasDog !== hasCat ? (hasDog ? cats : dogs) : null;
+    const options = list(items).filter(item => eligible(item, text(item?.keyword), now) && !excluded.has(key(item.keyword)) &&
+        !(avoid && categoryOf(item.category) === '반려동물' && avoid.test(key(item.keyword))))
         .map(item => related(item, titles, chosen)).filter(Boolean)
-        .sort((a, b) => b.overlap - a.overlap || b.support - a.support || b.ratio - a.ratio ||
+        .map(match => addTrackRecord(match,wins))
+        .sort((a, b) => b.overlap - a.overlap || b.proven - a.proven || b.support - a.support || b.ratio - a.ratio ||
             b.item.searchVolume - a.item.searchVolume || a.item.keyword.localeCompare(b.item.keyword, 'ko'));
-    return uniqueBy(options, option => key(option.item.keyword)).slice(0, limit).map(describe);
+    const firstAngle = seed ? memberBucket(seed + '|angle') % 3 : 0;
+    return rotatePicks(uniqueBy(options, option => key(option.item.keyword)), seed)
+        .slice(0, limit).map((row,i) => describe(row, seed ? (firstAngle+i)%3 : 0));
 }
 
 function rankRow(record) {

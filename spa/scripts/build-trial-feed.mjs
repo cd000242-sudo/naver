@@ -8,7 +8,11 @@ import { evaluateTomorrow, targetDay, tomorrowSeeds } from '../src/lib/goldenTom
 import { classifyIssuePublication } from '../src/lib/issueRecommendationGate.mjs';
 import { enrichKey, parseKeywordEnrich } from '../src/lib/keywordEnrich.mjs';
 import { parseSeats } from '../src/lib/seatNow.mjs';
-import { recommendForBlog } from '../src/lib/trialRecommendations.mjs';
+import { recommendForBlog, trialInSeason } from '../src/lib/trialRecommendations.mjs';
+import { evidenceFor, opportunityPool } from './strategy-evidence.mjs';
+import { strategyWatch } from './strategy-watch.mjs';
+import { readReserve, selectBoard } from './strategy-reserve.mjs';
+import { calendar } from './strategy-calendar.mjs';
 
 const files = {
   board: 'preemption-board', picks: 'today-picks', seats: 'seat-now', details: 'keyword-enrich',
@@ -37,7 +41,7 @@ function recent(value, now, days = 7) {
   return age >= 0 && age < days * 86400000;
 }
 function currentRow(row, now) {
-  return row && !row.stale && !row.manyPosts && row.revalidation?.status !== 'rejected' &&
+  return row && trialInSeason(row.keyword, now) && !row.stale && !row.manyPosts && row.revalidation?.status !== 'rejected' &&
     recent(row.measuredAt, now) && [row.searchVolumeMeasuredAt, row.documentCountMeasuredAt]
       .every(value => value === undefined || recent(value, now));
 }
@@ -66,12 +70,14 @@ function entry(row, extra = {}) {
   const outline = list(extra.outline).map(line => bounded(line, 155)).filter(Boolean).slice(0, 5);
   const sourceUrl = sourceLink(extra.sourceUrl);
   const request = typeof extra.request === 'string' && extra.request.length <= 1800 ? extra.request : '';
+  const opening=bounded(extra.opening,250);
   return {
     keyword, category,
     searchVolume: row.searchVolumeLt10 || row.searchVolumeUnder10 ? null : count(row.searchVolume),
     documentCount: row.documentCountMeasured === false ? null : count(row.documentCount),
     ...(measuredAt && { measuredAt }), ...(title && { title }), ...(outline.length && { outline }),
     ...(reason && { reason }), ...(request && { request }), ...(sourceUrl && { sourceUrl }),
+    ...(opening && { opening }),
   };
 }
 
@@ -138,12 +144,12 @@ function goldenBoard(all, now) {
   }
   const ranked = [...byTopic].flatMap(([category, items]) =>
     preferMatches(items.sort((a, b) => b.searchVolume / b.documentCount - a.searchVolume / a.documentCount), category, now));
-  return diverse(ranked, 240);
+  return diverse(ranked, 1200);
 }
 
 function writing(item, brief, day = '') {
   const title = item.angle.title;
-  return { title, outline: brief.outline.map(step => step.heading || step.text),
+  return { title, opening:brief.lead || brief.guide?.answer, outline: brief.outline.map(step => step.heading || step.text),
     request: appRequest(brief, title, item.keyword, day) };
 }
 function gapBoard(all, seats, enrich, now) {
@@ -164,8 +170,9 @@ function tomorrowBoard({ board, seasonal, upcoming }, enrich, now) {
   const day = targetDay(now);
   return unique(tomorrowSeeds({ board, seasonal, upcoming, enrich }, now).slice(0, 24).map(seed => {
     const item = evaluateTomorrow(seed, null, null);
-    return entry(seed, { ...writing(item, item.brief, day.display), sourceUrl: seed.url,
+    const result = entry(seed, { ...writing(item, item.brief, day.display), sourceUrl: seed.url,
       reason: day.display + ' 글감 후보 · ' + seed.reason });
+    return result && {...result,target:day.key,...(clean(seed.when)?{cadence:bounded(seed.when,120)}:{})};
   }), 18);
 }
 function issueBoard(data, now) {
@@ -203,9 +210,11 @@ function adsenseBoard(data, now) {
     if (r?.recommended !== true || !recent(r.capturedAt, now)) return null;
     // Some benchmarks measure a broader phrase. Never attribute its counts to the longer title keyword.
     const exact = enrichKey(r.metrics?.query) === enrichKey(r.keyword) && recent(r.metrics?.measuredAt, now);
+    const match = list(r.sources).find(s=>s&&(!s.title||identity(s.title).includes(identity(r.keyword)))&&sourceLink(s.url));
+    if(list(r.sources).some(s=>s?.title)&&!match)return null;
     return entry({ ...(exact ? r.metrics : {}), keyword: r.keyword, topic: r.category }, {
-      title: r.titles?.[0], sourceUrl: r.sources?.[0]?.url,
-      reason: [!exact && '해당 검색어의 최근 실측값 없음', ...list(r.why)].filter(Boolean).join(' · '),
+      title: r.titles?.[0], sourceUrl: match?.url,
+      reason: [data.fallbackLabel, !exact && '해당 검색어의 최근 실측값 없음', ...list(r.why)].filter(Boolean).join(' · '),
     });
   }), 80);
 }
@@ -218,28 +227,72 @@ function affiliateBoard(data, now) {
     })), 80);
 }
 
+// Only enrich sparse categories. A newer sighting, including a rejection,
+// always supersedes older rows regardless of how favorable the old ratio was.
+function matchReserves(data,primary,now) {
+  const volume=new Map();
+  for(const row of primary)volume.set(row.category,(volume.get(row.category)||0)+1);
+  const seen=new Set([...list(data.board?.rows),...list(data.picks?.topics).flatMap(t=>list(t?.rows))]
+    .map(r=>identity(r?.keyword)));
+  const year=new Date(now+9*3600000).getUTCFullYear();
+  const archive=list(data.history).filter(d=>recent(d?.builtAt,now))
+    .sort((a,b)=>instant(b.builtAt)-instant(a.builtAt));
+  const out=[];
+  for(const snapshot of archive){
+    for(const t of list(snapshot.topics)){
+      const topic=clean(t?.topic);
+      for(const raw of list(t?.rows)){
+        const k=identity(raw?.keyword);
+        if(!k||seen.has(k))continue;
+        seen.add(k);
+        if(!topic||(volume.get(topic)||0)>=24||!currentRow(raw,now))continue;
+        if(instant(raw.measuredAt)>instant(snapshot.builtAt)||/오늘|내일|어제|실시간|방금|축제|공연일정|마감일|수능선물|수능시계|선착순|당첨자발표/.test(k))continue;
+        if(topic==='비즈니스·경제'&&/텐트|캠핑용품|패딩|장례|49[재제]|이혼서류/.test(k))continue;
+        const years=[...raw.keyword.matchAll(/(?:^|\D)(20\d\d)(?!\d)/gu)].map(m=>Number(m[1]));
+        if(years.length&&Math.max(...years)<year)continue;
+        const row=entry({...raw,topic},{reason:'최근 7일 실측 자료에서 보충한 후보입니다. 발행 전에 현재 검색 결과를 확인하세요.'});
+        if(!row||!row.measuredAt||row.searchVolume<100||!row.documentCount||row.searchVolume<=row.documentCount)continue;
+        volume.set(topic,(volume.get(topic)||0)+1);
+        out.push(row);
+      }
+    }
+  }
+  return out;
+}
 export function buildTrialFeed(data, now = Date.now(), warn = console.warn) {
   const topics = list(data.picks?.topics).filter(t => clean(t?.topic));
   const naver = naverBoard(topics, now, warn);
   const all = [...list(data.board?.rows), ...topics.flatMap(t => list(t.rows).map(r => ({ ...r, topic: t.topic })))]
     .filter(r => currentRow(r, now));
   const enrich = parseKeywordEnrich(data.details);
-  return {
+  const attach = evidenceFor(data, now);
+  const feed = {
     generatedAt: new Date(now).toISOString(),
-    golden: goldenBoard(all, now), issue: issueBoard(data.issues, now),
-    gaps: gapBoard(all, data.seats, enrich, now), tomorrow: tomorrowBoard(data, enrich, now),
-    briefs: briefBoard(data.briefs, now), adsense: adsenseBoard(data.adsense, now),
-    affiliate: affiliateBoard(data.affiliate, now), naver,
+    golden: [], issue: issueBoard(data.issues, now).map(attach),
+    gaps: gapBoard(all, data.seats, enrich, now).map(attach), tomorrow: tomorrowBoard(data, enrich, now).map(attach),
+    briefs: briefBoard(data.briefs, now).map(attach), adsense: adsenseBoard(data.adsense, now).map(attach),
+    affiliate: affiliateBoard(data.affiliate, now).map(attach), naver:naver.map(attach),
   };
+  // Grow the matching pool, never the per-member allowance. Reserve bytes for all other boards first.
+  const room=980000-Buffer.byteLength(JSON.stringify(feed));
+  let used=0;
+  const primary=goldenBoard(all,now);
+  for(const row of primary.concat(matchReserves(data,primary,now))){
+    const full=attach(row);
+    used+=Buffer.byteLength(JSON.stringify(full))+1;
+    if(used>room&&feed.golden.length>=20)break;
+    feed.golden.push(full);
+  }
+  return feed;
 }
 export function encodeTrialFeed(feed) {
   const text = JSON.stringify(feed);
   if (Buffer.byteLength(text) > 1_000_000) throw new Error('Trial feed exceeds size limit');
   return text;
 }
-export async function readTrialFeed(directory = 'public/data', now = Date.now(), warn = console.warn) {
+async function sources(directory, warn, now, includeWatch=false) {
   const data = {};
-  for (const [key, name] of Object.entries(files)) {
+  for (const [key, name] of Object.entries(includeWatch?{...files,homefeed:'homefeed-benchmarks'}:files)) {
     try {
       const raw = await readFile(join(directory, name + '.json'), 'utf8');
       data[key] = JSON.parse(raw.replace(/^\uFEFF/, ''));
@@ -247,10 +300,33 @@ export async function readTrialFeed(directory = 'public/data', now = Date.now(),
       warn('Could not load ' + name + ' for the trial feed (' + (error.code || error.name) + ')');
     }
   }
-  return buildTrialFeed(data, now, warn);
+  if(directory==='public/data'){
+    data.adsense=selectBoard(data.adsense,await readReserve(),now);
+    data.history=await Promise.all(Array.from({length:6},async(_,i)=>{
+      const day=new Date(now+9*3600000-(i+1)*86400000).toISOString().slice(0,10);
+      try{return JSON.parse(await readFile(join(directory,'today-picks-archive',day+'.json'),'utf8'));}
+      catch(error){if(error.code!=='ENOENT')warn('Could not parse picks archive '+day);return null;}
+    }));
+  }
+  return data;
+}
+export async function readTrialFeed(directory = 'public/data', now = Date.now(), warn = console.warn) {
+  return buildTrialFeed(await sources(directory,warn,now), now, warn);
+}
+// Public signals only. Personal matches and tracking never enter build artifacts.
+export function buildStrategy(data,feed,now){
+  const {generatedAt,gaps,tomorrow,affiliate}=feed;
+  const pool=opportunityPool(data,now);
+  const extra=matchReserves(data,pool,now).map(evidenceFor(data,now));
+  return {generatedAt,gaps,tomorrow,affiliate,pool:pool.concat(extra),
+    watch:strategyWatch(data.adsense,data.homefeed,now),calendar:calendar(data.upcoming,now)};
 }
 if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) {
-  const feed = await readTrialFeed();
+  const now=Date.now(),data=await sources('public/data',console.warn,now,true);
+  const feed = buildTrialFeed(data,now);
+  const strategy = buildStrategy(data,feed,now);
+  await writeFile('dist/data/leword-strategy.json',JSON.stringify(strategy));
+  console.log('strategy',strategy.pool.length,'keywords',strategy.watch.length,'benchmarks');
   const text = encodeTrialFeed(feed);
   await writeFile('dist/data/leword-trial.json', text);
   console.log('leword-trial', Buffer.byteLength(text), 'bytes',

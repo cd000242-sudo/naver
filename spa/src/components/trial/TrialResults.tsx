@@ -1,6 +1,8 @@
 import type { CSSProperties } from 'react';
 import type { TrialState } from '../../lib/trialApi';
 import { trialMetrics, type TrialRankRow } from '../../lib/trialRecommendations.mjs';
+import { verifiedPost as permalink } from '../../lib/trialPerformance.mjs';
+import RankAction, { kstTime } from './RankAction';
 
 type Props = { trial: TrialState; busy: boolean; onRemove: (keyword: string) => void };
 type Blog = NonNullable<TrialState['blog']>;
@@ -9,7 +11,7 @@ const ink = '#132e29';
 const muted = '#546c66';
 const border = '1px solid #dce8e3';
 const card: CSSProperties = {
-    minWidth: 0, background: '#fff', border, borderRadius: 18, padding: 'clamp(16px, 3vw, 24px)',
+    minWidth: 0, background: '#fff', border, borderRadius: 18, padding: 'clamp(16px, 3vw, 24px)', wordBreak: 'keep-all',
 };
 const heading: CSSProperties = { color: ink, fontSize: 17, lineHeight: 1.45, letterSpacing: '-.04em', margin: 0, fontWeight: 750 };
 const hint: CSSProperties = { margin: '6px 0 0', fontSize: 13, lineHeight: 1.6, color: muted };
@@ -20,20 +22,6 @@ const count = (n: number) => n.toLocaleString('ko-KR');
 const kst = (t: number) => t > 0 && Number.isFinite(t) ? new Date(t + 9 * 3600000).toISOString().slice(0, 10) : '';
 const shortDay = (day: string) => day.slice(5).replace('-', '.');
 const validDate = (day: string) => /^\d{4}-\d\d-\d\d$/.test(day) && kst(Date.parse(day)) === day;
-
-// Only the bound blog's post permalink is clickable. Drop unrelated query strings.
-function permalink(id: string, value?: string) {
-    if (!value || !/^[a-z0-9_-]+$/i.test(id)) return null;
-    try {
-        const u = new URL(value);
-        if (!['https://blog.naver.com', 'https://m.blog.naver.com'].includes(u.origin) || u.username || u.password) return null;
-        const path = u.pathname.match(/^\/([a-z0-9_-]+)\/(\d+)\/?$/i);
-        const owner = path?.[1] ?? u.searchParams.get('blogId');
-        const post = path?.[2] ?? (u.pathname === '/PostView.naver' ? u.searchParams.get('logNo') : null);
-        if (owner?.toLowerCase() !== id.toLowerCase() || !post || !/^\d+$/.test(post)) return null;
-        return u.origin + '/' + owner + '/' + post;
-    } catch { return null; }
-}
 
 function move(row: TrialRankRow) {
     if (row.delta === null) return row.rank === null ? '' : '첫 순위 기록';
@@ -64,30 +52,33 @@ function Rankings({ trial, busy, onRemove }: Props) {
                         </div>
                     ))}
                 </dl>
-                <p style={{ ...hint, margin: '10px 0 14px' }}>순위 확인 {known}개 · 이전 순위와 비교 가능한 키워드 {comparable}개</p>
+                <p style={{ ...hint, margin: '10px 0 14px' }}>순위 확인 {known}개 · 이전 순위와 비교 가능한 키워드 {comparable}개<br/>
+                    네이버 블로그 검색에서 가장 먼저 나오는 내 글을 기준으로 합니다. 제목을 비교한 제안이며 본문 내용과 유입 원인은 직접 확인해 주세요.</p>
                 {stats.rows.map(row => {
                     const entry = tracked.find(item => item.keyword.normalize('NFKC').replace(/\s+/g, ' ').trim() === row.keyword);
                     if (!entry) return null;
                     const href = row.rank && trial.blog ? permalink(trial.blog.id, entry.url) : null;
-                    const status = row.rank ? row.rank + '위' : row.status === 'unranked' ? '확인 범위 밖'
+                    const status = row.rank ? row.rank + '위' : row.status === 'unranked' ? entry.checked ? '확인 범위 밖' : '검색 결과 없음'
                         : !entry.available && (entry.attempted || entry.updated) > 0 ? '확인 실패' : '측정 전';
                     return (
                         <div key={row.keyword} style={rowStyle}>
                             <div style={{ flex: '1 1 150px', minWidth: 0 }}>
                                 <strong style={{ fontSize: 15 }}>{row.keyword}</strong>
                                 <div style={{ ...inline, ...hint, marginTop: 3 }}>
-                                    {entry.updated > 0 && <time dateTime={kst(entry.updated)}>{shortDay(kst(entry.updated))} 확인</time>}
+                                    {entry.available && entry.updated > 0 && <time dateTime={new Date(entry.updated).toISOString()}>{kstTime(entry.updated)} 확인 · {entry.checked}건</time>}
+                                    {!entry.available && !!entry.attempted && <span>{kstTime(entry.attempted)} 시도</span>}
                                     {href && <a href={href} target="_blank" rel="noopener noreferrer" style={link}>노출 글 보기 ↗</a>}
                                 </div>
                             </div>
                             <div style={{ flex: '1 1 124px' }}>
                                 <strong style={{ color: row.rank ? green : muted, fontSize: row.rank ? 18 : 14 }}>{status}</strong>
-                                {row.rank && <div style={{ ...hint, marginTop: 2, color: row.status === 'up' ? green : row.status === 'down' ? '#9a462e' : muted }}>{move(row)}</div>}
+                                {row.rank && !entry.switched && <div style={{ ...hint, marginTop: 2, color: row.status === 'up' ? green : row.status === 'down' ? '#9a462e' : muted }}>{move(row)}</div>}
                             </div>
                             <button type="button" disabled={busy} aria-label={row.keyword + ' 추적 해제'} onClick={() => onRemove(entry.keyword)}
                                 style={{ border, background: '#fff', borderRadius: 9, padding: '8px 11px', color: muted, fontSize: 13, cursor: busy ? 'wait' : 'pointer' }}>
                                 추적 해제
                             </button>
+                            <RankAction entry={entry} trial={trial}/>
                         </div>
                     );
                 })}
@@ -123,14 +114,14 @@ function Visitors({ blog, today }: { blog: Blog; today: string }) {
 }
 
 function Published({ blog, first, last }: { blog: Blog; first: string; last: string }) {
-    const available = blog.postsAvailable && !!first && !!last;
-    const recent = available ? blog.posts.filter(post => post.title.trim() && validDate(post.date) && post.date > first && post.date <= last)
+    const available = blog.postsAvailable && !!last;
+    const recent = available ? blog.posts.filter(post => post.title.trim() && validDate(post.date) && post.date > first && post.date <= last && permalink(blog.id,post.url))
         .sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5) : [];
     return (
         <section style={card}>
-            <h3 style={heading}>체험 중 발행한 공개 글</h3>
+            <h3 style={heading}>{first?'체험 중 발행한 공개 글':'최근 공개 글'}</h3>
             {!available ? <p style={hint}>최근 공개 글을 확인할 수 없어요.</p> : <>
-                <p style={{ ...hint, marginBottom: 14 }}>발행 시각을 알 수 없어 체험 시작 다음 날부터 최근 5편까지 표시해요.</p>
+                <p style={{ ...hint, marginBottom: 14 }}>{first?'발행 시각을 알 수 없어 체험 시작 다음 날부터 최근 5편까지 표시해요.':'공개 피드에서 확인한 글 중 최근 5편입니다.'}</p>
                 {!recent.length && <p style={hint}>아직 이 기간에 확인된 공개 글이 없어요.</p>}
                 {recent.map(post => {
                     const href = permalink(blog.id, post.url);
@@ -151,7 +142,7 @@ export default function TrialResults({ trial, busy, onRemove }: Props) {
             <Rankings trial={trial} busy={busy} onRemove={onRemove} />
             {trial.blog && <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,310px),1fr))', gap: 16 }}>
                 <Visitors blog={trial.blog} today={today} />
-                <Published blog={trial.blog} first={kst(trial.begins)} last={kst(Math.min(trial.now, trial.ends || trial.now))} />
+                <Published blog={trial.blog} first={trial.state==='paid'?'':kst(trial.begins)} last={today} />
             </div>}
         </div>
     );

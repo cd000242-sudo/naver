@@ -1,6 +1,8 @@
 // Separate from all billing, desktop licensing, community roles and the Naver/Orbit trial sheets.
 var LW_TRIAL_DAYS_ = 30;
 var LW_TRIAL_DAY_ = 86400000;
+var LW_RANK_GAP_ = 1800000;
+var LW_RANK_STEPS_ = [1800000,10800000,21600000,86400000,259200000,604800000];
 var LW_TRIAL_BOARDS_ = {golden:20, issue:10, gaps:3, tomorrow:3, briefs:5, adsense:5, affiliate:5, naver:10};
 
 function trialDateKey_(ms) {
@@ -96,7 +98,15 @@ function trialPublic_(who,r,now) {
   var data=r && r.data || {}, usage=trialUsage_(data,now);
   return {state:state,now:now,begins:r && r.begins || 0,ends:r && r.ends || 0,
       blog:allowed ? data.blog || null:null,tracked:allowed ? data.tracked || []:[],
-      shown:data.shown||0,analysisLeft:Math.max(0,10-usage.analysis),scheduled:!!data.scheduled && r.ends>now};
+      shown:data.shown||0,analysisLeft:Math.max(0,10-usage.analysis),
+      refreshLeft:allowed?Math.max(0,3-(usage.refresh||0)):0,
+      refreshAfter:allowed?trialRefreshAfter_(data):0,
+      scheduled:allowed && !!data.scheduled && (r.ends>now || (who.paid && !!data.scheduledPaid))};
+}
+function trialRefreshAfter_(data) {
+  var halfHour=data.lastRefresh ? data.lastRefresh+LW_RANK_GAP_ : 0;
+  var starts=(data.tracked||[]).map(function(x){return (x.attempted||x.startedAt||0)+LW_RANK_GAP_;});
+  return Math.max(halfHour,starts.length?Math.min.apply(null,starts):0);
 }
 function trialSchedule_() {
   try {
@@ -117,8 +127,27 @@ function trialMergeBlog_(prior,raw,now) {
     }),
     visitors:Object.keys(dates).sort().slice(-31).map(function(k){return {date:k,count:dates[k]};})};
 }
+// Keep the initial reading, first successful reading at or after each target, then recent points.
+// A missed checkpoint never acquires an invented timestamp or score.
+function trialRankHistory_(prior,point,start) {
+  var rows=prior.filter(function(p){return p.at<point.at;}).concat([point]);
+  if(rows.length<=14)return rows;
+  var anchors=[0].concat(LW_RANK_STEPS_).map(function(offset){
+    return rows.find(function(r){return r.at>=start+offset;});
+  });
+  var fixed=rows.filter(function(r){return anchors.indexOf(r)!==-1;});
+  var recent=rows.filter(function(r){return anchors.indexOf(r)===-1;}).slice(fixed.length-14);
+  return fixed.concat(recent).sort(function(a,b){return a.at-b.at;});
+}
 function trialMergeRank_(item,read,now) {
-  if(!read.available)return Object.assign({},item,{available:false,attempted:now});
-  return {keyword:item.keyword,previousRank:item.rank,rank:read.rank,checked:read.checked,
-    url:read.url||'',available:true,updated:now,attempted:now};
+  var start=item.startedAt||item.updated||item.attempted||now;
+  if(!read.available)return Object.assign({},item,{available:false,attempted:now,startedAt:start,
+    failedReads:Math.min(2,(item.failedReads||0)+1)});
+  var changed=!!(item.url && read.url && item.url!==read.url);
+  var history=item.history||(item.updated?[{at:item.updated,rank:item.rank,checked:item.checked}]:[]);
+  var point={at:now,rank:read.rank,checked:read.checked};
+  if(changed)point=Object.assign({},point,{switched:true});
+  return {keyword:item.keyword,previousRank:changed?undefined:item.rank,rank:read.rank,checked:read.checked,
+    startedAt:start,history:trialRankHistory_(history,point,start),switched:changed,
+    url:read.url||'',comparison:read.comparison,available:true,updated:now,attempted:now};
 }

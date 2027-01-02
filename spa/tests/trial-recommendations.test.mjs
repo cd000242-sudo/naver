@@ -152,3 +152,91 @@ test('rejects wrong labels even without an explicit profile category and allows 
     const [look] = run([row('아이유 공항 패션')], { category: '연예인' });
     assert.match(look.reason, /아이유/);
 });
+
+const petBlog = { posts: [{ title: '강아지 산책 일지' }], category: '반려동물' };
+test('a few exceptional ratios do not crowd out every other relevant personal match',()=>{
+    const pool=Array.from({length:15},(_,i)=>row('반려견 용품 '+i,'반려동물',{searchVolume:i<3?12000:550}));
+    const sets=new Set();
+    for(let i=0;i<200;i++)sets.add(run(pool,{...petBlog,seed:'blog'+i}).map(x=>x.keyword).sort().join('|'));
+    assert.ok(sets.size>70,String(sets.size));
+});
+test('do not suggest unrelated family, ceremonial or game searches using a misleading topic tag',()=>{
+    const business=['49제 날짜 계산','절 49재 비용','이혼서류 양식 받는곳','톤틴연금 가입나이'].map(x=>row(x,'비즈니스·경제'));
+    const rows=run(business,{posts:[{title:'금리 경제 전망'}],seed:'blog2027'});
+    assert.deepEqual(rows.map(x=>x.keyword),['톤틴연금 가입나이']);
+    const pets=['큐티펫 파티 쿠폰','로얄캐닌센서블4KG','반려견 사료 추천'].map(x=>row(x,'반려동물'));
+    assert.deepEqual(run(pets,{...petBlog,seed:'blog2027'}).map(x=>x.keyword),['반려견 사료 추천']);
+    const games=[row('포키 게임','게임'),row('닌텐도 e숍','게임')];
+    for(const seed of ['a','b','c'])assert.equal(run(games,{posts:[{title:'닌텐도 게임 체험'}],seed})[0].keyword,'닌텐도 e숍');
+});
+test('January travel and transport suggestions skip seasonal ticket and toll searches but keep evergreen titles',()=>{
+    const items = [row('추석 도로비 무료','자동차'),row('추석 톨비 무료','자동차'),
+        row('겨울 전기차 충전요금','자동차'),row('유성온천크리스마스축제','국내여행'),row('크리스마스의 악몽 영화','영화')];
+    const posts=[{title:'자동차 여행 국내여행 영화'}];
+    const picks=at=>recommendForBlog({items,posts,now:Date.parse(at+'T01:00:00+09:00'),seed:'fixture',limit:10}).map(x=>x.keyword);
+    assert.deepEqual(picks('2027-01-02').sort(),[items[2].keyword,items[4].keyword].sort());
+    assert.ok(picks('2027-09-10').includes(items[0].keyword));
+    assert.ok(picks('2027-12-23').includes(items[3].keyword));
+});
+const petRows = ['반려견 사료 고르기', '고양이 발톱 관리', '반려견 이동장 크기', '고양이 장난감 추천',
+    '반려견 간식 보관법', '고양이 급수기 세척', '반려견 목욕 순서', '고양이 털 관리',
+    '반려견 하네스 선택', '고양이 모래 비교', '반려견 배변 훈련', '고양이 캣타워 위치']
+    .map((word, i) => row(word, petBlog.category, { searchVolume: 2400 - i * 4 }));
+const seeds = Array.from({ length: 100 }, (_, i) => 'server-fixture-' + i);
+const petPicks = (items, seed) => run(items, { ...petBlog, seed });
+
+test('server seeds vary comparable picks while each account gets a stable, relevant and unique set', () => {
+    const items = [...petRows, petRows[0], row('전기차 충전소', '자동차', { searchVolume: 90000 })];
+    const first = new Set(), triples = new Set();
+    for (const seed of seeds) {
+        const picks = petPicks(items, seed);
+        assert.deepEqual(petPicks(items, seed), picks);
+        assert.deepEqual(petPicks([...items].reverse(),seed),picks);
+        assert.ok(picks.every(p=>p.keyword.startsWith('반려견')));
+        const words = picks.map(p => p.keyword);
+        assert.equal(words.length, 3);
+        assert.equal(new Set(words).size, 3);
+        assert.ok(words.every(word => petRows.some(r => r.keyword === word)));
+        first.add(words[0]);
+        triples.add(words.sort().join('|'));
+    }
+    assert.ok(first.size >= 5 && triples.size > 10, 'first picks ' + first.size + ', unordered triples ' + triples.size);
+});
+
+test('strongest direct match stays first across seeds while its suggested title varies', () => {
+    const direct = row('강아지 산책 준비물', petBlog.category);
+    const titles = new Set();
+    for (const seed of seeds) {
+        const [top] = petPicks([...petRows, direct], seed);
+        assert.equal(top.keyword, direct.keyword);
+        assert.equal(top.matchedTitle, petBlog.posts[0].title);
+        assert.ok(top.suggestedTitle.includes(direct.keyword));
+        titles.add(top.suggestedTitle);
+    }
+    assert.ok(titles.size >= 2, 'title variants ' + titles.size);
+});
+
+test('title and outline address the query, independent of the allocated phrasing', () => {
+    for (const [keyword,category,goal,avoid] of [
+        ['제주 숙소 예약','국내여행', /숙박|체크인/, /예매|공연/],
+        ['전기차 충전소','자동차', /충전기|커넥터/, /차량 구매|제원|연식/],
+        ['스마트폰 무선 충전기','IT·컴퓨터', /기기|설정/, /주차|빈 충전기|내 차/],
+        ['초동 대처 방법','기타', /확인/, /앨범|차트|발매일/],
+        ['새 앨범 초동 판매량','스타·연예인', /집계/, /콘서트|예매/],
+        ['보드마카 리필','기타', /확인/, /\?부터|\? 한눈/],
+    ])for(const seed of seeds.slice(0,20)){
+        const [p]=run([row(keyword,category)],{posts:[{title:keyword.split(' ').find(word=>word.length>1)+' 이야기'}],seed});
+        assert.ok(p,keyword);
+        const full=p.suggestedTitle+' '+p.outline.join(' ');
+        assert.match(full,goal);assert.doesNotMatch(full,avoid);
+    }
+});
+test('unseeded calls keep the original ratio ordering, evidence, headline and outline', () => {
+    const expected = petRows.slice(0, 3).map(item => ({
+        ...item, matchedTitle: petBlog.posts[0].title,
+        reason: '내 글 ‘강아지 산책 일지’과 같은 반려동물 주제예요. 월 검색량 ' + item.searchVolume.toLocaleString('ko-KR') + '회 · 문서 400건',
+        suggestedTitle: item.keyword + ', 준비할 때 확인할 점',
+        outline: ['대상과 사용 시기', '준비물과 사용 순서', '주의사항과 전문가에게 확인할 부분'],
+    }));
+    assert.deepEqual(run([...petRows].reverse(), petBlog), expected);
+});

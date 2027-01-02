@@ -1,4 +1,4 @@
-import { useEffect, useState, type CSSProperties } from 'react';
+import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
 import type { TrialItem } from '../../lib/trialApi';
 
 type Props = {
@@ -8,6 +8,7 @@ type Props = {
     tracked: string[];
     blogConnected?: boolean;
     compact?: boolean;
+    strategy?: (item:TrialItem)=>{title:string;body:ReactNode};
 };
 
 const ink = '#142d26';
@@ -141,11 +142,12 @@ function Guide({ item, compact, plan }: { item: TrialItem; compact: boolean; pla
     </details>;
 }
 
-function Card({ item, busy, onTrack, tracking, compact, blogConnected }: Pick<Props, 'busy' | 'onTrack' | 'blogConnected'> & {
+function Card({ item, busy, onTrack, tracking, compact, blogConnected, strategy }: Pick<Props, 'busy' | 'onTrack' | 'blogConnected' | 'strategy'> & {
     item: TrialItem; tracking: boolean; compact: boolean;
 }) {
     const { keyword } = item;
     const plan = writing(item);
+    const brief = strategy?.(item);
     const measured = Date.parse(item.measuredAt || '');
     const day = Number.isFinite(measured) ? new Date(measured + 9 * 3600000).toISOString().slice(0, 10) : '';
     const reason = item.reason?.replace(/\s*월 검색량 [\d,]+회 · 문서 [\d,]+건$/, '').trim();
@@ -160,7 +162,7 @@ function Card({ item, busy, onTrack, tracking, compact, blogConnected }: Pick<Pr
         </div>
         <div style={{ flex: '1 0 auto' }}>
             <h3 style={{ fontSize: compact ? 18 : 21, fontWeight: 750, margin: 0, lineHeight: 1.43, letterSpacing: '-.035em' }}>
-                {compact ? plan.title : keyword}
+                {compact ? (brief?.title||plan.title) : keyword}
             </h3>
             {reason && <p style={{ margin: '7px 0 0', fontSize: 14, color: muted, lineHeight: 1.6 }}>{reason}</p>}
             {compact && <p style={{ margin: '9px 0 0', fontSize: 13, color: green }}>키워드 · {keyword}</p>}
@@ -176,16 +178,16 @@ function Card({ item, busy, onTrack, tracking, compact, blogConnected }: Pick<Pr
                 <span aria-hidden="true">{tracking ? '✓' : '+'}</span> {trackLabel}
             </button>}
         </div>
-        <Guide item={item} plan={plan} compact={compact} />
+        {brief?.body ?? <Guide item={item} plan={plan} compact={compact} />}
     </article>;
 }
 
-export default function TrialCards({ items, busy, onTrack, tracked, compact = false, blogConnected = true }: Props) {
+export default function TrialCards({ items, busy, onTrack, tracked, compact = false, blogConnected = true,strategy }: Props) {
     const active = new Set(tracked.map(identity));
     const visible = compact ? items.slice(0, 3) : items;
     return <div style={{ display: 'grid', alignItems: 'start', gap: 14, minWidth: 0,
         gridTemplateColumns: compact ? 'repeat(auto-fit,minmax(min(100%,270px),1fr))' : 'repeat(auto-fit,minmax(min(100%,390px),1fr))' }}>
-        {visible.map(item => <Card key={item.keyword} item={item} busy={busy} compact={compact}
+        {visible.map(item => <Card key={item.keyword} item={item} busy={busy} compact={compact} strategy={strategy}
             onTrack={onTrack} blogConnected={blogConnected} tracking={active.has(identity(item.keyword))} />)}
     </div>;
 }

@@ -41,6 +41,17 @@ jobs:
         working-directory: spa
         run: npm ci
 
+      - name: Restore last verified public benchmark sample
+        uses: actions/cache@v4
+        with:
+          path: spa/scripts/verified-adsense.json
+          key: public-benchmarks-v1-${{ hashFiles('spa/public/data/adsense-benchmarks.json') }}
+          restore-keys: public-benchmarks-v1-
+
+      - name: Save approved public rows with their original timestamps
+        working-directory: spa
+        run: node scripts/strategy-reserve.mjs
+
       - name: Build SPA (Vite + React)
         working-directory: spa
         env:

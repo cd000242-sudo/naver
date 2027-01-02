@@ -2,6 +2,9 @@ import { useCallback, useEffect, useRef, useState, type CSSProperties, type Reac
 import { Link } from 'react-router-dom';
 import { trialBoards, trialCall, type TrialBoard, type TrialItem, type TrialOperation, type TrialReply, type TrialState } from '../../lib/trialApi';
 import TrialCards from './TrialCards';
+import {trialPlan} from './TrialBrief';
+import {memberBucket} from '../../lib/goldenDiversity.mjs';
+import {dayKey} from '../../lib/dailyStrategy.mjs';
 import TrialResults from './TrialResults';
 import TrialWelcome, {action, box, hint, line, row, trialPrice} from './TrialWelcome';
 import { clearCommunitySession, loadCommunitySession } from '../../lib/communitySession';
@@ -44,10 +47,12 @@ function BlogSetup({trial,busy,run}:{trial:TrialState;busy:boolean;run:Request})
     if(trial.blog)return <section style={{...box,...row,justifyContent:'space-between'}}>
         <div style={{minWidth:0}}><h2 style={heading}>내 블로그 · {trial.blog.id}</h2>
             <p style={hint}>{trial.blog.postsAvailable?'공개 글 '+trial.blog.posts.length+'편 확인':'공개 글 갱신 지연'} · {new Date(trial.blog.updated).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})}</p>
-            <p style={{...hint,margin:0}}>{trial.scheduled?'체험 기간에 하루 한 번 자동 측정합니다.':'새로 측정 버튼으로 최신 글과 순위를 확인하세요.'} 순위는 검색어당 하루 한 번 확인합니다.</p>
+            <p style={{...hint,margin:0}}>{trial.scheduled?'공개 글과 방문자는 하루 한 번, 순위는 추적 시작 후 30분·3시간·6시간·1일·3일·7일을 목표로 확인합니다. 한도와 대기 상황에 따라 측정이 늦거나 일부 시점을 건너뛸 수 있어요.':'블로그와 순위를 다시 측정해 최신 상태를 확인하세요.'}</p>
+            {trial.refreshLeft!=null&&<p style={{...hint,margin:'5px 0 0'}}>오늘 수동 측정 {trial.refreshLeft}회 남음 · 30분 간격
+                {trial.refreshAfter&&trial.refreshAfter>trial.now?' · '+new Date(trial.refreshAfter).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Seoul'})+' 이후 가능':''}</p>}
         </div>
         <div style={row}><a href={'https://blog.naver.com/'+encodeURIComponent(trial.blog.id)} target="_blank" rel="noopener noreferrer" style={line}>블로그 열기 ↗</a>
-            <button type="button" disabled={busy} style={line} onClick={()=>void run('refresh')}>새로 측정</button></div>
+            <button type="button" disabled={busy||trial.refreshLeft===0} style={line} onClick={()=>void run('refresh')}>블로그·순위 다시 측정</button></div>
     </section>;
     return <section style={box}>
         <h2 style={heading}>네이버 블로그 연결</h2>
@@ -150,10 +155,19 @@ export default function TrialPanel({fallback}:{fallback?:ReactNode}){
         document.addEventListener('visibilitychange',check);
         return ()=>{++version.current;pending.current=false;clearInterval(timer);document.removeEventListener('visibilitychange',check);};
     },[run,reset,ensureSession]);
+    const linked=!!trial?.blog;
+    useEffect(()=>{
+        if(!linked||window.location.hash!=='#trial-results')return;
+        const frame=window.requestAnimationFrame(()=>document.getElementById('trial-results')?.scrollIntoView());
+        return ()=>window.cancelAnimationFrame(frame);
+    },[linked,!!data]);
     const tracked=trial?.tracked.map(t=>t.keyword)||[];
-    const cardProps={busy,blogConnected:!!trial?.blog,onTrack:(key:string)=>void run('track',{keyword:key}),tracked};
+    const bucket=memberBucket(loadCommunitySession()?.userId);
+    const strategy=(item:TrialItem,count=true)=>trialPlan(item,trial?.now??Date.now(),bucket,count);
+    const cardProps={busy,blogConnected:linked,onTrack:(key:string)=>void run('track',{keyword:key}),tracked,strategy};
     const personal=data?.recommendations||[];
-    const items=(data?.items||[]).filter(item=>!personal.some(p=>p.keyword===item.keyword));
+    const items=(data?.items||[]).filter(item=>!personal.some(p=>p.keyword===item.keyword) &&
+        (data?.board!=='tomorrow'||!item.target||item.target===dayKey((trial?.now??Date.now())+DAY)));
     const load=(name:TrialBoard,category='')=>void run('feed',{board:name,category});
     const reload=useCallback(()=>void run('status'),[run]);
     const controls=<div style={{...row,justifyContent:'space-between'}}>
@@ -185,7 +199,7 @@ export default function TrialPanel({fallback}:{fallback?:ReactNode}){
                 value={data.category} disabled={busy} onChange={e=>load('naver',e.target.value)}>{data.categories.map(c=><option key={c}>{c}</option>)}</select>}
             </section>
             {data?.board&&<section style={stack}>
-                <h2 style={heading}>{trialBoards[board][0]} · {data.items?.length||0}개</h2>
+                <h2 style={heading}>{trialBoards[board][0]} · {items.length}개</h2>
                 {items.length>0?<TrialCards {...cardProps} items={items}/>:<p style={hint}>{personal.length?'맞춤 추천에 표시한 글감입니다.':'확인된 후보가 없습니다. 다른 목록을 살펴보세요.'}</p>}
             </section>}
             <section id="trial-analysis" style={{...box,scrollMarginTop:110}}>{controls}
@@ -193,7 +207,7 @@ export default function TrialPanel({fallback}:{fallback?:ReactNode}){
                     <input required maxLength={40} style={inputStyle} aria-label="분석할 키워드" placeholder="검색량과 문서 수가 궁금한 키워드" value={keyword} onChange={e=>setKeyword(e.target.value)}/>
                     <button type="submit" disabled={busy} style={action}>키워드 분석</button>
                 </form>
-                {analysis&&<div style={{marginTop:16}}><TrialCards items={[analysis]} {...cardProps}/></div>}
+                {analysis&&<div style={{marginTop:16}}><TrialCards items={[analysis]} {...cardProps} strategy={item=>strategy(item,false)}/></div>}
             </section>
             {trial.blog&&<>
                 <section id="trial-results" style={{...box,scrollMarginTop:110}}><h2 style={heading}>검색 순위 추적 · {tracked.length}/10</h2>

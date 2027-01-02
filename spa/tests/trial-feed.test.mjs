@@ -17,6 +17,43 @@ function fixture() {
   };
 }
 
+test('use spare bytes to extend the personal pool beyond 240 while keeping all categories',()=>{
+ const input=fixture();
+ const result=buildTrialFeed(input,now);
+ assert.ok(result.golden.length>400);
+ assert.equal(new Set(result.golden.map(x=>x.category)).size,33);
+ assert.ok(Buffer.byteLength(encodeTrialFeed(result))<1000000);
+});
+test('recent archive helps thin categories only, retaining measurement clocks and honoring later disqualifications',()=>{
+  const old=new Date(now-86400000).toISOString();
+  const rows=(...keywords)=>keywords.map(keyword=>({...row,keyword,measuredAt:old,private:'REDACT'}));
+  const archive=(builtAt,rows)=>({builtAt,topics:[{topic:'비즈니스·경제',rows}]});
+  const history=[
+    archive('2026-12-31T12:42:00Z',[{...rows('금리 역전')[0],documentCount:20000}]),
+    archive(old,rows('예금 금리','금리 역전','고정금리','대출 이자','부동산 공시가격','2026년 지원금','새해 축제','수능 선물','캠핑 텐트')),
+    archive(stale,rows('만료된 예금')),
+    archive(new Date(now+1000).toISOString(),rows('미래 시점 예금')),
+  ];
+  const input=fixture();
+  input.board.rows.push({...row,keyword:'고정 금리',manyPosts:true},{...row,keyword:'대출 이자',revalidation:{status:'rejected'}});
+  input.picks.topics[0].rows.push({...row,keyword:'부동산 공시가격',documentCount:9800});
+  const feed=buildTrialFeed({...input,history},now);
+  const past=feed.golden.filter(r=>r.category==='비즈니스·경제');
+  assert.deepEqual(past.map(x=>x.keyword),['예금 금리']);
+  assert.equal(past[0].measuredAt,old);
+  assert.ok(!JSON.stringify(feed).includes('REDACT'));
+  assert.ok(!feed.naver.some(x=>x.keyword==='예금 금리'));
+});
+test('expired seasonal queries cannot leak via the general or Naver trial board',()=>{
+  const input=fixture();
+  for (const keyword of ['고속도로 통행료 추석 무료','케이크 예약 크리스마스','추석 톨비 무료','유성온천 크리스마스 축제']) {
+    input.picks.topics[0].rows.unshift({...row,keyword});
+  }
+  const d=buildTrialFeed(input,now);
+  assert.equal(d.naver.length,416);
+  assert.ok(!d.naver.concat(d.golden).some(x=>/추석|크리스마스/.test(x.keyword)));
+});
+
 test('only public fields, ten suggestions plus three reserves for each of 32 categories', () => {
   const input = fixture();
   const feed = buildTrialFeed(input, now);

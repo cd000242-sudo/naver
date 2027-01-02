@@ -122,7 +122,7 @@ function LewordGate({ children }: { children: ReactNode }) {
 
     const retry = () => { forgetLewordVerification(); check(); };
 
-    if (!site.community && !site.leword) {
+    if (!site.community && (!site.leword || trialRequested)) {
         return <>{!trialRequested && <GateHero kind="login" next={next} />}<LewordGateView access={{ kind: 'login', message: '' }} onRetry={retry} onOpened={retry} next={next} /></>;
     }
     if (site.community && (access?.kind === 'not-activated' || access?.kind === 'expired' || (trialRequested && access?.kind === 'ok'))) {

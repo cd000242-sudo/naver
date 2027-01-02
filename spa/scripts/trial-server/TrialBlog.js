@@ -162,6 +162,39 @@ function trialBlogCredentials_(action) {
   });
 }
 
+function trialRankTitle_(item) {
+  return item && typeof item.title==='string'?trialBlogTitle_(item.title.replace(/<\/?b>/gi,'')):'';
+}
+// Use the same query as ranking. No other author's title, link, ID or content goes into storage.
+function trialRankContext_(items,id,ownIndex) {
+  var cues={
+    price:/가격|요금|비용|할인|금액|수수료/, comparison:/비교|차이|대비|vs\b/i,
+    schedule:/일정|영업시간|기간|마감|날짜|언제|접수일/, documents:/준비물|구비서류|제출서류|서류/,
+    conditions:/자격|대상|조건|제외/, route:/주차|가는길|교통편|찾아가는|출구/,
+    steps:/순서|사용법|설정|하는법|방법|절차/, exceptions:/주의|오류|해결|실패|취소|환불/
+  };
+  var seen=new Set(),counts={},size=0,dated=0,recent=0;
+  var today=Date.parse(trialBlogKstDate_(Date.now()));
+  items.slice(0,10).forEach(function(item){
+    var address=trialBlogAddress_(item&&item.link),title=trialRankTitle_(item).replace(/\s+/g,'');
+    if(!address || !address.logNo || address.id===id || !title)return;
+    var token=address.id+'/'+address.logNo;
+    if(seen.has(token))return;
+    seen.add(token);size++;
+    Object.keys(cues).forEach(function(key){
+      if(cues[key].test(title))counts[key]=(counts[key]||0)+1;
+    });
+    var date=String(item.postdate||'').replace(/^(\d{4})(\d\d)(\d\d)$/,'$1-$2-$3');
+    if(!/^\d{4}-\d\d-\d\d$/.test(date))return;
+    var t=Date.parse(date);
+    if(t<=today && trialBlogKstDate_(t)===date){
+      dated++;if(today-t<7*86400000)recent++;
+    }
+  });
+  var ownTitle=trialRankTitle_(items[ownIndex]).slice(0,140);
+  return size>=3?{comparison:{size:size,dated:dated,recent:recent,counts:counts,ownTitle:ownTitle}}:{};
+}
+
 function trialReadRank_(raw, value) {
   var id = trialBlogId_(raw);
   var keyword = trialBlogQuery_(value);
@@ -176,9 +209,10 @@ function trialReadRank_(raw, value) {
     var items = response.data.items.slice(0, 20);
     for (var i = 0; i < items.length; i += 1) {
       var url = trialBlogPostUrl_(items[i] && items[i].link, id);
-      if (url) return { rank: i + 1, checked: items.length, url: url, available: true };
+      if (url) return Object.assign({ rank: i + 1, checked: items.length, url: url, available: true },
+        trialRankContext_(items,id,i));
     }
-    return { rank: null, checked: items.length, available: true };
+    return Object.assign({ rank: null, checked: items.length, available: true },trialRankContext_(items,id,-1));
   }, unavailable);
 }
 

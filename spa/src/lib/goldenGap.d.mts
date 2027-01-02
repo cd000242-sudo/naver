@@ -32,6 +32,6 @@ export function compileBrief(item:Gap):WritingBrief;
 export function candidates(rows: unknown[], seats: SeatMap, details: Map<string, KeywordEnrich>, now: number): Candidate[];
 export function shortlist(rows: Candidate[], topic:string, offset?:number):Candidate[];
 export function reviewOrder(rows:Candidate[],topic:string):Candidate[];
-export function liveEvidence(item: Candidate, titles: unknown, at: number):Proof|null;
+export function liveEvidence(item: Pick<Candidate,'keyword'>, titles: unknown, at: number):Proof|null;
 export function assess(item: Candidate, proof: Proof|null|undefined, now: number):Gap|null;
 export function rankGaps(items: (Gap|null)[]): Gap[];

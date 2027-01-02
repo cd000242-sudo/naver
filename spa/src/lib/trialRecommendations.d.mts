@@ -28,7 +28,11 @@ export type TrialRecommendation<T extends TrialCandidate = TrialCandidate> = T &
     matchedTitle: string | null;
 };
 
+export function trialInSeason(phrase: string, now: number): boolean;
+export function trialShelf<T extends TrialCandidate>(rows:T[],board:string,account:string,day:string):T[];
 export function recommendForBlog<T extends TrialCandidate>(input: {
+    seed?: string;
+    tracked?: readonly (TrialTracked & {available?:boolean;updated?:number})[];
     posts: readonly TrialBlogPost[];
     category?: string | null;
     items: readonly T[];
