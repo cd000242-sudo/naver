@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T07:09:30.608Z",
+ "builtAt": "2027-01-02T07:19:33.914Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "미국 이란 공격 재개",
+   "keyword": "미국 이란 공습",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 85,
-   "recent20": 19,
-   "press": 54,
-   "firstArticleAt": "2027-01-02T06:08:00.000Z",
+   "articles90": 77,
+   "recent20": 37,
+   "press": 46,
+   "firstArticleAt": "2027-01-02T06:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "임웅순 \"美·이란 충돌 장기화 가능성…재외국민 보호에 만전\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2027-01-02T07:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000567317?sid=100"
+     "title": "[뉴욕증시 연간전망] 서학개미 미국 주식 223조원…2027년 S&P500 전망은 ...",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2027-01-02T07:18:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99630"
     },
     {
-     "title": "美 중부사령부 , 이란에 '모든 폭탄의 어머니' 비핵폭탄 투하",
-     "press": "m-i.kr",
-     "publishedAt": "2027-01-02T07:08:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2037594"
+     "title": "이스라엘 \"핵프로그램 저지\"…이란 \"결정적 대응\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T07:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942131?sid=104"
     },
     {
-     "title": "이란 대통령 \"침략자들에 파괴적 대응...美·이스라엘, 스스로 몰락\"",
-     "press": "jasm.co.kr",
-     "publishedAt": "2027-01-02T07:06:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/329748/?sc=Naver"
+     "title": "[美이란 재공습]정부, 1월 원유 물량 예정대로...해제 하루만 \"휘발유 최...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-02T07:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433856?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "이란 대통령 파괴적 대응",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 24,
+   "recent20": 12,
+   "press": 22,
+   "firstArticleAt": "2027-01-02T06:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이란 대통령, 보복 대응 예고 “침략자들에 파괴적으로 대응”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-02T07:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324797?sid=104"
+    },
+    {
+     "title": "이란 대통령 “침략자들에 대한 대응은 파괴적일 것”…추가 보복 예고...",
+     "press": "khan.co.kr",
+     "publishedAt": "2027-01-02T07:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003492744?sid=100"
+    },
+    {
+     "title": "이란 대통령 \"침략자들에 파괴적 대응\"…美·이스라엘에 보복 예고",
+     "press": "dailian.co.kr",
+     "publishedAt": "2027-01-02T07:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003173315?sid=104"
     }
    ]
   },
@@ -48,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 14,
-   "recent20": 2,
+   "recent20": 1,
    "press": 12,
    "firstArticleAt": "2027-01-02T05:53:00.000Z",
    "exclusive": false,
@@ -80,7 +112,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2027-01-02T06:01:00.000Z",
    "exclusive": true,
@@ -107,46 +139,14 @@
    ]
   },
   {
-   "keyword": "청년",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T05:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청년 정규직 38만명 줄었다…비정규직 비중 46%",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2027-01-02T06:58:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20270102500056"
-    },
-    {
-     "title": "비정규직 증가…'노인 일자리' 늘고 '청년 정규직' 줄고",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2027-01-02T06:26:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=319093"
-    },
-    {
-     "title": "[심양섭의 정론직격] 세계의 청년들을 맞이할 대한민국, 북녘에도 자유...",
-     "press": "pennmike.com",
-     "publishedAt": "2027-01-02T06:16:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135839"
-    }
-   ]
-  },
-  {
    "keyword": "해외 팬들에 한국",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T05:46:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-02T06:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,7 +176,7 @@
     "nate"
    ],
    "articles90": 16,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2027-01-02T06:16:00.000Z",
    "exclusive": false,
@@ -189,16 +189,16 @@
      "link": "https://www.newspim.com/news/view/20270102000122"
     },
     {
-     "title": "대법원장 파면 촉구하는 촛불행동",
+     "title": "구호 외치는 촛불행동",
      "press": "newspim.com",
      "publishedAt": "2027-01-02T06:48:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000116"
+     "link": "https://www.newspim.com/news/view/20270102000118"
     },
     {
-     "title": "조희대 대법원장 파면 촉구하는 촛불행동",
+     "title": "안국역 앞에서 조희대 대법원장 파면 촉구 집회",
      "press": "newspim.com",
      "publishedAt": "2027-01-02T06:48:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000119"
+     "link": "https://www.newspim.com/news/view/20270102000117"
     }
    ]
   },
@@ -210,10 +210,16 @@
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2027-01-02T05:41:00.000Z",
+   "firstArticleAt": "2027-01-02T06:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'벤투호' 새 시즌 전력 보강…전북 현대, 측면 멀티 자원 박철우 영입",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2027-01-02T07:15:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/079/0004226044"
+    },
     {
      "title": "[오피셜]'4부 리거'에서 '벤투 제자'로! 왼쪽 풀백 고민이던 전북, '도전...",
      "press": "sportschosun.com",
@@ -225,12 +231,70 @@
      "press": "osen.co.kr",
      "publishedAt": "2027-01-02T06:27:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/109/0005661287"
+    }
+   ]
+  },
+  {
+   "keyword": "충남 아산 fc",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T05:50:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜] 충남아산에 '천군만마가 돌아왔다...이은범 군 전역-김정현 임...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2027-01-02T06:38:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/413/0000229121"
     },
     {
-     "title": "'K4리그에서 전북 현대까지' 박철우... 전북과 벤투 감독이 선택한 이유",
-     "press": "ohmynews.com",
-     "publishedAt": "2027-01-02T05:41:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/047/0002541424"
+     "title": "[단독] 변성환 감독과 다시 함께...김지호, 수원 떠나 충남아산 이적! 안...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2027-01-02T06:35:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/413/0000229120"
+    },
+    {
+     "title": "전북 현대, 수원FC 풀백 박철우 영입 완료",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T06:02:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316487"
+    }
+   ]
+  },
+  {
+   "keyword": "법원 퇴학 취소",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T06:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"때리면 퇴학, 성폭력은 퇴학 취소?\"...학폭 징계 뒤집은 법원 판결에 '...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2027-01-02T06:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000089029?sid=102"
+    },
+    {
+     "title": "성범죄 혐의 고교생 퇴학시켰더니…법원 \"징계 위법\" 판결 논란",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T06:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420240?sid=102"
+    },
+    {
+     "title": "특수강간 혐의 고교생 퇴학 취소…피해학생 보호는 어떻게?",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T06:28:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316493"
     }
    ]
   },
@@ -239,10 +303,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 7,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T05:42:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2027-01-02T05:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -253,23 +317,23 @@
      "link": "https://m.sports.naver.com/volleyball/article/109/0005661283"
     },
     {
-     "title": "[사진]KB손해보험 라미레스 감독, '승리로 가자'",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-02T06:09:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/109/0005661276"
-    },
-    {
      "title": "[사진]KB손해보험 라미레스 감독과 아히, '경기는 원점으로'",
      "press": "osen.co.kr",
      "publishedAt": "2027-01-02T06:09:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/109/0005661275"
+    },
+    {
+     "title": "[사진]KB손해보험 라미레스 감독, '승리로 가자'",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-02T06:09:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/109/0005661276"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 871,
+  "flagged": 875,
   "matched": 426,
   "avgLeadMin": 587,
   "recent": [
