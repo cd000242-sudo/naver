@@ -44,7 +44,7 @@ const routes = [
   {
     path: 'briefing',
     title: '무료 선정 황금키워드 | Leaders Pro',
-    description: '매일 검토해 올린 무료 선정 황금키워드 전체 목록입니다. 검색량, 문서수, 기회지수를 함께 확인하세요.',
+    description: '로그인 없이 무료 선정 황금키워드의 검토 시점 검색량, 문서 수, 기회지수를 비교해 보세요.',
   },
   {
     path: 'orbit',
@@ -215,7 +215,8 @@ function briefingPrerender() {
     '<div id="briefing-prerender">',
     `<h1>${title}</h1>`,
     byline ? `<p>${byline}</p>` : '',
-    `<p>매일 검토해 올린 무료 선정 황금키워드 ${items.length}개입니다. 실시간 값이 아니라 검토 시점의 고정 스냅샷이며, 기회지수는 검색량 ÷ (문서수 + 1) 로 계산합니다. 문서수가 검색량에 비해 적을수록 아직 글이 적어 노려볼 만한 키워드입니다.</p>`,
+    `<p>무료 선정 황금키워드 ${items.length}개의 검색량과 문서 수를 비교해 보세요. 수치는 검토 시점 기준이며, 기회지수는 검색량 ÷ (문서 수 + 1)로 계산합니다.</p>`,
+    '<p><a href="/leword?trial=1">내 블로그 맞춤 추천 · 30일 무료체험</a> · <a href="/pricing?product=leword">LEWORD 요금 보기</a> · <a href="/leword">이용권으로 LEWORD 열기</a></p>',
     '<table><caption>키워드별 검색량·문서수·기회지수</caption><thead><tr>',
     '<th scope="col">키워드</th><th scope="col">검색량</th><th scope="col">문서수</th><th scope="col">기회지수</th>',
     '</tr></thead><tbody>',

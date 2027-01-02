@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState, type ReactNode } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useState, type ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { forgetLewordVerification, rememberedLewordAccess, resolveLewordAccess, type LewordAccess } from '../../lib/communityAuth';
 import { useSiteSession } from '../../lib/useSiteSession';
@@ -8,6 +8,8 @@ import LicenseRegister from './LicenseRegister';
 import LoginRequired from './LoginRequired';
 import '../../styles/light-page.css';
 import './auth.css';
+
+const TrialPanel = lazy(() => import('../trial/TrialPanel'));
 
 type ViewProps = {
     /** null while the server is being asked. */
@@ -54,7 +56,8 @@ export function LewordGateView({ access, onRetry, onOpened, next }: ViewProps) {
                     </p>
                     {expired && access.message ? <p className="lp-note">{access.message}</p> : null}
                     <div className="au-actions">
-                        <Link className="lp-btn lp-btn-cta lp-btn-full" to="/pricing">구매하기</Link>
+                        <Link className="lp-btn lp-btn-cta lp-btn-full" to="/pricing?product=leword">LEWORD 이용권 구매하기</Link>
+                        <Link className="lp-btn lp-btn-line lp-btn-full" to="/briefing">무료 황금키워드 보기</Link>
                     </div>
                     <LicenseRegister onRegistered={onOpened} />
                 </Card>
@@ -84,8 +87,8 @@ function GateHero({ kind, next }: { kind: LewordAccess['kind']; next: string }) 
     return (
         <div className="au-hero">
             <LewordHero masked action={(count) => (kind === 'login'
-                ? <Link className="is-main" to={loginPath(next)}>로그인하고 오늘 글감 {count}개 보기</Link>
-                : <Link className="is-main" to="/pricing">이용권 보고 오늘 글감 {count}개 열기</Link>)} />
+                ? <Link className="is-main" to={loginPath(next)}>이용권 계정으로 로그인하기</Link>
+                : <Link className="is-main" to="/pricing?product=leword">글감 {count}개를 볼 수 있는 이용권 확인</Link>)} />
         </div>
     );
 }
@@ -100,6 +103,7 @@ function LewordGate({ children }: { children: ReactNode }) {
     const site = useSiteSession(location.pathname);
     const [access, setAccess] = useState<LewordAccess | null>(rememberedLewordAccess);
     const next = location.pathname + location.search;
+    const trialRequested = new URLSearchParams(location.search).get('trial') === '1';
     const loginKey = `${site.community?.communityToken ?? ''}|${site.community ? '' : site.leword?.userId ?? ''}`;
 
     const check = useCallback(() => {
@@ -119,7 +123,12 @@ function LewordGate({ children }: { children: ReactNode }) {
     const retry = () => { forgetLewordVerification(); check(); };
 
     if (!site.community && !site.leword) {
-        return <><GateHero kind="login" next={next} /><LewordGateView access={{ kind: 'login', message: '' }} onRetry={retry} onOpened={retry} next={next} /></>;
+        return <>{!trialRequested && <GateHero kind="login" next={next} />}<LewordGateView access={{ kind: 'login', message: '' }} onRetry={retry} onOpened={retry} next={next} /></>;
+    }
+    if (site.community && (access?.kind === 'not-activated' || access?.kind === 'expired' || (trialRequested && access?.kind === 'ok'))) {
+        return <Suspense fallback={<p role="status">내 블로그와 이용 기간을 확인하고 있습니다…</p>}>
+            <TrialPanel key={loginKey} fallback={access.kind !== 'ok' && <LewordGateView access={access} onRetry={retry} onOpened={retry} next={next} />} />
+        </Suspense>;
     }
     if (access?.kind === 'ok') return <>{children}</>;
     return <>{access && <GateHero kind={access.kind} next={next} />}<LewordGateView access={access} onRetry={retry} onOpened={retry} next={next} /></>;

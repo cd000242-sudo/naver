@@ -505,6 +505,7 @@ function HomeOperationsBoard({ realtimePanel, ribbon, managedProofs = [], briefi
     }, [activeTab, unseenNoticeCount, markNoticeAlertsSeen]);
 
     useEffect(() => {
+        if (briefingOnly) return;
         let active = true;
         fetchHomeNotices(50)
             .then((latestNotices) => {
@@ -519,7 +520,11 @@ function HomeOperationsBoard({ realtimePanel, ribbon, managedProofs = [], briefi
             .then((latestIncomeResult) => { if (active) setIncomeResult(latestIncomeResult); })
             .catch(() => { if (active) setIncomeResult({ items: [], source: 'unavailable' }); })
             .finally(() => { if (active) setIncomeLoading(false); });
+        return () => { active = false; };
+    }, [briefingOnly]);
 
+    useEffect(() => {
+        let active = true;
         /*
          * The reviewed copy (site content, Apps Script) can take seconds to answer. Waiting for it
          * left the first screen's card stack empty. So the published snapshot file, which ships with
@@ -553,8 +558,8 @@ function HomeOperationsBoard({ realtimePanel, ribbon, managedProofs = [], briefi
     const briefing = briefingResult?.briefing || null;
     const incomeProofs = (incomeResult?.items || []).filter((proof) => Boolean(proof.media));
     const managedIncomeProofs = useMemo(
-        () => managedHomeProofsToIncomeProofs(managedProofs, 12),
-        [managedProofs],
+        () => briefingOnly ? [] : managedHomeProofsToIncomeProofs(managedProofs, 12),
+        [briefingOnly, managedProofs],
     );
     const displayIncomeProofs = incomeProofs.length > 0 ? incomeProofs : managedIncomeProofs;
     const usingManagedProofs = incomeProofs.length === 0 && managedIncomeProofs.length > 0;

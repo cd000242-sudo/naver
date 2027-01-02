@@ -1,4 +1,6 @@
-import { useEffect } from 'react';
+import { useEffect } from 'react';
+import { Link } from 'react-router-dom';
+
 import SplitWords from '../components/motion/SplitWords';
 import HomeOperationsBoard from '../components/HomeOperationsBoard';
 import { ShellIcon } from '../components/ShellIcons';
@@ -35,8 +37,9 @@ function BriefingPage() {
                     margin: 0; max-width: 720px; color: ${light.textSecondary};
                     font-size: ${type.body}px; line-height: 1.7;
                 }
+                .briefing-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
                 .briefing-page-back {
-                    display: inline-flex; align-items: center; gap: 4px; margin-top: 16px;
+                    display: inline-flex; align-items: center; justify-content: center; gap: 4px;
                     min-height: 44px; padding: 0 16px;
                     border: 1px solid ${light.line}; border-radius: ${lightRadius.control}px;
                     background: ${light.surface}; color: ${light.text};
@@ -44,6 +47,7 @@ function BriefingPage() {
                     transition: background-color ${motion.fast} ${motion.ease}, border-color ${motion.fast} ${motion.ease};
                 }
                 .briefing-page-back:hover { background: ${light.raised}; border-color: ${light.lineStrong}; }
+                .briefing-actions .briefing-plans { background: ${light.text}; color: ${light.surface}; border-color: ${light.text}; }
                 .briefing-page-back:focus-visible { outline: 2px solid ${light.text}; outline-offset: 2px; }
                 /* The shared board carries the home page's own top offset and side padding; this page already has both. */
                 .briefing-page .home-ops { margin-bottom: 0; padding: 0; }
@@ -59,12 +63,13 @@ function BriefingPage() {
 
             <header className="briefing-page-head">
                 <h1 id="briefing-page-title"><SplitWords text="무료 선정 황금키워드" /></h1>
-                <p>매일 검토해 올린 고정 키워드 전체 목록입니다. 실시간 값이 아니라 검토 시점의 고정 스냅샷이며, 기회지수는 검색량 ÷ (문서수 + 1) 로 계산합니다.</p>
-                {/* Going back is a real page load too, so the home page also gets an ad slot on return. */}
-                <a className="briefing-page-back" href="/">
-                    <ShellIcon name="chevronLeft" size={16} />
-                    홈으로 돌아가기
-                </a>
+                <p>로그인 없이 검색량과 문서 수를 비교해 보세요. 수치는 아래 검토일 기준이며, 기회지수는 검색량 ÷ (문서 수 + 1)로 계산합니다.</p>
+                <nav className="briefing-actions" aria-label="황금키워드 이용 안내">
+                    <Link className="briefing-page-back" to="/leword?trial=1">내 블로그 맞춤 추천 · 30일 무료체험</Link>
+                    <Link className="briefing-page-back briefing-plans" to="/pricing?product=leword">LEWORD 요금 보기</Link>
+                    <Link className="briefing-page-back" to="/leword">이용권으로 LEWORD 열기</Link>
+                    <a className="briefing-page-back" href="/"><ShellIcon name="chevronLeft" size={16} />홈으로 돌아가기</a>
+                </nav>
             </header>
 
             <HomeOperationsBoard briefingOnly />

@@ -1,9 +1,10 @@
 import { useEffect } from 'react';
 import SplitWords from '../components/motion/SplitWords';
+import TrialInvite from '../components/trial/TrialInvite';
 import ProductPageStyles from '../components/products/ProductPageStyles';
 import DetailFilm from '../components/products/DetailFilm';
 import {
-    AdsenseVsPanel, CloseBand, CompareBars, FaqList, FeatureBand, HeroActions, PriceBlock, ProofStrip, ReviewQuotes, monthlyOffer, useProduct,
+    AdsenseVsPanel, CloseBand, CompareBars, FaqList, FeatureBand, HeroActions, PriceBlock, ProofStrip, ReviewQuotes, monthlyOffer, useLewordEntry, useProduct,
 } from '../components/products/ProductBlocks';
 import { useAdsenseVs } from '../components/products/useAdsenseVs';
 import { won } from '../lib/productCatalog';
@@ -71,6 +72,7 @@ const ALL_TABS: Array<[string, string]> = [
 ];
 
 function LewordDetailPage() {
+    const entry = useLewordEntry();
     const sample = useAdsenseVs();
     const product = useProduct('leword');
     const monthly = product?.prices.monthly || 19900;
@@ -82,8 +84,8 @@ function LewordDetailPage() {
     }, []);
 
     const faqs: Array<[string, string]> = [
-        ['설치해야 하나요?', '아니요. 사이트에서 로그인만 하면 바로 씁니다. PC 앱도 있어서, 앱을 켜 두면 내 컴퓨터에서 잰 결과(1페이지 자리 확인 등)가 같은 화면에 더 붙습니다.'],
-        ['사기 전에 써 볼 수 있나요?', '네. 로그인하지 않아도 황금키워드 상위 5건과 실검 틈새 3건을 볼 수 있습니다. 나머지 탭은 이용권이 있어야 열립니다.'],
+        ['설치해야 하나요?', '이용권이 등록된 계정으로 로그인하면 웹에서 바로 씁니다. PC 앱을 켜 두면 내 컴퓨터에서 확인한 검색 첫 페이지 결과도 함께 볼 수 있습니다.'],
+        ['구매 전에 무엇을 볼 수 있나요?', '무료 선정 황금키워드에서 로그인 없이 검색량과 문서 수를 비교할 수 있습니다. 로그인 후 휴대폰 번호당 한 번, 30일 동안 웹에서 블로그 맞춤 추천과 순위 추적을 체험해 보세요. 카드 등록과 자동결제는 없습니다.'],
         ['글도 써 주나요?', '아니요. LEWORD는 무엇을 쓸지 찾고 설계하는 도구입니다. 글 쓰기와 발행은 Better Life Naver(네이버) · Leadernam Orbit(워드프레스 · 티스토리 · 블로그스팟)이 맡습니다.'],
         ['숫자는 어디서 오나요?', '검색량은 네이버 검색광고 조회값, 문서수는 블로그 검색결과, 1페이지 자리는 검색결과를 직접 열어 확인한 값입니다. 예상 수익이나 노출 확률 같은 추정치는 보여 드리지 않습니다.'],
         ['요금은 어떻게 되나요?', `월 ${won(monthly)}원(부가세 포함) 또는 1년 이용권이 있습니다. 월 이용권 결제 시 카드는 30일마다 자동결제되고 계좌이체는 수동 갱신합니다. 영구제는 판매하지 않습니다.`],
@@ -99,7 +101,8 @@ function LewordDetailPage() {
                         <div>
                             <h1><SplitWords text="고수 블로그보다" /><br /><SplitWords text="한 수 위의 제목," offset={2} /><br /><em><SplitWords text="오늘 바로" offset={6} /></em></h1>
                             <p className="pp-hero-sub">실제로 재서 찾은 키워드와,<br />고수 제목을 넘는 제목만 남깁니다</p>
-                            <HeroActions primary={{ to: '/leword', label: '맛보기 시작' }} secondary={monthlyOffer(product)} />
+                            {entry.to !== '/leword' && <TrialInvite />}
+                            <HeroActions primary={entry} secondary={monthlyOffer(product)} />
                         </div>
                         <AdsenseVsPanel sample={sample} />
                     </div>
@@ -165,7 +168,7 @@ function LewordDetailPage() {
                 <div className="pp-wrap">
                     <h2 className="pp-h2">자주 묻는 질문</h2>
                     <FaqList items={faqs} />
-                    <CloseBand title="오늘 쓸 키워드부터 보세요" primary={{ to: '/leword', label: '맛보기 시작' }} secondary={monthlyOffer(product)} />
+                    <CloseBand title="오늘 쓸 키워드부터 보세요" primary={entry} secondary={monthlyOffer(product)} />
                 </div>
             </section>
         </main>

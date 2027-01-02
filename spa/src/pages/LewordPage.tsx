@@ -395,6 +395,7 @@ function LewordPage() {
                                 </span>
                             )}
                             {/* 2026-10-07 사장님 "리워드 사용법 노션 — 구매하면 이거 볼 수 있도록" — 로그인한 이용권 보유자에게만 */}
+                            <Link className="lw-acct-btn" to="/leword?trial=1">내 블로그 성과</Link>
                             <a className="lw-acct-btn" href={LEWORD_GUIDE_URL} target="_blank" rel="noreferrer">사용법</a>
                             <button
                                 type="button"

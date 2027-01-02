@@ -88,7 +88,7 @@ test('phone block: when the number is taken the person is offered the login page
 test('login: the plain login view still shows the id and password and a 비밀번호 변경 button', () => {
     const html = show('../../src/pages/LoginPage.tsx', '/login');
     assert.deepEqual(tags(html, 'input').map((tag) => attr(tag, 'autocomplete')), ['username', 'current-password']);
-    assert.match(words(html), /🔑 비밀번호 변경/);
+    assert.match(html, /<button[^>]*type="button"[^>]*><svg[\s\S]*?<\/svg>비밀번호 변경<\/button>/);
 });
 
 test('/me without a login: the "log in first" screen in plain words, coming back to /me', () => {

@@ -91,6 +91,16 @@ test('both the bar and the phone sheet link to every page including the classroo
     assert.ok(hrefs(bar).filter((href) => href === '/pricing').length >= 2, 'dropdown item and yellow CTA both reach pricing');
 });
 
+test('LEWORD pages take the guest to the trial, the trial itself offers pricing', () => {
+    for (const path of ['/leword','/leword-detail','/briefing','/leword?trial=1']) {
+        const { bar, sheet } = regions(render(path));
+        for(const region of [bar,sheet]){
+            const link = tagsOf(region,'a').find(tag => /site-nav-btn-cta/.test(tag));
+            assert.equal(attr(link,'href'),path.includes('?') ? '/pricing?product=leword' : '/leword?trial=1');
+        }
+    }
+});
+
 test('강의실 is active for free lessons, paid courses and ebooks on desktop and phone', () => {
     for (const url of ['/classroom', '/classroom/?lesson=_ypOrZk97Y8', '/classroom?tab=paid', '/classroom?tab=ebooks']) {
         const { bar, sheet } = regions(render(url));

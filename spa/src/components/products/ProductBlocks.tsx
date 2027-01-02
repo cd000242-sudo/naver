@@ -6,12 +6,21 @@ import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from
 import CountUp from '../motion/CountUp';
 import { Link } from 'react-router-dom';
 import { fetchSiteContent, EDGE_URL } from '../../lib/siteOps';
+import { useSiteSession } from '../../lib/useSiteSession';
 import { applyStoreOverrides, isTaxIncludedPrice, productCardAmount, TERMS, won, type Product } from '../../lib/productCatalog';
 import { normalizeReview, type Testimonial } from '../../pages/ReviewsPage';
 import { ArrowRight, ArrowUp, Chevron, DevicesIcon, IncomeIcon, Plus, ReviewIcon } from './ProductIcons';
 import type { VsSample } from './useAdsenseVs';
 
 export type Cta = { to: string; label: string };
+
+/** Chooses a shortcut only. LewordGate still checks entitlement on the server. */
+export function useLewordEntry(): Cta {
+    const { userId, leword } = useSiteSession();
+    return leword && leword.userId === userId
+        ? { to: '/leword', label: 'LEWORD 열기' }
+        : { to: '/briefing', label: '무료 황금키워드 보기' };
+}
 
 export function monthlyOffer(product: Product | null): Cta {
     if (!product) return { to: '/pricing', label: '요금 보기' };

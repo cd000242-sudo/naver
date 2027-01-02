@@ -13,6 +13,33 @@ const render = (page, location) => renderToStaticMarkup(React.createElement(
 const links = (html) => [...html.matchAll(/href="(.*?)"/g)].map(([, url]) => url.replaceAll('&amp;', '&'));
 const detailPages = { naver: 'DetailPage', orbit: 'OrbitPage', leword: 'LewordDetailPage' };
 
+test('제품 목록과 LEWORD 상세에서 비로그인 방문자는 두 버튼 모두 실제 공개 키워드로 이동한다', () => {
+    const staticPages = JSON.parse(readFileSync(new URL('../scripts/prerender-content.json', import.meta.url), 'utf8'));
+    for (const [page, slug] of [['ProductsPage', 'products'], ['LewordDetailPage', 'leword-detail']]) {
+        const html = render(page, '/' + slug);
+        assert.equal(links(html).filter(url => url === '/briefing').length, 2);
+        assert.ok(links(staticPages[slug]).includes('/briefing'));
+        for (const content of [html, staticPages[slug]]) {
+            assert.doesNotMatch(content, /상위 5건|실검 틈새 3건|로그인만 하면 바로/);
+            assert.match(content, /이용권/);
+        }
+    }
+    assert.ok(links(staticPages['leword-detail']).includes('/pricing?product=leword'));
+});
+
+test('무료 목록에서 안내하는 LEWORD 요금은 단품을 짚고 기본 기간과 빈 장바구니를 유지한다', () => {
+    const html = render('BriefingPage', '/briefing');
+    const product = '/pricing?product=leword';
+    assert.ok(links(html).includes(product));
+    assert.ok(links(html).includes('/leword'));
+    const pre = readFileSync(new URL('../scripts/generate-static-route-pages.mjs', import.meta.url), 'utf8');
+    assert.doesNotMatch(pre, /매일 검토해 올린 무료 선정/);
+    assert.ok(pre.includes('href="/pricing?product=leword"'));
+    const store = render('PricingPage', product);
+    assert.ok(store.includes('aria-label="LEWORD 1년"'));
+    assert.ok(!store.includes('class="st-cart"'));
+});
+
 for (const product of singleProducts()) {
     const { id, detail, prices } = product;
     test(`${id} 상세에서 판매 중인 기간만 해당 단품 계좌이체로 연결한다`, () => {

@@ -4,7 +4,7 @@ import ProductPlaza from '../components/plaza/ProductPlaza';
 import { Link } from 'react-router-dom';
 import HeroFilm from '../components/products/HeroFilm';
 import ProductPageStyles from '../components/products/ProductPageStyles';
-import { CloseBand, FaqList, ProofStrip, ReviewQuotes, VsPanel } from '../components/products/ProductBlocks';
+import { CloseBand, FaqList, ProofStrip, ReviewQuotes, VsPanel, useLewordEntry } from '../components/products/ProductBlocks';
 import { ArrowRight } from '../components/products/ProductIcons';
 import { BandPrice, PriceTable, ProductBand, ProductsExtrasStyles, type BandClip, type BandShot } from '../components/products/ProductsExtras';
 import { applyStoreOverrides, individualTotal, sellableProducts, singleProducts, won, type Product } from '../lib/productCatalog';
@@ -84,6 +84,7 @@ function useHashScroll(ready: unknown) {
 }
 
 function ProductsPage() {
+    const lewordEntry = useLewordEntry();
     const [content, setContent] = useState<SiteContent | null>(null);
 
     useEffect(() => {
@@ -116,8 +117,8 @@ function ProductsPage() {
 
     const faqs: Array<[string, string]> = [
         ['하나만 사도 되나요?', 'LEWORD, Better Life Naver, Orbit은 각각 구매할 수 있습니다. LDB 워커는 올인원 1년 이상 이용권과 100명 한정으로 사용합니다.'],
-        ['사기 전에 써 볼 수 있나요?', 'Better Life Naver와 Leadernam Orbit은 30일 동안 하루 3편까지 무료로 써 볼 수 있습니다(다운로드 페이지에서 설치). LEWORD는 로그인하지 않아도 황금키워드 상위 5건과 실검 틈새 3건을 볼 수 있습니다.'],
-        ['설치해야 하나요?', 'Better Life Naver와 Leadernam Orbit은 PC에 설치해서 씁니다. LEWORD는 사이트에서 로그인만 하면 바로 쓰고, PC 앱도 있습니다.'],
+        ['사기 전에 써 볼 수 있나요?', 'Better Life Naver와 Leadernam Orbit은 PC에 설치하면 30일 동안 하루 3편까지 무료로 써 볼 수 있습니다. 무료 선정 황금키워드는 로그인 없이 검색량과 문서 수를 비교할 수 있습니다.'],
+        ['설치해야 하나요?', 'Better Life Naver와 Leadernam Orbit은 PC에 설치해서 씁니다. LEWORD는 이용권이 등록된 계정으로 로그인하면 웹에서 바로 쓸 수 있고, PC 앱도 있습니다.'],
         ['LEWORD도 글을 써 주나요?', '아니요. LEWORD는 무엇을 쓸지 찾고 설계하는 도구입니다. 네이버 글은 Better Life Naver, 워드프레스 · 티스토리 · 블로그스팟 글은 Leadernam Orbit이 씁니다.'],
         ['All in one에는 무엇이 들어 있나요?', 'Better Life Naver · Leadernam Orbit · LEWORD를 모두 씁니다. 유료 전자책 2권도 강의실에서 열립니다(무료 체험 기간 제외). 올인원 1년 이상에는 LDB 워커와 강의도 포함됩니다(100명 한정에는 LDB 워커까지). 문의는 1:1로 먼저 도와드립니다.'],
         ['한 계정으로 여러 곳에서 쓸 수 있나요?', 'LEWORD는 한 계정을 사이트 1곳과 PC 앱 1곳에서 동시에 쓸 수 있습니다. 먼저 쓰고 있는 쪽이 우선입니다.'],
@@ -136,7 +137,8 @@ function ProductsPage() {
                 <p>키워드를 찾는 LEWORD, 글을 써서 올리는 Better Life Naver와 Orbit입니다.</p>
                 <div className="cs-actions">
                     <Link className="cs-btn is-main" to="/pricing">상점에서 고르기</Link>
-                    <Link className="cs-btn" to="/leword">LEWORD 맛보기</Link>
+                    {lewordEntry.to !== '/leword' && <Link className="cs-btn" to="/leword?trial=1">LEWORD 30일 무료체험</Link>}
+                    <Link className="cs-btn" to={lewordEntry.to}>{lewordEntry.label}</Link>
                 </div>
             </ProductPlaza>
             <section className="pp-hero is-below">
@@ -248,7 +250,7 @@ function ProductsPage() {
                 <div className="pp-wrap">
                     <h2 className="pp-h2">자주 묻는 질문</h2>
                     <FaqList items={faqs} />
-                    <CloseBand title="필요한 것부터 골라 보세요" primary={{ to: '/pricing', label: '상점에서 고르기' }} secondary={{ to: '/leword', label: 'LEWORD 맛보기' }} />
+                    <CloseBand title="필요한 것부터 골라 보세요" primary={{ to: '/pricing', label: '상점에서 고르기' }} secondary={lewordEntry} />
                 </div>
             </section>
         </main>

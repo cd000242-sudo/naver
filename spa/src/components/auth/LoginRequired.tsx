@@ -16,7 +16,7 @@ type Props = {
 const COPY = {
     community: '이 게시판은 로그인한 분만 볼 수 있어요. 글쓰기·댓글·좋아요도 로그인 뒤에 돼요.',
     communityLegacy: '지금 로그인은 LEWORD 전용이라 커뮤니티가 아직 안 열려요. 한 번 더 로그인하면 둘 다 열려요.',
-    leword: 'LEWORD 는 로그인한 분만 쓸 수 있어요. 한 번 로그인하면 커뮤니티와 LEWORD 가 같이 열려요.',
+    leword: 'LEWORD 는 로그인한 분만 쓸 수 있어요. 휴대폰 인증 후 웹 30일 무료체험을 한 번 신청할 수 있어요. 카드 등록과 자동결제는 없습니다.',
     account: '내 정보는 로그인한 분만 볼 수 있어요.',
 };
 
@@ -36,7 +36,7 @@ function LoginRequired({ area, next, legacy = false, message = '' }: Props) {
                         <Link className="lp-btn lp-btn-line lp-btn-full" to={signupPath(next)}>회원가입</Link>
                     </div>
                     {area === 'leword' ? (
-                        <p className="au-help">가입하면 커뮤니티를 쓸 수 있어요. LEWORD 는 이용권이 있어야 해요.</p>
+                        <p className="au-help">로그인 없이 먼저 살펴보세요. <Link to="/briefing">무료 황금키워드 보기</Link></p>
                     ) : null}
                 </section>
             </div>

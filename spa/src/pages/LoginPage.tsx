@@ -31,7 +31,7 @@ function LoginPage() {
     const leaveTrip = useCallback((message: string) => { endTrip(); setTrip(null); setError(message); }, []);
     // /login?view=reset | phone open a recovery screen directly (also for a logged-in license member sent here from /me).
     const [view, setView] = useState<'login' | 'phone' | 'pwreset'>(params.get('view') === 'reset' ? 'pwreset' : params.get('view') === 'phone' ? 'phone' : 'login');
-    const leaveRecovery = () => (site.community ? navigate('/me') : setView('login'));
+    const leaveRecovery = () => (site.community ? navigate(next || '/me') : setView('login'));
 
     useEffect(() => {
         const previous = document.title;
@@ -74,6 +74,7 @@ function LoginPage() {
         return (
             <AuthShell title="본인인증" sub="휴대폰 번호를 등록해 두면 비밀번호를 혼자 바꿀 수 있어요.">
                 <div className="au-reset"><PhoneVerifyPanel defaultUserId={userId || site.community?.userId || ''} onBack={leaveRecovery} /></div>
+                {site.community && next === '/leword?trial=1' && <Link className="lp-btn lp-btn-line lp-btn-full" to={next}>LEWORD 체험 화면으로 돌아가기</Link>}
             </AuthShell>
         );
     }
@@ -87,7 +88,7 @@ function LoginPage() {
     }
 
     return (
-        <AuthShell title="로그인" sub="LEWORD 아이디가 있다면 그대로 쓰세요. 한 번 로그인하면 커뮤니티와 LEWORD 가 같이 열려요.">
+        <AuthShell title="로그인" sub="기존 LEWORD 아이디로 로그인하거나 휴대폰 인증 후 LEWORD 웹 30일 무료체험을 시작할 수 있어요.">
             <SocialButtons next={next} />
             <form className="au-form" onSubmit={(event) => { void submit(event); }} noValidate>
                 <AuthField label="아이디" type="text" name="userId" autoComplete="username" autoCapitalize="none" spellCheck={false}

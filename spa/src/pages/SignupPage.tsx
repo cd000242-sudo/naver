@@ -57,7 +57,7 @@ function SignupPage() {
     };
 
     return (
-        <AuthShell title="회원가입" sub="가입하면 커뮤니티를 쓸 수 있어요. LEWORD 등 제품은 이용권이 있어야 해요.">
+        <AuthShell title="회원가입" sub="가입하면 커뮤니티를 쓸 수 있어요. LEWORD 웹 30일 무료체험은 별도로 시작할 수 있어요.">
             <SocialButtons next={next} />
             <form className="au-form" onSubmit={(event) => { void submit(event); }} noValidate>
                 <AuthField label="아이디" hint="글자·숫자와 _ . @ + - 만, 2자 이상" type="text" name="userId" autoComplete="username"

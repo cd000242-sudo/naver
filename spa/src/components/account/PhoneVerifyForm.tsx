@@ -11,13 +11,12 @@ type Props = {
     onCancel: () => void;
     /** The server says the number was verified already: read the profile again. */
     onAlready?: () => void;
+    licensePath?: string;
 };
 
 /** License and owner accounts verify their phone on the login screen's own panel. */
-const LINKS = [{ kind: 'license', to: PHONE_PANEL_PATH, label: '본인인증 화면으로' }] as const;
-
-/** An existing member without a verified number: number, text-message code, done. */
-function PhoneVerifyForm({ onVerified, onCancel, onAlready }: Props) {
+function PhoneVerifyForm({ onVerified, onCancel, onAlready, licensePath = PHONE_PANEL_PATH }: Props) {
+    const links = [{ kind: 'license', to: licensePath, label: '본인인증 화면으로' }] as const;
     const [phone, setPhone] = useState('');
     const [code, setCode] = useState('');
     const [busy, setBusy] = useState(false);
@@ -49,9 +48,9 @@ function PhoneVerifyForm({ onVerified, onCancel, onAlready }: Props) {
 
     return (
         <form className="au-form me-verify" onSubmit={(event) => { void submit(event); }} noValidate>
-            <PhoneCodeFields phone={phone} code={code} onPhone={setPhone} onCode={setCode} sender={sender} hint={PHONE_PROMISE} links={LINKS} />
+            <PhoneCodeFields phone={phone} code={code} onPhone={setPhone} onCode={setCode} sender={sender} hint={PHONE_PROMISE} links={links} />
             {error ? <p className="lp-error" role="alert">{error}</p> : null}
-            {kind === 'license' ? <Link className="lp-btn lp-btn-line lp-btn-full" to={PHONE_PANEL_PATH}>본인인증 화면으로</Link> : null}
+            {kind === 'license' ? <Link className="lp-btn lp-btn-line lp-btn-full" to={licensePath}>본인인증 화면으로</Link> : null}
             <div className="me-actions">
                 <button type="submit" className="lp-btn lp-btn-dark" disabled={busy}>{busy ? '확인하는 중…' : '인증하기'}</button>
                 <button type="button" className="lp-btn lp-btn-line" onClick={onCancel}>닫기</button>

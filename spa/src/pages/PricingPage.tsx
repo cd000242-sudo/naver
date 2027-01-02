@@ -1,6 +1,7 @@
 import LdbStoreCard from '../components/products/LdbStoreCard';
 import EbookOffer from '../components/store/EbookOffer';
 import FounderOffer from '../components/store/FounderOffer';
+import TrialInvite from '../components/trial/TrialInvite';
 import StoreQuestions from '../components/store/StoreQuestions';
 import { applyStoreOverrides, singleProducts, TERMS } from '../lib/productCatalog';
 import { Fragment, useCallback, useEffect, useRef, useState } from 'react';
@@ -812,6 +813,7 @@ function buildCustomerKey(email: string): string {
                   * (사장님 실측 2026-08-20 "배경이 밝은 색상인 걸 감안해서").
                   */}
                 <div>
+                {(!entry || entry.id === 'leword') && <TrialInvite />}
                 <ProductStore
                     key={`${entry?.id || ''}-${initialTerm || 'yearly'}`}
                     focusProduct={entry?.id}

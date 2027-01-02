@@ -59,7 +59,7 @@ test('signup screen: account fields and the phone block, the short promise about
     const html = show('../../src/pages/SignupPage.tsx', '/signup?next=%2Fleword');
     assert.deepEqual(tags(html, 'input').map((tag) => attr(tag, 'autocomplete')), ['username', 'new-password', 'new-password', 'nickname', 'email', 'tel', 'one-time-code']);
     assert.match(html.replace(/<[^>]+>/g, ''), /이메일 \(선택\)/);
-    assert.match(html.replace(/<[^>]+>/g, ''), /가입하면 커뮤니티를 쓸 수 있어요\. LEWORD 등 제품은 이용권이 있어야 해요/);
+    assert.match(html.replace(/<[^>]+>/g, ''), /가입하면 커뮤니티를 쓸 수 있어요\. LEWORD 웹 30일 무료체험/);
     assert.ok(hrefs(html).includes('/login?next=%2Fleword'));
     assert.match(html, /<button[^>]*type="submit"[^>]*>가입하고 시작하기<\/button>/);
 });
@@ -92,6 +92,18 @@ test('LEWORD without any login: the login guidance, never the LEWORD page', () =
     assert.match(html, /LEWORD/);
     assert.ok(!html.includes('LEWORD-CONSOLE'));
     assert.ok(hrefs(html).includes('/login?next=%2Fleword%3Ftab%3Dpicks'));
+    assert.ok(hrefs(html).includes('/briefing'));
+    assert.doesNotMatch(html, /커뮤니티와 LEWORD 가 같이 열려요/);
+});
+
+test('product cards keep the member shortcut only for the same LEWORD session', () => {
+    for (const [file, path] of [['ProductsPage', '/products'], ['LewordDetailPage', '/leword-detail']]) {
+        const page = '../../src/pages/' + file + '.tsx';
+        const licensed = show(page, path, { community: communitySession(), leword: lewordSession });
+        assert.equal(hrefs(licensed).filter(url => url === '/leword').length, 2);
+        const other = show(page, path, { community: communitySession({userId: 'other'}), leword: lewordSession });
+        assert.equal(hrefs(other).filter(url => url === '/briefing').length, 2);
+    }
 });
 
 test('LEWORD with a community login waits for the server before showing anything paid', () => {
@@ -107,8 +119,8 @@ test('LEWORD view for a community-only member: needs a license, buy button to /p
     });
     const text = html.replace(/<[^>]+>/g, '');
     assert.match(text, /LEWORD 는 이용권이 필요합니다/);
-    const buy = tags(html, 'a').find((tag) => attr(tag, 'href') === '/pricing');
-    assert.ok(buy, 'buy button links to /pricing');
+    assert.ok(hrefs(html).includes('/pricing?product=leword'));
+    assert.ok(hrefs(html).includes('/briefing'));
     assert.match(html, /구매하기/);
     assert.match(text, /사이트에서는 올인원·LEWORD·전자책 코드만 등록할 수 있어요\. 네이버 자동화·Orbit 등 다른 제품 코드는 그 앱에서 등록해 주세요\./);
     assert.equal((html.match(/<strong>/g) || []).length, 2, 'the two phrases are emphasised');
@@ -124,6 +136,8 @@ test('LEWORD view for an expired license talks about renewing, with the same reg
     const text = html.replace(/<[^>]+>/g, '');
     assert.match(text, /이용 기간이 끝났어요/);
     assert.match(text, /이용 기간이 끝났습니다\./);
+    assert.ok(hrefs(html).includes('/pricing?product=leword'));
+    assert.ok(hrefs(html).includes('/briefing'));
     assert.equal(tags(html, 'input').length, 2);
 });
 
@@ -144,4 +158,16 @@ test('server text in the gate is drawn as text, not markup', () => {
     });
     assert.ok(!html.includes('<img'));
     assert.ok(html.includes('&lt;img'));
+});
+
+test('trial login and licensed phone verification keep their return destination', () => {
+    const next = '/leword?trial=1';
+    const back = encodeURIComponent(next);
+    const login = show('../../src/pages/LoginPage.tsx', '/login?next=' + back);
+    assert.match(login, /30일 무료체험/);
+    const community = communitySession({ role: 'licensed' });
+    const verify = show('../../src/components/trial/TrialWelcome.tsx', next, { community, props: { trial: { state: 'verify' } } });
+    assert.ok(hrefs(verify).includes('/login?view=phone&amp;next=' + back));
+    const recovery = show('../../src/pages/LoginPage.tsx', '/login?view=phone&next=' + back, { community });
+    assert.ok(hrefs(recovery).includes(next));
 });
