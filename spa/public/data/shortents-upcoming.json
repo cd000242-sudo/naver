@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T01:17:06.845Z",
+ "builtAt": "2027-01-02T01:27:10.842Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
+  {
+   "keyword": "트럼프 규모로 이란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 91,
+   "recent20": 20,
+   "press": 61,
+   "firstArticleAt": "2027-01-02T00:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국·이스라엘, 새해 첫날 이란 공습 재개…이란, 탄도미사일 맞대응",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2027-01-02T01:26:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231899"
+    },
+    {
+     "title": "美·이스라엘, 이란 공습…모즈타바 하메네이와 혁명수비대 최고사령관...",
+     "press": "hankyung.com",
+     "publishedAt": "2027-01-02T01:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005372393?sid=104"
+    },
+    {
+     "title": "美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채금리 동반 급등 경...",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T01:24:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000036"
+    }
+   ]
+  },
   {
    "keyword": "노현정 20년 만에 복귀",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2027-01-01T23:54:00.000Z",
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2027-01-02T00:05:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "“이기적인 사람” 노현정, 현대家 ‘며느리 7계명’ 깼는데…쏟아진 쓴...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2027-01-02T01:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001291320"
+    },
     {
      "title": "‘옥탑방의 문제아들’ 노현정, “공부하세요” 하던 얼음공주가 20년 ...",
      "press": "wikitree.co.kr",
@@ -33,24 +71,18 @@
      "press": "fnnews.com",
      "publishedAt": "2027-01-02T01:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005627642?sid=103"
-    },
-    {
-     "title": "노현정, 20년 만에 친정 복귀…첫 방송은 ‘옥문아’",
-     "press": "enews.imbc.com",
-     "publishedAt": "2027-01-02T01:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000333304"
     }
    ]
   },
   {
-   "keyword": "리센느 110만원 초호화",
+   "keyword": "리센느 110만 원 초호화 코스",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T23:55:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2027-01-01T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,15 +109,22 @@
   {
    "keyword": "결혼합니다 MC몽 결혼",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2027-01-01T23:49:00.000Z",
+   "firstArticleAt": "2027-01-02T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "결혼 앞두고 파혼설에 해킹 당했다더니…오늘(2일) 결혼하는 '유명 가수...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T01:22:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188400"
+    },
     {
      "title": "MC몽, 파혼설 해킹 해프닝 딛고 오늘(2일) 비연예인 연인과 결혼",
      "press": "isplus.com",
@@ -97,12 +136,38 @@
      "press": "tenasia.co.kr",
      "publishedAt": "2027-01-02T00:55:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000791540"
+    }
+   ]
+  },
+  {
+   "keyword": "IOC 위원장, 경기력으로 경쟁해야",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T00:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "코번트리 IOC 위원장, 정치적 중립성 강조 “국적 상관없이 공정한 기회...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2027-01-02T01:07:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/396/0000765393"
     },
     {
-     "title": "오늘(2일) 결혼하는 MC몽, 파혼설에 “해킹” 주장",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-02T00:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000528470"
+     "title": "코번트리 IOC 위원장 신년사 “여권 상관없이 오직 경기력으로 경쟁해야...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2027-01-02T00:52:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/144/0001157851"
+    },
+    {
+     "title": "\"분열한 세상에서 사람들을 하나로\" IOC 위원장이 새해 강조한 스포츠의...",
+     "press": "isplus.com",
+     "publishedAt": "2027-01-02T00:48:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/241/0003549521"
     }
    ]
   },
@@ -111,10 +176,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T23:48:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2027-01-02T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,44 +204,12 @@
    ]
   },
   {
-   "keyword": "IOC 위원장 무관하게",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T23:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코번트리 IOC 위원장 신년사 “여권 상관없이 오직 경기력으로 경쟁해야...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2027-01-02T00:52:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/144/0001157851"
-    },
-    {
-     "title": "코번트리 IOC 위원장 \"선수들, 국적과 무관하게 국제대회 출전할 수 있어...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T00:45:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/422/0000942005"
-    },
-    {
-     "title": "코번트리 IOC 위원장 \"국적과 무관하게 경기력으로 경쟁할 수 있어야\"",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T00:29:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014419962"
-    }
-   ]
-  },
-  {
    "keyword": "대구 경북 정전",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-02T00:33:00.000Z",
    "exclusive": false,
@@ -208,7 +241,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-02T00:24:00.000Z",
    "exclusive": false,
@@ -237,7 +270,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 796,
+  "flagged": 799,
   "matched": 376,
   "avgLeadMin": 515,
   "recent": [
