@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T05:48:53.606Z",
+ "builtAt": "2027-01-02T05:58:57.787Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2027-01-02T04:21:00.000Z",
+   "articles90": 22,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2027-01-02T04:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁 \"범죄자 한 명이 1년 반 만에 대한민국 쑥대밭 만들어\"",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2027-01-02T05:56:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369770"
+    },
+    {
+     "title": "장동혁 \"李, 지금 하는 일이 딱 패륜\"…박덕흠 \"똘똘 뭉쳐 싸우자\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-02T05:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661132?sid=100"
+    },
     {
      "title": "[속보] 장동혁, 이재명 대통령 겨냥 \"범죄자 한 명이 대통령 된지 1년 반...",
      "press": "pressian.com",
      "publishedAt": "2027-01-02T05:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/002/0002473053?sid=102"
-    },
-    {
-     "title": "장동혁 \"李정부, 교복행진 학생들 불법 사찰\" 주장..대통령 '돌멩이' 소...",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-02T05:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627678?sid=100"
-    },
-    {
-     "title": "장동혁, 충북서 대법원장 탄핵 규탄…\"李 정권 빨리 끝내야\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2027-01-02T05:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000567314?sid=100"
     }
    ]
   },
@@ -47,7 +47,7 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
+   "articles90": 21,
    "recent20": 12,
    "press": 12,
    "firstArticleAt": "2027-01-02T04:30:00.000Z",
@@ -55,22 +55,22 @@
    "capped": false,
    "samples": [
     {
+     "title": "[美이란재공습] 임웅순 \"중동 충돌 장기화 가능성…재외국민 안전 확보...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-02T05:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433847?sid=100"
+    },
+    {
      "title": "재외국민보호대책본부 회의 주재하는 임웅순 외교장관",
      "press": "news1.kr",
      "publishedAt": "2027-01-02T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377471?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009377467?sid=100"
     },
     {
-     "title": "임웅순 장관, 재외국민보호대책본부 회의",
-     "press": "yna.co.kr",
+     "title": "재외국민보호대책본부 회의 참석하는 임웅순 외교장관",
+     "press": "news1.kr",
      "publishedAt": "2027-01-02T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532221?sid=100"
-    },
-    {
-     "title": "임웅순 장관, 재외국민보호대책본부 회의 주재",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-02T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532222?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009377465?sid=100"
     }
    ]
   },
@@ -111,10 +111,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T04:20:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2027-01-02T04:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,10 +143,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T04:23:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T04:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -179,10 +179,16 @@
    "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2027-01-02T04:28:00.000Z",
+   "firstArticleAt": "2027-01-02T05:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한국폴리텍 영남융합기술캠퍼스, 청년 30명에 디지털 섬유기술 교육",
+     "press": "kbsm.net",
+     "publishedAt": "2027-01-02T05:50:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=548379"
+    },
     {
      "title": "비정규직 비중 상승…고령화·청년 정규직 감소",
      "press": "yonhapnewstv.co.kr",
@@ -194,12 +200,6 @@
      "press": "sentv.co.kr",
      "publishedAt": "2027-01-02T05:14:00.000Z",
      "link": "https://www.sentv.co.kr/article/view/sentv202701020020"
-    },
-    {
-     "title": "국민의힘 “김어준, 꼰대식 청년 조롱…무자격자의 비루한 지적질”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-02T05:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744353?sid=100"
     }
    ]
   },
@@ -232,38 +232,6 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2027-01-02T05:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002744350?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "박보영과 공명, 4세 연상연하 호감 발전",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T04:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "4세 차 톱배우 커플 탄생…박보영, ♥공명과 열애에 '이렇게' 심경 전했...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T05:44:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188426"
-    },
-    {
-     "title": "박보영, ‘♥공명’ 열애 첫 심경…쑥스럽고 미안한 마음 고백 [전문]",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-02T05:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291340"
-    },
-    {
-     "title": "\"크리스마스 이브도 함께 보내\"…박보영·공명 열애 '인정'",
-     "press": "hankyung.com",
-     "publishedAt": "2027-01-02T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005372415?sid=103"
     }
    ]
   }
