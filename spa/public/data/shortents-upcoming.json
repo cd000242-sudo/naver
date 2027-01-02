@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T12:41:38.962Z",
+ "builtAt": "2027-01-02T12:51:42.623Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "1257회 로또 당첨 번호",
    "sources": [
     "daum"
    ],
-   "articles90": 35,
-   "recent20": 4,
+   "articles90": 36,
+   "recent20": 2,
    "press": 31,
    "firstArticleAt": "2027-01-02T11:40:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 1257회 로또 1등 당첨번호...3 6 15 25 35 42",
+     "press": "jasm.co.kr",
+     "publishedAt": "2027-01-02T12:44:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/329751/?sc=Naver"
+    },
     {
      "title": "1257회 로또 복권 1등 10명…당첨금 각 31억 7114만 원씩",
      "press": "kookje.co.kr",
@@ -33,12 +39,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2027-01-02T12:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003173338?sid=102"
-    },
-    {
-     "title": "“새해부터 ‘31억’ 잭팟 터졌다”…1257회 로또 1등 ‘10명’, 명당은...",
-     "press": "sedaily.com",
-     "publishedAt": "2027-01-02T12:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004698871?sid=101"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2027-01-02T11:13:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2027-01-02T11:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
