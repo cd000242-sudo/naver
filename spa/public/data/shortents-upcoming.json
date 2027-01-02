@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T01:57:23.352Z",
+ "builtAt": "2027-01-02T02:07:26.916Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
+  {
+   "keyword": "박보영 공명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 27,
+   "recent20": 16,
+   "press": 22,
+   "firstArticleAt": "2027-01-02T01:08:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박보영♥공명 열애 중, 구리 아치울 데이트 포착",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2027-01-02T02:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058826"
+    },
+    {
+     "title": "박보영·공명, 새해 첫 열애설 주인공…크리스마스 이브도 함께 보내",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T02:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014420082"
+    },
+    {
+     "title": "박보영·공명, 4살차 연상연하 커플 탄생? 2027년 첫 열애설 주인공",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-02T02:00:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794291"
+    }
+   ]
+  },
   {
    "keyword": "인천 음주운전 버스 추돌",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
    "firstArticleAt": "2027-01-02T00:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인천서 음주운전 20대, 시내버스 추돌…동승자 사망",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T02:02:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798926"
+    },
     {
      "title": "음주운전 중 시내버스 추돌해 동승자 사망…20대 입건",
      "press": "news.sbs.co.kr",
@@ -33,20 +71,13 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2027-01-02T01:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000661099?sid=102"
-    },
-    {
-     "title": "음주운전 렌터카로 버스 추돌…친구 숨지게 한 20대 입건",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T01:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377338?sid=102"
     }
    ]
   },
   {
    "keyword": "결혼합니다 MC몽 결혼",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 8,
    "recent20": 0,
@@ -56,10 +87,10 @@
    "capped": false,
    "samples": [
     {
-     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인과 결혼",
-     "press": "stoo.com",
+     "title": "MC몽, 파경설 해프닝 딛고…오늘(2일) 비연예인 연인과 결혼",
+     "press": "celuvmedia.com",
      "publishedAt": "2027-01-02T01:28:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110660579171"
+     "link": "http://www.celuvmedia.com/article.php?aid=1798851879533668007"
     },
     {
      "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인 연인과 백년가약",
@@ -68,57 +99,31 @@
      "link": "https://www.insight.co.kr/news/588262"
     },
     {
-     "title": "MC몽, 파경설 해프닝 딛고…오늘(2일) 비연예인 연인과 결혼",
-     "press": "celuvmedia.com",
+     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인과 결혼",
+     "press": "stoo.com",
      "publishedAt": "2027-01-02T01:28:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1798851879533668007"
+     "link": "http://www.stoo.com/article.php?aid=110660579171"
     }
    ]
   },
   {
-   "keyword": "더 시즌즈 현봉식 립싱크",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2027-01-02T00:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임영웅, 이효리·박보검도 못한 일 해냈다…'더 시즌즈' 역대 최고 시청...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2027-01-02T01:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004137853"
-    },
-    {
-     "title": "임영웅, '더 시즌즈'서 24인 군무부터 발라드까지...전국투어 계획 공개",
-     "press": "nc.press",
-     "publishedAt": "2027-01-02T01:26:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=634417"
-    },
-    {
-     "title": "임영웅 통했다…‘더 시즌즈’ 자체 최고 시청률 2.6%",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-02T01:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005785902"
-    }
-   ]
-  },
-  {
-   "keyword": "코번트리 IOC 위원장, 경기력으로 경쟁해야",
+   "keyword": "코번트리 IOC 위원장",
    "sources": [
     "nate"
    ],
    "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2027-01-02T00:29:00.000Z",
+   "firstArticleAt": "2027-01-02T00:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "코번트리 IOC 위원장 \"선수들 여권 관계 없이 실력으로 경쟁해야\"",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-02T01:38:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110660711912"
+    },
     {
      "title": "코번트리 IOC 위원장, 정치적 중립성 강조 “국적 상관없이 공정한 기회...",
      "press": "sportsworldi.com",
@@ -130,27 +135,60 @@
      "press": "sports.khan.co.kr",
      "publishedAt": "2027-01-02T00:52:00.000Z",
      "link": "https://m.sports.naver.com/general/article/144/0001157851"
+    }
+   ]
+  },
+  {
+   "keyword": "부산공동어시장 새해 경매",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T01:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산공동어시장 정미년 새해 첫 경매…\"어업인 안전에 최선\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T01:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532109?sid=101"
     },
     {
-     "title": "\"분열한 세상에서 사람들을 하나로\" IOC 위원장이 새해 강조한 스포츠의...",
-     "press": "isplus.com",
-     "publishedAt": "2027-01-02T00:48:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/241/0003549521"
+     "title": "부산공동어시장 2027년 첫 수산물 경매…풍어 기원 [뉴시스Pic]",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T01:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420075?sid=101"
+    },
+    {
+     "title": "황종우 해수부 장관, 부산공동어시장 초매식서 ‘일일 경매사’",
+     "press": "dailian.co.kr",
+     "publishedAt": "2027-01-02T01:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003173256?sid=101"
     }
    ]
   },
   {
    "keyword": "의료",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2027-01-02T00:34:00.000Z",
+   "firstArticleAt": "2027-01-02T01:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "배상금 전액 지급 시 필수의료 형사처벌 면제된다",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T02:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798928"
+    },
     {
      "title": "중국, 사상 첫 '의료보장법' 시행…입원 분만 본인부담 제로화·무통분...",
      "press": "jemin.com",
@@ -162,118 +200,28 @@
      "press": "bizwnews.com",
      "publishedAt": "2027-01-02T01:42:00.000Z",
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156666"
-    },
-    {
-     "title": "[신년사] 백남종 서울대병원장 “대한민국 의료 발전에 기관차 역할 자...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2027-01-02T01:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/396/0000765397?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "드레스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T00:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 채원빈 '블랙앤화이트 튜브톱 드레스...청순 여신 미모'",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-02T01:42:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794290"
-    },
-    {
-     "title": "[포토] 장나라 '세련된 숏컷 헤어와 시크한 올블랙 드레스룩'",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-02T01:38:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794288"
-    },
-    {
-     "title": "'겨울 쿨톤 여신 강림'⋯임지연, 환상적인 실루엣 스팽글 드레스 자태 ...",
-     "press": "inews24.com",
-     "publishedAt": "2027-01-02T01:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/031/0001088853"
-    }
-   ]
-  },
-  {
-   "keyword": "대구 경북 정전",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T00:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새해 첫날 대구·경북 1900여가구 정전…밤사이 모두 복구",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T00:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014419984?sid=102"
-    },
-    {
-     "title": "대구 경북 정전, 1900여 가구 피해…칠곡 완전 복구는 언제?",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T00:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316341"
-    },
-    {
-     "title": "한파 몰아친 대구·경북 5곳서 정전 '1900여 가구' 불편…모두 복구",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377309?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 미국 재공격 경고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 2,
-   "firstArticleAt": "2027-01-02T00:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[美 이란 재공격] 이란, 작전명 ‘명백한 승리’ 반격…중동 전역 폭발...",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T01:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420071?sid=104"
-    },
-    {
-     "title": "[美 이란 재공격]UAE·이라크·요르단 등서 폭음…\"불길엔 국경 없다\"",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T01:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420055?sid=104"
-    },
-    {
-     "title": "트럼프, 이란 재공습 노림수는…협상 돌파구? 폭주의 신호탄?",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-02T01:31:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000038"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 806,
-  "matched": 382,
-  "avgLeadMin": 524,
+  "flagged": 809,
+  "matched": 384,
+  "avgLeadMin": 521,
   "recent": [
+   {
+    "keyword": "드레스",
+    "hitKeyword": "손나은 드레스 화제",
+    "hitAt": "2027-01-02T11:00:00+09:00",
+    "leadMin": 53
+   },
+   {
+    "keyword": "이란 미국 재공격 경고",
+    "hitKeyword": "미국 이란 공습 재개",
+    "hitAt": "2027-01-02T11:00:00+09:00",
+    "leadMin": 13
+   },
    {
     "keyword": "푸틴 핀란드 미사일",
     "hitKeyword": "이란 미사일 보복",
@@ -321,18 +269,6 @@
     "hitKeyword": "쿠바 드론 시설 공개",
     "hitAt": "2027-01-02T10:00:00+09:00",
     "leadMin": 798
-   },
-   {
-    "keyword": "이엘 인왕산 집 공개",
-    "hitKeyword": "이엘 인왕산 새집 공개",
-    "hitAt": "2027-01-02T10:00:00+09:00",
-    "leadMin": 164
-   },
-   {
-    "keyword": "노현정, 20년 만에 KBS 옥문아 출연",
-    "hitKeyword": "노현정 KBS 복귀",
-    "hitAt": "2027-01-02T09:30:00+09:00",
-    "leadMin": 43
    }
   ]
  }
