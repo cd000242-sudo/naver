@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T09:40:27.196Z",
+ "builtAt": "2027-01-02T09:50:31.204Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "청와대 NSC 회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 8,
-   "press": 23,
+   "articles90": 27,
+   "recent20": 4,
+   "press": 24,
    "firstArticleAt": "2027-01-02T09:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "靑, 美·이스라엘 이란 공습에 긴급회의…\"국민·기업 보호 조치 지속\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2027-01-02T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000197237?sid=100"
+    },
+    {
+     "title": "정부, 美 이란 공습에 긴급 NSC 실무조정회의… “국민·기업·선박 안전...",
+     "press": "chosun.com",
+     "publishedAt": "2027-01-02T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004018940?sid=100"
+    },
+    {
      "title": "중동 사태에 긴급 NSC 실무조정회의...관련 부처들 조치 사항 점검",
      "press": "mediapen.com",
      "publishedAt": "2027-01-02T09:38:00.000Z",
      "link": "https://www.mediapen.com/news/view/1148532"
-    },
-    {
-     "title": "靑, 美·이스라엘 이란 공습에 긴급 NSC 실무회의…국민 안전·경제 영향...",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-02T09:36:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794321"
-    },
-    {
-     "title": "청와대, 미 이란 공습에 '긴급 NSC 실무조정회의' 진행",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T09:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455237?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 장관 제주 방제작업",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2027-01-02T08:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "제주 해변서 한 시간 기름 닦은 한준호 \"어민 피해 최소화\"",
-     "press": "sidae.com",
-     "publishedAt": "2027-01-02T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169969?sid=100"
-    },
-    {
-     "title": "[속보] 한준호 행안장관, 제주서 직접 기름 제거…“모든 지원 아끼지 ...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2027-01-02T09:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001241977?sid=100"
-    },
-    {
-     "title": "제주 덮친 기름, 성산일출봉·토끼섬까지…\"해녀들 다 죽게 생겨\"",
-     "press": "ajunews.com",
-     "publishedAt": "2027-01-02T09:16:00.000Z",
-     "link": "https://www.ajunews.com/view/20270102180547625"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 14,
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
    "firstArticleAt": "2027-01-02T08:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "카타르에너지, 항만 운영 중단…모든 선박에 즉시 출항 지시",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T09:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377612?sid=104"
+    },
     {
      "title": "미국 공습에 하메네이 생사 불명…이란, 중동 곳곳서 대대적 보복전",
      "press": "kukinews.com",
@@ -97,12 +71,6 @@
      "press": "mk.co.kr",
      "publishedAt": "2027-01-02T09:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005785963?sid=104"
-    },
-    {
-     "title": "美, 호르무즈 통항 지원 중단·걸프 항구 선박 긴급 대피 … 정부, NSC 긴...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2027-01-02T09:28:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250047.html"
     }
    ]
   },
@@ -111,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
+   "articles90": 15,
+   "recent20": 3,
+   "press": 14,
    "firstArticleAt": "2027-01-02T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미국 공습에 하메네이 생사 불명…이란, 중동 곳곳서 대대적 보복전",
-     "press": "kukinews.com",
-     "publishedAt": "2027-01-02T09:30:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202701020013?mtm_campaign=naver"
+     "title": "이란 “美 화학무기·암살 주장은 새 거짓말”",
+     "press": "dt.co.kr",
+     "publishedAt": "2027-01-02T09:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003067320?sid=104"
     },
     {
-     "title": "美·이스라엘, 8개월 만에 이란 대규모 공습…최고지도자 생사 불명(종...",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T09:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377593?sid=104"
+     "title": "공습 표적은 '은둔 중인 모즈타바'…이란도 보복 나섰다",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-02T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528503?sid=104"
     },
     {
-     "title": "美-이스라엘, 이란 대규모 공습 재개…테헤란 등 다수 도시 타격",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2027-01-02T09:04:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83581"
+     "title": "초대형 폭탄까지 동원…미·이스라엘, 이란 전역 다시 때렸다",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-02T09:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528502?sid=104"
     }
    ]
   },
@@ -143,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 8,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2027-01-02T08:11:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2027-01-02T08:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,67 +139,34 @@
    ]
   },
   {
-   "keyword": "방강호 19점 5연승 질주",
+   "keyword": "한국전력 5연승 질주",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 8,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T08:11:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2027-01-02T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'승승승승승' 이게 1위의 힘이다!…'쇼+방강호 42점 합작' 한국전력, KB손...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-02T09:45:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/311/0002095509"
+    },
+    {
+     "title": "'쇼·방강호 42점 합작' 선두 한국전력, 5연승 질주…흥국생명, 4위 도약...",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T09:39:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/003/0014420346"
+    },
     {
      "title": "흥국생명, 기업은행 잡고 4위 도약…한전은 5연승 선두 질주(종합)",
      "press": "news1.kr",
      "publishedAt": "2027-01-02T09:29:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/421/0009377607"
-    },
-    {
-     "title": "'쇼·방강호 42점 합작' 선두 한국전력, 시즌 두 번째 5연승(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-02T09:23:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/001/0016532362"
-    },
-    {
-     "title": "벤치서 나온 방강호 19점 폭발…한국전력, 10년 만에 한 시즌 두 차례 5...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-02T08:33:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/018/0006433864"
-    }
-   ]
-  },
-  {
-   "keyword": "불후의 명곡 김영임 편",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T08:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이찬원 \"김영임·양지은 버전 '별리', 콘서트서 불러\"",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-02T09:30:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794320"
-    },
-    {
-     "title": "불후의 명곡 김영임 편, 신승태X구수경·김준수·최수호",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2027-01-02T09:04:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701020107"
-    },
-    {
-     "title": "신승태·김준수·최수호, '불후의 명곡'서 폭로전",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T09:00:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3799019"
     }
    ]
   },
@@ -241,13 +176,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2027-01-02T08:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'종료 2.9초 전 결승 점프슛' 신인 이주영, 가스공사 4연승 이끌었다",
+     "press": "maniareport.com",
+     "publishedAt": "2027-01-02T09:45:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/425/0000216585"
+    },
     {
      "title": "프로농구 소노·한국가스공사 나란히 승리…현재 순위?",
      "press": "topstarnews.net",
@@ -259,12 +200,70 @@
      "press": "mk.co.kr",
      "publishedAt": "2027-01-02T08:54:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/410/0001152147"
+    }
+   ]
+  },
+  {
+   "keyword": "불후의 명곡 김영임 편",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T08:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신승태, 김영임과 특별 인연 \"콘서트 첫 게스트…저보다 잘 먹는 대식가...",
+     "press": "mhnse.com",
+     "publishedAt": "2027-01-02T09:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000503960"
     },
     {
-     "title": "이주영, 종료 2.9초 전 결승 플로터로 KT 잡았다…가스공사 4연승 3위 수...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T08:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188456"
+     "title": "이찬원 \"김영임·양지은 버전 '별리', 콘서트서 불러\"",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-02T09:30:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794320"
+    },
+    {
+     "title": "불후의 명곡 김영임 편, 신승태X구수경·김준수·최수호",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2027-01-02T09:04:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701020107"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성 사장단 만찬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T08:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재용 회장, 신년 삼성 사장단 만찬…AI·휴머노이드 과제 논의 예상",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-02T09:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462943?sid=101"
+    },
+    {
+     "title": "삼성 사장단, 새해 첫 주말부터 한자리…이재용 회장과 신년 만찬",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2027-01-02T09:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000567323?sid=101"
+    },
+    {
+     "title": "삼성 사장단 신년 만찬",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T09:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377584?sid=101"
     }
    ]
   },
@@ -274,10 +273,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T08:12:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-02T08:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -300,11 +299,43 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004018935?sid=101"
     }
    ]
+  },
+  {
+   "keyword": "MC몽 결혼식 포착",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T08:35:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'파혼설' 해킹 맞았다…MC몽 오늘(2일) 결혼식 포착, ♥아내 손 잡고 함...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-02T09:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095488"
+    },
+    {
+     "title": "\"1월 2일 취소\" 돌연 파혼설 속..MC몽, 우여곡절 결혼식 현장 포착 [스타...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2027-01-02T08:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003499711"
+    },
+    {
+     "title": "[단독] MC몽, 미모의 신부와 감격의 백년가약…마이크 든 결혼식 포착 [...",
+     "press": "isplus.com",
+     "publishedAt": "2027-01-02T08:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003549553"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 916,
+  "flagged": 919,
   "matched": 456,
   "avgLeadMin": 609,
   "recent": [
