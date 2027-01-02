@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T09:10:16.045Z",
+ "builtAt": "2027-01-02T09:20:19.691Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 1,
+   "recent20": 0,
    "press": 15,
    "firstArticleAt": "2027-01-02T07:54:00.000Z",
    "exclusive": false,
@@ -47,10 +47,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2027-01-02T07:41:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2027-01-02T07:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -80,12 +80,18 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2027-01-02T07:43:00.000Z",
+   "firstArticleAt": "2027-01-02T08:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "프로배구 흥국생명, IBK기업은행에 시즌 첫 승… 한국전력 5연승",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2027-01-02T09:18:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900617"
+    },
     {
      "title": "벤치서 나온 방강호 19점 폭발…한국전력, 10년 만에 한 시즌 두 차례 5...",
      "press": "edaily.co.kr",
@@ -97,12 +103,6 @@
      "press": "sports.khan.co.kr",
      "publishedAt": "2027-01-02T08:28:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/144/0001157889"
-    },
-    {
-     "title": "한국전력 방강호, KB손해보험전 19점…개인 최다 경신",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T08:28:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316544"
     }
    ]
   },
@@ -113,23 +113,23 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2027-01-02T08:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-02T08:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661165?sid=101"
-    },
-    {
      "title": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
      "press": "chosun.com",
      "publishedAt": "2027-01-02T08:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004018935?sid=101"
+    },
+    {
+     "title": "서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2027-01-02T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000661165?sid=101"
     },
     {
      "title": "지난해 마지막 달 서학개미, 美 주식보다 채권에 더 몰렸다",
@@ -140,34 +140,34 @@
    ]
   },
   {
-   "keyword": "한준호 장관, 제주 기름유출 방제 진행",
+   "keyword": "한준호 장관 제주 방제작업 주재",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2027-01-02T07:46:00.000Z",
+   "firstArticleAt": "2027-01-02T07:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "제주도, 기름 덮친 해안가 피해 확산에 '특별재난지역 선포' 요청",
-     "press": "headlinejeju.co.kr",
-     "publishedAt": "2027-01-02T08:56:00.000Z",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604792"
-    },
-    {
-     "title": "“나와서 도와주고 가”…한준호 찾은 제주 방제 현장[영상]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-02T07:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433861?sid=100"
-    },
-    {
-     "title": "제주 유조선 기름 유출 피해 확산…특별재난지역 선포 건의",
+     "title": "한준호, 새해 첫 현장 행보로 제주 방제 상황 점검…\"정부 지원 총력\"",
      "press": "kado.net",
-     "publishedAt": "2027-01-02T07:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000220169?sid=100"
+     "publishedAt": "2027-01-02T08:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000220172?sid=100"
+    },
+    {
+     "title": "한준호, 제주 찾아 기름유출 피해 점검...새해 첫 현장 행보",
+     "press": "munhwa.com",
+     "publishedAt": "2027-01-02T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002844027?sid=102"
+    },
+    {
+     "title": "한준호 행안장관 \"제주 어민 피해 최소화…중앙정부 차원 모든 지원\"",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-02T08:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627693?sid=100"
     }
    ]
   },
@@ -238,7 +238,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 908,
+  "flagged": 909,
   "matched": 451,
   "avgLeadMin": 614,
   "recent": [
