@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T02:37:37.816Z",
+ "builtAt": "2027-01-02T02:47:41.150Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "이스라엘 이란 공습 재개",
@@ -16,172 +16,234 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 87,
-   "recent20": 29,
-   "press": 58,
-   "firstArticleAt": "2027-01-02T01:40:00.000Z",
+   "articles90": 84,
+   "recent20": 30,
+   "press": 55,
+   "firstArticleAt": "2027-01-02T01:52:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑",
-     "press": "munhwa.com",
-     "publishedAt": "2027-01-02T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002844000?sid=101"
+     "title": "외교부, 美·이스라엘 이란 재공습에 재외국민 보호 대책회의",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T02:46:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463019"
     },
     {
-     "title": "미국·이스라엘, 이란 공습 재개…유가 충격은 월요일 개장부터",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2027-01-02T02:36:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309985"
+     "title": "[美이란재공습] \"이란 전 안보수장 사이드 잘릴리 사망\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-02T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433821?sid=104"
     },
     {
-     "title": "연말 잘 나가던 비트코인, 해킹·이란 공습에 연초 급락",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-02T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005785916?sid=101"
+     "title": "美 이란 공습 재개…외교부, 재외국민보호 대책회의 소집",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2027-01-02T02:44:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=323089"
     }
    ]
   },
   {
    "keyword": "공명의 열애 중입니다.",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 5,
-   "press": 25,
+   "articles90": 34,
+   "recent20": 6,
+   "press": 27,
    "firstArticleAt": "2027-01-02T01:33:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "배우 박보영, 4살 연하 공명과 열애설…새해 첫 커플 탄생 '주목'",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T02:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000942055"
+    },
+    {
+     "title": "박보영♥공명 새해 첫 열애설…소속사 “확인 중”",
+     "press": "sportsworldi.com",
+     "publishedAt": "2027-01-02T02:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000765408"
+    },
+    {
      "title": "박보영♥공명, 2027년 새해 첫 열애설 주인공",
      "press": "gukjenews.com",
      "publishedAt": "2027-01-02T02:32:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798938"
-    },
-    {
-     "title": "'4세 연상연하' 박보영·공명, 열애설…\"크리스마스이브도 함께 보내\"",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T02:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009377384"
-    },
-    {
-     "title": "'함께한 작품도 없는데'…박보영♥공명 열애설, 도보 300m 아치울서 4번...",
-     "press": "jemin.com",
-     "publishedAt": "2027-01-02T02:30:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856875"
     }
    ]
   },
   {
-   "keyword": "회의",
+   "keyword": "휘발유",
    "sources": [
     "google"
    ],
-   "articles90": 19,
-   "recent20": 7,
-   "press": 17,
-   "firstArticleAt": "2027-01-02T01:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 트럼프 \"이란 최고지도자·혁수대 수장 회의 추정 장소 공습\"",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-02T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627658?sid=104"
-    },
-    {
-     "title": "[속보] 트럼프 “이란 최고지도자·혁수대 수장 회의 추정 장소 공습”",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-02T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005785917?sid=104"
-    },
-    {
-     "title": "이란 공습 재개…외교부, 오늘 오후 '재외국민보호 대책회의' 개최",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2027-01-02T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985166?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "의료",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
+   "articles90": 13,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2027-01-02T01:38:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2027-01-02T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한미 제이브이엠, 한국형 약국 자동화 기술 이집트로…공공의료 투약 안...",
-     "press": "e-science.co.kr",
-     "publishedAt": "2027-01-02T02:30:00.000Z",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143620"
+     "title": "휘발유 최고가격 풀자마자 이란 공습…새해부터 '고유가 복병'",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-02T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462906?sid=101"
     },
     {
-     "title": "제이브이엠, 이집트 보건의료청과 약국 자동화 MOU 체결",
-     "press": "medigatenews.com",
-     "publishedAt": "2027-01-02T02:24:00.000Z",
-     "link": "https://www.medigatenews.com/news/3413067109"
+     "title": "휘발유 최고가격제 해제된 날 美 이란 공습… 산업부 “원유 수급 모니...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2027-01-02T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001215294?sid=101"
     },
     {
-     "title": "제천시, 아동 비급여 의료비 지원…새해 달라지는 시책",
-     "press": "newstnt.com",
-     "publishedAt": "2027-01-02T02:12:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=736754"
+     "title": "휘발유 최고가격 푼 지 하루 만에 이란 공습…기름값 '안전판' 사라졌다",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-02T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627655?sid=102"
     }
    ]
   },
   {
-   "keyword": "폭설",
+   "keyword": "훈련 중 사망한 24세 선수",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T01:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "24세 브라질 축구선수, 훈련 중 머리 부상으로 사망…두 차례 수술 끝내...",
+     "press": "segye.com",
+     "publishedAt": "2027-01-02T02:33:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/022/0004187598"
+    },
+    {
+     "title": "브라질 축구 선수 사우리스, 훈련 중 머리 부상으로 사망…향년 24세",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-02T02:26:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110661171633"
+    },
+    {
+     "title": "24세 브라질 축구선수, 훈련 중 머리 부상으로 사망",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T02:09:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/421/0009377362"
+    }
+   ]
+  },
+  {
+   "keyword": "iran",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T01:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "US and Israel Launch New Iran Operation as Missiles Target Israel",
+     "press": "econotimes.com",
+     "publishedAt": "2027-01-02T02:44:00.000Z",
+     "link": "https://econotimes.com/US-and-Israel-Launch-New-Iran-Operation-as-Missiles-Target-Israel-1791444"
+    },
+    {
+     "title": "Trump Signals More Strikes on Iran's Nuclear Sites as Brent Nears $100 [K...",
+     "press": "kdfnews.com",
+     "publishedAt": "2027-01-02T02:40:00.000Z",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=193028"
+    },
+    {
+     "title": "Trump Declassifies Sensitive Intelligence on Iran",
+     "press": "nytimes.com",
+     "publishedAt": "2027-01-02T02:36:00.000Z",
+     "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html?partner=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "임영웅 최고 시청률",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T01:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임영웅, 이효리·박보검도 못한 일 해냈다…'더 시즌즈' 역대 최고 시청...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2027-01-02T01:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004137853"
+    },
+    {
+     "title": "임영웅, '더 시즌즈'서 24인 군무부터 발라드까지...전국투어 계획 공개",
+     "press": "nc.press",
+     "publishedAt": "2027-01-02T01:26:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=634417"
+    },
+    {
+     "title": "직전보다 1.0%p 오른 2.6%…역대 시즌 최고 찍은 한국 예능",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T01:26:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188403"
+    }
+   ]
+  },
+  {
+   "keyword": "나 혼자 산다 배우 이엘",
    "sources": [
     "daum"
    ],
-   "articles90": 7,
+   "articles90": 3,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T01:38:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-02T02:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "폭설에 선로 쪽으로 처진 나뭇가지, 가까운 역에 신고",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2027-01-02T02:36:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=435592"
+     "title": "이엘, 무명 시절부터 꿈꿔 온 집 공개…인왕산 자락 새 보금자리",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2027-01-02T02:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413534"
     },
     {
-     "title": "日 내일까지 최대 90㎝ 폭설..하네다공항서만 58편 결항·지연",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-02T02:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627657?sid=104"
+     "title": "이엘, 3층집 얼마나 넓길래…“냉장고 너무 많아 깜짝”",
+     "press": "sports.donga.com",
+     "publishedAt": "2027-01-02T02:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001313563"
     },
     {
-     "title": "새해벽두 한파에 폭설, 강풍...내일은 내륙에 눈",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455124?sid=103"
+     "title": "이엘, 라디오 DJ 맡고 아침형 생활…\"느리게 가도 불안하지 않아\"",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2027-01-02T02:24:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634654"
     }
    ]
   },
   {
    "keyword": "곽노정 SK하이닉스 사장 변화 속도를 높여야",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T01:10:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T01:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -206,41 +268,73 @@
    ]
   },
   {
-   "keyword": "iran",
+   "keyword": "채리나 남편 간 44% 절제",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 3,
+   "articles90": 3,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2027-01-02T01:08:00.000Z",
+   "firstArticleAt": "2027-01-02T01:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "Trump Declassifies Sensitive Intelligence on Iran",
-     "press": "nytimes.com",
-     "publishedAt": "2027-01-02T02:36:00.000Z",
-     "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html?partner=naver"
+     "title": "채리나, '강남 칼부림' 사건 회상…\"범인과 눈 마주쳤는데 그냥 지나쳐...",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T02:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009377387"
     },
     {
-     "title": "MIDEAST ISRAEL IRAN CONFLICT",
-     "press": null,
-     "publishedAt": "2027-01-02T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/091/0010405385?sid=104"
+     "title": "채리나, 15년전 강남 흉기 난동 사건 회상...남편 간 44% 절제·세 차례...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2027-01-02T02:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000646472"
     },
     {
-     "title": "U.S., Israel launch fresh strikes against Iran days after U.S. attack on ...",
-     "press": "en.yna.co.kr",
+     "title": "채리나, '강남 칼부림' 회상…\"범인과 눈 마주쳤지만 그냥 지나쳐\"",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T01:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014420053"
+    }
+   ]
+  },
+  {
+   "keyword": "그라운드 공명, 한효주 복귀 결정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T01:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘너의 그라운드’ 공명, 미라클즈 복귀 결정…한효주 알아보고도 모른...",
+     "press": "tvreport.co.kr",
      "publishedAt": "2027-01-02T02:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532129?sid=104"
+     "link": "https://m.entertain.naver.com/article/213/0001413528"
+    },
+    {
+     "title": "'너의 그라운드' 3회 1.9%…자체 최고에도 3회 연속 1%대",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2027-01-02T02:06:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634652"
+    },
+    {
+     "title": "‘너의 그라운드’ 공명, 첫사랑 한효주 처음부터 알고 있었다 ‘설렘 ...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2027-01-02T01:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000333308"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 816,
+  "flagged": 821,
   "matched": 388,
   "avgLeadMin": 516,
   "recent": [
