@@ -96,7 +96,7 @@ test('LEWORD pages take the guest to the trial, the trial itself offers pricing'
         const { bar, sheet } = regions(render(path));
         for(const region of [bar,sheet]){
             const link = tagsOf(region,'a').find(tag => /site-nav-btn-cta/.test(tag));
-            assert.equal(attr(link,'href'),path.includes('?') ? '/pricing?product=leword' : '/leword?trial=1');
+            assert.equal(attr(link,'href').replaceAll('&amp;', '&'),path.includes('?') ? '/pricing?product=leword&term=monthly' : '/leword?trial=1');
         }
     }
 });

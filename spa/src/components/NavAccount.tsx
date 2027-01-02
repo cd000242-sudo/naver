@@ -54,9 +54,9 @@ export function useNavAccount(pathname: string): NavAccountApi {
     const logout = () => { void signOutAll(); };
 
     const onLeword = ['/leword', '/leword-detail', '/briefing'].includes(normalizeNavPath(pathname));
-    const inTrial = normalizeNavPath(pathname) === '/leword' && new URLSearchParams(location.search).get('trial') === '1';
+    const inTrial = normalizeNavPath(pathname) === '/leword' && (site.community || new URLSearchParams(location.search).get('trial') === '1');
     const trialCta = inTrial
-        ? {label:'LEWORD 요금 보기',shortLabel:'요금 보기',to:'/pricing?product=leword'}
+        ? {label:'월 이용권 보기',shortLabel:'월 이용권',to:'/pricing?product=leword&term=monthly'}
         : onLeword ? {label:'30일 무료체험',shortLabel:'무료체험',to:'/leword?trial=1'} : NAV_CTA;
     const cta = !site.leword || site.userId !== site.leword.userId ? trialCta
         : normalizeNavPath(pathname) === '/leword'
