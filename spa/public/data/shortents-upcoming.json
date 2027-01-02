@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T14:22:16.277Z",
+ "builtAt": "2027-01-02T14:32:20.250Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "이재용 사장단 만찬",
+   "keyword": "이재용 사장단 신년 만찬",
    "sources": [
     "daum"
    ],
    "articles90": 13,
-   "recent20": 1,
+   "recent20": 2,
    "press": 13,
    "firstArticleAt": "2027-01-02T13:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재용, 새해 첫 행보로 사장단 만찬…AI·로봇 전략 논의한 듯",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2027-01-02T14:24:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452226"
+    },
     {
      "title": "이재용 회장,사장단 만찬 삼성 경영진 한자리에…AI·휴머노이드 로봇 ...",
      "press": "cbci.co.kr",
@@ -33,54 +39,50 @@
      "press": "jasm.co.kr",
      "publishedAt": "2027-01-02T14:00:00.000Z",
      "link": "https://www.jasm.co.kr/news/view/329754/?sc=Naver"
-    },
-    {
-     "title": "이재용, 삼성 사장단과 신년 만찬…AI·로봇 등 미래 사업 경쟁력 강화...",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-02T13:58:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794347"
     }
    ]
   },
   {
-   "keyword": "살림남 박서진",
+   "keyword": "맨유 브라이튼",
    "sources": [
-    "daum"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T13:26:00.000Z",
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T14:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박서진, 후원 결심한 사연…장윤정 선행 이어 \"똑같이 베풀고 싶었다\"(...",
+     "title": "'수비 와르르' 맨유, 브라이튼 원정서 2-4 완패…3연승 도전 실패",
      "press": "stoo.com",
-     "publishedAt": "2027-01-02T14:20:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110667892215"
+     "publishedAt": "2027-01-02T14:28:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110667920347"
     },
     {
-     "title": "박서진, 솔비·하정우와 어깨 나란히...민화 해외 진출한다 (살림남)",
-     "press": "xportsnews.com",
-     "publishedAt": "2027-01-02T14:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002095550"
+     "title": "[pl.review] 맨유 부활은 없었다...'돌풍' 브라이튼에 새해부터 와르르,...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2027-01-02T14:27:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000092294"
     },
     {
-     "title": "'작가' 박서진, 솔비·하정우와 나란히 밀라노 진출..임영웅과 과거 회...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2027-01-02T14:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003499735"
+     "title": "'세상에' 맨체스터 유나이티드 수비진 붕괴! 브라이튼에 무려 4실점, 2-4...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2027-01-02T14:26:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/117/0004137936"
     }
    ]
   },
   {
    "keyword": "박해진",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-02T13:09:00.000Z",
    "exclusive": false,
@@ -107,41 +109,41 @@
    ]
   },
   {
-   "keyword": "허성범",
+   "keyword": "전참시",
    "sources": [
-    "google"
+    "daum"
    ],
    "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T12:54:00.000Z",
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2027-01-02T14:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'공개 열애' 허성범, 괜히 손하트 날렸다가…\"오해할 짓, 미안하다\" ('아...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-02T13:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791588"
+     "title": "리센느, 전원 성인됐다…메이 \"치맥 무슨 맛인지 궁금해\"('전참시')[셀럽...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2027-01-02T14:28:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1798900053533684010"
     },
     {
-     "title": "'공개 열애' 허성범, 이미주 러브라인 시도에 선 그었다 \"미안\" ('아형')...",
-     "press": "mhnse.com",
-     "publishedAt": "2027-01-02T13:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000503977"
+     "title": "'전참시' 박주현, 정선 장칼국수 먹방→조현아와 유쾌한 만남",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2027-01-02T14:12:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/307520"
     },
     {
-     "title": "허성범 공개 열애 중인데‥이미주, 손하트에 플러팅 오해하고 심쿵(아형...",
-     "press": "newsen.com",
-     "publishedAt": "2027-01-02T12:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001202311"
+     "title": "'전참시' 리센느, 가오슝 야시장→레스토랑 코스 요리 만끽",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2027-01-02T14:02:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/307519"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 954,
+  "flagged": 957,
   "matched": 497,
   "avgLeadMin": 660,
   "recent": [
