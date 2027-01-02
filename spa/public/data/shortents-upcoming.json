@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T06:29:16.672Z",
+ "builtAt": "2027-01-02T06:39:20.017Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
-  {
-   "keyword": "미국 이란 공습",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 80,
-   "recent20": 39,
-   "press": 48,
-   "firstArticleAt": "2027-01-02T05:47:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "외교부, 이란 공습 관련 재외국민 보호 대책회의 주재 [뉴시스Pic]",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T06:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420232?sid=100"
-    },
-    {
-     "title": "미, 이란에 '폭탄의 어머니' 초대형 비핵폭탄 투하",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T06:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000942121?sid=104"
-    },
-    {
-     "title": "미국 이란 공습 재개…청해부대 ‘우회 파병’ 논란 재점화",
-     "press": "ilyo.co.kr",
-     "publishedAt": "2027-01-02T06:24:00.000Z",
-     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514377"
-    }
-   ]
-  },
   {
    "keyword": "이란 미 이스라엘 대응",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
-   "recent20": 9,
-   "press": 23,
-   "firstArticleAt": "2027-01-02T05:04:00.000Z",
+   "articles90": 40,
+   "recent20": 11,
+   "press": 27,
+   "firstArticleAt": "2027-01-02T05:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美·이스라엘, 이란 대규모 공습 재개…전쟁 종결 준비하나?",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2027-01-02T06:24:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99628"
+     "title": "트럼프 \"이란 최고지도자 겨냥 공습…사망 확률 최대 70%\"(종합)",
+     "press": "newstomato.com",
+     "publishedAt": "2027-01-02T06:34:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325851&inflow=N"
     },
     {
-     "title": "임웅순 외교장관 “미·이란 충돌 장기화 배제 못해…유가·공급망 불안...",
-     "press": "khan.co.kr",
-     "publishedAt": "2027-01-02T06:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003492741?sid=104"
+     "title": "美·이스라엘 공습 재개에 이란 대규모 보복…중동 전면전 위기",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2027-01-02T06:34:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1328044"
     },
     {
-     "title": "이란 유조선 접안 전면 금지…호르무즈 해협·국제유가 비상",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T06:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316492"
+     "title": "[시세] 솔라나(SOL) 4% 하락한 57.40달러…이란 공습 충격에 롱 청산까지",
+     "press": "coinreaders.com",
+     "publishedAt": "2027-01-02T06:32:00.000Z",
+     "link": "http://coinreaders.com/282628"
     }
    ]
   },
@@ -79,75 +47,42 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 4,
+   "articles90": 16,
+   "recent20": 6,
    "press": 14,
-   "firstArticleAt": "2027-01-02T05:04:00.000Z",
+   "firstArticleAt": "2027-01-02T05:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁, 새해 벽두부터 이 대통령 맹폭...K-보너스.탄핵 싸잡아 \"지금 하...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2027-01-02T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000089028?sid=100"
+    },
+    {
+     "title": "장동혁 \"정부가 학생 명단 파악하고 겁박\"… 李대통령엔 '패륜' 직격",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T06:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463066"
+    },
     {
      "title": "장동혁 “이재명 행보는 패륜”… 국민의힘, 대통령 신년사에 “반성 없...",
      "press": "mediawatch.kr",
      "publishedAt": "2027-01-02T06:28:00.000Z",
      "link": "https://www.mediawatch.kr/news/article.html?no=262293"
-    },
-    {
-     "title": "장동혁, 李대통령 겨냥 \"지금 하는 일이 딱 패륜…호적 파서 집 나가라...",
-     "press": "imaeil.com",
-     "publishedAt": "2027-01-02T06:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001049066?sid=100"
-    },
-    {
-     "title": "장동혁 “당 지지율 오르니 나가라고”…강경 메시지, 당내 갈등 심화",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2027-01-02T06:24:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=925900"
-    }
-   ]
-  },
-  {
-   "keyword": "전북 박철우 영입",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2027-01-02T05:02:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'약점인 측면 제대로 보강했다!' 전북현대 박철우 영입 \"녹색 유니폼 입...",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-02T06:27:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/109/0005661287"
-    },
-    {
-     "title": "K리그1 전북, 박철우 영입하며 측면 수비 보강",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T06:21:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014420230"
-    },
-    {
-     "title": "벤투호 전북 합류한 박철우 \"이젠 전주성의 함성을 등에 업고 뛸 수 있어...",
-     "press": "isplus.com",
-     "publishedAt": "2027-01-02T06:05:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/241/0003549542"
     }
    ]
   },
   {
    "keyword": "청년",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2027-01-02T05:01:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-02T05:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,81 +107,23 @@
    ]
   },
   {
-   "keyword": "그라운드 공명 복귀 보이콧 위기",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T05:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'너의 그라운드' 공명, 한효주 손 잡고 복귀했는데…보이콧 위기 [N컷]",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T06:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009377489"
-    },
-    {
-     "title": "'박보영과 초고속 ♥열애 인정' 공명, 한효주와 MBC 금토극→1%대 굴욕 ...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-02T05:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791555"
-    },
-    {
-     "title": "'너의 그라운드' 한효주, 공명 전담 에이전트",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2027-01-02T05:22:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701020095"
-    }
-   ]
-  },
-  {
-   "keyword": "정전",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T05:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전북 순창 19cm 눈…상수도 동파·정전 등 발생",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T06:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000942119?sid=102"
-    },
-    {
-     "title": "영하 4도에 인천 논현동 정전…승강기 갇힌 7명 구조",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-02T05:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173300?sid=102"
-    },
-    {
-     "title": "인천 논현동 일대 정전...5천여 세대 한때 불편",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T05:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455170?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "장관 재외국민보호대책본부 회의",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2027-01-02T05:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "靑, 미국 '이란 공습' 재개에 국가안보실 대책회의…\"상황 예의주시\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2027-01-02T06:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003173310?sid=100"
+    },
     {
      "title": "이란 공습 재개에 靑 국가안보실 대책 회의…\"상황 예의주시\"",
      "press": "newsis.com",
@@ -258,44 +135,71 @@
      "press": "news1.kr",
      "publishedAt": "2027-01-02T05:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009377468?sid=100"
-    },
-    {
-     "title": "재외국민보호대책본부 회의 주재하는 임웅순 외교장관",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377467?sid=100"
     }
    ]
   },
   {
-   "keyword": "트럼프 사망 확률 50~70%",
+   "keyword": "그라운드 공명 복귀 보이콧 위기",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T05:16:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2027-01-02T05:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"이란 최고지도자·혁수대 수장, 사망 가능성 최대 70%\"",
-     "press": "sidae.com",
-     "publishedAt": "2027-01-02T06:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001169960?sid=104"
+     "title": "한효주·공명, 첫사랑에서 비즈니스 파트너로…'너의 그라운드' 본격 동...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2027-01-02T06:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000765424"
     },
     {
-     "title": "트럼프 \"이란 최고 지도자 겨냥 공습...회담 아닌 승리 원해\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2027-01-02T05:46:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2667622"
+     "title": "'너의 그라운드' 공명, 한효주 손 잡고 복귀했는데…보이콧 위기 [N컷]",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T06:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009377489"
     },
     {
-     "title": "트럼프 \"이란 최고지도자·혁명수비대 수장 사망 가능성\"…미군 공습 확...",
-     "press": "jnilbo.com",
+     "title": "'박보영과 초고속 ♥열애 인정' 공명, 한효주와 MBC 금토극→1%대 굴욕 ...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-02T05:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791555"
+    }
+   ]
+  },
+  {
+   "keyword": "정동원 상병 새해 인사",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T05:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'해병대 상병' 정동원, 군복 셀카 공개…늠름해진 모습 [N샷]",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T06:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009377492"
+    },
+    {
+     "title": "벌써 해병대 상병 됐다..20세 정동원 \"모두 행복하길\" 듬직 셀카[스타이...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2027-01-02T05:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003499698"
+    },
+    {
+     "title": "정동원, 꼬마 트로트 신동 어디 가고…늠름한 해병대 상병",
+     "press": "sports.khan.co.kr",
      "publishedAt": "2027-01-02T05:20:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102555"
+     "link": "https://m.entertain.naver.com/article/144/0001157868"
     }
    ]
   },
@@ -334,10 +238,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 863,
-  "matched": 420,
-  "avgLeadMin": 579,
+  "flagged": 864,
+  "matched": 424,
+  "avgLeadMin": 589,
   "recent": [
+   {
+    "keyword": "이정현 박철우 여운국 성창익 후보",
+    "hitKeyword": "전북 현대 박철우 영입",
+    "hitAt": "2027-01-02T15:30:00+09:00",
+    "leadMin": 6825
+   },
+   {
+    "keyword": "미국 이란 공습",
+    "hitKeyword": "이란 공습 복수 경고",
+    "hitAt": "2027-01-02T15:30:00+09:00",
+    "leadMin": 21
+   },
+   {
+    "keyword": "미국 이스라엘 이란 공습",
+    "hitKeyword": "이란 공습 복수 경고",
+    "hitAt": "2027-01-02T15:30:00+09:00",
+    "leadMin": 11
+   },
+   {
+    "keyword": "전북 박철우 영입",
+    "hitKeyword": "전북 현대 박철우 영입",
+    "hitAt": "2027-01-02T15:30:00+09:00",
+    "leadMin": 1
+   },
    {
     "keyword": "인천발 ktx",
     "hitKeyword": "서울역 KTX 남성 충돌",
@@ -373,30 +301,6 @@
     "hitKeyword": "이엘 라디오DJ 안정감",
     "hitAt": "2027-01-02T14:30:00+09:00",
     "leadMin": 836
-   },
-   {
-    "keyword": "성시경의 고막남친",
-    "hitKeyword": "고막남친 자체 최고 시청률",
-    "hitAt": "2027-01-02T14:30:00+09:00",
-    "leadMin": 303
-   },
-   {
-    "keyword": "모즈타바 하메네이 암살 시도",
-    "hitKeyword": "모즈타바 사망 가능성",
-    "hitAt": "2027-01-02T14:30:00+09:00",
-    "leadMin": 142
-   },
-   {
-    "keyword": "강원FC 손휘 영입",
-    "hitKeyword": "강원FC 손휘 영입",
-    "hitAt": "2027-01-02T14:30:00+09:00",
-    "leadMin": 142
-   },
-   {
-    "keyword": "모즈타바 암살 시도",
-    "hitKeyword": "모즈타바 사망 가능성",
-    "hitAt": "2027-01-02T14:30:00+09:00",
-    "leadMin": 112
    }
   ]
  }
