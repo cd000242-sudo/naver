@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-01T23:56:38.188Z",
+ "builtAt": "2027-01-02T00:06:41.812Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 22,
  "candidates": [
-  {
-   "keyword": "미국 이란 공습 재개",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 78,
-   "recent20": 23,
-   "press": 55,
-   "firstArticleAt": "2027-01-01T22:32:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美·이스라엘, 새해 첫날 이란 대규모 공습 재개…쿠바 공격 닷새 만에...",
-     "press": "donga.com",
-     "publishedAt": "2027-01-01T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003774096?sid=104"
-    },
-    {
-     "title": "미국·이스라엘, 이란에 대규모 합동 공습 재개…\"모즈타바 하메네이 표...",
-     "press": "jemin.com",
-     "publishedAt": "2027-01-01T23:54:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856855"
-    },
-    {
-     "title": "[속보] 미·이스라엘, 이란 공습 재개…트럼프 \"현대전 유례 찾기 힘공...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2027-01-01T23:54:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908881"
-    }
-   ]
-  },
   {
    "keyword": "노현정, 20년 만에 KBS 옥문아 출연",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 21,
    "recent20": 3,
-   "press": 19,
+   "press": 21,
    "firstArticleAt": "2027-01-01T23:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "'현대家 며느리' 노현정, 20년만 방송 복귀…'옥문아들' 출연 [공식]",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2027-01-02T00:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004137842"
+    },
+    {
+     "title": "노현정 전 아나, 20년만 친정 KBS로 방송 복귀⋯'옥문아' 출격",
+     "press": "joynews24.com",
+     "publishedAt": "2027-01-01T23:56:00.000Z",
+     "link": "http://www.joynews24.com/view/9994411"
+    },
+    {
      "title": "노현정 전 아나운서, 20년 만에 KBS 예능 복귀",
      "press": "mediafine.co.kr",
      "publishedAt": "2027-01-01T23:54:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97866"
-    },
-    {
-     "title": "'현대 家' 노현정 전 아나, '옥문아'로 20년 만 컴백 [공식]",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2027-01-01T23:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058822"
-    },
-    {
-     "title": "[공식] ‘은퇴 20년’ 노현정, 전격 복귀 확정…‘옥문아’서 현대家 일...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-01T23:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291311"
-    }
-   ]
-  },
-  {
-   "keyword": "더 시즌즈 임영웅 출연",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2027-01-01T22:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"이래서 임영웅 임영웅\" 임영웅, 성시경도 놀랐다…\"큰 인기에 넘어질 ...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-01T23:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791532"
-    },
-    {
-     "title": "임영웅 효과! '더 시즌즈' 사상 최고 시청률 경신",
-     "press": "starnewskorea.com",
-     "publishedAt": "2027-01-01T23:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003499666"
-    },
-    {
-     "title": "임영웅, 성시경과 '슬픈 인연' 듀엣…'더 시즌즈' 시청률 2.6% 역대 최고",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-01T23:20:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794255"
     }
    ]
   },
   {
    "keyword": "sk하이닉스",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2027-01-01T22:36:00.000Z",
+   "articles90": 10,
+   "recent20": 6,
+   "press": 10,
+   "firstArticleAt": "2027-01-01T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "SK하이닉스, 종로 서린빌딩으로 주요 부서 집결…강남 신사옥도 건립",
-     "press": "g-enews.com",
-     "publishedAt": "2027-01-01T23:50:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202701020848124353923c501012_1"
+     "title": "[신년사]곽노정 SK하이닉스 사장 \"AI 변화 속도보다 더 빠르게 변화해야...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2027-01-02T00:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005863420?sid=101"
     },
     {
-     "title": "곽노정 SK하이닉스 사장 \"AI 시대 변곡점···거안사위·초심불망으로...",
-     "press": "globale.co.kr",
-     "publishedAt": "2027-01-01T23:48:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42586"
+     "title": "SK하이닉스, 전략·영업 등 부서 그룹 본사로 이전 추진",
+     "press": "sentv.co.kr",
+     "publishedAt": "2027-01-02T00:02:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202701020005"
     },
     {
-     "title": "[신년사] SK하이닉스 곽노정 \"AI 시대 메모리 주도권, 변화 속도에 달렸...",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-01T23:47:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000011"
+     "title": "곽노정 SK하이닉스 대표 \"AI가 세상 바꾸는 속도보다 변화 빨라야\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-02T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462889?sid=101"
     }
    ]
   },
@@ -144,12 +81,18 @@
     "daum"
    ],
    "articles90": 8,
-   "recent20": 5,
+   "recent20": 4,
    "press": 6,
-   "firstArticleAt": "2027-01-01T22:36:00.000Z",
+   "firstArticleAt": "2027-01-01T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'5년 만에 하차' 박하선 자리 꿰차더니…'나혼산'까지 접수한 이엘, 일상...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-02T00:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791534"
+    },
     {
      "title": "이엘, 무명 땐 가구 살 돈 없어 스크랩만…인왕산 3층집엔 15년 모은 가...",
      "press": "mk.co.kr",
@@ -161,22 +104,16 @@
      "press": "topstarnews.net",
      "publishedAt": "2027-01-01T23:50:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316319"
-    },
-    {
-     "title": "19년 차 배우 이엘, 사원증은 소품이었는데…이젠 SBS DJ로 월급까지",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-01T23:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001152130"
     }
    ]
   },
   {
-   "keyword": "그냥사람친구 정연 벨기에",
+   "keyword": "그사친 박정수 벨기에",
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 5,
+   "articles90": 5,
+   "recent20": 4,
    "press": 5,
    "firstArticleAt": "2027-01-01T22:58:00.000Z",
    "exclusive": false,
@@ -195,10 +132,74 @@
      "link": "https://m.entertain.naver.com/article/445/0000503840"
     },
     {
-     "title": "그냥사람친구, 벨기에 마지막 밤",
+     "title": "'그냥사람친구' 벨기에 따로 여행, 시청률 동시간대 1위",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-01T23:50:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316320"
+    }
+   ]
+  },
+  {
+   "keyword": "그냥사람친구",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 4,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T23:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "그냥사람친구, 벨기에 초콜릿 3종 대결",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2027-01-01T23:54:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701020065"
+    },
+    {
+     "title": "'그냥사람친구' 벨기에 따로 여행, 시청률 동시간대 1위",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-01T23:50:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316320"
+    },
+    {
+     "title": "그냥사람친구, 벨기에 초콜릿→사진 콘테스트",
      "press": "bntnews.co.kr",
      "publishedAt": "2027-01-01T23:50:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202701020062"
+    }
+   ]
+  },
+  {
+   "keyword": "김희애 노상현 골드디거 로맨스",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-01T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'골드디거'김희애, 23살 연하남과 파격 티저 영상",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2027-01-01T23:52:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701020032"
+    },
+    {
+     "title": "“이게 15세?” 59세 김희애, 23살 후배와 파격 스킨십…티저부터 ‘술...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2027-01-01T23:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001291310"
+    },
+    {
+     "title": "[신년기획]② 전지현·신민아·전도연·김희애⋯안방극장 별들의 귀환",
+     "press": "joynews24.com",
+     "publishedAt": "2027-01-01T23:00:00.000Z",
+     "link": "http://www.joynews24.com/view/9992467"
     }
    ]
   },
@@ -208,10 +209,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T22:34:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-01T22:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -234,46 +235,62 @@
      "link": "https://m.entertain.naver.com/article/312/0000791524"
     }
    ]
-  },
-  {
-   "keyword": "AI 비상사태 선포",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-01T22:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] \"뱅크런도 아닌데\" 현금 싹쓸이…美 5개주는 '비상사태' [글로벌...",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-01T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278218?sid=104"
-    },
-    {
-     "title": "AI 해킹 공포 확산에 보안주 관심…파수·모니터랩 수혜 기대",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2027-01-01T23:18:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519893"
-    },
-    {
-     "title": "'AI 해킹' 전방위 확산... 美 5개주 '사이버 비상사태' 선포",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-01T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627623?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 783,
-  "matched": 363,
-  "avgLeadMin": 519,
+  "flagged": 786,
+  "matched": 371,
+  "avgLeadMin": 509,
   "recent": [
+   {
+    "keyword": "트럼프 이란 공격 재개 검토",
+    "hitKeyword": "트럼프 신년 메시지",
+    "hitAt": "2027-01-02T09:00:00+09:00",
+    "leadMin": 84
+   },
+   {
+    "keyword": "미 이스라엘 이란 공습",
+    "hitKeyword": "미군 이란 공습 개시",
+    "hitAt": "2027-01-02T09:00:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "더 시즌즈 임영웅 신년 특집",
+    "hitKeyword": "임영웅 최고 시청률",
+    "hitAt": "2027-01-02T09:00:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "미국 5개 주 비상사태 선포",
+    "hitKeyword": "미국 AI 해킹 비상사태",
+    "hitAt": "2027-01-02T09:00:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "미국 이스라엘 이란 공습 재개",
+    "hitKeyword": "미군 이란 공습 개시",
+    "hitAt": "2027-01-02T09:00:00+09:00",
+    "leadMin": 13
+   },
+   {
+    "keyword": "더 시즌즈 임영웅 출연",
+    "hitKeyword": "임영웅 최고 시청률",
+    "hitAt": "2027-01-02T09:00:00+09:00",
+    "leadMin": 13
+   },
+   {
+    "keyword": "AI 비상사태 선포",
+    "hitKeyword": "미국 AI 해킹 비상사태",
+    "hitAt": "2027-01-02T09:00:00+09:00",
+    "leadMin": 13
+   },
+   {
+    "keyword": "미국 이란 공습 재개",
+    "hitKeyword": "미군 이란 공습 개시",
+    "hitAt": "2027-01-02T09:00:00+09:00",
+    "leadMin": 3
+   },
    {
     "keyword": "미국 사이버 비상사태",
     "hitKeyword": "미국 AI 해킹 비상사태",
@@ -285,54 +302,6 @@
     "hitKeyword": "엄지성 찰튼전 득점",
     "hitAt": "2027-01-02T07:30:00+09:00",
     "leadMin": 44
-   },
-   {
-    "keyword": "성시경의 고막남친",
-    "hitKeyword": "임영웅 고막남친 출연",
-    "hitAt": "2027-01-02T07:00:00+09:00",
-    "leadMin": 427
-   },
-   {
-    "keyword": "임영웅 더 시즌즈 신년 특집",
-    "hitKeyword": "임영웅 고막남친 출연",
-    "hitAt": "2027-01-02T07:00:00+09:00",
-    "leadMin": 326
-   },
-   {
-    "keyword": "더 시즌즈 임영웅 출연",
-    "hitKeyword": "임영웅 고막남친 출연",
-    "hitAt": "2027-01-02T07:00:00+09:00",
-    "leadMin": 14
-   },
-   {
-    "keyword": "2027년 1월 2일 운세",
-    "hitKeyword": "2027년 제도 변화",
-    "hitAt": "2027-01-02T07:00:00+09:00",
-    "leadMin": 14
-   },
-   {
-    "keyword": "카스트로 모든 장애 극복",
-    "hitKeyword": "카스트로 공습 후 성명",
-    "hitAt": "2027-01-02T06:30:00+09:00",
-    "leadMin": 588
-   },
-   {
-    "keyword": "카스트로 美 공습",
-    "hitKeyword": "카스트로 공습 후 성명",
-    "hitAt": "2027-01-02T06:30:00+09:00",
-    "leadMin": 568
-   },
-   {
-    "keyword": "나 혼자 산다 이엘",
-    "hitKeyword": "나 혼자 산다 이엘 출연",
-    "hitAt": "2027-01-02T06:30:00+09:00",
-    "leadMin": 387
-   },
-   {
-    "keyword": "나 혼자 산다",
-    "hitKeyword": "나 혼자 산다 이엘 출연",
-    "hitAt": "2027-01-02T06:30:00+09:00",
-    "leadMin": 336
    }
   ]
  }
