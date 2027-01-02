@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2027-01-02T03:30:17.791Z",
+  "publishedAt": "2027-01-02T09:28:51.570Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
-    "candidates": 240,
-    "niche": 1,
-    "preemption": 6,
+    "candidates": 217,
+    "niche": 0,
+    "preemption": 9,
     "pending": 0
   },
   "freeSample": {
@@ -146,14 +146,16 @@
           75
         ],
         "label": "🐢 연금형",
-        "recommendation": "한 번 쓰면 1년 꾸준 방문자. 안정적 연금 키워드"
+        "recommendation": "한 번 쓰면 1년 꾸준 방문자. 안정적 연금 키워드",
+        "measuredAt": "2027-01-02T09:28:52.038Z"
       },
       "kinCount": 5935,
       "kinTop": null,
       "monetize": null,
       "measuredAt": "2027-01-02T03:28:43.510Z",
       "recommendationStatus": "recommend",
-      "exclusionReason": null
+      "exclusionReason": null,
+      "carried": true
     },
     {
       "keyword": "장나라 교회",
@@ -719,6 +721,139 @@
   ],
   "observations": [
     {
+      "keyword": "10월 1일 탄생석",
+      "issue": "10월 1일",
+      "topic": "10월 1일",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 36,
+      "documentCountMeasured": true,
+      "searchVolume": 20,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 5,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 20",
+        "문서수 36",
+        "선점 후보 — 경쟁 문서 36건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 5건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "정미년 10월 열흘 연휴 가능성과 연차 가성비가 새해 관심사로 다뤄졌다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "10월 1일 탄생석 오팔·투르말린 2가지 의미와 색 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "10월 1일 탄생석이 오팔인 줄만 알고 목걸이 고르면 의외로 여기서 갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "10월 탄생석",
+          "searchVolume": 3160,
+          "frame": "generic"
+        },
+        {
+          "keyword": "10월 탄생석 목걸이",
+          "searchVolume": 120,
+          "frame": "generic"
+        },
+        {
+          "keyword": "10월 탄생석 반지",
+          "searchVolume": 60,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "10월 탄생석",
+          "searchVolume": 3160,
+          "documentCount": 40850,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "10월 탄생석 목걸이",
+          "searchVolume": 120,
+          "documentCount": 12021,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "10월 탄생석 반지",
+          "searchVolume": 60,
+          "documentCount": 17551,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "10월 탄생석 오팔",
+          "searchVolume": 40,
+          "documentCount": 11436,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "10월 탄생석 팔찌",
+          "searchVolume": 40,
+          "documentCount": 8977,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "10월 탄생석 의미",
+          "searchVolume": 20,
+          "documentCount": 17004,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "10월 탄생석 귀걸이",
+          "searchVolume": 10,
+          "documentCount": 6667,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": [
+        {
+          "title": "음력10월1일은 별자리 뭐가요????/ 탄생석은 뭐가요???",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=50403&docId=26685901&answerNo=2",
+          "views": 1491,
+          "answers": 1
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2027-01-02T09:27:10.999Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
       "keyword": "온스파이어 상용화 시기",
       "issue": "온스파이어",
       "topic": "온스파이어",
@@ -726,7 +861,7 @@
       "issueType": "fresh",
       "isDerived": true,
       "origin": "next-wave",
-      "originReason": "공개 이후 양산 시점에 관심",
+      "originReason": "공개 이후 양산 시점 관심",
       "verdict": "preemption",
       "preemptionKind": "no-demand",
       "serp": null,
@@ -748,7 +883,7 @@
       "evidence": [
         {
           "code": "next-wave",
-          "text": "다음 물결 — 공개 이후 양산 시점에 관심"
+          "text": "다음 물결 — 공개 이후 양산 시점 관심"
         },
         {
           "code": "empty-field",
@@ -756,7 +891,7 @@
         }
       ],
       "whySearch": {
-        "text": "LG전자가 CES에서 AI 통합 전장 솔루션 'LG 온스파이어'를 공개한다고 밝혔다.",
+        "text": "LG전자가 CES에서 AI 통합 전장 솔루션 'LG 온스파이어'를 공개한다.",
         "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
       "intentLabel": "분류 안 됨",
@@ -764,12 +899,12 @@
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
       "titles": {
         "seo": {
-          "text": "온스파이어 상용화 시기 LG전자 CES 공개 내용으로 본 현재 단계",
+          "text": "온스파이어 상용화 시기 LG전자 CES 공개 내용과 AI 전장 기능",
           "frame": "ai",
           "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "LG 온스파이어 상용화 시기 CES 공개랑 같은 줄 알면 여기서 헷갈려요",
+          "text": "온스파이어 상용화 시기 LG전자 CES 공개일이랑 같은 줄 알면 헷갈려요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
@@ -780,7 +915,568 @@
       "kinCount": 0,
       "kinTop": null,
       "monetize": null,
-      "measuredAt": "2027-01-02T03:28:43.510Z",
+      "measuredAt": "2027-01-02T09:27:10.999Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "온스파이어 탑재 차량",
+      "issue": "온스파이어",
+      "topic": "온스파이어",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "실제 적용될 차종이 궁금",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 57,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 57",
+        "선점 후보 — 경쟁 문서 57건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — 실제 적용될 차종이 궁금"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "LG전자가 CES에서 AI 통합 전장 솔루션 'LG 온스파이어'를 공개한다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "온스파이어 탑재 차량 LG전자 CES 공개 내용과 AI 전장 기능",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "온스파이어 탑재 차량 어떤 차인지 찾기 전에 LG전자 CES 발표부터 봐야 하네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2027-01-02T09:27:10.999Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "리플렉션 에세이 뜻",
+      "issue": "리플렉션",
+      "topic": "리플렉션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 72,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 72",
+        "선점 후보 — 경쟁 문서 72건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "정용진이 트럼프 신년행사에 참석해 미국 첨단산업 투자와 AI 협력을 모색했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": {
+        "seo": {
+          "text": "리플렉션 에세이 뜻과 쓰는 법, 리플렉션 페이퍼와 일반 에세이 차이",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "리플렉션 에세이 뜻만 보고 감상문처럼 썼다면 쓰는 법에서 많이들 갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": 170,
+          "frame": "generic"
+        },
+        {
+          "keyword": "리플렉션 에세이",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": 170,
+          "documentCount": 3881,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": {
+        "verdict": "mixed",
+        "points": [
+          {
+            "text": "1) 만족 조건은 '정보'다. '리플렉션 에세이 뜻'과 '리플렉션 뜻'은 둘 다 정의를 묻는 검색어로, 도구 URL이나 구매처를 찾는 신호가 없다. '경험을 돌아보고 배운 점을 쓰는 성찰 글'이라는 설명만 얻으면 기본 욕구는 풀린다."
+          },
+          {
+            "text": "2) '뜻'이 붙은 상태에서는 광고를 클릭할 동기가 약하다. 비교하거나 결제하려는 단계가 아니라 용어를 이해하려는 단계다. 문맥상 뜰 법한 광고는 에세이 첨삭, 영어 글쓰기 강의, 유학·어학원, AI 글쓰기 도구 쪽이다. 다만 이는 주제에서 추정한 것이고, 실측 검색어에는 '첨삭'이나 '강의' 같은 상업적 단어가 없다."
+          },
+          {
+            "text": "3) '리플렉션 에세이 뜻'과 '리플렉션 뜻'은 한 줄 얻고 나가는 검색이다. 검색 결과 화면의 요약이나 사전에서 답이 끝나 클릭 자체가 없을 수도 있다. 반면 '뜻'이 없는 '리플렉션 에세이'는 과제를 받은 사람이 구조, 예시, 쓰는 법까지 찾을 여지가 있어 읽어야 풀리는 검색이 될 수 있다."
+          },
+          {
+            "text": "4) '리플렉션 뜻'은 의도가 섞여 있다. 에세이 용어 외에 영어 단어 reflection의 뜻, 프로그래밍의 리플렉션을 찾는 사람도 포함될 수 있다. 제시된 '월 170'을 전부 이 글의 잠재 독자로 보면 안 된다."
+          }
+        ],
+        "angle": "주 키워드는 '리플렉션 에세이'로 잡고 '뜻'은 첫 문단에서 두세 문장으로 끝낸다. 본문은 과제를 받은 대학생·유학생 기준으로 ①일반 에세이·감상문과의 차이 ②경험→느낌→분석→배운 점→적용 순서의 문단 틀 ③수업·실습·독서 상황별 직접 쓴 예시문 ④단순 줄거리 요약으로 끝난 나쁜 예와 고친 예 ⑤제출 전 체크리스트로 구성한다. 예시문과 수정 전후 비교가 체"
+      },
+      "measuredAt": "2027-01-02T09:27:10.999Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "LG 온스파이어 기능",
+      "issue": "온스파이어",
+      "topic": "온스파이어",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 113,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 113",
+        "선점 후보 — 경쟁 문서 113건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "LG전자가 CES에서 AI 통합 전장 솔루션 'LG 온스파이어'를 공개한다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "LG 온스파이어 기능 CES 공개 AI 전장, 차량 설계부터 총괄까지",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "LG 온스파이어 기능 가전으로 알고 보면 LG전자 전장 쪽이라 의외로 다르네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "LG 온스파이어",
+          "searchVolume": 30,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "LG 온스파이어",
+          "searchVolume": 30,
+          "documentCount": 184,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 2,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2027-01-02T09:27:10.999Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "리플렉션 뱅글 사이즈",
+      "issue": "리플렉션",
+      "topic": "리플렉션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 93,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 93",
+        "선점 후보 — 경쟁 문서 93건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "정용진이 트럼프 신년행사에 참석해 미국 첨단산업 투자와 AI 협력을 모색했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "리플렉션 뱅글 사이즈 선택 기준, 까르띠에 러브 뱅글과 차이 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "리플렉션 뱅글 사이즈 까르띠에 러브 뱅글이랑 똑같이 고르면 의외로 헷갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2027-01-02T09:27:10.999Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "리플렉션 필터 영어로",
+      "issue": "리플렉션",
+      "topic": "리플렉션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 121,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 121",
+        "선점 후보 — 경쟁 문서 121건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "정용진이 트럼프 신년행사에 참석해 미국 첨단산업 투자와 AI 협력을 모색했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "리플렉션 필터 영어로 reflection filter 표기와 뜻",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "리플렉션 필터 영어로 찾을 때 마이크용인지 안 적으면 의외로 엉뚱한 게 나와요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 8,
+      "kinTop": [
+        {
+          "title": "콘덴서 마이크에 팝필터랑 리플렉션 필터 안하고 리플렉션 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=30216&docId=423294399&answerNo=4",
+          "views": 395,
+          "answers": 5
+        },
+        {
+          "title": "콘덴서 마이크는 리플렉션 필터 써도 소리 다 들어가나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=10104&docId=492953934&answerNo=3",
+          "views": 193,
+          "answers": 4
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2027-01-02T09:27:10.999Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "리플렉션 블랙쿠션 호환",
+      "issue": "리플렉션",
+      "topic": "리플렉션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 147,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 147",
+        "선점 후보 — 경쟁 문서 147건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "정용진이 트럼프 신년행사에 참석해 미국 첨단산업 투자와 AI 협력을 모색했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "리플렉션 블랙쿠션 호환 리필 사기 전 케이스·호수 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "리플렉션 블랙쿠션 호환 궁금하면 리필 사기 전에 케이스부터 꺼내 보세요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 2,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2027-01-02T09:27:10.999Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "합참의장 GP GOP부대",
+      "issue": "합참의장 GP GOP부대",
+      "topic": "합참의장 GP GOP부대",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 242,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 242",
+        "선점 후보 — 경쟁 문서 242건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "김규하 합참의장이 새해 첫 최전방 GP·GOP를 찾아 대비태세를 점검했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "합참의장 GP GOP부대 새해 첫 동부전선 점검, GP GOP 차이",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "합참의장 GP GOP부대 방문 기사 보다가 계급이랑 서열은 생각보다 헷갈리네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "합참의장 김규하",
+          "searchVolume": 100,
+          "frame": "generic"
+        },
+        {
+          "keyword": "합참의장 계급",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "합참의장 서열",
+          "searchVolume": 50,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "합참의장 김규하",
+          "searchVolume": 100,
+          "documentCount": 723,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "합참의장 계급",
+          "searchVolume": 80,
+          "documentCount": 3703,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "합참의장 서열",
+          "searchVolume": 50,
+          "documentCount": 2256,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 14,
+      "kinTop": [
+        {
+          "title": "남북한 군사합의서에 의한 GP와 해안철책선 폭파와 철거로",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60402&docId=314888128&answerNo=6",
+          "views": 2765,
+          "answers": 6
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2027-01-02T09:27:10.999Z",
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified"
     },
@@ -895,86 +1591,8 @@
       "monetize": null,
       "measuredAt": "2027-01-02T03:28:43.510Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "온스파이어 탑재 차량",
-      "issue": "온스파이어",
-      "topic": "온스파이어",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "next-wave",
-      "originReason": "실제로 적용될 차종에 대한 궁금증",
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 56,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 56",
-        "선점 후보 — 경쟁 문서 56건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "next-wave",
-          "text": "다음 물결 — 실제로 적용될 차종에 대한 궁금증"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "LG전자가 CES에서 AI 통합 전장 솔루션 'LG 온스파이어'를 공개한다고 밝혔다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "온스파이어 탑재 차량 LG전자 CES 공개 AI 전장 솔루션 기능 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "온스파이어 탑재 차량 찾다 보니 LG전자 CES 발표에서 많이들 착각하는 게 있네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "온스파이어",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "온스파이어",
-          "searchVolume": 10,
-          "documentCount": 1719,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2027-01-02T03:28:43.510Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "온스파이어 차량 설계",
@@ -1036,7 +1654,8 @@
       "monetize": null,
       "measuredAt": "2027-01-02T03:28:43.510Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "온스파이어 주요 기능",
@@ -1098,7 +1717,8 @@
       "monetize": null,
       "measuredAt": "2027-01-02T03:28:43.510Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "부사관 리턴",
@@ -1246,7 +1866,8 @@
       "monetize": null,
       "measuredAt": "2027-01-02T03:28:43.510Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "서범준 채종협 인연",
@@ -3217,35 +3838,97 @@
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "이스라엘 이란 공습",
+      "issue": "미국 이란 탄저균",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
-      "isHot": false,
-      "why": "미국·이스라엘이 이란을 공습하며 최고지도자 모즈타바 하메네이를 표적으로 삼았다는 보도가 나왔다.",
+      "isHot": true,
+      "why": "미국이 이란발 탄저균의 텔아비브 공격 시 2만명 사망 시나리오를 공개했다.",
       "headlines": [
         {
-          "title": "[속보] \"이란 사이드 잘릴리 전 핵협상 대표, 美 공습에 사망\"",
-          "press": "news.tvchosun.com",
-          "publishedAt": "2027-01-02T02:49:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/448/0000661115?sid=104"
+          "title": "美 \"이란발 탄저균 텔아비브 공격시 2만명 사망\" 시나리오 공개",
+          "press": "yna.co.kr",
+          "publishedAt": "2027-01-02T07:26:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016532321?sid=104"
         },
         {
-          "title": "\"미·이스라엘 공습, 이란 최고지도자 겨냥…은신처 피격\"",
+          "title": "\"이란발 탄저균 공격 시 2만 명 사망\" 시나리오 공개",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2027-01-02T07:35:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001414828?sid=104"
+        },
+        {
+          "title": "미국 \"이란이 텔아비브 탄저균 공격 시 2만 3000명 사망\"",
           "press": "mbn.mk.co.kr",
-          "publishedAt": "2027-01-02T01:16:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/057/0001985155?sid=102"
+          "publishedAt": "2027-01-02T07:57:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001985203?sid=104"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "한준호 장관",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "declining",
+      "isHot": true,
+      "why": "한준호 행안장관이 새해 첫 현장 행보로 제주 기름유출 피해 상황을 점검했다.",
+      "headlines": [
+        {
+          "title": "한준호, 제주서 기름유출 피해 상황 점검…봉사자들에 감사",
+          "press": "yna.co.kr",
+          "publishedAt": "2027-01-02T07:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016532270?sid=102"
         },
         {
-          "title": "美·이스라엘 이란 공습… “최고 지도자 모즈타바 표적”",
-          "press": "biz.chosun.com",
-          "publishedAt": "2027-01-02T00:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001215290?sid=104"
+          "title": "한준호 행안장관, 제주 찾아 기름 유출 피해 상황 점검",
+          "press": "mbn.mk.co.kr",
+          "publishedAt": "2027-01-02T07:28:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001985198?sid=102"
+        },
+        {
+          "title": "한준호 행안장관, 제주도 찾아 기름 유출 복구 상황 점검",
+          "press": "imnews.imbc.com",
+          "publishedAt": "2027-01-02T07:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/214/0001545887?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "휘발유 최고가격제 재도입",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "이란 공습에 정부가 국제유가 급등 시 휘발유 최고가격제 재도입을 검토한다.",
+      "headlines": [
+        {
+          "title": "[속보]새해부터 또 전쟁…정부 “휘발유 최고가격제 재도입 검토”",
+          "press": "munhwa.com",
+          "publishedAt": "2027-01-02T09:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/021/0002844032?sid=101"
+        },
+        {
+          "title": "정부 \"국제유가 급등 시 휘발유 최고가격제 재도입\"",
+          "press": "imnews.imbc.com",
+          "publishedAt": "2027-01-02T07:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/214/0001545889?sid=101"
+        },
+        {
+          "title": "[美 이란공격 재개] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2027-01-02T07:24:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016532318?sid=101"
         }
       ],
       "concentrated": [
         {
-          "keyword": "이스라엘",
+          "keyword": "휘발유",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -3254,40 +3937,849 @@
       "rowCount": 0
     },
     {
-      "issue": "그라운드 공명",
+      "issue": "열애 박보영",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "'너의 그라운드'에 출연한 공명이 종방연 날 박보영과 열애설이 터졌다.",
+      "why": "배우 박보영과 공명이 열애를 인정하며 새해 첫 커플이 됐다.",
       "headlines": [
         {
-          "title": "[단독] 박보영과 열애설 터진 날 ‘너의 그라운드’ 종방연…공명, 오늘...",
-          "press": "isplus.com",
-          "publishedAt": "2027-01-02T03:05:00.000Z",
-          "link": "https://m.entertain.naver.com/article/241/0003549531"
+          "title": "박보영·공명, 새해 첫 커플 탄생...선후배에서 연인으로",
+          "press": "mk.co.kr",
+          "publishedAt": "2027-01-02T04:07:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005785921?sid=103"
         },
         {
-          "title": "[단독] \"진짜, 멍뭉커플이 탄생했다\"…박보영♥공명, 연상연하 데이트",
-          "press": "dispatch.co.kr",
-          "publishedAt": "2027-01-02T01:08:00.000Z",
-          "link": "https://m.entertain.naver.com/article/433/0000133617"
+          "title": "4살 연상연하 박보영-공명 열애…“선후배로 지내다 호감”",
+          "press": "donga.com",
+          "publishedAt": "2027-01-02T04:58:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003774112?sid=102"
         },
         {
-          "title": "너의 그라운드, 첫사랑의 재회",
-          "press": "bntnews.co.kr",
-          "publishedAt": "2027-01-01T22:36:00.000Z",
-          "link": "https://www.bntnews.co.kr/article/view/bnt202701020026"
+          "title": "배우 박보영·공명 열애 인정…“서로 조심스럽게 알아가는 단계”",
+          "press": "hani.co.kr",
+          "publishedAt": "2027-01-02T05:48:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/028/0002839635?sid=103"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "아야세 하루카",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "일본 톱배우 아야세 하루카가 11세 연하 아이돌 제시와 결혼을 발표했다.",
+      "headlines": [
+        {
+          "title": "아야세 하루카, 11살 연하 아이돌과 결혼 발표…\"변함없이 성실하게\"",
+          "press": "newsis.com",
+          "publishedAt": "2027-01-02T06:29:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014420233"
+        },
+        {
+          "title": "日 아야세 하루카, 11세 연하 아이돌 제시와 결혼",
+          "press": "mk.co.kr",
+          "publishedAt": "2027-01-02T06:01:00.000Z",
+          "link": "https://m.entertain.naver.com/article/009/0005785937"
+        },
+        {
+          "title": "'호타루의 빛' 아야세 하루카, 11세 연하 아이돌과 결혼",
+          "press": "news.jtbc.co.kr",
+          "publishedAt": "2027-01-02T06:46:00.000Z",
+          "link": "https://m.entertain.naver.com/article/437/0000528495"
         }
       ],
       "concentrated": [
         {
-          "keyword": "너의 그라운드 공명",
+          "keyword": "아야세 하루카 리즈",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "너의 그라운드",
+          "keyword": "아야세",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "아야세 하루카 근황",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "아야세 하루카 결혼",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "아야세 하루카 노민우",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "아야세 하루카 결혼식",
+          "reason": "예식 여부와 일정 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "아야세 하루카 차기작",
+          "reason": "결혼 후 배우 활동 계획 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "아야세 하루카 임신",
+          "reason": "결혼 발표 뒤 임신 여부 확인 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "새해 첫날 한랭질환자",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "새해 첫날 한파로 한랭질환자가 올겨울 하루 최다인 53명 발생했다.",
+      "headlines": [
+        {
+          "title": "새해 첫날 한랭질환자 53명 발생…강원 태백서만 10명",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2027-01-02T08:09:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005863483?sid=103"
+        },
+        {
+          "title": "새해 첫날 한랭질환자 53명 발생…올겨울 최다",
+          "press": "yna.co.kr",
+          "publishedAt": "2027-01-02T07:26:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016532320?sid=102"
+        },
+        {
+          "title": "새해 첫날 한파에 한랭질환자 53명 발생… 올겨울 하루 최다",
+          "press": "hankookilbo.com",
+          "publishedAt": "2027-01-02T08:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/469/0000975072?sid=103"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "새해",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "10월 1일",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "정미년 10월 열흘 연휴 가능성과 연차 가성비가 새해 관심사로 다뤄졌다.",
+      "headlines": [
+        {
+          "title": "정부, 휘발유 최고가격제 1월 1일부터 해제",
+          "press": "segye.com",
+          "publishedAt": "2026-12-31T22:04:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004187414?sid=101"
+        },
+        {
+          "title": "임윤찬, 올해 세계 3대 악단과 협연…10월엔 빈필과 서울서 호흡",
+          "press": "yna.co.kr",
+          "publishedAt": "2027-01-02T01:32:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016532092?sid=103"
+        },
+        {
+          "title": "10월엔 열흘? 정미년 ‘연차가성비’ 끝판왕 언제",
+          "press": "munhwa.com",
+          "publishedAt": "2027-01-01T01:52:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/021/0002843914?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "음력 10월 1일",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "10월 1일 별자리",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "10월 1일 탄생화",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "10월 1일 음력",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "10월 1일 공휴일",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "10월 1일 날씨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "10월 1일 생일",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "10월 1일 휴일",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "삼성생명 BNK 제압",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "여자농구 삼성생명이 강유림·이해란 42점 합작으로 BNK를 꺾고 공동 선두에 올랐다.",
+      "headlines": [
+        {
+          "title": "강유림 22점 폭발…삼성생명, BNK 꺾고 KB와 공동 선두",
+          "press": "topstarnews.net",
+          "publishedAt": "2027-01-02T07:22:00.000Z",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316513"
+        },
+        {
+          "title": "강유림·이해란 42점 합작…여자농구 삼성생명, BNK 꺾고 공동 선두",
+          "press": "news1.kr",
+          "publishedAt": "2027-01-02T08:08:00.000Z",
+          "link": "https://m.sports.naver.com/basketball/article/421/0009377557"
+        },
+        {
+          "title": "[AI상보] '강유림·이해란 42점 합작' 삼성생명, 완전체 BNK 제압…KB와 ...",
+          "press": "newspim.com",
+          "publishedAt": "2027-01-02T07:10:00.000Z",
+          "link": "https://www.newspim.com/news/view/20270102000126"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "합참의장 GP GOP부대",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "김규하 합참의장이 새해 첫 최전방 GP·GOP를 찾아 대비태세를 점검했다.",
+      "headlines": [
+        {
+          "title": "합참의장, 최전방 GP·GOP 점검…\"적 도발 시 응분의 대가 치러야\"",
+          "press": "news1.kr",
+          "publishedAt": "2027-01-02T06:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009377501?sid=100"
+        },
+        {
+          "title": "김규하 합참의장, 새해 최전방 부대 대비 태세 점검",
+          "press": "mbn.mk.co.kr",
+          "publishedAt": "2027-01-02T07:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001985196?sid=100"
+        },
+        {
+          "title": "합참의장, 새해 첫 동부전선 GP·GOP 점검…\"적 도발시 응분 대가 치르게...",
+          "press": "newsis.com",
+          "publishedAt": "2027-01-02T06:12:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014420214?sid=100"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "주식",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "서학개미가 2026년 마지막 달 미국 주식보다 채권을 더 많이 사들였다.",
+      "headlines": [
+        {
+          "title": "서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
+          "press": "biz.sbs.co.kr",
+          "publishedAt": "2027-01-02T01:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/374/0000552516?sid=101"
+        },
+        {
+          "title": "美 주식 '폭풍 매수'하더니…서학개미, 연말 '이것' 더 샀다",
+          "press": "wowtv.co.kr",
+          "publishedAt": "2027-01-01T23:47:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/215/0001278219?sid=101"
+        },
+        {
+          "title": "[단독] “나도 모르게 빚투”…현금보다 많이 사지는 주식앱, 3년간 제재...",
+          "press": "mk.co.kr",
+          "publishedAt": "2027-01-02T01:23:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005785906?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "주식 나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주식 영어로",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주식 레버리지 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주식 롱",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주식 빚",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주식 장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주식 책",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주식 개장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "리플렉션",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "정용진이 트럼프 신년행사에 참석해 미국 첨단산업 투자와 AI 협력을 모색했다.",
+      "headlines": [
+        {
+          "title": "정용진, 트럼프 신년맞이 행사 참석…미 정·재계 인사들과 사업 협력 ...",
+          "press": "dailian.co.kr",
+          "publishedAt": "2027-01-01T08:04:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/119/0003173190?sid=101"
+        },
+        {
+          "title": "정용진, 마러라고서 트럼프·머스크 만난다···미 첨단산업 투자 모색",
+          "press": "khan.co.kr",
+          "publishedAt": "2026-12-31T04:53:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/032/0003492448?sid=101"
+        },
+        {
+          "title": "트럼프 신년행사 찾은 정용진…美 혁신기술로 신세계 새 성장판 짠다",
+          "press": "bloter.net",
+          "publishedAt": "2026-12-31T01:27:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/293/0000095668?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "헤라 리플렉션",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "리플렉션 필터",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "배럴 리플렉션",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "헤라 리플렉션 쿠션",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "헤라 리플렉션 블러쉬",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "프라다 리플렉션",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "아무아쥬 리플렉션 맨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "아르시",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "dead",
+      "isHot": false,
+      "why": "아르시AI가 오픈웨이트 모델을 공개하고 기업가치 10억달러를 돌파했다.",
+      "headlines": [
+        {
+          "title": "아르시 AI, 4260억·2060억 파라미터 오픈웨이트 모델 공개",
+          "press": "jemin.com",
+          "publishedAt": "2027-01-01T21:04:00.000Z",
+          "link": "https://www.jemin.com/news/articleView.html?idxno=856826"
+        },
+        {
+          "title": "美 오픈웨이트 AI 모델 스타트업 아르시AI, 기업가치 10억달러 돌파",
+          "press": "digitaltoday.co.kr",
+          "publishedAt": "2026-09-17T21:52:00.000Z",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=701501"
+        },
+        {
+          "title": "아르시움, 기밀 연산 100만 건 달성… 징크, 솔라나 수익 3위",
+          "press": "delighti.co.kr",
+          "publishedAt": "2026-06-11T09:32:00.000Z",
+          "link": "https://www.delighti.co.kr/news/articleView.html?idxno=117622"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "클로드",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "머스크의 그록이 1년 넘게 몰래 클로드로 학습한 사실이 앤트로픽에 적발됐다.",
+      "headlines": [
+        {
+          "title": "몰래 클로드로 그록 학습시킨 머스크...앤트로픽에 딱 걸렸다",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-31T00:53:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005371769?sid=104"
+        },
+        {
+          "title": "내 PC정보까지 몰래 훑은 AI…비서의 탈을 쓴 감시자?",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-31T23:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014418768?sid=105"
+        },
+        {
+          "title": "“중국만 AI 훔치는줄 알았더니”…머스크의 그록, 클로드로 학습했다",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-30T23:42:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005785102?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "클로드 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 요금제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 무료",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 듀엣",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 모네",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 코워크",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 디자인",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "그록 클로드 차이",
+          "reason": "학습 논란으로 두 AI 비교 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "오픈AI",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "declining",
+      "isHot": false,
+      "why": "AI 해킹에 미국 5개 주가 비상사태를 선포하는 등 AI 관련 이슈가 잇따랐다.",
+      "headlines": [
+        {
+          "title": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
+          "press": "mt.co.kr",
+          "publishedAt": "2027-01-01T22:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005462861?sid=104"
+        },
+        {
+          "title": "'1인 군단' AI 해킹 시대…'자율형 공격' 공포 덮친다[사이버 보안 비상...",
+          "press": "newsis.com",
+          "publishedAt": "2027-01-01T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014419854?sid=105"
+        },
+        {
+          "title": "스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-30T20:05:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016528985?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "오픈ai 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 종류",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 결혼식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 순위",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai ceo",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "온스파이어",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "LG전자가 CES에서 AI 통합 전장 솔루션 'LG 온스파이어'를 공개한다.",
+      "headlines": [
+        {
+          "title": "LG전자, CES서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
+          "press": "etnews.com",
+          "publishedAt": "2026-12-31T01:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/030/0003502587?sid=105"
+        },
+        {
+          "title": "LG전자, CES서 AI 전장 솔루션 'LG 온스파이어' 공개",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-31T01:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002451487?sid=105"
+        },
+        {
+          "title": "'말이 통하는 자동차' AI 전장기술 선보이는 LG",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-31T07:57:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005785415?sid=103"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [
+        {
+          "keyword": "온스파이어 탑재 차량",
+          "reason": "실제 적용될 차종이 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "온스파이어 상용화 시기",
+          "reason": "공개 이후 양산 시점 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "LG전자",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "LG전자가 CES에서 AI 통합 전장 솔루션 'LG 온스파이어'를 공개한다.",
+      "headlines": [
+        {
+          "title": "LG전자, CES서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
+          "press": "etnews.com",
+          "publishedAt": "2026-12-31T01:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/030/0003502587?sid=105"
+        },
+        {
+          "title": "LG전자, CES서 AI 전장 솔루션 'LG 온스파이어' 공개",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-31T01:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002451487?sid=105"
+        },
+        {
+          "title": "'말이 통하는 자동차' AI 전장기술 선보이는 LG",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-31T07:57:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005785415?sid=103"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "lg전자 서비스센터",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg전자 베스트샵",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg전자 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg전자 고객센터",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg전자 tv",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg전자 구독",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg전자 임원인사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg전자 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "LG전자 4분기 실적",
+          "reason": "1월 잠정실적 발표에 관심 이동",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "LG전자 AI홈 출시일",
+          "reason": "공개 기술의 실제 출시 시점 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "LG전자 전장 전망",
+          "reason": "전장사업의 성장성에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "xAI 공동 창업자",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "머스크를 떠난 xAI 창립 멤버 3명이 미래 예측 AI 스타트업 '에포칼'을 출범했다.",
+      "headlines": [
+        {
+          "title": "챗GPT 클로드 제미나이 그록 딥시크 AI전쟁… 올트먼 아모데이 머스크 ...",
+          "press": "newsclaim.co.kr",
+          "publishedAt": "2026-12-12T04:36:00.000Z",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086665"
+        },
+        {
+          "title": "일론 머스크 X의 前 제품 책임자, AI 기업 설립",
+          "press": "theguru.co.kr",
+          "publishedAt": "2026-12-09T02:32:00.000Z",
+          "link": "https://www.theguru.co.kr/news/article.html?no=110831"
+        },
+        {
+          "title": "[AI는 지금] 머스크 떠난 xAI 창업자들…'미래 예측 AI' 만든다",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-11-25T01:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002446810?sid=105"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "MS",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "MS AI 수장이 내년에 AI 통제불능 사고가 벌어질 것이라고 경고했다.",
+      "headlines": [
+        {
+          "title": "MS AI 수장 \"내년에 통제불능 사고 벌어질 것\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-31T00:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016529214?sid=104"
+        },
+        {
+          "title": "\"중국산 로봇이 인간 일자리 대체할 것\"…MS AI 수장의 경고",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-31T00:45:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005371766?sid=105"
+        },
+        {
+          "title": "“내년 AI 통제불능 사고 벌어질 것”…MS AI 수장의 부정적 전망",
+          "press": "segye.com",
+          "publishedAt": "2026-12-31T01:48:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004187148?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "ms 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 오피스",
+          "searchVolume": 24900,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 오피스 365",
+          "searchVolume": 7300,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 오피스 영구",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 정품인증방법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "MS 계정 비용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 로그아웃 방법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 팀즈 사용방법",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -3365,38 +4857,8 @@
         }
       ],
       "nextWave": [],
-      "rowCount": 1
-    },
-    {
-      "issue": "K리그1 미드필더 영입",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "K리그1 대전이 광주의 문민서를, 강원이 부산에서 뛴 손휘를 영입했다.",
-      "headlines": [
-        {
-          "title": "K리그1 강원FC, 미드필더 손휘 영입…\"공수 활력 더한다\"",
-          "press": "news1.kr",
-          "publishedAt": "2027-01-02T01:13:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/421/0009377337"
-        },
-        {
-          "title": "K리그1 대전, 광주서 미드필더 문민서 영입",
-          "press": "newsis.com",
-          "publishedAt": "2027-01-01T04:04:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/003/0014419359"
-        },
-        {
-          "title": "K리그1 대전, 광주 미드필더 문민서 영입",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2027-01-01T02:19:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/055/0001414661"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
+      "rowCount": 1,
+      "carried": true
     },
     {
       "issue": "부사관",
@@ -3476,235 +4938,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "비트코인",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "declining",
-      "isHot": true,
-      "why": "이란 공습 소식에 비트코인이 4% 급락했고, 새해 1억원 회복 여부를 두고 전망이 엇갈린다.",
-      "headlines": [
-        {
-          "title": "\"이란 공습에 비트코인 4% 급락\"…국제유가 7% 뛰었다",
-          "press": "newsis.com",
-          "publishedAt": "2027-01-02T02:10:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014420086?sid=101"
-        },
-        {
-          "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑",
-          "press": "munhwa.com",
-          "publishedAt": "2027-01-02T02:36:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/021/0002844000?sid=101"
-        },
-        {
-          "title": "비트코인, 2년 연속 하락은 처음…올해 6만~10만달러 전망 엇갈려",
-          "press": "news.jtbc.co.kr",
-          "publishedAt": "2027-01-01T03:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/437/0000528381?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "비트코인 시세",
-          "searchVolume": 3334700,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "비트코인 전망",
-          "searchVolume": 47570,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "비트코인 갤러리",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "비트코인 하락이유",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "비트코인 청산맵",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "비트코인 차트",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "비트코인 창시자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "비트코인 도미넌스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "비트코인 지지선",
-          "reason": "추가 하락이 멈출 가격대 궁금증",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "비트코인 저점 시기",
-          "reason": "2년 연속 하락 후 바닥 시점 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "비트코인 ETF 유출",
-          "reason": "급락 뒤 기관 자금 흐름 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "채리나 남편 간",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "채리나가 15년 전 강남 칼부림 사건을 회상하며 남편이 간 44%를 절제했다고 밝혔다.",
-      "headlines": [
-        {
-          "title": "‘강남 칼부림’ 범인, 채리나 지나쳤는데…간 절제한 남편이 되레 밤새...",
-          "press": "sportsseoul.com",
-          "publishedAt": "2027-01-02T01:53:00.000Z",
-          "link": "https://m.entertain.naver.com/article/468/0001291323"
-        },
-        {
-          "title": "채리나, '강남 칼부림' 회상…\"범인과 눈 마주쳤지만 그냥 지나쳐\"",
-          "press": "newsis.com",
-          "publishedAt": "2027-01-02T01:33:00.000Z",
-          "link": "https://m.entertain.naver.com/article/003/0014420053"
-        },
-        {
-          "title": "채리나, '강남 칼부림' 사건 회상…\"범인과 눈 마주쳤는데 그냥 지나쳐...",
-          "press": "news1.kr",
-          "publishedAt": "2027-01-02T02:32:00.000Z",
-          "link": "https://m.entertain.naver.com/article/421/0009377387"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "추경호",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "이 대통령이 공유한 대구 관련 글에 추경호가 반박하자 대통령이 '추경호와 무관'하다고 정정했다.",
-      "headlines": [
-        {
-          "title": "\"사실관계 확인 안 해\" 지적에…이 대통령 \"추경호와 무관\" 정정",
-          "press": "mbn.mk.co.kr",
-          "publishedAt": "2026-12-31T07:46:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/057/0001985014?sid=100"
-        },
-        {
-          "title": "李, ‘대구 차별론’ 반박 후 정정…“추경호와 무관”",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-31T05:05:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006433347?sid=100"
-        },
-        {
-          "title": "李가 공유한 글 ‘팩트 착오’…추경호 “거짓 내용 확산 깊은 유감”",
-          "press": "donga.com",
-          "publishedAt": "2026-12-31T04:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/020/0003773763?sid=100"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "추경호 프로필",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "추경호 재판 일정",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "추경호 근황",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "추경호 1심",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "추경호 재판",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "추경호 학력",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "추경호 선고일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "추경호 대구시장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "인천 음주운전 버스",
-      "issueType": "entertainment",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "렌터카로 음주운전을 하던 20대가 시내버스를 추돌해 동승자를 숨지게 한 혐의로 입건됐다.",
-      "headlines": [
-        {
-          "title": "음주운전 중 시내버스 추돌해 동승자 사망…20대 입건",
-          "press": "yna.co.kr",
-          "publishedAt": "2027-01-01T23:15:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016531997?sid=102"
-        },
-        {
-          "title": "렌터카로 음주운전 20대 시내버스 추돌해 동승자 사망",
-          "press": "kookje.co.kr",
-          "publishedAt": "2027-01-02T00:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/658/0000165532?sid=102"
-        },
-        {
-          "title": "음주운전 렌터카로 버스 추돌…친구 숨지게 한 20대 입건",
-          "press": "news1.kr",
-          "publishedAt": "2027-01-02T01:15:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009377338?sid=102"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "김연자 무단결석 정학",
@@ -3735,640 +4970,8 @@
       ],
       "concentrated": [],
       "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "클로드",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "머스크의 그록이 1년 넘게 클로드를 몰래 이용해 학습했다는 의혹이 불거졌다.",
-      "headlines": [
-        {
-          "title": "몰래 클로드로 그록 학습시킨 머스크...앤트로픽에 딱 걸렸다",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-31T00:53:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005371769?sid=104"
-        },
-        {
-          "title": "내 PC정보까지 몰래 훑은 AI…비서의 탈을 쓴 감시자?",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-31T23:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014418768?sid=105"
-        },
-        {
-          "title": "“중국만 AI 훔치는줄 알았더니”…머스크의 그록, 클로드로 학습했다",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-30T23:42:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005785102?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "클로드 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 요금제",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 무료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 듀엣",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 모네",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 코워크",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 디자인",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "클로드 이용약관 위반",
-          "reason": "어떤 조항이 문제인지 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "오픈AI",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "declining",
-      "isHot": false,
-      "why": "AI 해킹 공포와 스페이스X의 앤트로픽 AI 무단도용 적발로 AI 업계 전반에 관심이 쏠렸다.",
-      "headlines": [
-        {
-          "title": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
-          "press": "mt.co.kr",
-          "publishedAt": "2027-01-01T22:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005462861?sid=104"
-        },
-        {
-          "title": "'1인 군단' AI 해킹 시대…'자율형 공격' 공포 덮친다[사이버 보안 비상...",
-          "press": "newsis.com",
-          "publishedAt": "2027-01-01T21:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014419854?sid=105"
-        },
-        {
-          "title": "스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-30T20:05:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016528985?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "오픈ai 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 종류",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 결혼식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 순위",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai ceo",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "오픈AI 보안 대책",
-          "reason": "AI 기업의 악용 방지 조치 궁금증",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "온스파이어",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "LG전자가 CES에서 AI 통합 전장 솔루션 'LG 온스파이어'를 공개한다고 밝혔다.",
-      "headlines": [
-        {
-          "title": "LG전자, CES서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
-          "press": "etnews.com",
-          "publishedAt": "2026-12-31T01:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/030/0003502587?sid=105"
-        },
-        {
-          "title": "LG전자, CES서 AI 전장 솔루션 'LG 온스파이어' 공개",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-31T01:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002451487?sid=105"
-        },
-        {
-          "title": "'말이 통하는 자동차' AI 전장기술 선보이는 LG",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-31T07:57:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005785415?sid=103"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [
-        {
-          "keyword": "온스파이어 탑재 차량",
-          "reason": "실제로 적용될 차종에 대한 궁금증",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "온스파이어 상용화 시기",
-          "reason": "공개 이후 양산 시점에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "온스파이어 고객사",
-          "reason": "도입할 완성차 업체 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "온스파이어 관련주",
-          "reason": "부품·소프트웨어 수혜 기업 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "온스파이어 시연 영상",
-          "reason": "CES 현장에서 작동 모습 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "LG전자",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "LG전자가 CES에서 AI 전장 솔루션 'LG 온스파이어'를 공개한다고 밝혔다.",
-      "headlines": [
-        {
-          "title": "LG전자, CES서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
-          "press": "etnews.com",
-          "publishedAt": "2026-12-31T01:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/030/0003502587?sid=105"
-        },
-        {
-          "title": "LG전자, CES서 AI 전장 솔루션 'LG 온스파이어' 공개",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-31T01:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002451487?sid=105"
-        },
-        {
-          "title": "'말이 통하는 자동차' AI 전장기술 선보이는 LG",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-31T07:57:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005785415?sid=103"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "lg전자 서비스센터",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg전자 베스트샵",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg전자 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg전자 고객센터",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg전자 tv",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg전자 구독",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg전자 임원인사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg전자 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "LG전자 CES 신제품",
-          "reason": "개막 후 공개될 제품 목록에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "LG전자 4분기 실적",
-          "reason": "연초 실적 발표 시기와 맞물린 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "LG전자 전장 수주",
-          "reason": "신기술이 수주로 이어질지 궁금증",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "LG전자 CES 혁신상",
-          "reason": "수상 제품과 기술 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "LG전자 목표주가",
-          "reason": "전장 기대감의 주가 반영 여부 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "xAI 공동 창업자",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "xAI 창립 멤버 3명이 미래 예측 AI 스타트업 '에포칼'을 출범했다.",
-      "headlines": [
-        {
-          "title": "챗GPT 클로드 제미나이 그록 딥시크 AI전쟁… 올트먼 아모데이 머스크 ...",
-          "press": "newsclaim.co.kr",
-          "publishedAt": "2026-12-12T04:36:00.000Z",
-          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086665"
-        },
-        {
-          "title": "일론 머스크 X의 前 제품 책임자, AI 기업 설립",
-          "press": "theguru.co.kr",
-          "publishedAt": "2026-12-09T02:32:00.000Z",
-          "link": "https://www.theguru.co.kr/news/article.html?no=110831"
-        },
-        {
-          "title": "[AI는 지금] 머스크 떠난 xAI 창업자들…'미래 예측 AI' 만든다",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-11-25T01:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002446810?sid=105"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "MS",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "MS AI 수장이 내년에 AI 통제불능 사고가 벌어질 수 있다고 경고했다.",
-      "headlines": [
-        {
-          "title": "MS AI 수장 \"내년에 통제불능 사고 벌어질 것\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-31T00:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016529214?sid=104"
-        },
-        {
-          "title": "\"중국산 로봇이 인간 일자리 대체할 것\"…MS AI 수장의 경고",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-31T00:45:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005371766?sid=105"
-        },
-        {
-          "title": "“내년 AI 통제불능 사고 벌어질 것”…MS AI 수장의 부정적 전망",
-          "press": "segye.com",
-          "publishedAt": "2026-12-31T01:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/022/0004187148?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "ms 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ms 오피스",
-          "searchVolume": 24900,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ms 오피스 365",
-          "searchVolume": 7300,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ms 오피스 영구",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ms 정품인증방법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ms office",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "MS 계정 비용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "ms 로그아웃 방법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "앤트로픽",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "스페이스X가 앤트로픽 AI를 무단도용해 그록을 학습시킨 의혹이 적발돼 접속이 차단됐다.",
-      "headlines": [
-        {
-          "title": "'1인 군단' AI 해킹 시대…'자율형 공격' 공포 덮친다[사이버 보안 비상...",
-          "press": "newsis.com",
-          "publishedAt": "2027-01-01T21:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014419854?sid=105"
-        },
-        {
-          "title": "스페이스X, 앤트로픽 AI 무단도용했다 적발…앤트로픽, 접속차단",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-30T20:05:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016528985?sid=104"
-        },
-        {
-          "title": "\"사악하다\" 맹비난하더니…머스크가 몰래 탐낸 AI?",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-30T22:33:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005371730?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "앤트로픽 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 클로드",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ceo",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 관련주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 시총",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "앤트로픽 스페이스X 소송",
-          "reason": "접속 차단 이후 법적 대응 여부 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 머스크 합의",
-          "reason": "빠른 해결 발언에 협상 결과 궁금증",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 공식입장",
-          "reason": "의혹의 구체적 근거 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 중국 도용",
-          "reason": "앞선 중국 관련 사례와 비교 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "엔비디아",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "declining",
-      "isHot": false,
-      "why": null,
-      "headlines": [
-        {
-          "title": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
-          "press": "edaily.co.kr",
-          "publishedAt": "2027-01-01T07:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006433724?sid=101"
-        },
-        {
-          "title": "고점 대비 43% 추락한 엔비디아…월가가 낙관하는 이유",
-          "press": "wowtv.co.kr",
-          "publishedAt": "2027-01-01T02:04:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/215/0001278168?sid=101"
-        },
-        {
-          "title": "오라클, 21조원 대출받아 오픈AI 칩 구매…엔비디아 의존 탈피",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-30T18:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016528976?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "엔비디아 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 전망",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 그래픽카드",
-          "searchVolume": 3370,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 배당금",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 주가 전망",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 시총",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "엔비디아 실적 발표일",
-          "reason": "반등 여부를 가를 다음 일정에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "엔비디아 반등 시점",
-          "reason": "급락 이후 회복 시기에 대한 궁금증",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "SK하이닉스 엔비디아 영향",
-          "reason": "국내 반도체주로 번질 영향 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "장나라",
