@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T10:10:39.239Z",
+ "builtAt": "2027-01-02T10:20:43.134Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 4,
-   "press": 30,
+   "articles90": 40,
+   "recent20": 3,
+   "press": 33,
    "firstArticleAt": "2027-01-02T09:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "靑, 이란 공습에 긴급 NSC 실무조정회의…교민·기업 안전 점검",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2027-01-02T09:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000567325?sid=100"
+     "title": "이란 공습에 靑 긴급회의…“국민·기업·선박 안전 최우선”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2027-01-02T10:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576841?sid=100"
     },
     {
-     "title": "청와대, 긴급 NSC 실무조정회의 개최…“국익 극대화 위한 조치 지속”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-02T09:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324817?sid=100"
+     "title": "靑, 미 이란 공격 재개에 긴급 NSC 회의‥\"현지 국민 안전 점검\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-02T10:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545895?sid=100"
     },
     {
-     "title": "안보실, 중동 상황 관련 긴급 NSC 실무조정회의 개최…기업·선박 안전 ...",
-     "press": "khan.co.kr",
-     "publishedAt": "2027-01-02T09:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003492747?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 호르무즈 지원 중단",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2027-01-02T08:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“美, 호르무즈 통과 중단 권고…안보 지원 중단”",
-     "press": "sedaily.com",
-     "publishedAt": "2027-01-02T10:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004698859?sid=104"
-    },
-    {
-     "title": "미군, 이란 공습 재개 직후 호르무즈 해협 선박 안보 지원 중단",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2027-01-02T09:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005863496?sid=104"
-    },
-    {
-     "title": "카타르에너지, 항만 운영 중단…모든 선박에 즉시 출항 지시",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T09:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377612?sid=104"
+     "title": "호르무즈 해협 미군 통항 지원 중단… 이란 유조선 접안 금지에 긴급 NS...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2027-01-02T10:14:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089766"
     }
    ]
   },
@@ -79,62 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 12,
+   "articles90": 16,
+   "recent20": 5,
+   "press": 14,
    "firstArticleAt": "2027-01-02T08:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "호르무즈 걸어 잠근 이란, “유조선 접안 전면 금지”…중동 곳곳엔 대...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2027-01-02T10:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576840?sid=104"
+    },
+    {
+     "title": "'이란 재공습'에 24시간 점검체계…최고가격제 재도입도 검토",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-02T10:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005462946?sid=101"
+    },
+    {
      "title": "이란 \"화학무기·암살모의는 트럼프의 새 거짓말\"…대대적 보복 예고",
      "press": "news1.kr",
      "publishedAt": "2027-01-02T10:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009377625?sid=104"
-    },
-    {
-     "title": "[속보] 靑, 美 이란 공습에 \"정세 면밀 주시⋯국민·기업 보호 위한 조치...",
-     "press": "inews24.com",
-     "publishedAt": "2027-01-02T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001088880?sid=100"
-    },
-    {
-     "title": "이란, 이스라엘·美 주둔지에 미사일 반격…\"침략자들에 파괴적으로 대...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-02T10:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661172?sid=104"
     }
    ]
   },
   {
-   "keyword": "신한은행 하나은행 승리",
+   "keyword": "미국 호르무즈 지원 중단",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 14,
    "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2027-01-02T09:10:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2027-01-02T08:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 승리의 기쁨 나누는 사쿠라-신지현",
-     "press": "rookie.co.kr",
-     "publishedAt": "2027-01-02T09:54:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/398/0000107711"
+     "title": "호르무즈 걸어 잠근 이란, “유조선 접안 전면 금지”…중동 곳곳엔 대...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2027-01-02T10:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003576840?sid=104"
     },
     {
-     "title": "[포토] 이두나, 접전경기 승리의 공신",
-     "press": "rookie.co.kr",
-     "publishedAt": "2027-01-02T09:53:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/398/0000107710"
+     "title": "호르무즈 해협 미군 통항 지원 중단… 이란 유조선 접안 금지에 긴급 NS...",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2027-01-02T10:14:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089766"
     },
     {
-     "title": "3연패 탈출 후 브레이크 맞이한 최윤아 신한은행 감독 \"2~3쿼터 장점 더...",
-     "press": "sportalkorea.com",
-     "publishedAt": "2027-01-02T09:52:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/139/0002258126"
+     "title": "\"美, 이란 공습 재개에 호르무즈 해협 통항 지원 중단\"",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T10:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377627?sid=104"
     }
    ]
   },
@@ -145,7 +113,7 @@
     "nate"
    ],
    "articles90": 13,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2027-01-02T08:53:00.000Z",
    "exclusive": false,
@@ -172,6 +140,38 @@
    ]
   },
   {
+   "keyword": "내일 영하 15도 눈",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T08:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중부 한파특보·서해안 대설특보…내일 밤 중부 눈",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2027-01-02T09:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012324814?sid=102"
+    },
+    {
+     "title": "[내일날씨] 일요일 서울·수도권 2~7㎝ 눈…영하 15도 한파, 월요일 출근...",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T09:38:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316580"
+    },
+    {
+     "title": "내일 날씨 폭설… 수도권 오후부터 눈 내려 밤 서울·경기 시간당 1~3cm",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2027-01-02T09:26:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089765"
+    }
+   ]
+  },
+  {
    "keyword": "새해 첫날 한랭질환자",
    "sources": [
     "signal.bz"
@@ -179,10 +179,16 @@
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2027-01-02T08:47:00.000Z",
+   "firstArticleAt": "2027-01-02T08:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "새해 첫날 몰아친 강추위…한랭질환자 올겨울 하루 최다 [세상&]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2027-01-02T10:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002744398?sid=102"
+    },
     {
      "title": "새해 설악산 한파·강풍에 등산객 3명 동상…헬기 구조",
      "press": "news.kbs.co.kr",
@@ -194,23 +200,16 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2027-01-02T09:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001545892?sid=102"
-    },
-    {
-     "title": "\"새해 첫날 53명 응급실행\"...체감 영하 38도 한파에 줄줄이 쓰러졌다",
-     "press": "jibs.co.kr",
-     "publishedAt": "2027-01-02T08:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000089034?sid=103"
     }
    ]
   },
   {
    "keyword": "이주영 가스공사 4연승",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2027-01-02T08:54:00.000Z",
    "exclusive": false,
@@ -271,7 +270,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 921,
+  "flagged": 922,
   "matched": 456,
   "avgLeadMin": 609,
   "recent": [
