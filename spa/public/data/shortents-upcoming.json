@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T12:51:42.623Z",
+ "builtAt": "2027-01-02T13:01:46.642Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "1257회 로또 당첨 번호",
@@ -16,7 +16,7 @@
     "daum"
    ],
    "articles90": 36,
-   "recent20": 2,
+   "recent20": 1,
    "press": 31,
    "firstArticleAt": "2027-01-02T11:40:00.000Z",
    "exclusive": true,
@@ -47,10 +47,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 10,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2027-01-02T11:28:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2027-01-02T11:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -73,11 +73,43 @@
      "link": "http://www.kdfnews.com/news/articleView.html?idxno=193033"
     }
    ]
+  },
+  {
+   "keyword": "아는 형님 허성범",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T12:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "허성범 공개 열애 중인데‥이미주, 손하트에 플러팅 오해하고 심쿵(아형...",
+     "press": "newsen.com",
+     "publishedAt": "2027-01-02T12:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001202311"
+    },
+    {
+     "title": "카이스트 허성범, 서장훈에 또 도발…\"성적 좋아서 연대 못 가\"",
+     "press": "sportschosun.com",
+     "publishedAt": "2027-01-02T12:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004480393"
+    },
+    {
+     "title": "허성범 \"교수님이 방송 활동 장려…궤도가 만든 선례 덕분\"",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T12:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009377664"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 944,
+  "flagged": 945,
   "matched": 485,
   "avgLeadMin": 673,
   "recent": [
