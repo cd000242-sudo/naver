@@ -3,7 +3,7 @@ import { fetchKeywordDocs, fetchKeywordFrontal, fetchKeywordVolumes } from '../.
 import { mergeSamples, type GoldenSession, type Count } from '../../../lib/goldenSpeed.mjs';
 import { LIVE_TTL, type TitleSample } from '../../../lib/goldenGap.mjs';
 import { evaluateTomorrow, sortTomorrow, targetDay, titleKeys, type TomorrowResult, type TomorrowSeed } from '../../../lib/goldenTomorrow.mjs';
-import { stamp } from './GapCard';
+import { stamp, WritingTools } from './GapCard';
 import { arrange, personalize, tomorrowOrder } from '../../../lib/goldenDiversity.mjs';
 
 
@@ -13,14 +13,9 @@ type Samples=Map<string,TitleSample>;
 const volumeKey=(s:string)=>s.toUpperCase().replace(/\s+/g,'');
 const batchSize=5;
 
-function TomorrowCard({item:r,metric,day}:{item:TomorrowResult;metric?:Count;day:string}){
-    const [copied,mark]=useState('');
+function TomorrowCard({item:r,metric,day}:{item:TomorrowResult;metric?:Count;day:ReturnType<typeof targetDay>}){
     const {base,tight,brief,angle}=r;
-    const copy=async (text:string)=>{
-        try{await navigator.clipboard.writeText(text);mark(text);}
-        catch{mark('error');}
-    };
-    const full=[day+' 유입 준비 · '+r.niche,r.when,r.reason,r.also?'함께 다룰 검색어 · '+r.also:'',brief.copy,r.url||''].filter(Boolean).join('\n');
+    const full=[day.display+' 유입 준비 · '+r.niche,r.when,r.reason,r.also?'함께 다룰 검색어 · '+r.also:'',brief.copy,r.url||''].filter(Boolean).join('\n');
     const direct=r.state==='open';
     const ratio=metric?.vol&&metric.docs&&metric.docs>0?metric.vol/metric.docs:null;
     const showTitle=r.state!=='pending'&&!r.overlap;
@@ -58,17 +53,7 @@ function TomorrowCard({item:r,metric,day}:{item:TomorrowResult;metric?:Count;day
         </div>
         {showTitle&&<div className="gg-writing">
             {angle.writingFocus&&<p className="gg-caption">추가 비교 · ‘{angle.writingFocus}’ 관련 표현은 대표어 제목 {angle.focusHits?.[0]}개, 틈새어 제목 {angle.focusHits?.[1]}개에 나옵니다.</p>}
-            <div className="gg-title">
-                <div><small>{direct?'오늘 쓸 제목':'참고용 제목'}</small><strong>{angle.title}</strong></div>
-                <button type="button" onClick={()=>copy(angle.title)}>{copied===angle.title?'복사됨':'제목 복사'}</button>
-            </div>
-            <h4>첫 문단 예시</h4><p className="gg-lead">{brief.lead}</p>
-            <h4>이 순서로 쓰세요</h4>
-            <ol>{brief.outline.map(({heading,text},i)=><li key={i}><b>{heading}</b><p>{text}</p></li>)}</ol>
-            <div className="gg-copy"><small>시간·장소·비용은 오늘 공식 안내에서 확인하세요.</small>
-                <button className="gg-go" type="button" onClick={()=>copy(full)}>{copied===full?'복사됨':'글 구성 복사'}</button>
-            </div>
-            {copied==='error'&&<p role="alert">복사가 차단됐습니다. 글을 직접 선택해 주세요.</p>}
+            <WritingTools brief={brief} keyword={r.niche} title={angle.title} day={day.key} full={full}/>
         </div>}
         {[base,tight].map((p,i)=>p&&<details key={i}><summary>‘{i?r.niche:r.keyword}’ 상위 제목 {p.total}개</summary>
             <ol>{p.titles.map((t,j)=><li key={j}>{t}</li>)}</ol></details>)}
@@ -178,7 +163,7 @@ function TomorrowView({now,session,bucket}:{now:number;session:GoldenSession;buc
         .map(r=>evaluateTomorrow(r,samples.get(r.keyword)?.result,samples.get(r.niche)?.result))),bucket,day.key)
         .map(item=>personalize(item,bucket,day.key));
     const open=results.filter(r=>r.state==='open'), busy=results.filter(r=>r.state==='busy'), pending=results.filter(r=>r.state==='pending');
-    const render=(r:TomorrowResult)=><TomorrowCard key={r.keyword+'|'+r.niche} item={r} metric={metrics.get(r.niche)} day={day.display}/>;
+    const render=(r:TomorrowResult)=><TomorrowCard key={r.keyword+'|'+r.niche} item={r} metric={metrics.get(r.niche)} day={day}/>;
     const allKinds=[...new Set(pool.map(r=>r.kind))];
     function retry(){
         setReading(true);setRetrying(0);setSamples(new Map());setMetrics(new Map());setReload(x=>x+1);

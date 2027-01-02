@@ -2,6 +2,7 @@ import { enrichKey } from './keywordEnrich.mjs';
 import { planAngle } from './goldenGapAngle.mjs';
 import { readerSources, readerTopic } from './goldenReader.mjs';
 export { compileBrief, recurringFormats } from './goldenReader.mjs';
+export { appRequest } from './goldenAppRequest.mjs';
 export { planAngle };
 
 const HOUR = 3600000;

@@ -56,5 +56,7 @@ test('one card delivers the evidence, competing examples and complete writing br
   const item=api.assess(row,api.liveEvidence(row,titles,100),100);
   const markup=renderToStaticMarkup(React.createElement(exports.GapCard,{item}));
   for(const term of ['소카 주행요금','소카 가격 비교 0','30km','100km','첫 문단','추천 제목','글 구성 복사'])assert(markup.includes(term),term);
+  for(const term of ['<table','<caption','차액','예약 화면','발행 전','상위 제목 10개'])assert(markup.includes(term),term);
+  for(const term of ['자동화 추가 요청사항 복사','키워드 복사','요청사항 미리 보기','노릴 검색어: 소카 렌터카 요금'])assert(markup.includes(term),term);
   assert.doesNotMatch(markup,/키워드 분석|글 계획 세우기/);
 });

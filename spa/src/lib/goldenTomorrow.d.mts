@@ -1,4 +1,4 @@
-import type {Proof} from './goldenGap.mjs';
+import type {Proof,WritingBrief} from './goldenGap.mjs';
 import type {KeywordEnrich} from './keywordEnrich.mjs';
 export type TomorrowSeed={
  keyword:string; niche:string; kind:'event'|'calendar'|'weekday'|'trend'|'weekend';
@@ -8,7 +8,7 @@ export type TomorrowSeed={
 };
 export type TomorrowResult=TomorrowSeed & {
  state:'open'|'busy'|'pending';base?:Proof|null;tight?:Proof|null;nicheHits:number;overlap?:boolean;
- brief:{source:string;need:string;focus:string;examples:string[];contrast:string;lead:string;outline:{heading:string;text:string}[];copy:string};
+ brief:WritingBrief;
 };
 export function targetDay(now?:number):{key:string;label:string;display:string;weekday:number};
 export function tomorrowSeeds(data:{upcoming:unknown;seasonal:unknown;board:unknown;enrich:Map<string,KeywordEnrich>;notes?:unknown[]},now?:number):TomorrowSeed[];

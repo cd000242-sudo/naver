@@ -1,19 +1,84 @@
 import { useState } from 'react';
-import { compileBrief, type Gap } from '../../../lib/goldenGap.mjs';
+import { appRequest, compileBrief, type Gap, type WritingBrief } from '../../../lib/goldenGap.mjs';
 
 const dateFormat = new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
 export const stamp = (t:number|string)=>dateFormat.format(new Date(t));
 const units = (n:number)=>n.toLocaleString('ko-KR');
 
+type ToolsProps={brief:WritingBrief;keyword:string;title:string;day?:string;full?:string};
+
+export function WritingTools({brief,keyword,title,day,full=brief.copy}:ToolsProps) {
+    const request=appRequest(brief,title,keyword,day);
+    const [copied,mark]=useState('');
+    const [manual,showManual]=useState('');
+    const copy=async(text:string)=>{
+        try {await navigator.clipboard.writeText(text);mark(text);showManual('');}
+        catch {mark('');showManual(text);}
+    };
+    const failure=!!manual&&[full,keyword,request,title].includes(manual);
+    return <>
+        <div className="gg-title">
+            <div><small>{!brief.guide?'참고용 제목':day?'오늘 쓸 제목':'추천 제목'}</small><strong>{title}</strong></div>
+            <button type="button" onClick={()=>copy(title)}>{copied===title?'제목 복사됨':'제목 복사'}</button>
+        </div>
+        <WritingSteps brief={brief}/>
+        <div className="gg-app">
+            <div className="gg-app-key">
+                <div><small>자동화 앱 · 키워드 칸</small><strong>{keyword}</strong></div>
+                <button type="button" onClick={()=>copy(keyword)}>{copied===keyword?'키워드 복사됨':'키워드 복사'}</button>
+            </div>
+            <div className="gg-copy">
+                <details>
+                    <summary>요청사항 미리 보기 · {request.length.toLocaleString('ko-KR')}자</summary>
+                    <pre>{request}</pre>
+                </details>
+                <button type="button" onClick={()=>copy(full)}>{copied===full?'글 구성 복사됨':'글 구성 복사'}</button>
+                <button type="button" className="gg-go" onClick={()=>copy(request)}>{copied===request?'추가 요청사항 복사됨':'자동화 추가 요청사항 복사'}</button>
+            </div>
+            <small role="status">{!brief.guide&&'참고용 초안입니다. 발행 전 경쟁 글과 근거를 확인하세요. '}{copied===request?'자동화 앱의 ‘추가 요청사항’ 칸에 붙여 넣으세요.':'자동화에는 추가 요청사항을, 직접 쓸 때는 글 구성을 복사하세요.'}</small>
+            {failure&&<>
+              <p role="alert">자동 복사가 차단됐습니다. 아래 내용을 선택해 복사하세요.</p>
+              <textarea aria-label="직접 복사할 내용" readOnly value={manual} rows={5} onFocus={e=>e.currentTarget.select()}/>
+            </>}
+        </div>
+    </>;
+}
+
+export function WritingSteps({brief}:{brief:WritingBrief}) {
+    const {guide,lead,outline}=brief;
+    const sections=<section>
+        <h4>소제목과 본문에 쓸 내용</h4>
+        <ol>{outline.map(({heading,text},i)=><li key={i}><b>{heading}</b><p>{text}</p></li>)}</ol>
+    </section>;
+    if(!guide)return <><h4>첫 문단 예시</h4><p className="gg-lead">{lead}</p>{sections}</>;
+    return <div className="gg-practical">
+        <h4>상위 제목과 다르게 쓸 부분</h4>
+        <p>{guide.strategy}</p>
+        <h4>첫 문단 예시 <small>대괄호는 확인한 값으로 바꾸세요</small></h4>
+        <p className="gg-lead">{guide.answer}</p>
+        <details><summary>다른 도입 예시 보기</summary><p>{lead}</p></details>
+        <div className="gg-plan">
+            <table>
+                <caption>본문에 넣을 표</caption>
+                <thead><tr>{guide.table.columns.map((cell,i)=><th key={i} scope="col">{cell}</th>)}</tr></thead>
+                <tbody>{guide.table.rows.map(([label,...cells],i)=>
+                    <tr key={i}><th scope="row">{label}</th>{cells.map((cell,j)=><td key={j}>{cell}</td>)}</tr>
+                )}</tbody>
+            </table>
+            {sections}
+        </div>
+        <dl className="gg-checks">
+            <div><dt>근거 자료 배치</dt><dd>{guide.evidence}</dd></div>
+            <div><dt>발행 전 확인</dt><dd>{guide.caution}</dd></div>
+            {guide.update&&<div><dt>내일 갱신</dt><dd>{guide.update}</dd></div>}
+        </dl>
+    </div>;
+}
+
 export function GapCard({item:g}: {item:Gap}) {
-    const [copy,setCopy]=useState('');
     const {seat,angle,keyword}=g;
     const query=encodeURIComponent(keyword);
     const brief=compileBrief(g);
-    const copyText=async(text:string)=>{
-        try { await navigator.clipboard.writeText(text); setCopy(text); }
-        catch { setCopy('failed'); }
-    };
     const blogCount=seat.blogCount;
     const ratio=g.ratio<1.01?'1배 초과':g.ratio.toLocaleString('ko-KR',{maximumFractionDigits:2})+'배';
     return <article className="gg-card">
@@ -46,17 +111,7 @@ export function GapCard({item:g}: {item:Gap}) {
         </div>
         <div className="gg-writing">
             {angle.writingFocus&&<p className="gg-caption">추가 비교 · ‘{angle.writingFocus}’ 관련 표현은 상위 제목 {g.total}개 중 {angle.focusHits?.[0]}개에 나옵니다.</p>}
-            <div className="gg-title"><div><small>추천 제목</small><strong>{angle.title}</strong></div>
-                <button type="button" onClick={()=>copyText(angle.title)}>{copy===angle.title?'복사됨':'제목 복사'}</button></div>
-            <h4>첫 문단 예시</h4>
-            <p className="gg-lead">{brief.lead}</p>
-            <h4>소제목과 본문에 쓸 내용</h4>
-            <ol>{brief.outline.map(({heading,text},i)=><li key={i}><b>{heading}</b><p>{text}</p></li>)}</ol>
-            <div className="gg-copy">
-              <small>자료와 수치는 원문을 확인한 뒤 넣어 주세요.</small>
-              <button type="button" className="gg-go" onClick={()=>copyText(brief.copy)}>{copy===brief.copy?'복사됨':'글 구성 복사'}</button>
-            </div>
-            {copy==='failed'&&<p role="alert">자동 복사가 차단됐습니다. 필요한 부분을 직접 선택해 주세요.</p>}
+            <WritingTools brief={brief} keyword={keyword} title={angle.title}/>
         </div>
         <div className="gg-proof">
             <p>모바일 통합검색 첫 화면에 {typeof blogCount==='number' && Number.isInteger(blogCount) && blogCount>=seat.week

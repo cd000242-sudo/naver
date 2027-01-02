@@ -1,4 +1,5 @@
 import { guides } from './goldenGuides.mjs';
+import { buildWritingGuide, writingCopy } from './goldenWriting.mjs';
 
 const clean=v=>typeof v==='string'?v.trim().replace(/\s+/g,' '):'';
 const compact=s=>clean(s).toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
@@ -159,7 +160,8 @@ function compareTitles(titles,keyword) {
   if(examples?.length>=2)return {focus:'상위 제목 '+titles.length+'개 중 '+examples.length+'개에 ‘'+word+'’ 표현이 나옵니다.',examples:examples.slice(0,2)};
   return {focus:'상위 제목에서 공통된 표현이 뚜렷하지 않습니다.',examples:titles.slice(0,2)};
 }
-export function compileBrief({angle:a,keyword,titles}) {
+export function compileBrief(item) {
+  const {angle:a,keyword,titles}=item;
   const {focus,examples}=compareTitles(titles,keyword);
   const need=a.need||a.question?.title||a.angle;
   const signals=[a,a.secondary].filter(v=>v?.word&&v.volume).map(v=>'‘'+v.word+'’ 월 '+v.volume.toLocaleString('ko-KR')+'회');
@@ -168,6 +170,9 @@ export function compileBrief({angle:a,keyword,titles}) {
     '‘'+a.terms+'’ 중 한 가지라도 언급한 제목은 '+a.mentions+'개입니다.';
   const lead=a.lead||'‘'+keyword+'’ 검색에서 먼저 짚어볼 부분은 '+a.angle+'입니다. '+(a.word?'특히 ‘'+a.word+'’도 함께 확인해 보겠습니다.':'확인한 내용과 조건에 따라 달라지는 부분을 나눠 살펴봅니다.');
   const outline=a.steps.map((text,i)=>({heading:a.headings?.[i]||[keyword+' 핵심 질문',a.angle,'예외와 확인 방법'][i],text}));
-  const copy=['추천 제목',a.title,'','독자가 궁금한 점',need,source,'','첫 문단',lead,'',...outline.map((o,i)=>(i+1)+'. '+o.heading+'\n'+o.text)].join('\n');
-  return {focus,examples,contrast,source,need,lead,outline,copy};
+  const guide=buildWritingGuide(item,outline);
+  const copy=['추천 제목',a.title,'','독자가 궁금한 점',need,source,...writingCopy(guide),
+    '',guide?'다른 도입 예시':'첫 문단',lead,'','소제목과 본문에 쓸 내용',
+    ...outline.map((o,i)=>(i+1)+'. '+o.heading+'\n'+o.text)].join('\n');
+  return {focus,examples,contrast,source,need,lead,outline,guide,copy};
 }

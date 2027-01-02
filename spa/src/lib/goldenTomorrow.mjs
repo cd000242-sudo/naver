@@ -179,8 +179,8 @@ export function evaluateTomorrow(seed,base,tight){
  const analysis=seed.item&&base?readerPlan(seed.item,base.titles):null;
  const overlap=base?.titles.some(t=>flat(t)===flat(angle.title))||tight?.titles.some(t=>flat(t)===flat(angle.title));
  const state=!related?'pending':overlap||angle.mentions>2||nicheHits>2||tight.facing>2||seed.angle.confidence&&analysis?.title!==angle.title?'busy':'open';
- const brief=compileBrief({keyword:seed.keyword,titles:list(base?.titles),angle});
- return {...seed,base,tight,angle,state,brief,nicheHits,overlap};
+ const result={...seed,base,tight,angle,state,nicheHits,overlap};
+ return {...result,brief:compileBrief({...result,titles:list(base?.titles)})};
 }
 export function sortTomorrow(items){
  const grade={open:0,busy:1,pending:2};

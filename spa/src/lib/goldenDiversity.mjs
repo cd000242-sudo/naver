@@ -78,14 +78,25 @@ const assignments=[
   [/보호자.*동반 비용.*가족 요금/,[
     [/동반 입장|참여 비용|동반만/,'같이 들어갈 때와 직접 딸 때 비용이 다를까?','아이 옆에서 지켜보기만 하는 어른도 체험권이 필요한가요?',
       '아이만 체험하는 경우와 가족이 같이 참여하는 경우를 예약 화면에서 비교해 볼게요.',
-      '동반만 할 때의 비용','농장별로 단순 입장과 체험 참가를 구분하는지 살펴보고 실제로 판매하는 선택지만 비교하세요.'],
+      '동반만 할 때의 비용','농장별로 단순 입장과 체험 참가를 구분하는지 살펴보고 실제로 판매하는 선택지만 비교하세요.',
+      ['구경하는 어른이 고를 표','아이 표를 고정하고 동반 입장권과 체험권의 차액을 비교합니다. 별도 입장권이 없다면 대체 가능한지 확인할 연락처를 붙이세요.']],
     [/두 명|연령별|가족 구성/,'어른 한 명 더 가면 예약은 몇 명으로 할까?','아이 한 명에 어른 두 명이 가면 예약할 인원이 어떻게 달라지나요?',
       '아이의 나이와 보호자 수에 따라 예약 인원에 누구를 넣는지 한 칸씩 짚어 볼게요.',
-      '보호자 한 명과 두 명 비교','같은 회차와 같은 연령으로 보호자 수만 바꿔 예약 가능 인원과 안내 금액을 비교하세요.']]],
+      '보호자 한 명과 두 명 비교','같은 회차와 같은 연령으로 보호자 수만 바꿔 예약 가능 인원과 안내 금액을 비교하세요.',
+      ['추가 인원 등록 방법','이미 예약한 경우 인원 변경이 가능한지 운영 안내를 확인하고, 별도 예약이 필요하면 그 절차를 짚어 주세요.']],
+    [/아이 둘|형제|자매|다자녀/,'아이 둘에 어른 한 명이면 몇 명분을 끊을까?','어른 혼자 아이 둘을 데려가도 될까요? 보호자 요금은 어떻게 계산할까요?',
+      '아이 둘을 데려갈 때는 체험권 개수보다 먼저 확인할 게 있습니다. 보호자 한 사람이 몇 명까지 동반할 수 있는지 살펴볼게요.',
+      '아이 둘을 데려갈 때','같은 회차에서 나이가 다른 아이 두 명을 예로 들어 연령별 체험 조건과 보호자 동행 규정을 확인합니다.',
+      ['한 사람이 동반할 수 있는 인원','안내에 적힌 인원 기준과 결제 단위를 대조하세요. 명시되지 않은 경우 이용 가능 여부와 요금 모두 확인할 질문으로 남기세요.']],
+    [/수확량|포장비|한 팩|용기값/,'어른 표에도 딸기 한 팩이 포함될까?','보호자 요금에 직접 딴 딸기를 가져가는 비용도 들어 있나요?',
+      '가격표의 인원과 가져갈 수 있는 딸기의 양을 따로 볼게요. 어느 쪽에 비용이 붙는지 알면 비교가 쉬워집니다.',
+      '입장료와 수확 비용','농장의 공식 안내에서 어른 요금에 포함된 체험과 반출 조건을 구분하고 실제 공지한 단위를 그대로 적으세요.',
+      ['추가로 가져갈 때의 비용','추가 수확이나 포장 비용이 있다면 안내 금액과 단위를 함께 적습니다. 명시되지 않은 수량이나 무료 제공을 추정하지 마세요.']]]],
   [/주행요금|거리별/,[
     [/반납|정산/,'반납 뒤 주행요금은 어디서 확인할까?','처음 결제한 금액과 반납 뒤 청구액을 어떻게 구분하나요?',
       '예약할 때 본 금액과 반납 뒤 내역을 두 칸에 놓고, 어느 항목에서 차이가 났는지 따라가 볼게요.',
-      '반납 후 내역 읽기','예약 견적과 반납 명세에서 같은 항목을 한 줄에 놓고 주행요금과 별도 청구 항목을 구분하세요. 실사용 자료가 없으면 공식 예시임을 밝히세요.'],
+      '앱에서 내 예약 찾기','반납한 예약을 다시 여는 메뉴와 주행요금이 표시된 위치를 화면 순서대로 적으세요.',
+      ['처음 견적과 달라진 금액','예약 견적과 반납 명세에서 주행요금과 별도 청구 항목을 구분하세요. 실사용 자료가 없으면 공식 예시임을 밝히세요.']],
     [/근거리|장거리|왕복/,'근거리와 장거리, 왕복 주행료 비교','가까운 곳과 장거리 여행에 같은 차를 빌리면 얼마나 달라질까요?',
       '이번에는 같은 차를 같은 시간만큼 빌리고 왕복 거리만 바꿔 보겠습니다.',
       '거리만 바꾼 두 경로','차종과 대여 시간을 고정하고 짧은 왕복과 긴 왕복의 주행료 계산식을 나란히 적으세요. 구간별 단가와 적용일은 공식 요금표에서 확인하세요.']]],
@@ -151,17 +162,19 @@ export function personalize(item,id,day){
   const samples=row.state?[row.base?.titles||[],row.tight?.titles||[]]:[row.titles];
   const key=row.niche||row.keyword;
   const choices=[row];
-  for(const [match,suffix,need,lead,heading,instruction] of options){
+  for(const [match,suffix,need,lead,heading,instruction,closing] of options){
     if(/동반 비용.*가족 요금/.test(a.terms)&&!/딸기/.test(key))continue;
     const title=key+', '+suffix;
     const limit=row.tier==='priority'?1:2;
     if(title.length>68||samples.some(titles=>titles.filter(t=>match.test(t)).length>limit||
       titles.some(t=>flat(t)===flat(title))))continue;
     const mentions=samples.map(titles=>titles.filter(t=>match.test(t)).length);
-    const angle={...a,title,need,lead,headings:[heading,...a.headings],steps:[instruction,...a.steps],
+    const angle={...a,title,need,lead,
+      headings:closing?[a.headings[0],heading,closing[0]]:[heading,...a.headings],
+      steps:closing?[a.steps[0],instruction,closing[1]]:[instruction,...a.steps],
       writingFocus:match.source.split('|').join(' · '),focusHits:mentions};
     const updated={...row,angle};
-    choices.push(row.state?{...updated,brief:compileBrief({keyword:row.keyword,angle,titles:samples[0]})}:updated);
+    choices.push(row.state?{...updated,brief:compileBrief({...updated,titles:samples[0]})}:updated);
   }
   return choices[pick(id,day,'writing:'+key,choices.length)];
 }

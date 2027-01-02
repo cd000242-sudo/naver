@@ -22,7 +22,13 @@ export type Gap = Candidate & Proof & { tier:'priority'|'review'; angle: {
   question?: {title:string; link:string}; word?:string; confidence?:number; volume?:number;
   writingFocus?:string;focusHits?:number[];
 } };
-export function compileBrief(item:Gap):{focus:string;examples:string[];contrast:string;source:string;need:string;lead:string;outline:Array<{heading:string;text:string}>;copy:string};
+export type WritingBrief={
+  focus:string;examples:string[];contrast:string;source:string;need:string;lead:string;
+  outline:Array<{heading:string;text:string}>;copy:string;
+  guide?:{strategy:string;task:string;answer:string;table:{columns:string[];rows:string[][]};evidence:string;caution:string;update:string};
+};
+export function appRequest(brief:WritingBrief,title:string,keyword:string,day?:string):string;
+export function compileBrief(item:Gap):WritingBrief;
 export function candidates(rows: unknown[], seats: SeatMap, details: Map<string, KeywordEnrich>, now: number): Candidate[];
 export function shortlist(rows: Candidate[], topic:string, offset?:number):Candidate[];
 export function reviewOrder(rows:Candidate[],topic:string):Candidate[];
