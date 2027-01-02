@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T14:12:12.816Z",
+ "builtAt": "2027-01-02T14:22:16.277Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,12 +16,18 @@
     "daum"
    ],
    "articles90": 13,
-   "recent20": 4,
+   "recent20": 1,
    "press": 13,
-   "firstArticleAt": "2027-01-02T12:46:00.000Z",
+   "firstArticleAt": "2027-01-02T13:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재용 회장,사장단 만찬 삼성 경영진 한자리에…AI·휴머노이드 로봇 ...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-02T14:20:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640778"
+    },
     {
      "title": "이재용 회장, 신년 사장단 만찬…미래 사업 경쟁력 강화 당부",
      "press": "jasm.co.kr",
@@ -33,12 +39,6 @@
      "press": "slist.kr",
      "publishedAt": "2027-01-02T13:58:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=794347"
-    },
-    {
-     "title": "이재용, 삼성 사장단과 신년 만찬…새해 첫 경영 행보",
-     "press": "biz.chosun.com",
-     "publishedAt": "2027-01-02T13:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001215305?sid=105"
     }
    ]
   },
@@ -47,7 +47,7 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 8,
    "recent20": 4,
    "press": 6,
    "firstArticleAt": "2027-01-02T13:26:00.000Z",
@@ -55,22 +55,54 @@
    "capped": false,
    "samples": [
     {
+     "title": "박서진, 후원 결심한 사연…장윤정 선행 이어 \"똑같이 베풀고 싶었다\"(...",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-02T14:20:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110667892215"
+    },
+    {
+     "title": "박서진, 솔비·하정우와 어깨 나란히...민화 해외 진출한다 (살림남)",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-02T14:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095550"
+    },
+    {
      "title": "'작가' 박서진, 솔비·하정우와 나란히 밀라노 진출..임영웅과 과거 회...",
      "press": "starnewskorea.com",
      "publishedAt": "2027-01-02T14:11:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003499735"
-    },
+    }
+   ]
+  },
+  {
+   "keyword": "박해진",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T13:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
-     "title": "이요원, 50대 남편 갱년기 고백 \"힘들어해 전용 의자도 마련\"(살림남) [...",
-     "press": "stoo.com",
+     "title": "'굿파트너2' 박해진, 장나라 찾아가 합병 제안 \"우리 합칩시다\"",
+     "press": "slist.kr",
      "publishedAt": "2027-01-02T14:06:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110667725126"
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794349"
     },
     {
-     "title": "박서진, 임영웅 고구마 팔던 시절 회상 “서로 잘 돼서 모른 척하지 말...",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-02T13:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005661395"
+     "title": "김혜윤, 박해진 섭외 정중한 거절 \"카메라 울렁증 있어\"",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-02T14:02:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794348"
+    },
+    {
+     "title": "'굿파트너2' 장나라, 박해진 향해 웃었다...\"그동안 오해했어요\"",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-02T13:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095544"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T12:49:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-02T12:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,7 +141,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 953,
+  "flagged": 954,
   "matched": 497,
   "avgLeadMin": 660,
   "recent": [
