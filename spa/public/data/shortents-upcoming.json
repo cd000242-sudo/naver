@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T10:30:47.815Z",
+ "builtAt": "2027-01-02T10:40:51.212Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,15 +13,22 @@
   {
    "keyword": "긴급 NSC 실무조정회의",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 42,
-   "recent20": 6,
-   "press": 36,
-   "firstArticleAt": "2027-01-02T09:03:00.000Z",
+   "articles90": 34,
+   "recent20": 4,
+   "press": 32,
+   "firstArticleAt": "2027-01-02T09:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "靑 안보실, 美 이란 공습에 NSC…\"우리 국민 안전 최우선\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2027-01-02T10:34:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101593"
+    },
     {
      "title": "안보실, 이란 공습에 긴급 NSC 실무조정회의…국민·기업·선박 안전 점...",
      "press": "gokorea.kr",
@@ -33,12 +40,38 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2027-01-02T10:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000528509?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "정부 유가 금융시장 점검",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 26,
+   "recent20": 4,
+   "press": 23,
+   "firstArticleAt": "2027-01-02T09:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정부, 유가·금융시장 24시간 점검…휘발유 최고가격제 재도입 검토",
+     "press": "kbmaeil.com",
+     "publishedAt": "2027-01-02T10:40:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20270102500151"
     },
     {
-     "title": "美 이란 공습에 靑·외교부 긴급회의…\"현지 상황 예의주시\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-02T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004226054?sid=100"
+     "title": "정부, 휘발유 최고가격제 재도입 검토…중동 전운에 비상대응 돌입",
+     "press": "dailian.co.kr",
+     "publishedAt": "2027-01-02T10:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003173335?sid=101"
+    },
+    {
+     "title": "정부 \"중동 상황 엄중… 시장 급변 시 신속 조치\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2027-01-02T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000975078?sid=101"
     }
    ]
   },
@@ -47,10 +80,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2027-01-02T09:05:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2027-01-02T09:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -61,7 +94,7 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002455263?sid=104"
     },
     {
-     "title": "호르무즈 걸어 잠근 이란, “유조선 접안 전면 금지”…중동 곳곳엔 대...",
+     "title": "“유조선 들어오면 공격”…호르무즈 닫은 이란, ‘피의 보복’ 예고",
      "press": "joongang.co.kr",
      "publishedAt": "2027-01-02T10:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003576840?sid=104"
@@ -75,14 +108,46 @@
    ]
   },
   {
+   "keyword": "한준호 장관 제주 방제작업",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2027-01-02T09:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 행안부 장관, 디엘 앰버호 기름유출 피해 제주 긴급 방문... 새해...",
+     "press": "public25.com",
+     "publishedAt": "2027-01-02T10:28:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=61582"
+    },
+    {
+     "title": "기름 범벅 된 제주 해안…김장훈도 두 팔 걷었다",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2027-01-02T10:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001278250?sid=102"
+    },
+    {
+     "title": "한준호 장관, 고압세척기 활용 방제작업 점검",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T10:13:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000192"
+    }
+   ]
+  },
+  {
    "keyword": "이란 대통령 보복 대응",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2027-01-02T09:02:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2027-01-02T09:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -99,42 +164,10 @@
      "link": "https://n.news.naver.com/mnews/article/448/0000661178?sid=104"
     },
     {
-     "title": "호르무즈 걸어 잠근 이란, “유조선 접안 전면 금지”…중동 곳곳엔 대...",
+     "title": "“유조선 들어오면 공격”…호르무즈 닫은 이란, ‘피의 보복’ 예고",
      "press": "joongang.co.kr",
      "publishedAt": "2027-01-02T10:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003576840?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "폭탄",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T09:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[美 이란 재공격]美, 10년 만에 '모든 폭탄의 어머니' 투하…이란전서 ...",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T10:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420357?sid=104"
-    },
-    {
-     "title": "美, 이란 수뇌부 모이자 전격 공습…'모든 폭탄의 어머니' 투하",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-02T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661170?sid=104"
-    },
-    {
-     "title": "\"이란 27개 주 공격받아\"...초대형 비핵폭탄도 동원",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T09:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455247?sid=104"
     }
    ]
   },
@@ -144,13 +177,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2027-01-02T09:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성전자, 부문간 성과급 갈등 폭발⋯DX노조, 연초부터 강경 투쟁",
+     "press": "autodaily.co.kr",
+     "publishedAt": "2027-01-02T10:36:00.000Z",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603317"
+    },
     {
      "title": "[포토] 신년 맞아 삼성 사장단 만찬",
      "press": "newscj.com",
@@ -162,44 +201,6 @@
      "press": "newsis.com",
      "publishedAt": "2027-01-02T10:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014420352?sid=101"
-    },
-    {
-     "title": "[포토] 사장단 신년 만찬 연 삼성",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T09:52:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463097"
-    }
-   ]
-  },
-  {
-   "keyword": "내일 영하 15도 눈",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T09:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중부 한파특보·서해안 대설특보…내일 밤 중부 눈",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-02T09:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324814?sid=102"
-    },
-    {
-     "title": "[내일날씨] 일요일 서울·수도권 2~7㎝ 눈…영하 15도 한파, 월요일 출근...",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T09:38:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316580"
-    },
-    {
-     "title": "내일 날씨 폭설… 수도권 오후부터 눈 내려 밤 서울·경기 시간당 1~3cm",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2027-01-02T09:26:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089765"
     }
    ]
   },
@@ -209,7 +210,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-02T09:35:00.000Z",
    "exclusive": false,
@@ -238,69 +239,69 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 923,
-  "matched": 456,
-  "avgLeadMin": 609,
+  "flagged": 924,
+  "matched": 470,
+  "avgLeadMin": 669,
   "recent": [
    {
-    "keyword": "휘발유",
-    "hitKeyword": "정부 휘발유 상한 검토",
-    "hitAt": "2027-01-02T18:30:00+09:00",
-    "leadMin": 402
+    "keyword": "정점식 대법원장 탄핵 기각",
+    "hitKeyword": "서울 대법원장 탄핵 집회",
+    "hitAt": "2027-01-02T19:30:00+09:00",
+    "leadMin": 7316
    },
    {
-    "keyword": "트럼프 사망 확률 50~70%",
-    "hitKeyword": "트럼프 B-2 투입 가능성",
-    "hitAt": "2027-01-02T18:30:00+09:00",
-    "leadMin": 221
+    "keyword": "대법원장 탄핵소추 규탄",
+    "hitKeyword": "서울 대법원장 탄핵 집회",
+    "hitAt": "2027-01-02T19:30:00+09:00",
+    "leadMin": 7014
    },
    {
-    "keyword": "트럼프 이란 사망 확률 50~70%",
-    "hitKeyword": "트럼프 B-2 투입 가능성",
-    "hitAt": "2027-01-02T18:30:00+09:00",
-    "leadMin": 201
+    "keyword": "대법원장 탄핵 반대 결의안",
+    "hitKeyword": "서울 대법원장 탄핵 집회",
+    "hitAt": "2027-01-02T19:30:00+09:00",
+    "leadMin": 6501
    },
    {
-    "keyword": "천마산",
-    "hitKeyword": "천마산 고교생 추락사",
-    "hitAt": "2027-01-02T18:30:00+09:00",
-    "leadMin": 50
+    "keyword": "대법원장 탄핵 반대",
+    "hitKeyword": "서울 대법원장 탄핵 집회",
+    "hitAt": "2027-01-02T19:30:00+09:00",
+    "leadMin": 5504
    },
    {
-    "keyword": "공명, 박보영과 열애 인정",
-    "hitKeyword": "박보영 공명 열애 인정",
-    "hitAt": "2027-01-02T18:30:00+09:00",
-    "leadMin": 20
+    "keyword": "대법원장 탄핵소추단 간담회",
+    "hitKeyword": "서울 대법원장 탄핵 집회",
+    "hitAt": "2027-01-02T19:30:00+09:00",
+    "leadMin": 4740
    },
    {
-    "keyword": "법적 대응 예고",
-    "hitKeyword": "이란 대통령 대응 예고",
-    "hitAt": "2027-01-02T17:30:00+09:00",
-    "leadMin": 6260
+    "keyword": "아이유 방송 부적격",
+    "hitKeyword": "아이유 컴백 심경",
+    "hitAt": "2027-01-02T19:30:00+09:00",
+    "leadMin": 4639
    },
    {
-    "keyword": "이 대통령 소득세 과표 조정",
-    "hitKeyword": "이란 대통령 대응 예고",
-    "hitAt": "2027-01-02T17:30:00+09:00",
-    "leadMin": 4468
+    "keyword": "장동혁 대법원장 탄핵 규탄",
+    "hitKeyword": "서울 대법원장 탄핵 집회",
+    "hitAt": "2027-01-02T19:30:00+09:00",
+    "leadMin": 281
    },
    {
-    "keyword": "그냥사람친구 주헌 벨기에",
-    "hitKeyword": "이서진 한지민 벨기에",
-    "hitAt": "2027-01-02T17:30:00+09:00",
-    "leadMin": 1157
+    "keyword": "조희대 대법원장 파면",
+    "hitKeyword": "서울 대법원장 탄핵 집회",
+    "hitAt": "2027-01-02T19:30:00+09:00",
+    "leadMin": 180
    },
    {
-    "keyword": "중국",
-    "hitKeyword": "경찰 중국인 폭행 은폐",
-    "hitAt": "2027-01-02T17:30:00+09:00",
-    "leadMin": 614
+    "keyword": "조희대 대법원장 파면 촉구",
+    "hitKeyword": "서울 대법원장 탄핵 집회",
+    "hitAt": "2027-01-02T19:30:00+09:00",
+    "leadMin": 120
    },
    {
-    "keyword": "그냥사람친구 정연 벨기에",
-    "hitKeyword": "이서진 한지민 벨기에",
-    "hitAt": "2027-01-02T17:30:00+09:00",
-    "leadMin": 513
+    "keyword": "대법원장 파면 촛불행동",
+    "hitKeyword": "서울 대법원장 탄핵 집회",
+    "hitAt": "2027-01-02T19:30:00+09:00",
+    "leadMin": 100
    }
   ]
  }
