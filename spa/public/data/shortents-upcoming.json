@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T01:37:15.663Z",
+ "builtAt": "2027-01-02T01:47:19.139Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,40 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "배우 박보영",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 10,
+   "press": 11,
+   "firstArticleAt": "2027-01-02T01:08:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "2027년 새해 첫 열애설 박보영♥공명…‘4살 연상연하’ 커플 탄생",
+     "press": "sports.donga.com",
+     "publishedAt": "2027-01-02T01:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001313561"
+    },
+    {
+     "title": "새해 첫 커플 탄생...'박보영♥공명', 크리스마스 이브도 함께 보내",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T01:44:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188404"
+    },
+    {
+     "title": "디스패치가 포착한 새해 첫 커플... 주인공은 '박보영♥공명'",
+     "press": "insight.co.kr",
+     "publishedAt": "2027-01-02T01:42:00.000Z",
+     "link": "https://www.insight.co.kr/news/588264"
+    }
+   ]
+  },
   {
    "keyword": "인천 음주운전 버스 추돌",
    "sources": [
@@ -49,17 +81,17 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 4,
+   "recent20": 3,
    "press": 8,
    "firstArticleAt": "2027-01-02T00:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인과 결혼",
-     "press": "stoo.com",
+     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인 연인과 백년가약",
+     "press": "insight.co.kr",
      "publishedAt": "2027-01-02T01:28:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110660579171"
+     "link": "https://www.insight.co.kr/news/588262"
     },
     {
      "title": "MC몽, 파경설 해프닝 딛고…오늘(2일) 비연예인 연인과 결혼",
@@ -68,80 +100,15 @@
      "link": "http://www.celuvmedia.com/article.php?aid=1798851879533668007"
     },
     {
-     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인 연인과 백년가약",
-     "press": "insight.co.kr",
+     "title": "MC몽, 파혼설 딛고 오늘(2일) 비연예인과 결혼",
+     "press": "stoo.com",
      "publishedAt": "2027-01-02T01:28:00.000Z",
-     "link": "https://www.insight.co.kr/news/588262"
+     "link": "http://www.stoo.com/article.php?aid=110660579171"
     }
    ]
   },
   {
-   "keyword": "더 시즌즈 현봉식 립싱크",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-02T00:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임영웅, '더 시즌즈'서 24인 군무부터 발라드까지...전국투어 계획 공개",
-     "press": "nc.press",
-     "publishedAt": "2027-01-02T01:26:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=634417"
-    },
-    {
-     "title": "임영웅 통했다…‘더 시즌즈’ 자체 최고 시청률 2.6%",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-02T01:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005785902"
-    },
-    {
-     "title": "[영웅신문] 임영웅, '더 시즌즈' 24人 밴드·댄서와 펼친 콘서트급 무대...",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T00:58:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316340"
-    }
-   ]
-  },
-  {
-   "keyword": "리센느 110만 원 초호화 코스",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T00:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“한끼에 110만 원” 리센느, 출세했다‥결국 개인카드 꺼낸 대표 ‘왜...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2027-01-02T01:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003816691"
-    },
-    {
-     "title": "얼마나 잘나가길래 한 끼에 110만원을 태워…리센느, 대표 사비로 초호...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-02T00:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791537"
-    },
-    {
-     "title": "리센느, 가오슝에서 특별한 하루…110만원 초호화 코스 요리에 야시장까...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2027-01-02T00:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000765387"
-    }
-   ]
-  },
-  {
-   "keyword": "IOC 위원장, 경기력으로 경쟁해야",
+   "keyword": "코번트리 IOC 위원장, 경기력으로 경쟁해야",
    "sources": [
     "nate"
    ],
@@ -169,6 +136,102 @@
      "press": "isplus.com",
      "publishedAt": "2027-01-02T00:48:00.000Z",
      "link": "https://m.sports.naver.com/general/article/241/0003549521"
+    }
+   ]
+  },
+  {
+   "keyword": "드레스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T00:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 채원빈 '블랙앤화이트 튜브톱 드레스...청순 여신 미모'",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-02T01:42:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794290"
+    },
+    {
+     "title": "[포토] 장나라 '세련된 숏컷 헤어와 시크한 올블랙 드레스룩'",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-02T01:38:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794288"
+    },
+    {
+     "title": "'겨울 쿨톤 여신 강림'⋯임지연, 환상적인 실루엣 스팽글 드레스 자태 ...",
+     "press": "inews24.com",
+     "publishedAt": "2027-01-02T01:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/031/0001088853"
+    }
+   ]
+  },
+  {
+   "keyword": "리센느 110만 원 초호화 코스",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T00:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“한끼에 110만 원” 리센느, 출세했다‥결국 개인카드 꺼낸 대표 ‘왜...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2027-01-02T01:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003816691"
+    },
+    {
+     "title": "얼마나 잘나가길래 한 끼에 110만원을 태워…리센느, 대표 사비로 초호...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-02T00:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791537"
+    },
+    {
+     "title": "'전참시' 리센느, 가오슝 나들이 공개…초호화 만찬부터 야시장까지",
+     "press": "gpkorea.com",
+     "publishedAt": "2027-01-02T00:18:00.000Z",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=150152"
+    }
+   ]
+  },
+  {
+   "keyword": "공명 너의 그라운드 복귀",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T01:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "새해 첫 커플 탄생...'박보영♥공명', 크리스마스 이브도 함께 보내",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T01:44:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188404"
+    },
+    {
+     "title": "키스오브라이프 벨, ‘너의 그라운드’ OST 가창…다시 시작된 첫사랑",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2027-01-02T01:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001413521"
+    },
+    {
+     "title": "'너의 그라운드' 시청률 1.9%…한효주, 공명 재기 도와 9개 구단 영입 경...",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T01:10:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316349"
     }
    ]
   },
@@ -205,73 +268,41 @@
    ]
   },
   {
-   "keyword": "드레스",
+   "keyword": "이란 미국 재공격 경고",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T00:24:00.000Z",
+   "articles90": 4,
+   "recent20": 3,
+   "press": 2,
+   "firstArticleAt": "2027-01-02T00:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'겨울 쿨톤 여신 강림'⋯임지연, 환상적인 실루엣 스팽글 드레스 자태 ...",
-     "press": "inews24.com",
-     "publishedAt": "2027-01-02T01:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/031/0001088853"
+     "title": "[美 이란 재공격] 이란, 작전명 ‘명백한 승리’ 반격…중동 전역 폭발...",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420071?sid=104"
     },
     {
-     "title": "엄지원, 등 훤히 드러낸 드레스 자태…늘씬한 뒤태 [N샷]",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T00:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009377322"
+     "title": "[美 이란 재공격]UAE·이라크·요르단 등서 폭음…\"불길엔 국경 없다\"",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T01:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420055?sid=104"
     },
     {
-     "title": "51세 한고은, \"군살이 1도 없네\" 백리스 드레스로 드러낸 '뼈말라' 뒤태...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2027-01-02T00:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000646457"
-    }
-   ]
-  },
-  {
-   "keyword": "나 혼자 산다 이엘",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T00:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"1인가구, 15년 차\" 이엘, '나혼자산다' 등판에 金 예능 1위",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2027-01-02T00:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058824"
-    },
-    {
-     "title": "‘고교 자퇴→성균관대’ 이엘, 그사이 잠시 쉬었다…‘0.5배속’으로 ...",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-02T00:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001152132"
-    },
-    {
-     "title": "이엘, 라디오 DJ로 달라진 일상…서범준은 사우나에 푹 빠졌다",
-     "press": "sportsworldi.com",
-     "publishedAt": "2027-01-02T00:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000765384"
+     "title": "트럼프, 이란 재공습 노림수는…협상 돌파구? 폭주의 신호탄?",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T01:31:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000038"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 801,
+  "flagged": 805,
   "matched": 382,
   "avgLeadMin": 524,
   "recent": [
