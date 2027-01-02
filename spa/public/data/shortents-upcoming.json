@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T07:59:49.456Z",
+ "builtAt": "2027-01-02T08:09:52.624Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,130 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "정부 최고가격제 재도입 검토",
+   "keyword": "휘발유 최고가격제 재도입",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 47,
-   "recent20": 25,
-   "press": 45,
+   "articles90": 55,
+   "recent20": 11,
+   "press": 51,
    "firstArticleAt": "2027-01-02T07:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "휘발유 최고가격제 해제 하루 만에… 美·이스라엘 이란 공습에 재도입...",
-     "press": "segyebiz.com",
-     "publishedAt": "2027-01-02T07:58:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20270102505448?OutUrl=naver"
+     "title": "숨 돌린 지 하루 만에…정유사, 휘발유 가격 규제 다시 받나",
+     "press": "dailian.co.kr",
+     "publishedAt": "2027-01-02T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003173324?sid=101"
     },
     {
-     "title": "휘발유 최고가격제 해제 하루 만에 원점으로 … 정부 \"재도입 검토\" [이...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2027-01-02T07:56:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250046.html"
+     "title": "정부 \"국제유가 급등시 휘발유 최고가격제 다시 도입\"",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2027-01-02T08:06:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=925903"
     },
     {
-     "title": "새해 첫날부터 '고유가 복병'..정부 \"휘발유 최고가 재도입도 검토\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T07:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455214?sid=101"
+     "title": "정부, 이란 공습 재개에 '휘발유 최고가격제' 재도입 검토…해제 하루 ...",
+     "press": "pointe.co.kr",
+     "publishedAt": "2027-01-02T08:04:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=90015"
     }
    ]
   },
   {
-   "keyword": "이란 대통령 파괴적 대응",
+   "keyword": "이란 대통령 침략자들에",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 41,
-   "recent20": 3,
-   "press": 37,
-   "firstArticleAt": "2027-01-02T06:37:00.000Z",
+   "articles90": 45,
+   "recent20": 5,
+   "press": 41,
+   "firstArticleAt": "2027-01-02T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이란 대통령 \"미국·이스라엘 공격에 파괴적 보복 대응할 것\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2027-01-02T07:56:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128239"
+     "title": "이란 대통령 \"침략자들에 대한 대응 파괴적일 것\"",
+     "press": "namdonews.com",
+     "publishedAt": "2027-01-02T08:06:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=933644"
     },
     {
-     "title": "이란 대통령, 美·이스라엘 공습에 보복 경고…“과거와 마찬가지로 성...",
-     "press": "g-enews.com",
-     "publishedAt": "2027-01-02T07:50:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202701021644031503b065b72042_1"
+     "title": "페제시키안 이란 대통령 “침략자들에 파괴적으로 대응할 것”",
+     "press": "viva100.com",
+     "publishedAt": "2027-01-02T08:02:00.000Z",
+     "link": "https://www.viva100.com/article/20270102500221"
     },
     {
-     "title": "이란 대통령 \"美·이스라엘, 이란 굴복시키려 해…파괴적 대응 나설 것...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2027-01-02T07:42:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452223"
+     "title": "트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도(종합3보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2027-01-02T08:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016532331?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이란 공습 재개",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 56,
+   "recent20": 18,
+   "press": 40,
+   "firstArticleAt": "2027-01-02T07:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국, 이란 압박 수위 높여…이란 \"침략에 대응\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T08:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942148?sid=104"
+    },
+    {
+     "title": "휘발유 최고가격제 해제 이틀 만에 재도입 검토…중동발 유가 공습 비상",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2027-01-02T08:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002744375?sid=101"
+    },
+    {
+     "title": "이란, 8개국 전략시설 타격 주장… 중동 전역 확전 우려",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T08:06:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463083"
+    }
+   ]
+  },
+  {
+   "keyword": "제주 특별재난지역 선포",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2027-01-02T07:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "기름피해 제주 해안 3544㏊…특별재난지역 선포 건의",
+     "press": "jejumaeil.net",
+     "publishedAt": "2027-01-02T08:08:00.000Z",
+     "link": "https://www.jejumaeil.net/news/articleView.html?idxno=408298"
+    },
+    {
+     "title": "제주 폐유 현장 찾은 한준호 장관 “모든 지원 아끼지 않을 것”",
+     "press": "ichannela.com",
+     "publishedAt": "2027-01-02T08:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000372663?sid=100"
+    },
+    {
+     "title": "제주 벙커C유 오염 확산…특별재난지역 선포 요청",
+     "press": "4th.kr",
+     "publishedAt": "2027-01-02T07:54:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125376"
     }
    ]
   },
@@ -79,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2027-01-02T06:31:00.000Z",
+   "articles90": 23,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2027-01-02T06:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -93,63 +157,37 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004018927?sid=102"
     },
     {
-     "title": "영하권 서울 도심서 '조희대 탄핵' 찬반 맞불 집회",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2027-01-02T07:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124993?sid=102"
-    },
-    {
      "title": "장동혁, 이재명 대통령에 '패륜' 발언…대법원장 탄핵 기각 촉구",
      "press": "topstarnews.net",
      "publishedAt": "2027-01-02T07:54:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316531"
+    },
+    {
+     "title": "영하권 서울 도심서 '조희대 탄핵' 찬반 맞불 집회",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2027-01-02T07:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124993?sid=102"
     }
    ]
   },
   {
-   "keyword": "한준호 장관, 제주 기름유출 대응",
+   "keyword": "김규하 합참의장 최전방 점검",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 2,
    "press": 10,
-   "firstArticleAt": "2027-01-02T07:00:00.000Z",
+   "firstArticleAt": "2027-01-02T06:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "제주 벙커C유 오염 확산…특별재난지역 선포 요청",
-     "press": "4th.kr",
-     "publishedAt": "2027-01-02T07:54:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125376"
+     "title": "김규하 합참의장, 새해 첫 최전방 부대 점검…\"적 도발 시 단호히 대응...",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2027-01-02T08:04:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128240"
     },
-    {
-     "title": "제주 유조선 기름 유출 피해 확산…특별재난지역 선포 건의",
-     "press": "kado.net",
-     "publishedAt": "2027-01-02T07:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000220169?sid=100"
-    },
-    {
-     "title": "제주 마을어장까지 밀려든 기름…제주도, 특별재난지역 선포 건의",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T07:46:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798981"
-    }
-   ]
-  },
-  {
-   "keyword": "김규하 합참의장 동부전선 점검",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2027-01-02T06:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "김규하 합참의장, 새해 첫 최전방 대비태세 점검…“적 도발 시 현장에...",
      "press": "ekn.kr",
@@ -161,76 +199,38 @@
      "press": "daejonilbo.com",
      "publishedAt": "2027-01-02T07:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/656/0000197232?sid=102"
-    },
-    {
-     "title": "김규하 합참의장, 새해 첫 전방 점검은 동부전선 GP·GOP… \"현장서 작전...",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-02T07:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000128"
     }
    ]
   },
   {
-   "keyword": "이주영 국내선수 3점슛",
+   "keyword": "이주영 3점슛 데뷔 기록",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 9,
+   "recent20": 4,
+   "press": 7,
    "firstArticleAt": "2027-01-02T06:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[프로농구] '슈퍼루키' 이주영 데뷔 후 9경기 연속 두 자릿수 득점...한...",
+     "press": "hidomin.com",
+     "publishedAt": "2027-01-02T08:08:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=736275"
+    },
+    {
+     "title": "슈퍼루키 넘어 이제는 ‘대구 슈퍼스타’…이주영 위닝샷 가스공사 4연...",
+     "press": "kukinews.com",
+     "publishedAt": "2027-01-02T08:04:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202701020011?mtm_campaign=naver"
+    },
+    {
      "title": "이주영 20점 결승포…가스공사 4연승 질주",
      "press": "topstarnews.net",
      "publishedAt": "2027-01-02T07:52:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316530"
-    },
-    {
-     "title": "'[AI상보] '이주영 결승 득점' 가스공사, KT 꺾고 4연승…2위 삼성 반 경...",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-02T07:39:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000133"
-    },
-    {
-     "title": "'브룩스 더블더블' 소노, KCC 95-75 대파…'이주영 결승득점' 가스공사 ...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T07:30:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/422/0000942136"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 공습 재개 관심",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T06:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'공습 재개' 민간인 희생 속출...미 민주 \"트럼프, 통제불능\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2027-01-02T07:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001985197?sid=104"
-    },
-    {
-     "title": "미군, 이란 공습에 '모든 폭탄의 어머니' MOAB 투하…확전 우려(종합)",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2027-01-02T06:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005863474?sid=104"
-    },
-    {
-     "title": "기름값이 가려온 인플레 … 새해 덮친 긴축 공포 [이란戰 재점화]",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2027-01-02T06:48:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250042.html"
     }
    ]
   },
@@ -270,10 +270,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 888,
-  "matched": 430,
-  "avgLeadMin": 582,
+  "flagged": 893,
+  "matched": 434,
+  "avgLeadMin": 606,
   "recent": [
+   {
+    "keyword": "김민석 징계 기각된 민주당",
+    "hitKeyword": "미 민주당 탄핵안 예고",
+    "hitAt": "2027-01-02T17:00:00+09:00",
+    "leadMin": 6291
+   },
+   {
+    "keyword": "미 민주당 쿠바 추가공격 금지",
+    "hitKeyword": "미 민주당 탄핵안 예고",
+    "hitAt": "2027-01-02T17:00:00+09:00",
+    "leadMin": 4791
+   },
+   {
+    "keyword": "문재인 사저 예방한 민주당",
+    "hitKeyword": "미 민주당 탄핵안 예고",
+    "hitAt": "2027-01-02T17:00:00+09:00",
+    "leadMin": 1319
+   },
+   {
+    "keyword": "비트코인",
+    "hitKeyword": "비트코인 이더리움 급락",
+    "hitAt": "2027-01-02T17:00:00+09:00",
+    "leadMin": 302
+   },
    {
     "keyword": "그라운드 공명, 한효주 복귀 결정",
     "hitKeyword": "공명 한효주 계약 난관",
@@ -309,30 +333,6 @@
     "hitKeyword": "김지원 새해 인사",
     "hitAt": "2027-01-02T16:00:00+09:00",
     "leadMin": 21
-   },
-   {
-    "keyword": "이정현 박철우 여운국 성창익 후보",
-    "hitKeyword": "전북 현대 박철우 영입",
-    "hitAt": "2027-01-02T15:30:00+09:00",
-    "leadMin": 6825
-   },
-   {
-    "keyword": "미국 이란 공습",
-    "hitKeyword": "이란 공습 복수 경고",
-    "hitAt": "2027-01-02T15:30:00+09:00",
-    "leadMin": 21
-   },
-   {
-    "keyword": "미국 이스라엘 이란 공습",
-    "hitKeyword": "이란 공습 복수 경고",
-    "hitAt": "2027-01-02T15:30:00+09:00",
-    "leadMin": 11
-   },
-   {
-    "keyword": "전북 박철우 영입",
-    "hitKeyword": "전북 현대 박철우 영입",
-    "hitAt": "2027-01-02T15:30:00+09:00",
-    "leadMin": 1
    }
   ]
  }
