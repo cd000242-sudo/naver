@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T11:21:07.245Z",
+ "builtAt": "2027-01-02T11:31:11.690Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,63 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 2,
-   "press": 25,
-   "firstArticleAt": "2027-01-02T09:55:00.000Z",
+   "articles90": 23,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2027-01-02T10:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 이란 공습에 정부 비상 대응…24시간 점검체계 가동",
+     "press": "ziksir.com",
+     "publishedAt": "2027-01-02T11:30:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=159304"
+    },
+    {
+     "title": "정부, 이란 공습 재개에 유가·금융시장 24시간 점검…급변시 신속 조치",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T11:22:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188471"
+    },
     {
      "title": "트럼프 이란 공습 재개… 환율·유가·물류비 다시 출렁이나",
      "press": "weeklytrade.co.kr",
      "publishedAt": "2027-01-02T11:16:00.000Z",
      "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102993"
+    }
+   ]
+  },
+  {
+   "keyword": "정부 24시간 점검체계",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2027-01-02T10:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 이란 공습에 정부 비상 대응…24시간 점검체계 가동",
+     "press": "ziksir.com",
+     "publishedAt": "2027-01-02T11:30:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=159304"
+    },
+    {
+     "title": "정부, 이란 공습 재개에 유가·금융시장 24시간 점검…급변시 신속 조치",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T11:22:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188471"
     },
     {
      "title": "美 이란공격 재개에…정부 \"금융시장 24시간 점검체계 가동\"",
      "press": "kookje.co.kr",
      "publishedAt": "2027-01-02T11:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000165552?sid=101"
-    },
-    {
-     "title": "정부, 이란 사태에 유가·금융시장 24시간 점검…휘발유 최고가격제 재...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2027-01-02T10:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005863502?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "긴급 NSC 실무조정회의",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2027-01-02T09:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이란 공습에 청와대 긴급 NSC 회의…교민·기업·선박 안전 점검",
-     "press": "kukinews.com",
-     "publishedAt": "2027-01-02T11:02:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202701020015?mtm_campaign=naver"
-    },
-    {
-     "title": "靑 안보실, 美 이란 공습에 NSC…\"우리 국민 안전 최우선\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2027-01-02T10:34:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101593"
-    },
-    {
-     "title": "안보실, 이란 공습에 긴급 NSC 실무조정회의…국민·기업·선박 안전 점...",
-     "press": "gokorea.kr",
-     "publishedAt": "2027-01-02T10:26:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891278"
     }
    ]
   },
@@ -81,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 5,
+   "recent20": 2,
    "press": 10,
    "firstArticleAt": "2027-01-02T10:05:00.000Z",
    "exclusive": false,
@@ -108,14 +107,47 @@
    ]
   },
   {
+   "keyword": "긴급 NSC 실무조정회의",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2027-01-02T10:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "청와대, 긴급 NSC 실무조정회의…\"국민·기업·선박 안전 최우선 점검\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-02T11:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414841?sid=100"
+    },
+    {
+     "title": "이란 공습에 청와대 긴급 NSC 회의…교민·기업·선박 안전 점검",
+     "press": "kukinews.com",
+     "publishedAt": "2027-01-02T11:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202701020015?mtm_campaign=naver"
+    },
+    {
+     "title": "靑 안보실, 美 이란 공습에 NSC…\"우리 국민 안전 최우선\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2027-01-02T10:34:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101593"
+    }
+   ]
+  },
+  {
    "keyword": "결혼과 허경환",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 9,
    "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2027-01-02T09:54:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2027-01-02T10:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2027-01-02T10:01:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T10:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,34 +204,34 @@
    ]
   },
   {
-   "keyword": "삼성 사장단 만찬",
+   "keyword": "가처분",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T09:52:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T10:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재용 회장, 새해 첫 행보는 사장단 신년 만찬…올해 경영 구상 논의 ...",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T11:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377639?sid=101"
+     "title": "민주 \"가처분 검토, 시간끌기\"...국힘 장외서 \"탄핵 즉각 기각\"",
+     "press": "mbn.co.kr",
+     "publishedAt": "2027-01-02T10:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001985226?sid=100"
     },
     {
-     "title": "삼성전자, 부문간 성과급 갈등 폭발⋯DX노조, 연초부터 강경 투쟁",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2027-01-02T10:36:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603317"
+     "title": "조희대 가처분 검토 놓고 공방…\"노골적 시간끌기\" vs \"방어권\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-02T10:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000528511?sid=100"
     },
     {
-     "title": "[포토] 신년 맞아 삼성 사장단 만찬",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T10:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463099"
+     "title": "탄핵소추단 \"노골적 시간 끌기\"…조희대 측 가처분 검토 비판",
+     "press": "gokorea.kr",
+     "publishedAt": "2027-01-02T10:30:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891279"
     }
    ]
   },
@@ -234,11 +266,43 @@
      "link": "https://www.etoday.co.kr/news/view/2667635"
     }
    ]
+  },
+  {
+   "keyword": "삼성 사장단 만찬",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T10:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재용 회장, 새해 첫 행보는 사장단 신년 만찬…올해 경영 구상 논의 ...",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T11:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377639?sid=101"
+    },
+    {
+     "title": "삼성전자, 부문간 성과급 갈등 폭발⋯DX노조, 연초부터 강경 투쟁",
+     "press": "autodaily.co.kr",
+     "publishedAt": "2027-01-02T10:36:00.000Z",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603317"
+    },
+    {
+     "title": "[포토] 신년 맞아 삼성 사장단 만찬",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T10:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463099"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 931,
+  "flagged": 932,
   "matched": 473,
   "avgLeadMin": 669,
   "recent": [
