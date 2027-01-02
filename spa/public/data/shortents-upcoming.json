@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T11:51:19.284Z",
+ "builtAt": "2027-01-02T12:01:23.461Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "정부 유가 금융시장 점검",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2027-01-02T10:22:00.000Z",
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2027-01-02T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,34 +43,130 @@
    ]
   },
   {
-   "keyword": "정부 휘발유 가격제 재도입 논의",
+   "keyword": "1257회 로또 당첨 번호",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 8,
+   "press": 8,
+   "firstArticleAt": "2027-01-02T11:40:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제1257회 로또 당첨번호조회…1등 '3·6·15·25·35·42' 보너스 '21'",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-02T11:58:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640765"
+    },
+    {
+     "title": "1257회 로또 1등번호 당첨자 10명...31억씩 배당",
+     "press": "headlinejeju.co.kr",
+     "publishedAt": "2027-01-02T11:56:00.000Z",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604793"
+    },
+    {
+     "title": "로또 1257회 1등당첨번호조회 공식발표",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T11:56:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3799055"
+    }
+   ]
+  },
+  {
+   "keyword": "이스라엘군 대규모 공습 중",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2027-01-02T10:24:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2027-01-02T11:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정부, 이란 공습 여파 휘발유 최고가격제 재도입 검토",
-     "press": "kukinews.com",
-     "publishedAt": "2027-01-02T11:40:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202701020017?mtm_campaign=naver"
+     "title": "미국·이스라엘, 이란 나탄즈·포르도 핵시설 잇따라 공습(종합)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2027-01-02T11:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005863514?sid=104"
     },
     {
-     "title": "美, 이란 재공습…휘발유 최고가격제 부활 검토",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2027-01-02T11:38:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309995"
+     "title": "이스라엘군, 이란 나탄즈 우라늄 농축 시설 집중 공습 진행 중",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-02T11:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627706?sid=104"
+    },
+    {
+     "title": "이스라엘군 \"이란 나탄즈 핵시설에 공습\"…모즈타바 사망설 나와",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-02T11:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627705?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "권대영 차관 중동상황 점검",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2027-01-02T10:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정부, 24시간 점검체계 가동…“시장 급변하면 신속 조치”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2027-01-02T11:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001215302?sid=100"
     },
     {
      "title": "정부, 이란 재공습에 24시간 경제 점검체계 가동…휘발유 최고가격제 재...",
      "press": "mediafine.co.kr",
      "publishedAt": "2027-01-02T11:34:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97887"
+    },
+    {
+     "title": "정부, 美 이란 공습에 비상 대응…24시간 점검체계 가동",
+     "press": "ziksir.com",
+     "publishedAt": "2027-01-02T11:30:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=159304"
+    }
+   ]
+  },
+  {
+   "keyword": "긴급 NSC 실무조정회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T10:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "靑, 이란 공습 재개에 긴급 NSC 회의… 국민 안전·경제 영향 점검(종합...",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T12:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463104"
+    },
+    {
+     "title": "국가안보실, 중동 상황 관련 '긴급 NSC 실무조정회의' 개최",
+     "press": "etnews.com",
+     "publishedAt": "2027-01-02T11:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003502968?sid=100"
+    },
+    {
+     "title": "청와대, 긴급 NSC 실무조정회의…\"국민·기업·선박 안전 최우선 점검\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-02T11:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414841?sid=100"
     }
    ]
   },
@@ -79,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T10:22:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,47 +203,15 @@
    ]
   },
   {
-   "keyword": "긴급 NSC 실무조정회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T10:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청와대, 긴급 NSC 실무조정회의…\"국민·기업·선박 안전 최우선 점검\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-02T11:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414841?sid=100"
-    },
-    {
-     "title": "이란 공습에 청와대 긴급 NSC 회의…교민·기업·선박 안전 점검",
-     "press": "kukinews.com",
-     "publishedAt": "2027-01-02T11:02:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202701020015?mtm_campaign=naver"
-    },
-    {
-     "title": "靑 안보실, 美 이란 공습에 NSC…\"우리 국민 안전 최우선\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2027-01-02T10:34:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101593"
-    }
-   ]
-  },
-  {
    "keyword": "가처분",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T10:23:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2027-01-02T10:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -170,107 +234,11 @@
      "link": "https://n.news.naver.com/mnews/article/437/0000528511?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "1257회 로또 당첨 번호",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 4,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T11:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "1257회 로또당첨번호조회, 34번 188회 역대 최다",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T11:46:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316695"
-    },
-    {
-     "title": "1257회 로또당첨번호조회, 1등 번호·보너스 공개",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T11:42:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316685"
-    },
-    {
-     "title": "로또 당첨번호 조회 1257회",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2027-01-02T11:40:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701020113"
-    }
-   ]
-  },
-  {
-   "keyword": "김장훈 제주 방제",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T10:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'기름 유출' 제주 찾은 김장훈…방제 인력에 도시락 200개 전달",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-02T11:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528516?sid=102"
-    },
-    {
-     "title": "'제주 기름 오염' 성산까지 방제구역 확대…강추위·인력부족 이중고",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-02T10:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661183?sid=102"
-    },
-    {
-     "title": "기름 범벅 된 제주 해안…김장훈도 두 팔 걷었다",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-02T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278250?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 장관 제주 점검",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T10:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "제주도, 특별재난지역 선포 건의…행안부 \"적극 검토\"",
-     "press": "jejudomin.co.kr",
-     "publishedAt": "2027-01-02T10:56:00.000Z",
-     "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403899"
-    },
-    {
-     "title": "한준호 장관, 제주 기름 유출 현장 찾아...방제 작업 참여",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T10:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455267?sid=102"
-    },
-    {
-     "title": "한준호 행안부 장관, 디엘 앰버호 기름유출 피해 제주 긴급 방문... 새해...",
-     "press": "public25.com",
-     "publishedAt": "2027-01-02T10:28:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=61582"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 938,
+  "flagged": 940,
   "matched": 476,
   "avgLeadMin": 674,
   "recent": [
