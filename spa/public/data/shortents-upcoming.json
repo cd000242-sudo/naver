@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T01:07:03.488Z",
+ "builtAt": "2027-01-02T01:17:06.845Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 12,
    "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2027-01-01T23:44:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2027-01-01T23:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "‘옥탑방의 문제아들’ 노현정, “공부하세요” 하던 얼음공주가 20년 ...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T01:14:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188402"
+    },
+    {
+     "title": "'현대家 며느리' 노현정, KBS '옥문아' 출연...20년 만에 친정 나들이",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-02T01:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627642?sid=103"
+    },
     {
      "title": "노현정, 20년 만에 친정 복귀…첫 방송은 ‘옥문아’",
      "press": "enews.imbc.com",
      "publishedAt": "2027-01-02T01:02:00.000Z",
      "link": "https://m.entertain.naver.com/article/408/0000333304"
-    },
-    {
-     "title": "노현정, 3년의 전성기·20년의 공백기..'현대가 며느리' 옷 입은 아나테...",
-     "press": "osen.co.kr",
-     "publishedAt": "2027-01-02T01:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005661185"
-    },
-    {
-     "title": "'현대家 며느리' 노현정, 20년 만에 친정 KBS 복귀…1월 중 '옥문아' 출격",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T00:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009377319"
     }
    ]
   },
@@ -47,24 +47,24 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2027-01-01T23:38:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2027-01-01T23:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“한끼에 110만 원” 리센느, 출세했다‥결국 개인카드 꺼낸 대표 ‘왜...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2027-01-02T01:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003816691"
+    },
     {
      "title": "얼마나 잘나가길래 한 끼에 110만원을 태워…리센느, 대표 사비로 초호...",
      "press": "tenasia.co.kr",
      "publishedAt": "2027-01-02T00:30:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000791537"
-    },
-    {
-     "title": "'전참시' 리센느, 가오슝 나들이 공개…초호화 만찬부터 야시장까지",
-     "press": "gpkorea.com",
-     "publishedAt": "2027-01-02T00:18:00.000Z",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=150152"
     },
     {
      "title": "리센느, 가오슝에서 특별한 하루…110만원 초호화 코스 요리에 야시장까...",
@@ -75,14 +75,46 @@
    ]
   },
   {
+   "keyword": "결혼합니다 MC몽 결혼",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T23:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "MC몽, 파혼설 해킹 해프닝 딛고 오늘(2일) 비연예인 연인과 결혼",
+     "press": "isplus.com",
+     "publishedAt": "2027-01-02T01:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003549524"
+    },
+    {
+     "title": "'파혼설' MC몽, 오늘(2일) 호텔서 ♥비연예인과 결혼…예식은 비공개로...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-02T00:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791540"
+    },
+    {
+     "title": "오늘(2일) 결혼하는 MC몽, 파혼설에 “해킹” 주장",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2027-01-02T00:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000528470"
+    }
+   ]
+  },
+  {
    "keyword": "나 혼자 산다 이엘",
    "sources": [
     "daum"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T23:41:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T23:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,44 +139,12 @@
    ]
   },
   {
-   "keyword": "결혼합니다 MC몽 결혼",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2027-01-01T23:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'파혼설' MC몽, 오늘(2일) 호텔서 ♥비연예인과 결혼…예식은 비공개로...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-02T00:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791540"
-    },
-    {
-     "title": "오늘(2일) 결혼하는 MC몽, 파혼설에 “해킹” 주장",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-02T00:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000528470"
-    },
-    {
-     "title": "MC몽, 오늘(2일) 비공개 결혼…파혼설 해프닝도",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-02T00:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005785898"
-    }
-   ]
-  },
-  {
    "keyword": "IOC 위원장 무관하게",
    "sources": [
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2027-01-01T23:48:00.000Z",
    "exclusive": false,
@@ -176,7 +176,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2027-01-02T00:33:00.000Z",
    "exclusive": false,
@@ -208,7 +208,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2027-01-02T00:24:00.000Z",
    "exclusive": false,
