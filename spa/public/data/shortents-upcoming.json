@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T08:09:52.624Z",
+ "builtAt": "2027-01-02T08:19:56.321Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,45 +15,51 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 55,
-   "recent20": 11,
-   "press": 51,
+   "articles90": 60,
+   "recent20": 12,
+   "press": 54,
    "firstArticleAt": "2027-01-02T07:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "숨 돌린 지 하루 만에…정유사, 휘발유 가격 규제 다시 받나",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-02T08:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173324?sid=101"
+     "title": "정부, 유가 급등 시 휘발유 최고가격제 재도입 검토",
+     "press": "getnews.co.kr",
+     "publishedAt": "2027-01-02T08:18:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892705"
     },
     {
-     "title": "정부 \"국제유가 급등시 휘발유 최고가격제 다시 도입\"",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2027-01-02T08:06:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=925903"
+     "title": "[속보] 정부 “국제유가 급등시, 휘발유 최고가격제 재도입 검토”",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T08:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/024/0000110769?sid=101"
     },
     {
-     "title": "정부, 이란 공습 재개에 '휘발유 최고가격제' 재도입 검토…해제 하루 ...",
-     "press": "pointe.co.kr",
-     "publishedAt": "2027-01-02T08:04:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=90015"
+     "title": "미·이스라엘 이란 공습 여파 촉각…정부, 휘발유 가격 상한제 재검토",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2027-01-02T08:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000567319?sid=101"
     }
    ]
   },
   {
-   "keyword": "이란 대통령 침략자들에",
+   "keyword": "이란 대통령 보복 대응",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 45,
-   "recent20": 5,
-   "press": 41,
-   "firstArticleAt": "2027-01-02T06:40:00.000Z",
+   "articles90": 40,
+   "recent20": 7,
+   "press": 35,
+   "firstArticleAt": "2027-01-02T06:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이란 대통령 \"침략자들에 파괴적 대응… 이란 국민 굴복 못 시켜\"",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T08:10:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463076"
+    },
     {
      "title": "이란 대통령 \"침략자들에 대한 대응 파괴적일 것\"",
      "press": "namdonews.com",
@@ -61,45 +67,7 @@
      "link": "https://www.namdonews.com/news/articleView.html?idxno=933644"
     },
     {
-     "title": "페제시키안 이란 대통령 “침략자들에 파괴적으로 대응할 것”",
-     "press": "viva100.com",
-     "publishedAt": "2027-01-02T08:02:00.000Z",
-     "link": "https://www.viva100.com/article/20270102500221"
-    },
-    {
-     "title": "트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도(종합3보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2027-01-02T08:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016532331?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 공습 재개",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 56,
-   "recent20": 18,
-   "press": 40,
-   "firstArticleAt": "2027-01-02T07:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국, 이란 압박 수위 높여…이란 \"침략에 대응\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T08:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000942148?sid=104"
-    },
-    {
-     "title": "휘발유 최고가격제 해제 이틀 만에 재도입 검토…중동발 유가 공습 비상",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-02T08:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744375?sid=101"
-    },
-    {
-     "title": "이란, 8개국 전략시설 타격 주장… 중동 전역 확전 우려",
+     "title": "이란, 8개국 미군기지 등 타격 주장… 중동 전역 확전 우려",
      "press": "newscj.com",
      "publishedAt": "2027-01-02T08:06:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3463083"
@@ -111,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 17,
    "recent20": 3,
-   "press": 16,
+   "press": 17,
    "firstArticleAt": "2027-01-02T07:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "제주 오염 방제 총력...정부 지원·시민 참여 호소",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-02T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455218?sid=102"
+    },
     {
      "title": "기름피해 제주 해안 3544㏊…특별재난지역 선포 건의",
      "press": "jejumaeil.net",
@@ -129,12 +103,6 @@
      "press": "ichannela.com",
      "publishedAt": "2027-01-02T08:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000372663?sid=100"
-    },
-    {
-     "title": "제주 벙커C유 오염 확산…특별재난지역 선포 요청",
-     "press": "4th.kr",
-     "publishedAt": "2027-01-02T07:54:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125376"
     }
    ]
   },
@@ -143,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 3,
+   "articles90": 13,
+   "recent20": 1,
    "press": 12,
-   "firstArticleAt": "2027-01-02T06:48:00.000Z",
+   "firstArticleAt": "2027-01-02T06:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "새해 첫 주말 영하 한파에도…'조희대 탄핵' 찬반 쪼개진 서울",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T08:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377566?sid=102"
+    },
     {
      "title": "한파 몰아친 새해 첫 주말, 서울 도심 곳곳서 ‘대법원장 탄핵’ 찬반 ...",
      "press": "chosun.com",
@@ -161,12 +135,6 @@
      "press": "topstarnews.net",
      "publishedAt": "2027-01-02T07:54:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316531"
-    },
-    {
-     "title": "영하권 서울 도심서 '조희대 탄핵' 찬반 맞불 집회",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2027-01-02T07:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124993?sid=102"
     }
    ]
   },
@@ -178,10 +146,16 @@
    "articles90": 10,
    "recent20": 2,
    "press": 10,
-   "firstArticleAt": "2027-01-02T06:46:00.000Z",
+   "firstArticleAt": "2027-01-02T07:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "합참의장, 새해 최전방 대비태세 점검…\"적 도발시 단호히 대응\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-02T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414831?sid=100"
+    },
     {
      "title": "김규하 합참의장, 새해 첫 최전방 부대 점검…\"적 도발 시 단호히 대응...",
      "press": "news.bbsi.co.kr",
@@ -193,12 +167,6 @@
      "press": "ekn.kr",
      "publishedAt": "2027-01-02T07:56:00.000Z",
      "link": "https://www.ekn.kr/web/view.php?key=20270102024380524"
-    },
-    {
-     "title": "김규하 합참의장, 새해 첫 최전방 점검…\"도발 시 단호히 대응\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2027-01-02T07:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000197232?sid=102"
     }
    ]
   },
@@ -207,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T06:42:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T07:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,18 +203,56 @@
    ]
   },
   {
+   "keyword": "주식",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T07:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지난해 마지막 달 서학개미, 美 주식보다 채권에 더 몰렸다",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-02T08:12:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640731"
+    },
+    {
+     "title": "\"주식 3천만원→1억\" 조현아, 재테크 노하우 밝혔다 [전참시]",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2027-01-02T08:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004137899"
+    },
+    {
+     "title": "[뉴욕증시 연간전망] 서학개미 미국 주식 223조원…2027년 S&P500 전망은 ...",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2027-01-02T07:18:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99630"
+    }
+   ]
+  },
+  {
    "keyword": "포항시",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 2,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 3,
    "firstArticleAt": "2027-01-02T07:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[주말 인터뷰]김병오 포항시수영연맹 회장 “아들 키우듯 포항지역 선수...",
+     "press": "yeongnam.com",
+     "publishedAt": "2027-01-02T08:16:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20270102020459558"
+    },
     {
      "title": "포항시, 희망찬 새해 일출 떠올라...강풍·한파 속 '호미곶 해맞이' 무사...",
      "press": "eroun.net",
@@ -258,19 +264,13 @@
      "press": "eroun.net",
      "publishedAt": "2027-01-02T07:54:00.000Z",
      "link": "https://www.eroun.net/news/articleView.html?idxno=101402"
-    },
-    {
-     "title": "포항시, 강풍·한파 속 호미곶 해맞이 안전관리 총력···1만8천여 명 방...",
-     "press": "dtnews24.com",
-     "publishedAt": "2027-01-02T07:26:00.000Z",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=819192"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 893,
+  "flagged": 895,
   "matched": 434,
   "avgLeadMin": 606,
   "recent": [
