@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T00:06:41.812Z",
+ "builtAt": "2027-01-02T00:16:45.151Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,12 +11,44 @@
  "measured": 22,
  "candidates": [
   {
+   "keyword": "美 이스라엘 이란 공격 재개",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 43,
+   "recent20": 10,
+   "press": 29,
+   "firstArticleAt": "2027-01-01T22:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이스라엘군 “이란 피해 갈수록 커질 것, 장기전도 준비됐다”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2027-01-02T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002744315?sid=104"
+    },
+    {
+     "title": "“임박한 건 없다”더니…트럼프, 하루 만에 이란 공습",
+     "press": "ekn.kr",
+     "publishedAt": "2027-01-02T00:10:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20270102028430500"
+    },
+    {
+     "title": "\"이란 핵시설 파괴·최고지도자 암살 목적\"…美·이스라엘, 이란 합동공...",
+     "press": "fnnews.com",
+     "publishedAt": "2027-01-02T00:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005627635?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "노현정, 20년 만에 KBS 옥문아 출연",
    "sources": [
     "signal.bz"
    ],
    "articles90": 21,
-   "recent20": 3,
+   "recent20": 1,
    "press": 21,
    "firstArticleAt": "2027-01-01T23:02:00.000Z",
    "exclusive": true,
@@ -48,30 +80,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 6,
-   "press": 10,
+   "articles90": 12,
+   "recent20": 5,
+   "press": 12,
    "firstArticleAt": "2027-01-01T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "곽노정 SK하이닉스 CEO, \"2027년 AI 변곡점…본원적 경쟁력·실행 속도로...",
+     "press": "popcornnews.net",
+     "publishedAt": "2027-01-02T00:06:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=146156"
+    },
+    {
+     "title": "곽노정 SK하이닉스 사장 “다시 긴장의 끈 조일 때”",
+     "press": "sedaily.com",
+     "publishedAt": "2027-01-02T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004698786?sid=101"
+    },
+    {
      "title": "[신년사]곽노정 SK하이닉스 사장 \"AI 변화 속도보다 더 빠르게 변화해야...",
      "press": "view.asiae.co.kr",
      "publishedAt": "2027-01-02T00:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005863420?sid=101"
-    },
-    {
-     "title": "SK하이닉스, 전략·영업 등 부서 그룹 본사로 이전 추진",
-     "press": "sentv.co.kr",
-     "publishedAt": "2027-01-02T00:02:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202701020005"
-    },
-    {
-     "title": "곽노정 SK하이닉스 대표 \"AI가 세상 바꾸는 속도보다 변화 빨라야\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-02T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462889?sid=101"
     }
    ]
   },
@@ -80,62 +112,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 6,
+   "articles90": 10,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2027-01-01T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "이엘, 라디오 DJ로 달라진 일상…서범준은 사우나에 푹 빠졌다",
+     "press": "sportsworldi.com",
+     "publishedAt": "2027-01-02T00:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000765384"
+    },
+    {
+     "title": "이엘, 고교 검정고시 고백…“남들이 가지 않는 길도 괜찮더라” (나혼...",
+     "press": "sports.donga.com",
+     "publishedAt": "2027-01-02T00:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001313557"
+    },
+    {
      "title": "'5년 만에 하차' 박하선 자리 꿰차더니…'나혼산'까지 접수한 이엘, 일상...",
      "press": "tenasia.co.kr",
      "publishedAt": "2027-01-02T00:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000791534"
-    },
-    {
-     "title": "이엘, 무명 땐 가구 살 돈 없어 스크랩만…인왕산 3층집엔 15년 모은 가...",
-     "press": "mk.co.kr",
-     "publishedAt": "2027-01-01T23:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001152131"
-    },
-    {
-     "title": "'나 혼자 산다' 시청률 6.2%…이엘 인왕산 새집 공개, 고양이 세 마리와...",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-01T23:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316319"
-    }
-   ]
-  },
-  {
-   "keyword": "그사친 박정수 벨기에",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 4,
-   "press": 5,
-   "firstArticleAt": "2027-01-01T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "그냥사람친구, 벨기에 초콜릿 3종 대결",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2027-01-01T23:54:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701020065"
-    },
-    {
-     "title": "김용건·박정수, 벨기에 사진 콘테스트 1등…초콜릿 획득 ('그사친')",
-     "press": "mhnse.com",
-     "publishedAt": "2027-01-01T23:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000503840"
-    },
-    {
-     "title": "'그냥사람친구' 벨기에 따로 여행, 시청률 동시간대 1위",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-01T23:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316320"
     }
    ]
   },
@@ -145,7 +145,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 4,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-01T23:48:00.000Z",
    "exclusive": false,
@@ -158,88 +158,23 @@
      "link": "https://www.bntnews.co.kr/article/view/bnt202701020065"
     },
     {
-     "title": "'그냥사람친구' 벨기에 따로 여행, 시청률 동시간대 1위",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-01T23:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316320"
-    },
-    {
      "title": "그냥사람친구, 벨기에 초콜릿→사진 콘테스트",
      "press": "bntnews.co.kr",
      "publishedAt": "2027-01-01T23:50:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202701020062"
-    }
-   ]
-  },
-  {
-   "keyword": "김희애 노상현 골드디거 로맨스",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'골드디거'김희애, 23살 연하남과 파격 티저 영상",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2027-01-01T23:52:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701020032"
     },
     {
-     "title": "“이게 15세?” 59세 김희애, 23살 후배와 파격 스킨십…티저부터 ‘술...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-01T23:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291310"
-    },
-    {
-     "title": "[신년기획]② 전지현·신민아·전도연·김희애⋯안방극장 별들의 귀환",
-     "press": "joynews24.com",
-     "publishedAt": "2027-01-01T23:00:00.000Z",
-     "link": "http://www.joynews24.com/view/9992467"
-    }
-   ]
-  },
-  {
-   "keyword": "너의 그라운드",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-01T22:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'너의 그라운드', 한숨 돌린 시청률 부진...자체 최고 1.9% [종합]",
-     "press": "ize.co.kr",
-     "publishedAt": "2027-01-01T23:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000022069"
-    },
-    {
-     "title": "'너의 그라운드' 공명, 미라클즈 복귀→첫사랑 한효주와 로맨스 시동",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-01T22:42:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794233"
-    },
-    {
-     "title": "한효주 어쩌나…또 지상파 1%대 굴욕 썼다, '너의 그라운드' 3회째 2% 벽...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-01T22:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791524"
+     "title": "'그냥사람친구' 벨기에 따로 여행, 시청률 동시간대 1위",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-01T23:50:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316320"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 786,
+  "flagged": 787,
   "matched": 371,
   "avgLeadMin": 509,
   "recent": [
