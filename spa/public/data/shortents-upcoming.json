@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T10:50:55.087Z",
+ "builtAt": "2027-01-02T11:00:59.144Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,18 +15,18 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 3,
+   "articles90": 28,
+   "recent20": 1,
    "press": 24,
    "firstArticleAt": "2027-01-02T09:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "연휴 끝나면 중동발 충격 몰려오나…정부, 유가·금융시장 긴급 점검",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-02T10:40:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000196"
+     "title": "정부, 이란 사태에 유가·금융시장 24시간 점검…휘발유 최고가격제 재...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2027-01-02T10:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005863502?sid=101"
     },
     {
      "title": "정부, 유가·금융시장 24시간 점검…휘발유 최고가격제 재도입 검토",
@@ -35,23 +35,54 @@
      "link": "https://www.kbmaeil.com/article/20270102500151"
     },
     {
-     "title": "정부, 휘발유 최고가격제 재도입 검토…중동 전운에 비상대응 돌입",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-02T10:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173335?sid=101"
+     "title": "연휴 끝나면 중동발 충격 몰려오나…정부, 유가·금융시장 긴급 점검",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T10:40:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000196"
+    }
+   ]
+  },
+  {
+   "keyword": "정부 24시간 점검체계",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 24,
+   "recent20": 1,
+   "press": 21,
+   "firstArticleAt": "2027-01-02T09:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정부, 이란 사태에 유가·금융시장 24시간 점검…휘발유 최고가격제 재...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2027-01-02T10:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005863502?sid=101"
+    },
+    {
+     "title": "정부, 유가·금융시장 24시간 점검…휘발유 최고가격제 재도입 검토",
+     "press": "kbmaeil.com",
+     "publishedAt": "2027-01-02T10:40:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20270102500151"
+    },
+    {
+     "title": "연휴 끝나면 중동발 충격 몰려오나…정부, 유가·금융시장 긴급 점검",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T10:40:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000196"
     }
    ]
   },
   {
    "keyword": "긴급 NSC 실무조정회의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2027-01-02T09:22:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2027-01-02T09:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -62,16 +93,48 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101593"
     },
     {
-     "title": "안보실, 이란 공습에 긴급 NSC 실무조정회의…국민·기업·선박 안전 점...",
-     "press": "gokorea.kr",
-     "publishedAt": "2027-01-02T10:26:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891278"
-    },
-    {
      "title": "청와대, 미 이란 공습에 긴급 NSC 회의…\"필요한 조치 계속\"",
      "press": "news.jtbc.co.kr",
      "publishedAt": "2027-01-02T10:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000528509?sid=100"
+    },
+    {
+     "title": "안보실, 이란 공습에 긴급 NSC 실무조정회의…국민·기업·선박 안전 점...",
+     "press": "gokorea.kr",
+     "publishedAt": "2027-01-02T10:26:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891278"
+    }
+   ]
+  },
+  {
+   "keyword": "이란 대통령 보복 대응",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2027-01-02T09:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'다시 불붙는 중동'…이스라엘 동참에 이란 반격",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2027-01-02T10:58:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549111"
+    },
+    {
+     "title": "이스라엘 \"핵프로그램 저지\"…이란 \"파괴적 대응\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T10:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942179?sid=161"
+    },
+    {
+     "title": "이란 혁명수비대 \"美 화학무기·암살 모의 주장은 거짓말…역사적 대응...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2027-01-02T10:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005863499?sid=104"
     }
    ]
   },
@@ -80,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 7,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2027-01-02T09:24:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2027-01-02T09:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -104,103 +167,6 @@
      "press": "newsclaim.co.kr",
      "publishedAt": "2027-01-02T10:14:00.000Z",
      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089766"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 대통령 보복 대응",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2027-01-02T09:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이란 혁명수비대 \"美 화학무기·암살 모의 주장은 거짓말…역사적 대응...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2027-01-02T10:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005863499?sid=104"
-    },
-    {
-     "title": "이란 \"화학무기·암살모의는 트럼프의 새 거짓말\"…대대적 보복 예고",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2027-01-02T10:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000661178?sid=104"
-    },
-    {
-     "title": "“유조선 들어오면 공격”…호르무즈 닫은 이란, ‘피의 보복’ 예고",
-     "press": "joongang.co.kr",
-     "publishedAt": "2027-01-02T10:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576840?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 장관 제주 방제작업",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T09:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 장관, 제주 기름 유출 현장 찾아...방제 작업 참여",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T10:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455267?sid=102"
-    },
-    {
-     "title": "한준호 행안부 장관, 디엘 앰버호 기름유출 피해 제주 긴급 방문... 새해...",
-     "press": "public25.com",
-     "publishedAt": "2027-01-02T10:28:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=61582"
-    },
-    {
-     "title": "기름 범벅 된 제주 해안…김장훈도 두 팔 걷었다",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2027-01-02T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001278250?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성 사장단 만찬",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2027-01-02T09:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성전자, 부문간 성과급 갈등 폭발⋯DX노조, 연초부터 강경 투쟁",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2027-01-02T10:36:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603317"
-    },
-    {
-     "title": "[포토] 신년 맞아 삼성 사장단 만찬",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T10:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463099"
-    },
-    {
-     "title": "이재용 회장, 삼성 사장단 50여명과 신년 만찬…새해 첫 경영 구상",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T10:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420352?sid=101"
     }
    ]
   },
@@ -235,11 +201,75 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012324816?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "삼성 사장단 만찬",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T09:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자, 부문간 성과급 갈등 폭발⋯DX노조, 연초부터 강경 투쟁",
+     "press": "autodaily.co.kr",
+     "publishedAt": "2027-01-02T10:36:00.000Z",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603317"
+    },
+    {
+     "title": "[포토] 신년 맞아 삼성 사장단 만찬",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T10:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463099"
+    },
+    {
+     "title": "이재용 회장, 삼성 사장단 50여명과 신년 만찬…새해 첫 경영 구상",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T10:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420352?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 장관",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T09:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 장관, 제주 기름 유출 현장 찾아...방제 작업 참여",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-02T10:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455267?sid=102"
+    },
+    {
+     "title": "한준호 행안부 장관, 디엘 앰버호 기름유출 피해 제주 긴급 방문... 새해...",
+     "press": "public25.com",
+     "publishedAt": "2027-01-02T10:28:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=61582"
+    },
+    {
+     "title": "기름유출 피해지역 찾은 한준호 장관",
+     "press": "newspim.com",
+     "publishedAt": "2027-01-02T10:16:00.000Z",
+     "link": "https://www.newspim.com/news/view/20270102000194"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 924,
+  "flagged": 926,
   "matched": 470,
   "avgLeadMin": 669,
   "recent": [
