@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T09:30:23.739Z",
+ "builtAt": "2027-01-02T09:40:27.196Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 26,
  "candidates": [
+  {
+   "keyword": "청와대 NSC 회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 26,
+   "recent20": 8,
+   "press": 23,
+   "firstArticleAt": "2027-01-02T09:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중동 사태에 긴급 NSC 실무조정회의...관련 부처들 조치 사항 점검",
+     "press": "mediapen.com",
+     "publishedAt": "2027-01-02T09:38:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1148532"
+    },
+    {
+     "title": "靑, 美·이스라엘 이란 공습에 긴급 NSC 실무회의…국민 안전·경제 영향...",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-02T09:36:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794321"
+    },
+    {
+     "title": "청와대, 미 이란 공습에 '긴급 NSC 실무조정회의' 진행",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-02T09:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455237?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "한준호 장관 제주 방제작업",
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2027-01-02T08:05:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2027-01-02T08:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,17 +75,87 @@
    ]
   },
   {
-   "keyword": "새해 첫날 한랭질환자",
+   "keyword": "미국 호르무즈 지원 중단",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2027-01-02T08:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국 공습에 하메네이 생사 불명…이란, 중동 곳곳서 대대적 보복전",
+     "press": "kukinews.com",
+     "publishedAt": "2027-01-02T09:30:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202701020013?mtm_campaign=naver"
+    },
+    {
+     "title": "美, 호르무즈 선박 보호 중단...바그다드·리야드 美대사관도 피격",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T09:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005785963?sid=104"
+    },
+    {
+     "title": "美, 호르무즈 통항 지원 중단·걸프 항구 선박 긴급 대피 … 정부, NSC 긴...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2027-01-02T09:28:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250047.html"
+    }
+   ]
+  },
+  {
+   "keyword": "이란 대통령 보복 대응",
    "sources": [
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 0,
+   "recent20": 1,
    "press": 12,
-   "firstArticleAt": "2027-01-02T08:04:00.000Z",
+   "firstArticleAt": "2027-01-02T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미국 공습에 하메네이 생사 불명…이란, 중동 곳곳서 대대적 보복전",
+     "press": "kukinews.com",
+     "publishedAt": "2027-01-02T09:30:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202701020013?mtm_campaign=naver"
+    },
+    {
+     "title": "美·이스라엘, 8개월 만에 이란 대규모 공습…최고지도자 생사 불명(종...",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T09:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377593?sid=104"
+    },
+    {
+     "title": "美-이스라엘, 이란 대규모 공습 재개…테헤란 등 다수 도시 타격",
+     "press": "newsfc.co.kr",
+     "publishedAt": "2027-01-02T09:04:00.000Z",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83581"
+    }
+   ]
+  },
+  {
+   "keyword": "새해 첫날 한랭질환자",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2027-01-02T08:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "새해 첫날 한랭질환자 53명 최대 발생‥올겨울 총 177명 집계",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-02T09:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545892?sid=102"
+    },
     {
      "title": "\"새해 첫날 53명 응급실행\"...체감 영하 38도 한파에 줄줄이 쓰러졌다",
      "press": "jibs.co.kr",
@@ -65,27 +167,28 @@
      "press": "jnilbo.com",
      "publishedAt": "2027-01-02T08:47:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102617"
-    },
-    {
-     "title": "새해 첫날 한랭질환자 '올겨울 최다' 53명…80%는 '산' 발생",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T08:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420314?sid=102"
     }
    ]
   },
   {
    "keyword": "방강호 19점 5연승 질주",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2027-01-02T08:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "흥국생명, 기업은행 잡고 4위 도약…한전은 5연승 선두 질주(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T09:29:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/421/0009377607"
+    },
     {
      "title": "'쇼·방강호 42점 합작' 선두 한국전력, 시즌 두 번째 5연승(종합)",
      "press": "yna.co.kr",
@@ -97,12 +200,71 @@
      "press": "edaily.co.kr",
      "publishedAt": "2027-01-02T08:33:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/018/0006433864"
+    }
+   ]
+  },
+  {
+   "keyword": "불후의 명곡 김영임 편",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T08:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이찬원 \"김영임·양지은 버전 '별리', 콘서트서 불러\"",
+     "press": "slist.kr",
+     "publishedAt": "2027-01-02T09:30:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794320"
     },
     {
-     "title": "잘 나가는 한국전력, 또 5연승 ‘선두 질주’···시즌 5연승 2회는 10년...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2027-01-02T08:28:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/144/0001157889"
+     "title": "불후의 명곡 김영임 편, 신승태X구수경·김준수·최수호",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2027-01-02T09:04:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701020107"
+    },
+    {
+     "title": "신승태·김준수·최수호, '불후의 명곡'서 폭로전",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T09:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3799019"
+    }
+   ]
+  },
+  {
+   "keyword": "이주영 가스공사 4연승",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2027-01-02T08:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "프로농구 소노·한국가스공사 나란히 승리…현재 순위?",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T09:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316546"
+    },
+    {
+     "title": "‘슈퍼 루키’ 이주영 펄펄 날았다...가스공사 KT 제압",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T08:54:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/410/0001152147"
+    },
+    {
+     "title": "이주영, 종료 2.9초 전 결승 플로터로 KT 잡았다…가스공사 4연승 3위 수...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T08:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188456"
     }
    ]
   },
@@ -113,12 +275,18 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2027-01-02T08:08:00.000Z",
+   "firstArticleAt": "2027-01-02T08:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T09:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420339?sid=101"
+    },
     {
      "title": "서학개미, 2026년 마지막달 美 주식보다 채권 더 샀다",
      "press": "news.tvchosun.com",
@@ -130,54 +298,46 @@
      "press": "chosun.com",
      "publishedAt": "2027-01-02T08:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004018935?sid=101"
-    },
-    {
-     "title": "지난해 마지막 달 서학개미, 美 주식보다 채권에 더 몰렸다",
-     "press": "cbci.co.kr",
-     "publishedAt": "2027-01-02T08:12:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640731"
-    }
-   ]
-  },
-  {
-   "keyword": "합참의장 GP GOP부대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T08:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "합참의장, 최전방 대비태세 점검…\"적 도발시 단호 대응\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T09:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000942166?sid=100"
-    },
-    {
-     "title": "합참의장, 새해 최전방 대비태세 점검…\"적 도발시 단호히 대응\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-02T08:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414831?sid=100"
-    },
-    {
-     "title": "김규하 합참의장, 새해 첫 최전방 부대 점검…\"적 도발 시 단호히 대응...",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2027-01-02T08:04:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128240"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 911,
-  "matched": 451,
-  "avgLeadMin": 614,
+  "flagged": 916,
+  "matched": 456,
+  "avgLeadMin": 609,
   "recent": [
+   {
+    "keyword": "휘발유",
+    "hitKeyword": "정부 휘발유 상한 검토",
+    "hitAt": "2027-01-02T18:30:00+09:00",
+    "leadMin": 402
+   },
+   {
+    "keyword": "트럼프 사망 확률 50~70%",
+    "hitKeyword": "트럼프 B-2 투입 가능성",
+    "hitAt": "2027-01-02T18:30:00+09:00",
+    "leadMin": 221
+   },
+   {
+    "keyword": "트럼프 이란 사망 확률 50~70%",
+    "hitKeyword": "트럼프 B-2 투입 가능성",
+    "hitAt": "2027-01-02T18:30:00+09:00",
+    "leadMin": 201
+   },
+   {
+    "keyword": "천마산",
+    "hitKeyword": "천마산 고교생 추락사",
+    "hitAt": "2027-01-02T18:30:00+09:00",
+    "leadMin": 50
+   },
+   {
+    "keyword": "공명, 박보영과 열애 인정",
+    "hitKeyword": "박보영 공명 열애 인정",
+    "hitAt": "2027-01-02T18:30:00+09:00",
+    "leadMin": 20
+   },
    {
     "keyword": "법적 대응 예고",
     "hitKeyword": "이란 대통령 대응 예고",
@@ -207,36 +367,6 @@
     "hitKeyword": "이서진 한지민 벨기에",
     "hitAt": "2027-01-02T17:30:00+09:00",
     "leadMin": 513
-   },
-   {
-    "keyword": "이란 미 이스라엘 대응",
-    "hitKeyword": "이란 대통령 대응 예고",
-    "hitAt": "2027-01-02T17:30:00+09:00",
-    "leadMin": 141
-   },
-   {
-    "keyword": "moab",
-    "hitKeyword": "미군 이란 MOAB 투하",
-    "hitAt": "2027-01-02T17:30:00+09:00",
-    "leadMin": 131
-   },
-   {
-    "keyword": "미국 이란 공격 재개",
-    "hitKeyword": "이란 유조선 공격 선포",
-    "hitAt": "2027-01-02T17:30:00+09:00",
-    "leadMin": 80
-   },
-   {
-    "keyword": "미국 이란 공습",
-    "hitKeyword": "이란 공습 비트코인 급락",
-    "hitAt": "2027-01-02T17:30:00+09:00",
-    "leadMin": 70
-   },
-   {
-    "keyword": "이란 대통령 파괴적 대응",
-    "hitKeyword": "이란 대통령 대응 예고",
-    "hitAt": "2027-01-02T17:30:00+09:00",
-    "leadMin": 70
    }
   ]
  }
