@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T02:47:41.150Z",
+ "builtAt": "2027-01-02T02:57:45.972Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 84,
-   "recent20": 30,
-   "press": 55,
-   "firstArticleAt": "2027-01-02T01:52:00.000Z",
+   "articles90": 83,
+   "recent20": 27,
+   "press": 53,
+   "firstArticleAt": "2027-01-02T02:02:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "외교부, 美·이스라엘 이란 재공습에 재외국민 보호 대책회의",
-     "press": "newscj.com",
-     "publishedAt": "2027-01-02T02:46:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3463019"
+     "title": "새해 첫날 이란 때린 트럼프…국제유가 다시 100달러 넘나",
+     "press": "dealsite.co.kr",
+     "publishedAt": "2027-01-02T02:56:00.000Z",
+     "link": "https://dealsite.co.kr/articles/175722"
     },
     {
-     "title": "[美이란재공습] \"이란 전 안보수장 사이드 잘릴리 사망\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-02T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433821?sid=104"
+     "title": "미, 수개월 만에 이란 10여곳에 대공습 재개…'모든 폭탄의 어머니' 등 ...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2027-01-02T02:54:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20270102010000039"
     },
     {
-     "title": "美 이란 공습 재개…외교부, 재외국민보호 대책회의 소집",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2027-01-02T02:44:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=323089"
+     "title": "빈살만, 공습 1시간 전 트럼프 만류…미·이스라엘, 이란 공격 강행",
+     "press": "khan.co.kr",
+     "publishedAt": "2027-01-02T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003492730?sid=104"
     }
    ]
   },
@@ -48,62 +48,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 6,
-   "press": 27,
+   "articles90": 38,
+   "recent20": 4,
+   "press": 30,
    "firstArticleAt": "2027-01-02T01:33:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "배우 박보영, 4살 연하 공명과 열애설…새해 첫 커플 탄생 '주목'",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T02:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/422/0000942055"
+     "title": "'열애설' 박보영♥공명, 핑계고 시상식에 둘 다 있었는데…철저히 숨겼...",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-02T02:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095421"
     },
     {
-     "title": "박보영♥공명 새해 첫 열애설…소속사 “확인 중”",
-     "press": "sportsworldi.com",
-     "publishedAt": "2027-01-02T02:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000765408"
+     "title": "고아라, 셀프 열애설 냈는데…2027년 첫 커플은 박보영♥공명",
+     "press": "atstar1.com",
+     "publishedAt": "2027-01-02T02:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/415/0000055499"
     },
     {
-     "title": "박보영♥공명, 2027년 새해 첫 열애설 주인공",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T02:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798938"
-    }
-   ]
-  },
-  {
-   "keyword": "휘발유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2027-01-02T01:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "휘발유 최고가격 풀자마자 이란 공습…새해부터 '고유가 복병'",
-     "press": "mt.co.kr",
-     "publishedAt": "2027-01-02T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005462906?sid=101"
-    },
-    {
-     "title": "휘발유 최고가격제 해제된 날 美 이란 공습… 산업부 “원유 수급 모니...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2027-01-02T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001215294?sid=101"
-    },
-    {
-     "title": "휘발유 최고가격 푼 지 하루 만에 이란 공습…기름값 '안전판' 사라졌다",
-     "press": "fnnews.com",
-     "publishedAt": "2027-01-02T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005627655?sid=102"
+     "title": "박보영·공명 새해 첫 열애설…같은 소속사 인연으로 연인 발전?",
+     "press": "jnilbo.com",
+     "publishedAt": "2027-01-02T02:52:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102506"
     }
    ]
   },
@@ -112,13 +80,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 1,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2027-01-02T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "PSG와 인터콘티넨털컵 결승전까지 뛴 24세 브라질 축구선수, 훈련 중 머...",
+     "press": "sportschosun.com",
+     "publishedAt": "2027-01-02T02:48:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004480309"
+    },
     {
      "title": "24세 브라질 축구선수, 훈련 중 머리 부상으로 사망…두 차례 수술 끝내...",
      "press": "segye.com",
@@ -130,12 +104,38 @@
      "press": "stoo.com",
      "publishedAt": "2027-01-02T02:26:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110661171633"
+    }
+   ]
+  },
+  {
+   "keyword": "비트코인",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2027-01-02T01:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "연말 겨우 반등한 비트코인이…해킹·이란 공습에 연초 급락",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005785916?sid=101"
     },
     {
-     "title": "24세 브라질 축구선수, 훈련 중 머리 부상으로 사망",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T02:09:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/421/0009377362"
+     "title": "“이란 공습에 비트코인 4% 급락”…국제유가 7% ↑",
+     "press": "munhwa.com",
+     "publishedAt": "2027-01-02T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002844000?sid=101"
+    },
+    {
+     "title": "전쟁 터지자 또 무너진 '디지털 금' … 비트코인 4만7000달러 붕괴 [정미...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2027-01-02T02:30:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250020.html"
     }
    ]
   },
@@ -144,10 +144,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 4,
+   "articles90": 9,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2027-01-02T01:25:00.000Z",
+   "firstArticleAt": "2027-01-02T01:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,39 +172,7 @@
    ]
   },
   {
-   "keyword": "임영웅 최고 시청률",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T01:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임영웅, 이효리·박보검도 못한 일 해냈다…'더 시즌즈' 역대 최고 시청...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2027-01-02T01:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004137853"
-    },
-    {
-     "title": "임영웅, '더 시즌즈'서 24인 군무부터 발라드까지...전국투어 계획 공개",
-     "press": "nc.press",
-     "publishedAt": "2027-01-02T01:26:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=634417"
-    },
-    {
-     "title": "직전보다 1.0%p 오른 2.6%…역대 시즌 최고 찍은 한국 예능",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T01:26:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188403"
-    }
-   ]
-  },
-  {
-   "keyword": "나 혼자 산다 배우 이엘",
+   "keyword": "나 혼자 산다 이엘 일상",
    "sources": [
     "daum"
    ],
@@ -216,16 +184,16 @@
    "capped": false,
    "samples": [
     {
+     "title": "이엘, 검정고시 졸업 언급 “남들 가지 않는 길도 괜찮더라”…최고 8....",
+     "press": "enews.imbc.com",
+     "publishedAt": "2027-01-02T02:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000333310"
+    },
+    {
      "title": "이엘, 무명 시절부터 꿈꿔 온 집 공개…인왕산 자락 새 보금자리",
      "press": "tvreport.co.kr",
      "publishedAt": "2027-01-02T02:39:00.000Z",
      "link": "https://m.entertain.naver.com/article/213/0001413534"
-    },
-    {
-     "title": "이엘, 3층집 얼마나 넓길래…“냉장고 너무 많아 깜짝”",
-     "press": "sports.donga.com",
-     "publishedAt": "2027-01-02T02:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001313563"
     },
     {
      "title": "이엘, 라디오 DJ 맡고 아침형 생활…\"느리게 가도 불안하지 않아\"",
@@ -236,66 +204,34 @@
    ]
   },
   {
-   "keyword": "곽노정 SK하이닉스 사장 변화 속도를 높여야",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T01:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "곽노정 SK하이닉스 사장 '거안사위' 강조..HBM4E·맞춤형 메모리 속도전",
-     "press": "kpenews.com",
-     "publishedAt": "2027-01-02T02:28:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4383333"
-    },
-    {
-     "title": "[2027 신년사]곽노정 SK하이닉스 CEO \"AI 시대 변화 속도보다 빨라야\"",
-     "press": "press9.kr",
-     "publishedAt": "2027-01-02T02:20:00.000Z",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=91329"
-    },
-    {
-     "title": "SK하이닉스 곽노정 사장 “AI 시대 변화 속도 앞서야”…기술 경쟁력 강...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2027-01-02T01:20:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202701021015582570204ead0791_12"
-    }
-   ]
-  },
-  {
-   "keyword": "채리나 남편 간 44% 절제",
+   "keyword": "영국, 평생 담배 금지 법 시행",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2027-01-02T01:33:00.000Z",
+   "firstArticleAt": "2027-01-02T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "채리나, '강남 칼부림' 사건 회상…\"범인과 눈 마주쳤는데 그냥 지나쳐...",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T02:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009377387"
+     "title": "영국, 2009년생부터 평생 담배 못 산다",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T02:50:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798945"
     },
     {
-     "title": "채리나, 15년전 강남 흉기 난동 사건 회상...남편 간 44% 절제·세 차례...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2027-01-02T02:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000646472"
+     "title": "“2009년생부터 평생 담배 못 산다”…오직 전자담배만 허용, 초강수 둔...",
+     "press": "sedaily.com",
+     "publishedAt": "2027-01-02T01:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004698800?sid=104"
     },
     {
-     "title": "채리나, '강남 칼부림' 회상…\"범인과 눈 마주쳤지만 그냥 지나쳐\"",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T01:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014420053"
+     "title": "영국 평생 흡연 금지 시행…2009년생부터 담배 못 산다, 전자담배는?",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T01:34:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316361"
     }
    ]
   },
@@ -330,11 +266,43 @@
      "link": "https://m.entertain.naver.com/article/408/0000333308"
     }
    ]
+  },
+  {
+   "keyword": "채리나 남편 간 44% 절제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T01:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "채리나, '강남 칼부림' 사건 회상…\"범인과 눈 마주쳤는데 그냥 지나쳐...",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T02:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009377387"
+    },
+    {
+     "title": "채리나, 15년전 강남 흉기 난동 사건 회상...남편 간 44% 절제·세 차례...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2027-01-02T02:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000646472"
+    },
+    {
+     "title": "채리나, '강남 칼부림' 회상…\"범인과 눈 마주쳤지만 그냥 지나쳐\"",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T01:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014420053"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 821,
+  "flagged": 823,
   "matched": 388,
   "avgLeadMin": 516,
   "recent": [
