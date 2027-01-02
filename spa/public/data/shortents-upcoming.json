@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T04:58:32.907Z",
+ "builtAt": "2027-01-02T05:08:36.311Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,102 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "박보영과 공명의 열애 중",
+   "keyword": "박보영과 공명 열애 인정",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 40,
-   "recent20": 9,
-   "press": 29,
-   "firstArticleAt": "2027-01-02T03:44:00.000Z",
+   "articles90": 58,
+   "recent20": 14,
+   "press": 39,
+   "firstArticleAt": "2027-01-02T03:42:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[전문] ‘공명♥’ 박보영, 열애 인정 후 직접 입 열었다…“친구가 생...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2027-01-02T04:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001157865"
+     "title": "박보영, 팬카페 열애 고백…\"공명, 알아가고 있는 친구\"",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2027-01-02T05:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133620"
     },
     {
-     "title": "[공식] “나이는 상관없다”던 공명…10년 지나 4살 연상 박보영과 열애...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2027-01-02T04:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001291338"
+     "title": "‘공명♥’ 박보영, 쑥스러운 열애 고백…“서로 응원하며 알아가는 중...",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T05:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005785929"
     },
     {
-     "title": "박보영♥공명, 열애 인정 \"호감 가지고 알아가는 단계\" 새해 첫 커플 [공...",
-     "press": "joynews24.com",
-     "publishedAt": "2027-01-02T04:52:00.000Z",
-     "link": "http://www.joynews24.com/view/9994420"
+     "title": "박보영♥공명, 4세 연상연하 커플 탄생…\"서로 호감, 알아가는 단계\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2027-01-02T05:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005462917"
+    }
+   ]
+  },
+  {
+   "keyword": "사이드 잘릴리 사망",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2027-01-02T03:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"이란 최고지도자 사망 가능성 70%..곧 알게될 것\"",
+     "press": "breaknews.com",
+     "publishedAt": "2027-01-02T04:42:00.000Z",
+     "link": "http://www.breaknews.com/1266398"
+    },
+    {
+     "title": "[美이란재공습] \"하메네이 사망확률 50대50이거나 70대30…24시간 내 확...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2027-01-02T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006433831?sid=104"
+    },
+    {
+     "title": "[美 이란 재공격]트럼프 \"모즈타바 사망 70%\"…이스라엘도 '유력'(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T04:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420153?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "청년",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2027-01-02T03:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘 “김어준, 꼰대식 청년 조롱…무자격자의 비루한 지적질”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2027-01-02T05:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002744353?sid=100"
+    },
+    {
+     "title": "[2027년 청년농 지원정책] 후계농육성자금, 선발평가 절차 없이 배정",
+     "press": "nongmin.com",
+     "publishedAt": "2027-01-02T05:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/662/0000111859?sid=100"
+    },
+    {
+     "title": "가족 돌보느라 자신을 잊은 청년들…세종 지역사회가 손 내민다",
+     "press": "ccdailynews.com",
+     "publishedAt": "2027-01-02T04:28:00.000Z",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459425"
     }
    ]
   },
@@ -48,7 +113,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 4,
+   "recent20": 2,
    "press": 7,
    "firstArticleAt": "2027-01-02T03:46:00.000Z",
    "exclusive": false,
@@ -75,106 +140,169 @@
    ]
   },
   {
-   "keyword": "청년",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2027-01-02T03:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "가족 돌보느라 자신을 잊은 청년들…세종 지역사회가 손 내민다",
-     "press": "ccdailynews.com",
-     "publishedAt": "2027-01-02T04:28:00.000Z",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459425"
-    },
-    {
-     "title": "IPARK현대산업개발, 연말 나눔 100회 넘어···취약계층·청년 지원 확...",
-     "press": "smartbizn.com",
-     "publishedAt": "2027-01-02T04:06:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163653"
-    },
-    {
-     "title": "강성휘 목포시장, “목포 대전환의 원년”…민생경제·청년 도약",
-     "press": "geconomy.co.kr",
-     "publishedAt": "2027-01-02T04:06:00.000Z",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=327327"
-    }
-   ]
-  },
-  {
-   "keyword": "인천 음주운전 버스 추돌",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T03:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새해 첫 날 음주운전하다 시내버스 추돌해 동승자 사망…경찰, 20대 입건",
-     "press": "dailian.co.kr",
-     "publishedAt": "2027-01-02T04:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003173287?sid=102"
-    },
-    {
-     "title": "술 마시고 운전하다가 시내버스 추돌해 동승자 사망...20대 입건",
-     "press": "munhwa.com",
-     "publishedAt": "2027-01-02T03:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002844005?sid=102"
-    },
-    {
-     "title": "음주운전 중 시내버스 추돌해 동승자 사망…20대 입건",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2027-01-02T03:54:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549086"
-    }
-   ]
-  },
-  {
    "keyword": "정전",
    "sources": [
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2027-01-02T04:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[사건 24시]논현동 일대서 정전…5000여 세대 불편·승강기 갇힘 잇따라",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2027-01-02T05:02:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=925897"
+    },
+    {
+     "title": "인천 남동구 논현동에 정전‥\"승강기 갇혀\" 7명 구조",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2027-01-02T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545881?sid=102"
+    },
+    {
      "title": "인천 남동구 논현동 일대 정전…약 5천세대 불편·승강기 갇힘 구조",
      "press": "kyeonggi.com",
      "publishedAt": "2027-01-02T04:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/666/0000139115?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "외교부 재외국민 대책회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T04:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "외교부 “중동 국가 내 국민 인명 피해 없어…역내 평화·안정 회복 희망...",
+     "press": "khan.co.kr",
+     "publishedAt": "2027-01-02T05:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003492737?sid=104"
     },
     {
-     "title": "영하 4도 한파 속 인천 논현동 일대 정전…490여 호 불편",
-     "press": "news1.kr",
-     "publishedAt": "2027-01-02T04:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009377427?sid=102"
+     "title": "외교부, 미 이란 공격 재개 관련 재외국민보호 대책회의 개최",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-02T05:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414801?sid=100"
     },
     {
-     "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
-     "press": "news.kbs.co.kr",
+     "title": "외교부, 美·이스라엘 이란 공습에 재외국민 보호 대책회의",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2027-01-02T04:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000567312?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "러 우크라 새해 휴전",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2027-01-02T03:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "러·우크라, 새해 휴전 종료… 상대 수천 차례 위반 비난",
+     "press": "newscj.com",
+     "publishedAt": "2027-01-02T04:44:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3463051"
+    },
+    {
+     "title": "러·우크라 48시간 새해 휴전 종료...종전 협상 이달 재개되나",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T04:34:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798969"
+    },
+    {
+     "title": "러·우크라 새해 휴전 종료…상대방 수천차례 휴전 위반 주장",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2027-01-02T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001414797?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "자산",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T04:36:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "순자산 상위 20%, 사는 집 빼고 부동산 보유액 얼마인가 보니",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2027-01-02T05:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002744350?sid=101"
+    },
+    {
+     "title": "우리기술투자 5%대 하락·위지트 강세…가상자산·STO주 방향 엇갈려",
+     "press": "cbci.co.kr",
+     "publishedAt": "2027-01-02T04:46:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640356"
+    },
+    {
+     "title": "중동 확전에 가상자산 선제 급락...비트코인 4% 하락",
+     "press": "ytn.co.kr",
+     "publishedAt": "2027-01-02T04:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002455163?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "제주 폐유 방제 활동",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T04:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[영상] 끈적이는 갈색 파도, 기름 범벅 새…참혹한 제주 바다",
+     "press": "mbn.mk.co.kr",
      "publishedAt": "2027-01-02T04:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324777?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/057/0001985172?sid=102"
+    },
+    {
+     "title": "제주 해안가 폐유 950t 수거…490여명 '구슬땀'",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420154?sid=102"
+    },
+    {
+     "title": "제주 기름 유출 방제 현장 찾은 김장훈…\"어민·관광객 합심해 위기 극...",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T04:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014420149?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 842,
+  "flagged": 848,
   "matched": 406,
   "avgLeadMin": 582,
   "recent": [
