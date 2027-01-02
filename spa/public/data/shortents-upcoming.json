@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T00:56:59.651Z",
+ "builtAt": "2027-01-02T01:07:03.488Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,58 +8,52 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "이란 미사일 발사",
+   "keyword": "노현정 20년 만에 복귀",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 56,
-   "recent20": 16,
-   "press": 36,
-   "firstArticleAt": "2027-01-01T23:31:00.000Z",
+   "articles90": 11,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2027-01-01T23:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이란, 美·이스라엘 공습에 보복 공격…이스라엘 전역 공습경보",
-     "press": "slist.kr",
-     "publishedAt": "2027-01-02T00:56:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=794281"
+     "title": "노현정, 20년 만에 친정 복귀…첫 방송은 ‘옥문아’",
+     "press": "enews.imbc.com",
+     "publishedAt": "2027-01-02T01:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000333304"
     },
     {
-     "title": "미·이스라엘, 이란 공습…최고지도자 하메네이도 표적",
-     "press": "edaily.co.kr",
-     "publishedAt": "2027-01-02T00:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006433794?sid=104"
+     "title": "노현정, 3년의 전성기·20년의 공백기..'현대가 며느리' 옷 입은 아나테...",
+     "press": "osen.co.kr",
+     "publishedAt": "2027-01-02T01:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005661185"
     },
     {
-     "title": "[이슈 직썰] 美·이스라엘, 새해 첫날 이란 공습 재개…중동 전쟁 재점...",
-     "press": "ziksir.com",
-     "publishedAt": "2027-01-02T00:50:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=159297"
+     "title": "'현대家 며느리' 노현정, 20년 만에 친정 KBS 복귀…1월 중 '옥문아' 출격",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T00:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009377319"
     }
    ]
   },
   {
-   "keyword": "리센느 110만원 코스요리",
+   "keyword": "리센느 110만원 초호화",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2027-01-01T23:32:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2027-01-01T23:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "리센느, 대만서 한 끼에 110만 원…어떤 음식 먹었길래",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2027-01-02T00:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001413514"
-    },
     {
      "title": "얼마나 잘나가길래 한 끼에 110만원을 태워…리센느, 대표 사비로 초호...",
      "press": "tenasia.co.kr",
@@ -71,18 +65,56 @@
      "press": "gpkorea.com",
      "publishedAt": "2027-01-02T00:18:00.000Z",
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=150152"
+    },
+    {
+     "title": "리센느, 가오슝에서 특별한 하루…110만원 초호화 코스 요리에 야시장까...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2027-01-02T00:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000765387"
+    }
+   ]
+  },
+  {
+   "keyword": "나 혼자 산다 이엘",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2027-01-01T23:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"1인가구, 15년 차\" 이엘, '나혼자산다' 등판에 金 예능 1위",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2027-01-02T00:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000058824"
+    },
+    {
+     "title": "‘고교 자퇴→성균관대’ 이엘, 그사이 잠시 쉬었다…‘0.5배속’으로 ...",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T00:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001152132"
+    },
+    {
+     "title": "이엘, 라디오 DJ로 달라진 일상…서범준은 사우나에 푹 빠졌다",
+     "press": "sportsworldi.com",
+     "publishedAt": "2027-01-02T00:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000765384"
     }
    ]
   },
   {
    "keyword": "결혼합니다 MC몽 결혼",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T23:29:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2027-01-01T23:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,66 +139,34 @@
    ]
   },
   {
-   "keyword": "나 혼자 산다 이엘 일상",
+   "keyword": "IOC 위원장 무관하게",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2027-01-01T23:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"1인가구, 15년 차\" 이엘, '나혼자산다' 등판에 金 예능 1위",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2027-01-02T00:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000058824"
-    },
-    {
-     "title": "이엘, 라디오 DJ로 달라진 일상…서범준은 사우나에 푹 빠졌다",
-     "press": "sportsworldi.com",
-     "publishedAt": "2027-01-02T00:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000765384"
-    },
-    {
-     "title": "'5년 만에 하차' 박하선 자리 꿰차더니…'나혼산'까지 접수한 이엘, 일상...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2027-01-02T00:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000791534"
-    }
-   ]
-  },
-  {
-   "keyword": "그냥사람친구",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 3,
+   "press": 6,
    "firstArticleAt": "2027-01-01T23:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'그냥사람친구' 시청률 5.4%…이서진·한지민, 벨기에 렌터카 접촉 사고",
-     "press": "topstarnews.net",
-     "publishedAt": "2027-01-02T00:42:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316338"
+     "title": "코번트리 IOC 위원장 신년사 “여권 상관없이 오직 경기력으로 경쟁해야...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2027-01-02T00:52:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/144/0001157851"
     },
     {
-     "title": "그냥사람친구, 벨기에 초콜릿 3종 대결",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2027-01-01T23:54:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701020065"
+     "title": "코번트리 IOC 위원장 \"선수들, 국적과 무관하게 국제대회 출전할 수 있어...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T00:45:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000942005"
     },
     {
-     "title": "그냥사람친구, 벨기에 초콜릿→사진 콘테스트",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2027-01-01T23:50:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701020062"
+     "title": "코번트리 IOC 위원장 \"국적과 무관하게 경기력으로 경쟁할 수 있어야\"",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T00:29:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014419962"
     }
    ]
   },
@@ -176,12 +176,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2027-01-01T23:36:00.000Z",
+   "firstArticleAt": "2027-01-02T00:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "새해 첫날 대구·경북 1900여가구 정전…밤사이 모두 복구",
+     "press": "newsis.com",
+     "publishedAt": "2027-01-02T00:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014419984?sid=102"
+    },
     {
      "title": "대구 경북 정전, 1900여 가구 피해…칠곡 완전 복구는 언제?",
      "press": "topstarnews.net",
@@ -193,22 +199,66 @@
      "press": "news1.kr",
      "publishedAt": "2027-01-02T00:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009377309?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "드레스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T00:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'겨울 쿨톤 여신 강림'⋯임지연, 환상적인 실루엣 스팽글 드레스 자태 ...",
+     "press": "inews24.com",
+     "publishedAt": "2027-01-02T01:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/031/0001088853"
     },
     {
-     "title": "새해 첫날 대구·경북 잇단 정전…1900여 가구 불편",
-     "press": "kbmaeil.com",
-     "publishedAt": "2027-01-01T23:36:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20270102500033"
+     "title": "엄지원, 등 훤히 드러낸 드레스 자태…늘씬한 뒤태 [N샷]",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T00:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009377322"
+    },
+    {
+     "title": "51세 한고은, \"군살이 1도 없네\" 백리스 드레스로 드러낸 '뼈말라' 뒤태...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2027-01-02T00:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000646457"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 792,
-  "matched": 373,
-  "avgLeadMin": 506,
+  "flagged": 796,
+  "matched": 376,
+  "avgLeadMin": 515,
   "recent": [
+   {
+    "keyword": "미국 쿠바 공습 유엔",
+    "hitKeyword": "미국 이란 공습",
+    "hitAt": "2027-01-02T10:00:00+09:00",
+    "leadMin": 3978
+   },
+   {
+    "keyword": "이란 쿠바 드론 지원 부인",
+    "hitKeyword": "쿠바 드론 시설 공개",
+    "hitAt": "2027-01-02T10:00:00+09:00",
+    "leadMin": 798
+   },
+   {
+    "keyword": "이엘 인왕산 집 공개",
+    "hitKeyword": "이엘 인왕산 새집 공개",
+    "hitAt": "2027-01-02T10:00:00+09:00",
+    "leadMin": 164
+   },
    {
     "keyword": "노현정, 20년 만에 KBS 옥문아 출연",
     "hitKeyword": "노현정 KBS 복귀",
@@ -250,24 +300,6 @@
     "hitKeyword": "미군 이란 공습 개시",
     "hitAt": "2027-01-02T09:00:00+09:00",
     "leadMin": 13
-   },
-   {
-    "keyword": "더 시즌즈 임영웅 출연",
-    "hitKeyword": "임영웅 최고 시청률",
-    "hitAt": "2027-01-02T09:00:00+09:00",
-    "leadMin": 13
-   },
-   {
-    "keyword": "AI 비상사태 선포",
-    "hitKeyword": "미국 AI 해킹 비상사태",
-    "hitAt": "2027-01-02T09:00:00+09:00",
-    "leadMin": 13
-   },
-   {
-    "keyword": "미국 이란 공습 재개",
-    "hitKeyword": "미군 이란 공습 개시",
-    "hitAt": "2027-01-02T09:00:00+09:00",
-    "leadMin": 3
    }
   ]
  }
