@@ -3,6 +3,7 @@
 //   1) one plan, 2) a post about a service / scheme / place takes its public pages' own screens first,
 //   3) photo search only for the headings that are still empty, 4) whatever is still empty takes the closest material seen,
 //   5) a cover that is only a portrait takes the story's scene when a heading found it (issueStoryCover).
+//   [2027-01-02] Between 3 and 4 a paragraph that names a product and its price gets that product's own picture (issueProductPass).
 // Every step has a time limit, so the owner gets a filled post in minutes. The photo search itself (issueCollectWiden)
 // keeps its rules; nothing here loosens which photo counts as a good one.
 
@@ -16,6 +17,7 @@ import { isVisionEngineUnavailableError } from '../../crawler/issueHarness/visio
 import { TIME_UP, type IssueCollectResult, type IssueWidenDeps } from './issueCollectWiden.js';
 import { fillLastResort } from './issueLastResort.js';
 import { collectOfficialScreens, emptyStats, type OfficialPassDeps } from './issueOfficialPass.js';
+import { addProductPhotos, type ProductPassDeps } from './issueProductPass.js';
 import { storyCover } from './issueStoryCover.js';
 
 /** Photo search time: no new repair round after `soft`; the search is stopped at `hard`. Counted from the first photo search. */
@@ -32,6 +34,7 @@ export interface CompleteDeps {
   /** The photo search for the headings that are still empty. */
   search(payload: IssueCollectPayload, options: IssueHarnessOptions, plan: IssueQueryPlan): Promise<IssueCollectResult>;
   official?: OfficialPassDeps;
+  products?: ProductPassDeps;
   time?: typeof COLLECT_TIME;
   graceMs?: number;
 }
@@ -123,5 +126,7 @@ export async function collectComplete(article: IssueCollectPayload, given: Issue
     }
   })();
   const merged = mergeOfficial(official, found);
-  return given.signal?.aborted ? merged : storyCover(await fillLastResort(payload, plan, merged, sink, registry, options), seen, payload, plan, options);
+  if (given.signal?.aborted) return merged;
+  const dressed = await addProductPhotos(payload, merged, registry, options, deps.products);
+  return storyCover(await fillLastResort(payload, plan, dressed, sink, registry, options), seen, payload, plan, options);
 }

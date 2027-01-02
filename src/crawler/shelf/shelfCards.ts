@@ -21,7 +21,17 @@ export interface ShelfCard {
   /** One step wider: NAVER splits some kinds by who wears them. */
   readonly family: string;
   readonly freeDelivery: boolean;
+  /** The seller's picture and page; '' when the card carries none. */
+  readonly image: string;
+  readonly page: string;
+  /** Shipped from abroad by a buying agent. Such cards are left out unless asked for. */
+  readonly oversea: boolean;
+  /** How many sellers a price-comparison card gathers. */
+  readonly sellers: number;
+  readonly brandStore: boolean;
 }
+
+export interface ShelfCardOptions { readonly oversea?: boolean }
 
 const CARD = '{"cardType":"';
 const MAX_CARDS = 120;
@@ -55,14 +65,16 @@ const number = (value: unknown): number => (typeof value === 'number' && Number.
 /** "[엔믹스 PICK] 도씨 … <mark>겨울</mark> 잠옷" → the name as a shopper would read it. */
 const plainName = (value: unknown): string => text(value).replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&#0?39;|&quot;/g, "'").replace(/\s+/g, ' ').trim();
 
-function toCard(json: string): ShelfCard | null {
+const pictureOf = (value: unknown): string => (Array.isArray(value) ? text(record(value[0]).imageUrl) : '');
+
+function toCard(json: string, options: ShelfCardOptions): ShelfCard | null {
   let raw: Record<string, unknown>;
   try { raw = record(JSON.parse(json)); } catch { return null; }
   const extra = record(raw.shoppingExtraInfo);
   const name = plainName(raw.productName);
   const price = number(raw.discountedSalePrice) || number(raw.salePrice);
   const currency = text(extra.priceCurrency) || 'KRW';
-  if (!name || price < 100 || currency !== 'KRW' || raw.isAdultContentRestricted === true || raw.isOverseaProduct === true) return null;
+  if (!name || price < 100 || currency !== 'KRW' || raw.isAdultContentRestricted === true || (raw.isOverseaProduct === true && !options.oversea)) return null;
   const fees = record(raw.productDeliveryInfo).deliveryFeeTypes;
   return {
     id: text(raw.nvMid) || text(raw.channelProductId) || name,
@@ -76,14 +88,19 @@ function toCard(json: string): ShelfCard | null {
     category: text(raw.ssCatId) || text(raw.sCatId) || text(raw.mCatId),
     family: text(raw.sCatId) || text(raw.mCatId),
     freeDelivery: Array.isArray(fees) && fees.length === 1 && fees[0] === 'FREE',
+    image: pictureOf(raw.images),
+    page: text(record(raw.productUrl).pcUrl),
+    oversea: raw.isOverseaProduct === true,
+    sellers: number(extra.mallCount),
+    brandStore: raw.isBrandStore === true,
   };
 }
 
-export function parseShelfCards(html: string): ShelfCard[] {
+export function parseShelfCards(html: string, options: ShelfCardOptions = {}): ShelfCard[] {
   const page = String(html || '');
   const cards = new Map<string, ShelfCard>();
   for (let at = page.indexOf(CARD); at >= 0 && cards.size < MAX_CARDS; at = page.indexOf(CARD, at + CARD.length)) {
-    const card = toCard(objectAt(page, at));
+    const card = toCard(objectAt(page, at), options);
     if (card && !cards.has(card.id)) cards.set(card.id, card);
   }
   return [...cards.values()];

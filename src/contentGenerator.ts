@@ -84,6 +84,8 @@ import type { SearchStudy } from './content/searchStudy/studyTypes.js';
 import type { LivedStory } from './content/livedStories/livedStories.js';
 import { livedStoriesFor, withLivedStories } from './content/livedStories/livedSource.js';
 import { searchedWordsFor } from './content/shoppingTitle/searchedSource.js';
+import { outfitFor, withOutfit } from './content/outfitShopping/outfitSource.js';
+import type { OutfitFinds } from './content/outfitShopping/outfitTypes.js';
 import { buildSearchedWordsBlock, type TitleWords } from './content/shoppingTitle/shoppingTitleRules.js';
 import { passTimeoutMs } from './content/deskEdit/passTime.js';
 import { withoutSupplement } from './crawler/textResearch/supplementMark.js';
@@ -2499,6 +2501,8 @@ export interface ContentSource {
   livedStories?: readonly LivedStory[] | null;
   /** [2027-01-01] Shopping: what people type into the search box for this product (content/shoppingTitle). */
   searchedWords?: TitleWords | null;
+  /** [2027-01-02] The clothes of a fashion post: product, price, seller (content/outfitShopping). */
+  outfit?: OutfitFinds | null;
   businessInfo?: {
     name?: string;       // 업체명
     phone?: string;      // 전화번호
@@ -9801,11 +9805,12 @@ async function generateStructuredContentWithRun(
     signal: options.signal,
   };
   // [2027-01-01 owner] Shopping titles are found by search too: the search box says which words people type for this product.
-  const [studied, stories, searchedWords] = await Promise.all([studySource(source, studyWiring), livedStoriesFor(source, studyWiring), searchedWordsFor(source, runKeyword)]);
-  source = withLivedStories(studied, stories);
+  // [2027-01-02 owner] A fashion post says what the clothes are, where they are sold and for how much.
+  const [studied, stories, searchedWords, outfit] = await Promise.all([studySource(source, studyWiring), livedStoriesFor(source, studyWiring), searchedWordsFor(source, runKeyword), outfitFor(source, studyWiring)]);
+  source = withOutfit(withLivedStories(studied, stories), outfit);
   if (searchedWords) source = { ...source, searchedWords };
   throwIfContentGenerationAborted(options.signal);
-  if (source.searchStudy || source.livedStories) run.writeResearchInput(String(source.rawText || ''));
+  if (source.searchStudy || source.livedStories || source.outfit) run.writeResearchInput(String(source.rawText || ''));
   const activation = resolveProductionContentQualityV3Activation(
     source.contentMode,
     options.provider,
@@ -9990,6 +9995,12 @@ async function generateStructuredContentWithRun(
         const { followDeskEdits } = await import('./content/deskEdit/deskHarmony.js');
         updateAgentHarmonyPacket(settled, run, (packet) => followDeskEdits(packet, before, after, [{ why: '제목', find: before, replace: after, proof: '' }]));
       }
+    }
+    if (source.outfit) {
+      const { settleOutfitList } = await import('./content/outfitShopping/settleOutfitList.js');
+      const { outfitOffers } = await import('./main/services/outfitOfferStore.js');
+      await outfitOffers.remember(source.outfit);
+      settled = settleOutfitList(settled, source.outfit, String(source.contentMode || ''), getPrimaryKeywordFromSource(source) || '');
     }
     // [2026-11-04 Release C1] Post-processing may have cloned the article; put the harmony record back (no-op when flag OFF).
     restoreAgentHarmony(settled, run);

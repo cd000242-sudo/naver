@@ -27,6 +27,7 @@ import type { SearchStudy } from '../searchStudy/studyTypes.js';
 import { isSentenceEnding } from '../sentenceEnding.js';
 import type { LivedStory } from '../livedStories/livedStories.js';
 import type { TitleWords } from '../shoppingTitle/shoppingTitleRules.js';
+import type { OutfitFinds } from '../outfitShopping/outfitTypes.js';
 
 /** The part of ContentSource this module reads. Loose on purpose: contentGenerator.ts owns the real type. */
 export interface CompactSource {
@@ -57,6 +58,8 @@ export interface CompactSource {
   readonly livedStories?: readonly LivedStory[] | null;
   /** Asked before writing (content/shoppingTitle/searchedSource.ts). */
   readonly searchedWords?: TitleWords | null;
+  /** Looked up before writing (content/outfitShopping/outfitSource.ts). */
+  readonly outfit?: OutfitFinds | null;
 }
 
 const MIN_MATERIAL_CHARS = 200;
@@ -155,6 +158,7 @@ export function buildCompactPromptFromSource(source: CompactSource, mode: Compac
     study: source.searchStudy,
     stories: source.livedStories,
     searched: source.searchedWords,
+    outfit: source.outfit,
     businessInfo: mode === 'business' ? buildBusinessInfoBlock(source.businessInfo ?? undefined, { title: source.title, primaryKeyword: extra.keyword, place: businessPlaceOf(source, extra.keyword) }) : '',
   });
 }

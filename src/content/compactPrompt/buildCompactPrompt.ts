@@ -24,6 +24,8 @@ import { buildStoryBlock } from '../livedStories/storyBlock.js';
 import { endingCards, endingLine } from './compactEndings.js';
 import { buildShapeBlock } from './compactShapes.js';
 import { buildSearchedWordsBlock, type TitleWords } from '../shoppingTitle/shoppingTitleRules.js';
+import { buildOutfitBlock } from '../outfitShopping/outfitBlock.js';
+import type { OutfitFinds } from '../outfitShopping/outfitTypes.js';
 import { COMPACT_ANGLE_RULES } from './compactAngleRules.js';
 import { buildTitleShapeBlock } from './compactTitleShape.js';
 import { buildUsedAnglesBlock } from './compactUsedAngles.js';
@@ -73,6 +75,8 @@ export interface CompactPromptInput {
   readonly businessInfo?: string;
   /** Shopping: what people type into the search box for this product (content/shoppingTitle). */
   readonly searched?: TitleWords | null;
+  /** Fashion: what the clothes are, where they are sold and for how much; it stands at the end of rawText. */
+  readonly outfit?: OutfitFinds | null;
   readonly now?: Date;
 }
 
@@ -189,6 +193,7 @@ export function buildCompactPrompt(input: CompactPromptInput): string {
     clean(input.businessInfo),
     buildStoryBlock(input.stories, shopping ? 'shopping' : input.mode === 'business' ? 'shop' : info ? 'search' : 'feed', { hasMemo: Boolean(memo), inMaterial: true }),
     info ? buildStudyBlock(input.study, today) : homefeed && buildHookBlock(input.study),
+    buildOutfitBlock(input.outfit),
     clean(input.searchBrief),
     input.publicInfo && COMPACT_PUBLIC_INFO_RULE,
     shopping && input.specOnly && COMPACT_SPEC_ONLY_RULE,
