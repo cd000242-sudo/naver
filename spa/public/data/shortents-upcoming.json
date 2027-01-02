@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T03:07:49.906Z",
+ "builtAt": "2027-01-02T03:17:54.055Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2027-01-02T01:39:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2027-01-02T01:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "모즈타바 하메네이 은신처 공습… 이란 최고지도자 생사 미확인",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2027-01-02T03:12:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089738"
+    },
     {
      "title": "\"이란 공격 끝나려면 멀어\"…최고지도자 참수 시도",
      "press": "yonhapnewstv.co.kr",
@@ -33,39 +39,32 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2027-01-02T02:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001414788?sid=104"
-    },
-    {
-     "title": "새해 첫날 이란 때린 트럼프…최고지도자 암살 시도까지",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2027-01-02T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004226026?sid=104"
     }
    ]
   },
   {
    "keyword": "비트코인",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2027-01-02T01:40:00.000Z",
+   "firstArticleAt": "2027-01-02T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "비트코인(BTC) 공습 전 1,400달러 먼저 털렸다…낙폭 절반 넘어",
-     "press": "coinreaders.com",
-     "publishedAt": "2027-01-02T03:02:00.000Z",
-     "link": "http://coinreaders.com/282599"
-    },
     {
      "title": "[속보] 비트코인, 하루 만에 4% 넘게 빠지며 4만7,000달러대로…도지코...",
      "press": "cbci.co.kr",
      "publishedAt": "2027-01-02T03:02:00.000Z",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640732"
+    },
+    {
+     "title": "비트코인(BTC) 공습 전 1,400달러 먼저 털렸다…낙폭 절반 넘어",
+     "press": "coinreaders.com",
+     "publishedAt": "2027-01-02T03:02:00.000Z",
+     "link": "http://coinreaders.com/282599"
     },
     {
      "title": "연말 겨우 반등한 비트코인이…해킹·이란 공습에 연초 급락",
@@ -76,34 +75,34 @@
    ]
   },
   {
-   "keyword": "훈련 중 사망한 24세 선수",
+   "keyword": "인천 음주운전 버스 추돌",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T01:43:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2027-01-02T01:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "PSG와 인터콘티넨털컵 결승전까지 뛴 24세 브라질 축구선수, 훈련 중 머...",
-     "press": "sportschosun.com",
-     "publishedAt": "2027-01-02T02:48:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/076/0004480309"
+     "title": "렌터카 음주 추돌 사망…안산서 술 마시고 인천까지 운전한 20대, 친구 ...",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T03:14:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316395"
     },
     {
-     "title": "24세 브라질 축구선수, 훈련 중 머리 부상으로 사망…두 차례 수술 끝내...",
-     "press": "segye.com",
-     "publishedAt": "2027-01-02T02:33:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/022/0004187598"
+     "title": "인천서 음주운전하다 시내버스 추돌한 20대… 함께 타고 있던 친구 사망",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2027-01-02T02:32:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1188409"
     },
     {
-     "title": "브라질 축구 선수 사우리스, 훈련 중 머리 부상으로 사망…향년 24세",
-     "press": "stoo.com",
-     "publishedAt": "2027-01-02T02:26:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110661171633"
+     "title": "인천서 음주운전 20대, 시내버스 추돌…동승자 사망",
+     "press": "gukjenews.com",
+     "publishedAt": "2027-01-02T02:02:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798926"
     }
    ]
   },
@@ -113,7 +112,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2027-01-02T02:41:00.000Z",
    "exclusive": false,
@@ -140,34 +139,34 @@
    ]
   },
   {
-   "keyword": "iran",
+   "keyword": "훈련 중 사망한 24세 선수",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2027-01-02T01:52:00.000Z",
+   "firstArticleAt": "2027-01-02T02:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "US and Israel Launch New Iran Operation as Missiles Target Israel",
-     "press": "econotimes.com",
-     "publishedAt": "2027-01-02T02:44:00.000Z",
-     "link": "https://econotimes.com/US-and-Israel-Launch-New-Iran-Operation-as-Missiles-Target-Israel-1791444"
+     "title": "PSG와 인터콘티넨털컵 결승전까지 뛴 24세 브라질 축구선수, 훈련 중 머...",
+     "press": "sportschosun.com",
+     "publishedAt": "2027-01-02T02:48:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004480309"
     },
     {
-     "title": "Trump Signals More Strikes on Iran's Nuclear Sites as Brent Nears $100 [K...",
-     "press": "kdfnews.com",
-     "publishedAt": "2027-01-02T02:40:00.000Z",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=193028"
+     "title": "24세 브라질 축구선수, 훈련 중 머리 부상으로 사망…두 차례 수술 끝내...",
+     "press": "segye.com",
+     "publishedAt": "2027-01-02T02:33:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/022/0004187598"
     },
     {
-     "title": "Trump Declassifies Sensitive Intelligence on Iran",
-     "press": "nytimes.com",
-     "publishedAt": "2027-01-02T02:36:00.000Z",
-     "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html?partner=naver"
+     "title": "브라질 축구 선수 사우리스, 훈련 중 머리 부상으로 사망…향년 24세",
+     "press": "stoo.com",
+     "publishedAt": "2027-01-02T02:26:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110661171633"
     }
    ]
   },
@@ -200,70 +199,6 @@
      "press": "mdtoday.co.kr",
      "publishedAt": "2027-01-02T02:06:00.000Z",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634652"
-    }
-   ]
-  },
-  {
-   "keyword": "나 혼자 산다 이엘 일상",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T02:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이엘, 검정고시 졸업 언급 “남들 가지 않는 길도 괜찮더라”…최고 8....",
-     "press": "enews.imbc.com",
-     "publishedAt": "2027-01-02T02:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000333310"
-    },
-    {
-     "title": "이엘, 무명 시절부터 꿈꿔 온 집 공개…인왕산 자락 새 보금자리",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2027-01-02T02:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001413534"
-    },
-    {
-     "title": "이엘, 라디오 DJ 맡고 아침형 생활…\"느리게 가도 불안하지 않아\"",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2027-01-02T02:24:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634654"
-    }
-   ]
-  },
-  {
-   "keyword": "인천 음주운전 버스 추돌",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2027-01-02T01:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "인천서 음주운전하다 시내버스 추돌한 20대… 함께 타고 있던 친구 사망",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2027-01-02T02:32:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1188409"
-    },
-    {
-     "title": "인천서 음주운전 20대, 시내버스 추돌…동승자 사망",
-     "press": "gukjenews.com",
-     "publishedAt": "2027-01-02T02:02:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798926"
-    },
-    {
-     "title": "음주운전 중 시내버스 추돌해 동승자 사망…20대 입건",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2027-01-02T01:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001414774?sid=102"
     }
    ]
   }
