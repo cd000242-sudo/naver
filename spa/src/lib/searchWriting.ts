@@ -13,13 +13,22 @@ export interface SearchInput {
     source: readonly string[];
     /** Words people search next. They become the order of the body. */
     next?: readonly string[];
+    /** Explicitly planned subheadings take priority over related queries. */
+    outline?: readonly {heading:string; body:string}[];
     care?: readonly string[];
 }
 
 const bullets = (items: readonly string[]) => items.map((item) => `- ${item}`).join('\n');
 const block = (name: string, body: string) => `[${name}]\n${body}`;
 
-export function searchInstruction({ keyword, asked = false, source, next = [], care = [] }: SearchInput): string {
+export function searchInstruction({ keyword, asked = false, source, next = [], care = [], outline }: SearchInput): string {
+    const words=next.map((word,index)=>(index+1)+') '+word).join('\n');
+    const structure=outline?.length ? [
+        '아래 소제목 순서로 쓰고, 각 항목의 사실은 원문과 대조합니다. 지시 문구 자체는 본문에 넣지 않습니다.',
+        ...outline.map(({heading,body},index)=>(index+1)+'. '+heading+' — '+body),
+        ...(words?['아래는 연관 검색어입니다. 소제목 순서는 유지하고 답과 직접 관련 있는 말만 본문에 사용합니다.',words]:[]),
+    ].join('\n') : words ? '사람들이 이어서 찾는 말입니다. 이 순서로 소제목을 잡되, 이 글의 답과 상관없는 말은 뺍니다.\n'+words
+        : '답을 읽은 사람이 이어서 물을 만한 순서로 소제목을 잡습니다.';
     return [
         '네이버에서 검색해 들어온 사람에게 바로 답이 되는 블로그 글 한 편을 써 주세요. 과정 설명 없이 바로 올릴 수 있는 완성본만 주세요.',
         block(asked ? '사람들이 묻는 것' : '사람들이 찾는 말', keyword),
@@ -40,7 +49,7 @@ export function searchInstruction({ keyword, asked = false, source, next = [], c
             '답이 조건에 따라 달라지면 어떤 조건인지 바로 이어서 적습니다.',
         ])),
         block('4. 본문 (소제목 3~5개)', [
-            next.length ? `사람들이 이어서 찾는 말입니다. 이 순서로 소제목을 잡되, 이 글의 답과 상관없는 말은 뺍니다.\n${next.map((word, index) => `${index + 1}) ${word}`).join('\n')}` : '답을 읽은 사람이 이어서 물을 만한 순서로 소제목을 잡습니다.',
+            structure,
             bullets([
                 '소제목마다 답을 먼저 쓰고 까닭을 뒤에 붙입니다. 앞에서 한 말을 되풀이하지 않습니다.',
                 '세 가지 넘게 견줄 때만 표를 하나 넣습니다. 해야 할 일이 차례대로면 번호를 붙입니다.',

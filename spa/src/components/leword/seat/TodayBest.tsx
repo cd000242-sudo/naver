@@ -5,6 +5,7 @@ import { FREE_PICK_ROWS } from '../../../lib/todayPicksModel';
 import { naverSearchUrl } from '../preemptionMeta';
 import KeywordGraph from '../shared/KeywordGraph';
 import BestPlanPanel from './BestPlanPanel';
+import { asQuestion } from '../../../lib/bestPlan';
 import SeatLine from './SeatLine';
 import './seat.css';
 import './today-best.css';
@@ -21,7 +22,7 @@ function Word({ row, topic, isNew = false, seats, onAnalyze }: { row: BestRow; t
                     <b className={`tb-kind is-${row.kind}`}>{KIND_LABEL[row.kind]}</b>
                     {isNew && <b className="tb-kind is-today">오늘 새로</b>}
                 </p>
-                <p className="tb-want">{row.want}?</p>
+                <p className="tb-want">{asQuestion(row.want)}</p>
                 <p className="tb-why">{row.why}.</p>
                 <SeatLine seat={seats.get(row.keyword)} />
                 {row.also.length > 0 && <p className="tb-also"><b>한 글에 같이 담을 말</b> {row.also.join(' · ')}</p>}

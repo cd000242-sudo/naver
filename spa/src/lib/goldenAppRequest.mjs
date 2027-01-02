@@ -14,11 +14,13 @@ function matrix(table) {
 
 export function appRequest(brief,title,keyword,day='') {
   const g=brief.guide;
+  const specifics=(items,short)=>(items||[]).slice(0,3).map(clean).filter(Boolean)
+    .map(item=>'- '+bounded(item,short?55:105));
   const query=bounded(clean(keyword).replace(/\s+·\s+/g,' '),100);
   const direction=[
     '이렇게 쓰세요: «'+bounded(clean(title),120)+'»의 질문에 첫 문단부터 답하세요. 제목과 본문은 확인한 사실에 맞춰 자연스럽게 쓰세요.',
     day?'독자가 '+clean(day)+'에 확인할 조건을 기준으로 쓰고, 예정과 확정을 구분하세요.':'',
-    g?.task, g?.table?matrix(g.table):''
+    g?.task, g?.opening?'첫 문단 예시를 참고하세요. '+clean(g.opening):'', g?.table?matrix(g.table):''
   ].filter(Boolean);
   const steps=brief.outline.slice(0,6).map(({heading,text})=>[bounded(clean(heading),75),clean(text)]);
   const checks=[
@@ -29,8 +31,10 @@ export function appRequest(brief,title,keyword,day='') {
     ...direction.map(line=>bounded(clean(line),short?105:270)),
     '노릴 검색어: '+query,
     '반드시 들어갈 내용:',
+    ...specifics(g?.include,short),
     ...steps.map(([name,detail])=>'- '+(short||!detail?name:bounded(name+' — '+detail,160))),
     '넣지 않을 내용:',
+    ...specifics(g?.avoid,short),
     '- 근거 없는 금액·날짜·효과, 가상의 사용 후기, 검색 순위 보장',
     '- 대괄호 빈칸, 작성 지시문, 미제공 자료를 직접 확인했다는 표현',
     '작성 전 확인:',
