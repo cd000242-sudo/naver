@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T00:36:52.434Z",
+ "builtAt": "2027-01-02T00:46:55.699Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,40 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 22,
  "candidates": [
+  {
+   "keyword": "리센느 110만원 코스요리",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2027-01-01T23:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "얼마나 잘나가길래 한 끼에 110만원을 태워…리센느, 대표 사비로 초호...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2027-01-02T00:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000791537"
+    },
+    {
+     "title": "리센느, 가오슝에서 특별한 하루…110만원 초호화 코스 요리에 야시장까...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2027-01-02T00:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000765387"
+    },
+    {
+     "title": "'전참시' 리센느, 가오슝 나들이 공개…초호화 만찬부터 야시장까지",
+     "press": "gpkorea.com",
+     "publishedAt": "2027-01-02T00:18:00.000Z",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=150152"
+    }
+   ]
+  },
   {
    "keyword": "나 혼자 산다 이엘 일상",
    "sources": [
@@ -43,17 +75,55 @@
    ]
   },
   {
-   "keyword": "그냥사람친구 박정수",
+   "keyword": "결혼합니다 MC몽 결혼",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 5,
-   "recent20": 0,
-   "press": 4,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2027-01-01T23:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "MC몽, 오늘(2일) 비공개 결혼…파혼설 해프닝도",
+     "press": "mk.co.kr",
+     "publishedAt": "2027-01-02T00:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005785898"
+    },
+    {
+     "title": "MC몽, 결혼 하루 전 파혼설에 \"해킹 피해\"…오늘(2일) 비공개 결혼식",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2027-01-02T00:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000646454"
+    },
+    {
+     "title": "MC몽, 오늘(2일) 결혼 맞나…‘없던 일’ 파혼설→해킹 해명 속 예식 주...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2027-01-01T23:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001157844"
+    }
+   ]
+  },
+  {
+   "keyword": "그냥사람친구",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 3,
    "firstArticleAt": "2027-01-01T23:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'그냥사람친구' 시청률 5.4%…이서진·한지민, 벨기에 렌터카 접촉 사고",
+     "press": "topstarnews.net",
+     "publishedAt": "2027-01-02T00:42:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316338"
+    },
     {
      "title": "그냥사람친구, 벨기에 초콜릿 3종 대결",
      "press": "bntnews.co.kr",
@@ -61,23 +131,17 @@
      "link": "https://www.bntnews.co.kr/article/view/bnt202701020065"
     },
     {
-     "title": "김용건·박정수, 벨기에 사진 콘테스트 1등…초콜릿 획득 ('그사친')",
-     "press": "mhnse.com",
-     "publishedAt": "2027-01-01T23:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000503840"
-    },
-    {
-     "title": "그냥사람친구, 벨기에 초콜릿→사진 콘테스트",
-     "press": "bntnews.co.kr",
+     "title": "'그냥사람친구' 벨기에 따로 여행, 시청률 동시간대 1위",
+     "press": "topstarnews.net",
      "publishedAt": "2027-01-01T23:50:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202701020062"
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316320"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 789,
+  "flagged": 791,
   "matched": 373,
   "avgLeadMin": 506,
   "recent": [
