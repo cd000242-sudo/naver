@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2027-01-02T11:00:59.144Z",
+ "builtAt": "2027-01-02T11:11:03.615Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,63 +8,31 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "정부 유가 금융시장 점검",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
+   "articles90": 29,
    "recent20": 1,
-   "press": 24,
+   "press": 25,
    "firstArticleAt": "2027-01-02T09:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정부, 이란 사태에 유가·금융시장 24시간 점검…휘발유 최고가격제 재...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2027-01-02T10:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005863502?sid=101"
+     "title": "美 이란공격 재개에…정부 \"금융시장 24시간 점검체계 가동\"",
+     "press": "kookje.co.kr",
+     "publishedAt": "2027-01-02T11:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000165552?sid=101"
     },
-    {
-     "title": "정부, 유가·금융시장 24시간 점검…휘발유 최고가격제 재도입 검토",
-     "press": "kbmaeil.com",
-     "publishedAt": "2027-01-02T10:40:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20270102500151"
-    },
-    {
-     "title": "연휴 끝나면 중동발 충격 몰려오나…정부, 유가·금융시장 긴급 점검",
-     "press": "newspim.com",
-     "publishedAt": "2027-01-02T10:40:00.000Z",
-     "link": "https://www.newspim.com/news/view/20270102000196"
-    }
-   ]
-  },
-  {
-   "keyword": "정부 24시간 점검체계",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 24,
-   "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2027-01-02T09:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "정부, 이란 사태에 유가·금융시장 24시간 점검…휘발유 최고가격제 재...",
      "press": "view.asiae.co.kr",
      "publishedAt": "2027-01-02T10:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005863502?sid=101"
-    },
-    {
-     "title": "정부, 유가·금융시장 24시간 점검…휘발유 최고가격제 재도입 검토",
-     "press": "kbmaeil.com",
-     "publishedAt": "2027-01-02T10:40:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20270102500151"
     },
     {
      "title": "연휴 끝나면 중동발 충격 몰려오나…정부, 유가·금융시장 긴급 점검",
@@ -79,24 +47,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2027-01-02T09:36:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2027-01-02T09:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이란 공습에 청와대 긴급 NSC 회의…교민·기업·선박 안전 점검",
+     "press": "kukinews.com",
+     "publishedAt": "2027-01-02T11:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202701020015?mtm_campaign=naver"
+    },
     {
      "title": "靑 안보실, 美 이란 공습에 NSC…\"우리 국민 안전 최우선\"",
      "press": "shinailbo.co.kr",
      "publishedAt": "2027-01-02T10:34:00.000Z",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101593"
-    },
-    {
-     "title": "청와대, 미 이란 공습에 긴급 NSC 회의…\"필요한 조치 계속\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2027-01-02T10:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000528509?sid=100"
     },
     {
      "title": "안보실, 이란 공습에 긴급 NSC 실무조정회의…국민·기업·선박 안전 점...",
@@ -107,98 +75,66 @@
    ]
   },
   {
-   "keyword": "이란 대통령 보복 대응",
+   "keyword": "박보영과 공명 열애",
    "sources": [
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 2,
+   "recent20": 3,
    "press": 10,
-   "firstArticleAt": "2027-01-02T09:39:00.000Z",
+   "firstArticleAt": "2027-01-02T09:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'다시 불붙는 중동'…이스라엘 동참에 이란 반격",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2027-01-02T10:58:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549111"
+     "title": "공명, 열애 인정 당일 종방연 참석…'♥박보영' 언급은 無",
+     "press": "celuvmedia.com",
+     "publishedAt": "2027-01-02T11:08:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1798886407533680006"
     },
     {
-     "title": "이스라엘 \"핵프로그램 저지\"…이란 \"파괴적 대응\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2027-01-02T10:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000942179?sid=161"
-    },
-    {
-     "title": "이란 혁명수비대 \"美 화학무기·암살 모의 주장은 거짓말…역사적 대응...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2027-01-02T10:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005863499?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 호르무즈 지원 중단",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2027-01-02T09:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"미군, 호르무즈 통항 지원 중단\"...선박 안전 어쩌나?",
-     "press": "ytn.co.kr",
-     "publishedAt": "2027-01-02T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002455263?sid=104"
-    },
-    {
-     "title": "“유조선 들어오면 공격”…호르무즈 닫은 이란, ‘피의 보복’ 예고",
-     "press": "joongang.co.kr",
-     "publishedAt": "2027-01-02T10:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003576840?sid=104"
-    },
-    {
-     "title": "호르무즈 해협 미군 통항 지원 중단… 이란 유조선 접안 금지에 긴급 NS...",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2027-01-02T10:14:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089766"
-    }
-   ]
-  },
-  {
-   "keyword": "새해 첫날 한랭질환자",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2027-01-02T09:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한 달간 13명이었는데 하루 만에 42명⋯새해 첫날 산에서 무슨 일이?",
+     "title": "“4세 연하 공명이 반할 만하네”… 박보영, 동안 미모 비결은 ‘3가지...",
      "press": "kormedi.com",
-     "publishedAt": "2027-01-02T10:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/296/0000109352?sid=103"
+     "publishedAt": "2027-01-02T11:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/296/0000109354?sid=103"
     },
     {
-     "title": "새해 첫날 몰아친 강추위…한랭질환자 올겨울 하루 최다 [세상&]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2027-01-02T10:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002744398?sid=102"
+     "title": "'♥박보영' 공명 '열애 인정 후 너의 그라운드 종방연 참석'[엑's 숏폼]",
+     "press": "xportsnews.com",
+     "publishedAt": "2027-01-02T11:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002095528"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 이란 탄저균 시나리오",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2027-01-02T09:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스특보] 트럼프, 새해 첫날 이란 재공습…이란 즉각 반격",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2027-01-02T11:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000942180?sid=104"
     },
     {
-     "title": "새해 설악산 한파·강풍에 등산객 3명 동상…헬기 구조",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2027-01-02T09:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012324816?sid=102"
+     "title": "\"이란발 탄저균 공격시 2.3만명 사망\" 기밀 문건 공개한 백악관",
+     "press": "imaeil.com",
+     "publishedAt": "2027-01-02T10:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001049078?sid=104"
+    },
+    {
+     "title": "미국 \"이란, 텔아비브 탄저균 공격 땐 2만 3000명 사망\"",
+     "press": "hidomin.com",
+     "publishedAt": "2027-01-02T10:42:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=736277"
     }
    ]
   },
@@ -208,12 +144,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2027-01-02T09:40:00.000Z",
+   "firstArticleAt": "2027-01-02T09:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재용 회장, 새해 첫 행보는 사장단 신년 만찬…올해 경영 구상 논의 ...",
+     "press": "news1.kr",
+     "publishedAt": "2027-01-02T11:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009377639?sid=101"
+    },
     {
      "title": "삼성전자, 부문간 성과급 갈등 폭발⋯DX노조, 연초부터 강경 투쟁",
      "press": "autodaily.co.kr",
@@ -225,12 +167,38 @@
      "press": "newscj.com",
      "publishedAt": "2027-01-02T10:02:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3463099"
+    }
+   ]
+  },
+  {
+   "keyword": "ces",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2027-01-02T09:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이지시스, CES 2027서 양자내성암호 USB 보안 모듈 'ColdPQC' 공개… 영상...",
+     "press": "kr.aving.net",
+     "publishedAt": "2027-01-02T11:04:00.000Z",
+     "link": "https://kr.aving.net/news/articleView.html?idxno=1818759"
     },
     {
-     "title": "이재용 회장, 삼성 사장단 50여명과 신년 만찬…새해 첫 경영 구상",
-     "press": "newsis.com",
-     "publishedAt": "2027-01-02T10:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014420352?sid=101"
+     "title": "KAIST 창업기업, CES 최고혁신상 등 3개 수상",
+     "press": "naeil.com",
+     "publishedAt": "2027-01-02T10:48:00.000Z",
+     "link": "https://www.naeil.com/news/read/614347?ref=naver"
+    },
+    {
+     "title": "[CES 2027] 클레로보틱스, 3D 비전 기반 피지컬AI 기술 공개…북미 시장...",
+     "press": "greened.kr",
+     "publishedAt": "2027-01-02T09:42:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=359288"
     }
    ]
   },
@@ -240,7 +208,7 @@
     "nate"
    ],
    "articles90": 16,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2027-01-02T09:53:00.000Z",
    "exclusive": false,
@@ -269,10 +237,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 926,
-  "matched": 470,
+  "flagged": 929,
+  "matched": 473,
   "avgLeadMin": 669,
   "recent": [
+   {
+    "keyword": "주헌 그냥사람친구 여행",
+    "hitKeyword": "그냥사람친구 벨기에 여행",
+    "hitAt": "2027-01-02T20:00:00+09:00",
+    "leadMin": 1317
+   },
+   {
+    "keyword": "그냥사람친구",
+    "hitKeyword": "그냥사람친구 벨기에 여행",
+    "hitAt": "2027-01-02T20:00:00+09:00",
+    "leadMin": 653
+   },
+   {
+    "keyword": "불후의 명곡 김영임 편",
+    "hitKeyword": "불후의 명곡 국악 특집",
+    "hitAt": "2027-01-02T20:00:00+09:00",
+    "leadMin": 80
+   },
    {
     "keyword": "정점식 대법원장 탄핵 기각",
     "hitKeyword": "서울 대법원장 탄핵 집회",
@@ -314,24 +300,6 @@
     "hitKeyword": "서울 대법원장 탄핵 집회",
     "hitAt": "2027-01-02T19:30:00+09:00",
     "leadMin": 281
-   },
-   {
-    "keyword": "조희대 대법원장 파면",
-    "hitKeyword": "서울 대법원장 탄핵 집회",
-    "hitAt": "2027-01-02T19:30:00+09:00",
-    "leadMin": 180
-   },
-   {
-    "keyword": "조희대 대법원장 파면 촉구",
-    "hitKeyword": "서울 대법원장 탄핵 집회",
-    "hitAt": "2027-01-02T19:30:00+09:00",
-    "leadMin": 120
-   },
-   {
-    "keyword": "대법원장 파면 촛불행동",
-    "hitKeyword": "서울 대법원장 탄핵 집회",
-    "hitAt": "2027-01-02T19:30:00+09:00",
-    "leadMin": 100
    }
   ]
  }
